@@ -10,6 +10,7 @@ const EMPTY = {
   lessonsDone: {}, // { 'a1/05-famiglia': 2 } — сколько уроков темы пройдено
   srs: {},         // карточки интервального повторения (см. srs.js)
   theorySeen: {},  // { 'a0/03-chi-sono': true } — теорию темы уже показывали перед уроком
+  myWords: [],     // мои слова: [{ it, ru, ex?, exRu?, added }]
   log: {},         // дневник занятий: { '2026-11-28': { learned: 6, reviewed: 20, session: true } }
   settings: {
     sounds: true, // звуки за правильный/неправильный ответ
@@ -74,4 +75,44 @@ export function theorySeen(topicId) {
 export function markTheorySeen(topicId) {
   (state.theorySeen ??= {})[topicId] = true;
   save();
+}
+
+// ---------- Резервная копия ----------
+const APP_ID = 'piano-piano';
+const BACKUP_KEY = 'piano-piano-before-import'; // копия «до импорта» — на случай, если файл был не тот
+
+/** Весь прогресс одним объектом для файла */
+export function exportData() {
+  state.lastExport = new Date().toISOString();
+  save();
+  return { app: APP_ID, version: state.version, exportedAt: state.lastExport, data: state };
+}
+
+/**
+ * Загружает прогресс из файла (заменяет текущий).
+ * Перед заменой сохраняет текущий прогресс отдельно — его можно вернуть.
+ */
+export function importData(file) {
+  if (!file || file.app !== APP_ID || typeof file.data !== 'object' || !file.data.lessonsDone) {
+    throw new Error('Это не файл Piano piano');
+  }
+  localStorage.setItem(BACKUP_KEY, JSON.stringify(state));
+  localStorage.setItem(KEY, JSON.stringify(file.data));
+  state = load();
+}
+
+export function hasBackupBeforeImport() {
+  return Boolean(localStorage.getItem(BACKUP_KEY));
+}
+
+export function undoImport() {
+  const prev = localStorage.getItem(BACKUP_KEY);
+  if (!prev) return;
+  localStorage.setItem(KEY, prev);
+  localStorage.removeItem(BACKUP_KEY);
+  state = load();
+}
+
+export function lastExport() {
+  return state.lastExport || null;
 }

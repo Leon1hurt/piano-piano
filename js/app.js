@@ -12,6 +12,9 @@ import { renderPath } from './ui/path.js';
 import { renderTopic } from './ui/topic.js';
 import { renderLesson } from './ui/lesson.js';
 import { renderReview } from './ui/review.js';
+import { renderMyWords } from './ui/mywords.js';
+import { myWords } from './mywords.js';
+import { exportData, importData, lastExport, hasBackupBeforeImport, undoImport } from './storage.js';
 
 const screenEl = document.getElementById('screen');
 const app = document.querySelector('.app');
@@ -47,7 +50,17 @@ function showSettings() {
       <p class="muted" style="margin-top:10px">От плана зависит, иду ли я по графику, на вкладке «Прогресс».</p>
     </section>
     <p class="muted" style="margin:0 4px 16px">Скоро здесь появятся напоминания и синхронизация.</p>
-    <section class="card" id="voice-card"><h2>🔊 Озвучка</h2><p>Ищу итальянский голос…</p></section>`;
+    <section class="card" id="voice-card"><h2>🔊 Озвучка</h2><p>Ищу итальянский голос…</p></section>
+    <section class="card">
+      <h2>💾 Резервная копия</h2>
+      <p>Весь прогресс в одном файле: уроки, повторение, серия дней, мои слова, настройки.
+         Сохрани его в «Файлы» или iCloud Drive — и прогресс не потеряется, даже если удалить приложение.</p>
+      <p class="muted" style="margin-top:8px">${lastExport() ? `Последняя копия: ${new Date(lastExport()).toLocaleString('ru-RU', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' })}` : 'Копий ещё не было.'}</p>
+      <button class="btn" id="export">Сохранить копию в файл</button>
+      <button class="btn secondary" id="import">Загрузить из файла</button>
+      <input type="file" id="import-file" accept="application/json,.json" hidden>
+      ${hasBackupBeforeImport() ? '<button class="link-btn" id="undo-import">↩︎ Вернуть прогресс, который был до загрузки</button>' : ''}
+    </section>`;
   screenEl.querySelector('#sounds').onchange = (e) => {
     setSetting('sounds', e.target.checked);
     if (e.target.checked) playCorrect(); // сразу дать послушать
@@ -59,6 +72,57 @@ function showSettings() {
     };
   });
   renderVoiceSettings(screenEl.querySelector('#voice-card'));
+  screenEl.querySelector('#export').onclick = saveBackup;
+  const fileInput = screenEl.querySelector('#import-file');
+  screenEl.querySelector('#import').onclick = () => fileInput.click();
+  fileInput.onchange = () => loadBackup(fileInput.files[0]);
+  const undo = screenEl.querySelector('#undo-import');
+  if (undo) undo.onclick = () => {
+    if (confirm('Вернуть прогресс, который был до загрузки файла?')) { undoImport(); location.reload(); }
+  };
+}
+
+// Сохранить копию: на iPhone — через «Поделиться» (там есть «Сохранить в Файлы»), на Mac — обычная загрузка файла
+async function saveBackup() {
+  const json = JSON.stringify(exportData(), null, 1);
+  const name = `piano-piano-${new Date().toISOString().slice(0, 10)}.json`;
+  const file = new File([json], name, { type: 'application/json' });
+  if (navigator.canShare?.({ files: [file] }) && isIOS) {
+    try {
+      await navigator.share({ files: [file], title: 'Piano piano — резервная копия' });
+      toast('💾 Копия готова');
+    } catch (err) {
+      if (err.name !== 'AbortError') downloadFile(file);
+    }
+  } else {
+    downloadFile(file);
+    toast('💾 Файл сохранён в «Загрузки»');
+  }
+  showSettings();
+}
+
+function downloadFile(file) {
+  const url = URL.createObjectURL(file);
+  const a = Object.assign(document.createElement('a'), { href: url, download: file.name });
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+async function loadBackup(file) {
+  if (!file) return;
+  try {
+    const parsed = JSON.parse(await file.text());
+    const d = parsed.data || {};
+    const words = Object.keys(d.srs || {}).length;
+    const when = parsed.exportedAt ? new Date(parsed.exportedAt).toLocaleString('ru-RU') : 'неизвестно';
+    if (!confirm(`Загрузить копию от ${when}?\nВ ней слов: ${words}.\n\nТекущий прогресс на этом устройстве будет заменён (его можно будет вернуть).`)) return;
+    importData(parsed);
+    location.reload();
+  } catch (err) {
+    alert(`Не получилось загрузить файл: ${err.message}`);
+  }
 }
 
 async function renderVoiceSettings(card) {
@@ -175,6 +239,19 @@ async function showReviewTab() {
           </div>`).join('')}
       </div>
     </section>`;
+
+  // Мои слова
+  const mine = myWords().length;
+  screenEl.insertAdjacentHTML('beforeend', `
+    <section class="card my-entry">
+      <div><h2>✍️ Мои слова</h2><p>${mine ? `${mine} ${plural(mine, 'слово', 'слова', 'слов')} — тоже в повторении` : 'Добавляй свои слова и фразы — они попадут в повторение'}</p></div>
+      <button class="btn small" id="my-words">${mine ? 'Открыть' : '+ Добавить'}</button>
+    </section>`);
+  screenEl.querySelector('#my-words').onclick = () => {
+    animate();
+    renderMyWords(screenEl, { back: () => showTab('review') });
+    window.scrollTo(0, 0);
+  };
 
   // Справочник: грамматика тем, которые уже начаты
   const started = course.topics.filter((t) => t.grammar && (lessonsDone(t.id) > 0 || theorySeen(t.id)));

@@ -1,5 +1,6 @@
 // ============ Загрузка учебного контента из папки data/ ============
 import { lessonsDone } from './storage.js';
+import { myWords, MY } from './mywords.js';
 
 let course = null; // загружаем один раз и запоминаем
 
@@ -70,11 +71,13 @@ export function wordsUpTo(topicId) {
 
 /** Найти слово по теме и итальянскому написанию (для карточек повторения) */
 export function findWord(topicId, it) {
+  if (topicId === MY) return myWords().find((w) => w.it === it);
   return findTopic(topicId)?.words.find((w) => w.it === it);
 }
 
-/** Слова для неправильных вариантов при повторении: всё до самой дальней из тем */
+/** Слова для неправильных вариантов при повторении: всё до самой дальней из тем + мои слова */
 export function poolFor(topicIds) {
-  const last = Math.max(...topicIds.map((id) => course.topics.findIndex((t) => t.id === id)));
-  return course.topics.slice(0, last + 1).flatMap((t) => t.words);
+  const idx = topicIds.filter((id) => id !== MY).map((id) => course.topics.findIndex((t) => t.id === id));
+  const last = idx.length ? Math.max(...idx) : 0;
+  return [...course.topics.slice(0, last + 1).flatMap((t) => t.words), ...myWords()];
 }

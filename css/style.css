@@ -783,3 +783,42 @@ button { font: inherit; color: inherit; }
 .grammar-index span { grid-area: e; font-size: 26px; }
 .grammar-index b { grid-area: t; }
 .grammar-index small { grid-area: s; color: var(--muted); font-weight: 600; }
+
+/* =====================================================
+   Шаг 10: мои слова, резервная копия
+   ===================================================== */
+
+.word-form .field input, .search {
+  width: 100%;
+  font: inherit;
+  font-size: 17px; /* ≥16px — iPhone не будет приближать страницу */
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 2px solid var(--line);
+  background: var(--card);
+  color: var(--text);
+  outline: none;
+  font-weight: 600;
+}
+.word-form .field input:focus, .search:focus { border-color: var(--sky); }
+.word-form .accents { margin-top: 8px; }
+.word-form .more { margin-top: 14px; }
+.word-form .more summary { cursor: pointer; color: var(--sky); font-weight: 700; }
+.form-msg { margin-top: 12px; font-weight: 700; color: var(--basil-dark); }
+.form-msg.error { color: var(--tomato-dark); }
+.search { margin-top: 10px; }
+
+.my-list { list-style: none; margin: 10px 0 0; padding: 0; }
+.my-list li { display: flex; gap: 8px; align-items: flex-start; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.my-list li:last-child { border-bottom: 0; }
+.my-main { flex: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+.my-main span { width: 100%; color: var(--muted); }
+.my-main i { width: 100%; font-size: 14px; color: var(--muted); }
+.my-actions { display: flex; }
+.my-actions .icon-btn { font-size: 18px; }
+
+.my-entry { display: flex; align-items: center; gap: 12px; }
+.my-entry > div { flex: 1; }
+.my-entry p { margin-top: 2px; }
+
+.link-btn { display: block; margin: 14px auto 0; border: 0; background: none; color: var(--sky); font: inherit; font-weight: 700; cursor: pointer; }
