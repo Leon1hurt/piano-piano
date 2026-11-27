@@ -1,24 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-  <!-- Иконка Piano piano: улитка («потихоньку») на тёплом фоне -->
+  <!-- Иконка Piano piano: Колизей ночью (рисунок свой, в чёрно-белом стиле) -->
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FF6B5B"/>
-      <stop offset="1" stop-color="#FFB547"/>
+    <radialGradient id="sky" cx="0.5" cy="0.55" r="0.75">
+      <stop offset="0" stop-color="#2a2a2a"/><stop offset="1" stop-color="#050505"/>
+    </radialGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d8d8d8"/><stop offset="0.45" stop-color="#b4b4b4"/><stop offset="1" stop-color="#6e6e6e"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a3a3a"/><stop offset="1" stop-color="#0e0e0e"/>
     </linearGradient>
   </defs>
-  <rect width="512" height="512" fill="url(#bg)"/>
-  <!-- тело улитки -->
-  <path d="M88 380 Q88 344 140 344 L360 344 Q404 344 420 300 L432 262 Q440 240 456 248 Q470 256 462 280 L446 340 Q432 396 372 400 L120 400 Q88 400 88 380 Z" fill="#FFF6E8"/>
-  <!-- рожки -->
-  <path d="M430 262 L414 196" stroke="#FFF6E8" stroke-width="12" stroke-linecap="round"/>
-  <path d="M446 258 L462 194" stroke="#FFF6E8" stroke-width="12" stroke-linecap="round"/>
-  <circle cx="412" cy="190" r="14" fill="#FFF6E8"/>
-  <circle cx="464" cy="188" r="14" fill="#FFF6E8"/>
-  <!-- глаз и улыбка -->
-  <circle cx="432" cy="290" r="9" fill="#3A2A2A"/>
-  <path d="M424 318 Q434 326 444 316" stroke="#3A2A2A" stroke-width="6" fill="none" stroke-linecap="round"/>
-  <!-- ракушка -->
-  <circle cx="246" cy="262" r="118" fill="#2BB673"/>
-  <path d="M246 262 m0 -14 a14 14 0 1 1 -14 14 a28 28 0 0 1 28 -28 a42 42 0 0 1 42 42 a60 60 0 0 1 -60 60 a80 80 0 0 1 -80 -80 a98 98 0 0 1 98 -98"
-        stroke="#FFF6E8" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <rect width="512" height="512" fill="url(#sky)"/>
+  <!-- силуэт: высокая левая часть с аттиком, обрушенная правая -->
+  <path fill="url(#stone)" d="
+    M40 430 V128 Q40 108 70 104 L280 96 Q300 96 300 116 V176
+    L336 176 L340 200 L352 206 L360 252 L392 252 L400 264 L430 262 L444 258 L470 262 L472 430 Z"/>
+  <!-- карнизы между ярусами -->
+  <g fill="#e8e8e8" opacity="0.9">
+    <rect x="36" y="334" width="440" height="7"/>
+    <rect x="36" y="252" width="438" height="7"/>
+    <rect x="36" y="170" width="268" height="7"/>
+  </g>
+  <!-- аттик: маленькие окна -->
+  <g fill="#2a2a2a"><rect x="60" y="128" width="14" height="22" rx="2"/><rect x="104" y="128" width="14" height="22" rx="2"/><rect x="148" y="128" width="14" height="22" rx="2"/><rect x="192" y="128" width="14" height="22" rx="2"/><rect x="236" y="128" width="14" height="22" rx="2"/><rect x="280" y="128" width="14" height="22" rx="2"/></g>
+  <!-- арки -->
+  <g fill="url(#glow)">
+    <path d="M64.0 424 V366.0 A12.0 12.0 0 0 1 88.0 366.0 V424 Z"/><path d="M104.0 424 V366.0 A12.0 12.0 0 0 1 128.0 366.0 V424 Z"/><path d="M144.0 424 V366.0 A12.0 12.0 0 0 1 168.0 366.0 V424 Z"/><path d="M184.0 424 V366.0 A12.0 12.0 0 0 1 208.0 366.0 V424 Z"/><path d="M224.0 424 V366.0 A12.0 12.0 0 0 1 248.0 366.0 V424 Z"/><path d="M264.0 424 V366.0 A12.0 12.0 0 0 1 288.0 366.0 V424 Z"/><path d="M304.0 424 V366.0 A12.0 12.0 0 0 1 328.0 366.0 V424 Z"/><path d="M344.0 424 V366.0 A12.0 12.0 0 0 1 368.0 366.0 V424 Z"/><path d="M384.0 424 V366.0 A12.0 12.0 0 0 1 408.0 366.0 V424 Z"/><path d="M424.0 424 V366.0 A12.0 12.0 0 0 1 448.0 366.0 V424 Z"/>
+    <path d="M64.0 328 V284.0 A12.0 12.0 0 0 1 88.0 284.0 V328 Z"/><path d="M104.0 328 V284.0 A12.0 12.0 0 0 1 128.0 284.0 V328 Z"/><path d="M144.0 328 V284.0 A12.0 12.0 0 0 1 168.0 284.0 V328 Z"/><path d="M184.0 328 V284.0 A12.0 12.0 0 0 1 208.0 284.0 V328 Z"/><path d="M224.0 328 V284.0 A12.0 12.0 0 0 1 248.0 284.0 V328 Z"/><path d="M264.0 328 V284.0 A12.0 12.0 0 0 1 288.0 284.0 V328 Z"/><path d="M304.0 328 V284.0 A12.0 12.0 0 0 1 328.0 284.0 V328 Z"/><path d="M344.0 328 V284.0 A12.0 12.0 0 0 1 368.0 284.0 V328 Z"/><path d="M384.0 328 V284.0 A12.0 12.0 0 0 1 408.0 284.0 V328 Z"/><path d="M424.0 328 V284.0 A12.0 12.0 0 0 1 448.0 284.0 V328 Z"/>
+    <path d="M62.0 246 V202.0 A12.0 12.0 0 0 1 86.0 202.0 V246 Z"/><path d="M102.0 246 V202.0 A12.0 12.0 0 0 1 126.0 202.0 V246 Z"/><path d="M142.0 246 V202.0 A12.0 12.0 0 0 1 166.0 202.0 V246 Z"/><path d="M182.0 246 V202.0 A12.0 12.0 0 0 1 206.0 202.0 V246 Z"/><path d="M222.0 246 V202.0 A12.0 12.0 0 0 1 246.0 202.0 V246 Z"/><path d="M262.0 246 V202.0 A12.0 12.0 0 0 1 286.0 202.0 V246 Z"/>
+    <path d="M308.0 246 V202.0 A12.0 12.0 0 0 1 332.0 202.0 V246 Z"/>
+  </g>
+  <!-- земля -->
+  <rect x="0" y="430" width="512" height="82" fill="#151515"/>
+  <rect x="0" y="430" width="512" height="3" fill="#3c3c3c"/>
 </svg>
