@@ -1,0 +1,142 @@
+// ============ Вкладка «Прогресс» ============
+import { loadCourse, topicStatus } from '../content.js';
+import { data, getSetting } from '../storage.js';
+import { stats, today } from '../srs.js';
+import {
+  currentStreak, bestStreak, studiedToday, thisWeek,
+  wordsKnown, milestones, scheduleStatus, currentPhase, learnedSeries, LEVELS, B2_WORDS,
+} from '../progress.js';
+import { plural } from '../session.js';
+
+const DAY_NAMES = ['пн', 'вт', 'ср', 'чт', 'пт', 'сб', 'вс'];
+
+export async function renderProgress(el) {
+  const course = await loadCourse();
+  const streak = currentStreak();
+  const words = wordsKnown();
+  const st = stats();
+  const lessons = Object.values(data().lessonsDone).reduce((a, b) => a + b, 0);
+  const daysStudied = Object.keys(data().log).length;
+  const current = course.topics.find((t) => topicStatus(t) !== 'done');
+  const level = current ? current.level : 'A1';
+  const started = Boolean(data().startDate);
+
+  el.innerHTML = `
+    <section class="card hero streak-card">
+      <div class="big">${streak ? '🔥' : '🌱'}</div>
+      <h2>${streak ? `${streak} ${plural(streak, 'день', 'дня', 'дней')} подряд` : 'Начни серию сегодня'}</h2>
+      <p>${studiedToday() ? 'Сегодня уже занимался — так держать!' : streak ? 'Позанимайся сегодня, чтобы не прервать серию.' : 'Один урок в день — и огонёк загорится.'}</p>
+      <div class="week">
+        ${thisWeek().map((d, i) => `
+          <div class="week-day ${d.active ? 'active' : ''} ${d.isToday ? 'today' : ''} ${d.future ? 'future' : ''}">
+            <span>${d.active ? '🔥' : ''}</span><small>${DAY_NAMES[i]}</small>
+          </div>`).join('')}
+      </div>
+      <p class="muted">Лучшая серия: ${bestStreak()} ${plural(bestStreak(), 'день', 'дня', 'дней')}</p>
+    </section>
+
+    <section class="card">
+      <div class="row-between"><h2>Путь к B2</h2><span class="pill">Сейчас: ${level}</span></div>
+      <p>Знаю слов: <b>${words}</b> из ~${B2_WORDS}</p>
+      ${levelBar(words)}
+    </section>
+
+    ${started ? scheduleCard() : `
+      <section class="card">
+        <h2>График</h2>
+        <p>Пройди первый урок — и с этого дня начнётся твой план к B2
+           (${getSetting('plan') === '1y' ? 'за 1 год' : 'за 2 года'}).</p>
+      </section>`}
+
+    <section class="card">
+      <h2>В цифрах</h2>
+      <div class="stat-grid">
+        <div><b>${words}</b><small>слов в повторении</small></div>
+        <div><b>${st.solid}</b><small>знаю твёрдо</small></div>
+        <div><b>${lessons}</b><small>${plural(lessons, 'урок пройден', 'урока пройдено', 'уроков пройдено')}</small></div>
+        <div><b>${daysStudied}</b><small>${plural(daysStudied, 'день', 'дня', 'дней')} занятий</small></div>
+      </div>
+    </section>`;
+}
+
+// Полоса A1 → A2 → B1 → B2 по числу слов
+function levelBar(words) {
+  const pct = Math.min(100, (words / B2_WORDS) * 100);
+  return `
+    <div class="level-track">
+      <div class="level-fill" style="width:${pct}%"></div>
+      ${LEVELS.map((l) => `
+        <div class="level-mark ${words >= l.words ? 'reached' : ''}" style="left:${(l.words / B2_WORDS) * 100}%">
+          <span>${l.id}</span><small>${l.words}</small>
+        </div>`).join('')}
+    </div>`;
+}
+
+function scheduleCard() {
+  const s = scheduleStatus();
+  const ph = currentPhase();
+  const badge = {
+    ahead: ['ahead', '🚀 Опережаешь график'],
+    on: ['on', '✅ Идёшь по графику'],
+    behind: ['behind', '🐢 Немного отстаёшь'],
+  }[s.status];
+  const text = {
+    ahead: `На ${s.diff} ${plural(s.diff, 'слово', 'слова', 'слов')} впереди плана — это примерно ${s.days} ${plural(s.days, 'день', 'дня', 'дней')} запаса.`,
+    on: `По плану к сегодня — около ${s.expected} слов, у тебя ${s.actual}. Отлично!`,
+    behind: `До плана не хватает ${-s.diff} ${plural(-s.diff, 'слова', 'слов', 'слов')} (≈ ${s.days} ${plural(s.days, 'день', 'дня', 'дней')}). Пара лишних уроков в выходные — и догонишь. Piano piano!`,
+  }[s.status];
+
+  return `
+    <section class="card">
+      <div class="row-between"><h2>График</h2><span class="schedule-badge ${badge[0]}">${badge[1]}</span></div>
+      <p>${text}</p>
+      <h3 class="chart-title">Этап ${ph.id}: ${ph.fromWords} → ${ph.words} слов до ${fmtDate(ph.date)}</h3>
+      ${phaseChart(ph)}
+      <div class="chart-legend"><span class="lg-plan">план</span><span class="lg-fact">я</span></div>
+      <ul class="milestones">
+        ${milestones().map((m) => `
+          <li class="${wordsKnown() >= m.words ? 'done' : ''}">
+            <b>${m.id}</b>
+            <span>~${m.words} слов · ${m.adds}</span>
+            <small>${fmtDate(m.date)}</small>
+          </li>`).join('')}
+      </ul>
+      <p class="muted">План: ${getSetting('plan') === '1y' ? '1 год' : '2 года'} · изменить можно в ⚙️ Настройках</p>
+    </section>`;
+}
+
+// SVG-график текущего этапа: пунктир — план, сплошная линия — факт
+function phaseChart(ph) {
+  const W = 320, H = 150, pad = { l: 34, r: 10, t: 10, b: 22 };
+  const start = new Date(`${ph.from}T12:00`).getTime();
+  const end = new Date(`${ph.date}T12:00`).getTime();
+  const series = learnedSeries();
+  const factMax = series.length ? series[series.length - 1].words : 0;
+  const yMax = Math.max(ph.words, factMax) * 1.05;
+  const x = (date) => pad.l + ((new Date(`${date}T12:00`).getTime() - start) / (end - start)) * (W - pad.l - pad.r);
+  const y = (w) => H - pad.b - (w / yMax) * (H - pad.t - pad.b);
+
+  // Факт: от начала этапа до сегодня, ступеньками по дням
+  const startWords = [...series].reverse().find((p) => p.date < ph.from)?.words ?? 0;
+  const pts = [[ph.from, startWords], ...series.filter((p) => p.date >= ph.from && p.date <= today()).map((p) => [p.date, p.words])];
+  pts.push([today(), pts[pts.length - 1][1]]);
+  const fact = pts.map(([d, w]) => `${x(d).toFixed(1)},${y(w).toFixed(1)}`).join(' ');
+  const tx = x(today());
+
+  return `
+    <svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="График: план и факт по словам">
+      ${[0, 0.5, 1].map((k) => `
+        <line class="grid" x1="${pad.l}" x2="${W - pad.r}" y1="${y(ph.words * k)}" y2="${y(ph.words * k)}"/>
+        <text class="axis" x="${pad.l - 6}" y="${y(ph.words * k) + 4}" text-anchor="end">${Math.round(ph.words * k)}</text>`).join('')}
+      <line class="plan" x1="${x(ph.from)}" y1="${y(ph.fromWords)}" x2="${x(ph.date)}" y2="${y(ph.words)}"/>
+      <polyline class="fact" points="${fact}"/>
+      <circle class="fact-dot" cx="${tx}" cy="${y(pts[pts.length - 1][1])}" r="4"/>
+      <line class="today" x1="${tx}" x2="${tx}" y1="${pad.t}" y2="${H - pad.b}"/>
+      <text class="axis" x="${pad.l}" y="${H - 6}">${fmtDate(ph.from, true)}</text>
+      <text class="axis" x="${W - pad.r}" y="${H - 6}" text-anchor="end">${fmtDate(ph.date, true)}</text>
+    </svg>`;
+}
+
+function fmtDate(d, short = false) {
+  return new Date(`${d}T12:00`).toLocaleDateString('ru-RU', short ? { day: 'numeric', month: 'short' } : { day: 'numeric', month: 'long', year: 'numeric' });
+}

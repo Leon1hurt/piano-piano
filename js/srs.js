@@ -57,17 +57,24 @@ const keyOf = (topicId, it) => `${topicId}|${it}`;
 
 // ---------- Работа с карточками ----------
 
-/** После урока: новые слова попадают в повторение (первый показ — завтра) */
+/**
+ * После урока: новые слова попадают в повторение (первый показ — завтра).
+ * Возвращает, сколько слов действительно новых (при повторе урока — 0).
+ */
 export function addNewWords(topicId, words, hardWords = new Set()) {
   const srs = data().srs;
+  data().startDate ??= today(); // день первого урока — старт плана к B2
+  let added = 0;
   for (const w of words) {
     const key = keyOf(topicId, w.it);
     if (srs[key]) continue; // слово уже в повторении (урок проходили раньше)
     const card = { topic: topicId, it: w.it, ef: 2.5, reps: 0, interval: 0, due: today(), lapses: 0 };
     apply(card, hardWords.has(w.it) ? 3 : 4);
     srs[key] = card;
+    added++;
   }
   save();
+  return added;
 }
 
 /** Ответ на повторении */
@@ -108,7 +115,10 @@ export function stats() {
 // ---------- Дневник занятий (пригодится для серии дней и прогресса) ----------
 export function logToday(field, n = 1) {
   const log = data().log;
+  const firstToday = !log[today()];
   const day = (log[today()] ??= { learned: 0, reviewed: 0, session: false });
+  // Первое занятие за день продлевает серию — сообщаем приложению, чтобы поздравить
+  if (firstToday) setTimeout(() => window.dispatchEvent(new CustomEvent('streak-extended')), 0);
   if (typeof n === 'boolean') day[field] = n;
   else day[field] = (day[field] || 0) + n;
   save();

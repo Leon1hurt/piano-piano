@@ -3,6 +3,8 @@ import { getSetting, setSetting } from './storage.js';
 import { playCorrect } from './sound.js';
 import { isSupported, italianVoices, voicesReady, sayButtons, speak, setVoice } from './speech.js';
 import { esc } from './ui/util.js';
+import { currentStreak, studiedToday } from './progress.js';
+import { renderProgress } from './ui/progress.js';
 import { dueCards, forecast, stats, addDays, today } from './srs.js';
 import { planToday, runSession, sessionCardHTML, plural } from './session.js';
 import { renderPath } from './ui/path.js';
@@ -22,7 +24,7 @@ const isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent);
 const tabs = {
   path: showPath,
   review: showReviewTab,
-  progress: () => placeholder('📈', 'Прогресс', 'Здесь будут серия дней, выученные слова и график к B2 (шаг 6).'),
+  progress: () => renderProgress(screenEl),
   settings: showSettings,
 };
 
@@ -34,13 +36,27 @@ function showSettings() {
         <span>Звуки за ответы<small>«динь» за правильный, низкий звук за ошибку</small></span>
         <input type="checkbox" class="switch" id="sounds" ${getSetting('sounds') ? 'checked' : ''}>
       </label>
-      <p class="muted" style="margin-top:14px">Скоро здесь появятся план (1 или 2 года), напоминания и синхронизация.</p>
     </section>
+    <section class="card">
+      <h2>🎯 План к B2</h2>
+      <div class="segmented" id="plan">
+        <button data-plan="2y" class="${getSetting('plan') !== '1y' ? 'on' : ''}">2 года<small>~5–6 ч в неделю</small></button>
+        <button data-plan="1y" class="${getSetting('plan') === '1y' ? 'on' : ''}">1 год<small>вдвое быстрее</small></button>
+      </div>
+      <p class="muted" style="margin-top:10px">От плана зависит, иду ли я по графику, на вкладке «Прогресс».</p>
+    </section>
+    <p class="muted" style="margin:0 4px 16px">Скоро здесь появятся напоминания и синхронизация.</p>
     <section class="card" id="voice-card"><h2>🔊 Озвучка</h2><p>Ищу итальянский голос…</p></section>`;
   screenEl.querySelector('#sounds').onchange = (e) => {
     setSetting('sounds', e.target.checked);
     if (e.target.checked) playCorrect(); // сразу дать послушать
   };
+  screenEl.querySelectorAll('#plan button').forEach((b) => {
+    b.onclick = () => {
+      setSetting('plan', b.dataset.plan);
+      screenEl.querySelectorAll('#plan button').forEach((x) => x.classList.toggle('on', x === b));
+    };
+  });
   renderVoiceSettings(screenEl.querySelector('#voice-card'));
 }
 
@@ -94,6 +110,7 @@ function showTab(name) {
   history.replaceState(null, '', `#${name}`); // при обновлении страницы останемся на той же вкладке
   animate();
   window.scrollTo(0, 0);
+  updateStreak();
   tabs[name]();
 }
 
@@ -185,10 +202,6 @@ function showLesson(topicId, lessonIndex, after = () => showTopic(topicId)) {
   window.scrollTo(0, 0);
 }
 
-function placeholder(icon, title, text) {
-  screenEl.innerHTML = `<section class="card hero"><div class="big">${icon}</div><h2>${title}</h2><p>${text}</p></section>`;
-}
-
 function installHint() {
   return `
     <section class="card install">
@@ -209,9 +222,41 @@ function animate() {
   screenEl.style.animation = '';
 }
 
+// ---------- Серия дней в шапке ----------
+const streakBox = document.querySelector('.streak');
+
+function updateStreak() {
+  const n = currentStreak();
+  document.getElementById('streak-count').textContent = n;
+  // Сегодня ещё не занимался — огонёк бледный, чтобы напомнить
+  streakBox.classList.toggle('cold', !studiedToday());
+  streakBox.title = studiedToday() ? `Серия: ${n} дн. подряд` : 'Позанимайся сегодня, чтобы не прервать серию';
+}
+
+// Первое занятие за день: огонёк «вспыхивает» и всплывает поздравление
+window.addEventListener('streak-extended', () => {
+  updateStreak();
+  streakBox.classList.remove('flash');
+  void streakBox.offsetWidth;
+  streakBox.classList.add('flash');
+  const n = currentStreak();
+  toast(n === 1 ? '🔥 Серия началась! Возвращайся завтра' : `🔥 ${n} ${plural(n, 'день', 'дня', 'дней')} подряд — bravo!`);
+});
+
+function toast(text) {
+  const t = document.createElement('div');
+  t.className = 'toast';
+  t.textContent = text;
+  document.body.append(t);
+  setTimeout(() => t.remove(), 3200);
+}
+
 // ---------- Старт ----------
 history.scrollRestoration = 'manual'; // при открытии всегда начинаем сверху
+updateStreak();
 showTab(location.hash.slice(1));
+// Если приложение открыто долго (например, с вечера до утра) — обновляем при возвращении
+document.addEventListener('visibilitychange', () => { if (!document.hidden) updateStreak(); });
 
 // Service worker: кэш для работы без интернета
 if ('serviceWorker' in navigator) {

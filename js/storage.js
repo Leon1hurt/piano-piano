@@ -12,7 +12,9 @@ const EMPTY = {
   log: {},         // дневник занятий: { '2026-11-28': { learned: 6, reviewed: 20, session: true } }
   settings: {
     sounds: true, // звуки за правильный/неправильный ответ
+    plan: '2y',   // план к B2: '2y' — 2 года, '1y' — 1 год
   },
+  // startDate: 'ГГГГ-ММ-ДД' — день первого урока, от него считается график
 };
 
 let state = load();

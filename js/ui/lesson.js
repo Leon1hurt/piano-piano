@@ -122,8 +122,8 @@ export function renderLesson(el, topicId, lessonIndex, { close, finished = close
   // ---------- Конец урока ----------
   function finish() {
     completeLesson(topicId, lessonIndex);
-    addNewWords(topicId, words, hardWords); // слова уходят в интервальное повторение
-    logToday('learned', words.length);
+    const added = addNewWords(topicId, words, hardWords); // слова уходят в интервальное повторение
+    logToday('learned', added); // при повторе урока новых слов 0, но день всё равно засчитан
     playFinish();
     el.innerHTML = `
       <section class="card hero finish">
