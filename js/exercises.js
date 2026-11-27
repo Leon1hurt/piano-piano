@@ -6,10 +6,11 @@
 //   pairs  — соединить пары на скорость
 //
 // Каждое упражнение рисуется в контейнер и сообщает результат через api:
-//   api.done(ok, { correct, note }) — ответ дан
+//   api.done(ok, { correct, note, say }) — ответ дан (say — что можно послушать)
 //   api.lose()                     — ошибка внутри упражнения (только в парах)
 import { checkAnswer, normalize } from './check.js';
 import { esc } from './ui/util.js';
+import { sayButtons } from './speech.js';
 
 // ---------- Составляем список упражнений для урока ----------
 export function makeExercises(words) {
@@ -62,7 +63,7 @@ function choice(el, ex, pool, api) {
 
   el.innerHTML = `
     <p class="ex-task">${toRu ? 'Выбери перевод' : 'Как это по-итальянски?'}</p>
-    <div class="ex-prompt">${esc(toRu ? w.it : w.ru)}</div>
+    <div class="ex-prompt">${esc(toRu ? w.it : w.ru)} ${toRu ? sayButtons(w.it) : ''}</div>
     <div class="options">
       ${options.map((o, i) => `<button class="option" data-i="${i}">${esc(o[field])}</button>`).join('')}
     </div>`;
@@ -76,7 +77,7 @@ function choice(el, ex, pool, api) {
         if (options[+b.dataset.i] === w) b.classList.add('right');
       });
       if (!ok) btn.classList.add('wrong');
-      api.done(ok, { correct: w[field] });
+      api.done(ok, { correct: w[field], say: w.it });
     };
   });
 }
@@ -130,7 +131,7 @@ function type(el, ex, pool, api) {
     input.classList.add(res.ok ? 'right' : 'wrong');
     el.querySelector('#check').remove();
     el.querySelector('.accents').remove();
-    api.done(res.ok, { correct: w.it, note: res.note });
+    api.done(res.ok, { correct: w.it, note: res.note, say: w.it });
   };
   el.querySelector('#check').onclick = submit;
   input.onkeydown = (e) => { if (e.key === 'Enter') submit(); };
@@ -173,7 +174,7 @@ function build(el, ex, pool, api) {
     line.classList.add(ok ? 'right' : 'wrong');
     el.querySelectorAll('.tile').forEach((b) => (b.disabled = true));
     check.remove();
-    api.done(ok, { correct: w.ex });
+    api.done(ok, { correct: w.ex, say: w.ex });
   };
 }
 

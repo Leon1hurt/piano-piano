@@ -578,3 +578,47 @@ button { font: inherit; color: inherit; }
 .fc-n { font-size: 13px; font-weight: 800; }
 .fc-col small { color: var(--muted); font-weight: 700; font-size: 12px; }
 .loading { text-align: center; color: var(--muted); font-weight: 700; margin-top: 30vh; }
+
+/* =====================================================
+   Шаг 5: озвучка 🔊 🐢
+   ===================================================== */
+
+.say { display: inline-flex; gap: 6px; vertical-align: middle; }
+.say-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 2px solid var(--line);
+  border-bottom-width: 4px;
+  background: var(--card);
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-grid;
+  place-items: center;
+  padding: 0;
+}
+.say-btn:active { transform: translateY(2px); }
+.say.small .say-btn { width: 32px; height: 32px; font-size: 15px; border-bottom-width: 3px; }
+.say-btn.pulse { animation: say-pulse .5s ease; }
+@keyframes say-pulse { 50% { transform: scale(1.18); border-color: var(--sky); } }
+
+.ex-prompt .say { margin-left: 6px; }
+.fc-ex .say { margin: 2px 0; }
+.word-list b { display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.fb-say { display: flex; align-items: center; gap: 10px; margin-top: 10px; font-weight: 700; }
+
+.field { display: flex; flex-direction: column; gap: 6px; margin-top: 14px; font-weight: 700; }
+.field select {
+  font: inherit;
+  font-size: 17px;
+  padding: 12px;
+  border-radius: 14px;
+  border: 2px solid var(--line);
+  background: var(--card);
+  color: var(--text);
+}
+.voice-test { display: flex; align-items: center; justify-content: space-between; margin-top: 14px; font-weight: 700; font-style: italic; }
+.voice-help { margin-top: 14px; }
+.voice-help summary { cursor: pointer; color: var(--sky); font-weight: 700; }
+.voice-help p { margin-top: 8px; font-size: 15px; line-height: 1.5; }

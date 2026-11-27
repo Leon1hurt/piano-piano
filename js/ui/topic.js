@@ -2,6 +2,7 @@
 import { findTopic } from '../content.js';
 import { lessonsDone } from '../storage.js';
 import { esc } from './util.js';
+import { sayButtons } from '../speech.js';
 
 export function renderTopic(el, topicId, { back, startLesson }) {
   const t = findTopic(topicId);
@@ -45,7 +46,7 @@ export function renderTopic(el, topicId, { back, startLesson }) {
       ${
         learned.length
           ? `<ul class="word-list">${learned
-              .map((w) => `<li><b>${esc(w.it)}</b><span>${esc(w.ru)}</span></li>`)
+              .map((w) => `<li><b>${esc(w.it)} ${sayButtons(w.it, { small: true })}</b><span>${esc(w.ru)}</span></li>`)
               .join('')}</ul>`
           : '<p>Пройди первый урок — и слова появятся здесь.</p>'
       }

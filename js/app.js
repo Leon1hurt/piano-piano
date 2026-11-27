@@ -1,6 +1,8 @@
 // ============ Piano piano: запуск и переключение экранов ============
 import { getSetting, setSetting } from './storage.js';
 import { playCorrect } from './sound.js';
+import { isSupported, italianVoices, voicesReady, sayButtons, speak, setVoice } from './speech.js';
+import { esc } from './ui/util.js';
 import { dueCards, forecast, stats, addDays, today } from './srs.js';
 import { planToday, runSession, sessionCardHTML, plural } from './session.js';
 import { renderPath } from './ui/path.js';
@@ -33,10 +35,55 @@ function showSettings() {
         <input type="checkbox" class="switch" id="sounds" ${getSetting('sounds') ? 'checked' : ''}>
       </label>
       <p class="muted" style="margin-top:14px">Скоро здесь появятся план (1 или 2 года), напоминания и синхронизация.</p>
-    </section>`;
+    </section>
+    <section class="card" id="voice-card"><h2>🔊 Озвучка</h2><p>Ищу итальянский голос…</p></section>`;
   screenEl.querySelector('#sounds').onchange = (e) => {
     setSetting('sounds', e.target.checked);
     if (e.target.checked) playCorrect(); // сразу дать послушать
+  };
+  renderVoiceSettings(screenEl.querySelector('#voice-card'));
+}
+
+async function renderVoiceSettings(card) {
+  await voicesReady();
+  if (!card.isConnected) return; // пока ждали голоса, ушли на другую вкладку
+  const voices = italianVoices();
+  const help = `
+    <details class="voice-help">
+      <summary>Как добавить итальянский голос получше</summary>
+      <p><b>iPhone:</b> Настройки → Универсальный доступ → Устный контент → Голоса → Итальянский →
+         выбери голос (например, Alice или Federica) и скачай версию «Улучшенный».</p>
+      <p><b>Mac:</b> Системные настройки → Универсальный доступ → Устный контент → Системный голос →
+         Управлять голосами… → Итальянский → отметь голос.</p>
+      <p>После скачивания перезапусти Piano piano.</p>
+    </details>`;
+
+  if (!isSupported()) {
+    card.innerHTML = `<h2>🔊 Озвучка</h2><p>Этот браузер не умеет озвучивать текст. Открой Piano piano в Safari.</p>`;
+    return;
+  }
+  if (!voices.length) {
+    card.innerHTML = `
+      <h2>🔊 Озвучка</h2>
+      <p>На этом устройстве нет итальянского голоса — слова будут звучать с акцентом или не прозвучат совсем.</p>
+      ${help}`;
+    return;
+  }
+  const current = getSetting('voice');
+  card.innerHTML = `
+    <h2>🔊 Озвучка</h2>
+    <p>Звучит только по нажатию на 🔊 или 🐢 (медленно).</p>
+    <label class="field">Голос
+      <select id="voice">
+        <option value="">Автоматически</option>
+        ${voices.map((v) => `<option value="${esc(v.name)}" ${v.name === current ? 'selected' : ''}>${esc(v.name)}</option>`).join('')}
+      </select>
+    </label>
+    <div class="voice-test"><span>Ciao! Come stai?</span> ${sayButtons('Ciao! Come stai?')}</div>
+    ${help}`;
+  card.querySelector('#voice').onchange = (e) => {
+    setVoice(e.target.value);
+    speak('Ciao! Come stai?');
   };
 }
 
