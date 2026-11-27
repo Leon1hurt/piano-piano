@@ -3,6 +3,8 @@
 Личное PWA-приложение для изучения итальянского: от A0 до B2.
 Обычные HTML, CSS и JavaScript, без фреймворков и без сборки.
 
+**Приложение:** https://leon1hurt.github.io/piano-piano/ (GitHub Pages, бесплатно)
+
 ## Как запустить на Mac
 
 В Терминале, из папки проекта:
@@ -60,6 +62,14 @@ python3 -m http.server 8000
 
 **Добавить тему:** создать файл в `data/…`, вписать его в `levels.json` и в список `FILES` в `sw.js`,
 затем запустить `python3 tools/check-content.py`.
+
+## Как выложить изменения
+
+```bash
+git push
+```
+
+Через 1–2 минуты GitHub Pages обновит сайт.
 
 ## Обновление на iPhone
 
