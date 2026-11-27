@@ -4,7 +4,7 @@
 // Позже сюда добавятся push-уведомления.
 
 // ВАЖНО: при каждом изменении файлов увеличивай версию — иначе iPhone покажет старую.
-const VERSION = 'v3';
+const VERSION = 'v4';
 const CACHE = `piano-piano-${VERSION}`;
 
 const FILES = [
@@ -15,6 +15,9 @@ const FILES = [
   'js/app.js',
   'js/storage.js',
   'js/content.js',
+  'js/check.js',
+  'js/sound.js',
+  'js/exercises.js',
   'js/ui/util.js',
   'js/ui/path.js',
   'js/ui/topic.js',

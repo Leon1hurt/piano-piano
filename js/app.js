@@ -1,6 +1,7 @@
 // ============ Piano piano: запуск и переключение экранов ============
 import { loadCourse, topicStatus } from './content.js';
-import { lessonsDone } from './storage.js';
+import { lessonsDone, getSetting, setSetting } from './storage.js';
+import { playCorrect } from './sound.js';
 import { renderPath } from './ui/path.js';
 import { renderTopic } from './ui/topic.js';
 import { renderLesson } from './ui/lesson.js';
@@ -19,8 +20,24 @@ const tabs = {
   path: showPath,
   review: () => placeholder('🔁', 'Повторение', 'Здесь будут карточки для интервального повторения (шаг 4).'),
   progress: () => placeholder('📈', 'Прогресс', 'Здесь будут серия дней, выученные слова и график к B2 (шаг 6).'),
-  settings: () => placeholder('⚙️', 'Настройки', 'Здесь будут план (1 или 2 года), звуки, напоминания и синхронизация.'),
+  settings: showSettings,
 };
+
+function showSettings() {
+  screenEl.innerHTML = `
+    <section class="card">
+      <h2>⚙️ Настройки</h2>
+      <label class="setting">
+        <span>Звуки за ответы<small>«динь» за правильный, низкий звук за ошибку</small></span>
+        <input type="checkbox" class="switch" id="sounds" ${getSetting('sounds') ? 'checked' : ''}>
+      </label>
+      <p class="muted" style="margin-top:14px">Скоро здесь появятся план (1 или 2 года), напоминания и синхронизация.</p>
+    </section>`;
+  screenEl.querySelector('#sounds').onchange = (e) => {
+    setSetting('sounds', e.target.checked);
+    if (e.target.checked) playCorrect(); // сразу дать послушать
+  };
+}
 
 function showTab(name) {
   if (!tabs[name]) name = 'path';

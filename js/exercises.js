@@ -1,0 +1,235 @@
+// ============ Упражнения ============
+// 4 типа:
+//   choice — выбрать перевод из 4 вариантов
+//   type   — вписать слово по-итальянски (мягкая проверка)
+//   build  — собрать фразу из слов
+//   pairs  — соединить пары на скорость
+//
+// Каждое упражнение рисуется в контейнер и сообщает результат через api:
+//   api.done(ok, { correct, note }) — ответ дан
+//   api.lose()                     — ошибка внутри упражнения (только в парах)
+import { checkAnswer, normalize } from './check.js';
+import { esc } from './ui/util.js';
+
+// ---------- Составляем список упражнений для урока ----------
+export function makeExercises(words) {
+  const list = [];
+
+  // 1) выбор из 4 — для каждого слова, направление чередуем
+  shuffle([...words]).forEach((w, i) => list.push({ type: 'choice', word: w, dir: i % 2 ? 'ru-it' : 'it-ru' }));
+
+  // 2) пары на скорость — до 5 слов
+  if (words.length >= 3) list.push({ type: 'pairs', words: shuffle([...words]).slice(0, 5) });
+
+  // 3) собрать фразу — 2 примера подходящей длины
+  shuffle(words.filter(canBuild))
+    .slice(0, 2)
+    .forEach((w) => list.push({ type: 'build', word: w }));
+
+  // 4) вписать слово — 4 слова (не слишком длинные фразы)
+  shuffle(words.filter((w) => normalize(w.it).split(' ').length <= 3))
+    .slice(0, 4)
+    .forEach((w) => list.push({ type: 'type', word: w }));
+
+  return list;
+}
+
+function canBuild(w) {
+  if (!w.ex || w.ex.includes('—')) return false; // диалоги не собираем
+  const n = w.ex.split(' ').length;
+  return n >= 3 && n <= 8;
+}
+
+export function shuffle(arr) {
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+// ---------- Рисуем упражнение ----------
+export function renderExercise(el, ex, pool, api) {
+  ({ choice, type, build, pairs })[ex.type](el, ex, pool, api);
+}
+
+// Выбор из 4 вариантов
+function choice(el, ex, pool, api) {
+  const w = ex.word;
+  const toRu = ex.dir === 'it-ru';
+  const field = toRu ? 'ru' : 'it';
+  const options = shuffle([w, ...distractors(w, pool, field, 3)]);
+
+  el.innerHTML = `
+    <p class="ex-task">${toRu ? 'Выбери перевод' : 'Как это по-итальянски?'}</p>
+    <div class="ex-prompt">${esc(toRu ? w.it : w.ru)}</div>
+    <div class="options">
+      ${options.map((o, i) => `<button class="option" data-i="${i}">${esc(o[field])}</button>`).join('')}
+    </div>`;
+
+  el.querySelectorAll('.option').forEach((btn) => {
+    btn.onclick = () => {
+      const picked = options[+btn.dataset.i];
+      const ok = picked === w;
+      el.querySelectorAll('.option').forEach((b) => {
+        b.disabled = true;
+        if (options[+b.dataset.i] === w) b.classList.add('right');
+      });
+      if (!ok) btn.classList.add('wrong');
+      api.done(ok, { correct: w[field] });
+    };
+  });
+}
+
+// Неправильные варианты: случайные слова с другим переводом
+function distractors(w, pool, field, n) {
+  const seen = new Set([normalize(w[field])]);
+  const out = [];
+  for (const o of shuffle([...pool])) {
+    const key = normalize(o[field]);
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push(o);
+    if (out.length === n) break;
+  }
+  return out;
+}
+
+// Вписать слово
+function type(el, ex, pool, api) {
+  const w = ex.word;
+  el.innerHTML = `
+    <p class="ex-task">Напиши по-итальянски</p>
+    <div class="ex-prompt">${esc(w.ru)}</div>
+    <input class="answer-input" id="answer" type="text" lang="it"
+           autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"
+           placeholder="Твой ответ…">
+    <div class="accents">
+      ${['à', 'è', 'é', 'ì', 'ò', 'ù', "'"].map((c) => `<button class="accent" type="button">${c}</button>`).join('')}
+    </div>
+    <button class="btn" id="check">Проверить</button>`;
+
+  const input = el.querySelector('#answer');
+  input.focus();
+
+  // Кнопки с буквами с ударением — вставляют букву туда, где курсор
+  el.querySelectorAll('.accent').forEach((b) => {
+    b.onpointerdown = (e) => e.preventDefault(); // не убирать фокус (и клавиатуру) с поля
+    b.onclick = () => {
+      const { selectionStart: s, selectionEnd: e, value } = input;
+      input.value = value.slice(0, s) + b.textContent + value.slice(e);
+      input.setSelectionRange(s + 1, s + 1);
+      input.focus();
+    };
+  });
+
+  const submit = () => {
+    if (!input.value.trim()) return input.focus();
+    const res = checkAnswer(input.value, w.it);
+    input.disabled = true;
+    input.classList.add(res.ok ? 'right' : 'wrong');
+    el.querySelector('#check').remove();
+    el.querySelector('.accents').remove();
+    api.done(res.ok, { correct: w.it, note: res.note });
+  };
+  el.querySelector('#check').onclick = submit;
+  input.onkeydown = (e) => { if (e.key === 'Enter') submit(); };
+}
+
+// Собрать фразу из слов
+function build(el, ex, pool, api) {
+  const w = ex.word;
+  const parts = w.ex.split(' ');
+  // + 2 лишних слова-обманки из уже знакомых, чтобы было над чем подумать
+  const inSentence = new Set(parts.map((p) => normalize(p)));
+  const extra = shuffle(pool.map((o) => o.it).filter((t) => !t.includes(' ') && !inSentence.has(normalize(t)))).slice(0, 2);
+  const tiles = shuffle([...parts, ...extra].map((text, id) => ({ id, text })));
+  const answer = [];
+
+  el.innerHTML = `
+    <p class="ex-task">Собери фразу</p>
+    <div class="ex-prompt small">${esc(w.exRu)}</div>
+    <div class="build-answer" id="line"></div>
+    <div class="build-bank" id="bank"></div>
+    <button class="btn" id="check" disabled>Проверить</button>`;
+
+  const line = el.querySelector('#line');
+  const bank = el.querySelector('#bank');
+  const check = el.querySelector('#check');
+
+  function draw() {
+    line.innerHTML = answer.map((t) => `<button class="tile" data-id="${t.id}">${esc(t.text)}</button>`).join('');
+    bank.innerHTML = tiles
+      .map((t) => `<button class="tile ${answer.includes(t) ? 'used' : ''}" data-id="${t.id}">${esc(t.text)}</button>`)
+      .join('');
+    line.querySelectorAll('.tile').forEach((b) => (b.onclick = () => { answer.splice(answer.findIndex((t) => t.id === +b.dataset.id), 1); draw(); }));
+    bank.querySelectorAll('.tile:not(.used)').forEach((b) => (b.onclick = () => { answer.push(tiles.find((t) => t.id === +b.dataset.id)); draw(); }));
+    check.disabled = answer.length === 0;
+  }
+  draw();
+
+  check.onclick = () => {
+    const ok = normalize(answer.map((t) => t.text).join(' ')) === normalize(w.ex);
+    line.classList.add(ok ? 'right' : 'wrong');
+    el.querySelectorAll('.tile').forEach((b) => (b.disabled = true));
+    check.remove();
+    api.done(ok, { correct: w.ex });
+  };
+}
+
+// Пары на скорость
+function pairs(el, ex, pool, api) {
+  const words = ex.words;
+  const left = shuffle(words.map((w, i) => ({ i, text: w.it })));
+  const right = shuffle(words.map((w, i) => ({ i, text: w.ru })));
+  const start = Date.now();
+  let picked = null; // выбранная кнопка слева
+  let matched = 0;
+
+  el.innerHTML = `
+    <p class="ex-task">Соедини пары как можно быстрее</p>
+    <div class="timer" id="timer">⏱ 0 с</div>
+    <div class="pairs">
+      <div>${left.map((p) => `<button class="pair" data-side="it" data-i="${p.i}">${esc(p.text)}</button>`).join('')}</div>
+      <div>${right.map((p) => `<button class="pair" data-side="ru" data-i="${p.i}">${esc(p.text)}</button>`).join('')}</div>
+    </div>`;
+
+  const timerEl = el.querySelector('#timer');
+  const timer = setInterval(() => {
+    if (!el.isConnected) return clearInterval(timer);
+    timerEl.textContent = `⏱ ${Math.floor((Date.now() - start) / 1000)} с`;
+  }, 250);
+
+  el.querySelectorAll('.pair').forEach((btn) => {
+    btn.onclick = () => {
+      if (btn.classList.contains('right')) return;
+      // Первое нажатие (или нажатие в той же колонке) — просто выбираем
+      if (!picked || picked.dataset.side === btn.dataset.side) {
+        picked?.classList.remove('selected');
+        picked = btn;
+        btn.classList.add('selected');
+        return;
+      }
+      // Второе нажатие в другой колонке — проверяем пару
+      const a = picked;
+      picked = null;
+      a.classList.remove('selected');
+      if (a.dataset.i === btn.dataset.i) {
+        a.classList.add('right');
+        btn.classList.add('right');
+        a.disabled = btn.disabled = true;
+        if (++matched === words.length) {
+          clearInterval(timer);
+          const sec = Math.round((Date.now() - start) / 1000);
+          api.done(true, { note: `Все пары за ${sec} с${sec <= words.length * 3 ? ' — молниеносно! ⚡' : ''}` });
+        }
+      } else {
+        [a, btn].forEach((b) => {
+          b.classList.add('wrong');
+          setTimeout(() => b.classList.remove('wrong'), 450);
+        });
+        api.lose();
+      }
+    };
+  });
+}

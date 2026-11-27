@@ -61,3 +61,9 @@ export function topicStatus(topic) {
 export function findTopic(id) {
   return course.topics.find((t) => t.id === id);
 }
+
+/** Все слова от начала курса до этой темы включительно — из них берём неправильные варианты ответов */
+export function wordsUpTo(topicId) {
+  const i = course.topics.findIndex((t) => t.id === topicId);
+  return course.topics.slice(0, i + 1).flatMap((t) => t.words);
+}

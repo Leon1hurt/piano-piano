@@ -8,14 +8,17 @@ const KEY = 'piano-piano-progress';
 const EMPTY = {
   version: 1,
   lessonsDone: {}, // { 'a1/05-famiglia': 2 } — сколько уроков темы пройдено
+  settings: {
+    sounds: true, // звуки за правильный/неправильный ответ
+  },
 };
 
 let state = load();
 
 function load() {
   try {
-    const saved = JSON.parse(localStorage.getItem(KEY));
-    return { ...EMPTY, ...saved };
+    const saved = JSON.parse(localStorage.getItem(KEY)) || {};
+    return { ...EMPTY, ...saved, settings: { ...EMPTY.settings, ...saved.settings } };
   } catch {
     return structuredClone(EMPTY);
   }
@@ -40,4 +43,14 @@ export function completeLesson(topicId, lessonIndex) {
     state.lessonsDone[topicId] = lessonIndex + 1;
     save();
   }
+}
+
+/** Настройки: getSetting('sounds') → true/false */
+export function getSetting(name) {
+  return state.settings[name];
+}
+
+export function setSetting(name, value) {
+  state.settings[name] = value;
+  save();
 }
