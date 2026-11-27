@@ -4,12 +4,13 @@
 //    5 жизней ❤️. Ошибка — минус жизнь, а упражнение повторится в конце.
 //    Жизни кончились — урок начинается заново.
 import { findTopic, wordsUpTo } from '../content.js';
-import { completeLesson } from '../storage.js';
+import { completeLesson, theorySeen, markTheorySeen } from '../storage.js';
 import { makeExercises, renderExercise } from '../exercises.js';
 import { addNewWords, logToday } from '../srs.js';
 import { playCorrect, playWrong, playFinish } from '../sound.js';
 import { showFeedback } from './feedback.js';
 import { esc } from './util.js';
+import { grammarCard } from './topic.js';
 import { sayButtons } from '../speech.js';
 
 const LIVES = 5;
@@ -58,7 +59,7 @@ export function renderLesson(el, topicId, lessonIndex, { close, finished = close
   let queue, lives, done, mistakes, hardWords;
 
   function startExercises() {
-    queue = makeExercises(words);
+    queue = makeExercises(words, topic.grammar?.drills || []);
     lives = LIVES;
     done = 0;
     mistakes = 0;
@@ -152,7 +153,23 @@ export function renderLesson(el, topicId, lessonIndex, { close, finished = close
     el.querySelector('#quit').onclick = close;
   }
 
-  drawCard();
+  // ---------- Часть 0: теория (перед первым уроком темы, один раз) ----------
+  function drawTheory() {
+    el.innerHTML = `
+      ${header(0, null)}
+      <p class="lesson-hint">📘 Сначала немного теории</p>
+      ${grammarCard(topic.grammar, { open: true })}
+      <button class="btn" id="got-it">Понятно! К словам →</button>`;
+    el.querySelector('#close').onclick = close;
+    el.querySelector('#got-it').onclick = () => {
+      markTheorySeen(topicId);
+      window.scrollTo(0, 0);
+      drawCard();
+    };
+  }
+
+  if (lessonIndex === 0 && topic.grammar && !theorySeen(topicId)) drawTheory();
+  else drawCard();
 }
 
 // ---------- Помощники ----------

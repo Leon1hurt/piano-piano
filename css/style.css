@@ -744,3 +744,42 @@ button { font: inherit; color: inherit; }
 }
 .segmented button small { color: var(--muted); font-weight: 600; font-size: 12px; }
 .segmented button.on { border-color: var(--tomato); color: var(--tomato); background: color-mix(in srgb, var(--tomato) 8%, var(--card)); }
+
+/* =====================================================
+   Шаг 9: грамматика — теория, «вставь пропущенное», справочник
+   ===================================================== */
+
+.pill.hint { margin-left: 6px; font-size: 12px; vertical-align: middle; background: color-mix(in srgb, var(--sky) 18%, transparent); }
+.gap-q { line-height: 1.4; }
+.blank {
+  display: inline-block;
+  min-width: 64px;
+  margin: 0 4px;
+  padding: 0 10px;
+  border-bottom: 3px dashed var(--sky);
+  color: var(--sky);
+  text-align: center;
+}
+.blank.right { border-bottom-style: solid; border-color: var(--basil); color: var(--basil-dark); }
+.blank.wrong { border-bottom-style: solid; border-color: var(--tomato); color: var(--tomato-dark); }
+.gap-ru { color: var(--muted); margin: -10px 0 18px; font-weight: 600; }
+
+.grammar-index { list-style: none; margin: 10px 0 0; padding: 0; }
+.grammar-index button {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 36px 1fr;
+  grid-template-areas: 'e t' 'e s';
+  align-items: center;
+  column-gap: 10px;
+  padding: 10px 4px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: none;
+  text-align: left;
+  cursor: pointer;
+}
+.grammar-index li:last-child button { border-bottom: 0; }
+.grammar-index span { grid-area: e; font-size: 26px; }
+.grammar-index b { grid-area: t; }
+.grammar-index small { grid-area: s; color: var(--muted); font-weight: 600; }

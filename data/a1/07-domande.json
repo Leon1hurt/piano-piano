@@ -22,27 +22,35 @@
         ["quanto", "сколько", "Quanto costa?"],
         ["quale", "какой, который", "Qual è il tuo libro?"]
       ]
-    }
+    },
+    "drills": [
+      {"q": "___ è lui? — È Marco.", "a": "Chi", "opts": ["Chi", "Che cosa", "Dove", "Come"], "ru": "Кто он? — Это Марко."},
+      {"q": "___ abiti? — A Mosca.", "a": "Dove", "opts": ["Dove", "Quando", "Chi", "Perché"], "ru": "Где ты живёшь? — В Москве."},
+      {"q": "___ stai? — Bene!", "a": "Come", "opts": ["Come", "Cosa", "Quanto", "Dove"], "ru": "Как дела? — Хорошо!"},
+      {"q": "___ costa? — Due euro.", "a": "Quanto", "opts": ["Quanto", "Quale", "Come", "Quando"], "ru": "Сколько стоит? — Два евро."},
+      {"q": "___ arrivi? — Domani.", "a": "Quando", "opts": ["Quando", "Dove", "Chi", "Come"], "ru": "Когда ты приезжаешь? — Завтра."},
+      {"q": "___ studi l'italiano? — Perché amo l'Italia.", "a": "Perché", "opts": ["Perché", "Come", "Quando", "Chi"], "ru": "Почему ты учишь итальянский? — Потому что люблю Италию."}
+    ]
   },
   "words": [
-    { "it": "chi", "ru": "кто", "ex": "Chi è lui?", "exRu": "Кто он?" },
-    { "it": "che cosa", "ru": "что", "ex": "Che cos'è?", "exRu": "Что это?" },
-    { "it": "dove", "ru": "где; куда", "ex": "Dove sei?", "exRu": "Где ты?" },
-    { "it": "quando", "ru": "когда", "ex": "Quando è la festa?", "exRu": "Когда праздник?" },
-    { "it": "perché", "ru": "почему; потому что", "ex": "Perché sei qui?", "exRu": "Почему ты здесь?" },
-    { "it": "come", "ru": "как", "ex": "Com'è la pizza?", "exRu": "Какая на вкус пицца?" },
-    { "it": "quanto", "ru": "сколько", "ex": "Quanto costa?", "exRu": "Сколько стоит?" },
-    { "it": "quale", "ru": "какой, который", "ex": "Qual è il tuo telefono?", "exRu": "Какой телефон твой?" },
-    { "it": "da dove", "ru": "откуда", "ex": "Da dove vieni?", "exRu": "Откуда ты?" },
-    { "it": "non lo so", "ru": "я не знаю", "ex": "— Dov'è Marco? — Non lo so.", "exRu": "— Где Марко? — Не знаю." },
-    { "it": "capisco", "ru": "понимаю", "ex": "Sì, capisco.", "exRu": "Да, понимаю." },
-    { "it": "non capisco", "ru": "не понимаю", "ex": "Scusi, non capisco.", "exRu": "Извините, я не понимаю." },
-    { "it": "può ripetere?", "ru": "можете повторить?", "ex": "Scusi, può ripetere?", "exRu": "Извините, можете повторить?" },
-    { "it": "più piano", "ru": "помедленнее", "ex": "Più piano, per favore.", "exRu": "Помедленнее, пожалуйста." },
-    { "it": "come si dice…?", "ru": "как сказать…?", "ex": "Come si dice «спасибо» in italiano?", "exRu": "Как сказать «спасибо» по-итальянски?" },
-    { "it": "che cosa vuol dire?", "ru": "что это значит?", "ex": "«Piano» che cosa vuol dire?", "exRu": "Что значит «piano»?" },
-    { "it": "parla inglese?", "ru": "Вы говорите по-английски?", "ex": "Scusi, parla inglese?", "exRu": "Извините, Вы говорите по-английски?" },
-    { "it": "la domanda", "ru": "вопрос", "ex": "Ho una domanda.", "exRu": "У меня вопрос." },
-    { "it": "la risposta", "ru": "ответ", "ex": "Qual è la risposta?", "exRu": "Какой ответ?" }
+    {"it": "chi", "ru": "кто", "ex": "Chi è lui?", "exRu": "Кто он?"},
+    {"it": "che cosa", "ru": "что", "ex": "Che cos'è?", "exRu": "Что это?"},
+    {"it": "dove", "ru": "где; куда", "ex": "Dove sei?", "exRu": "Где ты?"},
+    {"it": "quando", "ru": "когда", "ex": "Quando è la festa?", "exRu": "Когда праздник?"},
+    {"it": "perché", "ru": "почему; потому что", "ex": "Perché sei qui?", "exRu": "Почему ты здесь?"},
+    {"it": "come", "ru": "как", "ex": "Com'è la pizza?", "exRu": "Какая на вкус пицца?"},
+    {"it": "quanto", "ru": "сколько", "ex": "Quanto costa?", "exRu": "Сколько стоит?"},
+    {"it": "quale", "ru": "какой, который", "ex": "Qual è il tuo telefono?", "exRu": "Какой телефон твой?"},
+    {"it": "da dove", "ru": "откуда", "ex": "Da dove vieni?", "exRu": "Откуда ты?"},
+    {"it": "non lo so", "ru": "я не знаю", "ex": "— Dov'è Marco? — Non lo so.", "exRu": "— Где Марко? — Не знаю."},
+    {"it": "capisco", "ru": "понимаю", "ex": "Sì, capisco.", "exRu": "Да, понимаю."},
+    {"it": "non capisco", "ru": "не понимаю", "ex": "Scusi, non capisco.", "exRu": "Извините, я не понимаю."},
+    {"it": "può ripetere?", "ru": "можете повторить?", "ex": "Scusi, può ripetere?", "exRu": "Извините, можете повторить?"},
+    {"it": "più piano", "ru": "помедленнее", "ex": "Più piano, per favore.", "exRu": "Помедленнее, пожалуйста."},
+    {"it": "come si dice…?", "ru": "как сказать…?", "ex": "Come si dice «спасибо» in italiano?", "exRu": "Как сказать «спасибо» по-итальянски?"},
+    {"it": "che cosa vuol dire?", "ru": "что это значит?", "ex": "«Piano» che cosa vuol dire?", "exRu": "Что значит «piano»?"},
+    {"it": "parla inglese?", "ru": "Вы говорите по-английски?", "ex": "Scusi, parla inglese?", "exRu": "Извините, Вы говорите по-английски?"},
+    {"it": "la domanda", "ru": "вопрос", "ex": "Ho una domanda.", "exRu": "У меня вопрос."},
+    {"it": "la risposta", "ru": "ответ", "ex": "Qual è la risposta?", "exRu": "Какой ответ?"}
   ]
 }

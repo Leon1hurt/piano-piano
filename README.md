@@ -51,7 +51,10 @@ python3 -m http.server 8000
   "title": "Еда и напитки",
   "titleIt": "Il cibo",
   "emoji": "🍝",
-  "grammar": { "title": "…", "text": ["…"], "table": { "head": ["…"], "rows": [["…"]] } },
+  "grammar": {
+    "title": "…", "text": ["…"], "table": { "head": ["…"], "rows": [["…"]] },
+    "drills": [{ "q": "Io ___ Davide.", "a": "sono", "opts": ["sono", "sei", "è", "siamo"], "ru": "Я Давид.", "hint": "essere" }]
+  },
   "words": [
     { "it": "il pane", "ru": "хлеб", "ex": "Il pane è fresco.", "exRu": "Хлеб свежий." }
   ]
@@ -59,6 +62,7 @@ python3 -m http.server 8000
 ```
 
 Слова автоматически делятся на уроки по 6 штук (`lessonSize` в `levels.json`).
+`drills` — упражнения «вставь пропущенное»: в `opts` первый вариант всегда правильный (в приложении варианты перемешиваются).
 
 **Добавить тему:** создать файл в `data/…`, вписать его в `levels.json` и в список `FILES` в `sw.js`,
 затем запустить `python3 tools/check-content.py`.
@@ -73,4 +77,4 @@ git push
 
 ## Обновление на iPhone
 
-Изменил файлы — увеличь `VERSION` в `sw.js` (`v7` → `v8`). Тогда iPhone скачает новую версию.
+Изменил файлы — увеличь `VERSION` в `sw.js` (`v8` → `v9`). Тогда iPhone скачает новую версию.

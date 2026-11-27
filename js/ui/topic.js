@@ -12,7 +12,7 @@ export function renderTopic(el, topicId, { back, startLesson }) {
   const learned = t.lessons.slice(0, done).flat();
 
   el.innerHTML = `
-    <button class="back" id="back">← Путь</button>
+    <button class="back" id="back">← Назад</button>
 
     <section class="card hero topic-hero">
       <div class="big">${t.emoji}</div>
@@ -57,9 +57,9 @@ export function renderTopic(el, topicId, { back, startLesson }) {
   el.querySelectorAll('.lesson-chip:not([disabled])').forEach((b) => (b.onclick = () => startLesson(t.id, +b.dataset.i)));
 }
 
-function grammarCard(g) {
+export function grammarCard(g, { open = false } = {}) {
   return `
-    <details class="card grammar">
+    <details class="card grammar" ${open ? 'open' : ''}>
       <summary><h2>📘 ${esc(g.title)}</h2></summary>
       ${g.text.map((p) => `<p>${esc(p)}</p>`).join('')}
       <div class="table-wrap">

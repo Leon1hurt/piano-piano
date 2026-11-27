@@ -13,6 +13,7 @@ from pathlib import Path
 DATA = Path(__file__).resolve().parent.parent / "data"
 errors = []
 seen = {}  # слово -> тема, где оно уже было
+drills_total = [0]  # сколько грамматических упражнений
 
 levels = json.loads((DATA / "levels.json").read_text(encoding="utf-8"))
 
@@ -41,6 +42,19 @@ for level in levels["levels"]:
             for row in g["table"]["rows"]:
                 if len(row) != width:
                     errors.append(f"{topic_path}: строка таблицы {row} — не {width} колонок")
+            # Упражнения «вставь пропущенное»: один пропуск, 4 разных варианта, правильный — первый
+            for d in g.get("drills", []):
+                where = f"{topic_path}: упражнение «{d.get('q')}»"
+                if d.get("q", "").count("___") != 1:
+                    errors.append(f"{where}: нужен ровно один пропуск ___")
+                opts = d.get("opts", [])
+                if len(opts) != 4 or len(set(opts)) != 4:
+                    errors.append(f"{where}: нужно 4 разных варианта")
+                if not opts or opts[0] != d.get("a"):
+                    errors.append(f"{where}: первый вариант должен совпадать с ответом")
+                if not d.get("ru"):
+                    errors.append(f"{where}: нет перевода")
+            drills_total[0] += len(g.get("drills", []))
 
         for w in topic.get("words", []):
             if not w.get("it") or not w.get("ru"):
@@ -62,7 +76,7 @@ for level in levels["levels"]:
         if f"'data/{topic_path}.json'" not in sw:
             errors.append(f"{topic_path}: нет в списке FILES в sw.js (без него не будет работать офлайн)")
 
-print(f"Всего: {len(seen)} слов")
+print(f"Всего: {len(seen)} слов, {drills_total[0]} грамматических упражнений")
 if errors:
     print(f"\n❌ Найдено проблем: {len(errors)}")
     for e in errors:

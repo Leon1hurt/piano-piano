@@ -9,6 +9,7 @@ const EMPTY = {
   version: 1,
   lessonsDone: {}, // { 'a1/05-famiglia': 2 } — сколько уроков темы пройдено
   srs: {},         // карточки интервального повторения (см. srs.js)
+  theorySeen: {},  // { 'a0/03-chi-sono': true } — теорию темы уже показывали перед уроком
   log: {},         // дневник занятий: { '2026-11-28': { learned: 6, reviewed: 20, session: true } }
   settings: {
     sounds: true, // звуки за правильный/неправильный ответ
@@ -62,5 +63,15 @@ export function getSetting(name) {
 
 export function setSetting(name, value) {
   state.settings[name] = value;
+  save();
+}
+
+/** Теория темы: показывали ли её уже перед первым уроком */
+export function theorySeen(topicId) {
+  return Boolean(state.theorySeen?.[topicId]);
+}
+
+export function markTheorySeen(topicId) {
+  (state.theorySeen ??= {})[topicId] = true;
   save();
 }

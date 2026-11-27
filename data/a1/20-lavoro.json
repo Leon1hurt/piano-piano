@@ -20,31 +20,39 @@
         ["il dottore", "la dottoressa", "доктор"],
         ["lo studente", "la studentessa", "студент"]
       ]
-    }
+    },
+    "drills": [
+      {"q": "Lei è una ___ brava.", "a": "cuoca", "opts": ["cuoca", "cuoco", "cuochi", "cuoche"], "ru": "Она хороший повар.", "hint": "cuoco"},
+      {"q": "Mia sorella è una ___.", "a": "studentessa", "opts": ["studentessa", "studente", "studenta", "studentesse"], "ru": "Моя сестра — студентка.", "hint": "studente"},
+      {"q": "Lui ___ il medico.", "a": "fa", "opts": ["fa", "è", "ha", "fai"], "ru": "Он работает врачом.", "hint": "fare"},
+      {"q": "Anna è ___ insegnante.", "a": "un'", "opts": ["un'", "una", "un", "uno"], "ru": "Анна — учительница."},
+      {"q": "Paolo è ___ giornalista.", "a": "un", "opts": ["un", "una", "uno", "un'"], "ru": "Паоло — журналист."},
+      {"q": "Giulia è ___ giornalista.", "a": "una", "opts": ["una", "un", "uno", "un'"], "ru": "Джулия — журналистка."}
+    ]
   },
   "words": [
-    { "it": "il lavoro", "ru": "работа", "ex": "Che lavoro fai?", "exRu": "Кем ты работаешь?" },
-    { "it": "l'ufficio", "ru": "офис", "ex": "Sono in ufficio.", "exRu": "Я в офисе." },
-    { "it": "il collega", "ru": "коллега (м.р.; ж.р. la collega)", "ex": "Il mio collega è simpatico.", "exRu": "Мой коллега приятный." },
-    { "it": "il capo", "ru": "начальник", "ex": "Il capo è in riunione.", "exRu": "Начальник на совещании." },
-    { "it": "la riunione", "ru": "совещание", "ex": "Ho una riunione alle dieci.", "exRu": "У меня совещание в десять." },
-    { "it": "il progetto", "ru": "проект", "ex": "Un progetto nuovo.", "exRu": "Новый проект." },
-    { "it": "lo stipendio", "ru": "зарплата", "ex": "Lo stipendio è buono.", "exRu": "Зарплата хорошая." },
-    { "it": "l'azienda", "ru": "компания, фирма", "ex": "Lavoro in un'azienda italiana.", "exRu": "Я работаю в итальянской компании." },
-    { "it": "il medico", "ru": "врач", "ex": "Mio padre è medico.", "exRu": "Мой отец — врач." },
-    { "it": "l'insegnante", "ru": "учитель, преподаватель", "ex": "L'insegnante è brava.", "exRu": "Учительница хорошая." },
-    { "it": "l'ingegnere", "ru": "инженер", "ex": "Sono ingegnere.", "exRu": "Я инженер." },
-    { "it": "il programmatore", "ru": "программист", "ex": "Faccio il programmatore.", "exRu": "Я работаю программистом." },
-    { "it": "il cuoco", "ru": "повар", "ex": "Il cuoco prepara la pasta.", "exRu": "Повар готовит пасту." },
-    { "it": "il commesso", "ru": "продавец", "ex": "La commessa è gentile.", "exRu": "Продавщица вежливая." },
-    { "it": "il giornalista", "ru": "журналист", "ex": "Lei è giornalista.", "exRu": "Она журналист." },
-    { "it": "l'università", "ru": "университет", "ex": "Studio all'università.", "exRu": "Я учусь в университете." },
-    { "it": "la lezione", "ru": "урок, занятие", "ex": "La lezione comincia alle nove.", "exRu": "Урок начинается в девять." },
-    { "it": "l'esame", "ru": "экзамен (м.р.)", "ex": "Domani ho un esame.", "exRu": "Завтра у меня экзамен." },
-    { "it": "la lingua", "ru": "язык", "ex": "L'italiano è una bella lingua.", "exRu": "Итальянский — красивый язык." },
-    { "it": "la parola", "ru": "слово", "ex": "Una parola nuova.", "exRu": "Новое слово." },
-    { "it": "il compito", "ru": "задание", "ex": "Faccio i compiti.", "exRu": "Я делаю домашнее задание." },
-    { "it": "gentile", "ru": "вежливый, любезный", "ex": "Grazie, molto gentile!", "exRu": "Спасибо, Вы очень любезны!" },
-    { "it": "bravo", "ru": "молодец; хороший (в деле)", "ex": "Bravo! Risposta giusta.", "exRu": "Молодец! Правильный ответ." }
+    {"it": "il lavoro", "ru": "работа", "ex": "Che lavoro fai?", "exRu": "Кем ты работаешь?"},
+    {"it": "l'ufficio", "ru": "офис", "ex": "Sono in ufficio.", "exRu": "Я в офисе."},
+    {"it": "il collega", "ru": "коллега (м.р.; ж.р. la collega)", "ex": "Il mio collega è simpatico.", "exRu": "Мой коллега приятный."},
+    {"it": "il capo", "ru": "начальник", "ex": "Il capo è in riunione.", "exRu": "Начальник на совещании."},
+    {"it": "la riunione", "ru": "совещание", "ex": "Ho una riunione alle dieci.", "exRu": "У меня совещание в десять."},
+    {"it": "il progetto", "ru": "проект", "ex": "Un progetto nuovo.", "exRu": "Новый проект."},
+    {"it": "lo stipendio", "ru": "зарплата", "ex": "Lo stipendio è buono.", "exRu": "Зарплата хорошая."},
+    {"it": "l'azienda", "ru": "компания, фирма", "ex": "Lavoro in un'azienda italiana.", "exRu": "Я работаю в итальянской компании."},
+    {"it": "il medico", "ru": "врач", "ex": "Mio padre è medico.", "exRu": "Мой отец — врач."},
+    {"it": "l'insegnante", "ru": "учитель, преподаватель", "ex": "L'insegnante è brava.", "exRu": "Учительница хорошая."},
+    {"it": "l'ingegnere", "ru": "инженер", "ex": "Sono ingegnere.", "exRu": "Я инженер."},
+    {"it": "il programmatore", "ru": "программист", "ex": "Faccio il programmatore.", "exRu": "Я работаю программистом."},
+    {"it": "il cuoco", "ru": "повар", "ex": "Il cuoco prepara la pasta.", "exRu": "Повар готовит пасту."},
+    {"it": "il commesso", "ru": "продавец", "ex": "La commessa è gentile.", "exRu": "Продавщица вежливая."},
+    {"it": "il giornalista", "ru": "журналист", "ex": "Lei è giornalista.", "exRu": "Она журналист."},
+    {"it": "l'università", "ru": "университет", "ex": "Studio all'università.", "exRu": "Я учусь в университете."},
+    {"it": "la lezione", "ru": "урок, занятие", "ex": "La lezione comincia alle nove.", "exRu": "Урок начинается в девять."},
+    {"it": "l'esame", "ru": "экзамен (м.р.)", "ex": "Domani ho un esame.", "exRu": "Завтра у меня экзамен."},
+    {"it": "la lingua", "ru": "язык", "ex": "L'italiano è una bella lingua.", "exRu": "Итальянский — красивый язык."},
+    {"it": "la parola", "ru": "слово", "ex": "Una parola nuova.", "exRu": "Новое слово."},
+    {"it": "il compito", "ru": "задание", "ex": "Faccio i compiti.", "exRu": "Я делаю домашнее задание."},
+    {"it": "gentile", "ru": "вежливый, любезный", "ex": "Grazie, molto gentile!", "exRu": "Спасибо, Вы очень любезны!"},
+    {"it": "bravo", "ru": "молодец; хороший (в деле)", "ex": "Bravo! Risposta giusta.", "exRu": "Молодец! Правильный ответ."}
   ]
 }

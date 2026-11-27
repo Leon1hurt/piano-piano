@@ -21,31 +21,39 @@
         ["80 / 90", "ottanta / novanta"],
         ["100 / 1000", "cento / mille"]
       ]
-    }
+    },
+    "drills": [
+      {"q": "venti + uno = ___", "a": "ventuno", "opts": ["ventuno", "ventiuno", "ventunno", "vent'uno"], "ru": "20 + 1 = 21"},
+      {"q": "venti + otto = ___", "a": "ventotto", "opts": ["ventotto", "ventiotto", "ventuotto", "vent'otto"], "ru": "20 + 8 = 28"},
+      {"q": "trenta + tre = ___", "a": "trentatré", "opts": ["trentatré", "trentatre", "trentetré", "trentitré"], "ru": "30 + 3 = 33"},
+      {"q": "Il libro ___ dieci euro.", "a": "costa", "opts": ["costa", "costano", "costo", "costi"], "ru": "Книга стоит десять евро.", "hint": "costare"},
+      {"q": "Le mele ___ due euro.", "a": "costano", "opts": ["costano", "costa", "costi", "costate"], "ru": "Яблоки стоят два евро.", "hint": "costare"},
+      {"q": "Costa tre ___.", "a": "euro", "opts": ["euro", "euri", "eure", "euros"], "ru": "Стоит три евро."}
+    ]
   },
   "words": [
-    { "it": "ventuno", "ru": "двадцать один" },
-    { "it": "ventidue", "ru": "двадцать два" },
-    { "it": "ventitré", "ru": "двадцать три" },
-    { "it": "ventotto", "ru": "двадцать восемь" },
-    { "it": "trenta", "ru": "тридцать", "ex": "Ho trent'anni.", "exRu": "Мне тридцать лет." },
-    { "it": "quaranta", "ru": "сорок" },
-    { "it": "cinquanta", "ru": "пятьдесят" },
-    { "it": "sessanta", "ru": "шестьдесят" },
-    { "it": "settanta", "ru": "семьдесят" },
-    { "it": "ottanta", "ru": "восемьдесят" },
-    { "it": "novanta", "ru": "девяносто" },
-    { "it": "cento", "ru": "сто" },
-    { "it": "mille", "ru": "тысяча" },
-    { "it": "l'euro", "ru": "евро", "ex": "Costa due euro.", "exRu": "Стоит два евро." },
-    { "it": "il centesimo", "ru": "цент", "ex": "Un euro e cinquanta centesimi.", "exRu": "Один евро пятьдесят центов." },
-    { "it": "il prezzo", "ru": "цена", "ex": "Il prezzo è giusto.", "exRu": "Цена хорошая." },
-    { "it": "costare", "ru": "стоить", "ex": "Il libro costa quindici euro.", "exRu": "Книга стоит пятнадцать евро." },
-    { "it": "quanto?", "ru": "сколько?", "ex": "Quanto costano le mele?", "exRu": "Сколько стоят яблоки?" },
-    { "it": "il numero", "ru": "номер; число", "ex": "Qual è il tuo numero di telefono?", "exRu": "Какой у тебя номер телефона?" },
-    { "it": "primo", "ru": "первый", "ex": "È la prima volta.", "exRu": "Это первый раз." },
-    { "it": "secondo", "ru": "второй", "ex": "Il secondo piano.", "exRu": "Третий этаж (второй над первым)." },
-    { "it": "terzo", "ru": "третий", "ex": "La terza strada a destra.", "exRu": "Третья улица направо." },
-    { "it": "ultimo", "ru": "последний", "ex": "L'ultimo treno.", "exRu": "Последний поезд." }
+    {"it": "ventuno", "ru": "двадцать один"},
+    {"it": "ventidue", "ru": "двадцать два"},
+    {"it": "ventitré", "ru": "двадцать три"},
+    {"it": "ventotto", "ru": "двадцать восемь"},
+    {"it": "trenta", "ru": "тридцать", "ex": "Ho trent'anni.", "exRu": "Мне тридцать лет."},
+    {"it": "quaranta", "ru": "сорок"},
+    {"it": "cinquanta", "ru": "пятьдесят"},
+    {"it": "sessanta", "ru": "шестьдесят"},
+    {"it": "settanta", "ru": "семьдесят"},
+    {"it": "ottanta", "ru": "восемьдесят"},
+    {"it": "novanta", "ru": "девяносто"},
+    {"it": "cento", "ru": "сто"},
+    {"it": "mille", "ru": "тысяча"},
+    {"it": "l'euro", "ru": "евро", "ex": "Costa due euro.", "exRu": "Стоит два евро."},
+    {"it": "il centesimo", "ru": "цент", "ex": "Un euro e cinquanta centesimi.", "exRu": "Один евро пятьдесят центов."},
+    {"it": "il prezzo", "ru": "цена", "ex": "Il prezzo è giusto.", "exRu": "Цена хорошая."},
+    {"it": "costare", "ru": "стоить", "ex": "Il libro costa quindici euro.", "exRu": "Книга стоит пятнадцать евро."},
+    {"it": "quanto?", "ru": "сколько?", "ex": "Quanto costano le mele?", "exRu": "Сколько стоят яблоки?"},
+    {"it": "il numero", "ru": "номер; число", "ex": "Qual è il tuo numero di telefono?", "exRu": "Какой у тебя номер телефона?"},
+    {"it": "primo", "ru": "первый", "ex": "È la prima volta.", "exRu": "Это первый раз."},
+    {"it": "secondo", "ru": "второй", "ex": "Il secondo piano.", "exRu": "Третий этаж (второй над первым)."},
+    {"it": "terzo", "ru": "третий", "ex": "La terza strada a destra.", "exRu": "Третья улица направо."},
+    {"it": "ultimo", "ru": "последний", "ex": "L'ultimo treno.", "exRu": "Последний поезд."}
   ]
 }

@@ -1,5 +1,6 @@
 // ============ Piano piano: запуск и переключение экранов ============
-import { getSetting, setSetting } from './storage.js';
+import { getSetting, setSetting, lessonsDone, theorySeen } from './storage.js';
+import { loadCourse } from './content.js';
 import { playCorrect } from './sound.js';
 import { isSupported, italianVoices, voicesReady, sayButtons, speak, setVoice } from './speech.js';
 import { esc } from './ui/util.js';
@@ -137,7 +138,8 @@ async function showPath() {
 }
 
 // Вкладка «Повтор»: сколько слов ждут, прогноз на неделю, кнопка «Повторить»
-function showReviewTab() {
+async function showReviewTab() {
+  const course = await loadCourse();
   const due = dueCards(80);
   const st = stats();
   const fc = forecast(7);
@@ -174,6 +176,25 @@ function showReviewTab() {
       </div>
     </section>`;
 
+  // Справочник: грамматика тем, которые уже начаты
+  const started = course.topics.filter((t) => t.grammar && (lessonsDone(t.id) > 0 || theorySeen(t.id)));
+  screenEl.insertAdjacentHTML('beforeend', `
+    <section class="card">
+      <h2>📘 Справочник грамматики</h2>
+      ${started.length
+        ? `<ul class="grammar-index">${started.map((t) => `
+            <li><button data-topic="${esc(t.id)}"><span>${t.emoji}</span>
+              <b>${esc(t.grammar.title)}</b><small>${t.level} · ${esc(t.title)}</small></button></li>`).join('')}</ul>`
+        : '<p>Здесь появится теория тем, которые ты начал проходить.</p>'}
+    </section>`);
+  screenEl.querySelectorAll('.grammar-index button').forEach((b) => {
+    b.onclick = () => {
+      showTopic(b.dataset.topic, () => showTab('review'));
+      const g = screenEl.querySelector('details.grammar');
+      if (g) { g.open = true; g.scrollIntoView({ block: 'start' }); window.scrollBy(0, -70); }
+    };
+  });
+
   const btn = screenEl.querySelector('#review-now');
   if (btn) btn.onclick = () => startReview(due);
 }
@@ -185,11 +206,11 @@ function startReview(cards) {
   window.scrollTo(0, 0);
 }
 
-function showTopic(topicId) {
+function showTopic(topicId, back = () => showTab('path')) {
   app.classList.remove('in-lesson');
   animate();
   renderTopic(screenEl, topicId, {
-    back: () => showTab('path'),
+    back,
     startLesson: showLesson,
   });
   window.scrollTo(0, 0);

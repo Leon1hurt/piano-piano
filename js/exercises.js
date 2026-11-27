@@ -1,6 +1,7 @@
 // ============ Упражнения ============
-// 4 типа:
+// 5 типов:
 //   choice — выбрать перевод из 4 вариантов
+//   gap    — вставить пропущенное (грамматика темы)
 //   type   — вписать слово по-итальянски (мягкая проверка)
 //   build  — собрать фразу из слов
 //   pairs  — соединить пары на скорость
@@ -13,7 +14,7 @@ import { esc } from './ui/util.js';
 import { sayButtons } from './speech.js';
 
 // ---------- Составляем список упражнений для урока ----------
-export function makeExercises(words) {
+export function makeExercises(words, drills = []) {
   const list = [];
 
   // 1) выбор из 4 — для каждого слова, направление чередуем
@@ -21,6 +22,11 @@ export function makeExercises(words) {
 
   // 2) пары на скорость — до 5 слов
   if (words.length >= 3) list.push({ type: 'pairs', words: shuffle([...words]).slice(0, 5) });
+
+  // 2.5) грамматика темы — 3 случайных «вставь пропущенное»
+  shuffle([...drills])
+    .slice(0, 3)
+    .forEach((d) => list.push({ type: 'gap', drill: d }));
 
   // 3) собрать фразу — 2 примера подходящей длины
   shuffle(words.filter(canBuild))
@@ -51,7 +57,7 @@ export function shuffle(arr) {
 
 // ---------- Рисуем упражнение ----------
 export function renderExercise(el, ex, pool, api) {
-  ({ choice, type, build, pairs })[ex.type](el, ex, pool, api);
+  ({ choice, type, build, pairs, gap })[ex.type](el, ex, pool, api);
 }
 
 // Выбор из 4 вариантов
@@ -233,4 +239,41 @@ function pairs(el, ex, pool, api) {
       }
     };
   });
+}
+
+// Вставить пропущенное: фраза с пропуском и 4 варианта
+function gap(el, ex, pool, api) {
+  const d = ex.drill;
+  const options = shuffle([...d.opts]);
+  const [before, after] = d.q.split('___');
+  const full = fillGap(d.q, d.a);
+
+  el.innerHTML = `
+    <p class="ex-task">Вставь пропущенное ${d.hint ? `<span class="pill hint">${esc(d.hint)}</span>` : ''}</p>
+    <div class="ex-prompt gap-q">${esc(before)}<span class="blank" id="blank">?</span>${esc(after)}</div>
+    <p class="gap-ru">${esc(d.ru)}</p>
+    <div class="options">
+      ${options.map((o, i) => `<button class="option" data-i="${i}">${esc(o)}</button>`).join('')}
+    </div>`;
+
+  el.querySelectorAll('.option').forEach((btn) => {
+    btn.onclick = () => {
+      const picked = options[+btn.dataset.i];
+      const ok = picked === d.a;
+      el.querySelectorAll('.option').forEach((b) => {
+        b.disabled = true;
+        if (options[+b.dataset.i] === d.a) b.classList.add('right');
+      });
+      if (!ok) btn.classList.add('wrong');
+      const blank = el.querySelector('#blank');
+      blank.textContent = d.a;
+      blank.classList.add(ok ? 'right' : 'wrong');
+      api.done(ok, { correct: full, say: full });
+    };
+  });
+}
+
+/** Подставляет ответ в пропуск. «l'» и «un'» пишутся слитно со следующим словом: l'orologio */
+export function fillGap(q, a) {
+  return a.endsWith("'") ? q.replace(/___\s*/, a) : q.replace('___', a);
 }

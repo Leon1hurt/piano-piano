@@ -20,28 +20,36 @@
         ["Солнечно / ветрено", "C'è il sole / c'è vento"],
         ["Облачно", "È nuvoloso"]
       ]
-    }
+    },
+    "drills": [
+      {"q": "Oggi ___ caldo.", "a": "fa", "opts": ["fa", "è", "ha", "c'è"], "ru": "Сегодня жарко."},
+      {"q": "___ il sole.", "a": "C'è", "opts": ["C'è", "Fa", "È", "Ha"], "ru": "Светит солнце."},
+      {"q": "___ brutto tempo.", "a": "Fa", "opts": ["Fa", "È", "C'è", "Ha"], "ru": "Плохая погода."},
+      {"q": "Il cielo ___ nuvoloso.", "a": "è", "opts": ["è", "fa", "c'è", "ha"], "ru": "Небо облачное."},
+      {"q": "Prendi l'ombrello, ___!", "a": "piove", "opts": ["piove", "nevica", "fa caldo", "c'è il sole"], "ru": "Возьми зонт, идёт дождь!"},
+      {"q": "In inverno ___.", "a": "nevica", "opts": ["nevica", "piove sempre", "fa caldo", "c'è caldo"], "ru": "Зимой идёт снег."}
+    ]
   },
   "words": [
-    { "it": "il meteo", "ru": "прогноз погоды", "ex": "Che dice il meteo?", "exRu": "Что говорит прогноз?" },
-    { "it": "che tempo fa?", "ru": "какая погода?", "ex": "Che tempo fa a Mosca?", "exRu": "Какая погода в Москве?" },
-    { "it": "fa caldo", "ru": "жарко", "ex": "Oggi fa molto caldo.", "exRu": "Сегодня очень жарко." },
-    { "it": "fa freddo", "ru": "холодно", "ex": "A Mosca fa freddo.", "exRu": "В Москве холодно." },
-    { "it": "fa bel tempo", "ru": "хорошая погода", "ex": "Oggi fa bel tempo.", "exRu": "Сегодня хорошая погода." },
-    { "it": "fa brutto tempo", "ru": "плохая погода", "ex": "Fa brutto tempo, resto a casa.", "exRu": "Плохая погода, я остаюсь дома." },
-    { "it": "c'è il sole", "ru": "светит солнце", "ex": "Che bello, c'è il sole!", "exRu": "Как здорово, солнце!" },
-    { "it": "piove", "ru": "идёт дождь", "ex": "Piove, prendi l'ombrello.", "exRu": "Идёт дождь, возьми зонт." },
-    { "it": "nevica", "ru": "идёт снег", "ex": "A dicembre nevica.", "exRu": "В декабре идёт снег." },
-    { "it": "c'è vento", "ru": "ветрено", "ex": "Oggi c'è vento.", "exRu": "Сегодня ветрено." },
-    { "it": "è nuvoloso", "ru": "облачно", "ex": "Il cielo è nuvoloso.", "exRu": "Небо облачное." },
-    { "it": "la pioggia", "ru": "дождь", "ex": "Amo la pioggia.", "exRu": "Я люблю дождь." },
-    { "it": "la neve", "ru": "снег", "ex": "La neve è bianca.", "exRu": "Снег белый." },
-    { "it": "il vento", "ru": "ветер", "ex": "Il vento è forte.", "exRu": "Ветер сильный." },
-    { "it": "il sole", "ru": "солнце", "ex": "Il sole è caldo.", "exRu": "Солнце тёплое." },
-    { "it": "la nuvola", "ru": "облако, туча", "ex": "Una nuvola grigia.", "exRu": "Серая туча." },
-    { "it": "il cielo", "ru": "небо", "ex": "Il cielo è azzurro.", "exRu": "Небо голубое." },
-    { "it": "la temperatura", "ru": "температура", "ex": "La temperatura è bassa.", "exRu": "Температура низкая." },
-    { "it": "il grado", "ru": "градус", "ex": "Ci sono venti gradi.", "exRu": "Сейчас двадцать градусов." },
-    { "it": "forte", "ru": "сильный", "ex": "Piove forte.", "exRu": "Сильный дождь." }
+    {"it": "il meteo", "ru": "прогноз погоды", "ex": "Che dice il meteo?", "exRu": "Что говорит прогноз?"},
+    {"it": "che tempo fa?", "ru": "какая погода?", "ex": "Che tempo fa a Mosca?", "exRu": "Какая погода в Москве?"},
+    {"it": "fa caldo", "ru": "жарко", "ex": "Oggi fa molto caldo.", "exRu": "Сегодня очень жарко."},
+    {"it": "fa freddo", "ru": "холодно", "ex": "A Mosca fa freddo.", "exRu": "В Москве холодно."},
+    {"it": "fa bel tempo", "ru": "хорошая погода", "ex": "Oggi fa bel tempo.", "exRu": "Сегодня хорошая погода."},
+    {"it": "fa brutto tempo", "ru": "плохая погода", "ex": "Fa brutto tempo, resto a casa.", "exRu": "Плохая погода, я остаюсь дома."},
+    {"it": "c'è il sole", "ru": "светит солнце", "ex": "Che bello, c'è il sole!", "exRu": "Как здорово, солнце!"},
+    {"it": "piove", "ru": "идёт дождь", "ex": "Piove, prendi l'ombrello.", "exRu": "Идёт дождь, возьми зонт."},
+    {"it": "nevica", "ru": "идёт снег", "ex": "A dicembre nevica.", "exRu": "В декабре идёт снег."},
+    {"it": "c'è vento", "ru": "ветрено", "ex": "Oggi c'è vento.", "exRu": "Сегодня ветрено."},
+    {"it": "è nuvoloso", "ru": "облачно", "ex": "Il cielo è nuvoloso.", "exRu": "Небо облачное."},
+    {"it": "la pioggia", "ru": "дождь", "ex": "Amo la pioggia.", "exRu": "Я люблю дождь."},
+    {"it": "la neve", "ru": "снег", "ex": "La neve è bianca.", "exRu": "Снег белый."},
+    {"it": "il vento", "ru": "ветер", "ex": "Il vento è forte.", "exRu": "Ветер сильный."},
+    {"it": "il sole", "ru": "солнце", "ex": "Il sole è caldo.", "exRu": "Солнце тёплое."},
+    {"it": "la nuvola", "ru": "облако, туча", "ex": "Una nuvola grigia.", "exRu": "Серая туча."},
+    {"it": "il cielo", "ru": "небо", "ex": "Il cielo è azzurro.", "exRu": "Небо голубое."},
+    {"it": "la temperatura", "ru": "температура", "ex": "La temperatura è bassa.", "exRu": "Температура низкая."},
+    {"it": "il grado", "ru": "градус", "ex": "Ci sono venti gradi.", "exRu": "Сейчас двадцать градусов."},
+    {"it": "forte", "ru": "сильный", "ex": "Piove forte.", "exRu": "Сильный дождь."}
   ]
 }

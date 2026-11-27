@@ -17,31 +17,39 @@
         ["Как дела?", "come stai?", "come sta?"],
         ["Извини(те)", "scusa", "scusi"]
       ]
-    }
+    },
+    "drills": [
+      {"q": "___, signora Rossi! Come sta?", "a": "Buongiorno", "opts": ["Buongiorno", "Ciao", "Buonanotte", "Prego"], "ru": "Здравствуйте, синьора Росси! Как Ваши дела?"},
+      {"q": "Ciao Marco, come ___?", "a": "stai", "opts": ["stai", "sta", "sto", "stanno"], "ru": "Привет, Марко, как дела?", "hint": "на «ты»"},
+      {"q": "Buongiorno, professore, come ___?", "a": "sta", "opts": ["sta", "stai", "sto", "state"], "ru": "Здравствуйте, профессор, как Ваши дела?", "hint": "на «Вы»"},
+      {"q": "___, dov'è la stazione?", "a": "Scusi", "opts": ["Scusi", "Scusa", "Grazie", "Prego"], "ru": "Извините, где вокзал? (незнакомому)", "hint": "на «Вы»"},
+      {"q": "— Grazie! — ___!", "a": "Prego", "opts": ["Prego", "Grazie", "Scusi", "Ciao"], "ru": "— Спасибо! — Пожалуйста!"},
+      {"q": "Un tè, ___.", "a": "per favore", "opts": ["per favore", "prego", "piacere", "benvenuto"], "ru": "Чай, пожалуйста."}
+    ]
   },
   "words": [
-    { "it": "ciao", "ru": "привет; пока", "ex": "Ciao, Anna!", "exRu": "Привет, Анна!" },
-    { "it": "buongiorno", "ru": "доброе утро; добрый день", "ex": "Buongiorno, signora!", "exRu": "Здравствуйте, синьора!" },
-    { "it": "buonasera", "ru": "добрый вечер", "ex": "Buonasera a tutti!", "exRu": "Добрый вечер всем!" },
-    { "it": "buonanotte", "ru": "спокойной ночи", "ex": "Buonanotte, a domani!", "exRu": "Спокойной ночи, до завтра!" },
-    { "it": "arrivederci", "ru": "до свидания", "ex": "Arrivederci e grazie!", "exRu": "До свидания и спасибо!" },
-    { "it": "a presto", "ru": "до скорого", "ex": "Ciao, a presto!", "exRu": "Пока, до скорого!" },
-    { "it": "a domani", "ru": "до завтра", "ex": "Ciao Marco, a domani!", "exRu": "Пока, Марко, до завтра!" },
-    { "it": "grazie", "ru": "спасибо", "ex": "Grazie mille!", "exRu": "Большое спасибо!" },
-    { "it": "prego", "ru": "пожалуйста (в ответ на «спасибо»)", "ex": "— Grazie! — Prego!", "exRu": "— Спасибо! — Пожалуйста!" },
-    { "it": "per favore", "ru": "пожалуйста (просьба)", "ex": "Un tè, per favore.", "exRu": "Чай, пожалуйста." },
-    { "it": "scusa", "ru": "извини", "ex": "Scusa, sono in ritardo.", "exRu": "Извини, я опаздываю." },
-    { "it": "scusi", "ru": "извините (на «Вы»)", "ex": "Scusi, dov'è la stazione?", "exRu": "Извините, где вокзал?" },
-    { "it": "sì", "ru": "да", "ex": "Sì, grazie.", "exRu": "Да, спасибо." },
-    { "it": "no", "ru": "нет", "ex": "No, grazie.", "exRu": "Нет, спасибо." },
-    { "it": "come stai?", "ru": "как дела? (на «ты»)", "ex": "Ciao Luca, come stai?", "exRu": "Привет, Лука, как дела?" },
-    { "it": "come sta?", "ru": "как Ваши дела?", "ex": "Buongiorno, signor Rossi, come sta?", "exRu": "Здравствуйте, синьор Росси, как Ваши дела?" },
-    { "it": "bene", "ru": "хорошо", "ex": "Sto bene, grazie.", "exRu": "У меня всё хорошо, спасибо." },
-    { "it": "male", "ru": "плохо", "ex": "Oggi sto male.", "exRu": "Сегодня мне плохо." },
-    { "it": "così così", "ru": "так себе", "ex": "— Come stai? — Così così.", "exRu": "— Как дела? — Так себе." },
-    { "it": "e tu?", "ru": "а ты?", "ex": "Bene, e tu?", "exRu": "Хорошо, а ты?" },
-    { "it": "piacere", "ru": "очень приятно", "ex": "Piacere, sono Marta.", "exRu": "Очень приятно, я Марта." },
-    { "it": "benvenuto", "ru": "добро пожаловать", "ex": "Benvenuto in Italia!", "exRu": "Добро пожаловать в Италию!" },
-    { "it": "la signora", "ru": "госпожа, синьора", "ex": "Buonasera, signora Bianchi.", "exRu": "Добрый вечер, синьора Бьянки." }
+    {"it": "ciao", "ru": "привет; пока", "ex": "Ciao, Anna!", "exRu": "Привет, Анна!"},
+    {"it": "buongiorno", "ru": "доброе утро; добрый день", "ex": "Buongiorno, signora!", "exRu": "Здравствуйте, синьора!"},
+    {"it": "buonasera", "ru": "добрый вечер", "ex": "Buonasera a tutti!", "exRu": "Добрый вечер всем!"},
+    {"it": "buonanotte", "ru": "спокойной ночи", "ex": "Buonanotte, a domani!", "exRu": "Спокойной ночи, до завтра!"},
+    {"it": "arrivederci", "ru": "до свидания", "ex": "Arrivederci e grazie!", "exRu": "До свидания и спасибо!"},
+    {"it": "a presto", "ru": "до скорого", "ex": "Ciao, a presto!", "exRu": "Пока, до скорого!"},
+    {"it": "a domani", "ru": "до завтра", "ex": "Ciao Marco, a domani!", "exRu": "Пока, Марко, до завтра!"},
+    {"it": "grazie", "ru": "спасибо", "ex": "Grazie mille!", "exRu": "Большое спасибо!"},
+    {"it": "prego", "ru": "пожалуйста (в ответ на «спасибо»)", "ex": "— Grazie! — Prego!", "exRu": "— Спасибо! — Пожалуйста!"},
+    {"it": "per favore", "ru": "пожалуйста (просьба)", "ex": "Un tè, per favore.", "exRu": "Чай, пожалуйста."},
+    {"it": "scusa", "ru": "извини", "ex": "Scusa, sono in ritardo.", "exRu": "Извини, я опаздываю."},
+    {"it": "scusi", "ru": "извините (на «Вы»)", "ex": "Scusi, dov'è la stazione?", "exRu": "Извините, где вокзал?"},
+    {"it": "sì", "ru": "да", "ex": "Sì, grazie.", "exRu": "Да, спасибо."},
+    {"it": "no", "ru": "нет", "ex": "No, grazie.", "exRu": "Нет, спасибо."},
+    {"it": "come stai?", "ru": "как дела? (на «ты»)", "ex": "Ciao Luca, come stai?", "exRu": "Привет, Лука, как дела?"},
+    {"it": "come sta?", "ru": "как Ваши дела?", "ex": "Buongiorno, signor Rossi, come sta?", "exRu": "Здравствуйте, синьор Росси, как Ваши дела?"},
+    {"it": "bene", "ru": "хорошо", "ex": "Sto bene, grazie.", "exRu": "У меня всё хорошо, спасибо."},
+    {"it": "male", "ru": "плохо", "ex": "Oggi sto male.", "exRu": "Сегодня мне плохо."},
+    {"it": "così così", "ru": "так себе", "ex": "— Come stai? — Così così.", "exRu": "— Как дела? — Так себе."},
+    {"it": "e tu?", "ru": "а ты?", "ex": "Bene, e tu?", "exRu": "Хорошо, а ты?"},
+    {"it": "piacere", "ru": "очень приятно", "ex": "Piacere, sono Marta.", "exRu": "Очень приятно, я Марта."},
+    {"it": "benvenuto", "ru": "добро пожаловать", "ex": "Benvenuto in Italia!", "exRu": "Добро пожаловать в Италию!"},
+    {"it": "la signora", "ru": "госпожа, синьора", "ex": "Buonasera, signora Bianchi.", "exRu": "Добрый вечер, синьора Бьянки."}
   ]
 }

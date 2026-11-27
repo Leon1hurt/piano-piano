@@ -19,28 +19,37 @@
         ["ж.р.", "la penna", "le penne"],
         ["ж.р. (гласная)", "l'amica", "le amiche"]
       ]
-    }
+    },
+    "drills": [
+      {"q": "___ libro", "a": "il", "opts": ["il", "lo", "la", "l'"], "ru": "книга", "hint": "артикль"},
+      {"q": "___ zaino", "a": "lo", "opts": ["lo", "il", "la", "l'"], "ru": "рюкзак", "hint": "артикль"},
+      {"q": "___ orologio", "a": "l'", "opts": ["l'", "il", "lo", "la"], "ru": "часы", "hint": "артикль"},
+      {"q": "___ penna", "a": "la", "opts": ["la", "il", "lo", "le"], "ru": "ручка", "hint": "артикль"},
+      {"q": "___ libri", "a": "i", "opts": ["i", "gli", "le", "il"], "ru": "книги", "hint": "артикль"},
+      {"q": "___ zaini", "a": "gli", "opts": ["gli", "i", "le", "lo"], "ru": "рюкзаки", "hint": "артикль"},
+      {"q": "___ chiavi", "a": "le", "opts": ["le", "la", "i", "gli"], "ru": "ключи", "hint": "артикль"}
+    ]
   },
   "words": [
-    { "it": "il libro", "ru": "книга", "ex": "Il libro è qui.", "exRu": "Книга здесь." },
-    { "it": "la penna", "ru": "ручка", "ex": "Dov'è la penna?", "exRu": "Где ручка?" },
-    { "it": "il telefono", "ru": "телефон", "ex": "Il telefono è lì.", "exRu": "Телефон там." },
-    { "it": "la borsa", "ru": "сумка", "ex": "La borsa è nuova.", "exRu": "Сумка новая." },
-    { "it": "lo zaino", "ru": "рюкзак", "ex": "Lo zaino è qui.", "exRu": "Рюкзак здесь." },
-    { "it": "l'orologio", "ru": "часы", "ex": "L'orologio è bello.", "exRu": "Часы красивые." },
-    { "it": "la chiave", "ru": "ключ", "ex": "Dov'è la chiave?", "exRu": "Где ключ?" },
-    { "it": "il quaderno", "ru": "тетрадь", "ex": "Il quaderno è lì.", "exRu": "Тетрадь там." },
-    { "it": "la sedia", "ru": "стул", "ex": "La sedia è qui.", "exRu": "Стул здесь." },
-    { "it": "il tavolo", "ru": "стол", "ex": "Il libro è sul tavolo.", "exRu": "Книга на столе." },
-    { "it": "la finestra", "ru": "окно", "ex": "La finestra è aperta.", "exRu": "Окно открыто." },
-    { "it": "la porta", "ru": "дверь", "ex": "La porta è chiusa.", "exRu": "Дверь закрыта." },
-    { "it": "lo specchio", "ru": "зеркало", "ex": "Lo specchio è grande.", "exRu": "Зеркало большое." },
-    { "it": "il computer", "ru": "компьютер", "ex": "Il computer è nuovo.", "exRu": "Компьютер новый." },
-    { "it": "la lampada", "ru": "лампа", "ex": "La lampada è lì.", "exRu": "Лампа там." },
-    { "it": "l'ombrello", "ru": "зонт", "ex": "Dov'è l'ombrello?", "exRu": "Где зонт?" },
-    { "it": "la foto", "ru": "фото (ж.р.)", "ex": "La foto è bella.", "exRu": "Фото красивое." },
-    { "it": "qui", "ru": "здесь", "ex": "Sono qui!", "exRu": "Я здесь!" },
-    { "it": "lì", "ru": "там", "ex": "La chiave è lì.", "exRu": "Ключ там." },
-    { "it": "dov'è?", "ru": "где (находится)?", "ex": "Dov'è il telefono?", "exRu": "Где телефон?" }
+    {"it": "il libro", "ru": "книга", "ex": "Il libro è qui.", "exRu": "Книга здесь."},
+    {"it": "la penna", "ru": "ручка", "ex": "Dov'è la penna?", "exRu": "Где ручка?"},
+    {"it": "il telefono", "ru": "телефон", "ex": "Il telefono è lì.", "exRu": "Телефон там."},
+    {"it": "la borsa", "ru": "сумка", "ex": "La borsa è nuova.", "exRu": "Сумка новая."},
+    {"it": "lo zaino", "ru": "рюкзак", "ex": "Lo zaino è qui.", "exRu": "Рюкзак здесь."},
+    {"it": "l'orologio", "ru": "часы", "ex": "L'orologio è bello.", "exRu": "Часы красивые."},
+    {"it": "la chiave", "ru": "ключ", "ex": "Dov'è la chiave?", "exRu": "Где ключ?"},
+    {"it": "il quaderno", "ru": "тетрадь", "ex": "Il quaderno è lì.", "exRu": "Тетрадь там."},
+    {"it": "la sedia", "ru": "стул", "ex": "La sedia è qui.", "exRu": "Стул здесь."},
+    {"it": "il tavolo", "ru": "стол", "ex": "Il libro è sul tavolo.", "exRu": "Книга на столе."},
+    {"it": "la finestra", "ru": "окно", "ex": "La finestra è aperta.", "exRu": "Окно открыто."},
+    {"it": "la porta", "ru": "дверь", "ex": "La porta è chiusa.", "exRu": "Дверь закрыта."},
+    {"it": "lo specchio", "ru": "зеркало", "ex": "Lo specchio è grande.", "exRu": "Зеркало большое."},
+    {"it": "il computer", "ru": "компьютер", "ex": "Il computer è nuovo.", "exRu": "Компьютер новый."},
+    {"it": "la lampada", "ru": "лампа", "ex": "La lampada è lì.", "exRu": "Лампа там."},
+    {"it": "l'ombrello", "ru": "зонт", "ex": "Dov'è l'ombrello?", "exRu": "Где зонт?"},
+    {"it": "la foto", "ru": "фото (ж.р.)", "ex": "La foto è bella.", "exRu": "Фото красивое."},
+    {"it": "qui", "ru": "здесь", "ex": "Sono qui!", "exRu": "Я здесь!"},
+    {"it": "lì", "ru": "там", "ex": "La chiave è lì.", "exRu": "Ключ там."},
+    {"it": "dov'è?", "ru": "где (находится)?", "ex": "Dov'è il telefono?", "exRu": "Где телефон?"}
   ]
 }
