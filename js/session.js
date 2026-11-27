@@ -1,0 +1,116 @@
+// ============ Занятие дня ============
+// Приложение само собирает занятие:
+//   будни    (20–30 мин): повторение до 40 слов + 1 новый урок
+//   выходные (1,5–2 ч):   повторение до 80 слов + 3 новых урока
+// Сначала всегда повторение (пока свежая голова), потом новое.
+import { loadCourse } from './content.js';
+import { lessonsDone } from './storage.js';
+import { dueCards, isWeekend, todayLog, logToday } from './srs.js';
+import { renderReview } from './ui/review.js';
+import { renderLesson } from './ui/lesson.js';
+import { esc } from './ui/util.js';
+
+const PLANS = {
+  weekday: { name: 'Будний день', reviews: 40, lessons: 1 },
+  weekend: { name: 'Выходной', reviews: 80, lessons: 3 },
+};
+
+/** Составляет план на сегодня */
+export async function planToday() {
+  const course = await loadCourse();
+  const kind = isWeekend() ? 'weekend' : 'weekday';
+  const p = PLANS[kind];
+  const reviews = dueCards(p.reviews);
+  const lessons = nextLessons(course, p.lessons);
+  const minutes = Math.round(reviews.length * 0.25 + lessons.length * 6);
+  return { kind, name: p.name, reviews, lessons, minutes, done: todayLog().session };
+}
+
+/** Следующие n уроков по порядку курса (могут перейти в следующую тему) */
+export function nextLessons(course, n) {
+  const out = [];
+  for (const t of course.topics) {
+    for (let i = lessonsDone(t.id); i < t.lessons.length && out.length < n; i++) {
+      out.push({ topic: t, index: i });
+    }
+    if (out.length >= n) break;
+  }
+  return out;
+}
+
+/**
+ * Проводит занятие по плану: шаг за шагом.
+ * exit — вернуться на главный экран.
+ */
+export function runSession(el, plan, { exit, onStep }) {
+  const steps = [];
+  if (plan.reviews.length) steps.push({ kind: 'review' });
+  plan.lessons.forEach((l) => steps.push({ kind: 'lesson', ...l }));
+
+  function run(i) {
+    onStep?.();
+    window.scrollTo(0, 0);
+    if (i >= steps.length) return summary();
+    const s = steps[i];
+    const next = () => run(i + 1);
+    if (s.kind === 'review') renderReview(el, plan.reviews, { close: exit, finished: next });
+    else renderLesson(el, s.topic.id, s.index, { close: exit, finished: next });
+  }
+
+  function summary() {
+    logToday('session', true);
+    const log = todayLog();
+    el.innerHTML = `
+      <section class="card hero finish">
+        <div class="big">🏆</div>
+        <h2>Занятие на сегодня выполнено!</h2>
+        <p>Повторено слов: <b>${log.reviewed}</b><br>Новых слов: <b>${log.learned}</b></p>
+        <p class="muted" style="margin-top:10px">${
+          plan.kind === 'weekend' ? 'Отличный выходной — buon fine settimana! ☀️' : 'A domani — до завтра! 👋'
+        }</p>
+        <button class="btn" id="home">На главную</button>
+      </section>
+      <div class="confetti" aria-hidden="true">${'<i></i>'.repeat(24)}</div>`;
+    el.querySelector('#home').onclick = exit;
+  }
+
+  run(0);
+}
+
+/** Карточка «Занятие дня» для главного экрана */
+export function sessionCardHTML(plan) {
+  if (plan.done) {
+    return `
+      <section class="card session done">
+        <div class="session-head"><span class="pill">✅ Сегодня</span></div>
+        <h2>Занятие выполнено — bravo!</h2>
+        <p>Можно отдохнуть, а можно ещё немного:</p>
+        ${plan.lessons.length ? `<button class="btn" id="extra-lesson">Ещё один урок</button>` : ''}
+        ${plan.reviews.length ? `<button class="btn secondary" id="extra-review">Повторить ${plan.reviews.length} слов</button>` : ''}
+      </section>`;
+  }
+  const parts = [];
+  if (plan.reviews.length) parts.push(`🔁 Повторить: <b>${plan.reviews.length}</b> ${plural(plan.reviews.length, 'слово', 'слова', 'слов')}`);
+  if (plan.lessons.length) {
+    const first = plan.lessons[0].topic;
+    parts.push(`✨ Новое: <b>${plan.lessons.length}</b> ${plural(plan.lessons.length, 'урок', 'урока', 'уроков')} · ${first.emoji} ${esc(first.title)}`);
+  }
+  if (!parts.length) parts.push('Все уроки пройдены и всё повторено. Новые уроки скоро появятся!');
+  return `
+    <section class="card session">
+      <div class="session-head">
+        <span class="pill">${plan.kind === 'weekend' ? '☀️' : '📅'} ${plan.name}</span>
+        ${plan.minutes ? `<span class="muted">~${plan.minutes} мин</span>` : ''}
+      </div>
+      <h2>Занятие дня</h2>
+      <ul class="session-parts">${parts.map((p) => `<li>${p}</li>`).join('')}</ul>
+      ${plan.reviews.length || plan.lessons.length ? `<button class="btn" id="start-session">Начать занятие</button>` : ''}
+    </section>`;
+}
+
+export function plural(n, one, few, many) {
+  const m10 = n % 10, m100 = n % 100;
+  if (m10 === 1 && m100 !== 11) return one;
+  if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return few;
+  return many;
+}

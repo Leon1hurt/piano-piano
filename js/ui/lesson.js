@@ -6,12 +6,18 @@
 import { findTopic, wordsUpTo } from '../content.js';
 import { completeLesson } from '../storage.js';
 import { makeExercises, renderExercise } from '../exercises.js';
+import { addNewWords, logToday } from '../srs.js';
 import { playCorrect, playWrong, playFinish } from '../sound.js';
+import { showFeedback } from './feedback.js';
 import { esc } from './util.js';
 
 const LIVES = 5;
 
-export function renderLesson(el, topicId, lessonIndex, { close }) {
+/**
+ * close    — выйти из урока (крестик или «Выйти»)
+ * finished — урок пройден, нажали «Продолжить» (если не задано — то же, что close)
+ */
+export function renderLesson(el, topicId, lessonIndex, { close, finished = close }) {
   const topic = findTopic(topicId);
   const words = topic.lessons[lessonIndex];
   const pool = wordsUpTo(topicId);
@@ -47,13 +53,14 @@ export function renderLesson(el, topicId, lessonIndex, { close }) {
   }
 
   // ---------- Часть 2: упражнения ----------
-  let queue, lives, done, mistakes;
+  let queue, lives, done, mistakes, hardWords;
 
   function startExercises() {
     queue = makeExercises(words);
     lives = LIVES;
     done = 0;
     mistakes = 0;
+    hardWords = new Set(); // слова с ошибками — их повторим пораньше
     drawExercise();
   }
 
@@ -85,9 +92,14 @@ export function renderLesson(el, topicId, lessonIndex, { close }) {
           playCorrect();
         } else {
           loseLife();
+          if (ex.word) hardWords.add(ex.word.it);
           if (ex.type !== 'pairs') queue.push(ex); // повторим в конце урока
         }
-        showFeedback(ok, info);
+        el.querySelector('.bar > div').style.width = `${progress() * 100}%`;
+        showFeedback(el.querySelector('#feedback'), ok, info, {
+          button: lives === 0 ? 'Ох…' : 'Дальше',
+          onNext: () => (lives === 0 ? fail() : drawExercise()),
+        });
       },
     });
   }
@@ -105,24 +117,11 @@ export function renderLesson(el, topicId, lessonIndex, { close }) {
     }
   }
 
-  function showFeedback(ok, { correct, note } = {}) {
-    const fb = el.querySelector('#feedback');
-    fb.hidden = false;
-    fb.className = `feedback ${ok ? 'ok' : 'bad'}`;
-    fb.innerHTML = `
-      <div class="fb-title">${ok ? pick(['Верно! 🎉', 'Bravo! 👏', 'Perfetto! ✨', 'Esatto! 💪']) : 'Не совсем 😕'}</div>
-      ${!ok && correct ? `<div class="fb-correct">Правильно: <b>${esc(correct)}</b></div>` : ''}
-      ${note ? `<div class="fb-note">${esc(note)}</div>` : ''}
-      <button class="btn ${ok ? '' : 'secondary'}" id="go">${lives === 0 ? 'Ох…' : 'Дальше'}</button>`;
-    el.querySelector('.bar > div').style.width = `${progress() * 100}%`;
-    const go = el.querySelector('#go');
-    go.focus();
-    go.onclick = () => (lives === 0 ? fail() : drawExercise());
-  }
-
   // ---------- Конец урока ----------
   function finish() {
     completeLesson(topicId, lessonIndex);
+    addNewWords(topicId, words, hardWords); // слова уходят в интервальное повторение
+    logToday('learned', words.length);
     playFinish();
     el.innerHTML = `
       <section class="card hero finish">
@@ -131,10 +130,11 @@ export function renderLesson(el, topicId, lessonIndex, { close }) {
         <p>Урок пройден: +${words.length} слов.<br>
            ${mistakes === 0 ? 'Без единой ошибки — perfetto! ⭐' : `Жизней осталось: ${'❤️'.repeat(lives)}`}</p>
         <ul class="word-list">${words.map((w) => `<li><b>${esc(w.it)}</b><span>${esc(w.ru)}</span></li>`).join('')}</ul>
+        <p class="muted">Эти слова появятся в повторении завтра 🔁</p>
         <button class="btn" id="done">Продолжить</button>
       </section>
       <div class="confetti" aria-hidden="true">${'<i></i>'.repeat(24)}</div>`;
-    el.querySelector('#done').onclick = close;
+    el.querySelector('#done').onclick = finished;
   }
 
   function fail() {
@@ -154,7 +154,7 @@ export function renderLesson(el, topicId, lessonIndex, { close }) {
 }
 
 // ---------- Помощники ----------
-function header(pct, lives) {
+export function header(pct, lives) {
   return `
     <div class="lesson-top">
       <button class="icon-btn" id="close" aria-label="Закрыть урок">✕</button>
@@ -165,8 +165,4 @@ function header(pct, lives) {
 
 function heartsHTML(n) {
   return `❤️ <b>${n}</b>`;
-}
-
-function pick(arr) {
-  return arr[Math.floor(Math.random() * arr.length)];
 }

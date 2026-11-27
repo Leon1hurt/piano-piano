@@ -67,3 +67,14 @@ export function wordsUpTo(topicId) {
   const i = course.topics.findIndex((t) => t.id === topicId);
   return course.topics.slice(0, i + 1).flatMap((t) => t.words);
 }
+
+/** Найти слово по теме и итальянскому написанию (для карточек повторения) */
+export function findWord(topicId, it) {
+  return findTopic(topicId)?.words.find((w) => w.it === it);
+}
+
+/** Слова для неправильных вариантов при повторении: всё до самой дальней из тем */
+export function poolFor(topicIds) {
+  const last = Math.max(...topicIds.map((id) => course.topics.findIndex((t) => t.id === id)));
+  return course.topics.slice(0, last + 1).flatMap((t) => t.words);
+}

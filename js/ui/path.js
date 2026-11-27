@@ -50,6 +50,9 @@ export async function renderPath(el, { openTopic }) {
     };
   });
 
-  // Прокрутить к текущей теме, чтобы не листать каждый раз
-  el.querySelector('.node.current')?.scrollIntoView({ block: 'center' });
+  // Прокрутить к текущей теме, только если она ниже экрана (иначе не прячем «Занятие дня»)
+  const current = el.querySelector('.node.current');
+  if (current && current.getBoundingClientRect().bottom > window.innerHeight - 100) {
+    current.scrollIntoView({ block: 'center' });
+  }
 }

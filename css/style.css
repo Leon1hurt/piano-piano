@@ -556,3 +556,25 @@ button { font: inherit; color: inherit; }
 
 @keyframes slide-up { from { transform: translateY(100%); } to { transform: none; } }
 .btn:disabled { opacity: .45; cursor: default; transform: none; }
+
+/* =====================================================
+   Шаг 4: занятие дня, повторение
+   ===================================================== */
+
+.session { border-color: var(--tomato); }
+.session.done { border-color: var(--basil); }
+.session-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.session-parts { list-style: none; margin: 10px 0 0; padding: 0; line-height: 1.9; }
+.session p { margin-top: 4px; }
+
+.stat-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 12px; text-align: center; }
+.stat-row b { display: block; font-size: 28px; font-weight: 900; color: var(--tomato); }
+.stat-row small { color: var(--muted); font-weight: 700; }
+
+.forecast { display: flex; justify-content: space-between; align-items: flex-end; gap: 6px; height: 130px; margin-top: 14px; }
+.fc-col { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 4px; height: 100%; }
+.fc-bar { width: 100%; max-width: 34px; min-height: 4px; border-radius: 8px 8px 4px 4px; background: var(--sky); }
+.fc-col:first-child .fc-bar { background: var(--tomato); }
+.fc-n { font-size: 13px; font-weight: 800; }
+.fc-col small { color: var(--muted); font-weight: 700; font-size: 12px; }
+.loading { text-align: center; color: var(--muted); font-weight: 700; margin-top: 30vh; }

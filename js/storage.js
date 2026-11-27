@@ -8,6 +8,8 @@ const KEY = 'piano-piano-progress';
 const EMPTY = {
   version: 1,
   lessonsDone: {}, // { 'a1/05-famiglia': 2 } — сколько уроков темы пройдено
+  srs: {},         // карточки интервального повторения (см. srs.js)
+  log: {},         // дневник занятий: { '2026-11-28': { learned: 6, reviewed: 20, session: true } }
   settings: {
     sounds: true, // звуки за правильный/неправильный ответ
   },
@@ -16,20 +18,26 @@ const EMPTY = {
 let state = load();
 
 function load() {
+  const fresh = structuredClone(EMPTY);
   try {
     const saved = JSON.parse(localStorage.getItem(KEY)) || {};
-    return { ...EMPTY, ...saved, settings: { ...EMPTY.settings, ...saved.settings } };
+    return { ...fresh, ...saved, settings: { ...fresh.settings, ...saved.settings } };
   } catch {
-    return structuredClone(EMPTY);
+    return fresh;
   }
 }
 
-function save() {
+export function save() {
   try {
     localStorage.setItem(KEY, JSON.stringify(state));
   } catch (err) {
     console.warn('Не удалось сохранить прогресс:', err);
   }
+}
+
+/** Прямой доступ к данным — для srs.js. После изменений нужно вызвать save(). */
+export function data() {
+  return state;
 }
 
 /** Сколько уроков темы пройдено */

@@ -1,11 +1,12 @@
 // ============ Piano piano: запуск и переключение экранов ============
-import { loadCourse, topicStatus } from './content.js';
-import { lessonsDone, getSetting, setSetting } from './storage.js';
+import { getSetting, setSetting } from './storage.js';
 import { playCorrect } from './sound.js';
+import { dueCards, forecast, stats, addDays, today } from './srs.js';
+import { planToday, runSession, sessionCardHTML, plural } from './session.js';
 import { renderPath } from './ui/path.js';
 import { renderTopic } from './ui/topic.js';
 import { renderLesson } from './ui/lesson.js';
-import { esc } from './ui/util.js';
+import { renderReview } from './ui/review.js';
 
 const screenEl = document.getElementById('screen');
 const app = document.querySelector('.app');
@@ -18,7 +19,7 @@ const isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent);
 // ---------- Вкладки нижнего меню ----------
 const tabs = {
   path: showPath,
-  review: () => placeholder('🔁', 'Повторение', 'Здесь будут карточки для интервального повторения (шаг 4).'),
+  review: showReviewTab,
   progress: () => placeholder('📈', 'Прогресс', 'Здесь будут серия дней, выученные слова и график к B2 (шаг 6).'),
   settings: showSettings,
 };
@@ -45,6 +46,7 @@ function showTab(name) {
   document.querySelectorAll('.tab').forEach((t) => t.classList.toggle('active', t.dataset.tab === name));
   history.replaceState(null, '', `#${name}`); // при обновлении страницы останемся на той же вкладке
   animate();
+  window.scrollTo(0, 0);
   tabs[name]();
 }
 
@@ -52,30 +54,71 @@ document.querySelectorAll('.tab').forEach((t) => (t.onclick = () => showTab(t.da
 
 // ---------- Экраны ----------
 async function showPath() {
-  const course = await loadCourse();
-  const current = course.topics.find((t) => topicStatus(t) === 'current');
-
+  if (!screenEl.innerHTML.trim()) screenEl.innerHTML = '<p class="loading">🐌 Загружаю уроки…</p>';
+  const plan = await planToday();
   screenEl.innerHTML = `
     ${!isInstalled && isIOS ? installHint() : ''}
-    ${
-      current
-        ? `<section class="card continue">
-             <div class="continue-emoji">${current.emoji}</div>
-             <div class="continue-text">
-               <small>Продолжить · ${current.level}</small>
-               <b>${esc(current.title)}</b>
-               <span>Урок ${lessonsDone(current.id) + 1} из ${current.lessons.length}</span>
-             </div>
-             <button class="btn small" id="continue">▶</button>
-           </section>`
-        : ''
-    }
+    ${sessionCardHTML(plan)}
     <div id="map"></div>`;
 
-  if (current) {
-    screenEl.querySelector('#continue').onclick = () => showLesson(current.id, lessonsDone(current.id));
-  }
+  const on = (id, fn) => { const b = screenEl.querySelector(id); if (b) b.onclick = fn; };
+  on('#start-session', () => {
+    app.classList.add('in-lesson');
+    runSession(screenEl, plan, { exit: () => showTab('path'), onStep: animate });
+  });
+  on('#extra-lesson', () => showLesson(plan.lessons[0].topic.id, plan.lessons[0].index, () => showTab('path')));
+  on('#extra-review', () => startReview(dueCards(80)));
+
   await renderPath(screenEl.querySelector('#map'), { openTopic: showTopic });
+}
+
+// Вкладка «Повтор»: сколько слов ждут, прогноз на неделю, кнопка «Повторить»
+function showReviewTab() {
+  const due = dueCards(80);
+  const st = stats();
+  const fc = forecast(7);
+  const max = Math.max(1, ...fc);
+  const dayName = (i) => (i === 0 ? 'сег' : i === 1 ? 'завт' : new Date(`${addDays(today(), i)}T12:00`).toLocaleDateString('ru-RU', { weekday: 'short' }));
+
+  screenEl.innerHTML = `
+    <section class="card hero">
+      <div class="big">🔁</div>
+      <h2>${due.length ? `Пора повторить ${due.length} ${plural(due.length, 'слово', 'слова', 'слов')}` : 'Сегодня повторять нечего 🎉'}</h2>
+      <p>${due.length ? 'Повторение по интервалам: слово возвращается, когда ты начинаешь его забывать.' : st.total ? 'Все слова повторены вовремя. Загляни завтра!' : 'Пройди первый урок — и слова появятся здесь.'}</p>
+      ${due.length ? '<button class="btn" id="review-now">Повторить сейчас</button>' : ''}
+    </section>
+
+    <section class="card">
+      <h2>Мои слова</h2>
+      <div class="stat-row">
+        <div><b>${st.total}</b><small>всего</small></div>
+        <div><b>${st.learning}</b><small>учу</small></div>
+        <div><b>${st.solid}</b><small>знаю твёрдо</small></div>
+      </div>
+      <p class="muted" style="margin-top:8px">«Знаю твёрдо» — следующий повтор не раньше чем через 3 недели.</p>
+    </section>
+
+    <section class="card">
+      <h2>Прогноз на неделю</h2>
+      <div class="forecast">
+        ${fc.map((n, i) => `
+          <div class="fc-col">
+            <span class="fc-n">${n || ''}</span>
+            <div class="fc-bar" style="height:${(n / max) * 80}px"></div>
+            <small>${dayName(i)}</small>
+          </div>`).join('')}
+      </div>
+    </section>`;
+
+  const btn = screenEl.querySelector('#review-now');
+  if (btn) btn.onclick = () => startReview(due);
+}
+
+function startReview(cards) {
+  app.classList.add('in-lesson');
+  animate();
+  renderReview(screenEl, cards, { close: () => showTab('review'), finished: () => showTab('review') });
+  window.scrollTo(0, 0);
 }
 
 function showTopic(topicId) {
@@ -88,10 +131,10 @@ function showTopic(topicId) {
   window.scrollTo(0, 0);
 }
 
-function showLesson(topicId, lessonIndex) {
+function showLesson(topicId, lessonIndex, after = () => showTopic(topicId)) {
   app.classList.add('in-lesson'); // во время урока прячем меню
   animate();
-  renderLesson(screenEl, topicId, lessonIndex, { close: () => showTopic(topicId) });
+  renderLesson(screenEl, topicId, lessonIndex, { close: after });
   window.scrollTo(0, 0);
 }
 
@@ -120,6 +163,7 @@ function animate() {
 }
 
 // ---------- Старт ----------
+history.scrollRestoration = 'manual'; // при открытии всегда начинаем сверху
 showTab(location.hash.slice(1));
 
 // Service worker: кэш для работы без интернета
