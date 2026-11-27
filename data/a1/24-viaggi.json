@@ -1,0 +1,49 @@
+{
+  "id": "a1/24-viaggi",
+  "title": "Транспорт и поездки",
+  "titleIt": "Trasporti e viaggi",
+  "emoji": "🚆",
+  "grammar": {
+    "title": "Предлоги с артиклем: al, nel, del…",
+    "text": [
+      "Предлоги a, da, di, in, su сливаются с определённым артиклем в одно слово: a + il = al, in + la = nella.",
+      "In превращается в ne-, di — в de-: in + il = nel, di + il = del.",
+      "С транспортом — in без артикля: in treno, in autobus, in macchina. Но a piedi (пешком)."
+    ],
+    "table": {
+      "head": ["", "il", "lo", "l'", "la", "i", "gli", "le"],
+      "rows": [
+        ["a", "al", "allo", "all'", "alla", "ai", "agli", "alle"],
+        ["da", "dal", "dallo", "dall'", "dalla", "dai", "dagli", "dalle"],
+        ["di", "del", "dello", "dell'", "della", "dei", "degli", "delle"],
+        ["in", "nel", "nello", "nell'", "nella", "nei", "negli", "nelle"],
+        ["su", "sul", "sullo", "sull'", "sulla", "sui", "sugli", "sulle"]
+      ]
+    }
+  },
+  "words": [
+    { "it": "il treno", "ru": "поезд", "ex": "Vado a Firenze in treno.", "exRu": "Я еду во Флоренцию на поезде." },
+    { "it": "l'autobus", "ru": "автобус", "ex": "Prendo l'autobus.", "exRu": "Я сажусь на автобус." },
+    { "it": "la metropolitana", "ru": "метро", "ex": "La metropolitana è veloce.", "exRu": "Метро быстрое." },
+    { "it": "il tram", "ru": "трамвай", "ex": "Il tram numero otto.", "exRu": "Трамвай номер восемь." },
+    { "it": "il taxi", "ru": "такси", "ex": "Chiamo un taxi.", "exRu": "Я вызываю такси." },
+    { "it": "l'aereo", "ru": "самолёт", "ex": "L'aereo parte alle sei.", "exRu": "Самолёт вылетает в шесть." },
+    { "it": "la nave", "ru": "корабль", "ex": "In nave per la Sicilia.", "exRu": "На корабле на Сицилию." },
+    { "it": "l'aeroporto", "ru": "аэропорт", "ex": "Vado all'aeroporto.", "exRu": "Я еду в аэропорт." },
+    { "it": "il binario", "ru": "путь (на вокзале)", "ex": "Il treno parte dal binario tre.", "exRu": "Поезд отправляется с третьего пути." },
+    { "it": "la fermata", "ru": "остановка", "ex": "Dov'è la fermata dell'autobus?", "exRu": "Где автобусная остановка?" },
+    { "it": "andata e ritorno", "ru": "туда и обратно", "ex": "Un biglietto di andata e ritorno.", "exRu": "Билет туда и обратно." },
+    { "it": "il viaggio", "ru": "путешествие, поездка", "ex": "Buon viaggio!", "exRu": "Счастливого пути!" },
+    { "it": "la valigia", "ru": "чемодан", "ex": "La valigia è pesante.", "exRu": "Чемодан тяжёлый." },
+    { "it": "il passaporto", "ru": "паспорт", "ex": "Ecco il mio passaporto.", "exRu": "Вот мой паспорт." },
+    { "it": "la vacanza", "ru": "отпуск, каникулы", "ex": "Sono in vacanza.", "exRu": "Я в отпуске." },
+    { "it": "il turista", "ru": "турист", "ex": "Roma è piena di turisti.", "exRu": "В Риме полно туристов." },
+    { "it": "la mappa", "ru": "карта (местности)", "ex": "Hai una mappa della città?", "exRu": "У тебя есть карта города?" },
+    { "it": "prenotare", "ru": "бронировать", "ex": "Prenoto una camera.", "exRu": "Я бронирую номер." },
+    { "it": "la camera", "ru": "комната; номер (в отеле)", "ex": "Una camera doppia.", "exRu": "Двухместный номер." },
+    { "it": "in treno", "ru": "на поезде", "ex": "Viaggio in treno.", "exRu": "Я путешествую на поезде." },
+    { "it": "a piedi", "ru": "пешком", "ex": "Il museo è vicino, andiamo a piedi.", "exRu": "Музей рядом, пойдём пешком." },
+    { "it": "veloce", "ru": "быстрый", "ex": "Il treno è veloce.", "exRu": "Поезд быстрый." },
+    { "it": "lento", "ru": "медленный", "ex": "L'autobus è lento.", "exRu": "Автобус медленный." }
+  ]
+}

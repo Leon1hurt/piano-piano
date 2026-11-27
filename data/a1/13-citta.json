@@ -1,0 +1,53 @@
+{
+  "id": "a1/13-citta",
+  "title": "Город",
+  "titleIt": "La città",
+  "emoji": "🏛️",
+  "grammar": {
+    "title": "Предлоги a и in: «в» и «на»",
+    "text": [
+      "С городами — a: Abito a Mosca. Vado a Roma. (И «в», и «куда» — одним предлогом.)",
+      "Со странами, регионами и многими местами — in: in Italia, in centro, in farmacia, in banca, in piazza.",
+      "Но a casa (дома / домой), a scuola, al bar, al cinema. Это просто нужно запомнить."
+    ],
+    "table": {
+      "head": ["Предлог", "С чем", "Пример"],
+      "rows": [
+        ["a", "города", "a Roma, a Mosca"],
+        ["a", "некоторые места", "a casa, a scuola"],
+        ["in", "страны", "in Italia, in Russia"],
+        ["in", "магазины, места", "in farmacia, in centro"],
+        ["di", "откуда родом", "sono di Mosca"]
+      ]
+    }
+  },
+  "words": [
+    { "it": "la città", "ru": "город", "ex": "Roma è una città bellissima.", "exRu": "Рим — очень красивый город." },
+    { "it": "la via", "ru": "улица", "ex": "Abito in via Garibaldi.", "exRu": "Я живу на улице Гарибальди." },
+    { "it": "la piazza", "ru": "площадь", "ex": "Ci vediamo in piazza.", "exRu": "Увидимся на площади." },
+    { "it": "il centro", "ru": "центр", "ex": "Il ristorante è in centro.", "exRu": "Ресторан в центре." },
+    { "it": "la stazione", "ru": "вокзал, станция", "ex": "Dov'è la stazione?", "exRu": "Где вокзал?" },
+    { "it": "il negozio", "ru": "магазин", "ex": "Il negozio è chiuso.", "exRu": "Магазин закрыт." },
+    { "it": "il supermercato", "ru": "супермаркет", "ex": "C'è un supermercato qui vicino?", "exRu": "Здесь рядом есть супермаркет?" },
+    { "it": "la farmacia", "ru": "аптека", "ex": "Vado in farmacia.", "exRu": "Я иду в аптеку." },
+    { "it": "la banca", "ru": "банк", "ex": "La banca è in piazza.", "exRu": "Банк на площади." },
+    { "it": "l'ospedale", "ru": "больница (м.р.)", "ex": "L'ospedale è lontano.", "exRu": "Больница далеко." },
+    { "it": "la scuola", "ru": "школа", "ex": "I bambini sono a scuola.", "exRu": "Дети в школе." },
+    { "it": "la chiesa", "ru": "церковь", "ex": "La chiesa è antica.", "exRu": "Церковь старинная." },
+    { "it": "il museo", "ru": "музей", "ex": "Il museo è aperto.", "exRu": "Музей открыт." },
+    { "it": "il parco", "ru": "парк", "ex": "Il parco è bello.", "exRu": "Парк красивый." },
+    { "it": "il ristorante", "ru": "ресторан", "ex": "Un ristorante economico.", "exRu": "Недорогой ресторан." },
+    { "it": "l'albergo", "ru": "гостиница", "ex": "L'albergo è in centro.", "exRu": "Гостиница в центре." },
+    { "it": "il ponte", "ru": "мост", "ex": "Il ponte è vecchio.", "exRu": "Мост старый." },
+    { "it": "il mare", "ru": "море", "ex": "Il mare è blu.", "exRu": "Море синее." },
+    { "it": "la montagna", "ru": "гора; горы", "ex": "Vado in montagna.", "exRu": "Я еду в горы." },
+    { "it": "il paese", "ru": "страна; деревня", "ex": "L'Italia è un bel paese.", "exRu": "Италия — красивая страна." },
+    { "it": "a destra", "ru": "направо, справа", "ex": "La farmacia è a destra.", "exRu": "Аптека справа." },
+    { "it": "a sinistra", "ru": "налево, слева", "ex": "Giri a sinistra.", "exRu": "Поверните налево." },
+    { "it": "dritto", "ru": "прямо", "ex": "Vada sempre dritto.", "exRu": "Идите всё время прямо." },
+    { "it": "vicino", "ru": "близко, рядом", "ex": "La stazione è vicino.", "exRu": "Вокзал рядом." },
+    { "it": "lontano", "ru": "далеко", "ex": "È lontano?", "exRu": "Это далеко?" },
+    { "it": "l'Italia", "ru": "Италия", "ex": "Vado in Italia.", "exRu": "Я еду в Италию." },
+    { "it": "la Russia", "ru": "Россия", "ex": "Sono di Mosca, in Russia.", "exRu": "Я из Москвы, в России." }
+  ]
+}

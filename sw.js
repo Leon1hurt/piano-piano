@@ -4,7 +4,7 @@
 // Позже сюда добавятся push-уведомления.
 
 // ВАЖНО: при каждом изменении файлов увеличивай версию — иначе iPhone покажет старую.
-const VERSION = 'v2';
+const VERSION = 'v3';
 const CACHE = `piano-piano-${VERSION}`;
 
 const FILES = [
@@ -13,9 +13,42 @@ const FILES = [
   'manifest.json',
   'css/style.css',
   'js/app.js',
+  'js/storage.js',
+  'js/content.js',
+  'js/ui/util.js',
+  'js/ui/path.js',
+  'js/ui/topic.js',
+  'js/ui/lesson.js',
   'icons/icon-180.png',
   'icons/icon-192.png',
   'icons/icon-512.png',
+  'data/levels.json',
+  'data/a0/01-saluti.json',
+  'data/a0/02-numeri.json',
+  'data/a0/03-chi-sono.json',
+  'data/a0/04-oggetti.json',
+  'data/a1/05-famiglia.json',
+  'data/a1/06-avere.json',
+  'data/a1/07-domande.json',
+  'data/a1/08-colori.json',
+  'data/a1/09-cibo.json',
+  'data/a1/10-al-bar.json',
+  'data/a1/11-numeri-prezzi.json',
+  'data/a1/12-casa.json',
+  'data/a1/13-citta.json',
+  'data/a1/14-verbi-are.json',
+  'data/a1/15-verbi-ere-ire.json',
+  'data/a1/16-ore.json',
+  'data/a1/17-calendario.json',
+  'data/a1/18-routine.json',
+  'data/a1/19-irregolari.json',
+  'data/a1/20-lavoro.json',
+  'data/a1/21-corpo.json',
+  'data/a1/22-vestiti.json',
+  'data/a1/23-meteo.json',
+  'data/a1/24-viaggi.json',
+  'data/a1/25-tempo-libero.json',
+  'data/a1/26-modali.json',
 ];
 
 // Установка: скачиваем все файлы в кэш

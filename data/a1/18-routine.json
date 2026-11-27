@@ -1,0 +1,49 @@
+{
+  "id": "a1/18-routine",
+  "title": "Мой день",
+  "titleIt": "La giornata",
+  "emoji": "🌅",
+  "grammar": {
+    "title": "Возвратные глаголы: svegliarsi",
+    "text": [
+      "Возвратные глаголы — как русские на -ся: svegliarsi — просыпаться, lavarsi — умываться.",
+      "Частица -si превращается в местоимение перед глаголом: mi, ti, si, ci, vi, si. Сам глагол спрягается как обычно.",
+      "Mi chiamo (меня зовут) — тоже возвратный глагол: chiamarsi — «называться»."
+    ],
+    "table": {
+      "head": ["Кто", "svegliarsi", "vestirsi"],
+      "rows": [
+        ["io", "mi sveglio", "mi vesto"],
+        ["tu", "ti svegli", "ti vesti"],
+        ["lui / lei / Lei", "si sveglia", "si veste"],
+        ["noi", "ci svegliamo", "ci vestiamo"],
+        ["voi", "vi svegliate", "vi vestite"],
+        ["loro", "si svegliano", "si vestono"]
+      ]
+    }
+  },
+  "words": [
+    { "it": "la giornata", "ru": "день (как отрезок времени)", "ex": "Buona giornata!", "exRu": "Хорошего дня!" },
+    { "it": "svegliarsi", "ru": "просыпаться", "ex": "Mi sveglio alle sette.", "exRu": "Я просыпаюсь в семь." },
+    { "it": "alzarsi", "ru": "вставать", "ex": "Mi alzo subito.", "exRu": "Я сразу встаю." },
+    { "it": "lavarsi", "ru": "умываться, мыться", "ex": "Mi lavo la faccia.", "exRu": "Я умываю лицо." },
+    { "it": "lavarsi i denti", "ru": "чистить зубы", "ex": "Mi lavo i denti dopo colazione.", "exRu": "Я чищу зубы после завтрака." },
+    { "it": "farsi la doccia", "ru": "принимать душ", "ex": "Mi faccio la doccia la sera.", "exRu": "Я принимаю душ вечером." },
+    { "it": "vestirsi", "ru": "одеваться", "ex": "Mi vesto in fretta.", "exRu": "Я быстро одеваюсь." },
+    { "it": "prepararsi", "ru": "собираться, готовиться", "ex": "Mi preparo per uscire.", "exRu": "Я собираюсь выходить." },
+    { "it": "riposarsi", "ru": "отдыхать", "ex": "La domenica mi riposo.", "exRu": "По воскресеньям я отдыхаю." },
+    { "it": "addormentarsi", "ru": "засыпать", "ex": "Mi addormento tardi.", "exRu": "Я поздно засыпаю." },
+    { "it": "sentirsi", "ru": "чувствовать себя", "ex": "Oggi mi sento bene.", "exRu": "Сегодня я хорошо себя чувствую." },
+    { "it": "divertirsi", "ru": "веселиться, развлекаться", "ex": "Ci divertiamo molto!", "exRu": "Нам очень весело!" },
+    { "it": "chiamarsi", "ru": "называться, зваться", "ex": "Come si chiama Lei?", "exRu": "Как Вас зовут?" },
+    { "it": "la doccia", "ru": "душ", "ex": "La doccia è fredda!", "exRu": "Душ холодный!" },
+    { "it": "il dente", "ru": "зуб", "ex": "I denti bianchi.", "exRu": "Белые зубы." },
+    { "it": "la faccia", "ru": "лицо", "ex": "Ha una faccia simpatica.", "exRu": "У него приятное лицо." },
+    { "it": "prima", "ru": "сначала; раньше", "ex": "Prima mi lavo, poi mi vesto.", "exRu": "Сначала я умываюсь, потом одеваюсь." },
+    { "it": "poi", "ru": "потом", "ex": "Poi faccio colazione.", "exRu": "Потом я завтракаю." },
+    { "it": "dopo", "ru": "после; потом", "ex": "Dopo il lavoro vado in palestra.", "exRu": "После работы я иду в спортзал." },
+    { "it": "infine", "ru": "наконец", "ex": "Infine vado a letto.", "exRu": "Наконец я ложусь спать." },
+    { "it": "ogni giorno", "ru": "каждый день", "ex": "Studio ogni giorno.", "exRu": "Я занимаюсь каждый день." },
+    { "it": "subito", "ru": "сразу, немедленно", "ex": "Arrivo subito!", "exRu": "Сейчас приду!" }
+  ]
+}

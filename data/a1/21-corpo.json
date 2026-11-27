@@ -1,0 +1,53 @@
+{
+  "id": "a1/21-corpo",
+  "title": "Тело и здоровье",
+  "titleIt": "Il corpo e la salute",
+  "emoji": "🩺",
+  "grammar": {
+    "title": "Mi fa male — «у меня болит»",
+    "text": [
+      "«У меня болит голова» по-итальянски звучит как «мне делает больно голова»: Mi fa male la testa.",
+      "Если болит несколько частей — глагол во множественном: Mi fanno male i piedi.",
+      "У некоторых частей тела необычное множественное число: la mano → le mani, il braccio → le braccia, l'orecchio → le orecchie."
+    ],
+    "table": {
+      "head": ["Ед. ч.", "Мн. ч.", "Перевод"],
+      "rows": [
+        ["la mano", "le mani", "рука (кисть)"],
+        ["il braccio", "le braccia", "рука (от плеча)"],
+        ["l'orecchio", "le orecchie", "ухо"],
+        ["il dito", "le dita", "палец"],
+        ["il ginocchio", "le ginocchia", "колено"],
+        ["mi fa male…", "mi fanno male…", "у меня болит / болят"]
+      ]
+    }
+  },
+  "words": [
+    { "it": "il corpo", "ru": "тело", "ex": "Il corpo umano.", "exRu": "Человеческое тело." },
+    { "it": "la salute", "ru": "здоровье", "ex": "Alla salute!", "exRu": "За здоровье!" },
+    { "it": "la testa", "ru": "голова", "ex": "Mi fa male la testa.", "exRu": "У меня болит голова." },
+    { "it": "l'occhio", "ru": "глаз", "ex": "Ha gli occhi azzurri.", "exRu": "У неё голубые глаза." },
+    { "it": "il naso", "ru": "нос", "ex": "Ho il naso chiuso.", "exRu": "У меня заложен нос." },
+    { "it": "la bocca", "ru": "рот", "ex": "Apri la bocca.", "exRu": "Открой рот." },
+    { "it": "l'orecchio", "ru": "ухо (мн. ч. le orecchie)", "ex": "Mi fa male l'orecchio.", "exRu": "У меня болит ухо." },
+    { "it": "i capelli", "ru": "волосы", "ex": "Ha i capelli lunghi.", "exRu": "У неё длинные волосы." },
+    { "it": "la mano", "ru": "рука, кисть (ж.р.; мн. ч. le mani)", "ex": "Lavati le mani!", "exRu": "Помой руки!" },
+    { "it": "il braccio", "ru": "рука (мн. ч. le braccia)", "ex": "Mi fa male il braccio.", "exRu": "У меня болит рука." },
+    { "it": "il dito", "ru": "палец (мн. ч. le dita)", "ex": "Cinque dita.", "exRu": "Пять пальцев." },
+    { "it": "la gamba", "ru": "нога", "ex": "Ho le gambe stanche.", "exRu": "У меня устали ноги." },
+    { "it": "il piede", "ru": "ступня, нога", "ex": "Mi fanno male i piedi.", "exRu": "У меня болят ноги." },
+    { "it": "il ginocchio", "ru": "колено (мн. ч. le ginocchia)", "ex": "Mi fa male il ginocchio.", "exRu": "У меня болит колено." },
+    { "it": "la schiena", "ru": "спина", "ex": "Ho mal di schiena.", "exRu": "У меня болит спина." },
+    { "it": "lo stomaco", "ru": "желудок, живот", "ex": "Mi fa male lo stomaco.", "exRu": "У меня болит живот." },
+    { "it": "la gola", "ru": "горло", "ex": "Ho mal di gola.", "exRu": "У меня болит горло." },
+    { "it": "il cuore", "ru": "сердце", "ex": "Il cuore batte forte.", "exRu": "Сердце сильно бьётся." },
+    { "it": "mi fa male", "ru": "у меня болит", "ex": "Mi fa male la testa.", "exRu": "У меня болит голова." },
+    { "it": "il raffreddore", "ru": "простуда, насморк", "ex": "Ho il raffreddore.", "exRu": "Я простудился." },
+    { "it": "la febbre", "ru": "температура, жар", "ex": "Ho la febbre.", "exRu": "У меня температура." },
+    { "it": "la tosse", "ru": "кашель", "ex": "Ho la tosse.", "exRu": "У меня кашель." },
+    { "it": "il dottore", "ru": "доктор", "ex": "Vado dal dottore.", "exRu": "Я иду к врачу." },
+    { "it": "la medicina", "ru": "лекарство", "ex": "Prendo la medicina.", "exRu": "Я принимаю лекарство." },
+    { "it": "malato", "ru": "больной", "ex": "Oggi sono malato.", "exRu": "Сегодня я болею." },
+    { "it": "sano", "ru": "здоровый", "ex": "Mangio sano.", "exRu": "Я питаюсь здоровой едой." }
+  ]
+}

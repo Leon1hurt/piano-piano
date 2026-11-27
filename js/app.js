@@ -1,36 +1,85 @@
-// ============ Piano piano: запуск приложения ============
-// Пока это каркас: переключение вкладок, подсказка по установке
-// и подключение service worker (работа без интернета).
+// ============ Piano piano: запуск и переключение экранов ============
+import { loadCourse, topicStatus } from './content.js';
+import { lessonsDone } from './storage.js';
+import { renderPath } from './ui/path.js';
+import { renderTopic } from './ui/topic.js';
+import { renderLesson } from './ui/lesson.js';
+import { esc } from './ui/util.js';
 
 const screenEl = document.getElementById('screen');
+const app = document.querySelector('.app');
 
 // Открыто ли приложение с экрана «Домой» (а не просто в Safari)
 const isInstalled =
   window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
 const isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent);
 
-// ---------- Экраны (временные заглушки, наполним на следующих шагах) ----------
-const screens = {
-  path: () => `
-    ${!isInstalled && isIOS ? installHint() : ''}
-    <section class="card hero">
-      <div class="big">🐌</div>
-      <h2>Benvenuto, Давид!</h2>
-      <p>Piano piano — итальянский потихоньку.<br>Скоро здесь появится карта уроков от A0 до B2.</p>
-      <button class="btn" id="start-btn">Начать занятие</button>
-    </section>
-    <section class="card">
-      <span class="pill">Уровень A0</span>
-      <h2 style="margin-top:10px">Твой путь</h2>
-      <p>A0 → A1 → A2 → B1 → B2 · цель: декабрь 2028</p>
-    </section>`,
-  review: () => card('🔁', 'Повторение', 'Здесь будут карточки для интервального повторения.'),
-  progress: () => card('📈', 'Прогресс', 'Здесь будут серия дней, выученные слова и график к B2.'),
-  settings: () => card('⚙️', 'Настройки', 'Здесь будут план (1 или 2 года), звуки, напоминания и синхронизация.'),
+// ---------- Вкладки нижнего меню ----------
+const tabs = {
+  path: showPath,
+  review: () => placeholder('🔁', 'Повторение', 'Здесь будут карточки для интервального повторения (шаг 4).'),
+  progress: () => placeholder('📈', 'Прогресс', 'Здесь будут серия дней, выученные слова и график к B2 (шаг 6).'),
+  settings: () => placeholder('⚙️', 'Настройки', 'Здесь будут план (1 или 2 года), звуки, напоминания и синхронизация.'),
 };
 
-function card(icon, title, text) {
-  return `<section class="card hero"><div class="big">${icon}</div><h2>${title}</h2><p>${text}</p></section>`;
+function showTab(name) {
+  if (!tabs[name]) name = 'path';
+  app.classList.remove('in-lesson');
+  document.querySelectorAll('.tab').forEach((t) => t.classList.toggle('active', t.dataset.tab === name));
+  history.replaceState(null, '', `#${name}`); // при обновлении страницы останемся на той же вкладке
+  animate();
+  tabs[name]();
+}
+
+document.querySelectorAll('.tab').forEach((t) => (t.onclick = () => showTab(t.dataset.tab)));
+
+// ---------- Экраны ----------
+async function showPath() {
+  const course = await loadCourse();
+  const current = course.topics.find((t) => topicStatus(t) === 'current');
+
+  screenEl.innerHTML = `
+    ${!isInstalled && isIOS ? installHint() : ''}
+    ${
+      current
+        ? `<section class="card continue">
+             <div class="continue-emoji">${current.emoji}</div>
+             <div class="continue-text">
+               <small>Продолжить · ${current.level}</small>
+               <b>${esc(current.title)}</b>
+               <span>Урок ${lessonsDone(current.id) + 1} из ${current.lessons.length}</span>
+             </div>
+             <button class="btn small" id="continue">▶</button>
+           </section>`
+        : ''
+    }
+    <div id="map"></div>`;
+
+  if (current) {
+    screenEl.querySelector('#continue').onclick = () => showLesson(current.id, lessonsDone(current.id));
+  }
+  await renderPath(screenEl.querySelector('#map'), { openTopic: showTopic });
+}
+
+function showTopic(topicId) {
+  app.classList.remove('in-lesson');
+  animate();
+  renderTopic(screenEl, topicId, {
+    back: () => showTab('path'),
+    startLesson: showLesson,
+  });
+  window.scrollTo(0, 0);
+}
+
+function showLesson(topicId, lessonIndex) {
+  app.classList.add('in-lesson'); // во время урока прячем меню
+  animate();
+  renderLesson(screenEl, topicId, lessonIndex, { close: () => showTopic(topicId) });
+  window.scrollTo(0, 0);
+}
+
+function placeholder(icon, title, text) {
+  screenEl.innerHTML = `<section class="card hero"><div class="big">${icon}</div><h2>${title}</h2><p>${text}</p></section>`;
 }
 
 function installHint() {
@@ -46,26 +95,17 @@ function installHint() {
     </section>`;
 }
 
-// ---------- Переключение вкладок ----------
-function showTab(name) {
-  if (!screens[name]) name = 'path';
-  screenEl.innerHTML = screens[name]();
-  // перезапускаем анимацию появления
+// Перезапуск анимации появления экрана
+function animate() {
   screenEl.style.animation = 'none';
   void screenEl.offsetWidth;
   screenEl.style.animation = '';
-
-  document.querySelectorAll('.tab').forEach((t) => t.classList.toggle('active', t.dataset.tab === name));
-  location.hash = name; // чтобы при обновлении страницы остаться на той же вкладке
-
-  const startBtn = document.getElementById('start-btn');
-  if (startBtn) startBtn.onclick = () => alert('Уроки появятся на следующем шаге 🙂');
 }
 
-document.querySelectorAll('.tab').forEach((t) => (t.onclick = () => showTab(t.dataset.tab)));
-showTab(location.hash.slice(1) || 'path');
+// ---------- Старт ----------
+showTab(location.hash.slice(1));
 
-// ---------- Service worker: кэш для работы без интернета ----------
+// Service worker: кэш для работы без интернета
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
     navigator.serviceWorker.register('sw.js').catch((err) => console.warn('SW не зарегистрирован:', err));

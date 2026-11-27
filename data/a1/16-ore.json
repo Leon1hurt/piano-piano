@@ -1,0 +1,53 @@
+{
+  "id": "a1/16-ore",
+  "title": "Который час?",
+  "titleIt": "Che ore sono?",
+  "emoji": "⏰",
+  "grammar": {
+    "title": "Как сказать время",
+    "text": [
+      "Часы — это ore (женский род, мн. ч.), поэтому: sono le due, sono le tre… Но 1 час — в единственном: è l'una.",
+      "Минуты добавляются через e (плюс) или meno (минус): le tre e dieci, le quattro meno cinque.",
+      "«Во сколько?» — A che ora? Ответ с предлогом alle: alle otto, но all'una, a mezzogiorno."
+    ],
+    "table": {
+      "head": ["Время", "По-итальянски"],
+      "rows": [
+        ["1:00", "è l'una"],
+        ["2:00", "sono le due"],
+        ["3:15", "sono le tre e un quarto"],
+        ["4:30", "sono le quattro e mezza"],
+        ["5:45", "sono le sei meno un quarto"],
+        ["12:00 / 0:00", "è mezzogiorno / è mezzanotte"],
+        ["в 8 часов", "alle otto"]
+      ]
+    }
+  },
+  "words": [
+    { "it": "l'ora", "ru": "час", "ex": "Un'ora di lezione.", "exRu": "Час занятий." },
+    { "it": "il minuto", "ru": "минута", "ex": "Arrivo tra cinque minuti.", "exRu": "Буду через пять минут." },
+    { "it": "che ore sono?", "ru": "который час?", "ex": "Scusi, che ore sono?", "exRu": "Извините, который час?" },
+    { "it": "è l'una", "ru": "сейчас час", "ex": "È l'una, andiamo a pranzo.", "exRu": "Уже час, пойдём обедать." },
+    { "it": "sono le due", "ru": "сейчас два часа", "ex": "Sono le due e dieci.", "exRu": "Сейчас десять минут третьего." },
+    { "it": "mezzogiorno", "ru": "полдень", "ex": "Pranzo a mezzogiorno.", "exRu": "Я обедаю в полдень." },
+    { "it": "mezzanotte", "ru": "полночь", "ex": "È mezzanotte!", "exRu": "Полночь!" },
+    { "it": "e mezza", "ru": "с половиной", "ex": "Sono le sette e mezza.", "exRu": "Половина восьмого." },
+    { "it": "e un quarto", "ru": "и четверть", "ex": "Sono le nove e un quarto.", "exRu": "Четверть десятого." },
+    { "it": "meno un quarto", "ru": "без четверти", "ex": "Sono le dieci meno un quarto.", "exRu": "Без четверти десять." },
+    { "it": "a che ora?", "ru": "во сколько?", "ex": "A che ora parte il treno?", "exRu": "Во сколько отправляется поезд?" },
+    { "it": "la mattina", "ru": "утро; утром", "ex": "La mattina bevo un caffè.", "exRu": "Утром я пью кофе." },
+    { "it": "il pomeriggio", "ru": "день (после обеда)", "ex": "Il pomeriggio lavoro.", "exRu": "Днём я работаю." },
+    { "it": "la sera", "ru": "вечер; вечером", "ex": "La sera leggo.", "exRu": "Вечером я читаю." },
+    { "it": "la notte", "ru": "ночь", "ex": "Di notte dormo.", "exRu": "Ночью я сплю." },
+    { "it": "presto", "ru": "рано; скоро", "ex": "È presto!", "exRu": "Ещё рано!" },
+    { "it": "tardi", "ru": "поздно", "ex": "È tardi, vado a casa.", "exRu": "Поздно, я иду домой." },
+    { "it": "in ritardo", "ru": "с опозданием", "ex": "Il treno è in ritardo.", "exRu": "Поезд опаздывает." },
+    { "it": "in orario", "ru": "вовремя", "ex": "L'autobus è in orario.", "exRu": "Автобус идёт вовремя." },
+    { "it": "adesso", "ru": "сейчас", "ex": "Adesso non ho tempo.", "exRu": "Сейчас у меня нет времени." },
+    { "it": "sempre", "ru": "всегда", "ex": "Sono sempre in orario.", "exRu": "Я всегда вовремя." },
+    { "it": "mai", "ru": "никогда", "ex": "Non bevo mai il caffè.", "exRu": "Я никогда не пью кофе." },
+    { "it": "spesso", "ru": "часто", "ex": "Vado spesso al cinema.", "exRu": "Я часто хожу в кино." },
+    { "it": "a volte", "ru": "иногда", "ex": "A volte lavoro di sera.", "exRu": "Иногда я работаю вечером." },
+    { "it": "di solito", "ru": "обычно", "ex": "Di solito pranzo all'una.", "exRu": "Обычно я обедаю в час." }
+  ]
+}

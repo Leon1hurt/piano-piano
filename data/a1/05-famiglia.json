@@ -1,0 +1,55 @@
+{
+  "id": "a1/05-famiglia",
+  "title": "Семья",
+  "titleIt": "La famiglia",
+  "emoji": "👨‍👩‍👧",
+  "grammar": {
+    "title": "Притяжательные: mio, tuo, suo…",
+    "text": [
+      "Притяжательное слово согласуется с предметом, а не с владельцем: il mio libro, la mia penna.",
+      "Обычно перед ним стоит артикль: il mio telefono. Но с родственниками в единственном числе артикль не ставят: mia madre, mio fratello.",
+      "Исключения: loro всегда с артиклем (il loro figlio), а ласковые mamma и papà — тоже с артиклем (la mia mamma)."
+    ],
+    "table": {
+      "head": ["Чей", "м.р. ед.", "ж.р. ед.", "м.р. мн.", "ж.р. мн."],
+      "rows": [
+        ["мой", "mio", "mia", "miei", "mie"],
+        ["твой", "tuo", "tua", "tuoi", "tue"],
+        ["его / её / Ваш", "suo", "sua", "suoi", "sue"],
+        ["наш", "nostro", "nostra", "nostri", "nostre"],
+        ["ваш", "vostro", "vostra", "vostri", "vostre"],
+        ["их", "loro", "loro", "loro", "loro"]
+      ]
+    }
+  },
+  "words": [
+    { "it": "la famiglia", "ru": "семья", "ex": "La mia famiglia è grande.", "exRu": "Моя семья большая." },
+    { "it": "il padre", "ru": "отец", "ex": "Mio padre è medico.", "exRu": "Мой отец — врач." },
+    { "it": "la madre", "ru": "мать", "ex": "Mia madre si chiama Elena.", "exRu": "Мою маму зовут Елена." },
+    { "it": "il papà", "ru": "папа", "ex": "Il mio papà è simpatico.", "exRu": "Мой папа милый." },
+    { "it": "la mamma", "ru": "мама", "ex": "Ciao, mamma!", "exRu": "Привет, мама!" },
+    { "it": "i genitori", "ru": "родители", "ex": "I miei genitori sono di Mosca.", "exRu": "Мои родители из Москвы." },
+    { "it": "il figlio", "ru": "сын", "ex": "Suo figlio è piccolo.", "exRu": "Её сын маленький." },
+    { "it": "la figlia", "ru": "дочь", "ex": "Mia figlia è una studentessa.", "exRu": "Моя дочь — студентка." },
+    { "it": "il fratello", "ru": "брат", "ex": "Mio fratello è alto.", "exRu": "Мой брат высокий." },
+    { "it": "la sorella", "ru": "сестра", "ex": "Tua sorella è simpatica.", "exRu": "Твоя сестра приятная." },
+    { "it": "il marito", "ru": "муж", "ex": "Suo marito è italiano.", "exRu": "Её муж — итальянец." },
+    { "it": "la moglie", "ru": "жена", "ex": "Sua moglie è russa.", "exRu": "Его жена — русская." },
+    { "it": "il nonno", "ru": "дедушка", "ex": "Mio nonno ha ottant'anni.", "exRu": "Моему дедушке восемьдесят лет." },
+    { "it": "la nonna", "ru": "бабушка", "ex": "La nonna è in cucina.", "exRu": "Бабушка на кухне." },
+    { "it": "lo zio", "ru": "дядя", "ex": "Mio zio è di Napoli.", "exRu": "Мой дядя из Неаполя." },
+    { "it": "la zia", "ru": "тётя", "ex": "Mia zia è giovane.", "exRu": "Моя тётя молодая." },
+    { "it": "il cugino", "ru": "двоюродный брат", "ex": "Mio cugino è simpatico.", "exRu": "Мой двоюродный брат приятный." },
+    { "it": "la cugina", "ru": "двоюродная сестра", "ex": "Mia cugina è a Roma.", "exRu": "Моя двоюродная сестра в Риме." },
+    { "it": "il nipote", "ru": "внук; племянник", "ex": "Il nonno ama suo nipote.", "exRu": "Дедушка любит своего внука." },
+    { "it": "il bambino", "ru": "ребёнок (мальчик)", "ex": "Il bambino è piccolo.", "exRu": "Мальчик маленький." },
+    { "it": "la bambina", "ru": "девочка", "ex": "La bambina è felice.", "exRu": "Девочка счастлива." },
+    { "it": "il ragazzo", "ru": "парень", "ex": "Il ragazzo di Anna è italiano.", "exRu": "Парень Анны — итальянец." },
+    { "it": "la ragazza", "ru": "девушка", "ex": "La ragazza è alta.", "exRu": "Девушка высокая." },
+    { "it": "sposato", "ru": "женатый; замужем", "ex": "Sei sposato?", "exRu": "Ты женат?" },
+    { "it": "mio", "ru": "мой", "ex": "È il mio libro.", "exRu": "Это моя книга." },
+    { "it": "tuo", "ru": "твой", "ex": "Dov'è il tuo telefono?", "exRu": "Где твой телефон?" },
+    { "it": "suo", "ru": "его; её; Ваш", "ex": "Il suo nome è Marco.", "exRu": "Его имя — Марко." },
+    { "it": "nostro", "ru": "наш", "ex": "La nostra famiglia è piccola.", "exRu": "Наша семья маленькая." }
+  ]
+}

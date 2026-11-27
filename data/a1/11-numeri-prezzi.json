@@ -1,0 +1,51 @@
+{
+  "id": "a1/11-numeri-prezzi",
+  "title": "Числа и цены",
+  "titleIt": "Numeri e prezzi",
+  "emoji": "💶",
+  "grammar": {
+    "title": "Числа от 21 до 1000",
+    "text": [
+      "Десятки + единицы пишутся слитно: trenta + due = trentadue.",
+      "Перед uno и otto последняя гласная десятка выпадает: ventuno, ventotto, trentuno, trentotto.",
+      "Tre в конце составного числа получает ударение: ventitré, trentatré. Euro во множественном числе не меняется: due euro."
+    ],
+    "table": {
+      "head": ["Число", "По-итальянски"],
+      "rows": [
+        ["21", "ventuno"],
+        ["23", "ventitré"],
+        ["28", "ventotto"],
+        ["30 / 40 / 50", "trenta / quaranta / cinquanta"],
+        ["60 / 70", "sessanta / settanta"],
+        ["80 / 90", "ottanta / novanta"],
+        ["100 / 1000", "cento / mille"]
+      ]
+    }
+  },
+  "words": [
+    { "it": "ventuno", "ru": "двадцать один" },
+    { "it": "ventidue", "ru": "двадцать два" },
+    { "it": "ventitré", "ru": "двадцать три" },
+    { "it": "ventotto", "ru": "двадцать восемь" },
+    { "it": "trenta", "ru": "тридцать", "ex": "Ho trent'anni.", "exRu": "Мне тридцать лет." },
+    { "it": "quaranta", "ru": "сорок" },
+    { "it": "cinquanta", "ru": "пятьдесят" },
+    { "it": "sessanta", "ru": "шестьдесят" },
+    { "it": "settanta", "ru": "семьдесят" },
+    { "it": "ottanta", "ru": "восемьдесят" },
+    { "it": "novanta", "ru": "девяносто" },
+    { "it": "cento", "ru": "сто" },
+    { "it": "mille", "ru": "тысяча" },
+    { "it": "l'euro", "ru": "евро", "ex": "Costa due euro.", "exRu": "Стоит два евро." },
+    { "it": "il centesimo", "ru": "цент", "ex": "Un euro e cinquanta centesimi.", "exRu": "Один евро пятьдесят центов." },
+    { "it": "il prezzo", "ru": "цена", "ex": "Il prezzo è giusto.", "exRu": "Цена хорошая." },
+    { "it": "costare", "ru": "стоить", "ex": "Il libro costa quindici euro.", "exRu": "Книга стоит пятнадцать евро." },
+    { "it": "quanto?", "ru": "сколько?", "ex": "Quanto costano le mele?", "exRu": "Сколько стоят яблоки?" },
+    { "it": "il numero", "ru": "номер; число", "ex": "Qual è il tuo numero di telefono?", "exRu": "Какой у тебя номер телефона?" },
+    { "it": "primo", "ru": "первый", "ex": "È la prima volta.", "exRu": "Это первый раз." },
+    { "it": "secondo", "ru": "второй", "ex": "Il secondo piano.", "exRu": "Третий этаж (второй над первым)." },
+    { "it": "terzo", "ru": "третий", "ex": "La terza strada a destra.", "exRu": "Третья улица направо." },
+    { "it": "ultimo", "ru": "последний", "ex": "L'ultimo treno.", "exRu": "Последний поезд." }
+  ]
+}

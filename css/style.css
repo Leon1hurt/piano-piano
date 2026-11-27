@@ -167,3 +167,252 @@ button { font: inherit; color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
 }
+
+/* =====================================================
+   Шаг 2: карта уроков, тема, урок-карточки
+   ===================================================== */
+
+.muted { color: var(--muted); font-weight: 600; }
+.it { font-style: italic; }
+
+/* Во время урока прячем шапку и меню, чтобы ничего не отвлекало */
+.app.in-lesson .tabbar,
+.app.in-lesson .topbar { display: none; }
+.app.in-lesson .screen { padding-top: calc(env(safe-area-inset-top) + 12px); }
+
+/* Полоса прогресса */
+.bar {
+  height: 14px;
+  border-radius: 999px;
+  background: var(--line);
+  overflow: hidden;
+  margin: 14px 0 8px;
+}
+.bar > div {
+  height: 100%;
+  border-radius: inherit;
+  background: var(--basil);
+  transition: width .4s ease;
+}
+
+.btn.small { width: auto; margin: 0; padding: 12px 18px; font-size: 18px; }
+
+/* Карточка «Продолжить» */
+.continue { display: flex; align-items: center; gap: 14px; }
+.continue-emoji { font-size: 40px; }
+.continue-text { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.continue-text small { color: var(--muted); font-weight: 700; }
+.continue-text b { font-size: 19px; }
+.continue-text span { color: var(--muted); font-size: 14px; }
+
+/* Баннер уровня */
+.level-banner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 26px 0 8px;
+  padding: 14px 16px;
+  border-radius: var(--radius);
+  background: var(--tomato);
+  color: #fff;
+  box-shadow: 0 4px 0 var(--tomato-dark);
+}
+.level-banner small { opacity: .9; }
+.level-banner.locked { background: var(--line); color: var(--muted); box-shadow: none; }
+.level-id {
+  font-size: 22px;
+  font-weight: 900;
+  background: rgba(255, 255, 255, .25);
+  border-radius: 12px;
+  padding: 6px 10px;
+}
+
+/* Тропинка из тем: узлы «змейкой» */
+.path { display: flex; flex-direction: column; align-items: center; gap: 18px; padding: 18px 0 8px; }
+.node {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  transition: transform .15s;
+}
+.node:active { scale: .94; }
+.pos-0 { transform: translateX(0); }
+.pos-1 { transform: translateX(-70px); }
+.pos-2 { transform: translateX(0); }
+.pos-3 { transform: translateX(70px); }
+
+/* Круг темы: кольцо вокруг показывает долю пройденных уроков */
+.node-circle {
+  --ring: var(--basil);
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: conic-gradient(var(--ring) var(--pct), var(--line) 0);
+}
+.node-emoji {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 34px;
+  background: var(--card);
+  box-shadow: inset 0 -5px 0 rgba(0, 0, 0, .08);
+}
+.node-label { font-weight: 800; font-size: 14px; text-align: center; max-width: 130px; line-height: 1.2; }
+.node-label small { display: block; color: var(--muted); font-weight: 700; }
+
+.node.done .node-circle { --ring: var(--lemon); }
+.node.done .node-emoji { background: color-mix(in srgb, var(--lemon) 30%, var(--card)); }
+.node.current .node-circle {
+  /* зелёным — пройденная часть, томатным — оставшаяся */
+  background: conic-gradient(var(--basil) var(--pct), var(--tomato) 0);
+  animation: pulse 1.8s ease-in-out infinite;
+}
+.node.locked { opacity: .55; }
+.node.locked .node-emoji { font-size: 26px; }
+.node.shake { animation: shake .35s; }
+
+/* Экран темы */
+.back {
+  border: 0;
+  background: none;
+  color: var(--tomato);
+  font-weight: 800;
+  font-size: 17px;
+  padding: 6px 0 12px;
+  cursor: pointer;
+}
+.topic-hero .pill { margin-bottom: 6px; }
+.topic-hero .it { margin-bottom: 4px; }
+
+.lessons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+.lesson-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 70px;
+  padding: 10px 12px;
+  border-radius: 16px;
+  border: 2px solid var(--line);
+  background: var(--card);
+  font-weight: 800;
+  font-size: 16px;
+  cursor: pointer;
+}
+.lesson-chip small { color: var(--muted); font-weight: 600; font-size: 11px; }
+.lesson-chip.done { border-color: var(--lemon); }
+.lesson-chip.current { border-color: var(--tomato); color: var(--tomato); }
+.lesson-chip.locked { opacity: .5; cursor: default; }
+
+.word-list { list-style: none; margin: 10px 0 0; padding: 0; text-align: left; }
+.word-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+}
+.word-list li:last-child { border-bottom: 0; }
+.word-list span { color: var(--muted); text-align: right; }
+
+/* Грамматика: раскрывающаяся карточка с таблицей */
+.grammar summary { list-style: none; cursor: pointer; }
+.grammar summary::-webkit-details-marker { display: none; }
+.grammar summary h2::after { content: ' ▾'; color: var(--muted); }
+.grammar[open] summary h2::after { content: ' ▴'; }
+.grammar p { margin-top: 10px; color: var(--text); }
+.table-wrap { overflow-x: auto; margin-top: 14px; }
+.grammar table { border-collapse: collapse; width: 100%; font-size: 15px; }
+.grammar th, .grammar td { padding: 8px 8px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.grammar th { color: var(--muted); font-size: 13px; }
+.grammar td:not(:first-child) { font-weight: 700; }
+
+/* Урок */
+.lesson-top { display: flex; align-items: center; gap: 14px; }
+.lesson-top .bar { flex: 1; margin: 0; }
+.icon-btn {
+  border: 0;
+  background: none;
+  font-size: 24px;
+  color: var(--muted);
+  cursor: pointer;
+  padding: 4px 8px;
+}
+.lesson-hint { color: var(--muted); font-weight: 700; margin: 22px 0 10px; }
+
+.flashcard {
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  text-align: center;
+  cursor: pointer;
+  animation: pop .3s ease;
+}
+.fc-it { font-size: 34px; font-weight: 900; }
+.fc-ru { font-size: 22px; font-weight: 700; color: var(--basil); animation: fade-in .25s ease; }
+.fc-ex { color: var(--muted); line-height: 1.5; animation: fade-in .35s ease; }
+.fc-ex i { color: var(--text); font-size: 18px; }
+.fc-tap { color: var(--muted); font-size: 15px; }
+.flashcard.revealed { cursor: default; }
+
+/* Конец урока: конфетти */
+.finish .word-list { margin-top: 18px; }
+.confetti { position: fixed; inset: 0; pointer-events: none; overflow: hidden; }
+.confetti i {
+  position: absolute;
+  top: -20px;
+  width: 10px;
+  height: 16px;
+  border-radius: 3px;
+  animation: fall 2.4s ease-in forwards;
+}
+.confetti i:nth-child(4n)   { background: var(--tomato); }
+.confetti i:nth-child(4n+1) { background: var(--basil); }
+.confetti i:nth-child(4n+2) { background: var(--lemon); }
+.confetti i:nth-child(4n+3) { background: var(--sky); }
+
+.confetti i:nth-child(1) { left: 0%; animation-delay: 0.00s; transform: rotate(0deg); }
+.confetti i:nth-child(2) { left: 37%; animation-delay: 0.12s; transform: rotate(47deg); }
+.confetti i:nth-child(3) { left: 74%; animation-delay: 0.24s; transform: rotate(94deg); }
+.confetti i:nth-child(4) { left: 11%; animation-delay: 0.36s; transform: rotate(141deg); }
+.confetti i:nth-child(5) { left: 48%; animation-delay: 0.48s; transform: rotate(188deg); }
+.confetti i:nth-child(6) { left: 85%; animation-delay: 0.60s; transform: rotate(235deg); }
+.confetti i:nth-child(7) { left: 22%; animation-delay: 0.00s; transform: rotate(282deg); }
+.confetti i:nth-child(8) { left: 59%; animation-delay: 0.12s; transform: rotate(329deg); }
+.confetti i:nth-child(9) { left: 96%; animation-delay: 0.24s; transform: rotate(16deg); }
+.confetti i:nth-child(10) { left: 33%; animation-delay: 0.36s; transform: rotate(63deg); }
+.confetti i:nth-child(11) { left: 70%; animation-delay: 0.48s; transform: rotate(110deg); }
+.confetti i:nth-child(12) { left: 7%; animation-delay: 0.60s; transform: rotate(157deg); }
+.confetti i:nth-child(13) { left: 44%; animation-delay: 0.00s; transform: rotate(204deg); }
+.confetti i:nth-child(14) { left: 81%; animation-delay: 0.12s; transform: rotate(251deg); }
+.confetti i:nth-child(15) { left: 18%; animation-delay: 0.24s; transform: rotate(298deg); }
+.confetti i:nth-child(16) { left: 55%; animation-delay: 0.36s; transform: rotate(345deg); }
+.confetti i:nth-child(17) { left: 92%; animation-delay: 0.48s; transform: rotate(32deg); }
+.confetti i:nth-child(18) { left: 29%; animation-delay: 0.60s; transform: rotate(79deg); }
+.confetti i:nth-child(19) { left: 66%; animation-delay: 0.00s; transform: rotate(126deg); }
+.confetti i:nth-child(20) { left: 3%; animation-delay: 0.12s; transform: rotate(173deg); }
+.confetti i:nth-child(21) { left: 40%; animation-delay: 0.24s; transform: rotate(220deg); }
+.confetti i:nth-child(22) { left: 77%; animation-delay: 0.36s; transform: rotate(267deg); }
+.confetti i:nth-child(23) { left: 14%; animation-delay: 0.48s; transform: rotate(314deg); }
+.confetti i:nth-child(24) { left: 51%; animation-delay: 0.60s; transform: rotate(1deg); }
+
+@keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.06); } }
+@keyframes shake { 0%, 100% { translate: 0; } 25% { translate: -6px; } 75% { translate: 6px; } }
+@keyframes pop { from { transform: scale(.96); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes fall { to { top: 110%; rotate: 540deg; } }
+
+/* На Mac шире экран — делаем змейку размашистее */
+@media (min-width: 700px) {
+  .pos-1 { transform: translateX(-110px); }
+  .pos-3 { transform: translateX(110px); }
+}

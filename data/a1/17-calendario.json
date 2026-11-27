@@ -1,0 +1,58 @@
+{
+  "id": "a1/17-calendario",
+  "title": "Дни и месяцы",
+  "titleIt": "Il calendario",
+  "emoji": "📅",
+  "grammar": {
+    "title": "Дни, месяцы, даты",
+    "text": [
+      "Дни недели и месяцы пишутся с маленькой буквы. Все дни мужского рода, кроме la domenica.",
+      "С артиклем день значит «по …ам»: il lunedì lavoro — по понедельникам я работаю. Без артикля — один конкретный день: lunedì vado a Roma.",
+      "Месяцы — с a или in: a maggio, in maggio. Дата: il 5 marzo (числа — количественные), но 1-е — il primo."
+    ],
+    "table": {
+      "head": ["Как сказать", "По-итальянски"],
+      "rows": [
+        ["в понедельник", "lunedì"],
+        ["по понедельникам", "il lunedì"],
+        ["в мае", "a maggio / in maggio"],
+        ["летом", "d'estate / in estate"],
+        ["5 марта", "il cinque marzo"],
+        ["1 мая", "il primo maggio"]
+      ]
+    }
+  },
+  "words": [
+    { "it": "il giorno", "ru": "день", "ex": "Che giorno è oggi?", "exRu": "Какой сегодня день?" },
+    { "it": "la settimana", "ru": "неделя", "ex": "Una settimana a Roma.", "exRu": "Неделя в Риме." },
+    { "it": "il mese", "ru": "месяц", "ex": "Il mese prossimo.", "exRu": "В следующем месяце." },
+    { "it": "il fine settimana", "ru": "выходные", "ex": "Il fine settimana studio di più.", "exRu": "По выходным я занимаюсь больше." },
+    { "it": "oggi", "ru": "сегодня", "ex": "Oggi è lunedì.", "exRu": "Сегодня понедельник." },
+    { "it": "domani", "ru": "завтра", "ex": "Domani parto.", "exRu": "Завтра я уезжаю." },
+    { "it": "ieri", "ru": "вчера", "ex": "Ieri era domenica.", "exRu": "Вчера было воскресенье." },
+    { "it": "lunedì", "ru": "понедельник" },
+    { "it": "martedì", "ru": "вторник" },
+    { "it": "mercoledì", "ru": "среда" },
+    { "it": "giovedì", "ru": "четверг" },
+    { "it": "venerdì", "ru": "пятница" },
+    { "it": "sabato", "ru": "суббота" },
+    { "it": "domenica", "ru": "воскресенье", "ex": "La domenica dormo molto.", "exRu": "По воскресеньям я много сплю." },
+    { "it": "gennaio", "ru": "январь" },
+    { "it": "febbraio", "ru": "февраль" },
+    { "it": "marzo", "ru": "март" },
+    { "it": "aprile", "ru": "апрель" },
+    { "it": "maggio", "ru": "май" },
+    { "it": "giugno", "ru": "июнь" },
+    { "it": "luglio", "ru": "июль" },
+    { "it": "agosto", "ru": "август", "ex": "Ad agosto vado al mare.", "exRu": "В августе я еду на море." },
+    { "it": "settembre", "ru": "сентябрь" },
+    { "it": "ottobre", "ru": "октябрь" },
+    { "it": "novembre", "ru": "ноябрь" },
+    { "it": "dicembre", "ru": "декабрь" },
+    { "it": "la primavera", "ru": "весна", "ex": "In primavera fa bello.", "exRu": "Весной хорошая погода." },
+    { "it": "l'estate", "ru": "лето (ж.р.)", "ex": "D'estate fa caldo.", "exRu": "Летом жарко." },
+    { "it": "l'autunno", "ru": "осень", "ex": "L'autunno è la mia stagione preferita.", "exRu": "Осень — моё любимое время года." },
+    { "it": "l'inverno", "ru": "зима", "ex": "In inverno nevica.", "exRu": "Зимой идёт снег." },
+    { "it": "la stagione", "ru": "время года", "ex": "Quale stagione preferisci?", "exRu": "Какое время года ты любишь больше?" }
+  ]
+}

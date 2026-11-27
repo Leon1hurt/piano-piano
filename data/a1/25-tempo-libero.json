@@ -1,0 +1,51 @@
+{
+  "id": "a1/25-tempo-libero",
+  "title": "Свободное время",
+  "titleIt": "Il tempo libero",
+  "emoji": "🎸",
+  "grammar": {
+    "title": "Mi piace — «мне нравится»",
+    "text": [
+      "Piacere работает как русское «нравиться»: то, что нравится, — подлежащее. Mi piace la musica — мне нравится музыка.",
+      "Если нравится несколько вещей — piacciono: Mi piacciono i film italiani. С глаголом — всегда piace: Mi piace leggere.",
+      "Кому: mi (мне), ti (тебе), gli (ему), le (ей), Le (Вам), ci (нам), vi (вам), gli (им)."
+    ],
+    "table": {
+      "head": ["Кому", "одна вещь / действие", "несколько вещей"],
+      "rows": [
+        ["мне", "mi piace", "mi piacciono"],
+        ["тебе", "ti piace", "ti piacciono"],
+        ["ему / ей / Вам", "gli / le / Le piace", "gli / le / Le piacciono"],
+        ["нам", "ci piace", "ci piacciono"],
+        ["вам", "vi piace", "vi piacciono"],
+        ["им", "gli piace", "gli piacciono"]
+      ]
+    }
+  },
+  "words": [
+    { "it": "il tempo libero", "ru": "свободное время", "ex": "Cosa fai nel tempo libero?", "exRu": "Что ты делаешь в свободное время?" },
+    { "it": "mi piace", "ru": "мне нравится", "ex": "Mi piace la musica italiana.", "exRu": "Мне нравится итальянская музыка." },
+    { "it": "mi piacciono", "ru": "мне нравятся", "ex": "Mi piacciono i gatti.", "exRu": "Мне нравятся кошки." },
+    { "it": "non mi piace", "ru": "мне не нравится", "ex": "Non mi piace il caffè.", "exRu": "Я не люблю кофе." },
+    { "it": "ti piace?", "ru": "тебе нравится?", "ex": "Ti piace ballare?", "exRu": "Тебе нравится танцевать?" },
+    { "it": "lo sport", "ru": "спорт", "ex": "Faccio sport tre volte alla settimana.", "exRu": "Я занимаюсь спортом три раза в неделю." },
+    { "it": "il calcio", "ru": "футбол", "ex": "Guardo il calcio in TV.", "exRu": "Я смотрю футбол по телевизору." },
+    { "it": "la palestra", "ru": "спортзал", "ex": "Vado in palestra.", "exRu": "Я хожу в спортзал." },
+    { "it": "nuotare", "ru": "плавать", "ex": "D'estate nuoto nel mare.", "exRu": "Летом я плаваю в море." },
+    { "it": "la musica", "ru": "музыка", "ex": "Ascolto musica classica.", "exRu": "Я слушаю классическую музыку." },
+    { "it": "la canzone", "ru": "песня", "ex": "Una bella canzone.", "exRu": "Красивая песня." },
+    { "it": "il concerto", "ru": "концерт", "ex": "Stasera c'è un concerto.", "exRu": "Сегодня вечером концерт." },
+    { "it": "suonare", "ru": "играть (на инструменте)", "ex": "Suono la chitarra.", "exRu": "Я играю на гитаре." },
+    { "it": "la chitarra", "ru": "гитара", "ex": "Una chitarra nuova.", "exRu": "Новая гитара." },
+    { "it": "il film", "ru": "фильм", "ex": "Un film italiano.", "exRu": "Итальянский фильм." },
+    { "it": "il cinema", "ru": "кино, кинотеатр", "ex": "Andiamo al cinema?", "exRu": "Пойдём в кино?" },
+    { "it": "il teatro", "ru": "театр", "ex": "Stasera vado a teatro.", "exRu": "Сегодня вечером я иду в театр." },
+    { "it": "la festa", "ru": "праздник, вечеринка", "ex": "Sabato c'è una festa.", "exRu": "В субботу вечеринка." },
+    { "it": "il gioco", "ru": "игра", "ex": "Un gioco divertente.", "exRu": "Весёлая игра." },
+    { "it": "la passeggiata", "ru": "прогулка", "ex": "Una passeggiata nel parco.", "exRu": "Прогулка в парке." },
+    { "it": "la fotografia", "ru": "фотография (занятие)", "ex": "Mi piace la fotografia.", "exRu": "Я люблю фотографию." },
+    { "it": "insieme", "ru": "вместе", "ex": "Andiamo insieme?", "exRu": "Пойдём вместе?" },
+    { "it": "divertente", "ru": "весёлый, забавный", "ex": "Il film è divertente.", "exRu": "Фильм смешной." },
+    { "it": "stasera", "ru": "сегодня вечером", "ex": "Cosa fai stasera?", "exRu": "Что делаешь сегодня вечером?" }
+  ]
+}

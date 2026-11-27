@@ -1,0 +1,55 @@
+{
+  "id": "a1/22-vestiti",
+  "title": "Одежда и покупки",
+  "titleIt": "Vestiti e negozi",
+  "emoji": "👕",
+  "grammar": {
+    "title": "Questo и quello — «этот» и «тот»",
+    "text": [
+      "Questo (этот) меняется как обычное прилагательное: questo, questa, questi, queste. Перед гласной: quest'anno.",
+      "Quello (тот) перед существительным меняется как определённый артикль: il → quel, lo → quello, l' → quell', i → quei, gli → quegli, la → quella, le → quelle.",
+      "Без существительного — просто quello, quella, quelli, quelle: Preferisco quello. — Я предпочитаю тот."
+    ],
+    "table": {
+      "head": ["Артикль", "questo", "quello"],
+      "rows": [
+        ["il vestito", "questo vestito", "quel vestito"],
+        ["lo zaino", "questo zaino", "quello zaino"],
+        ["l'ombrello", "quest'ombrello", "quell'ombrello"],
+        ["la gonna", "questa gonna", "quella gonna"],
+        ["i pantaloni", "questi pantaloni", "quei pantaloni"],
+        ["gli stivali", "questi stivali", "quegli stivali"],
+        ["le scarpe", "queste scarpe", "quelle scarpe"]
+      ]
+    }
+  },
+  "words": [
+    { "it": "i vestiti", "ru": "одежда", "ex": "Compro dei vestiti nuovi.", "exRu": "Я покупаю новую одежду." },
+    { "it": "il vestito", "ru": "платье; костюм", "ex": "Che bel vestito!", "exRu": "Какое красивое платье!" },
+    { "it": "la maglietta", "ru": "футболка", "ex": "Una maglietta bianca.", "exRu": "Белая футболка." },
+    { "it": "la camicia", "ru": "рубашка", "ex": "Questa camicia è elegante.", "exRu": "Эта рубашка элегантная." },
+    { "it": "i pantaloni", "ru": "брюки", "ex": "Questi pantaloni sono lunghi.", "exRu": "Эти брюки длинные." },
+    { "it": "la gonna", "ru": "юбка", "ex": "Una gonna corta.", "exRu": "Короткая юбка." },
+    { "it": "la giacca", "ru": "пиджак, куртка", "ex": "Prendo la giacca, fa freddo.", "exRu": "Возьму куртку, холодно." },
+    { "it": "il cappotto", "ru": "пальто", "ex": "Un cappotto per l'inverno.", "exRu": "Пальто на зиму." },
+    { "it": "il maglione", "ru": "свитер", "ex": "Un maglione caldo.", "exRu": "Тёплый свитер." },
+    { "it": "le scarpe", "ru": "обувь, туфли", "ex": "Queste scarpe sono comode.", "exRu": "Эти туфли удобные." },
+    { "it": "gli stivali", "ru": "сапоги", "ex": "Quegli stivali sono belli.", "exRu": "Те сапоги красивые." },
+    { "it": "i calzini", "ru": "носки", "ex": "Calzini neri.", "exRu": "Чёрные носки." },
+    { "it": "il cappello", "ru": "шляпа, шапка", "ex": "Un cappello di lana.", "exRu": "Шерстяная шапка." },
+    { "it": "la taglia", "ru": "размер (одежды)", "ex": "Che taglia porta?", "exRu": "Какой у Вас размер?" },
+    { "it": "provare", "ru": "примерять; пробовать", "ex": "Posso provare questa giacca?", "exRu": "Можно примерить эту куртку?" },
+    { "it": "il camerino", "ru": "примерочная", "ex": "Dov'è il camerino?", "exRu": "Где примерочная?" },
+    { "it": "lo sconto", "ru": "скидка", "ex": "C'è uno sconto?", "exRu": "Есть скидка?" },
+    { "it": "i saldi", "ru": "распродажа", "ex": "A gennaio ci sono i saldi.", "exRu": "В январе распродажи." },
+    { "it": "questo", "ru": "этот", "ex": "Questo è mio.", "exRu": "Это моё." },
+    { "it": "quello", "ru": "тот", "ex": "Preferisco quello.", "exRu": "Я предпочитаю тот." },
+    { "it": "troppo", "ru": "слишком", "ex": "È troppo caro.", "exRu": "Это слишком дорого." },
+    { "it": "largo", "ru": "широкий, свободный", "ex": "La giacca è troppo larga.", "exRu": "Куртка слишком свободная." },
+    { "it": "stretto", "ru": "узкий, тесный", "ex": "I pantaloni sono stretti.", "exRu": "Брюки тесные." },
+    { "it": "comodo", "ru": "удобный", "ex": "Le scarpe sono comode.", "exRu": "Обувь удобная." },
+    { "it": "la cassa", "ru": "касса", "ex": "Pago alla cassa.", "exRu": "Я плачу на кассе." },
+    { "it": "la carta", "ru": "карта; бумага", "ex": "Posso pagare con la carta?", "exRu": "Можно заплатить картой?" },
+    { "it": "i contanti", "ru": "наличные", "ex": "Pago in contanti.", "exRu": "Я плачу наличными." }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "a1/14-verbi-are",
+  "title": "Глаголы на -are",
+  "titleIt": "Verbi in -are",
+  "emoji": "🗣️",
+  "grammar": {
+    "title": "Настоящее время: глаголы на -are",
+    "text": [
+      "Отбрасываем -are и добавляем окончания: -o, -i, -a, -iamo, -ate, -ano. Это самая большая группа глаголов.",
+      "В форме loro ударение падает на тот же слог, что и в io: pàrlo → pàrlano (не parlàno!).",
+      "Cercare, pagare добавляют h перед i: cerchi, paghiamo. Mangiare, studiare не удваивают i: mangi, studi."
+    ],
+    "table": {
+      "head": ["Кто", "parlare", "abitare"],
+      "rows": [
+        ["io", "parlo", "abito"],
+        ["tu", "parli", "abiti"],
+        ["lui / lei / Lei", "parla", "abita"],
+        ["noi", "parliamo", "abitiamo"],
+        ["voi", "parlate", "abitate"],
+        ["loro", "parlano", "abitano"]
+      ]
+    }
+  },
+  "words": [
+    { "it": "parlare", "ru": "говорить", "ex": "Parlo un po' di italiano.", "exRu": "Я немного говорю по-итальянски." },
+    { "it": "abitare", "ru": "жить (где-то)", "ex": "Abito a Mosca.", "exRu": "Я живу в Москве." },
+    { "it": "lavorare", "ru": "работать", "ex": "Lavoro in un ufficio.", "exRu": "Я работаю в офисе." },
+    { "it": "studiare", "ru": "учить, учиться", "ex": "Studio l'italiano ogni giorno.", "exRu": "Я учу итальянский каждый день." },
+    { "it": "imparare", "ru": "учить, выучивать", "ex": "Imparo dieci parole al giorno.", "exRu": "Я учу десять слов в день." },
+    { "it": "mangiare", "ru": "есть, кушать", "ex": "Mangiamo la pizza?", "exRu": "Поедим пиццу?" },
+    { "it": "cucinare", "ru": "готовить (еду)", "ex": "Mia nonna cucina benissimo.", "exRu": "Моя бабушка прекрасно готовит." },
+    { "it": "ascoltare", "ru": "слушать", "ex": "Ascolto la musica.", "exRu": "Я слушаю музыку." },
+    { "it": "guardare", "ru": "смотреть", "ex": "Guardiamo un film?", "exRu": "Посмотрим фильм?" },
+    { "it": "comprare", "ru": "покупать", "ex": "Compro il pane.", "exRu": "Я покупаю хлеб." },
+    { "it": "cercare", "ru": "искать", "ex": "Cerchi le chiavi?", "exRu": "Ты ищешь ключи?" },
+    { "it": "pagare", "ru": "платить", "ex": "Paghiamo il conto.", "exRu": "Мы оплачиваем счёт." },
+    { "it": "aspettare", "ru": "ждать", "ex": "Aspetto l'autobus.", "exRu": "Я жду автобус." },
+    { "it": "arrivare", "ru": "приезжать, приходить", "ex": "Il treno arriva alle tre.", "exRu": "Поезд приходит в три." },
+    { "it": "entrare", "ru": "входить", "ex": "Entri pure!", "exRu": "Входите, пожалуйста!" },
+    { "it": "tornare", "ru": "возвращаться", "ex": "Torno a casa.", "exRu": "Я возвращаюсь домой." },
+    { "it": "chiamare", "ru": "звать; звонить", "ex": "Chiamo mia madre.", "exRu": "Я звоню маме." },
+    { "it": "insegnare", "ru": "преподавать, учить кого-то", "ex": "Lei insegna l'italiano.", "exRu": "Она преподаёт итальянский." },
+    { "it": "amare", "ru": "любить", "ex": "Amo l'Italia.", "exRu": "Я люблю Италию." },
+    { "it": "giocare", "ru": "играть", "ex": "I bambini giocano nel parco.", "exRu": "Дети играют в парке." },
+    { "it": "viaggiare", "ru": "путешествовать", "ex": "Amo viaggiare.", "exRu": "Я люблю путешествовать." },
+    { "it": "cantare", "ru": "петь", "ex": "Canti bene!", "exRu": "Ты хорошо поёшь!" },
+    { "it": "ballare", "ru": "танцевать", "ex": "Balliamo?", "exRu": "Потанцуем?" },
+    { "it": "un po'", "ru": "немного", "ex": "Parlo un po' di italiano.", "exRu": "Я немного говорю по-итальянски." }
+  ]
+}

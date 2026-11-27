@@ -1,0 +1,45 @@
+{
+  "id": "a1/19-irregolari",
+  "title": "Неправильные глаголы",
+  "titleIt": "Verbi irregolari",
+  "emoji": "🌀",
+  "grammar": {
+    "title": "andare, fare, venire, stare",
+    "text": [
+      "Эти глаголы очень частые, но спрягаются не по правилам — их формы нужно просто выучить.",
+      "Andare a + город/инфинитив: vado a Roma, vado a dormire. Andare in + страна/место: vado in Italia, vado in farmacia.",
+      "Stare — «находиться, чувствовать себя»: come stai? sto bene. Fare — «делать»: faccio colazione (я завтракаю)."
+    ],
+    "table": {
+      "head": ["Кто", "andare", "fare", "venire", "stare"],
+      "rows": [
+        ["io", "vado", "faccio", "vengo", "sto"],
+        ["tu", "vai", "fai", "vieni", "stai"],
+        ["lui / lei", "va", "fa", "viene", "sta"],
+        ["noi", "andiamo", "facciamo", "veniamo", "stiamo"],
+        ["voi", "andate", "fate", "venite", "state"],
+        ["loro", "vanno", "fanno", "vengono", "stanno"]
+      ]
+    }
+  },
+  "words": [
+    { "it": "andare", "ru": "идти, ехать", "ex": "Vado al lavoro.", "exRu": "Я иду на работу." },
+    { "it": "fare", "ru": "делать", "ex": "Che cosa fai?", "exRu": "Что ты делаешь?" },
+    { "it": "venire", "ru": "приходить, приезжать", "ex": "Vieni alla festa?", "exRu": "Придёшь на праздник?" },
+    { "it": "stare", "ru": "находиться; чувствовать себя", "ex": "Sto a casa oggi.", "exRu": "Сегодня я дома." },
+    { "it": "uscire", "ru": "выходить (esco, esci, esce…)", "ex": "Esco con gli amici.", "exRu": "Я иду гулять с друзьями." },
+    { "it": "dire", "ru": "говорить, сказать (dico, dici, dice…)", "ex": "Che cosa dici?", "exRu": "Что ты говоришь?" },
+    { "it": "dare", "ru": "давать (do, dai, dà…)", "ex": "Mi dai il sale?", "exRu": "Дашь мне соль?" },
+    { "it": "sapere", "ru": "знать, уметь (so, sai, sa…)", "ex": "Sai nuotare?", "exRu": "Ты умеешь плавать?" },
+    { "it": "bere", "ru": "пить (bevo, bevi, beve…)", "ex": "Bevo un bicchiere d'acqua.", "exRu": "Я пью стакан воды." },
+    { "it": "fare colazione", "ru": "завтракать", "ex": "Faccio colazione al bar.", "exRu": "Я завтракаю в кафе." },
+    { "it": "fare la spesa", "ru": "ходить за продуктами", "ex": "Il sabato faccio la spesa.", "exRu": "По субботам я хожу за продуктами." },
+    { "it": "fare una passeggiata", "ru": "гулять, прогуляться", "ex": "Facciamo una passeggiata?", "exRu": "Прогуляемся?" },
+    { "it": "fare una foto", "ru": "сфотографировать", "ex": "Posso fare una foto?", "exRu": "Можно сфотографировать?" },
+    { "it": "andare a piedi", "ru": "идти пешком", "ex": "Vado a piedi.", "exRu": "Я иду пешком." },
+    { "it": "andare a letto", "ru": "ложиться спать", "ex": "Vado a letto alle undici.", "exRu": "Я ложусь спать в одиннадцать." },
+    { "it": "stare bene", "ru": "хорошо себя чувствовать", "ex": "Stai bene?", "exRu": "Ты в порядке?" },
+    { "it": "dai!", "ru": "давай!; да ладно!", "ex": "Dai, andiamo!", "exRu": "Давай, пошли!" },
+    { "it": "andiamo!", "ru": "пошли!, поехали!", "ex": "È tardi, andiamo!", "exRu": "Поздно, пошли!" }
+  ]
+}

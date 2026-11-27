@@ -1,0 +1,24 @@
+{
+  "lessonSize": 6,
+  "levels": [
+    {
+      "id": "A0",
+      "title": "Первые шаги",
+      "topics": ["a0/01-saluti", "a0/02-numeri", "a0/03-chi-sono", "a0/04-oggetti"]
+    },
+    {
+      "id": "A1",
+      "title": "Базовый уровень",
+      "topics": [
+        "a1/05-famiglia", "a1/06-avere", "a1/07-domande", "a1/08-colori", "a1/09-cibo",
+        "a1/10-al-bar", "a1/11-numeri-prezzi", "a1/12-casa", "a1/13-citta", "a1/14-verbi-are",
+        "a1/15-verbi-ere-ire", "a1/16-ore", "a1/17-calendario", "a1/18-routine", "a1/19-irregolari",
+        "a1/20-lavoro", "a1/21-corpo", "a1/22-vestiti", "a1/23-meteo", "a1/24-viaggi",
+        "a1/25-tempo-libero", "a1/26-modali"
+      ]
+    },
+    { "id": "A2", "title": "Элементарный", "topics": [] },
+    { "id": "B1", "title": "Средний", "topics": [] },
+    { "id": "B2", "title": "Выше среднего", "topics": [] }
+  ]
+}

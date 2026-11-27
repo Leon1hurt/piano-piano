@@ -1,0 +1,52 @@
+{
+  "id": "a1/10-al-bar",
+  "title": "В кафе",
+  "titleIt": "Al bar",
+  "emoji": "☕",
+  "grammar": {
+    "title": "Как вежливо заказать",
+    "text": [
+      "Vorrei — «я бы хотел(а)». Это вежливая форма глагола volere; пока просто запомни её как готовую фразу.",
+      "Ещё проще: Prendo… (я возьму…) или Per me… (мне…). Вежливое «пожалуйста» — per favore.",
+      "В итальянском баре «un caffè» — это эспрессо. Капучино пьют в основном утром."
+    ],
+    "table": {
+      "head": ["По-русски", "По-итальянски"],
+      "rows": [
+        ["Я бы хотел кофе.", "Vorrei un caffè."],
+        ["Я возьму круассан.", "Prendo un cornetto."],
+        ["Мне капучино.", "Per me un cappuccino."],
+        ["Сколько с меня?", "Quant'è?"],
+        ["Счёт, пожалуйста.", "Il conto, per favore."]
+      ]
+    }
+  },
+  "words": [
+    { "it": "il bar", "ru": "кафе-бар", "ex": "Andiamo al bar?", "exRu": "Пойдём в кафе?" },
+    { "it": "il caffè", "ru": "кофе (эспрессо)", "ex": "Un caffè, per favore.", "exRu": "Эспрессо, пожалуйста." },
+    { "it": "il cappuccino", "ru": "капучино", "ex": "Un cappuccino e un cornetto.", "exRu": "Капучино и круассан." },
+    { "it": "il cornetto", "ru": "круассан", "ex": "Un cornetto alla crema.", "exRu": "Круассан с кремом." },
+    { "it": "il tè", "ru": "чай", "ex": "Un tè caldo.", "exRu": "Горячий чай." },
+    { "it": "la spremuta", "ru": "свежевыжатый сок", "ex": "Una spremuta d'arancia.", "exRu": "Свежевыжатый апельсиновый сок." },
+    { "it": "il succo", "ru": "сок", "ex": "Un succo di mela.", "exRu": "Яблочный сок." },
+    { "it": "il bicchiere", "ru": "стакан, бокал", "ex": "Un bicchiere di vino.", "exRu": "Бокал вина." },
+    { "it": "la tazza", "ru": "чашка", "ex": "Una tazza di tè.", "exRu": "Чашка чая." },
+    { "it": "il cameriere", "ru": "официант", "ex": "Il cameriere è gentile.", "exRu": "Официант вежливый." },
+    { "it": "il conto", "ru": "счёт", "ex": "Il conto, per favore.", "exRu": "Счёт, пожалуйста." },
+    { "it": "il menù", "ru": "меню", "ex": "Posso avere il menù?", "exRu": "Можно меню?" },
+    { "it": "vorrei", "ru": "я бы хотел(а)", "ex": "Vorrei un'acqua.", "exRu": "Я бы хотел воды." },
+    { "it": "prendo", "ru": "я возьму", "ex": "Prendo un caffè.", "exRu": "Я возьму кофе." },
+    { "it": "per me", "ru": "мне, для меня", "ex": "Per me un tè.", "exRu": "Мне чай." },
+    { "it": "ecco", "ru": "вот", "ex": "Ecco il caffè!", "exRu": "Вот ваш кофе!" },
+    { "it": "quanto costa?", "ru": "сколько стоит?", "ex": "Quanto costa un cornetto?", "exRu": "Сколько стоит круассан?" },
+    { "it": "quant'è?", "ru": "сколько с меня?", "ex": "Scusi, quant'è?", "exRu": "Извините, сколько с меня?" },
+    { "it": "lo scontrino", "ru": "чек", "ex": "Ecco lo scontrino.", "exRu": "Вот чек." },
+    { "it": "caldo", "ru": "горячий, тёплый", "ex": "Il latte caldo.", "exRu": "Горячее молоко." },
+    { "it": "freddo", "ru": "холодный", "ex": "Un tè freddo.", "exRu": "Холодный чай." },
+    { "it": "con", "ru": "с", "ex": "Un caffè con latte.", "exRu": "Кофе с молоком." },
+    { "it": "senza", "ru": "без", "ex": "Senza zucchero, grazie.", "exRu": "Без сахара, спасибо." },
+    { "it": "dolce", "ru": "сладкий", "ex": "Il cornetto è dolce.", "exRu": "Круассан сладкий." },
+    { "it": "buonissimo", "ru": "очень вкусный", "ex": "Il gelato è buonissimo!", "exRu": "Мороженое очень вкусное!" },
+    { "it": "da portare via", "ru": "с собой (навынос)", "ex": "Un caffè da portare via.", "exRu": "Кофе с собой." }
+  ]
+}

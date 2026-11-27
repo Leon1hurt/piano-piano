@@ -1,0 +1,48 @@
+{
+  "id": "a0/02-numeri",
+  "title": "Числа 0–20",
+  "titleIt": "I numeri",
+  "emoji": "🔢",
+  "grammar": {
+    "title": "Как устроены числа 11–20",
+    "text": [
+      "Числа от 11 до 16 заканчиваются на -dici («десять»): undici, dodici, tredici…",
+      "С 17 порядок меняется: сначала dici-, потом единица: diciassette (10+7), diciotto, diciannove.",
+      "Ударение в числах на -dici падает на первый слог: ùndici, dòdici, trèdici."
+    ],
+    "table": {
+      "head": ["Число", "По-итальянски", "Подсказка"],
+      "rows": [
+        ["11", "undici", "un + dici"],
+        ["12", "dodici", "do + dici"],
+        ["16", "sedici", "se + dici"],
+        ["17", "diciassette", "dici + a + sette"],
+        ["18", "diciotto", "dici + otto"],
+        ["19", "diciannove", "dici + a + nove"]
+      ]
+    }
+  },
+  "words": [
+    { "it": "zero", "ru": "ноль" },
+    { "it": "uno", "ru": "один", "ex": "Un caffè, per favore.", "exRu": "Один кофе, пожалуйста." },
+    { "it": "due", "ru": "два", "ex": "Due caffè, per favore.", "exRu": "Два кофе, пожалуйста." },
+    { "it": "tre", "ru": "три" },
+    { "it": "quattro", "ru": "четыре" },
+    { "it": "cinque", "ru": "пять" },
+    { "it": "sei", "ru": "шесть" },
+    { "it": "sette", "ru": "семь" },
+    { "it": "otto", "ru": "восемь" },
+    { "it": "nove", "ru": "девять" },
+    { "it": "dieci", "ru": "десять" },
+    { "it": "undici", "ru": "одиннадцать" },
+    { "it": "dodici", "ru": "двенадцать" },
+    { "it": "tredici", "ru": "тринадцать" },
+    { "it": "quattordici", "ru": "четырнадцать" },
+    { "it": "quindici", "ru": "пятнадцать" },
+    { "it": "sedici", "ru": "шестнадцать" },
+    { "it": "diciassette", "ru": "семнадцать" },
+    { "it": "diciotto", "ru": "восемнадцать" },
+    { "it": "diciannove", "ru": "девятнадцать" },
+    { "it": "venti", "ru": "двадцать" }
+  ]
+}

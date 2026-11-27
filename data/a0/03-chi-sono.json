@@ -1,0 +1,51 @@
+{
+  "id": "a0/03-chi-sono",
+  "title": "Кто я",
+  "titleIt": "Chi sono",
+  "emoji": "🙋",
+  "grammar": {
+    "title": "Глагол essere — «быть»",
+    "text": [
+      "В русском «быть» в настоящем времени обычно пропускают («я русский»), а в итальянском — никогда: Io sono russo.",
+      "Местоимение часто опускают, потому что форма глагола и так показывает лицо: Sono di Mosca. — Я из Москвы.",
+      "Не путай: è (с ударением) — «есть», e (без него) — «и». Отрицание non ставится перед глаголом: Non sono italiano."
+    ],
+    "table": {
+      "head": ["Кто", "essere", "Пример"],
+      "rows": [
+        ["io", "sono", "Io sono Davide."],
+        ["tu", "sei", "Tu sei russo?"],
+        ["lui / lei / Lei", "è", "Lei è italiana."],
+        ["noi", "siamo", "Noi siamo amici."],
+        ["voi", "siete", "Voi siete di Roma?"],
+        ["loro", "sono", "Loro sono studenti."]
+      ]
+    }
+  },
+  "words": [
+    { "it": "io", "ru": "я", "ex": "Io sono Davide.", "exRu": "Я Давид." },
+    { "it": "tu", "ru": "ты", "ex": "Tu sei Anna?", "exRu": "Ты Анна?" },
+    { "it": "lui", "ru": "он", "ex": "Lui è Marco.", "exRu": "Он Марко." },
+    { "it": "lei", "ru": "она", "ex": "Lei è Giulia.", "exRu": "Она Джулия." },
+    { "it": "Lei", "ru": "Вы (вежливо)", "ex": "Lei è il signor Bianchi?", "exRu": "Вы синьор Бьянки?" },
+    { "it": "noi", "ru": "мы", "ex": "Noi siamo amici.", "exRu": "Мы друзья." },
+    { "it": "voi", "ru": "вы (несколько человек)", "ex": "Voi siete italiani?", "exRu": "Вы итальянцы?" },
+    { "it": "loro", "ru": "они", "ex": "Loro sono di Roma.", "exRu": "Они из Рима." },
+    { "it": "essere", "ru": "быть", "ex": "Sono felice di essere qui.", "exRu": "Я рад быть здесь." },
+    { "it": "mi chiamo", "ru": "меня зовут", "ex": "Mi chiamo Davide.", "exRu": "Меня зовут Давид." },
+    { "it": "come ti chiami?", "ru": "как тебя зовут?", "ex": "Ciao! Come ti chiami?", "exRu": "Привет! Как тебя зовут?" },
+    { "it": "di dove sei?", "ru": "откуда ты?", "ex": "— Di dove sei? — Sono di Mosca.", "exRu": "— Откуда ты? — Я из Москвы." },
+    { "it": "russo", "ru": "русский", "ex": "Sono russo.", "exRu": "Я русский." },
+    { "it": "russa", "ru": "русская", "ex": "Maria è russa.", "exRu": "Мария — русская." },
+    { "it": "italiano", "ru": "итальянец; итальянский", "ex": "Marco è italiano.", "exRu": "Марко — итальянец." },
+    { "it": "italiana", "ru": "итальянка; итальянская", "ex": "Giulia è italiana.", "exRu": "Джулия — итальянка." },
+    { "it": "lo studente", "ru": "студент", "ex": "Luca è uno studente.", "exRu": "Лука — студент." },
+    { "it": "la studentessa", "ru": "студентка", "ex": "Anna è una studentessa.", "exRu": "Анна — студентка." },
+    { "it": "l'amico", "ru": "друг", "ex": "Marco è un amico.", "exRu": "Марко — друг." },
+    { "it": "l'amica", "ru": "подруга", "ex": "Giulia è un'amica.", "exRu": "Джулия — подруга." },
+    { "it": "non", "ru": "не", "ex": "Non sono italiano.", "exRu": "Я не итальянец." },
+    { "it": "anche", "ru": "тоже, также", "ex": "Anche io sono di Mosca.", "exRu": "Я тоже из Москвы." },
+    { "it": "e", "ru": "и", "ex": "Anna e Marco sono amici.", "exRu": "Анна и Марко — друзья." },
+    { "it": "ma", "ru": "но", "ex": "Marco è italiano, ma Anna è russa.", "exRu": "Марко итальянец, но Анна русская." }
+  ]
+}

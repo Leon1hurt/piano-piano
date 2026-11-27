@@ -1,0 +1,45 @@
+{
+  "id": "a1/26-modali",
+  "title": "Могу, хочу, должен",
+  "titleIt": "Potere, volere, dovere",
+  "emoji": "💪",
+  "grammar": {
+    "title": "Модальные глаголы",
+    "text": [
+      "Potere (мочь), volere (хотеть), dovere (быть должным) почти всегда стоят перед инфинитивом: Posso entrare? Voglio dormire. Devo lavorare.",
+      "Все три — неправильные, их формы нужно выучить.",
+      "Вежливая просьба: Posso…? (Можно я…?) и Può…? (Не могли бы Вы…?): Può ripetere, per favore?"
+    ],
+    "table": {
+      "head": ["Кто", "potere", "volere", "dovere"],
+      "rows": [
+        ["io", "posso", "voglio", "devo"],
+        ["tu", "puoi", "vuoi", "devi"],
+        ["lui / lei / Lei", "può", "vuole", "deve"],
+        ["noi", "possiamo", "vogliamo", "dobbiamo"],
+        ["voi", "potete", "volete", "dovete"],
+        ["loro", "possono", "vogliono", "devono"]
+      ]
+    }
+  },
+  "words": [
+    { "it": "potere", "ru": "мочь", "ex": "Non posso venire.", "exRu": "Я не могу прийти." },
+    { "it": "volere", "ru": "хотеть", "ex": "Voglio imparare l'italiano.", "exRu": "Я хочу выучить итальянский." },
+    { "it": "dovere", "ru": "быть должным", "ex": "Devo andare.", "exRu": "Мне надо идти." },
+    { "it": "posso?", "ru": "можно (мне)?", "ex": "Posso entrare?", "exRu": "Можно войти?" },
+    { "it": "puoi…?", "ru": "можешь…?", "ex": "Puoi aiutarmi?", "exRu": "Можешь мне помочь?" },
+    { "it": "vuoi…?", "ru": "хочешь…?", "ex": "Vuoi un caffè?", "exRu": "Хочешь кофе?" },
+    { "it": "bisogna", "ru": "нужно, надо", "ex": "Bisogna studiare ogni giorno.", "exRu": "Нужно заниматься каждый день." },
+    { "it": "avere bisogno di", "ru": "нуждаться в", "ex": "Ho bisogno di aiuto.", "exRu": "Мне нужна помощь." },
+    { "it": "aiutare", "ru": "помогать", "ex": "Posso aiutarti?", "exRu": "Могу тебе помочь?" },
+    { "it": "aiuto!", "ru": "помогите!; помощь", "ex": "Aiuto!", "exRu": "Помогите!" },
+    { "it": "certo", "ru": "конечно", "ex": "— Posso? — Certo!", "exRu": "— Можно? — Конечно!" },
+    { "it": "forse", "ru": "может быть", "ex": "Forse domani.", "exRu": "Может быть, завтра." },
+    { "it": "d'accordo", "ru": "согласен; договорились", "ex": "Va bene, d'accordo.", "exRu": "Хорошо, договорились." },
+    { "it": "va bene", "ru": "хорошо, ладно", "ex": "Alle otto? Va bene!", "exRu": "В восемь? Хорошо!" },
+    { "it": "purtroppo", "ru": "к сожалению", "ex": "Purtroppo non posso.", "exRu": "К сожалению, я не могу." },
+    { "it": "magari", "ru": "хорошо бы; может быть", "ex": "— Vieni in Italia? — Magari!", "exRu": "— Поедешь в Италию? — Хорошо бы!" },
+    { "it": "permesso?", "ru": "можно (пройти/войти)?", "ex": "Permesso? Scusi!", "exRu": "Разрешите пройти? Извините!" },
+    { "it": "piano piano", "ru": "потихоньку, понемногу", "ex": "Piano piano imparo l'italiano.", "exRu": "Потихоньку я учу итальянский." }
+  ]
+}

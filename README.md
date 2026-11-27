@@ -25,10 +25,35 @@ python3 -m http.server 8000
 | `sw.js` | service worker: работа без интернета (позже ещё и push) |
 | `css/style.css` | весь дизайн |
 | `js/app.js` | запуск и переключение экранов |
+| `js/storage.js` | сохранение прогресса на устройстве |
+| `js/content.js` | загрузка тем из `data/`, деление на уроки, что открыто/закрыто |
+| `js/ui/` | экраны: карта (`path.js`), тема (`topic.js`), урок (`lesson.js`) |
+| `data/levels.json` | список уровней и порядок тем |
+| `data/a0/`, `data/a1/` | темы: слова, примеры, грамматика (один файл — одна тема) |
 | `icons/` | иконка: `icon.svg` — исходник, PNG сделаны из него |
 | `tools/make-icons.swift` | пересоздать PNG-иконки: `swift tools/make-icons.swift` |
-| `data/` | (скоро) весь учебный контент в JSON |
+| `tools/check-content.py` | проверить контент: `python3 tools/check-content.py` |
+
+## Как устроен файл темы
+
+```json
+{
+  "id": "a1/09-cibo",
+  "title": "Еда и напитки",
+  "titleIt": "Il cibo",
+  "emoji": "🍝",
+  "grammar": { "title": "…", "text": ["…"], "table": { "head": ["…"], "rows": [["…"]] } },
+  "words": [
+    { "it": "il pane", "ru": "хлеб", "ex": "Il pane è fresco.", "exRu": "Хлеб свежий." }
+  ]
+}
+```
+
+Слова автоматически делятся на уроки по 6 штук (`lessonSize` в `levels.json`).
+
+**Добавить тему:** создать файл в `data/…`, вписать его в `levels.json` и в список `FILES` в `sw.js`,
+затем запустить `python3 tools/check-content.py`.
 
 ## Обновление на iPhone
 
-Изменил файлы — увеличь `VERSION` в `sw.js` (`v1` → `v2`). Тогда iPhone скачает новую версию.
+Изменил файлы — увеличь `VERSION` в `sw.js` (`v3` → `v4`). Тогда iPhone скачает новую версию.

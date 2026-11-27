@@ -1,0 +1,47 @@
+{
+  "id": "a1/23-meteo",
+  "title": "Погода",
+  "titleIt": "Il meteo",
+  "emoji": "🌦️",
+  "grammar": {
+    "title": "Che tempo fa? — Какая погода?",
+    "text": [
+      "О погоде часто говорят через глагол fare: fa caldo (жарко), fa freddo (холодно), fa bel tempo (хорошая погода).",
+      "Дождь и снег — особые глаголы без подлежащего: piove (идёт дождь), nevica (идёт снег).",
+      "Ещё два способа: c'è il sole / c'è vento (есть солнце / ветер) и è nuvoloso (облачно)."
+    ],
+    "table": {
+      "head": ["По-русски", "По-итальянски"],
+      "rows": [
+        ["Какая погода?", "Che tempo fa?"],
+        ["Жарко / холодно", "Fa caldo / fa freddo"],
+        ["Хорошая / плохая погода", "Fa bel tempo / fa brutto tempo"],
+        ["Идёт дождь / снег", "Piove / nevica"],
+        ["Солнечно / ветрено", "C'è il sole / c'è vento"],
+        ["Облачно", "È nuvoloso"]
+      ]
+    }
+  },
+  "words": [
+    { "it": "il meteo", "ru": "прогноз погоды", "ex": "Che dice il meteo?", "exRu": "Что говорит прогноз?" },
+    { "it": "che tempo fa?", "ru": "какая погода?", "ex": "Che tempo fa a Mosca?", "exRu": "Какая погода в Москве?" },
+    { "it": "fa caldo", "ru": "жарко", "ex": "Oggi fa molto caldo.", "exRu": "Сегодня очень жарко." },
+    { "it": "fa freddo", "ru": "холодно", "ex": "A Mosca fa freddo.", "exRu": "В Москве холодно." },
+    { "it": "fa bel tempo", "ru": "хорошая погода", "ex": "Oggi fa bel tempo.", "exRu": "Сегодня хорошая погода." },
+    { "it": "fa brutto tempo", "ru": "плохая погода", "ex": "Fa brutto tempo, resto a casa.", "exRu": "Плохая погода, я остаюсь дома." },
+    { "it": "c'è il sole", "ru": "светит солнце", "ex": "Che bello, c'è il sole!", "exRu": "Как здорово, солнце!" },
+    { "it": "piove", "ru": "идёт дождь", "ex": "Piove, prendi l'ombrello.", "exRu": "Идёт дождь, возьми зонт." },
+    { "it": "nevica", "ru": "идёт снег", "ex": "A dicembre nevica.", "exRu": "В декабре идёт снег." },
+    { "it": "c'è vento", "ru": "ветрено", "ex": "Oggi c'è vento.", "exRu": "Сегодня ветрено." },
+    { "it": "è nuvoloso", "ru": "облачно", "ex": "Il cielo è nuvoloso.", "exRu": "Небо облачное." },
+    { "it": "la pioggia", "ru": "дождь", "ex": "Amo la pioggia.", "exRu": "Я люблю дождь." },
+    { "it": "la neve", "ru": "снег", "ex": "La neve è bianca.", "exRu": "Снег белый." },
+    { "it": "il vento", "ru": "ветер", "ex": "Il vento è forte.", "exRu": "Ветер сильный." },
+    { "it": "il sole", "ru": "солнце", "ex": "Il sole è caldo.", "exRu": "Солнце тёплое." },
+    { "it": "la nuvola", "ru": "облако, туча", "ex": "Una nuvola grigia.", "exRu": "Серая туча." },
+    { "it": "il cielo", "ru": "небо", "ex": "Il cielo è azzurro.", "exRu": "Небо голубое." },
+    { "it": "la temperatura", "ru": "температура", "ex": "La temperatura è bassa.", "exRu": "Температура низкая." },
+    { "it": "il grado", "ru": "градус", "ex": "Ci sono venti gradi.", "exRu": "Сейчас двадцать градусов." },
+    { "it": "forte", "ru": "сильный", "ex": "Piove forte.", "exRu": "Сильный дождь." }
+  ]
+}

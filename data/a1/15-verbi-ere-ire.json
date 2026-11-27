@@ -1,0 +1,50 @@
+{
+  "id": "a1/15-verbi-ere-ire",
+  "title": "Глаголы на -ere и -ire",
+  "titleIt": "Verbi in -ere e -ire",
+  "emoji": "📖",
+  "grammar": {
+    "title": "Настоящее время: -ere и -ire",
+    "text": [
+      "Окончания -ere: -o, -i, -e, -iamo, -ete, -ono. Окончания -ire почти такие же: -o, -i, -e, -iamo, -ite, -ono.",
+      "Часть глаголов на -ire (capire, finire, preferire, pulire) добавляет -isc- во всех формах, кроме noi и voi: capisco, capisci, capisce, capiamo, capite, capiscono.",
+      "Какие глаголы с -isc-, по словарной форме не угадать — их запоминаем."
+    ],
+    "table": {
+      "head": ["Кто", "prendere", "dormire", "capire"],
+      "rows": [
+        ["io", "prendo", "dormo", "capisco"],
+        ["tu", "prendi", "dormi", "capisci"],
+        ["lui / lei / Lei", "prende", "dorme", "capisce"],
+        ["noi", "prendiamo", "dormiamo", "capiamo"],
+        ["voi", "prendete", "dormite", "capite"],
+        ["loro", "prendono", "dormono", "capiscono"]
+      ]
+    }
+  },
+  "words": [
+    { "it": "prendere", "ru": "брать; садиться на (транспорт)", "ex": "Prendo l'autobus.", "exRu": "Я еду на автобусе." },
+    { "it": "leggere", "ru": "читать", "ex": "Leggo un libro.", "exRu": "Я читаю книгу." },
+    { "it": "scrivere", "ru": "писать", "ex": "Scrivo una lettera.", "exRu": "Я пишу письмо." },
+    { "it": "vedere", "ru": "видеть", "ex": "Vedi il mare?", "exRu": "Ты видишь море?" },
+    { "it": "vivere", "ru": "жить", "ex": "Vivo a Mosca.", "exRu": "Я живу в Москве." },
+    { "it": "chiudere", "ru": "закрывать", "ex": "Chiudo la finestra.", "exRu": "Я закрываю окно." },
+    { "it": "credere", "ru": "верить, полагать", "ex": "Credo di sì.", "exRu": "Думаю, да." },
+    { "it": "rispondere", "ru": "отвечать", "ex": "Rispondo al telefono.", "exRu": "Я отвечаю на звонок." },
+    { "it": "perdere", "ru": "терять; опаздывать на", "ex": "Perdo sempre le chiavi.", "exRu": "Я всегда теряю ключи." },
+    { "it": "mettere", "ru": "класть, ставить", "ex": "Metto il latte nel frigo.", "exRu": "Я ставлю молоко в холодильник." },
+    { "it": "vendere", "ru": "продавать", "ex": "Vendono frutta.", "exRu": "Они продают фрукты." },
+    { "it": "correre", "ru": "бегать", "ex": "Corro nel parco.", "exRu": "Я бегаю в парке." },
+    { "it": "dormire", "ru": "спать", "ex": "Il bambino dorme.", "exRu": "Ребёнок спит." },
+    { "it": "partire", "ru": "уезжать, отправляться", "ex": "Il treno parte alle otto.", "exRu": "Поезд отправляется в восемь." },
+    { "it": "sentire", "ru": "слышать; чувствовать", "ex": "Non sento niente.", "exRu": "Я ничего не слышу." },
+    { "it": "aprire", "ru": "открывать", "ex": "Apri la porta, per favore.", "exRu": "Открой дверь, пожалуйста." },
+    { "it": "offrire", "ru": "угощать; предлагать", "ex": "Offro io!", "exRu": "Я угощаю!" },
+    { "it": "seguire", "ru": "следовать; следить", "ex": "Seguo un corso d'italiano.", "exRu": "Я хожу на курс итальянского." },
+    { "it": "capire", "ru": "понимать (-isc-)", "ex": "Capisci l'italiano?", "exRu": "Ты понимаешь итальянский?" },
+    { "it": "finire", "ru": "заканчивать (-isc-)", "ex": "Finisco il lavoro alle sei.", "exRu": "Я заканчиваю работу в шесть." },
+    { "it": "preferire", "ru": "предпочитать (-isc-)", "ex": "Preferisco il tè.", "exRu": "Я предпочитаю чай." },
+    { "it": "pulire", "ru": "чистить, убирать (-isc-)", "ex": "Pulisco la casa.", "exRu": "Я убираю дом." },
+    { "it": "la lettera", "ru": "письмо; буква", "ex": "Una lettera per te.", "exRu": "Письмо для тебя." }
+  ]
+}
