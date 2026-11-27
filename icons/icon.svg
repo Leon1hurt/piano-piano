@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Иконка Piano piano: улитка («потихоньку») на тёплом фоне -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF6B5B"/>
+      <stop offset="1" stop-color="#FFB547"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <!-- тело улитки -->
+  <path d="M88 380 Q88 344 140 344 L360 344 Q404 344 420 300 L432 262 Q440 240 456 248 Q470 256 462 280 L446 340 Q432 396 372 400 L120 400 Q88 400 88 380 Z" fill="#FFF6E8"/>
+  <!-- рожки -->
+  <path d="M430 262 L414 196" stroke="#FFF6E8" stroke-width="12" stroke-linecap="round"/>
+  <path d="M446 258 L462 194" stroke="#FFF6E8" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="412" cy="190" r="14" fill="#FFF6E8"/>
+  <circle cx="464" cy="188" r="14" fill="#FFF6E8"/>
+  <!-- глаз и улыбка -->
+  <circle cx="432" cy="290" r="9" fill="#3A2A2A"/>
+  <path d="M424 318 Q434 326 444 316" stroke="#3A2A2A" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <!-- ракушка -->
+  <circle cx="246" cy="262" r="118" fill="#2BB673"/>
+  <path d="M246 262 m0 -14 a14 14 0 1 1 -14 14 a28 28 0 0 1 28 -28 a42 42 0 0 1 42 42 a60 60 0 0 1 -60 60 a80 80 0 0 1 -80 -80 a98 98 0 0 1 98 -98"
+        stroke="#FFF6E8" stroke-width="16" fill="none" stroke-linecap="round"/>
+</svg>

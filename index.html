@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <!-- viewport-fit=cover: рисуем до краёв экрана iPhone (под «чёлкой») -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Piano piano</title>
+  <meta name="description" content="Итальянский потихоньку: от A0 до B2">
+
+  <!-- Всё, что нужно, чтобы iPhone поставил сайт на «Домой» как приложение -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#FF6B5B">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Piano piano">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <!-- Верхняя панель: название и серия дней -->
+    <header class="topbar">
+      <div class="brand">
+        <img src="icons/icon-192.png" alt="" class="brand-icon">
+        <span>Piano piano</span>
+      </div>
+      <div class="streak" title="Серия дней подряд">🔥 <b id="streak-count">0</b></div>
+    </header>
+
+    <!-- Сюда app.js подставляет текущий экран -->
+    <main id="screen" class="screen" aria-live="polite"></main>
+
+    <!-- Нижнее меню -->
+    <nav class="tabbar">
+      <button class="tab" data-tab="path"><span class="tab-icon">🗺️</span><span>Путь</span></button>
+      <button class="tab" data-tab="review"><span class="tab-icon">🔁</span><span>Повтор</span></button>
+      <button class="tab" data-tab="progress"><span class="tab-icon">📈</span><span>Прогресс</span></button>
+      <button class="tab" data-tab="settings"><span class="tab-icon">⚙️</span><span>Настройки</span></button>
+    </nav>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
