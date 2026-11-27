@@ -33,12 +33,17 @@
   <script>
     // Что проверяем. «Контроль» — GitHub Pages: мы уже знаем, что он работает.
     // Запрос с mode: 'no-cors' не читает ответ, но говорит главное: дошли ли мы до сервера.
+    // Адрес базы берём из ссылки: net-check.html?p=<id проекта Supabase>.
+    // Выдуманный адрес проверять нельзя — его просто не существует, и проверка покажет ложную ошибку.
+    const project = (new URLSearchParams(location.search).get('p') || '').replace(/[^a-z0-9]/g, '');
     const TARGETS = [
       { name: 'GitHub Pages', note: 'контроль — точно работает', url: 'https://leon1hurt.github.io/piano-piano/manifest.json' },
-      { name: 'Supabase — база данных', note: 'адреса вида *.supabase.co', url: 'https://abcdefghijklmnopqrst.supabase.co/rest/v1/' },
+      project
+        ? { name: 'Supabase — моя база', note: `${project}.supabase.co`, url: `https://${project}.supabase.co/rest/v1/` }
+        : null,
       { name: 'Supabase — сайт', note: 'supabase.com, регистрация', url: 'https://supabase.com/' },
       { name: 'Firebase — запасной вариант', note: 'firestore.googleapis.com', url: 'https://firestore.googleapis.com/' },
-    ];
+    ].filter(Boolean);
     const list = document.getElementById('list');
     list.innerHTML = TARGETS.map((t, i) => `
       <div class="row"><div class="dot" id="d${i}">?</div>
@@ -66,10 +71,10 @@
     document.getElementById('go').onclick = async () => {
       document.getElementById('summary').textContent = 'Проверяю…';
       const res = await Promise.all(TARGETS.map(check));
-      const net = navigator.connection?.type ? ` (${navigator.connection.type})` : '';
-      document.getElementById('summary').textContent = res[1]
-        ? '✅ Supabase доступен — можно регистрироваться' + net
-        : '❌ Supabase недоступен — нужно другое решение' + net;
+      const ok = Object.fromEntries(TARGETS.map((t, i) => [t.name, res[i]]));
+      document.getElementById('summary').textContent = project
+        ? (ok['Supabase — моя база'] ? '✅ Моя база Supabase доступна' : '❌ Моя база Supabase недоступна')
+        : (ok['Supabase — сайт'] ? '✅ Сайт Supabase открывается — можно регистрироваться' : '❌ Сайт Supabase недоступен');
     };
   </script>
 </body>
