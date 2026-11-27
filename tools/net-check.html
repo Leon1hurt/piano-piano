@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Проверка связи</title>
+  <style>
+    :root { --bg: #FFF6E8; --card: #fff; --text: #2E2424; --muted: #8A7B74; --line: #F0E2D0; --ok: #2BB673; --bad: #E0483A; --wait: #4DA3FF; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #1F1A1A; --card: #2B2424; --text: #FBEFE6; --muted: #B3A39A; --line: #3C3232; } }
+    body { margin: 0; padding: 20px 16px 40px; background: var(--bg); color: var(--text);
+           font-family: ui-rounded, -apple-system, system-ui, sans-serif; }
+    h1 { font-size: 24px; margin: 0 0 6px; }
+    p { color: var(--muted); line-height: 1.45; margin: 0 0 16px; }
+    .row { display: flex; align-items: center; gap: 12px; background: var(--card); border: 2px solid var(--line);
+           border-radius: 16px; padding: 14px; margin-bottom: 10px; }
+    .dot { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center;
+           color: #fff; font-weight: 900; background: var(--wait); }
+    .dot.ok { background: var(--ok); } .dot.bad { background: var(--bad); }
+    .name { flex: 1; font-weight: 800; } .name small { display: block; color: var(--muted); font-weight: 600; }
+    .time { color: var(--muted); font-weight: 700; font-size: 14px; }
+    button { width: 100%; margin-top: 14px; padding: 15px; border: 0; border-radius: 16px; background: #FF6B5B;
+             color: #fff; font: inherit; font-size: 18px; font-weight: 800; }
+    #summary { margin-top: 16px; font-weight: 800; font-size: 18px; }
+  </style>
+</head>
+<body>
+  <h1>🔌 Проверка связи</h1>
+  <p>Выключи VPN и нажми «Проверить». Сделай это дважды: через мобильный интернет и через Wi-Fi.</p>
+  <div id="list"></div>
+  <div id="summary"></div>
+  <button id="go">Проверить</button>
+
+  <script>
+    // Что проверяем. «Контроль» — GitHub Pages: мы уже знаем, что он работает.
+    // Запрос с mode: 'no-cors' не читает ответ, но говорит главное: дошли ли мы до сервера.
+    const TARGETS = [
+      { name: 'GitHub Pages', note: 'контроль — точно работает', url: 'https://leon1hurt.github.io/piano-piano/manifest.json' },
+      { name: 'Supabase — база данных', note: 'адреса вида *.supabase.co', url: 'https://abcdefghijklmnopqrst.supabase.co/rest/v1/' },
+      { name: 'Supabase — сайт', note: 'supabase.com, регистрация', url: 'https://supabase.com/' },
+      { name: 'Firebase — запасной вариант', note: 'firestore.googleapis.com', url: 'https://firestore.googleapis.com/' },
+    ];
+    const list = document.getElementById('list');
+    list.innerHTML = TARGETS.map((t, i) => `
+      <div class="row"><div class="dot" id="d${i}">?</div>
+        <div class="name">${t.name}<small>${t.note}</small></div>
+        <div class="time" id="t${i}"></div></div>`).join('');
+
+    async function check(t, i) {
+      const dot = document.getElementById('d' + i), time = document.getElementById('t' + i);
+      dot.className = 'dot'; dot.textContent = '…'; time.textContent = '';
+      const start = performance.now();
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 12000);
+      try {
+        await fetch(t.url + '?nocache=' + Date.now(), { mode: 'no-cors', cache: 'no-store', signal: ctrl.signal });
+        dot.className = 'dot ok'; dot.textContent = '✓';
+        time.textContent = Math.round(performance.now() - start) + ' мс';
+        return true;
+      } catch (e) {
+        dot.className = 'dot bad'; dot.textContent = '✕';
+        time.textContent = ctrl.signal.aborted ? 'нет ответа' : 'заблокировано';
+        return false;
+      } finally { clearTimeout(timer); }
+    }
+
+    document.getElementById('go').onclick = async () => {
+      document.getElementById('summary').textContent = 'Проверяю…';
+      const res = await Promise.all(TARGETS.map(check));
+      const net = navigator.connection?.type ? ` (${navigator.connection.type})` : '';
+      document.getElementById('summary').textContent = res[1]
+        ? '✅ Supabase доступен — можно регистрироваться' + net
+        : '❌ Supabase недоступен — нужно другое решение' + net;
+    };
+  </script>
+</body>
+</html>
