@@ -1,7 +1,7 @@
 // ============ Сохранение прогресса на устройстве ============
 // Весь прогресс — один объект, который хранится в localStorage
 // (это небольшая «память» браузера, она не стирается при закрытии).
-// Позже этот же объект будем синхронизировать между iPhone и Mac.
+// Этот же объект синхронизируется между iPhone и Mac (см. sync.js).
 
 const KEY = 'piano-piano-progress';
 
@@ -10,7 +10,8 @@ const EMPTY = {
   lessonsDone: {}, // { 'a1/05-famiglia': 2 } — сколько уроков темы пройдено
   srs: {},         // карточки интервального повторения (см. srs.js)
   theorySeen: {},  // { 'a0/03-chi-sono': true } — теорию темы уже показывали перед уроком
-  myWords: [],     // мои слова: [{ it, ru, ex?, exRu?, added }]
+  myWords: [],     // мои слова: [{ it, ru, ex?, exRu?, added, t }]
+  deleted: {},     // удалённые мои слова: { 'la spiaggia': время удаления } — чтобы удаление дошло до других устройств
   log: {},         // дневник занятий: { '2026-11-28': { learned: 6, reviewed: 20, session: true } }
   settings: {
     sounds: true, // звуки за правильный/неправильный ответ
@@ -31,12 +32,22 @@ function load() {
   }
 }
 
-export function save() {
+export function save({ quiet = false } = {}) {
   try {
     localStorage.setItem(KEY, JSON.stringify(state));
   } catch (err) {
     console.warn('Не удалось сохранить прогресс:', err);
   }
+  // Сообщаем синхронизации, что есть изменения (quiet — когда сохраняем то, что пришло из облака)
+  if (!quiet) window.dispatchEvent(new CustomEvent('progress-saved'));
+}
+
+/** Заменить прогресс склеенным с облаком (поля только этого устройства не трогаем) */
+export function applySynced(merged) {
+  const local = { lastExport: state.lastExport };
+  state = { ...structuredClone(EMPTY), ...merged, ...local };
+  state.settings = { ...EMPTY.settings, ...merged.settings };
+  save({ quiet: true });
 }
 
 /** Прямой доступ к данным — для srs.js. После изменений нужно вызвать save(). */
@@ -64,6 +75,7 @@ export function getSetting(name) {
 
 export function setSetting(name, value) {
   state.settings[name] = value;
+  state.settingsAt = Date.now(); // при синхронизации побеждают более свежие настройки
   save();
 }
 

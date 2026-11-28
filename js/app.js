@@ -15,6 +15,8 @@ import { renderReview } from './ui/review.js';
 import { renderMyWords } from './ui/mywords.js';
 import { myWords } from './mywords.js';
 import { exportData, importData, lastExport, hasBackupBeforeImport, undoImport } from './storage.js';
+import { startAutoSync } from './sync.js';
+import { renderSyncCard } from './ui/sync.js';
 
 const screenEl = document.getElementById('screen');
 const app = document.querySelector('.app');
@@ -49,7 +51,7 @@ function showSettings() {
       </div>
       <p class="muted" style="margin-top:10px">От плана зависит, иду ли я по графику, на вкладке «Прогресс».</p>
     </section>
-    <p class="muted" style="margin:0 4px 16px">Скоро здесь появятся напоминания и синхронизация.</p>
+    <section class="card" id="sync-card"></section>
     <section class="card" id="voice-card"><h2>🔊 Озвучка</h2><p>Ищу итальянский голос…</p></section>
     <section class="card">
       <h2>💾 Резервная копия</h2>
@@ -72,6 +74,7 @@ function showSettings() {
     };
   });
   renderVoiceSettings(screenEl.querySelector('#voice-card'));
+  renderSyncCard(screenEl.querySelector('#sync-card'), { toast });
   screenEl.querySelector('#export').onclick = saveBackup;
   const fileInput = screenEl.querySelector('#import-file');
   screenEl.querySelector('#import').onclick = () => fileInput.click();
@@ -168,8 +171,11 @@ async function renderVoiceSettings(card) {
   };
 }
 
+let currentTab = 'path';
+
 function showTab(name) {
   if (!tabs[name]) name = 'path';
+  currentTab = name;
   app.classList.remove('in-lesson');
   document.querySelectorAll('.tab').forEach((t) => t.classList.toggle('active', t.dataset.tab === name));
   history.replaceState(null, '', `#${name}`); // при обновлении страницы останемся на той же вкладке
@@ -355,6 +361,17 @@ updateStreak();
 showTab(location.hash.slice(1));
 // Если приложение открыто долго (например, с вечера до утра) — обновляем при возвращении
 document.addEventListener('visibilitychange', () => { if (!document.hidden) updateStreak(); });
+
+// Синхронизация: пришло новое с другого устройства — обновляем экран (но не посреди урока и не в настройках)
+startAutoSync();
+window.addEventListener('synced-changes', () => {
+  updateStreak();
+  if (!app.classList.contains('in-lesson') && currentTab !== 'settings') {
+    const y = window.scrollY;
+    showTab(currentTab);
+    window.scrollTo(0, y);
+  }
+});
 
 // Service worker: кэш для работы без интернета
 if ('serviceWorker' in navigator) {

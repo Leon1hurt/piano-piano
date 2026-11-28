@@ -1,0 +1,8 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Тест склейки</title>
+<pre id="out" style="font: 18px/1.5 system-ui; padding: 20px">Проверяю…</pre>
+<script type="module">
+  const out = document.getElementById('out');
+  import('./test-merge.mjs').then((m) => (out.textContent = m.result)).catch((e) => (out.textContent = e.message));
+</script>

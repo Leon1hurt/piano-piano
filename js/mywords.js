@@ -29,6 +29,7 @@ export function addMyWord(raw) {
   if (!w.it || !w.ru) throw new Error('Нужно заполнить слово и перевод');
   if (findMine(w.it)) throw new Error(`«${w.it}» уже есть в твоих словах`);
   w.added = new Date().toISOString().slice(0, 10);
+  w.t = Date.now();
   (data().myWords ??= []).unshift(w);
   save();
   const added = addNewWords(MY, [w]);
@@ -45,12 +46,16 @@ export function updateMyWord(oldIt, raw) {
   if (i === -1) throw new Error('Слово не найдено');
   const clash = findMine(w.it);
   if (clash && clash !== list[i]) throw new Error(`«${w.it}» уже есть в твоих словах`);
-  list[i] = { ...w, added: list[i].added };
+  const now = Date.now();
+  list[i] = { ...w, added: list[i].added, t: now };
   const srs = data().srs;
   const card = srs[`${MY}|${oldIt}`];
-  if (card && oldIt !== w.it) {
-    delete srs[`${MY}|${oldIt}`];
-    srs[`${MY}|${w.it}`] = { ...card, it: w.it };
+  if (oldIt !== w.it) {
+    markDeleted(oldIt, now); // старое написание удаляется и на других устройствах
+    if (card) {
+      delete srs[`${MY}|${oldIt}`];
+      srs[`${MY}|${w.it}`] = { ...card, it: w.it, t: now };
+    }
   }
   save();
 }
@@ -58,5 +63,11 @@ export function updateMyWord(oldIt, raw) {
 export function removeMyWord(it) {
   data().myWords = myWords().filter((w) => w.it !== it);
   delete data().srs[`${MY}|${it}`];
+  markDeleted(it, Date.now());
   save();
+}
+
+/** Запоминаем удаление, чтобы при синхронизации слово не «воскресло» с другого устройства */
+function markDeleted(it, when) {
+  (data().deleted ??= {})[it] = when;
 }
