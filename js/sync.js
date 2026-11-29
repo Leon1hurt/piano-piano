@@ -45,6 +45,11 @@ export function normalizeCode(input) {
   return raw.match(/.{4}/g).join('-');
 }
 
+/** Отпечаток текущего кода (нужен напоминаниям, чтобы знать, занимался ли сегодня) */
+export async function syncId() {
+  return syncCode() ? idOf(syncCode()) : null;
+}
+
 /** В базу уходит не сам код, а его «отпечаток» SHA-256 */
 async function idOf(code) {
   const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`piano-piano:${code}`));
@@ -146,6 +151,7 @@ export async function createCode() {
     setMeta({});
     throw err;
   }
+  window.dispatchEvent(new CustomEvent('sync-code-changed'));
   return code;
 }
 
@@ -157,6 +163,7 @@ export async function joinCode(input) {
   if (!remote) throw new SyncError('Такого кода нет. Проверь, нет ли опечатки');
   setMeta({ code });
   await syncNow();
+  window.dispatchEvent(new CustomEvent('sync-code-changed'));
   return code;
 }
 
@@ -164,6 +171,7 @@ export async function joinCode(input) {
 export function disconnect() {
   localStorage.removeItem(META_KEY);
   setStatus(null);
+  window.dispatchEvent(new CustomEvent('sync-code-changed'));
 }
 
 // ---------- Состояние для экрана настроек ----------

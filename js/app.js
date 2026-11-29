@@ -17,6 +17,8 @@ import { myWords } from './mywords.js';
 import { exportData, importData, lastExport, hasBackupBeforeImport, undoImport } from './storage.js';
 import { startAutoSync } from './sync.js';
 import { renderSyncCard } from './ui/sync.js';
+import { renderPushCard } from './ui/push.js';
+import { startPushRefresh } from './push.js';
 
 const screenEl = document.getElementById('screen');
 const app = document.querySelector('.app');
@@ -52,6 +54,7 @@ function showSettings() {
       <p class="muted" style="margin-top:10px">От плана зависит, иду ли я по графику, на вкладке «Прогресс».</p>
     </section>
     <section class="card" id="sync-card"></section>
+    <section class="card" id="push-card"></section>
     <section class="card" id="voice-card"><h2>🔊 Озвучка</h2><p>Ищу итальянский голос…</p></section>
     <section class="card">
       <h2>💾 Резервная копия</h2>
@@ -75,6 +78,7 @@ function showSettings() {
   });
   renderVoiceSettings(screenEl.querySelector('#voice-card'));
   renderSyncCard(screenEl.querySelector('#sync-card'), { toast });
+  renderPushCard(screenEl.querySelector('#push-card'), { toast });
   screenEl.querySelector('#export').onclick = saveBackup;
   const fileInput = screenEl.querySelector('#import-file');
   screenEl.querySelector('#import').onclick = () => fileInput.click();
@@ -364,6 +368,7 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden) upda
 
 // Синхронизация: пришло новое с другого устройства — обновляем экран (но не посреди урока и не в настройках)
 startAutoSync();
+startPushRefresh();
 window.addEventListener('synced-changes', () => {
   updateStreak();
   if (!app.classList.contains('in-lesson') && currentTab !== 'settings') {

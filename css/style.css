@@ -845,3 +845,22 @@ button { font: inherit; color: inherit; }
 .sync-status { margin: 12px 0 8px; font-weight: 700; }
 .sync-status.good { color: var(--basil-dark); }
 .sync-status.bad { color: var(--tomato-dark); }
+
+/* =====================================================
+   Шаг 8: напоминания
+   ===================================================== */
+
+#push-card .setting { margin-top: 12px; }
+.time-input {
+  font: inherit;
+  font-size: 17px;
+  font-weight: 700;
+  padding: 8px 12px;
+  border-radius: 12px;
+  border: 2px solid var(--line);
+  background: var(--card);
+  color: var(--text);
+  min-width: 96px;
+  text-align: center;
+}
+#push-card .btn { margin-top: 14px; }

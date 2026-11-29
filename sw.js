@@ -1,10 +1,10 @@
 // ============ Service worker ============
-// Работает «в фоне» отдельно от страницы. Сейчас он делает одно:
-// сохраняет файлы приложения в кэш, чтобы Piano piano открывался без интернета.
-// Позже сюда добавятся push-уведомления.
+// Работает «в фоне» отдельно от страницы:
+// 1) сохраняет файлы приложения в кэш, чтобы Piano piano открывался без интернета;
+// 2) показывает напоминания (push-уведомления), даже когда приложение закрыто.
 
 // ВАЖНО: при каждом изменении файлов увеличивай версию — иначе iPhone покажет старую.
-const VERSION = 'v11';
+const VERSION = 'v12';
 const CACHE = `piano-piano-${VERSION}`;
 
 const FILES = [
@@ -27,6 +27,8 @@ const FILES = [
   'js/sync.js',
   'js/sync-config.js',
   'js/ui/sync.js',
+  'js/push.js',
+  'js/ui/push.js',
   'js/ui/util.js',
   'js/ui/path.js',
   'js/ui/topic.js',
@@ -94,5 +96,33 @@ self.addEventListener('fetch', (event) => {
         return res;
       })
       .catch(() => caches.match(event.request, { ignoreSearch: true }))
+  );
+});
+
+// ---------- Напоминания ----------
+// Пришло уведомление от сервера — показываем его (iPhone требует показать каждое)
+self.addEventListener('push', (event) => {
+  let msg = {};
+  try { msg = event.data ? event.data.json() : {}; } catch { msg = { body: event.data?.text() }; }
+  event.waitUntil(
+    self.registration.showNotification(msg.title || 'Piano piano', {
+      body: msg.body || 'Пора позаниматься итальянским!',
+      icon: 'icons/icon-192.png',
+      badge: 'icons/icon-192.png',
+      tag: 'reminder', // новое напоминание заменяет старое, а не копится
+      data: { url: msg.url || './' },
+    })
+  );
+});
+
+// Нажали на уведомление — открываем приложение (или переключаемся на уже открытое)
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  const url = new URL(event.notification.data?.url || './', self.registration.scope).href;
+  event.waitUntil(
+    self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((wins) => {
+      const win = wins.find((w) => w.url.startsWith(self.registration.scope));
+      return win ? win.focus() : self.clients.openWindow(url);
+    })
   );
 });

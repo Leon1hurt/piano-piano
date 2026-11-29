@@ -29,6 +29,10 @@ create table if not exists public.push_config (
 alter table public.push_config enable row level security;
 revoke all on table public.push_config from anon, authenticated;
 
+-- Доступ к таблицам только у служебной роли (её использует функция remind; наружу она не выдаётся)
+grant select, insert, update, delete on table public.push_subs, public.push_config to service_role;
+grant select on table public.sync to service_role;
+
 -- Включить напоминание или поменять время (повторный вызов просто обновляет)
 create or replace function public.push_subscribe(
   p_endpoint text, p_p256dh text, p_auth text, p_hour int, p_minute int, p_tz text, p_sync_id text
