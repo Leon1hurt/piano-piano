@@ -43,14 +43,16 @@ let publicKey = '';
 
 async function appServer() {
   if (server) return server;
-  let { data: row } = await db.from('push_config').select('vapid, public_key').eq('id', 1).maybeSingle();
+  let { data: row, error } = await db.from('push_config').select('vapid, public_key').eq('id', 1).maybeSingle();
+  if (error) throw new Error(`push_config: ${error.message}`);
   if (!row) {
     // Первый запуск: создаём ключи и сохраняем (если параллельно уже создали — берём сохранённые)
     const keys = await webpush.generateVapidKeys({ extractable: true });
-    await db.from('push_config').upsert(
+    const saved = await db.from('push_config').upsert(
       { id: 1, vapid: await webpush.exportVapidKeys(keys), public_key: await webpush.exportApplicationServerKey(keys) },
       { onConflict: 'id', ignoreDuplicates: true },
     );
+    if (saved.error) throw new Error(`push_config save: ${saved.error.message}`);
     ({ data: row } = await db.from('push_config').select('vapid, public_key').eq('id', 1).single());
   }
   const vapidKeys = await webpush.importVapidKeys(row!.vapid, { extractable: false });
@@ -114,7 +116,8 @@ function reminderFor(progress: any, today: string) {
 }
 
 async function cron() {
-  const { data: subs } = await db.from('push_subs').select('*');
+  const { data: subs, error } = await db.from('push_subs').select('*');
+  if (error) throw new Error(`push_subs: ${error.message}`);
   let sent = 0;
   for (const sub of (subs || []) as Sub[]) {
     const now = localNow(sub.tz);
@@ -153,6 +156,6 @@ Deno.serve(async (req) => {
     return json({ error: 'unknown action' }, 400);
   } catch (err) {
     console.error(err);
-    return json({ error: 'server error' }, 500);
+    return json({ error: 'server error', detail: String((err as Error)?.message || err).slice(0, 200) }, 500);
   }
 });
