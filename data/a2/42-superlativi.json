@@ -1,0 +1,62 @@
+{
+  "id": "a2/42-superlativi",
+  "title": "Самое-самое",
+  "titleIt": "Il più bello",
+  "emoji": "🏆",
+  "grammar": {
+    "title": "«Самый» и -issimo",
+    "text": [
+      "«Самый»: артикль + più + прилагательное, «из / в» — di: Il Po è il fiume più lungo d'Italia. È la città più bella del mondo.",
+      "-issimo — «очень-очень»: bellissimo, buonissimo, carissimo. Окончание меняется как у прилагательного: bellissima, bellissimi, bellissime.",
+      "Неправильные: il migliore (лучший), il peggiore (худший), maggiore (старший; больший), minore (младший; меньший): mio fratello maggiore — мой старший брат."
+    ],
+    "table": {
+      "head": ["Форма", "Пример", "Перевод"],
+      "rows": [
+        ["il più… di", "Il Monte Bianco è il monte più alto d'Europa.", "Монблан — самая высокая гора Европы."],
+        ["il meno… di", "Febbraio è il mese meno caldo dell'anno.", "Февраль — наименее тёплый месяц года."],
+        ["-issimo", "La pizza è buonissima.", "Пицца очень-очень вкусная."],
+        ["il migliore", "È il mio migliore amico.", "Это мой лучший друг."],
+        ["maggiore", "Mio fratello maggiore vive a Roma.", "Мой старший брат живёт в Риме."]
+      ]
+    },
+    "drills": [
+      {"q": "Il Po è il fiume più lungo ___ Italia.", "a": "d'", "opts": ["d'", "in", "a", "che"], "ru": "По — самая длинная река Италии.", "hint": "«самый… в» — di"},
+      {"q": "Questa torta è ___!", "a": "buonissima", "opts": ["buonissima", "buonissimo", "buonissime", "buonissimi"], "ru": "Этот торт очень-очень вкусный!", "hint": "la torta — ж. р."},
+      {"q": "È il ristorante ___ caro della città.", "a": "più", "opts": ["più", "molto", "tanto", "così"], "ru": "Это самый дорогой ресторан в городе.", "hint": "«самый»"},
+      {"q": "Giulia è la mia ___ amica.", "a": "migliore", "opts": ["migliore", "meglio", "più buona", "buonissima"], "ru": "Джулия — моя лучшая подруга.", "hint": "«лучший»"},
+      {"q": "Mia sorella ___ ha vent'anni.", "a": "minore", "opts": ["minore", "meno", "peggiore", "minima"], "ru": "Моей младшей сестре двадцать лет.", "hint": "«младший»"},
+      {"q": "Il Vaticano è lo stato ___ piccolo del mondo.", "a": "più", "opts": ["più", "molto", "tanto", "troppo"], "ru": "Ватикан — самое маленькое государство в мире.", "hint": "«самый»"}
+    ]
+  },
+  "words": [
+    {"it": "il fiume", "ru": "река", "ex": "Il Tevere è il fiume di Roma.", "exRu": "Тибр — река Рима."},
+    {"it": "il monte", "ru": "гора (в названиях)", "ex": "Il Monte Bianco è altissimo.", "exRu": "Монблан очень высокий."},
+    {"it": "il vulcano", "ru": "вулкан", "ex": "L'Etna è il vulcano più alto d'Europa.", "exRu": "Этна — самый высокий вулкан Европы."},
+    {"it": "la valle", "ru": "долина", "ex": "Abitano in una valle tra i monti.", "exRu": "Они живут в долине между гор."},
+    {"it": "la pianura", "ru": "равнина", "ex": "La Pianura Padana è la più grande d'Italia.", "exRu": "Паданская равнина — самая большая в Италии."},
+    {"it": "il golfo", "ru": "залив", "ex": "Il golfo di Napoli è bellissimo.", "exRu": "Неаполитанский залив прекрасен."},
+    {"it": "la penisola", "ru": "полуостров", "ex": "L'Italia è una penisola.", "exRu": "Италия — полуостров."},
+    {"it": "la regione", "ru": "область, регион", "ex": "La Toscana è la mia regione preferita.", "exRu": "Тоскана — мой любимый регион."},
+    {"it": "il capoluogo", "ru": "главный город (региона)", "ex": "Firenze è il capoluogo della Toscana.", "exRu": "Флоренция — главный город Тосканы."},
+    {"it": "la capitale", "ru": "столица", "ex": "Roma è la capitale d'Italia.", "exRu": "Рим — столица Италии."},
+    {"it": "lo stato", "ru": "государство", "ex": "San Marino è uno stato piccolissimo.", "exRu": "Сан-Марино — крошечное государство."},
+    {"it": "il confine", "ru": "граница", "ex": "Como è vicino al confine con la Svizzera.", "exRu": "Комо — недалеко от границы со Швейцарией."},
+    {"it": "il nord", "ru": "север", "ex": "Al nord fa più freddo.", "exRu": "На севере холоднее."},
+    {"it": "il sud", "ru": "юг", "ex": "Il sud è più caldo del nord.", "exRu": "Юг теплее севера."},
+    {"it": "l'est", "ru": "восток", "ex": "Venezia è a est di Milano.", "exRu": "Венеция к востоку от Милана."},
+    {"it": "l'ovest", "ru": "запад", "ex": "Il sole tramonta a ovest.", "exRu": "Солнце садится на западе."},
+    {"it": "l'Europa", "ru": "Европа", "ex": "L'Italia è nel sud dell'Europa.", "exRu": "Италия на юге Европы."},
+    {"it": "il monumento", "ru": "памятник", "ex": "Il Colosseo è il monumento più famoso di Roma.", "exRu": "Колизей — самый знаменитый памятник Рима."},
+    {"it": "il patrimonio", "ru": "наследие, достояние", "ex": "Venezia è patrimonio dell'umanità.", "exRu": "Венеция — достояние человечества."},
+    {"it": "famoso", "ru": "знаменитый", "ex": "È il quadro più famoso del museo.", "exRu": "Это самая знаменитая картина в музее."},
+    {"it": "maggiore", "ru": "старший; больший", "ex": "Mio fratello maggiore ha quarant'anni.", "exRu": "Моему старшему брату сорок лет."},
+    {"it": "minore", "ru": "младший; меньший", "ex": "La sorella minore studia a Pisa.", "exRu": "Младшая сестра учится в Пизе."},
+    {"it": "ottimo", "ru": "отличный", "ex": "È un ottimo ristorante.", "exRu": "Это отличный ресторан."},
+    {"it": "pessimo", "ru": "ужасный", "ex": "Il servizio era pessimo.", "exRu": "Обслуживание было ужасным."},
+    {"it": "enorme", "ru": "огромный", "ex": "La piazza è enorme.", "exRu": "Площадь огромная."},
+    {"it": "minuscolo", "ru": "крошечный", "ex": "La camera era minuscola.", "exRu": "Номер был крошечным."},
+    {"it": "profondo", "ru": "глубокий", "ex": "Il lago di Como è molto profondo.", "exRu": "Озеро Комо очень глубокое."},
+    {"it": "il terremoto", "ru": "землетрясение", "ex": "In Italia ci sono spesso terremoti.", "exRu": "В Италии часто бывают землетрясения."}
+  ]
+}

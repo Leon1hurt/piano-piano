@@ -1,0 +1,62 @@
+{
+  "id": "a2/45-colloquio",
+  "title": "Собеседование",
+  "titleIt": "Il colloquio di lavoro",
+  "emoji": "💼",
+  "grammar": {
+    "title": "Da, per, fa — «уже, в течение, назад»",
+    "text": [
+      "Da + срок с НАСТОЯЩИМ временем — «уже сколько-то»: Studio l'italiano da un anno (я учу итальянский уже год). Da quanto tempo abiti qui? — Как давно ты здесь живёшь?",
+      "Da + момент — «с»: Lavoro qui dal 2020. Sono a Roma da lunedì.",
+      "Если действие закончилось — per: Ho lavorato a Milano per due anni. Fa — «назад»: Ho cominciato tre mesi fa."
+    ],
+    "table": {
+      "head": ["Фраза", "Перевод"],
+      "rows": [
+        ["Lavoro qui da tre anni.", "Я работаю здесь уже три года."],
+        ["Da quanto tempo studi l'italiano?", "Как давно ты учишь итальянский?"],
+        ["Abito a Mosca dal 2015.", "Я живу в Москве с 2015 года."],
+        ["Ho lavorato a Milano per due anni.", "Я проработал в Милане два года."],
+        ["Ho cominciato tre mesi fa.", "Я начал три месяца назад."]
+      ]
+    },
+    "drills": [
+      {"q": "Lavoro in questa azienda ___ cinque anni.", "a": "da", "opts": ["da", "per", "fa", "tra"], "ru": "Я работаю в этой компании уже пять лет.", "hint": "и сейчас работаю"},
+      {"q": "___ quanto tempo studi l'italiano?", "a": "Da", "opts": ["Da", "Per", "Fa", "Di"], "ru": "Как давно ты учишь итальянский?", "hint": "«как давно»"},
+      {"q": "Ho vissuto a Londra ___ due anni.", "a": "per", "opts": ["per", "da", "fa", "tra"], "ru": "Я прожил в Лондоне два года.", "hint": "уже не живу"},
+      {"q": "Ho cominciato questo lavoro un mese ___.", "a": "fa", "opts": ["fa", "da", "per", "tra"], "ru": "Я начал эту работу месяц назад.", "hint": "«назад»"},
+      {"q": "Abito qui ___ 2019.", "a": "dal", "opts": ["dal", "da", "per", "fa"], "ru": "Я живу здесь с 2019 года.", "hint": "da + il"},
+      {"q": "Aspetto l'autobus ___ mezz'ora!", "a": "da", "opts": ["da", "per", "fa", "tra"], "ru": "Я жду автобус уже полчаса!", "hint": "и всё ещё жду"}
+    ]
+  },
+  "words": [
+    {"it": "il colloquio", "ru": "собеседование", "ex": "Domani ho un colloquio di lavoro.", "exRu": "Завтра у меня собеседование."},
+    {"it": "il curriculum", "ru": "резюме", "ex": "Ho mandato il curriculum a tre aziende.", "exRu": "Я отправил резюме в три компании."},
+    {"it": "l'annuncio", "ru": "объявление", "ex": "Ho letto l'annuncio su internet.", "exRu": "Я прочитал объявление в интернете."},
+    {"it": "l'offerta di lavoro", "ru": "вакансия", "ex": "C'è un'offerta di lavoro interessante.", "exRu": "Есть интересная вакансия."},
+    {"it": "candidarsi", "ru": "подавать кандидатуру", "ex": "Mi sono candidato per questo posto.", "exRu": "Я подал заявку на эту должность."},
+    {"it": "l'esperienza", "ru": "опыт", "ex": "Ho cinque anni di esperienza.", "exRu": "У меня пять лет опыта."},
+    {"it": "le competenze", "ru": "навыки, компетенции", "ex": "Quali sono le sue competenze?", "exRu": "Какие у Вас навыки?"},
+    {"it": "il punto di forza", "ru": "сильная сторона", "ex": "Il mio punto di forza è la precisione.", "exRu": "Моя сильная сторона — точность."},
+    {"it": "il difetto", "ru": "недостаток", "ex": "Il mio difetto? Sono troppo perfezionista.", "exRu": "Мой недостаток? Я слишком перфекционист."},
+    {"it": "il ruolo", "ru": "роль, должность", "ex": "Che ruolo ha nell'azienda?", "exRu": "Какая у Вас должность в компании?"},
+    {"it": "la carriera", "ru": "карьера", "ex": "Vuole fare carriera.", "exRu": "Он хочет сделать карьеру."},
+    {"it": "assumere", "ru": "нанимать (assunto)", "ex": "Mi hanno assunto!", "exRu": "Меня взяли на работу!"},
+    {"it": "licenziare", "ru": "увольнять", "ex": "L'azienda ha licenziato dieci persone.", "exRu": "Компания уволила десять человек."},
+    {"it": "a tempo pieno", "ru": "на полную ставку", "ex": "Cerco un lavoro a tempo pieno.", "exRu": "Я ищу работу на полную ставку."},
+    {"it": "part-time", "ru": "неполный день", "ex": "Lavoro part-time la mattina.", "exRu": "Я работаю полдня по утрам."},
+    {"it": "lo stage", "ru": "стажировка", "ex": "Ho fatto uno stage di sei mesi.", "exRu": "Я прошёл шестимесячную стажировку."},
+    {"it": "l'orario di lavoro", "ru": "рабочий график", "ex": "L'orario di lavoro è flessibile.", "exRu": "Рабочий график гибкий."},
+    {"it": "il turno", "ru": "смена", "ex": "Questa settimana faccio il turno di notte.", "exRu": "На этой неделе я работаю в ночную смену."},
+    {"it": "la pausa", "ru": "перерыв", "ex": "Facciamo una pausa caffè?", "exRu": "Сделаем перерыв на кофе?"},
+    {"it": "lo straordinario", "ru": "сверхурочная работа", "ex": "Ieri ho fatto due ore di straordinario.", "exRu": "Вчера я работал на два часа сверхурочно."},
+    {"it": "guadagnare", "ru": "зарабатывать", "ex": "Quanto guadagni al mese?", "exRu": "Сколько ты зарабатываешь в месяц?"},
+    {"it": "il dipendente", "ru": "сотрудник", "ex": "L'azienda ha cento dipendenti.", "exRu": "В компании сто сотрудников."},
+    {"it": "il cliente", "ru": "клиент", "ex": "Il cliente ha sempre ragione.", "exRu": "Клиент всегда прав."},
+    {"it": "la squadra", "ru": "команда", "ex": "Mi piace lavorare in squadra.", "exRu": "Мне нравится работать в команде."},
+    {"it": "flessibile", "ru": "гибкий", "ex": "Sono una persona flessibile.", "exRu": "Я гибкий человек."},
+    {"it": "affidabile", "ru": "надёжный", "ex": "È un collega affidabile.", "exRu": "Это надёжный коллега."},
+    {"it": "motivato", "ru": "мотивированный", "ex": "Sono molto motivato.", "exRu": "Я очень мотивирован."},
+    {"it": "da quanto tempo?", "ru": "как давно?", "ex": "Da quanto tempo lavori qui?", "exRu": "Как давно ты здесь работаешь?"}
+  ]
+}

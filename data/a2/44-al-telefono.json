@@ -1,0 +1,62 @@
+{
+  "id": "a2/44-al-telefono",
+  "title": "Прямо сейчас",
+  "titleIt": "Al telefono",
+  "emoji": "📱",
+  "grammar": {
+    "title": "Stare + gerundio — «делаю прямо сейчас»",
+    "text": [
+      "Stare + gerundio — действие прямо в этот момент: Sto mangiando (я как раз ем). Che cosa stai facendo? (Что ты сейчас делаешь?)",
+      "Gerundio: -are → -ando (parlando), -ere и -ire → -endo (leggendo, dormendo). Неправильные: fare → facendo, dire → dicendo, bere → bevendo.",
+      "О прошлом — stare в imperfetto: Stavo uscendo quando hai chiamato (я как раз выходил, когда ты позвонил)."
+    ],
+    "table": {
+      "head": ["Кто", "stare", "+ gerundio"],
+      "rows": [
+        ["io", "sto", "parlando"],
+        ["tu", "stai", "leggendo"],
+        ["lui / lei", "sta", "dormendo"],
+        ["noi", "stiamo", "facendo"],
+        ["voi", "state", "dicendo"],
+        ["loro", "stanno", "bevendo"]
+      ]
+    },
+    "drills": [
+      {"q": "Non posso parlare, ___ guidando.", "a": "sto", "opts": ["sto", "stai", "sta", "stanno"], "ru": "Не могу говорить, я за рулём.", "hint": "stare, io"},
+      {"q": "Che cosa stai ___?", "a": "facendo", "opts": ["facendo", "fando", "faccendo", "fatto"], "ru": "Что ты сейчас делаешь?", "hint": "fare → ?"},
+      {"q": "I bambini stanno ___.", "a": "dormendo", "opts": ["dormendo", "dormando", "dormito", "dormono"], "ru": "Дети спят.", "hint": "-ire → -endo"},
+      {"q": "Stiamo ___ la cena.", "a": "preparando", "opts": ["preparando", "preparendo", "preparato", "prepariamo"], "ru": "Мы готовим ужин.", "hint": "-are → -ando"},
+      {"q": "___ uscendo quando hai chiamato.", "a": "Stavo", "opts": ["Stavo", "Sto", "Stato", "Stai"], "ru": "Я как раз выходил, когда ты позвонил.", "hint": "stare в imperfetto"},
+      {"q": "Marta sta ___ un messaggio.", "a": "scrivendo", "opts": ["scrivendo", "scrivando", "scritto", "scrive"], "ru": "Марта пишет сообщение.", "hint": "-ere → -endo"}
+    ]
+  },
+  "words": [
+    {"it": "in questo momento", "ru": "в данный момент", "ex": "In questo momento sono in riunione.", "exRu": "В данный момент я на совещании."},
+    {"it": "proprio ora", "ru": "прямо сейчас", "ex": "Sto uscendo proprio ora.", "exRu": "Я как раз выхожу."},
+    {"it": "intanto", "ru": "тем временем, пока", "ex": "Intanto preparo il caffè.", "exRu": "А пока я сварю кофе."},
+    {"it": "il cellulare", "ru": "мобильный телефон", "ex": "Ho lasciato il cellulare a casa.", "exRu": "Я оставил мобильник дома."},
+    {"it": "pronto?", "ru": "алло?", "ex": "Pronto? Chi parla?", "exRu": "Алло? Кто говорит?"},
+    {"it": "chi parla?", "ru": "кто говорит?", "ex": "Scusi, chi parla?", "exRu": "Простите, кто это?"},
+    {"it": "un attimo", "ru": "минутку", "ex": "Un attimo, te lo passo.", "exRu": "Минутку, передаю ему трубку."},
+    {"it": "mi senti?", "ru": "ты меня слышишь?", "ex": "Mi senti? C'è poco segnale.", "exRu": "Слышишь меня? Плохая связь."},
+    {"it": "la chiamata", "ru": "звонок", "ex": "Ho tre chiamate perse.", "exRu": "У меня три пропущенных звонка."},
+    {"it": "la videochiamata", "ru": "видеозвонок", "ex": "Facciamo una videochiamata stasera?", "exRu": "Созвонимся вечером по видео?"},
+    {"it": "richiamare", "ru": "перезвонить", "ex": "Ti richiamo tra cinque minuti.", "exRu": "Перезвоню тебе через пять минут."},
+    {"it": "occupato", "ru": "занятый; занято", "ex": "Il numero è sempre occupato.", "exRu": "Номер всё время занят."},
+    {"it": "la segreteria", "ru": "автоответчик", "ex": "Risponde sempre la segreteria.", "exRu": "Всегда отвечает автоответчик."},
+    {"it": "lasciare", "ru": "оставлять", "ex": "Lascia pure le borse qui.", "exRu": "Оставь сумки здесь."},
+    {"it": "lasciare un messaggio", "ru": "оставить сообщение", "ex": "Vuole lasciare un messaggio?", "exRu": "Хотите оставить сообщение?"},
+    {"it": "il numero sbagliato", "ru": "неправильный номер", "ex": "Scusi, ho sbagliato numero.", "exRu": "Извините, я ошибся номером."},
+    {"it": "la linea", "ru": "линия, связь", "ex": "È caduta la linea.", "exRu": "Связь прервалась."},
+    {"it": "la batteria", "ru": "батарея, аккумулятор", "ex": "Ho la batteria scarica.", "exRu": "У меня сел телефон."},
+    {"it": "scarico", "ru": "разряженный", "ex": "Il telefono è scarico.", "exRu": "Телефон разрядился."},
+    {"it": "caricare", "ru": "заряжать; загружать", "ex": "Sto caricando il telefono.", "exRu": "Я заряжаю телефон."},
+    {"it": "il caricabatterie", "ru": "зарядка", "ex": "Mi presti il caricabatterie?", "exRu": "Одолжишь зарядку?"},
+    {"it": "accendere", "ru": "включать; зажигать (acceso)", "ex": "Accendi la luce, per favore.", "exRu": "Включи свет, пожалуйста."},
+    {"it": "spegnere", "ru": "выключать (spento)", "ex": "Spegnete i telefoni, per favore.", "exRu": "Выключите телефоны, пожалуйста."},
+    {"it": "lo schermo", "ru": "экран", "ex": "Lo schermo è rotto.", "exRu": "Экран разбит."},
+    {"it": "la chat", "ru": "чат", "ex": "L'ho scritto nella chat di famiglia.", "exRu": "Я написал это в семейный чат."},
+    {"it": "il vocale", "ru": "голосовое сообщение", "ex": "Ti mando un vocale.", "exRu": "Пришлю тебе голосовое."},
+    {"it": "guidare", "ru": "водить (машину)", "ex": "Sto guidando, ti chiamo dopo.", "exRu": "Я за рулём, позвоню позже."}
+  ]
+}

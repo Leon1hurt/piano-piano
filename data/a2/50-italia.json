@@ -1,0 +1,63 @@
+{
+  "id": "a2/50-italia",
+  "title": "Путешествие по Италии",
+  "titleIt": "Viaggio in Italia",
+  "emoji": "🇮🇹",
+  "grammar": {
+    "title": "Связки: perché, quindi, però, anche se",
+    "text": [
+      "Связки делают речь живой: perché (потому что), quindi (поэтому), però (однако, но), anche se (хотя), siccome (так как — в начале фразы), oppure (или же).",
+      "Siccome pioveva, siamo rimasti in albergo. Mi piace Roma, però è caotica. Anche se è caro, ci vado lo stesso.",
+      "Ещё полезные: comunque (в любом случае, всё равно), infatti (и действительно), cioè (то есть)."
+    ],
+    "table": {
+      "head": ["Связка", "Пример", "Перевод"],
+      "rows": [
+        ["perché", "Vado a Napoli perché amo la pizza.", "Я еду в Неаполь, потому что люблю пиццу."],
+        ["quindi", "Era tardi, quindi abbiamo preso un taxi.", "Было поздно, поэтому мы взяли такси."],
+        ["però", "Venezia è bella, però è cara.", "Венеция красивая, но дорогая."],
+        ["anche se", "Anche se piove, usciamo.", "Хотя идёт дождь, мы выходим."],
+        ["siccome", "Siccome ero stanco, sono andato a letto.", "Так как я устал, я пошёл спать."],
+        ["oppure", "Prendiamo il treno oppure la macchina?", "Поедем на поезде или на машине?"]
+      ]
+    },
+    "drills": [
+      {"q": "Sono stanco, ___ vado a letto.", "a": "quindi", "opts": ["quindi", "perché", "anche se", "siccome"], "ru": "Я устал, поэтому иду спать.", "hint": "«поэтому»"},
+      {"q": "Studio l'italiano ___ amo l'Italia.", "a": "perché", "opts": ["perché", "quindi", "però", "oppure"], "ru": "Я учу итальянский, потому что люблю Италию.", "hint": "«потому что»"},
+      {"q": "___ fa freddo, andiamo al mare.", "a": "Anche se", "opts": ["Anche se", "Quindi", "Oppure", "Però"], "ru": "Хотя холодно, мы идём на море.", "hint": "«хотя»"},
+      {"q": "Roma è bellissima, ___ c'è troppo traffico.", "a": "però", "opts": ["però", "quindi", "siccome", "perché"], "ru": "Рим прекрасен, но там слишком много машин.", "hint": "«но»"},
+      {"q": "___ era tardi, abbiamo preso un taxi.", "a": "Siccome", "opts": ["Siccome", "Quindi", "Però", "Oppure"], "ru": "Так как было поздно, мы взяли такси.", "hint": "«так как» — в начале"},
+      {"q": "Andiamo a Firenze ___ a Siena?", "a": "oppure", "opts": ["oppure", "però", "quindi", "anche se"], "ru": "Поедем во Флоренцию или в Сиену?", "hint": "«или же»"}
+    ]
+  },
+  "words": [
+    {"it": "quindi", "ru": "поэтому, значит", "ex": "Piove, quindi prendo l'ombrello.", "exRu": "Идёт дождь, поэтому я беру зонт."},
+    {"it": "però", "ru": "но, однако", "ex": "È caro, però è buonissimo.", "exRu": "Дорого, но очень вкусно."},
+    {"it": "anche se", "ru": "хотя, даже если", "ex": "Anche se sono stanco, vengo.", "exRu": "Хотя я устал, я приду."},
+    {"it": "siccome", "ru": "так как", "ex": "Siccome è domenica, i negozi sono chiusi.", "exRu": "Так как воскресенье, магазины закрыты."},
+    {"it": "oppure", "ru": "или же", "ex": "Pizza oppure pasta?", "exRu": "Пицца или паста?"},
+    {"it": "comunque", "ru": "в любом случае; всё равно", "ex": "Comunque ti chiamo domani.", "exRu": "В любом случае я позвоню тебе завтра."},
+    {"it": "infatti", "ru": "и действительно, ведь", "ex": "Era stanco, infatti è andato a letto presto.", "exRu": "Он устал и действительно рано лёг спать."},
+    {"it": "cioè", "ru": "то есть", "ex": "Parto dopodomani, cioè giovedì.", "exRu": "Я уезжаю послезавтра, то есть в четверг."},
+    {"it": "l'itinerario", "ru": "маршрут", "ex": "Abbiamo preparato l'itinerario.", "exRu": "Мы составили маршрут."},
+    {"it": "perdersi", "ru": "заблудиться (perso)", "ex": "A Venezia ci siamo persi.", "exRu": "В Венеции мы заблудились."},
+    {"it": "il centro storico", "ru": "исторический центр", "ex": "Il centro storico è chiuso alle macchine.", "exRu": "В исторический центр машинам въезд закрыт."},
+    {"it": "il vicolo", "ru": "переулок", "ex": "Ci siamo persi tra i vicoli.", "exRu": "Мы заблудились в переулках."},
+    {"it": "il duomo", "ru": "собор", "ex": "Il Duomo di Milano è enorme.", "exRu": "Миланский собор огромный."},
+    {"it": "il campanile", "ru": "колокольня", "ex": "Siamo saliti sul campanile.", "exRu": "Мы поднялись на колокольню."},
+    {"it": "la torre", "ru": "башня", "ex": "La Torre di Pisa è pendente.", "exRu": "Пизанская башня падающая."},
+    {"it": "la fontana", "ru": "фонтан", "ex": "Ho lanciato una moneta nella fontana.", "exRu": "Я бросил монетку в фонтан."},
+    {"it": "le rovine", "ru": "руины", "ex": "Abbiamo visitato le rovine di Pompei.", "exRu": "Мы осмотрели руины Помпей."},
+    {"it": "il canale", "ru": "канал", "ex": "A Venezia le strade sono canali.", "exRu": "В Венеции улицы — это каналы."},
+    {"it": "la gondola", "ru": "гондола", "ex": "Un giro in gondola costa caro.", "exRu": "Прогулка на гондоле стоит дорого."},
+    {"it": "il lungomare", "ru": "набережная (у моря)", "ex": "La sera passeggiamo sul lungomare.", "exRu": "Вечером мы гуляем по набережной."},
+    {"it": "la terrazza", "ru": "терраса", "ex": "Ceniamo in terrazza.", "exRu": "Мы ужинаем на террасе."},
+    {"it": "il panorama", "ru": "панорама, вид", "ex": "Da qui il panorama è stupendo.", "exRu": "Отсюда потрясающий вид."},
+    {"it": "il tramonto", "ru": "закат", "ex": "Guardiamo il tramonto sul mare.", "exRu": "Посмотрим на закат над морем."},
+    {"it": "l'alba", "ru": "рассвет", "ex": "Ci siamo alzati all'alba.", "exRu": "Мы встали на рассвете."},
+    {"it": "lo spettacolo", "ru": "зрелище, спектакль", "ex": "Che spettacolo!", "exRu": "Какое зрелище!"},
+    {"it": "affollato", "ru": "людный", "ex": "D'estate Venezia è affollata.", "exRu": "Летом в Венеции полно людей."},
+    {"it": "autentico", "ru": "настоящий, аутентичный", "ex": "Cerco una trattoria autentica.", "exRu": "Я ищу настоящую тратторию."},
+    {"it": "imperdibile", "ru": "который нельзя пропустить", "ex": "Il tramonto a Positano è imperdibile.", "exRu": "Закат в Позитано нельзя пропустить."}
+  ]
+}

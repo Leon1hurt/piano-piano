@@ -1,0 +1,63 @@
+{
+  "id": "a2/43-emozioni",
+  "title": "Характер и чувства",
+  "titleIt": "Carattere ed emozioni",
+  "emoji": "😊",
+  "grammar": {
+    "title": "Чувства: возвратные глаголы в прошедшем",
+    "text": [
+      "Многие чувства по-итальянски — возвратные глаголы: arrabbiarsi (рассердиться), annoiarsi (скучать), innamorarsi (влюбиться), preoccuparsi (беспокоиться), sentirsi (чувствовать себя).",
+      "В прошедшем — essere, причастие согласуется: Mi sono arrabbiato. Anna si è innamorata. Ci siamo divertiti.",
+      "Ci, vi, si ещё значат «друг друга»: Ci siamo conosciuti a Roma (мы познакомились в Риме). Si vogliono bene (они любят друг друга)."
+    ],
+    "table": {
+      "head": ["Кто", "arrabbiarsi — прошедшее"],
+      "rows": [
+        ["io", "mi sono arrabbiato / arrabbiata"],
+        ["tu", "ti sei arrabbiato / arrabbiata"],
+        ["lui / lei", "si è arrabbiato / arrabbiata"],
+        ["noi", "ci siamo arrabbiati / arrabbiate"],
+        ["voi", "vi siete arrabbiati / arrabbiate"],
+        ["loro", "si sono arrabbiati / arrabbiate"]
+      ]
+    },
+    "drills": [
+      {"q": "Ieri ___ sono arrabbiato con mio fratello.", "a": "mi", "opts": ["mi", "ti", "si", "ci"], "ru": "Вчера я рассердился на брата.", "hint": "io"},
+      {"q": "Anna si è ___ di Marco.", "a": "innamorata", "opts": ["innamorata", "innamorato", "innamorati", "innamorate"], "ru": "Анна влюбилась в Марко.", "hint": "она — -a"},
+      {"q": "Noi ___ siamo conosciuti in vacanza.", "a": "ci", "opts": ["ci", "vi", "si", "mi"], "ru": "Мы познакомились в отпуске.", "hint": "noi"},
+      {"q": "Ragazzi, vi ___ divertiti?", "a": "siete", "opts": ["siete", "avete", "sono", "siamo"], "ru": "Ребята, вам было весело?", "hint": "essere, voi"},
+      {"q": "Al concerto mi sono ___ molto.", "a": "annoiato", "opts": ["annoiato", "annoiare", "annoio", "annoiava"], "ru": "На концерте я очень скучал.", "hint": "причастие"},
+      {"q": "Come ti ___ oggi?", "a": "senti", "opts": ["senti", "sente", "sento", "sentite"], "ru": "Как ты себя сегодня чувствуешь?", "hint": "sentirsi, tu"}
+    ]
+  },
+  "words": [
+    {"it": "il carattere", "ru": "характер", "ex": "Ha un carattere forte.", "exRu": "У него сильный характер."},
+    {"it": "l'emozione", "ru": "эмоция, волнение", "ex": "Che emozione!", "exRu": "Как волнительно!"},
+    {"it": "il sentimento", "ru": "чувство", "ex": "Non nasconde i suoi sentimenti.", "exRu": "Он не скрывает своих чувств."},
+    {"it": "la gioia", "ru": "радость", "ex": "Che gioia vederti!", "exRu": "Как радостно тебя видеть!"},
+    {"it": "la rabbia", "ru": "злость", "ex": "Ho tanta rabbia.", "exRu": "Я так зол."},
+    {"it": "allegro", "ru": "весёлый", "ex": "È una persona sempre allegra.", "exRu": "Это всегда весёлый человек."},
+    {"it": "triste", "ru": "грустный", "ex": "Perché sei triste?", "exRu": "Почему ты грустный?"},
+    {"it": "nervoso", "ru": "нервный", "ex": "Prima dell'esame ero nervoso.", "exRu": "Перед экзаменом я нервничал."},
+    {"it": "calmo", "ru": "спокойный", "ex": "Stai calmo!", "exRu": "Сохраняй спокойствие!"},
+    {"it": "emozionato", "ru": "взволнованный", "ex": "Sono emozionato per il viaggio.", "exRu": "Я взволнован перед поездкой."},
+    {"it": "deluso", "ru": "разочарованный", "ex": "Sono un po' deluso.", "exRu": "Я немного разочарован."},
+    {"it": "geloso", "ru": "ревнивый", "ex": "Non essere geloso!", "exRu": "Не ревнуй!"},
+    {"it": "impaziente", "ru": "нетерпеливый", "ex": "Sono impaziente di partire.", "exRu": "Мне не терпится уехать."},
+    {"it": "generoso", "ru": "щедрый", "ex": "Mio nonno era molto generoso.", "exRu": "Мой дед был очень щедрым."},
+    {"it": "egoista", "ru": "эгоист, эгоистичный", "ex": "Non essere egoista!", "exRu": "Не будь эгоистом!"},
+    {"it": "sincero", "ru": "искренний", "ex": "Sii sincero con me.", "exRu": "Будь со мной честен."},
+    {"it": "pigro", "ru": "ленивый", "ex": "La domenica sono pigro.", "exRu": "По воскресеньям я ленивый."},
+    {"it": "curioso", "ru": "любопытный", "ex": "I bambini sono curiosi.", "exRu": "Дети любопытные."},
+    {"it": "testardo", "ru": "упрямый", "ex": "Sei testardo come tuo padre!", "exRu": "Ты упрямый, как твой отец!"},
+    {"it": "sensibile", "ru": "чувствительный", "ex": "È una ragazza molto sensibile.", "exRu": "Она очень чувствительная девушка."},
+    {"it": "ottimista", "ru": "оптимист, оптимистичный", "ex": "Sono ottimista per il futuro.", "exRu": "Я с оптимизмом смотрю в будущее."},
+    {"it": "pessimista", "ru": "пессимист", "ex": "Non essere così pessimista!", "exRu": "Не будь таким пессимистом!"},
+    {"it": "arrabbiarsi", "ru": "сердиться", "ex": "Non arrabbiarti!", "exRu": "Не сердись!"},
+    {"it": "annoiarsi", "ru": "скучать (от безделья)", "ex": "Mi sono annoiato alla festa.", "exRu": "Мне было скучно на празднике."},
+    {"it": "innamorarsi", "ru": "влюбляться", "ex": "Si sono innamorati a Venezia.", "exRu": "Они влюбились друг в друга в Венеции."},
+    {"it": "preoccuparsi", "ru": "беспокоиться", "ex": "Non preoccuparti, va tutto bene.", "exRu": "Не беспокойся, всё хорошо."},
+    {"it": "offendersi", "ru": "обижаться (offeso)", "ex": "Si è offeso per niente.", "exRu": "Он обиделся на пустом месте."},
+    {"it": "conoscersi", "ru": "знакомиться (друг с другом)", "ex": "Dove vi siete conosciuti?", "exRu": "Где вы познакомились?"}
+  ]
+}

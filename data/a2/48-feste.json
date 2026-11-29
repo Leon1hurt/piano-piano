@@ -1,0 +1,65 @@
+{
+  "id": "a2/48-feste",
+  "title": "Праздники",
+  "titleIt": "Le feste",
+  "emoji": "🎄",
+  "grammar": {
+    "title": "Когда? a, in, il, per, di",
+    "text": [
+      "Праздники и месяцы — a: a Natale, a Pasqua, a maggio (можно и in maggio). Времена года — in или di: in estate, d'inverno.",
+      "Дата — с артиклем il: il 25 dicembre. Первое число — primo, остальные — обычные: il primo gennaio, il due giugno.",
+      "Per Natale — «к Рождеству, на Рождество» (подарок, планы): Che cosa regali per Natale? Di + часть суток / день недели — «по»: di sera, di domenica."
+    ],
+    "table": {
+      "head": ["Когда", "Как сказать"],
+      "rows": [
+        ["на Рождество", "a Natale"],
+        ["подарок на Рождество", "un regalo per Natale"],
+        ["на Пасху", "a Pasqua"],
+        ["в мае", "a maggio / in maggio"],
+        ["летом", "in estate / d'estate"],
+        ["25 декабря", "il 25 dicembre"],
+        ["1 января", "il primo gennaio"],
+        ["по вечерам", "di sera / la sera"]
+      ]
+    },
+    "drills": [
+      {"q": "___ Natale andiamo dai nonni.", "a": "A", "opts": ["A", "In", "Da", "Su"], "ru": "На Рождество мы едем к бабушке с дедушкой.", "hint": "праздник"},
+      {"q": "Il mio compleanno è ___ 5 marzo.", "a": "il", "opts": ["il", "a", "in", "di"], "ru": "Мой день рождения 5 марта.", "hint": "дата — артикль"},
+      {"q": "Capodanno è il ___ gennaio.", "a": "primo", "opts": ["primo", "uno", "prima", "una"], "ru": "Новый год — первого января.", "hint": "первое число"},
+      {"q": "___ estate andiamo al mare.", "a": "In", "opts": ["In", "A", "Per", "Su"], "ru": "Летом мы ездим на море.", "hint": "время года"},
+      {"q": "Che cosa mi regali ___ il mio compleanno?", "a": "per", "opts": ["per", "a", "in", "da"], "ru": "Что ты мне подаришь на день рождения?", "hint": "подарок «на»"},
+      {"q": "___ sera usciamo spesso.", "a": "Di", "opts": ["Di", "In", "A", "Per"], "ru": "По вечерам мы часто куда-нибудь выходим.", "hint": "«по вечерам»"}
+    ]
+  },
+  "words": [
+    {"it": "il Natale", "ru": "Рождество", "ex": "A Natale tutta la famiglia è insieme.", "exRu": "На Рождество вся семья вместе."},
+    {"it": "Buon Natale!", "ru": "Счастливого Рождества!", "ex": "Buon Natale a tutti!", "exRu": "Всех с Рождеством!"},
+    {"it": "la Vigilia", "ru": "Сочельник, канун", "ex": "La Vigilia si mangia il pesce.", "exRu": "В Сочельник едят рыбу."},
+    {"it": "il cenone", "ru": "праздничный ужин", "ex": "Il cenone di Capodanno dura ore.", "exRu": "Новогодний ужин длится часами."},
+    {"it": "l'albero di Natale", "ru": "ёлка", "ex": "Facciamo l'albero di Natale l'8 dicembre.", "exRu": "Мы наряжаем ёлку 8 декабря."},
+    {"it": "il presepe", "ru": "рождественский вертеп", "ex": "A Napoli i presepi sono famosi.", "exRu": "В Неаполе знамениты рождественские вертепы."},
+    {"it": "il panettone", "ru": "панеттоне (рождественский кекс)", "ex": "Il panettone è un dolce di Milano.", "exRu": "Панеттоне — миланский десерт."},
+    {"it": "il Capodanno", "ru": "Новый год", "ex": "Dove passi il Capodanno?", "exRu": "Где ты встречаешь Новый год?"},
+    {"it": "Buon anno!", "ru": "С Новым годом!", "ex": "Buon anno e tanti auguri!", "exRu": "С Новым годом, всего наилучшего!"},
+    {"it": "i fuochi d'artificio", "ru": "фейерверк", "ex": "A mezzanotte ci sono i fuochi d'artificio.", "exRu": "В полночь будет фейерверк."},
+    {"it": "lo spumante", "ru": "игристое вино", "ex": "Apriamo lo spumante!", "exRu": "Открываем игристое!"},
+    {"it": "brindare", "ru": "чокаться, поднимать бокалы", "ex": "Brindiamo al nuovo anno!", "exRu": "Выпьем за новый год!"},
+    {"it": "cin cin!", "ru": "будем здоровы! (тост)", "ex": "Alla salute! Cin cin!", "exRu": "За здоровье! Чин-чин!"},
+    {"it": "la Befana", "ru": "Бефана (добрая ведьма, 6 января)", "ex": "La Befana porta i dolci ai bambini.", "exRu": "Бефана приносит детям сладости."},
+    {"it": "la Pasqua", "ru": "Пасха", "ex": "A Pasqua andiamo in montagna.", "exRu": "На Пасху мы едем в горы."},
+    {"it": "Buona Pasqua!", "ru": "С Пасхой!", "ex": "Buona Pasqua a te e famiglia!", "exRu": "С Пасхой тебя и твою семью!"},
+    {"it": "la colomba", "ru": "голубь; пасхальный кулич", "ex": "A Pasqua si mangia la colomba.", "exRu": "На Пасху едят коломбу."},
+    {"it": "il Carnevale", "ru": "карнавал", "ex": "Il Carnevale di Venezia è famosissimo.", "exRu": "Венецианский карнавал очень знаменит."},
+    {"it": "la maschera", "ru": "маска", "ex": "Ho comprato una maschera a Venezia.", "exRu": "Я купил маску в Венеции."},
+    {"it": "Ferragosto", "ru": "Феррагосто (15 августа)", "ex": "A Ferragosto le città sono vuote.", "exRu": "На Феррагосто города пустеют."},
+    {"it": "il giorno festivo", "ru": "праздничный, выходной день", "ex": "Il 2 giugno è un giorno festivo.", "exRu": "2 июня — выходной день."},
+    {"it": "la sagra", "ru": "сельский праздник (еды)", "ex": "Andiamo alla sagra del tartufo!", "exRu": "Пойдём на праздник трюфеля!"},
+    {"it": "il santo patrono", "ru": "святой покровитель (города)", "ex": "Oggi è la festa del santo patrono.", "exRu": "Сегодня праздник святого покровителя."},
+    {"it": "la processione", "ru": "процессия, крестный ход", "ex": "La processione passa per il centro.", "exRu": "Процессия проходит через центр."},
+    {"it": "religioso", "ru": "религиозный", "ex": "È una festa religiosa.", "exRu": "Это религиозный праздник."},
+    {"it": "la tradizione", "ru": "традиция", "ex": "È una tradizione di famiglia.", "exRu": "Это семейная традиция."},
+    {"it": "tradizionale", "ru": "традиционный", "ex": "Cuciniamo un piatto tradizionale.", "exRu": "Мы готовим традиционное блюдо."},
+    {"it": "la Festa della Repubblica", "ru": "День Республики (2 июня)", "ex": "La Festa della Repubblica è il 2 giugno.", "exRu": "День Республики — 2 июня."}
+  ]
+}

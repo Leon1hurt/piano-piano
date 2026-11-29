@@ -23,7 +23,9 @@
       "topics": [
         "a2/27-fine-settimana", "a2/28-gita", "a2/29-notizie", "a2/30-vacanze", "a2/31-infanzia",
         "a2/32-racconti", "a2/33-spesa", "a2/34-regali", "a2/35-ristorante", "a2/36-ricette",
-        "a2/37-dal-medico", "a2/38-casa-nuova"
+        "a2/37-dal-medico", "a2/38-casa-nuova", "a2/39-progetti", "a2/40-desideri", "a2/41-confronti",
+        "a2/42-superlativi", "a2/43-emozioni", "a2/44-al-telefono", "a2/45-colloquio", "a2/46-tecnologia",
+        "a2/47-natura", "a2/48-feste", "a2/49-sport", "a2/50-italia"
       ]
     },
     { "id": "B1", "title": "Средний", "topics": [] },

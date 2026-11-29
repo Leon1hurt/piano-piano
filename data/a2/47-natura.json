@@ -1,0 +1,63 @@
+{
+  "id": "a2/47-natura",
+  "title": "Природа и животные",
+  "titleIt": "La natura",
+  "emoji": "🌿",
+  "grammar": {
+    "title": "Наречия на -mente — «как?»",
+    "text": [
+      "Наречие («как?») делается из прилагательного: женская форма + -mente. lento → lenta → lentamente (медленно), tranquillo → tranquillamente.",
+      "Прилагательные на -e — просто + -mente: veloce → velocemente, semplice → semplicemente. На -le и -re последнее -e выпадает: facile → facilmente, regolare → regolarmente.",
+      "Неправильные: buono → bene, cattivo → male. Наречие обычно стоит после глагола: Parla lentamente."
+    ],
+    "table": {
+      "head": ["Прилагательное", "Наречие", "Перевод"],
+      "rows": [
+        ["lento", "lentamente", "медленно"],
+        ["tranquillo", "tranquillamente", "спокойно"],
+        ["veloce", "velocemente", "быстро"],
+        ["facile", "facilmente", "легко"],
+        ["regolare", "regolarmente", "регулярно"],
+        ["buono", "bene", "хорошо"]
+      ]
+    },
+    "drills": [
+      {"q": "Parli ___, per favore.", "a": "lentamente", "opts": ["lentamente", "lentomente", "lentemente", "lentezza"], "ru": "Говорите медленно, пожалуйста.", "hint": "lento → lenta + mente"},
+      {"q": "Ho risolto il problema ___.", "a": "facilmente", "opts": ["facilmente", "facilemente", "facilmento", "facilità"], "ru": "Я легко решил проблему.", "hint": "-le: e выпадает"},
+      {"q": "Il gatto dorme ___.", "a": "tranquillamente", "opts": ["tranquillamente", "tranquillomente", "tranquillemente", "tranquillità"], "ru": "Кот спокойно спит.", "hint": "tranquillo → -a + mente"},
+      {"q": "Vado in palestra ___.", "a": "regolarmente", "opts": ["regolarmente", "regolaremente", "regolarmento", "regolarità"], "ru": "Я регулярно хожу в спортзал.", "hint": "-re: e выпадает"},
+      {"q": "Il cane corre ___.", "a": "velocemente", "opts": ["velocemente", "velocamente", "velocimente", "velocità"], "ru": "Собака быстро бежит.", "hint": "veloce + mente"},
+      {"q": "Parli italiano molto ___!", "a": "bene", "opts": ["bene", "buono", "buonamente", "bello"], "ru": "Ты очень хорошо говоришь по-итальянски!", "hint": "buono → ?"}
+    ]
+  },
+  "words": [
+    {"it": "la natura", "ru": "природа", "ex": "Amo stare nella natura.", "exRu": "Я люблю бывать на природе."},
+    {"it": "l'aria", "ru": "воздух", "ex": "In montagna l'aria è pulita.", "exRu": "В горах чистый воздух."},
+    {"it": "l'albero", "ru": "дерево", "ex": "Davanti a casa c'è un albero enorme.", "exRu": "Перед домом растёт огромное дерево."},
+    {"it": "la pianta", "ru": "растение", "ex": "Annaffio le piante regolarmente.", "exRu": "Я регулярно поливаю растения."},
+    {"it": "la foglia", "ru": "лист (дерева)", "ex": "In autunno cadono le foglie.", "exRu": "Осенью опадают листья."},
+    {"it": "l'erba", "ru": "трава", "ex": "I bambini giocano sull'erba.", "exRu": "Дети играют на траве."},
+    {"it": "il prato", "ru": "луг, лужайка", "ex": "Abbiamo fatto un picnic sul prato.", "exRu": "Мы устроили пикник на лужайке."},
+    {"it": "il bosco", "ru": "лес", "ex": "Facciamo una passeggiata nel bosco.", "exRu": "Давай прогуляемся по лесу."},
+    {"it": "l'animale", "ru": "животное", "ex": "Hai animali in casa?", "exRu": "У тебя есть домашние животные?"},
+    {"it": "l'uccello", "ru": "птица", "ex": "La mattina sento gli uccelli.", "exRu": "По утрам я слышу птиц."},
+    {"it": "il cavallo", "ru": "лошадь", "ex": "Sai andare a cavallo?", "exRu": "Ты умеешь ездить верхом?"},
+    {"it": "la mucca", "ru": "корова", "ex": "In montagna ci sono tante mucche.", "exRu": "В горах много коров."},
+    {"it": "il maiale", "ru": "свинья; свинина", "ex": "Non mangio carne di maiale.", "exRu": "Я не ем свинину."},
+    {"it": "la pecora", "ru": "овца", "ex": "Il pecorino si fa con il latte di pecora.", "exRu": "Пекорино делают из овечьего молока."},
+    {"it": "la farfalla", "ru": "бабочка", "ex": "Che bella farfalla!", "exRu": "Какая красивая бабочка!"},
+    {"it": "il lupo", "ru": "волк", "ex": "Nel parco vivono i lupi.", "exRu": "В парке живут волки."},
+    {"it": "l'orso", "ru": "медведь", "ex": "In Abruzzo ci sono ancora gli orsi.", "exRu": "В Абруццо до сих пор водятся медведи."},
+    {"it": "la volpe", "ru": "лиса", "ex": "La volpe è un animale furbo.", "exRu": "Лиса — хитрое животное."},
+    {"it": "l'ambiente", "ru": "окружающая среда", "ex": "Dobbiamo proteggere l'ambiente.", "exRu": "Мы должны беречь окружающую среду."},
+    {"it": "proteggere", "ru": "защищать, беречь (protetto)", "ex": "Questi animali sono protetti.", "exRu": "Эти животные охраняются."},
+    {"it": "l'inquinamento", "ru": "загрязнение", "ex": "L'inquinamento in città è un problema.", "exRu": "Загрязнение в городе — проблема."},
+    {"it": "la plastica", "ru": "пластик", "ex": "Uso meno plastica.", "exRu": "Я использую меньше пластика."},
+    {"it": "riciclare", "ru": "перерабатывать", "ex": "In Italia si ricicla molto.", "exRu": "В Италии многое перерабатывают."},
+    {"it": "la raccolta differenziata", "ru": "раздельный сбор мусора", "ex": "Fate la raccolta differenziata?", "exRu": "Вы сортируете мусор?"},
+    {"it": "lentamente", "ru": "медленно", "ex": "Cammina lentamente.", "exRu": "Он идёт медленно."},
+    {"it": "velocemente", "ru": "быстро", "ex": "Il tempo passa velocemente.", "exRu": "Время летит быстро."},
+    {"it": "regolarmente", "ru": "регулярно", "ex": "Studio italiano regolarmente.", "exRu": "Я регулярно занимаюсь итальянским."},
+    {"it": "finalmente", "ru": "наконец", "ex": "Finalmente è arrivata la primavera!", "exRu": "Наконец-то пришла весна!"}
+  ]
+}

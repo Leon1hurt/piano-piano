@@ -1,0 +1,62 @@
+{
+  "id": "a2/46-tecnologia",
+  "title": "Техника и интернет",
+  "titleIt": "La tecnologia",
+  "emoji": "💻",
+  "grammar": {
+    "title": "Si — «здесь так делают»",
+    "text": [
+      "Si + глагол в 3-м лице — когда не важно, кто делает: Come si dice? (Как говорят?) Qui si parla italiano. In Italia si cena tardi.",
+      "Если после глагола множественное число — глагол тоже во множественном: Si vendono biglietti. Si usano molte app.",
+      "Так пишут инструкции и объявления: Non si fuma (не курить). Non si può entrare (входить нельзя). Come si scarica l'app?"
+    ],
+    "table": {
+      "head": ["Фраза", "Перевод"],
+      "rows": [
+        ["Come si fa?", "Как это делается?"],
+        ["Qui si parla inglese.", "Здесь говорят по-английски."],
+        ["Non si può entrare.", "Входить нельзя."],
+        ["Si vendono computer usati.", "Продаются подержанные компьютеры."],
+        ["Come si scrive la password?", "Как пишется пароль?"]
+      ]
+    },
+    "drills": [
+      {"q": "Come ___ dice «computer» in italiano?", "a": "si", "opts": ["si", "ci", "ne", "lo"], "ru": "Как по-итальянски «компьютер»?", "hint": "«как говорят»"},
+      {"q": "In Italia ___ cena tardi.", "a": "si", "opts": ["si", "ci", "ne", "mi"], "ru": "В Италии ужинают поздно.", "hint": "все так делают"},
+      {"q": "Qui si ___ biglietti.", "a": "vendono", "opts": ["vendono", "vende", "vendiamo", "venduto"], "ru": "Здесь продают билеты.", "hint": "biglietti — мн. ч."},
+      {"q": "Non si ___ fumare.", "a": "può", "opts": ["può", "possono", "puoi", "posso"], "ru": "Курить нельзя.", "hint": "после si — 3-е лицо"},
+      {"q": "Come si ___ questa app?", "a": "usa", "opts": ["usa", "usano", "usi", "uso"], "ru": "Как пользоваться этим приложением?", "hint": "app — ед. ч."},
+      {"q": "In vacanza si ___ tante foto.", "a": "fanno", "opts": ["fanno", "fa", "facciamo", "fatto"], "ru": "В отпуске делают много фото.", "hint": "foto — мн. ч."}
+    ]
+  },
+  "words": [
+    {"it": "la tecnologia", "ru": "техника, технологии", "ex": "Mia nonna non ama la tecnologia.", "exRu": "Моя бабушка не любит технику."},
+    {"it": "il portatile", "ru": "ноутбук", "ex": "Lavoro sempre con il portatile.", "exRu": "Я всегда работаю на ноутбуке."},
+    {"it": "il tablet", "ru": "планшет", "ex": "Leggo i libri sul tablet.", "exRu": "Я читаю книги на планшете."},
+    {"it": "la tastiera", "ru": "клавиатура", "ex": "La tastiera italiana è diversa.", "exRu": "Итальянская клавиатура другая."},
+    {"it": "la stampante", "ru": "принтер", "ex": "La stampante non funziona.", "exRu": "Принтер не работает."},
+    {"it": "stampare", "ru": "печатать (на принтере)", "ex": "Devo stampare il biglietto.", "exRu": "Мне надо распечатать билет."},
+    {"it": "funzionare", "ru": "работать (о технике)", "ex": "Come funziona?", "exRu": "Как это работает?"},
+    {"it": "bloccarsi", "ru": "зависать", "ex": "Il computer si è bloccato.", "exRu": "Компьютер завис."},
+    {"it": "internet", "ru": "интернет", "ex": "Non c'è internet in albergo.", "exRu": "В гостинице нет интернета."},
+    {"it": "il wifi", "ru": "вай-фай", "ex": "Qual è la password del wifi?", "exRu": "Какой пароль от вай-фая?"},
+    {"it": "la connessione", "ru": "подключение, связь", "ex": "La connessione è lenta.", "exRu": "Связь медленная."},
+    {"it": "la rete", "ru": "сеть", "ex": "Non trovo la rete.", "exRu": "Не могу найти сеть."},
+    {"it": "collegarsi", "ru": "подключаться", "ex": "Come ci si collega al wifi?", "exRu": "Как подключиться к вай-фаю?"},
+    {"it": "il sito", "ru": "сайт", "ex": "Si prenota sul sito.", "exRu": "Бронируют на сайте."},
+    {"it": "l'app", "ru": "приложение", "ex": "Ho scaricato una nuova app.", "exRu": "Я скачал новое приложение."},
+    {"it": "scaricare", "ru": "скачивать", "ex": "Come si scarica il file?", "exRu": "Как скачать файл?"},
+    {"it": "installare", "ru": "устанавливать", "ex": "Ho installato il programma.", "exRu": "Я установил программу."},
+    {"it": "aggiornare", "ru": "обновлять", "ex": "Devi aggiornare il telefono.", "exRu": "Тебе нужно обновить телефон."},
+    {"it": "l'aggiornamento", "ru": "обновление", "ex": "C'è un nuovo aggiornamento.", "exRu": "Вышло новое обновление."},
+    {"it": "l'account", "ru": "аккаунт, учётная запись", "ex": "Ho creato un account.", "exRu": "Я создал аккаунт."},
+    {"it": "la password", "ru": "пароль", "ex": "Ho dimenticato la password.", "exRu": "Я забыл пароль."},
+    {"it": "accedere", "ru": "входить (в аккаунт)", "ex": "Non riesco ad accedere.", "exRu": "Не могу войти."},
+    {"it": "il file", "ru": "файл", "ex": "Ti mando il file per e-mail.", "exRu": "Пришлю тебе файл по почте."},
+    {"it": "salvare", "ru": "сохранять", "ex": "Hai salvato il documento?", "exRu": "Ты сохранил документ?"},
+    {"it": "cancellare", "ru": "удалять", "ex": "Ho cancellato le foto per sbaglio.", "exRu": "Я случайно удалил фотографии."},
+    {"it": "inviare", "ru": "отправлять", "ex": "Clicca su «Invia».", "exRu": "Нажми «Отправить»."},
+    {"it": "cliccare", "ru": "нажимать, кликать", "ex": "Clicca qui per continuare.", "exRu": "Нажми здесь, чтобы продолжить."},
+    {"it": "i social", "ru": "соцсети", "ex": "Passo troppo tempo sui social.", "exRu": "Я провожу слишком много времени в соцсетях."}
+  ]
+}

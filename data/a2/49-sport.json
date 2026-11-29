@@ -1,0 +1,64 @@
+{
+  "id": "a2/49-sport",
+  "title": "Спорт",
+  "titleIt": "Forza, ragazzi!",
+  "emoji": "⚽",
+  "grammar": {
+    "title": "Со мной, для тебя: me, te, lui…",
+    "text": [
+      "После предлогов (con, per, da, a, senza, di…) — особые формы: me, te, lui, lei, Lei, noi, voi, loro. Vieni con me? Questo è per te.",
+      "Da me — «ко мне, у меня дома»: Venite da noi stasera! Secondo me — «по-моему».",
+      "Для выделения и противопоставления: A me piace il calcio, a lui no. (Мне нравится футбол, а ему — нет.)"
+    ],
+    "table": {
+      "head": ["Форма", "Пример", "Перевод"],
+      "rows": [
+        ["me", "Vieni con me?", "Пойдёшь со мной?"],
+        ["te", "Questo è per te.", "Это для тебя."],
+        ["lui / lei", "Esco con lei stasera.", "Сегодня вечером я встречаюсь с ней."],
+        ["noi", "Venite da noi!", "Приходите к нам!"],
+        ["voi", "Giochiamo contro di voi.", "Мы играем против вас."],
+        ["loro", "Parlo spesso di loro.", "Я часто о них говорю."],
+        ["secondo me", "Secondo me hai ragione.", "По-моему, ты прав."]
+      ]
+    },
+    "drills": [
+      {"q": "Vieni in palestra con ___?", "a": "me", "opts": ["me", "mi", "io", "mio"], "ru": "Пойдёшь со мной в спортзал?", "hint": "после con"},
+      {"q": "Questo regalo è per ___.", "a": "te", "opts": ["te", "ti", "tu", "tuo"], "ru": "Этот подарок для тебя.", "hint": "после per"},
+      {"q": "___ me, la Juve vincerà.", "a": "Secondo", "opts": ["Secondo", "Con", "Da", "Di"], "ru": "По-моему, «Ювентус» выиграет.", "hint": "«по-моему»"},
+      {"q": "Stasera venite da ___?", "a": "noi", "opts": ["noi", "ci", "nostro", "vi"], "ru": "Придёте к нам вечером?", "hint": "после da"},
+      {"q": "A ___ piace il tennis, a lei no.", "a": "lui", "opts": ["lui", "gli", "lo", "suo"], "ru": "Ему нравится теннис, а ей — нет.", "hint": "после a"},
+      {"q": "Gioco a calcio con ___ ogni sabato.", "a": "loro", "opts": ["loro", "gli", "li", "le"], "ru": "Я играю с ними в футбол каждую субботу.", "hint": "после con"}
+    ]
+  },
+  "words": [
+    {"it": "secondo me", "ru": "по-моему", "ex": "Secondo me è un ottimo giocatore.", "exRu": "По-моему, он отличный игрок."},
+    {"it": "fare sport", "ru": "заниматься спортом", "ex": "Fai sport?", "exRu": "Ты занимаешься спортом?"},
+    {"it": "sportivo", "ru": "спортивный", "ex": "Non sono molto sportivo.", "exRu": "Я не очень спортивный."},
+    {"it": "in forma", "ru": "в форме", "ex": "Voglio rimettermi in forma.", "exRu": "Хочу снова прийти в форму."},
+    {"it": "allenarsi", "ru": "тренироваться", "ex": "Mi alleno tre volte a settimana.", "exRu": "Я тренируюсь три раза в неделю."},
+    {"it": "l'allenamento", "ru": "тренировка", "ex": "L'allenamento è alle sei.", "exRu": "Тренировка в шесть."},
+    {"it": "l'allenatore", "ru": "тренер", "ex": "L'allenatore è molto severo.", "exRu": "Тренер очень строгий."},
+    {"it": "la partita", "ru": "матч, игра", "ex": "Hai visto la partita ieri?", "exRu": "Ты видел вчерашний матч?"},
+    {"it": "il campionato", "ru": "чемпионат", "ex": "Chi vincerà il campionato?", "exRu": "Кто выиграет чемпионат?"},
+    {"it": "la gara", "ru": "соревнование, гонка", "ex": "Domenica c'è una gara di corsa.", "exRu": "В воскресенье соревнования по бегу."},
+    {"it": "il giocatore", "ru": "игрок", "ex": "È il giocatore più forte della squadra.", "exRu": "Это самый сильный игрок команды."},
+    {"it": "il campione", "ru": "чемпион", "ex": "L'Italia è campione del mondo.", "exRu": "Италия — чемпион мира."},
+    {"it": "l'arbitro", "ru": "судья (в спорте)", "ex": "L'arbitro ha fischiato un rigore.", "exRu": "Судья назначил пенальти."},
+    {"it": "il gol", "ru": "гол", "ex": "Che gol fantastico!", "exRu": "Какой фантастический гол!"},
+    {"it": "segnare", "ru": "забивать (гол)", "ex": "Ha segnato due gol.", "exRu": "Он забил два гола."},
+    {"it": "pareggiare", "ru": "сыграть вничью", "ex": "Abbiamo pareggiato uno a uno.", "exRu": "Мы сыграли один-один."},
+    {"it": "il risultato", "ru": "счёт; результат", "ex": "Qual è il risultato?", "exRu": "Какой счёт?"},
+    {"it": "il tifoso", "ru": "болельщик", "ex": "Sono un tifoso della Roma.", "exRu": "Я болею за «Рому»."},
+    {"it": "tifare", "ru": "болеть (за команду)", "ex": "Per chi tifi?", "exRu": "За кого ты болеешь?"},
+    {"it": "la maglia", "ru": "футболка (команды); свитер", "ex": "Ho comprato la maglia della Nazionale.", "exRu": "Я купил футболку сборной."},
+    {"it": "lo stadio", "ru": "стадион", "ex": "Lo stadio era pieno.", "exRu": "Стадион был полон."},
+    {"it": "il campo", "ru": "поле; площадка", "ex": "I giocatori entrano in campo.", "exRu": "Игроки выходят на поле."},
+    {"it": "la pallavolo", "ru": "волейбол", "ex": "Gioco a pallavolo in spiaggia.", "exRu": "Я играю в волейбол на пляже."},
+    {"it": "il tennis", "ru": "теннис", "ex": "Giochi a tennis con me?", "exRu": "Сыграешь со мной в теннис?"},
+    {"it": "la corsa", "ru": "бег", "ex": "La mattina faccio corsa nel parco.", "exRu": "По утрам я бегаю в парке."},
+    {"it": "il ciclismo", "ru": "велоспорт", "ex": "Il Giro d'Italia è una gara di ciclismo.", "exRu": "«Джиро д'Италия» — велогонка."},
+    {"it": "lo sci", "ru": "лыжи; лыжный спорт", "ex": "A febbraio facciamo una settimana di sci.", "exRu": "В феврале мы едем на неделю кататься на лыжах."},
+    {"it": "sciare", "ru": "кататься на лыжах", "ex": "Sai sciare?", "exRu": "Ты умеешь кататься на лыжах?"}
+  ]
+}

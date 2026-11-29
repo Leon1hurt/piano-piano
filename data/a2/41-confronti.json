@@ -1,0 +1,63 @@
+{
+  "id": "a2/41-confronti",
+  "title": "Сравнения",
+  "titleIt": "Più o meno",
+  "emoji": "⚖️",
+  "grammar": {
+    "title": "Больше, меньше, как",
+    "text": [
+      "più… di — «более… чем», meno… di — «менее… чем»: Roma è più grande di Milano. Il treno è meno caro dell'aereo (di + артикль).",
+      "Если сравниваем два действия или два качества — che: È più facile leggere che parlare. Mosca è più fredda che umida.",
+      "Равенство: come или quanto: Anna è alta come me. Неправильные: buono → migliore (лучше), cattivo → peggiore (хуже); bene → meglio, male → peggio: Oggi sto meglio."
+    ],
+    "table": {
+      "head": ["Сравнение", "Пример", "Перевод"],
+      "rows": [
+        ["più… di", "Marco è più alto di Luca.", "Марко выше Луки."],
+        ["meno… di", "Il treno è meno caro dell'aereo.", "Поезд дешевле самолёта."],
+        ["più… che", "È più facile leggere che parlare.", "Читать легче, чем говорить."],
+        ["come", "Anna è alta come me.", "Анна такого же роста, как я."],
+        ["migliore", "Questo vino è migliore di quello.", "Это вино лучше того."],
+        ["meglio", "Oggi sto meglio.", "Сегодня мне лучше."]
+      ]
+    },
+    "drills": [
+      {"q": "Roma è più grande ___ Firenze.", "a": "di", "opts": ["di", "che", "come", "da"], "ru": "Рим больше Флоренции.", "hint": "сравниваем два города"},
+      {"q": "Il treno è più comodo ___ aereo.", "a": "dell'", "opts": ["dell'", "di", "come", "da"], "ru": "Поезд удобнее самолёта.", "hint": "di + l'"},
+      {"q": "È più facile leggere ___ parlare.", "a": "che", "opts": ["che", "di", "come", "quanto"], "ru": "Читать легче, чем говорить.", "hint": "два действия"},
+      {"q": "Oggi sto ___ di ieri.", "a": "meglio", "opts": ["meglio", "migliore", "buono", "bene"], "ru": "Сегодня мне лучше, чем вчера.", "hint": "bene → ?"},
+      {"q": "Questa pizza è ___ di quella.", "a": "migliore", "opts": ["migliore", "meglio", "bene", "buonissimo"], "ru": "Эта пицца лучше той.", "hint": "buono → ?"},
+      {"q": "Mio fratello è alto ___ me.", "a": "come", "opts": ["come", "di", "che", "più"], "ru": "Мой брат такого же роста, как я.", "hint": "равенство"}
+    ]
+  },
+  "words": [
+    {"it": "più", "ru": "больше, более", "ex": "Vorrei più tempo libero.", "exRu": "Я бы хотел больше свободного времени."},
+    {"it": "meno", "ru": "меньше, менее", "ex": "Dovrei lavorare meno.", "exRu": "Мне стоило бы меньше работать."},
+    {"it": "tanto quanto", "ru": "столько же, сколько", "ex": "Studio tanto quanto te.", "exRu": "Я занимаюсь столько же, сколько ты."},
+    {"it": "migliore", "ru": "лучший, лучше (прил.)", "ex": "Questo caffè è migliore.", "exRu": "Этот кофе лучше."},
+    {"it": "peggiore", "ru": "худший, хуже (прил.)", "ex": "Il tempo oggi è peggiore di ieri.", "exRu": "Погода сегодня хуже, чем вчера."},
+    {"it": "meglio", "ru": "лучше (нареч.)", "ex": "Parli italiano meglio di me.", "exRu": "Ты говоришь по-итальянски лучше меня."},
+    {"it": "peggio", "ru": "хуже (нареч.)", "ex": "Oggi mi sento peggio.", "exRu": "Сегодня я чувствую себя хуже."},
+    {"it": "uguale", "ru": "одинаковый", "ex": "Le due borse sono uguali.", "exRu": "Эти две сумки одинаковые."},
+    {"it": "diverso", "ru": "разный, другой", "ex": "Siamo molto diversi.", "exRu": "Мы очень разные."},
+    {"it": "simile", "ru": "похожий", "ex": "L'italiano è simile allo spagnolo.", "exRu": "Итальянский похож на испанский."},
+    {"it": "la differenza", "ru": "разница", "ex": "Qual è la differenza?", "exRu": "В чём разница?"},
+    {"it": "confrontare", "ru": "сравнивать", "ex": "Ho confrontato i prezzi.", "exRu": "Я сравнил цены."},
+    {"it": "rispetto a", "ru": "по сравнению с", "ex": "Rispetto a Mosca, Roma è piccola.", "exRu": "По сравнению с Москвой Рим маленький."},
+    {"it": "pesante", "ru": "тяжёлый", "ex": "La valigia è troppo pesante.", "exRu": "Чемодан слишком тяжёлый."},
+    {"it": "leggero", "ru": "лёгкий", "ex": "Vorrei qualcosa di leggero.", "exRu": "Я бы хотел чего-нибудь лёгкого."},
+    {"it": "pulito", "ru": "чистый", "ex": "La città è molto pulita.", "exRu": "Город очень чистый."},
+    {"it": "sporco", "ru": "грязный", "ex": "Le scarpe sono sporche.", "exRu": "Ботинки грязные."},
+    {"it": "rumoroso", "ru": "шумный", "ex": "Il centro è più rumoroso della periferia.", "exRu": "Центр шумнее окраины."},
+    {"it": "silenzioso", "ru": "тихий", "ex": "Cerco un posto silenzioso.", "exRu": "Я ищу тихое место."},
+    {"it": "caotico", "ru": "хаотичный, суматошный", "ex": "Napoli è caotica ma bellissima.", "exRu": "Неаполь суматошный, но прекрасный."},
+    {"it": "moderno", "ru": "современный", "ex": "Milano è una città moderna.", "exRu": "Милан — современный город."},
+    {"it": "antico", "ru": "старинный, древний", "ex": "Roma è più antica di Mosca.", "exRu": "Рим древнее Москвы."},
+    {"it": "costoso", "ru": "дорогой", "ex": "Venezia è molto costosa.", "exRu": "Венеция очень дорогая."},
+    {"it": "sicuro", "ru": "безопасный; уверенный", "ex": "Sei sicuro?", "exRu": "Ты уверен?"},
+    {"it": "pericoloso", "ru": "опасный", "ex": "Questa strada è pericolosa di notte.", "exRu": "Эта улица ночью опасна."},
+    {"it": "umido", "ru": "влажный", "ex": "D'estate Milano è molto umida.", "exRu": "Летом в Милане очень влажно."},
+    {"it": "l'abitante", "ru": "житель", "ex": "Quanti abitanti ha Roma?", "exRu": "Сколько жителей в Риме?"},
+    {"it": "la popolazione", "ru": "население", "ex": "La popolazione di Mosca è più grande.", "exRu": "Население Москвы больше."}
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "a2/39-progetti",
+  "title": "Планы на будущее",
+  "titleIt": "I progetti",
+  "emoji": "🗓️",
+  "grammar": {
+    "title": "Будущее время",
+    "text": [
+      "Будущее: -are и -ere → -er-, -ire → -ir-, плюс окончания -ò, -ai, -à, -emo, -ete, -anno. parlare → parlerò, prendere → prenderò, partire → partirò.",
+      "В разговоре о близких планах часто хватает настоящего: Domani vado al mare. Будущее — для планов подальше и для догадок: Sarà stanco (он, наверное, устал).",
+      "Неправильные основы: essere → sarò, avere → avrò, fare → farò, andare → andrò, venire → verrò, potere → potrò, dovere → dovrò, volere → vorrò."
+    ],
+    "table": {
+      "head": ["Кто", "parlare", "partire", "essere"],
+      "rows": [
+        ["io", "parlerò", "partirò", "sarò"],
+        ["tu", "parlerai", "partirai", "sarai"],
+        ["lui / lei", "parlerà", "partirà", "sarà"],
+        ["noi", "parleremo", "partiremo", "saremo"],
+        ["voi", "parlerete", "partirete", "sarete"],
+        ["loro", "parleranno", "partiranno", "saranno"]
+      ]
+    },
+    "drills": [
+      {"q": "L'anno prossimo ___ in Italia.", "a": "andrò", "opts": ["andrò", "anderò", "andavo", "andai"], "ru": "В следующем году я поеду в Италию.", "hint": "andare, io"},
+      {"q": "Domani ___ bel tempo.", "a": "farà", "opts": ["farà", "farò", "fara", "faceva"], "ru": "Завтра будет хорошая погода.", "hint": "fare, погода"},
+      {"q": "Quando ___ a Roma, ti chiamo.", "a": "arriverò", "opts": ["arriverò", "arrivarò", "arrivavo", "arrivò"], "ru": "Когда я приеду в Рим, я тебе позвоню.", "hint": "arrivare, io"},
+      {"q": "Noi ___ alle otto.", "a": "partiremo", "opts": ["partiremo", "partiramo", "partivamo", "partirete"], "ru": "Мы уедем в восемь.", "hint": "partire, noi"},
+      {"q": "Che cosa ___ da grande?", "a": "farai", "opts": ["farai", "farà", "farò", "fari"], "ru": "Кем ты будешь, когда вырастешь?", "hint": "fare, tu"},
+      {"q": "Ragazzi, ___ stanchi dopo il viaggio.", "a": "sarete", "opts": ["sarete", "saremo", "sarà", "saranno"], "ru": "Ребята, вы, наверное, устали после поездки.", "hint": "essere, voi — догадка"}
+    ]
+  },
+  "words": [
+    {"it": "il futuro", "ru": "будущее", "ex": "Che cosa farai in futuro?", "exRu": "Чем ты займёшься в будущем?"},
+    {"it": "prossimo", "ru": "следующий", "ex": "La settimana prossima sarò a Milano.", "exRu": "На следующей неделе я буду в Милане."},
+    {"it": "tra", "ru": "через (о времени); между", "ex": "Parto tra due giorni.", "exRu": "Я уезжаю через два дня."},
+    {"it": "un giorno", "ru": "однажды, когда-нибудь", "ex": "Un giorno vivrò al mare.", "exRu": "Когда-нибудь я буду жить у моря."},
+    {"it": "prima o poi", "ru": "рано или поздно", "ex": "Prima o poi imparerò l'italiano.", "exRu": "Рано или поздно я выучу итальянский."},
+    {"it": "il sogno", "ru": "мечта; сон", "ex": "Il mio sogno è vivere in Toscana.", "exRu": "Моя мечта — жить в Тоскане."},
+    {"it": "sognare", "ru": "мечтать; видеть сон", "ex": "Sogno una casa in campagna.", "exRu": "Я мечтаю о доме за городом."},
+    {"it": "sperare", "ru": "надеяться", "ex": "Spero di vederti presto.", "exRu": "Надеюсь скоро тебя увидеть."},
+    {"it": "spero di sì", "ru": "надеюсь, что да", "ex": "Verrai alla festa? — Spero di sì.", "exRu": "Придёшь на праздник? — Надеюсь, да."},
+    {"it": "l'obiettivo", "ru": "цель", "ex": "Il mio obiettivo è il livello B2.", "exRu": "Моя цель — уровень B2."},
+    {"it": "il programma", "ru": "программа; планы", "ex": "Che programmi hai per l'estate?", "exRu": "Какие у тебя планы на лето?"},
+    {"it": "organizzarsi", "ru": "организоваться, спланировать", "ex": "Ci organizziamo per sabato?", "exRu": "Договоримся на субботу?"},
+    {"it": "la decisione", "ru": "решение", "ex": "È una decisione difficile.", "exRu": "Это трудное решение."},
+    {"it": "promettere", "ru": "обещать (promesso)", "ex": "Ti prometto che tornerò.", "exRu": "Обещаю тебе, что вернусь."},
+    {"it": "la promessa", "ru": "обещание", "ex": "Una promessa è una promessa.", "exRu": "Обещание есть обещание."},
+    {"it": "i soldi", "ru": "деньги", "ex": "Non ho abbastanza soldi.", "exRu": "У меня недостаточно денег."},
+    {"it": "risparmiare", "ru": "копить, экономить", "ex": "Risparmierò per il viaggio.", "exRu": "Я буду копить на поездку."},
+    {"it": "trasferirsi", "ru": "переезжать (в другой город)", "ex": "Ci trasferiremo a Bologna.", "exRu": "Мы переедем в Болонью."},
+    {"it": "cambiare lavoro", "ru": "сменить работу", "ex": "L'anno prossimo cambierò lavoro.", "exRu": "В следующем году я сменю работу."},
+    {"it": "il corso", "ru": "курс (обучения)", "ex": "Farò un corso di cucina.", "exRu": "Я пойду на кулинарные курсы."},
+    {"it": "iscriversi", "ru": "записываться (iscritto)", "ex": "Mi iscriverò in palestra.", "exRu": "Я запишусь в спортзал."},
+    {"it": "laurearsi", "ru": "окончить университет", "ex": "Mia figlia si laureerà a luglio.", "exRu": "Моя дочь окончит университет в июле."},
+    {"it": "la laurea", "ru": "диплом о высшем образовании", "ex": "Ho una laurea in economia.", "exRu": "У меня диплом по экономике."},
+    {"it": "sposarsi", "ru": "жениться, выходить замуж", "ex": "Si sposeranno in primavera.", "exRu": "Они поженятся весной."},
+    {"it": "la pensione", "ru": "пенсия", "ex": "In pensione viaggerò molto.", "exRu": "На пенсии я буду много путешествовать."},
+    {"it": "andare in pensione", "ru": "выйти на пенсию", "ex": "Mio padre andrà in pensione l'anno prossimo.", "exRu": "Мой отец выйдет на пенсию в следующем году."},
+    {"it": "probabilmente", "ru": "вероятно", "ex": "Probabilmente pioverà.", "exRu": "Вероятно, пойдёт дождь."},
+    {"it": "sicuramente", "ru": "наверняка, конечно", "ex": "Sicuramente ti piacerà.", "exRu": "Тебе наверняка понравится."}
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "a2/40-desideri",
+  "title": "Желания и просьбы",
+  "titleIt": "Vorrei…",
+  "emoji": "💭",
+  "grammar": {
+    "title": "Condizionale — «бы»",
+    "text": [
+      "Condizionale — это «бы»: вежливые просьбы, желания и советы. Vorrei un caffè (я бы хотел), Potrebbe aiutarmi? (Не могли бы Вы помочь?)",
+      "Основа — как в будущем времени, окончания -ei, -esti, -ebbe, -emmo, -este, -ebbero: parlerei, prenderei, partirei.",
+      "Неправильные основы те же, что в будущем: vorrei, potrei, dovrei, sarei, avrei, farei, andrei. Совет: Dovresti dormire di più — Тебе стоило бы больше спать."
+    ],
+    "table": {
+      "head": ["Кто", "volere", "potere", "dovere"],
+      "rows": [
+        ["io", "vorrei", "potrei", "dovrei"],
+        ["tu", "vorresti", "potresti", "dovresti"],
+        ["lui / lei", "vorrebbe", "potrebbe", "dovrebbe"],
+        ["noi", "vorremmo", "potremmo", "dovremmo"],
+        ["voi", "vorreste", "potreste", "dovreste"],
+        ["loro", "vorrebbero", "potrebbero", "dovrebbero"]
+      ]
+    },
+    "drills": [
+      {"q": "___ un tavolo per due, per favore.", "a": "Vorrei", "opts": ["Vorrei", "Vorresti", "Vorrebbero", "Vorreste"], "ru": "Я бы хотел столик на двоих, пожалуйста.", "hint": "volere, io"},
+      {"q": "___ aiutarmi, per favore?", "a": "Potrebbe", "opts": ["Potrebbe", "Potrei", "Potremmo", "Potrebbero"], "ru": "Не могли бы Вы мне помочь?", "hint": "potere, Lei"},
+      {"q": "Sei stanco, ___ riposarti.", "a": "dovresti", "opts": ["dovresti", "dovrei", "dovrebbe", "dovreste"], "ru": "Ты устал, тебе стоило бы отдохнуть.", "hint": "dovere, tu"},
+      {"q": "Mi ___ vivere in Italia.", "a": "piacerebbe", "opts": ["piacerebbe", "piacerebbero", "piacerei", "piaceresti"], "ru": "Мне бы хотелось жить в Италии.", "hint": "piacere — «бы»"},
+      {"q": "Noi ___ volentieri al mare.", "a": "andremmo", "opts": ["andremmo", "andremo", "andrebbero", "andreste"], "ru": "Мы бы с радостью поехали на море.", "hint": "andare, noi — «бы» (две m)"},
+      {"q": "Al tuo posto non lo ___.", "a": "farei", "opts": ["farei", "faresti", "farebbe", "faremmo"], "ru": "На твоём месте я бы этого не делал.", "hint": "fare, io"}
+    ]
+  },
+  "words": [
+    {"it": "il desiderio", "ru": "желание", "ex": "Esprimi un desiderio!", "exRu": "Загадай желание!"},
+    {"it": "desiderare", "ru": "желать", "ex": "Desidera altro?", "exRu": "Желаете что-нибудь ещё?"},
+    {"it": "avere voglia di", "ru": "хотеться (чего-то)", "ex": "Ho voglia di un gelato.", "exRu": "Мне хочется мороженого."},
+    {"it": "la voglia", "ru": "желание, охота", "ex": "Non ho voglia di uscire.", "exRu": "Мне не хочется выходить."},
+    {"it": "volentieri", "ru": "охотно, с удовольствием", "ex": "Vieni con noi? — Volentieri!", "exRu": "Пойдёшь с нами? — С удовольствием!"},
+    {"it": "volere bene", "ru": "любить (родных, друзей)", "ex": "Ti voglio bene.", "exRu": "Я тебя люблю."},
+    {"it": "al tuo posto", "ru": "на твоём месте", "ex": "Al tuo posto andrei dal medico.", "exRu": "На твоём месте я бы пошёл к врачу."},
+    {"it": "sarebbe meglio", "ru": "было бы лучше", "ex": "Sarebbe meglio partire presto.", "exRu": "Лучше было бы выехать пораньше."},
+    {"it": "fare un favore", "ru": "оказать услугу", "ex": "Mi faresti un favore?", "exRu": "Сделаешь мне одолжение?"},
+    {"it": "disturbare", "ru": "беспокоить", "ex": "Scusi se La disturbo.", "exRu": "Извините за беспокойство."},
+    {"it": "il permesso", "ru": "разрешение", "ex": "Ho chiesto il permesso al capo.", "exRu": "Я спросил разрешения у начальника."},
+    {"it": "permettere", "ru": "позволять (permesso)", "ex": "Mi permette una domanda?", "exRu": "Позволите вопрос?"},
+    {"it": "la richiesta", "ru": "просьба, запрос", "ex": "Ho una piccola richiesta.", "exRu": "У меня небольшая просьба."},
+    {"it": "proporre", "ru": "предлагать (proposto)", "ex": "Che cosa proponi?", "exRu": "Что ты предлагаешь?"},
+    {"it": "la proposta", "ru": "предложение", "ex": "È una buona proposta.", "exRu": "Это хорошее предложение."},
+    {"it": "accettare", "ru": "принимать, соглашаться", "ex": "Accetto volentieri.", "exRu": "С удовольствием принимаю."},
+    {"it": "rifiutare", "ru": "отказывать(ся)", "ex": "Non potevo rifiutare.", "exRu": "Я не мог отказаться."},
+    {"it": "rinunciare", "ru": "отказаться (от чего-то)", "ex": "Non rinuncerei mai al caffè.", "exRu": "Я бы никогда не отказался от кофе."},
+    {"it": "fare a meno di", "ru": "обходиться без", "ex": "Non posso fare a meno del telefono.", "exRu": "Я не могу обойтись без телефона."},
+    {"it": "invece", "ru": "а вместо этого; зато", "ex": "Io prendo il tè, lui invece il caffè.", "exRu": "Я беру чай, а он — кофе."},
+    {"it": "piuttosto", "ru": "скорее, лучше", "ex": "Piuttosto che uscire, resterei a casa.", "exRu": "Чем выходить, я бы лучше остался дома."},
+    {"it": "davvero", "ru": "правда, действительно", "ex": "Davvero? Non ci credo!", "exRu": "Правда? Не верю!"},
+    {"it": "ricco", "ru": "богатый", "ex": "Se fossi ricco, viaggerei sempre.", "exRu": "Будь я богат, я бы всё время путешествовал."},
+    {"it": "povero", "ru": "бедный", "ex": "Povero Marco, è sempre stanco!", "exRu": "Бедный Марко, он всегда уставший!"},
+    {"it": "vincere", "ru": "выигрывать (vinto)", "ex": "Che cosa faresti se vincessi?", "exRu": "Что бы ты сделал, если бы выиграл?"},
+    {"it": "la lotteria", "ru": "лотерея", "ex": "Non ho mai vinto alla lotteria.", "exRu": "Я никогда не выигрывал в лотерею."},
+    {"it": "ideale", "ru": "идеальный", "ex": "Sarebbe la casa ideale.", "exRu": "Это был бы идеальный дом."},
+    {"it": "perfetto", "ru": "идеально, отлично", "ex": "Domani alle otto? — Perfetto!", "exRu": "Завтра в восемь? — Отлично!"}
+  ]
+}
