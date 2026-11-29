@@ -1,0 +1,65 @@
+{
+  "id": "a2/37-dal-medico",
+  "title": "У врача",
+  "titleIt": "Dal medico",
+  "emoji": "🩺",
+  "grammar": {
+    "title": "Вежливое «сделайте» (на «Вы»)",
+    "text": [
+      "Вежливая просьба на «Вы» (Lei) — окончания меняются местами: -are → -i (Entri! Aspetti!), -ere и -ire → -a (Prenda! Senta!). Так говорят врачи, продавцы, официанты.",
+      "Отрицание — просто non: Non beva alcol. Возвратные — с si впереди: Si accomodi (садитесь), Non si preoccupi (не волнуйтесь).",
+      "Неправильные — запомнить: fare → faccia, andare → vada, venire → venga, stare → stia, dire → dica. Mi dica! — Слушаю Вас!"
+    ],
+    "table": {
+      "head": ["Глагол", "tu", "Lei"],
+      "rows": [
+        ["entrare", "entra", "entri"],
+        ["aspettare", "aspetta", "aspetti"],
+        ["prendere", "prendi", "prenda"],
+        ["sentire", "senti", "senta"],
+        ["fare", "fai", "faccia"],
+        ["venire", "vieni", "venga"],
+        ["stare", "stai", "stia"],
+        ["dire", "di'", "dica"]
+      ]
+    },
+    "drills": [
+      {"q": "Signora, ___ pure!", "a": "entri", "opts": ["entri", "entrare", "entro", "entrano"], "ru": "Синьора, входите!", "hint": "entrare, Lei"},
+      {"q": "___ questa medicina due volte al giorno.", "a": "Prenda", "opts": ["Prenda", "Prende", "Prendo", "Prendere"], "ru": "Принимайте это лекарство два раза в день.", "hint": "prendere, Lei"},
+      {"q": "Non si ___!", "a": "preoccupi", "opts": ["preoccupi", "preoccupa", "preoccupare", "preoccupo"], "ru": "Не волнуйтесь!", "hint": "preoccuparsi, Lei"},
+      {"q": "Dottore, ___ un momento, per favore.", "a": "aspetti", "opts": ["aspetti", "aspetto", "aspettare", "aspettano"], "ru": "Доктор, подождите минутку, пожалуйста.", "hint": "aspettare, Lei"},
+      {"q": "___ a letto per tre giorni.", "a": "Stia", "opts": ["Stia", "Sta", "Stare", "Sto"], "ru": "Полежите в постели три дня.", "hint": "stare, Lei"},
+      {"q": "Non ___ alcol.", "a": "beva", "opts": ["beva", "beve", "bevo", "bevono"], "ru": "Не пейте алкоголь.", "hint": "bere, Lei"}
+    ]
+  },
+  "words": [
+    {"it": "l'appuntamento", "ru": "запись (к врачу), встреча", "ex": "Vorrei prendere un appuntamento.", "exRu": "Я хотел бы записаться на приём."},
+    {"it": "la visita", "ru": "приём, осмотр", "ex": "La visita dura mezz'ora.", "exRu": "Приём длится полчаса."},
+    {"it": "la sala d'attesa", "ru": "приёмная, зал ожидания", "ex": "Aspetti in sala d'attesa, per favore.", "exRu": "Подождите в приёмной, пожалуйста."},
+    {"it": "mi dica", "ru": "слушаю Вас (говорите)", "ex": "Buongiorno, mi dica.", "exRu": "Здравствуйте, слушаю Вас."},
+    {"it": "il paziente", "ru": "пациент", "ex": "Il prossimo paziente, prego.", "exRu": "Следующий пациент, пожалуйста."},
+    {"it": "l'infermiere", "ru": "медбрат (l'infermiera — медсестра)", "ex": "L'infermiera le misura la pressione.", "exRu": "Медсестра измерит Вам давление."},
+    {"it": "misurare", "ru": "измерять", "ex": "Ti sei misurato la febbre?", "exRu": "Ты мерил температуру?"},
+    {"it": "la pressione", "ru": "давление", "ex": "Ho la pressione alta.", "exRu": "У меня высокое давление."},
+    {"it": "il dolore", "ru": "боль", "ex": "Ho un forte dolore alla schiena.", "exRu": "У меня сильная боль в спине."},
+    {"it": "il mal di testa", "ru": "головная боль", "ex": "Ho mal di testa da stamattina.", "exRu": "У меня болит голова с утра."},
+    {"it": "la pancia", "ru": "живот", "ex": "Mi fa male la pancia.", "exRu": "У меня болит живот."},
+    {"it": "l'influenza", "ru": "грипп", "ex": "Ho preso l'influenza.", "exRu": "Я заболел гриппом."},
+    {"it": "tossire", "ru": "кашлять", "ex": "Tossisco da una settimana.", "exRu": "Я кашляю уже неделю."},
+    {"it": "l'allergia", "ru": "аллергия", "ex": "Ha qualche allergia?", "exRu": "У Вас есть аллергия?"},
+    {"it": "la ferita", "ru": "рана", "ex": "La ferita non è grave.", "exRu": "Рана несерьёзная."},
+    {"it": "il cerotto", "ru": "пластырь", "ex": "Mi serve un cerotto.", "exRu": "Мне нужен пластырь."},
+    {"it": "grave", "ru": "серьёзный, тяжёлый", "ex": "Non è niente di grave.", "exRu": "Ничего серьёзного."},
+    {"it": "la ricetta medica", "ru": "рецепт врача", "ex": "Per questo farmaco serve la ricetta medica.", "exRu": "На это лекарство нужен рецепт."},
+    {"it": "la pastiglia", "ru": "таблетка", "ex": "Prenda una pastiglia dopo i pasti.", "exRu": "Принимайте одну таблетку после еды."},
+    {"it": "lo sciroppo", "ru": "сироп", "ex": "Lo sciroppo per la tosse è amaro.", "exRu": "Сироп от кашля горький."},
+    {"it": "la pomata", "ru": "мазь", "ex": "Metta la pomata la sera.", "exRu": "Наносите мазь вечером."},
+    {"it": "due volte al giorno", "ru": "два раза в день", "ex": "Prenda lo sciroppo due volte al giorno.", "exRu": "Принимайте сироп два раза в день."},
+    {"it": "il farmacista", "ru": "фармацевт", "ex": "Chieda al farmacista.", "exRu": "Спросите у фармацевта."},
+    {"it": "guarire", "ru": "выздоравливать (guarisco)", "ex": "Guarisci presto!", "exRu": "Выздоравливай скорее!"},
+    {"it": "migliorare", "ru": "улучшаться, улучшать", "ex": "Come va? — Sto migliorando.", "exRu": "Как дела? — Мне лучше."},
+    {"it": "il pronto soccorso", "ru": "скорая помощь, травмпункт", "ex": "Siamo andati al pronto soccorso.", "exRu": "Мы поехали в травмпункт."},
+    {"it": "l'ambulanza", "ru": "машина скорой помощи", "ex": "Chiami un'ambulanza!", "exRu": "Вызовите скорую!"},
+    {"it": "la tessera sanitaria", "ru": "медицинская карточка, полис", "ex": "Ha la tessera sanitaria?", "exRu": "У Вас есть медицинский полис?"}
+  ]
+}

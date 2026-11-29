@@ -1,0 +1,65 @@
+{
+  "id": "a2/34-regali",
+  "title": "Подарки",
+  "titleIt": "I regali",
+  "emoji": "🎁",
+  "grammar": {
+    "title": "Кому? mi, ti, gli, le…",
+    "text": [
+      "Эти местоимения отвечают на вопрос «кому?»: mi (мне), ti (тебе), gli (ему), le (ей), Le (Вам), ci (нам), vi (вам), gli (им).",
+      "Стоят перед глаголом: Ti regalo un libro. Gli scrivo domani. Le telefono stasera.",
+      "Глаголы «кому-то»: dare, regalare, scrivere, telefonare, mandare, dire, chiedere, presentare — и piacere: Mi piace — мне нравится, gli piace — ему нравится."
+    ],
+    "table": {
+      "head": ["Кому", "Местоимение", "Пример"],
+      "rows": [
+        ["a me", "mi", "Mi dai una mano?"],
+        ["a te", "ti", "Ti regalo un libro."],
+        ["a lui", "gli", "Gli scrivo domani."],
+        ["a lei", "le", "Le telefono stasera."],
+        ["a Lei", "Le", "Le offro un caffè."],
+        ["a noi", "ci", "Ci mandate le foto?"],
+        ["a voi", "vi", "Vi presento mia moglie."],
+        ["a loro", "gli", "Gli ho detto tutto."]
+      ]
+    },
+    "drills": [
+      {"q": "Marco? ___ regalo un orologio.", "a": "Gli", "opts": ["Gli", "Le", "Lo", "Ti"], "ru": "Марко? Подарю ему часы.", "hint": "кому? ему"},
+      {"q": "Mia madre? ___ telefono ogni sera.", "a": "Le", "opts": ["Le", "Gli", "La", "Mi"], "ru": "Маме? Звоню ей каждый вечер.", "hint": "кому? ей"},
+      {"q": "___ dai il tuo numero?", "a": "Mi", "opts": ["Mi", "Me", "Io", "Lo"], "ru": "Дашь мне свой номер?", "hint": "кому? мне"},
+      {"q": "Ragazzi, ___ presento Anna.", "a": "vi", "opts": ["vi", "voi", "li", "ti"], "ru": "Ребята, знакомьтесь — это Анна.", "hint": "кому? вам"},
+      {"q": "Signora, ___ offro un caffè.", "a": "Le", "opts": ["Le", "La", "Gli", "Lei"], "ru": "Синьора, угощаю Вас кофе.", "hint": "кому? Вам"},
+      {"q": "I bambini? ___ ho comprato un gioco.", "a": "Gli", "opts": ["Gli", "Li", "Le", "Loro"], "ru": "Детям? Я купил им игру.", "hint": "кому? им"}
+    ]
+  },
+  "words": [
+    {"it": "regalare", "ru": "дарить", "ex": "Che cosa le regali?", "exRu": "Что ты ей подаришь?"},
+    {"it": "scegliere", "ru": "выбирать (scelto)", "ex": "Mi aiuti a scegliere un regalo?", "exRu": "Поможешь мне выбрать подарок?"},
+    {"it": "consigliare", "ru": "советовать", "ex": "Che cosa mi consiglia?", "exRu": "Что Вы мне посоветуете?"},
+    {"it": "il consiglio", "ru": "совет", "ex": "Grazie del consiglio!", "exRu": "Спасибо за совет!"},
+    {"it": "incartare", "ru": "упаковывать (подарок)", "ex": "Me lo può incartare?", "exRu": "Можете упаковать?"},
+    {"it": "la carta regalo", "ru": "подарочная бумага", "ex": "Ho finito la carta regalo.", "exRu": "У меня кончилась подарочная бумага."},
+    {"it": "il pacchetto", "ru": "свёрток, посылка", "ex": "Ti ho portato un pacchetto.", "exRu": "Я принёс тебе свёрток."},
+    {"it": "il fiocco", "ru": "бант", "ex": "Un fiocco rosso, per favore.", "exRu": "Красный бант, пожалуйста."},
+    {"it": "il biglietto d'auguri", "ru": "поздравительная открытка", "ex": "Gli ho scritto un biglietto d'auguri.", "exRu": "Я написал ему поздравительную открытку."},
+    {"it": "gli auguri", "ru": "поздравления, пожелания", "ex": "Tanti auguri!", "exRu": "Поздравляю! Всего наилучшего!"},
+    {"it": "congratulazioni!", "ru": "поздравляю!", "ex": "Ti sposi? Congratulazioni!", "exRu": "Ты женишься? Поздравляю!"},
+    {"it": "ringraziare", "ru": "благодарить", "ex": "Ti ringrazio per il regalo.", "exRu": "Благодарю тебя за подарок."},
+    {"it": "il pensiero", "ru": "мысль; знак внимания", "ex": "È solo un pensiero.", "exRu": "Это просто небольшой знак внимания."},
+    {"it": "il profumo", "ru": "духи; аромат", "ex": "Le ho regalato un profumo.", "exRu": "Я подарил ей духи."},
+    {"it": "il gioiello", "ru": "украшение (ювелирное)", "ex": "Non porto molti gioielli.", "exRu": "Я не ношу много украшений."},
+    {"it": "la collana", "ru": "ожерелье, цепочка", "ex": "Che bella collana!", "exRu": "Какое красивое ожерелье!"},
+    {"it": "l'anello", "ru": "кольцо", "ex": "Le ha regalato un anello.", "exRu": "Он подарил ей кольцо."},
+    {"it": "il fiore", "ru": "цветок", "ex": "Le piacciono i fiori.", "exRu": "Ей нравятся цветы."},
+    {"it": "il mazzo di fiori", "ru": "букет цветов", "ex": "Ho comprato un mazzo di fiori per mia madre.", "exRu": "Я купил маме букет цветов."},
+    {"it": "la candela", "ru": "свеча", "ex": "Sulla torta ci sono trenta candele.", "exRu": "На торте тридцать свечей."},
+    {"it": "il matrimonio", "ru": "свадьба; брак", "ex": "Il matrimonio è a settembre.", "exRu": "Свадьба в сентябре."},
+    {"it": "l'anniversario", "ru": "годовщина", "ex": "Oggi è il nostro anniversario.", "exRu": "Сегодня наша годовщина."},
+    {"it": "presentare", "ru": "представлять, знакомить", "ex": "Ti presento mio fratello.", "exRu": "Познакомься, это мой брат."},
+    {"it": "prestare", "ru": "одалживать (давать)", "ex": "Mi presti la penna?", "exRu": "Одолжишь мне ручку?"},
+    {"it": "restituire", "ru": "возвращать (вещь)", "ex": "Ti restituisco il libro domani.", "exRu": "Верну тебе книгу завтра."},
+    {"it": "cambiare", "ru": "менять, обменивать", "ex": "Posso cambiare la taglia?", "exRu": "Могу я поменять размер?"},
+    {"it": "utile", "ru": "полезный", "ex": "È un regalo molto utile.", "exRu": "Это очень полезный подарок."},
+    {"it": "originale", "ru": "оригинальный", "ex": "Che idea originale!", "exRu": "Какая оригинальная идея!"}
+  ]
+}

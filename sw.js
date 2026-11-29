@@ -4,7 +4,7 @@
 // 2) показывает напоминания (push-уведомления), даже когда приложение закрыто.
 
 // ВАЖНО: при каждом изменении файлов увеличивай версию — иначе iPhone покажет старую.
-const VERSION = 'v13';
+const VERSION = 'v14';
 const CACHE = `piano-piano-${VERSION}`;
 
 const FILES = [
@@ -73,6 +73,12 @@ const FILES = [
   'data/a2/30-vacanze.json',
   'data/a2/31-infanzia.json',
   'data/a2/32-racconti.json',
+  'data/a2/33-spesa.json',
+  'data/a2/34-regali.json',
+  'data/a2/35-ristorante.json',
+  'data/a2/36-ricette.json',
+  'data/a2/37-dal-medico.json',
+  'data/a2/38-casa-nuova.json',
 ];
 
 // Установка: скачиваем все файлы в кэш

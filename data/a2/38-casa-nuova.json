@@ -1,0 +1,62 @@
+{
+  "id": "a2/38-casa-nuova",
+  "title": "Новая квартира",
+  "titleIt": "La casa nuova",
+  "emoji": "🏠",
+  "grammar": {
+    "title": "Ci — «там, туда» и ci vuole",
+    "text": [
+      "Ci заменяет место — «там, туда»: Vai a Roma? — Sì, ci vado domani. Abiti qui da molto? — Ci abito da due anni.",
+      "Ci стоит перед глаголом: Ci vengo anch'io. Non ci sono mai stato (я там никогда не был).",
+      "Ci vuole / ci vogliono — «нужно (времени, людей, вещей)»: Ci vuole un'ora. Ci vogliono due persone. Глагол согласуется с тем, что нужно."
+    ],
+    "table": {
+      "head": ["Вопрос", "Ответ с ci"],
+      "rows": [
+        ["Vai spesso al mercato?", "Sì, ci vado ogni sabato."],
+        ["Sei mai stato a Venezia?", "No, non ci sono mai stato."],
+        ["Quando torni in Italia?", "Ci torno a maggio."],
+        ["Quanto tempo ci vuole?", "Ci vuole mezz'ora."],
+        ["Quante persone ci vogliono?", "Ci vogliono tre persone."]
+      ]
+    },
+    "drills": [
+      {"q": "Vai al cinema stasera? Sì, ___ vado con Laura.", "a": "ci", "opts": ["ci", "ne", "lo", "la"], "ru": "Идёшь вечером в кино? Да, иду с Лаурой.", "hint": "туда"},
+      {"q": "Sei mai stato a Napoli? No, non ___ sono mai stato.", "a": "ci", "opts": ["ci", "ne", "lo", "la"], "ru": "Ты бывал в Неаполе? Нет, никогда там не был.", "hint": "там"},
+      {"q": "Per arrivare in centro ___ vuole mezz'ora.", "a": "ci", "opts": ["ci", "ne", "si", "lo"], "ru": "Чтобы добраться до центра, нужно полчаса.", "hint": "ci vuole"},
+      {"q": "Ci ___ due ore per pulire la casa.", "a": "vogliono", "opts": ["vogliono", "vuole", "volete", "voglio"], "ru": "Чтобы убрать дом, нужно два часа.", "hint": "два часа — мн. ч."},
+      {"q": "Abiti a Milano? Sì, ___ abito da un anno.", "a": "ci", "opts": ["ci", "ne", "lo", "mi"], "ru": "Ты живёшь в Милане? Да, живу там год.", "hint": "там"},
+      {"q": "Quanti libri hai? ___ ho cento.", "a": "Ne", "opts": ["Ne", "Ci", "Li", "Lo"], "ru": "Сколько у тебя книг? Сто.", "hint": "количество — ne"}
+    ]
+  },
+  "words": [
+    {"it": "il trasloco", "ru": "переезд", "ex": "Il trasloco è sabato.", "exRu": "Переезд в субботу."},
+    {"it": "traslocare", "ru": "переезжать", "ex": "Abbiamo traslocato a marzo.", "exRu": "Мы переехали в марте."},
+    {"it": "lo scatolone", "ru": "большая коробка", "ex": "Ci vogliono venti scatoloni.", "exRu": "Нужно двадцать коробок."},
+    {"it": "l'affitto", "ru": "аренда; плата за жильё", "ex": "L'affitto è di ottocento euro.", "exRu": "Аренда — восемьсот евро."},
+    {"it": "affittare", "ru": "снимать; сдавать (в аренду)", "ex": "Affittiamo un appartamento in centro.", "exRu": "Мы снимаем квартиру в центре."},
+    {"it": "il proprietario", "ru": "хозяин, владелец", "ex": "Il proprietario abita al piano di sopra.", "exRu": "Хозяин живёт этажом выше."},
+    {"it": "l'inquilino", "ru": "жилец, арендатор", "ex": "I nuovi inquilini sono simpatici.", "exRu": "Новые жильцы симпатичные."},
+    {"it": "il contratto", "ru": "договор", "ex": "Abbiamo firmato il contratto.", "exRu": "Мы подписали договор."},
+    {"it": "la caparra", "ru": "залог", "ex": "La caparra è di due mesi.", "exRu": "Залог — за два месяца."},
+    {"it": "le bollette", "ru": "счета (за свет, газ)", "ex": "Le bollette sono incluse?", "exRu": "Коммунальные платежи включены?"},
+    {"it": "il riscaldamento", "ru": "отопление", "ex": "Il riscaldamento non funziona.", "exRu": "Отопление не работает."},
+    {"it": "l'aria condizionata", "ru": "кондиционер", "ex": "D'estate ci vuole l'aria condizionata.", "exRu": "Летом нужен кондиционер."},
+    {"it": "arredato", "ru": "меблированный", "ex": "L'appartamento è arredato.", "exRu": "Квартира с мебелью."},
+    {"it": "il mobile", "ru": "предмет мебели", "ex": "Abbiamo comprato mobili nuovi.", "exRu": "Мы купили новую мебель."},
+    {"it": "montare", "ru": "собирать (мебель)", "ex": "Ci vogliono tre ore per montare l'armadio.", "exRu": "Чтобы собрать шкаф, нужно три часа."},
+    {"it": "la lavatrice", "ru": "стиральная машина", "ex": "La lavatrice è in bagno.", "exRu": "Стиральная машина в ванной."},
+    {"it": "la lavastoviglie", "ru": "посудомоечная машина", "ex": "C'è anche la lavastoviglie.", "exRu": "Есть и посудомойка."},
+    {"it": "il pavimento", "ru": "пол", "ex": "Il pavimento è di legno.", "exRu": "Пол деревянный."},
+    {"it": "la parete", "ru": "стена (в комнате)", "ex": "Dipingiamo le pareti di bianco.", "exRu": "Покрасим стены в белый."},
+    {"it": "luminoso", "ru": "светлый (о помещении)", "ex": "Il soggiorno è molto luminoso.", "exRu": "Гостиная очень светлая."},
+    {"it": "spazioso", "ru": "просторный", "ex": "La cucina è spaziosa.", "exRu": "Кухня просторная."},
+    {"it": "il metro quadro", "ru": "квадратный метр", "ex": "La casa è di settanta metri quadri.", "exRu": "Квартира — семьдесят квадратных метров."},
+    {"it": "il condominio", "ru": "многоквартирный дом", "ex": "Abito in un condominio di sei piani.", "exRu": "Я живу в шестиэтажном доме."},
+    {"it": "il portone", "ru": "входная дверь подъезда", "ex": "Il portone è sempre chiuso.", "exRu": "Дверь подъезда всегда закрыта."},
+    {"it": "il citofono", "ru": "домофон", "ex": "Suona al citofono, ti apro.", "exRu": "Позвони в домофон, я открою."},
+    {"it": "il quartiere", "ru": "район", "ex": "È un quartiere tranquillo.", "exRu": "Это спокойный район."},
+    {"it": "ci vuole", "ru": "нужно (одно)", "ex": "Ci vuole pazienza.", "exRu": "Нужно терпение."},
+    {"it": "ci vogliono", "ru": "нужно (много)", "ex": "Ci vogliono due ore in macchina.", "exRu": "На машине нужно два часа."}
+  ]
+}

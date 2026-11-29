@@ -1,0 +1,61 @@
+{
+  "id": "a2/35-ristorante",
+  "title": "В ресторане",
+  "titleIt": "Al ristorante",
+  "emoji": "🍝",
+  "grammar": {
+    "title": "Ne — «этого, из них»",
+    "text": [
+      "Ne заменяет часть чего-то, когда говорим о количестве: Quanti caffè? — Ne prendo due. (Возьму два.) Без ne по-итальянски нельзя: «Prendo due» звучит обрывочно.",
+      "Ne нужен со словами количества и с «нет»: Ne voglio un po' (хочу немного). Non ne ho (у меня этого нет).",
+      "Ne стоит перед глаголом, как lo и la. Разница: lo/la — весь предмет (Il menù? Lo porto subito), ne — часть или количество (Ne porto due)."
+    ],
+    "table": {
+      "head": ["Вопрос", "Ответ с ne", "Перевод"],
+      "rows": [
+        ["Quanti antipasti prendete?", "Ne prendiamo due.", "Мы возьмём две закуски."],
+        ["Vuoi del vino?", "Sì, ne voglio un bicchiere.", "Да, бокал."],
+        ["Hai figli?", "Sì, ne ho tre.", "Да, троих."],
+        ["Hai del pane?", "No, non ne ho.", "Нет, у меня нет."]
+      ]
+    },
+    "drills": [
+      {"q": "Quante pizze prendete? ___ prendiamo tre.", "a": "Ne", "opts": ["Ne", "Le", "Li", "Lo"], "ru": "Сколько пицц вы возьмёте? Три.", "hint": "количество"},
+      {"q": "Vuoi ancora vino? Sì, ___ voglio un po'.", "a": "ne", "opts": ["ne", "lo", "la", "ci"], "ru": "Хочешь ещё вина? Да, немного.", "hint": "часть"},
+      {"q": "Hai fratelli? Sì, ___ ho due.", "a": "ne", "opts": ["ne", "li", "gli", "le"], "ru": "У тебя есть братья? Да, двое.", "hint": "количество"},
+      {"q": "Il tiramisù? ___ prendo uno.", "a": "Ne", "opts": ["Ne", "Lo", "La", "Li"], "ru": "Тирамису? Возьму одно.", "hint": "количество"},
+      {"q": "Quanti anni hai? ___ ho trenta.", "a": "Ne", "opts": ["Ne", "Li", "Le", "Ci"], "ru": "Сколько тебе лет? Тридцать.", "hint": "количество"},
+      {"q": "Il menù? ___ porto subito.", "a": "Lo", "opts": ["Lo", "Ne", "Le", "Gli"], "ru": "Меню? Сейчас принесу.", "hint": "весь предмет"}
+    ]
+  },
+  "words": [
+    {"it": "ne", "ru": "этого, из них (о количестве)", "ex": "Ne vuoi ancora?", "exRu": "Хочешь ещё?"},
+    {"it": "è libero?", "ru": "свободно? (о столике, месте)", "ex": "Scusi, è libero questo tavolo?", "exRu": "Простите, этот столик свободен?"},
+    {"it": "ordinare", "ru": "заказывать", "ex": "Siete pronti per ordinare?", "exRu": "Вы готовы сделать заказ?"},
+    {"it": "il cibo", "ru": "еда", "ex": "Il cibo italiano è il migliore.", "exRu": "Итальянская еда — лучшая."},
+    {"it": "il piatto", "ru": "тарелка; блюдо", "ex": "Qual è il vostro piatto tipico?", "exRu": "Какое ваше фирменное блюдо?"},
+    {"it": "il piatto del giorno", "ru": "блюдо дня", "ex": "Che cos'è il piatto del giorno?", "exRu": "Какое сегодня блюдо дня?"},
+    {"it": "la specialità", "ru": "фирменное блюдо", "ex": "La specialità della casa è la lasagna.", "exRu": "Фирменное блюдо — лазанья."},
+    {"it": "l'antipasto", "ru": "закуска", "ex": "Come antipasto prendo la bruschetta.", "exRu": "На закуску возьму брускетту."},
+    {"it": "il primo piatto", "ru": "первое блюдо (паста, ризотто, суп)", "ex": "Come primo piatto vorrei gli spaghetti.", "exRu": "На первое я бы хотел спагетти."},
+    {"it": "il secondo piatto", "ru": "второе блюдо (мясо, рыба)", "ex": "Per secondo prendo il pesce.", "exRu": "На второе возьму рыбу."},
+    {"it": "il contorno", "ru": "гарнир", "ex": "Come contorno, patate al forno.", "exRu": "На гарнир — печёный картофель."},
+    {"it": "la bistecca", "ru": "стейк", "ex": "Vorrei una bistecca ai ferri.", "exRu": "Я бы хотел стейк на гриле."},
+    {"it": "al sangue", "ru": "с кровью", "ex": "La bistecca la preferisco al sangue.", "exRu": "Стейк я предпочитаю с кровью."},
+    {"it": "ben cotto", "ru": "хорошо прожаренный", "ex": "Per me ben cotta, per favore.", "exRu": "Мне хорошо прожаренный, пожалуйста."},
+    {"it": "il sugo", "ru": "соус (для пасты)", "ex": "Il sugo di pomodoro è fatto in casa.", "exRu": "Томатный соус домашний."},
+    {"it": "piccante", "ru": "острый", "ex": "È piccante? — Un po'.", "exRu": "Это остро? — Немного."},
+    {"it": "saporito", "ru": "вкусный, ароматный", "ex": "Questo sugo è molto saporito.", "exRu": "Этот соус очень вкусный."},
+    {"it": "assaggiare", "ru": "пробовать (на вкус)", "ex": "Vuoi assaggiare?", "exRu": "Хочешь попробовать?"},
+    {"it": "vegetariano", "ru": "вегетарианский; вегетарианец", "ex": "Avete piatti vegetariani?", "exRu": "У вас есть вегетарианские блюда?"},
+    {"it": "allergico", "ru": "аллергик; с аллергией", "ex": "Sono allergico alle noci.", "exRu": "У меня аллергия на орехи."},
+    {"it": "la forchetta", "ru": "вилка", "ex": "Mi porta un'altra forchetta?", "exRu": "Принесёте мне ещё одну вилку?"},
+    {"it": "il coltello", "ru": "нож", "ex": "Il coltello non taglia.", "exRu": "Нож не режет."},
+    {"it": "il cucchiaio", "ru": "ложка", "ex": "Per la zuppa serve il cucchiaio.", "exRu": "Для супа нужна ложка."},
+    {"it": "il tovagliolo", "ru": "салфетка", "ex": "Posso avere un tovagliolo?", "exRu": "Можно салфетку?"},
+    {"it": "l'acqua frizzante", "ru": "газированная вода", "ex": "Una bottiglia di acqua frizzante.", "exRu": "Бутылку газированной воды."},
+    {"it": "l'acqua naturale", "ru": "негазированная вода", "ex": "Per me acqua naturale.", "exRu": "Мне негазированную воду."},
+    {"it": "il coperto", "ru": "плата за обслуживание (хлеб, приборы)", "ex": "Il coperto costa due euro.", "exRu": "Обслуживание стоит два евро."},
+    {"it": "la mancia", "ru": "чаевые", "ex": "In Italia la mancia non è obbligatoria.", "exRu": "В Италии чаевые не обязательны."}
+  ]
+}

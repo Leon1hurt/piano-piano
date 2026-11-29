@@ -1,0 +1,62 @@
+{
+  "id": "a2/33-spesa",
+  "title": "За покупками",
+  "titleIt": "Fare la spesa",
+  "emoji": "🛒",
+  "grammar": {
+    "title": "Местоимения lo, la, li, le",
+    "text": [
+      "Чтобы не повторять предмет, заменяем его местоимением: Compri il pane? — Sì, lo compro. (Да, я его куплю.)",
+      "lo — его (м. р.), la — её (ж. р.), li — их (м. р.), le — их (ж. р.). Стоят перед глаголом: La prendo. Non li mangio.",
+      "Перед гласной lo и la → l': L'ho comprato. В прошедшем времени причастие согласуется с местоимением: Le uova? Le ho comprate."
+    ],
+    "table": {
+      "head": ["Что", "Местоимение", "Пример"],
+      "rows": [
+        ["il latte", "lo", "Lo compro sempre fresco."],
+        ["la frutta", "la", "La prendo al mercato."],
+        ["i pomodori", "li", "Li uso per il sugo."],
+        ["le uova", "le", "Le metto in frigo."],
+        ["la torta (прош.)", "l'… -a", "L'ho comprata ieri."]
+      ]
+    },
+    "drills": [
+      {"q": "Il pane? ___ compro io.", "a": "Lo", "opts": ["Lo", "La", "Li", "Le"], "ru": "Хлеб? Я его куплю.", "hint": "il pane — м. р."},
+      {"q": "Le banane? Non ___ mangio.", "a": "le", "opts": ["le", "li", "la", "lo"], "ru": "Бананы? Я их не ем.", "hint": "le banane — ж. р., мн. ч."},
+      {"q": "Dove sono i biscotti? ___ cerco da mezz'ora.", "a": "Li", "opts": ["Li", "Le", "Lo", "La"], "ru": "Где печенье? Я ищу его уже полчаса.", "hint": "i biscotti — м. р., мн. ч."},
+      {"q": "La spesa? ___ faccio il sabato.", "a": "La", "opts": ["La", "Lo", "Le", "Li"], "ru": "Покупки? Я делаю их по субботам.", "hint": "la spesa — ж. р."},
+      {"q": "Il latte? L'ho ___ ieri.", "a": "comprato", "opts": ["comprato", "comprata", "comprati", "comprate"], "ru": "Молоко? Я купил его вчера.", "hint": "il latte — м. р."},
+      {"q": "Le uova? Le ho ___ in frigo.", "a": "messe", "opts": ["messe", "messo", "messi", "messa"], "ru": "Яйца? Я положил их в холодильник.", "hint": "le uova — ж. р., мн. ч."}
+    ]
+  },
+  "words": [
+    {"it": "la lista della spesa", "ru": "список покупок", "ex": "Ho dimenticato la lista della spesa.", "exRu": "Я забыл список покупок."},
+    {"it": "il carrello", "ru": "тележка", "ex": "Prendo un carrello o un cestino?", "exRu": "Взять тележку или корзинку?"},
+    {"it": "il cestino", "ru": "корзинка", "ex": "Mi basta un cestino.", "exRu": "Мне хватит корзинки."},
+    {"it": "il reparto", "ru": "отдел (магазина)", "ex": "Dov'è il reparto frutta e verdura?", "exRu": "Где отдел фруктов и овощей?"},
+    {"it": "lo scaffale", "ru": "полка (в магазине)", "ex": "Lo zucchero è sull'ultimo scaffale.", "exRu": "Сахар на последней полке."},
+    {"it": "il chilo", "ru": "килограмм", "ex": "Un chilo di mele, per favore.", "exRu": "Килограмм яблок, пожалуйста."},
+    {"it": "l'etto", "ru": "сто граммов", "ex": "Due etti di prosciutto, per favore.", "exRu": "Двести граммов ветчины, пожалуйста."},
+    {"it": "la confezione", "ru": "упаковка", "ex": "Prendo la confezione grande.", "exRu": "Я возьму большую упаковку."},
+    {"it": "la bottiglia", "ru": "бутылка", "ex": "Compro una bottiglia d'acqua.", "exRu": "Я куплю бутылку воды."},
+    {"it": "la scatola", "ru": "коробка; банка", "ex": "Una scatola di pomodori pelati.", "exRu": "Банка очищенных томатов."},
+    {"it": "il sacchetto", "ru": "пакет", "ex": "Le serve un sacchetto?", "exRu": "Вам нужен пакет?"},
+    {"it": "il prosciutto", "ru": "ветчина", "ex": "Il prosciutto di Parma è famoso.", "exRu": "Пармская ветчина знаменита."},
+    {"it": "il burro", "ru": "сливочное масло", "ex": "Il burro lo metto in frigo.", "exRu": "Масло я кладу в холодильник."},
+    {"it": "lo yogurt", "ru": "йогурт", "ex": "Lo yogurt è scaduto ieri.", "exRu": "Срок годности йогурта истёк вчера."},
+    {"it": "la farina", "ru": "мука", "ex": "Per la pizza serve la farina.", "exRu": "Для пиццы нужна мука."},
+    {"it": "i biscotti", "ru": "печенье", "ex": "A colazione mangio i biscotti.", "exRu": "На завтрак я ем печенье."},
+    {"it": "la verdura", "ru": "овощи", "ex": "Mangio verdura ogni giorno.", "exRu": "Я ем овощи каждый день."},
+    {"it": "la cipolla", "ru": "лук", "ex": "Mi servono due cipolle.", "exRu": "Мне нужны две луковицы."},
+    {"it": "l'aglio", "ru": "чеснок", "ex": "Non metto mai l'aglio.", "exRu": "Я никогда не кладу чеснок."},
+    {"it": "la carota", "ru": "морковь", "ex": "Le carote le compro al mercato.", "exRu": "Морковь я покупаю на рынке."},
+    {"it": "il panificio", "ru": "булочная", "ex": "Il pane lo prendo al panificio.", "exRu": "Хлеб я беру в булочной."},
+    {"it": "la macelleria", "ru": "мясная лавка", "ex": "La macelleria è chiusa il lunedì.", "exRu": "Мясная лавка по понедельникам закрыта."},
+    {"it": "fresco", "ru": "свежий", "ex": "Il pesce è freschissimo.", "exRu": "Рыба совсем свежая."},
+    {"it": "maturo", "ru": "спелый", "ex": "Queste pesche sono mature.", "exRu": "Эти персики спелые."},
+    {"it": "scaduto", "ru": "просроченный", "ex": "Il latte è scaduto, buttalo!", "exRu": "Молоко просрочено, выбрось его!"},
+    {"it": "in offerta", "ru": "по акции", "ex": "Oggi la pasta è in offerta.", "exRu": "Сегодня паста по акции."},
+    {"it": "il resto", "ru": "сдача", "ex": "Ecco il resto.", "exRu": "Вот ваша сдача."},
+    {"it": "basta così", "ru": "этого достаточно", "ex": "Altro? — No, basta così, grazie.", "exRu": "Что-нибудь ещё? — Нет, достаточно, спасибо."}
+  ]
+}

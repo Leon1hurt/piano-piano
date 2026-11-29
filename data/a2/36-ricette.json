@@ -1,0 +1,63 @@
+{
+  "id": "a2/36-ricette",
+  "title": "Готовим",
+  "titleIt": "In cucina",
+  "emoji": "👩‍🍳",
+  "grammar": {
+    "title": "Повелительное: «сделай!», «сделайте!»",
+    "text": [
+      "Для «ты»: -are → -a (gira! — помешай!), -ere и -ire → -i (metti! — положи!, servi! — подавай!). Для «вы» — как настоящее время: girate! mettete!",
+      "«Не делай» для «ты» — non + инфинитив: Non mettere troppo sale! Non toccare, è caldo!",
+      "Неправильные (для «ты»): fare → fa' / fai, dare → da' / dai, stare → sta' / stai, andare → va' / vai, dire → di'."
+    ],
+    "table": {
+      "head": ["Глагол", "tu", "voi", "не делай (tu)"],
+      "rows": [
+        ["girare", "gira", "girate", "non girare"],
+        ["mettere", "metti", "mettete", "non mettere"],
+        ["aggiungere", "aggiungi", "aggiungete", "non aggiungere"],
+        ["servire", "servi", "servite", "non servire"],
+        ["fare", "fa' / fai", "fate", "non fare"],
+        ["andare", "va' / vai", "andate", "non andare"]
+      ]
+    },
+    "drills": [
+      {"q": "___ l'acqua per la pasta!", "a": "Metti", "opts": ["Metti", "Mette", "Metto", "Mettono"], "ru": "Поставь воду для пасты!", "hint": "mettere, tu"},
+      {"q": "___ il sugo ogni tanto.", "a": "Gira", "opts": ["Gira", "Girare", "Giro", "Girano"], "ru": "Помешивай соус время от времени.", "hint": "girare, tu"},
+      {"q": "Non ___ troppo sale!", "a": "mettere", "opts": ["mettere", "metti", "mette", "metto"], "ru": "Не клади слишком много соли!", "hint": "non + инфинитив"},
+      {"q": "Ragazzi, ___ le mani prima di mangiare!", "a": "lavate", "opts": ["lavate", "lava", "lavare", "lavano"], "ru": "Ребята, помойте руки перед едой!", "hint": "lavare, voi"},
+      {"q": "___ attenzione, è caldo!", "a": "Fai", "opts": ["Fai", "Fare", "Faccio", "Fanno"], "ru": "Осторожно, горячо!", "hint": "fare, tu"},
+      {"q": "___ due uova.", "a": "Aggiungi", "opts": ["Aggiungi", "Aggiunge", "Aggiungere", "Aggiungo"], "ru": "Добавь два яйца.", "hint": "aggiungere, tu"}
+    ]
+  },
+  "words": [
+    {"it": "la ricetta", "ru": "рецепт (блюда)", "ex": "Mi dai la ricetta del tiramisù?", "exRu": "Дашь мне рецепт тирамису?"},
+    {"it": "l'ingrediente", "ru": "ингредиент", "ex": "Quali sono gli ingredienti?", "exRu": "Какие нужны ингредиенты?"},
+    {"it": "la pentola", "ru": "кастрюля", "ex": "Prendi una pentola grande.", "exRu": "Возьми большую кастрюлю."},
+    {"it": "la padella", "ru": "сковорода", "ex": "Scalda l'olio in padella.", "exRu": "Разогрей масло на сковороде."},
+    {"it": "il forno", "ru": "духовка", "ex": "Metti la torta in forno.", "exRu": "Поставь торт в духовку."},
+    {"it": "il fornello", "ru": "конфорка, плита", "ex": "Accendi il fornello.", "exRu": "Включи плиту."},
+    {"it": "a fuoco basso", "ru": "на медленном огне", "ex": "Cuoci a fuoco basso per dieci minuti.", "exRu": "Готовь на медленном огне десять минут."},
+    {"it": "tagliare", "ru": "резать", "ex": "Taglia la cipolla a pezzetti.", "exRu": "Нарежь лук мелкими кусочками."},
+    {"it": "girare", "ru": "помешивать; поворачивать", "ex": "Gira il risotto ogni tanto.", "exRu": "Время от времени помешивай ризотто."},
+    {"it": "mescolare", "ru": "смешивать", "ex": "Mescola la farina con le uova.", "exRu": "Смешай муку с яйцами."},
+    {"it": "aggiungere", "ru": "добавлять (aggiunto)", "ex": "Aggiungi un po' di sale.", "exRu": "Добавь немного соли."},
+    {"it": "versare", "ru": "наливать, выливать", "ex": "Versa il latte nella tazza.", "exRu": "Налей молоко в чашку."},
+    {"it": "scaldare", "ru": "нагревать, разогревать", "ex": "Scalda la zuppa nel microonde.", "exRu": "Разогрей суп в микроволновке."},
+    {"it": "bollire", "ru": "кипеть, варить", "ex": "L'acqua bolle, butta la pasta!", "exRu": "Вода кипит, бросай пасту!"},
+    {"it": "cuocere", "ru": "готовить (на огне), варить (cotto)", "ex": "La pasta cuoce in otto minuti.", "exRu": "Паста варится восемь минут."},
+    {"it": "friggere", "ru": "жарить во фритюре (fritto)", "ex": "Friggi le patate nell'olio.", "exRu": "Обжарь картошку в масле."},
+    {"it": "grattugiare", "ru": "натирать (на тёрке)", "ex": "Grattugia il parmigiano.", "exRu": "Натри пармезан."},
+    {"it": "scolare", "ru": "откидывать (на дуршлаг)", "ex": "Scola la pasta al dente.", "exRu": "Откинь пасту, когда она аль денте."},
+    {"it": "al dente", "ru": "аль денте, чуть твёрдый", "ex": "La pasta deve essere al dente.", "exRu": "Паста должна быть аль денте."},
+    {"it": "pronto", "ru": "готовый", "ex": "La cena è pronta!", "exRu": "Ужин готов!"},
+    {"it": "il pizzico", "ru": "щепотка", "ex": "Aggiungi un pizzico di sale.", "exRu": "Добавь щепотку соли."},
+    {"it": "quanto basta", "ru": "по вкусу, сколько нужно (q.b.)", "ex": "Sale quanto basta.", "exRu": "Соль — по вкусу."},
+    {"it": "il cucchiaino", "ru": "чайная ложка", "ex": "Un cucchiaino di zucchero.", "exRu": "Чайная ложка сахара."},
+    {"it": "il pepe", "ru": "перец (молотый)", "ex": "Sale e pepe, per favore.", "exRu": "Соль и перец, пожалуйста."},
+    {"it": "il peperoncino", "ru": "острый перчик", "ex": "Metti poco peperoncino.", "exRu": "Положи немного острого перца."},
+    {"it": "il basilico", "ru": "базилик", "ex": "Alla fine aggiungi il basilico.", "exRu": "В конце добавь базилик."},
+    {"it": "la panna", "ru": "сливки", "ex": "La carbonara vera non ha la panna.", "exRu": "В настоящей карбонаре нет сливок."},
+    {"it": "il parmigiano", "ru": "пармезан", "ex": "Vuoi il parmigiano sulla pasta?", "exRu": "Хочешь пармезан на пасту?"}
+  ]
+}
