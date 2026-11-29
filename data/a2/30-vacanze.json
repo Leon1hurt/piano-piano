@@ -1,0 +1,64 @@
+{
+  "id": "a2/30-vacanze",
+  "title": "Отпуск",
+  "titleIt": "Le vacanze",
+  "emoji": "🏖️",
+  "grammar": {
+    "title": "Когда это было: fa, scorso, già, ancora",
+    "text": [
+      "Fa — «назад», стоит после срока: due giorni fa (два дня назад), un anno fa (год назад).",
+      "Scorso — «прошлый», согласуется как прилагательное: sabato scorso, la settimana scorsa, l'anno scorso, le vacanze scorse.",
+      "Già (уже), appena (только что), non… ancora (ещё не), mai (когда-нибудь / никогда) ставятся между avere/essere и причастием: Ho già mangiato. Sono appena arrivato. Non ho ancora finito. Sei mai stato a Roma?"
+    ],
+    "table": {
+      "head": ["Выражение", "Перевод", "Пример"],
+      "rows": [
+        ["due giorni fa", "два дня назад", "Sono tornato due giorni fa."],
+        ["la settimana scorsa", "на прошлой неделе", "La settimana scorsa ho lavorato tanto."],
+        ["l'anno scorso", "в прошлом году", "L'anno scorso siamo stati in Sicilia."],
+        ["già", "уже", "Ho già prenotato l'albergo."],
+        ["appena", "только что", "Siamo appena arrivati."],
+        ["non… ancora", "ещё не", "Non ho ancora fatto la valigia."],
+        ["mai", "когда-нибудь", "Sei mai stato in Italia?"]
+      ]
+    },
+    "drills": [
+      {"q": "Sono arrivato tre giorni ___.", "a": "fa", "opts": ["fa", "scorso", "prima", "già"], "ru": "Я приехал три дня назад.", "hint": "«назад» — после срока"},
+      {"q": "L'estate ___ siamo andati in Sicilia.", "a": "scorsa", "opts": ["scorsa", "scorso", "fa", "passata"], "ru": "Прошлым летом мы ездили на Сицилию.", "hint": "l'estate — женский род"},
+      {"q": "Hai ___ prenotato l'albergo?", "a": "già", "opts": ["già", "fa", "scorso", "ancora"], "ru": "Ты уже забронировал гостиницу?", "hint": "«уже»"},
+      {"q": "Non ho ___ finito.", "a": "ancora", "opts": ["ancora", "già", "fa", "scorso"], "ru": "Я ещё не закончил.", "hint": "non… «ещё»"},
+      {"q": "Siamo ___ tornati dal mare.", "a": "appena", "opts": ["appena", "fa", "scorsi", "ancora"], "ru": "Мы только что вернулись с моря.", "hint": "«только что»"},
+      {"q": "Sei ___ stato in Italia?", "a": "mai", "opts": ["mai", "fa", "scorso", "ieri"], "ru": "Ты когда-нибудь был в Италии?", "hint": "«когда-нибудь»"}
+    ]
+  },
+  "words": [
+    {"it": "le ferie", "ru": "отпуск (с работы)", "ex": "Ad agosto sono in ferie.", "exRu": "В августе я в отпуске."},
+    {"it": "scorso", "ru": "прошлый", "ex": "L'anno scorso sono stato a Napoli.", "exRu": "В прошлом году я был в Неаполе."},
+    {"it": "fa", "ru": "назад (о времени)", "ex": "Sono tornato una settimana fa.", "exRu": "Я вернулся неделю назад."},
+    {"it": "già", "ru": "уже", "ex": "Hai già fatto la valigia?", "exRu": "Ты уже собрал чемодан?"},
+    {"it": "appena", "ru": "только что", "ex": "Sono appena arrivato in albergo.", "exRu": "Я только что приехал в гостиницу."},
+    {"it": "ancora", "ru": "ещё", "ex": "Non ho ancora deciso dove andare.", "exRu": "Я ещё не решил, куда поехать."},
+    {"it": "il volo", "ru": "рейс, перелёт", "ex": "Il volo è durato tre ore.", "exRu": "Перелёт длился три часа."},
+    {"it": "la prenotazione", "ru": "бронь, бронирование", "ex": "Ho una prenotazione a nome Ivanov.", "exRu": "У меня бронь на фамилию Иванов."},
+    {"it": "la spiaggia", "ru": "пляж", "ex": "Siamo stati in spiaggia tutto il giorno.", "exRu": "Мы весь день провели на пляже."},
+    {"it": "fare il bagno", "ru": "купаться", "ex": "Abbiamo fatto il bagno nel mare.", "exRu": "Мы купались в море."},
+    {"it": "il costume da bagno", "ru": "купальник, плавки", "ex": "Ho dimenticato il costume da bagno!", "exRu": "Я забыл купальник!"},
+    {"it": "l'ombrellone", "ru": "пляжный зонт", "ex": "Abbiamo affittato due lettini e un ombrellone.", "exRu": "Мы взяли два шезлонга и зонт."},
+    {"it": "la crema solare", "ru": "солнцезащитный крем", "ex": "Hai messo la crema solare?", "exRu": "Ты намазался кремом от солнца?"},
+    {"it": "abbronzarsi", "ru": "загорать", "ex": "Mi sono abbronzato molto.", "exRu": "Я сильно загорел."},
+    {"it": "la sabbia", "ru": "песок", "ex": "La sabbia era bianchissima.", "exRu": "Песок был белоснежным."},
+    {"it": "l'onda", "ru": "волна", "ex": "Oggi ci sono le onde.", "exRu": "Сегодня волны."},
+    {"it": "l'isola", "ru": "остров", "ex": "Siamo andati sull'isola in traghetto.", "exRu": "Мы поплыли на остров на пароме."},
+    {"it": "la costa", "ru": "побережье", "ex": "La costa amalfitana è famosa.", "exRu": "Амальфитанское побережье знаменито."},
+    {"it": "il traghetto", "ru": "паром", "ex": "Il traghetto parte ogni ora.", "exRu": "Паром отходит каждый час."},
+    {"it": "la crociera", "ru": "круиз", "ex": "Non ho mai fatto una crociera.", "exRu": "Я никогда не был в круизе."},
+    {"it": "il campeggio", "ru": "кемпинг", "ex": "Da giovane andavo in campeggio.", "exRu": "В молодости я ездил в кемпинги."},
+    {"it": "la tenda", "ru": "палатка", "ex": "Abbiamo dormito in tenda.", "exRu": "Мы спали в палатке."},
+    {"it": "l'agriturismo", "ru": "агротуризм, гостевой дом на ферме", "ex": "Abbiamo mangiato benissimo in agriturismo.", "exRu": "На ферме мы отлично поели."},
+    {"it": "la vista", "ru": "вид (из окна и т. п.)", "ex": "La camera ha la vista sul mare.", "exRu": "Из номера вид на море."},
+    {"it": "il posto", "ru": "место", "ex": "È un posto bellissimo.", "exRu": "Это прекрасное место."},
+    {"it": "il souvenir", "ru": "сувенир", "ex": "Ho comprato un souvenir per mia sorella.", "exRu": "Я купил сувенир сестре."},
+    {"it": "rilassarsi", "ru": "расслабляться", "ex": "In vacanza mi sono rilassato.", "exRu": "В отпуске я отдохнул."},
+    {"it": "godersi", "ru": "наслаждаться", "ex": "Ci siamo goduti il sole.", "exRu": "Мы наслаждались солнцем."}
+  ]
+}

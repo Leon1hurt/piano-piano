@@ -1,0 +1,63 @@
+{
+  "id": "a2/31-infanzia",
+  "title": "Детство",
+  "titleIt": "L'infanzia",
+  "emoji": "🧸",
+  "grammar": {
+    "title": "Imperfetto — «бывало, раньше»",
+    "text": [
+      "Imperfetto — прошедшее время для описаний и привычек: как всё было, что обычно происходило. Da bambino giocavo a calcio — в детстве я играл в футбол.",
+      "Образование простое: убираем -re и добавляем -vo, -vi, -va, -vamo, -vate, -vano. parlare → parlavo, leggere → leggevo, dormire → dormivo.",
+      "Essere неправильный: ero, eri, era, eravamo, eravate, erano. Ещё: fare → facevo, bere → bevevo, dire → dicevo."
+    ],
+    "table": {
+      "head": ["Кто", "parlare", "avere", "essere"],
+      "rows": [
+        ["io", "parlavo", "avevo", "ero"],
+        ["tu", "parlavi", "avevi", "eri"],
+        ["lui / lei", "parlava", "aveva", "era"],
+        ["noi", "parlavamo", "avevamo", "eravamo"],
+        ["voi", "parlavate", "avevate", "eravate"],
+        ["loro", "parlavano", "avevano", "erano"]
+      ]
+    },
+    "drills": [
+      {"q": "Da bambino ___ a calcio ogni giorno.", "a": "giocavo", "opts": ["giocavo", "giocava", "giocavano", "giochiamo"], "ru": "В детстве я каждый день играл в футбол.", "hint": "giocare, io"},
+      {"q": "Mia nonna ___ molto bene.", "a": "cucinava", "opts": ["cucinava", "cucinavi", "cucinavano", "cucinavate"], "ru": "Моя бабушка очень хорошо готовила.", "hint": "cucinare, lei"},
+      {"q": "Quando ___ piccola, abitavo a Mosca.", "a": "ero", "opts": ["ero", "eri", "erano", "eravamo"], "ru": "Когда я была маленькой, я жила в Москве.", "hint": "essere, io"},
+      {"q": "Noi ___ un cane.", "a": "avevamo", "opts": ["avevamo", "avevano", "avevate", "avevo"], "ru": "У нас была собака.", "hint": "avere, noi"},
+      {"q": "Da piccoli i miei fratelli ___ sempre.", "a": "litigavano", "opts": ["litigavano", "litigava", "litigavamo", "litigavi"], "ru": "В детстве мои братья всё время ссорились.", "hint": "litigare, loro"},
+      {"q": "Che cosa ___ fare da grande?", "a": "volevi", "opts": ["volevi", "volava", "volive", "volevano"], "ru": "Кем ты хотел стать, когда вырастешь?", "hint": "volere, tu"}
+    ]
+  },
+  "words": [
+    {"it": "l'infanzia", "ru": "детство", "ex": "Ho avuto un'infanzia felice.", "exRu": "У меня было счастливое детство."},
+    {"it": "da bambino", "ru": "в детстве (ребёнком)", "ex": "Da bambino abitavo in campagna.", "exRu": "В детстве я жил за городом."},
+    {"it": "da piccolo", "ru": "в детстве, когда был маленьким", "ex": "Da piccolo avevo paura del buio.", "exRu": "В детстве я боялся темноты."},
+    {"it": "da grande", "ru": "когда вырасту", "ex": "Da grande voglio fare il medico.", "exRu": "Когда вырасту, хочу стать врачом."},
+    {"it": "crescere", "ru": "расти (cresciuto)", "ex": "Sono cresciuto a Mosca.", "exRu": "Я вырос в Москве."},
+    {"it": "il giocattolo", "ru": "игрушка", "ex": "Il mio giocattolo preferito era un trenino.", "exRu": "Моей любимой игрушкой был паровозик."},
+    {"it": "la bambola", "ru": "кукла", "ex": "Mia sorella giocava con le bambole.", "exRu": "Моя сестра играла в куклы."},
+    {"it": "il pallone", "ru": "мяч", "ex": "Giocavamo a pallone in cortile.", "exRu": "Мы играли в мяч во дворе."},
+    {"it": "nascondino", "ru": "прятки", "ex": "Giocavamo a nascondino tutto il pomeriggio.", "exRu": "Мы весь день играли в прятки."},
+    {"it": "l'altalena", "ru": "качели", "ex": "Nel parco c'era un'altalena.", "exRu": "В парке были качели."},
+    {"it": "il cortile", "ru": "двор", "ex": "I bambini giocano in cortile.", "exRu": "Дети играют во дворе."},
+    {"it": "la maestra", "ru": "учительница (в начальной школе)", "ex": "La mia maestra era molto dolce.", "exRu": "Моя учительница была очень доброй."},
+    {"it": "la scuola elementare", "ru": "начальная школа", "ex": "Alla scuola elementare ero bravo in matematica.", "exRu": "В начальной школе я хорошо знал математику."},
+    {"it": "il compagno di classe", "ru": "одноклассник", "ex": "Vedo ancora un mio compagno di classe.", "exRu": "Я до сих пор вижусь с одним одноклассником."},
+    {"it": "la merenda", "ru": "полдник", "ex": "A merenda mangiavo pane e marmellata.", "exRu": "На полдник я ел хлеб с вареньем."},
+    {"it": "la favola", "ru": "сказка", "ex": "La nonna mi raccontava le favole.", "exRu": "Бабушка рассказывала мне сказки."},
+    {"it": "raccontare", "ru": "рассказывать", "ex": "Raccontami della tua infanzia!", "exRu": "Расскажи мне о своём детстве!"},
+    {"it": "il cartone animato", "ru": "мультфильм", "ex": "Guardavo i cartoni animati la mattina.", "exRu": "По утрам я смотрел мультики."},
+    {"it": "disegnare", "ru": "рисовать", "ex": "Da piccola disegnavo sempre.", "exRu": "В детстве я всё время рисовала."},
+    {"it": "il disegno", "ru": "рисунок", "ex": "Che bel disegno!", "exRu": "Какой красивый рисунок!"},
+    {"it": "litigare", "ru": "ссориться", "ex": "Io e mio fratello litigavamo spesso.", "exRu": "Мы с братом часто ссорились."},
+    {"it": "ubbidire", "ru": "слушаться", "ex": "Non ubbidivo mai ai genitori.", "exRu": "Я никогда не слушался родителей."},
+    {"it": "timido", "ru": "застенчивый", "ex": "Da bambino ero molto timido.", "exRu": "В детстве я был очень застенчивым."},
+    {"it": "vivace", "ru": "бойкий, живой", "ex": "Era una bambina molto vivace.", "exRu": "Она была очень бойкой девочкой."},
+    {"it": "ricordare", "ru": "помнить, вспоминать", "ex": "Ricordo bene la nostra casa.", "exRu": "Я хорошо помню наш дом."},
+    {"it": "il ricordo", "ru": "воспоминание", "ex": "È un bel ricordo.", "exRu": "Это хорошее воспоминание."},
+    {"it": "una volta", "ru": "когда-то; однажды", "ex": "Una volta qui c'era un cinema.", "exRu": "Когда-то здесь был кинотеатр."},
+    {"it": "la nostalgia", "ru": "ностальгия, тоска", "ex": "Ho nostalgia di quei tempi.", "exRu": "Я скучаю по тем временам."}
+  ]
+}

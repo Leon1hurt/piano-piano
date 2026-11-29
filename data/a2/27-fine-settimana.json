@@ -1,0 +1,63 @@
+{
+  "id": "a2/27-fine-settimana",
+  "title": "Мои выходные",
+  "titleIt": "Il mio weekend",
+  "emoji": "🎉",
+  "grammar": {
+    "title": "Прошедшее время с avere",
+    "text": [
+      "Passato prossimo — прошедшее время для законченных действий: Ho mangiato una pizza (я съел пиццу). Строится так: avere в настоящем + причастие.",
+      "Причастие: -are → -ato (parlare → parlato), -ere → -uto (vendere → venduto), -ire → -ito (dormire → dormito).",
+      "Non ставится перед avere: Non ho dormito. Слова-подсказки: ieri, sabato, ieri sera, l'altro ieri."
+    ],
+    "table": {
+      "head": ["Кто", "parlare", "vendere", "dormire"],
+      "rows": [
+        ["io", "ho parlato", "ho venduto", "ho dormito"],
+        ["tu", "hai parlato", "hai venduto", "hai dormito"],
+        ["lui / lei", "ha parlato", "ha venduto", "ha dormito"],
+        ["noi", "abbiamo parlato", "abbiamo venduto", "abbiamo dormito"],
+        ["voi", "avete parlato", "avete venduto", "avete dormito"],
+        ["loro", "hanno parlato", "hanno venduto", "hanno dormito"]
+      ]
+    },
+    "drills": [
+      {"q": "Ieri ___ mangiato una pizza.", "a": "ho", "opts": ["ho", "sono", "hai", "ha"], "ru": "Вчера я съел пиццу.", "hint": "avere, io"},
+      {"q": "Sabato abbiamo ___ un film.", "a": "guardato", "opts": ["guardato", "guardito", "guardare", "guardiamo"], "ru": "В субботу мы посмотрели фильм.", "hint": "guardare"},
+      {"q": "Hai ___ bene?", "a": "dormito", "opts": ["dormito", "dormuto", "dormato", "dormi"], "ru": "Ты хорошо спал?", "hint": "dormire"},
+      {"q": "Loro ___ venduto la macchina.", "a": "hanno", "opts": ["hanno", "ha", "avete", "sono"], "ru": "Они продали машину.", "hint": "avere, loro"},
+      {"q": "Non ___ capito, scusa.", "a": "ho", "opts": ["ho", "sono", "hanno", "abbiamo"], "ru": "Я не понял, извини.", "hint": "avere, io"},
+      {"q": "Domenica Marco ha ___ la casa.", "a": "pulito", "opts": ["pulito", "puluto", "pulato", "pulisce"], "ru": "В воскресенье Марко убрал дом.", "hint": "pulire"}
+    ]
+  },
+  "words": [
+    {"it": "il weekend", "ru": "выходные", "ex": "Com'è andato il weekend?", "exRu": "Как прошли выходные?"},
+    {"it": "ieri sera", "ru": "вчера вечером", "ex": "Ieri sera ho cucinato per gli amici.", "exRu": "Вчера вечером я готовил для друзей."},
+    {"it": "l'altro ieri", "ru": "позавчера", "ex": "L'altro ieri ho lavorato fino a tardi.", "exRu": "Позавчера я работал допоздна."},
+    {"it": "tutto il giorno", "ru": "весь день", "ex": "Ho dormito tutto il giorno.", "exRu": "Я проспал весь день."},
+    {"it": "dormire fino a tardi", "ru": "спать допоздна", "ex": "Sabato ho dormito fino a tardi.", "exRu": "В субботу я спал допоздна."},
+    {"it": "incontrare", "ru": "встречать", "ex": "Ho incontrato Luca al bar.", "exRu": "Я встретил Луку в кафе."},
+    {"it": "invitare", "ru": "приглашать", "ex": "Abbiamo invitato i vicini a cena.", "exRu": "Мы пригласили соседей на ужин."},
+    {"it": "l'ospite", "ru": "гость, гостья", "ex": "Abbiamo avuto ospiti a pranzo.", "exRu": "У нас на обеде были гости."},
+    {"it": "a casa di", "ru": "у (кого-то) дома", "ex": "Ho cenato a casa di Marta.", "exRu": "Я ужинал у Марты дома."},
+    {"it": "il compleanno", "ru": "день рождения", "ex": "Buon compleanno!", "exRu": "С днём рождения!"},
+    {"it": "festeggiare", "ru": "праздновать", "ex": "Abbiamo festeggiato il compleanno di Anna.", "exRu": "Мы отпраздновали день рождения Анны."},
+    {"it": "la torta", "ru": "торт", "ex": "Ho comprato una torta al cioccolato.", "exRu": "Я купил шоколадный торт."},
+    {"it": "organizzare", "ru": "организовывать", "ex": "Chi ha organizzato la festa?", "exRu": "Кто организовал праздник?"},
+    {"it": "il mercato", "ru": "рынок", "ex": "Sabato mattina ho fatto un giro al mercato.", "exRu": "В субботу утром я прогулялся по рынку."},
+    {"it": "la mostra", "ru": "выставка", "ex": "Abbiamo visitato una mostra di fotografia.", "exRu": "Мы сходили на фотовыставку."},
+    {"it": "noleggiare", "ru": "брать напрокат", "ex": "Abbiamo noleggiato due biciclette.", "exRu": "Мы взяли напрокат два велосипеда."},
+    {"it": "la serie tv", "ru": "сериал", "ex": "Ho guardato una serie tv italiana.", "exRu": "Я посмотрел итальянский сериал."},
+    {"it": "il videogioco", "ru": "видеоигра", "ex": "Mio figlio ha giocato ai videogiochi.", "exRu": "Мой сын играл в видеоигры."},
+    {"it": "chiacchierare", "ru": "болтать", "ex": "Abbiamo chiacchierato per ore.", "exRu": "Мы болтали часами."},
+    {"it": "telefonare", "ru": "звонить (по телефону)", "ex": "Ho telefonato a mia madre.", "exRu": "Я позвонил маме."},
+    {"it": "il messaggio", "ru": "сообщение", "ex": "Ho mandato un messaggio a Paolo.", "exRu": "Я отправил сообщение Паоло."},
+    {"it": "mandare", "ru": "отправлять, посылать", "ex": "Mi mandi la foto?", "exRu": "Пришлёшь мне фото?"},
+    {"it": "riordinare", "ru": "наводить порядок", "ex": "Domenica ho riordinato la camera.", "exRu": "В воскресенье я навёл порядок в комнате."},
+    {"it": "lavare i piatti", "ru": "мыть посуду", "ex": "Chi ha lavato i piatti?", "exRu": "Кто помыл посуду?"},
+    {"it": "fare il bucato", "ru": "стирать (бельё)", "ex": "Sabato ho fatto il bucato.", "exRu": "В субботу я постирал бельё."},
+    {"it": "stirare", "ru": "гладить (утюгом)", "ex": "Non ho ancora stirato le camicie.", "exRu": "Я ещё не погладил рубашки."},
+    {"it": "rilassante", "ru": "расслабляющий", "ex": "È stato un weekend rilassante.", "exRu": "Это были расслабляющие выходные."},
+    {"it": "noioso", "ru": "скучный", "ex": "Il film è stato un po' noioso.", "exRu": "Фильм был немного скучным."}
+  ]
+}

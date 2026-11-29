@@ -1,0 +1,60 @@
+{
+  "id": "a2/32-racconti",
+  "title": "Истории",
+  "titleIt": "I racconti",
+  "emoji": "📖",
+  "grammar": {
+    "title": "Imperfetto или passato prossimo?",
+    "text": [
+      "Passato prossimo — что произошло: событие, законченное действие. Imperfetto — фон: какая была обстановка, что происходило в тот момент.",
+      "Mentre (пока, в то время как) + imperfetto, событие — passato prossimo: Mentre cucinavo, è arrivato Marco. Пока я готовил, пришёл Марко.",
+      "Подсказки: all'improvviso, ieri, una volta (однажды) → passato prossimo; sempre, di solito, mentre, ogni estate → imperfetto."
+    ],
+    "table": {
+      "head": ["Imperfetto (фон)", "Passato prossimo (событие)"],
+      "rows": [
+        ["Pioveva…", "…quando sono uscito."],
+        ["Mentre leggevo…", "…è squillato il telefono."],
+        ["Ero stanco…", "…e sono andato a letto."],
+        ["Ogni estate andavamo al mare.", "Un'estate siamo andati in Grecia."]
+      ]
+    },
+    "drills": [
+      {"q": "Mentre ___, è squillato il telefono.", "a": "dormivo", "opts": ["dormivo", "ho dormito", "dormo", "dormirò"], "ru": "Пока я спал, зазвонил телефон.", "hint": "mentre — фон"},
+      {"q": "Ieri ___ freddo, così sono rimasto a casa.", "a": "faceva", "opts": ["faceva", "facevo", "fanno", "faccio"], "ru": "Вчера было холодно, поэтому я остался дома.", "hint": "погода — фон"},
+      {"q": "All'improvviso Marco ___.", "a": "è caduto", "opts": ["è caduto", "cadeva", "cade", "cadevano"], "ru": "Вдруг Марко упал.", "hint": "all'improvviso — событие"},
+      {"q": "Quando ero piccolo, ___ sempre in montagna.", "a": "andavo", "opts": ["andavo", "sono andato", "vado", "andava"], "ru": "Когда я был маленьким, я всегда ездил в горы.", "hint": "sempre — привычка"},
+      {"q": "Ieri sera ___ un bel film.", "a": "ho visto", "opts": ["ho visto", "vedevo", "vedo", "vedeva"], "ru": "Вчера вечером я посмотрел хороший фильм.", "hint": "законченное действие"},
+      {"q": "Mentre aspettavo l'autobus, ___ Giulia.", "a": "ho incontrato", "opts": ["ho incontrato", "incontravo", "incontro", "incontrava"], "ru": "Пока я ждал автобус, я встретил Джулию.", "hint": "событие на фоне"}
+    ]
+  },
+  "words": [
+    {"it": "la storia", "ru": "история, рассказ", "ex": "Ti racconto una storia divertente.", "exRu": "Расскажу тебе смешную историю."},
+    {"it": "il racconto", "ru": "рассказ", "ex": "Ho letto un racconto di Calvino.", "exRu": "Я прочитал рассказ Кальвино."},
+    {"it": "c'era una volta", "ru": "жил-был, давным-давно", "ex": "C'era una volta un re…", "exRu": "Жил-был король…"},
+    {"it": "all'improvviso", "ru": "вдруг, внезапно", "ex": "All'improvviso è andata via la luce.", "exRu": "Вдруг погас свет."},
+    {"it": "mentre", "ru": "пока, в то время как", "ex": "Mentre cucinavo, ascoltavo la radio.", "exRu": "Пока я готовил, я слушал радио."},
+    {"it": "così", "ru": "так; поэтому", "ex": "Ero stanco, così sono andato a letto.", "exRu": "Я устал, поэтому пошёл спать."},
+    {"it": "allora", "ru": "тогда; итак", "ex": "Allora ho chiamato un taxi.", "exRu": "Тогда я вызвал такси."},
+    {"it": "alla fine", "ru": "в конце концов", "ex": "Alla fine è andato tutto bene.", "exRu": "В конце концов всё закончилось хорошо."},
+    {"it": "per fortuna", "ru": "к счастью", "ex": "Per fortuna avevo l'ombrello.", "exRu": "К счастью, у меня был зонт."},
+    {"it": "il momento", "ru": "момент", "ex": "In quel momento è entrato il professore.", "exRu": "В тот момент вошёл преподаватель."},
+    {"it": "quella sera", "ru": "в тот вечер", "ex": "Quella sera pioveva molto.", "exRu": "В тот вечер шёл сильный дождь."},
+    {"it": "il giorno dopo", "ru": "на следующий день", "ex": "Il giorno dopo siamo partiti.", "exRu": "На следующий день мы уехали."},
+    {"it": "cadere", "ru": "падать (è caduto)", "ex": "Sono caduto dalla bicicletta.", "exRu": "Я упал с велосипеда."},
+    {"it": "rompere", "ru": "ломать, разбивать (rotto)", "ex": "Ho rotto un bicchiere.", "exRu": "Я разбил стакан."},
+    {"it": "dimenticare", "ru": "забывать", "ex": "Ho dimenticato le chiavi a casa.", "exRu": "Я забыл ключи дома."},
+    {"it": "trovare", "ru": "находить", "ex": "Per fortuna ho trovato il portafoglio.", "exRu": "К счастью, я нашёл кошелёк."},
+    {"it": "il portafoglio", "ru": "кошелёк, бумажник", "ex": "Ho perso il portafoglio sul tram.", "exRu": "Я потерял кошелёк в трамвае."},
+    {"it": "chiedere", "ru": "спрашивать, просить (chiesto)", "ex": "Ho chiesto aiuto a un signore.", "exRu": "Я попросил помощи у одного мужчины."},
+    {"it": "spiegare", "ru": "объяснять", "ex": "Mi ha spiegato la strada.", "exRu": "Он объяснил мне дорогу."},
+    {"it": "decidere", "ru": "решать (deciso)", "ex": "Abbiamo deciso di tornare a casa.", "exRu": "Мы решили вернуться домой."},
+    {"it": "squillare", "ru": "звонить (о телефоне)", "ex": "Il telefono squillava, ma nessuno rispondeva.", "exRu": "Телефон звонил, но никто не отвечал."},
+    {"it": "la sorpresa", "ru": "сюрприз, удивление", "ex": "Che bella sorpresa!", "exRu": "Какой приятный сюрприз!"},
+    {"it": "sorpreso", "ru": "удивлённый", "ex": "Ero molto sorpreso di vederlo.", "exRu": "Я очень удивился, увидев его."},
+    {"it": "contento", "ru": "довольный", "ex": "Era contento del regalo.", "exRu": "Он был доволен подарком."},
+    {"it": "arrabbiato", "ru": "сердитый", "ex": "Il capo era arrabbiato.", "exRu": "Начальник был сердит."},
+    {"it": "preoccupato", "ru": "обеспокоенный", "ex": "Ero preoccupato per te.", "exRu": "Я беспокоился за тебя."},
+    {"it": "tranquillo", "ru": "спокойный", "ex": "Stai tranquillo, va tutto bene.", "exRu": "Не волнуйся, всё в порядке."}
+  ]
+}

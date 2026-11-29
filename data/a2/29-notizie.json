@@ -1,0 +1,67 @@
+{
+  "id": "a2/29-notizie",
+  "title": "Новости",
+  "titleIt": "Le notizie",
+  "emoji": "📰",
+  "grammar": {
+    "title": "Неправильные причастия",
+    "text": [
+      "У многих частых глаголов причастие неправильное — его нужно просто запомнить: fare → fatto, dire → detto, vedere → visto, prendere → preso.",
+      "Ещё: mettere → messo, leggere → letto, scrivere → scritto, aprire → aperto, chiudere → chiuso, bere → bevuto.",
+      "С essere: venire → venuto, nascere → nato, morire → morto, rimanere → rimasto, succedere → successo. Che cosa è successo? — Что случилось?"
+    ],
+    "table": {
+      "head": ["Глагол", "Причастие", "Пример"],
+      "rows": [
+        ["fare", "fatto", "Ho fatto la spesa."],
+        ["dire", "detto", "Ha detto di sì."],
+        ["vedere", "visto", "Hai visto il telegiornale?"],
+        ["prendere", "preso", "Ho preso il treno."],
+        ["scrivere", "scritto", "Ho scritto una mail."],
+        ["leggere", "letto", "Ho letto l'articolo."],
+        ["aprire", "aperto", "Chi ha aperto la finestra?"],
+        ["venire", "venuto", "È venuto anche Marco."],
+        ["nascere", "nato", "Sono nato a Mosca."],
+        ["succedere", "successo", "Che cosa è successo?"]
+      ]
+    },
+    "drills": [
+      {"q": "Ho ___ il giornale stamattina.", "a": "letto", "opts": ["letto", "leggiuto", "leggito", "lesso"], "ru": "Я прочитал газету сегодня утром.", "hint": "leggere"},
+      {"q": "Che cosa hai ___ ieri?", "a": "fatto", "opts": ["fatto", "faciuto", "fato", "fare"], "ru": "Что ты делал вчера?", "hint": "fare"},
+      {"q": "Avete ___ il nuovo film?", "a": "visto", "opts": ["visto", "vidato", "vedito", "visti"], "ru": "Вы видели новый фильм?", "hint": "vedere"},
+      {"q": "Lei ha ___ «grazie».", "a": "detto", "opts": ["detto", "diciuto", "dito", "disto"], "ru": "Она сказала «спасибо».", "hint": "dire"},
+      {"q": "Che cosa è ___?", "a": "successo", "opts": ["successo", "succedito", "succeso", "successi"], "ru": "Что случилось?", "hint": "succedere"},
+      {"q": "Sono ___ nel 1990.", "a": "nato", "opts": ["nato", "nasciuto", "nascito", "naso"], "ru": "Я родился в 1990 году.", "hint": "nascere"}
+    ]
+  },
+  "words": [
+    {"it": "la notizia", "ru": "новость", "ex": "Ho una bella notizia!", "exRu": "У меня хорошая новость!"},
+    {"it": "il giornale", "ru": "газета", "ex": "Mio padre legge il giornale ogni mattina.", "exRu": "Мой отец каждое утро читает газету."},
+    {"it": "il telegiornale", "ru": "новости по телевизору", "ex": "Hai visto il telegiornale?", "exRu": "Ты смотрел новости?"},
+    {"it": "la radio", "ru": "радио", "ex": "L'ho sentito alla radio.", "exRu": "Я слышал это по радио."},
+    {"it": "l'articolo", "ru": "статья", "ex": "Ho letto un articolo interessante.", "exRu": "Я прочитал интересную статью."},
+    {"it": "la rivista", "ru": "журнал", "ex": "Ho comprato una rivista di cucina.", "exRu": "Я купил кулинарный журнал."},
+    {"it": "il titolo", "ru": "заголовок; название", "ex": "Qual è il titolo del libro?", "exRu": "Как называется книга?"},
+    {"it": "l'e-mail", "ru": "электронное письмо", "ex": "Ho scritto un'e-mail al capo.", "exRu": "Я написал письмо начальнику."},
+    {"it": "succedere", "ru": "случаться", "ex": "Che cosa è successo?", "exRu": "Что случилось?"},
+    {"it": "l'incidente", "ru": "авария, происшествие", "ex": "C'è stato un incidente in autostrada.", "exRu": "На автостраде произошла авария."},
+    {"it": "la polizia", "ru": "полиция", "ex": "È arrivata la polizia.", "exRu": "Приехала полиция."},
+    {"it": "il ladro", "ru": "вор", "ex": "Il ladro è scappato.", "exRu": "Вор сбежал."},
+    {"it": "rubare", "ru": "красть", "ex": "Mi hanno rubato il telefono.", "exRu": "У меня украли телефон."},
+    {"it": "lo sciopero", "ru": "забастовка", "ex": "Domani c'è sciopero dei treni.", "exRu": "Завтра забастовка на железной дороге."},
+    {"it": "le elezioni", "ru": "выборы", "ex": "Le elezioni sono a giugno.", "exRu": "Выборы в июне."},
+    {"it": "il governo", "ru": "правительство", "ex": "Il governo ha preso una decisione.", "exRu": "Правительство приняло решение."},
+    {"it": "il mondo", "ru": "мир (Земля)", "ex": "Viaggiare per il mondo è il mio sogno.", "exRu": "Путешествовать по миру — моя мечта."},
+    {"it": "la gente", "ru": "люди (народ)", "ex": "C'era tanta gente in piazza.", "exRu": "На площади было много народу."},
+    {"it": "il fatto", "ru": "факт, случай", "ex": "Il fatto è successo ieri sera.", "exRu": "Это случилось вчера вечером."},
+    {"it": "vero", "ru": "правда, настоящий", "ex": "È una storia vera.", "exRu": "Это правдивая история."},
+    {"it": "falso", "ru": "ложный, фальшивый", "ex": "Questa notizia è falsa.", "exRu": "Эта новость — фейк."},
+    {"it": "importante", "ru": "важный", "ex": "È una notizia importante.", "exRu": "Это важная новость."},
+    {"it": "interessante", "ru": "интересный", "ex": "Che cosa c'è di interessante oggi?", "exRu": "Что сегодня интересного?"},
+    {"it": "la pubblicità", "ru": "реклама", "ex": "In TV c'è troppa pubblicità.", "exRu": "По телевизору слишком много рекламы."},
+    {"it": "nascere", "ru": "рождаться (nato)", "ex": "Mia figlia è nata a maggio.", "exRu": "Моя дочь родилась в мае."},
+    {"it": "morire", "ru": "умирать (morto)", "ex": "Dante è morto a Ravenna.", "exRu": "Данте умер в Равенне."},
+    {"it": "rimanere", "ru": "оставаться (rimasto)", "ex": "Siamo rimasti a casa.", "exRu": "Мы остались дома."},
+    {"it": "scoprire", "ru": "открывать, узнавать (scoperto)", "ex": "Ho scoperto la verità.", "exRu": "Я узнал правду."}
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "a2/28-gita",
+  "title": "Поездка",
+  "titleIt": "La gita",
+  "emoji": "🚗",
+  "grammar": {
+    "title": "Прошедшее время с essere",
+    "text": [
+      "Глаголы движения и состояния строят passato prossimo с essere: andare, venire, partire, arrivare, tornare, uscire, entrare, restare, nascere — и все возвратные (mi sono svegliato).",
+      "С essere причастие согласуется с тем, кто действует, как прилагательное: Marco è andato, Anna è andata, siamo andati, le ragazze sono andate.",
+      "Подсказка: если глагол перемещает тебя или меняет твоё состояние — скорее всего, нужен essere."
+    ],
+    "table": {
+      "head": ["Кто", "andare", "partire"],
+      "rows": [
+        ["io", "sono andato / andata", "sono partito / partita"],
+        ["tu", "sei andato / andata", "sei partito / partita"],
+        ["lui / lei", "è andato / andata", "è partito / partita"],
+        ["noi", "siamo andati / andate", "siamo partiti / partite"],
+        ["voi", "siete andati / andate", "siete partiti / partite"],
+        ["loro", "sono andati / andate", "sono partiti / partite"]
+      ]
+    },
+    "drills": [
+      {"q": "Ieri ___ andato al mare.", "a": "sono", "opts": ["sono", "ho", "è", "sei"], "ru": "Вчера я ездил на море.", "hint": "essere, io"},
+      {"q": "Anna è ___ per Milano.", "a": "partita", "opts": ["partita", "partito", "partiti", "partite"], "ru": "Анна уехала в Милан.", "hint": "она — окончание -a"},
+      {"q": "A che ora ___ tornati?", "a": "siete", "opts": ["siete", "avete", "sono", "sei"], "ru": "Во сколько вы вернулись?", "hint": "essere, voi"},
+      {"q": "Le ragazze sono ___ tardi.", "a": "arrivate", "opts": ["arrivate", "arrivati", "arrivata", "arrivato"], "ru": "Девушки приехали поздно.", "hint": "они (жен.) — -e"},
+      {"q": "Noi ___ usciti alle otto.", "a": "siamo", "opts": ["siamo", "abbiamo", "sono", "siete"], "ru": "Мы вышли в восемь.", "hint": "essere, noi"},
+      {"q": "Mi ___ svegliato presto.", "a": "sono", "opts": ["sono", "ho", "è", "sei"], "ru": "Я проснулся рано.", "hint": "возвратный глагол — essere"}
+    ]
+  },
+  "words": [
+    {"it": "la gita", "ru": "поездка, экскурсия (на день)", "ex": "Domenica siamo andati in gita al lago.", "exRu": "В воскресенье мы съездили на озеро."},
+    {"it": "fare un giro", "ru": "прогуляться, прокатиться", "ex": "Abbiamo fatto un giro in centro.", "exRu": "Мы прогулялись по центру."},
+    {"it": "la partenza", "ru": "отъезд, отправление", "ex": "La partenza è alle sette.", "exRu": "Отправление в семь."},
+    {"it": "l'arrivo", "ru": "прибытие", "ex": "All'arrivo abbiamo mangiato subito.", "exRu": "По приезде мы сразу поели."},
+    {"it": "il ritorno", "ru": "возвращение, обратный путь", "ex": "Il ritorno è stato lungo.", "exRu": "Обратный путь был долгим."},
+    {"it": "restare", "ru": "оставаться", "ex": "Siamo restati due giorni.", "exRu": "Мы пробыли там два дня."},
+    {"it": "salire", "ru": "подниматься; садиться (в транспорт)", "ex": "Siamo saliti sul treno.", "exRu": "Мы сели в поезд."},
+    {"it": "scendere", "ru": "спускаться; выходить (из транспорта)", "ex": "Sono sceso alla stazione centrale.", "exRu": "Я вышел на центральном вокзале."},
+    {"it": "perdere il treno", "ru": "опоздать на поезд", "ex": "Abbiamo perso il treno delle nove.", "exRu": "Мы опоздали на поезд в девять."},
+    {"it": "in macchina", "ru": "на машине", "ex": "Siamo andati in macchina.", "exRu": "Мы поехали на машине."},
+    {"it": "il pullman", "ru": "междугородний автобус", "ex": "Il pullman è partito in ritardo.", "exRu": "Автобус отправился с опозданием."},
+    {"it": "la benzina", "ru": "бензин", "ex": "Dobbiamo fare benzina.", "exRu": "Нам надо заправиться."},
+    {"it": "il traffico", "ru": "движение; пробки", "ex": "C'era molto traffico.", "exRu": "Было много машин."},
+    {"it": "la coda", "ru": "очередь; пробка", "ex": "Abbiamo fatto la coda per un'ora.", "exRu": "Мы простояли в очереди час."},
+    {"it": "la tappa", "ru": "остановка, этап пути", "ex": "La prima tappa è Firenze.", "exRu": "Первая остановка — Флоренция."},
+    {"it": "durante", "ru": "во время", "ex": "Durante il viaggio ho letto un libro.", "exRu": "Во время поездки я читал книгу."},
+    {"it": "visitare", "ru": "посещать, осматривать", "ex": "Abbiamo visitato il castello.", "exRu": "Мы осмотрели замок."},
+    {"it": "la guida", "ru": "гид; путеводитель", "ex": "La guida parla anche inglese.", "exRu": "Гид говорит и по-английски."},
+    {"it": "l'escursione", "ru": "экскурсия, поход", "ex": "Abbiamo fatto un'escursione in montagna.", "exRu": "Мы сходили в поход в горы."},
+    {"it": "il sentiero", "ru": "тропа", "ex": "Il sentiero arriva fino al lago.", "exRu": "Тропа идёт до самого озера."},
+    {"it": "il paesaggio", "ru": "пейзаж", "ex": "Che paesaggio meraviglioso!", "exRu": "Какой чудесный пейзаж!"},
+    {"it": "il lago", "ru": "озеро", "ex": "Siamo andati al lago di Como.", "exRu": "Мы ездили на озеро Комо."},
+    {"it": "la collina", "ru": "холм", "ex": "La casa è sulla collina.", "exRu": "Дом стоит на холме."},
+    {"it": "la campagna", "ru": "сельская местность, за городом", "ex": "Il weekend siamo stati in campagna.", "exRu": "На выходных мы были за городом."},
+    {"it": "il borgo", "ru": "старинный городок", "ex": "Abbiamo visitato un borgo medievale.", "exRu": "Мы посетили средневековый городок."},
+    {"it": "il castello", "ru": "замок", "ex": "Il castello è molto antico.", "exRu": "Замок очень старинный."},
+    {"it": "la cartolina", "ru": "открытка", "ex": "Ho mandato una cartolina alla nonna.", "exRu": "Я отправил бабушке открытку."},
+    {"it": "stancante", "ru": "утомительный", "ex": "La gita è stata bella ma stancante.", "exRu": "Поездка была прекрасной, но утомительной."},
+    {"it": "indimenticabile", "ru": "незабываемый", "ex": "È stata una giornata indimenticabile.", "exRu": "Это был незабываемый день."}
+  ]
+}
