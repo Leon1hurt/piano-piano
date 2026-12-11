@@ -9,6 +9,7 @@ import { renderProgress } from './ui/progress.js';
 import { dueCards, forecast, stats, addDays, today } from './srs.js';
 import { planToday, runSession, sessionCardHTML, plural } from './session.js';
 import { renderPath } from './ui/path.js';
+import { renderPhonetics, renderPhonLesson } from './ui/phonetics.js';
 import { renderTopic } from './ui/topic.js';
 import { renderLesson } from './ui/lesson.js';
 import { renderReview } from './ui/review.js';
@@ -208,7 +209,7 @@ async function showPath() {
   on('#extra-lesson', () => showLesson(plan.lessons[0].topic.id, plan.lessons[0].index, () => showTab('path')));
   on('#extra-review', () => startReview(dueCards(80)));
 
-  await renderPath(screenEl.querySelector('#map'), { openTopic: showTopic });
+  await renderPath(screenEl.querySelector('#map'), { openTopic: showTopic, openPhonetics: showPhonetics });
 }
 
 // Вкладка «Повтор»: сколько слов ждут, прогноз на неделю, кнопка «Повторить»
@@ -307,6 +308,21 @@ function showLesson(topicId, lessonIndex, after = () => showTopic(topicId)) {
   app.classList.add('in-lesson'); // во время урока прячем меню
   animate();
   renderLesson(screenEl, topicId, lessonIndex, { close: after });
+  window.scrollTo(0, 0);
+}
+
+// Вводная фонетика: список уроков и урок
+function showPhonetics() {
+  app.classList.remove('in-lesson');
+  animate();
+  renderPhonetics(screenEl, { back: () => showTab('path'), openLesson: showPhonLesson });
+  window.scrollTo(0, 0);
+}
+
+function showPhonLesson(index) {
+  app.classList.add('in-lesson');
+  animate();
+  renderPhonLesson(screenEl, index, { close: showPhonetics });
   window.scrollTo(0, 0);
 }
 

@@ -2,11 +2,13 @@
 import { loadCourse, topicStatus } from '../content.js';
 import { lessonsDone } from '../storage.js';
 import { esc } from './util.js';
+import { phoneticsBannerHTML } from './phonetics.js';
 
-export async function renderPath(el, { openTopic }) {
+export async function renderPath(el, { openTopic, openPhonetics }) {
   const course = await loadCourse();
+  const phon = await phoneticsBannerHTML();
 
-  el.innerHTML = course.levels
+  el.innerHTML = phon + course.levels
     .map((level) => {
       if (!level.topics.length) {
         return `
@@ -37,6 +39,8 @@ export async function renderPath(el, { openTopic }) {
         <div class="path">${nodes}</div>`;
     })
     .join('');
+
+  el.querySelector('#open-phonetics').onclick = openPhonetics;
 
   el.querySelectorAll('.node').forEach((btn) => {
     btn.onclick = () => {

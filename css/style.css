@@ -864,3 +864,46 @@ button { font: inherit; color: inherit; }
   text-align: center;
 }
 #push-card .btn { margin-top: 14px; }
+
+/* ---------- Вводная фонетика ---------- */
+.center { text-align: center; }
+.phon-entry {
+  display: flex; align-items: center; gap: 14px;
+  width: 100%; text-align: left; cursor: pointer;
+  border-color: var(--sky);
+}
+.phon-entry:active { transform: translateY(2px); }
+.phon-entry.done { border-color: var(--line); }
+.phon-icon { font-size: 34px; }
+.phon-text { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.phon-text b { font-size: 18px; }
+.phon-text small { color: var(--muted); font-weight: 600; }
+.phon-go { font-size: 28px; color: var(--muted); }
+
+.phon-list { list-style: none; margin: 0; padding: 0; }
+.phon-list button {
+  display: grid; grid-template-columns: 40px 1fr; grid-template-areas: "e t" "e s";
+  width: 100%; padding: 12px 4px; border: 0; border-bottom: 1px solid var(--line);
+  background: none; text-align: left; cursor: pointer;
+}
+.phon-list li:last-child button { border-bottom: 0; }
+.phon-list span { grid-area: e; font-size: 26px; align-self: center; }
+.phon-list b { grid-area: t; }
+.phon-list small { grid-area: s; color: var(--muted); font-weight: 600; }
+.phon-list .done small { color: var(--basil-dark); }
+
+.listen-prompt { display: flex; justify-content: center; margin: 14px 0 6px; }
+.listen-prompt .say { gap: 16px; margin: 0; }
+.listen-prompt .say-btn { width: 76px; height: 76px; font-size: 34px; }
+.option small { display: block; color: var(--muted); font-weight: 600; font-size: 14px; margin-top: 2px; }
+
+.syllables { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 18px; }
+.syl {
+  min-width: 64px; padding: 14px 16px;
+  border: 2px solid var(--line); border-bottom-width: 4px; border-radius: 16px;
+  background: var(--card); font-size: 22px; font-weight: 800; cursor: pointer;
+}
+.syl:active { transform: translateY(2px); }
+.syl.right { background: color-mix(in srgb, var(--basil) 18%, var(--card)); border-color: var(--basil); color: var(--basil-dark); }
+.syl.wrong { background: color-mix(in srgb, var(--tomato) 18%, var(--card)); border-color: var(--tomato); color: var(--tomato-dark); }
+.syl:disabled { cursor: default; }

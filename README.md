@@ -46,6 +46,9 @@ python3 -m http.server 8000
 | `js/session.js` | занятие дня: будни (повтор + 1 урок), выходные (повтор + 3 урока) |
 | `js/ui/` | экраны: карта (`path.js`), тема (`topic.js`), урок (`lesson.js`), повторение (`review.js`), прогресс (`progress.js`), мои слова (`mywords.js`), синхронизация (`sync.js`), напоминание (`push.js`) |
 | `data/levels.json` | список уровней и порядок тем |
+| `data/phonetics.json` | вводная фонетика: 6 уроков (теория + упражнения read/listen/spell/stress) |
+| `js/ui/phonetics.js` | экран и уроки вводной фонетики |
+| `docs/program.md` | программа обучения к C1: график, аспекты, грамматика по уровням |
 | `data/a0/`, `data/a1/` | темы: слова, примеры, грамматика (один файл — одна тема) |
 | `icons/` | иконка: `icon.svg` — исходник, PNG сделаны из него |
 | `tools/make-icons.swift` | пересоздать PNG-иконки: `swift tools/make-icons.swift` |
@@ -85,4 +88,4 @@ git push
 
 ## Обновление на iPhone
 
-Изменил файлы — увеличь `VERSION` в `sw.js` (`v16` → `v17`). Тогда iPhone скачает новую версию.
+Изменил файлы — увеличь `VERSION` в `sw.js` (`v17` → `v18`). Тогда iPhone скачает новую версию.
