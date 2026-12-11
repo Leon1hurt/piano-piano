@@ -13,6 +13,7 @@ import { renderPhonetics, renderPhonLesson } from './ui/phonetics.js';
 import { renderTexts, renderText, textsList } from './ui/reading.js';
 import { renderDialogues, renderDialogue, dialoguesList } from './ui/dialogues.js';
 import { renderWritingList, renderWriting, writingList } from './ui/writing.js';
+import { renderMicCheck } from './ui/miccheck.js';
 import { renderPractice, phraseCount } from './ui/practice.js';
 import { renderTopic } from './ui/topic.js';
 import { renderLesson } from './ui/lesson.js';
@@ -267,6 +268,10 @@ async function showReviewTab() {
       <div><h2>✍️ Перевод</h2><p>${ready ? 'С русского на итальянский' : 'Появится после первых уроков'}</p></div>
       ${ready ? '<button class="btn small" data-practice="translation">10 фраз</button>' : ''}
     </section>
+    <section class="card my-entry">
+      <div><h2>🗣️ Говорение</h2><p>${ready ? 'Скажи фразу вслух' : 'Появится после первых уроков'}<br><button class="link-btn inline" id="mic-check">Проверить микрофон</button></p></div>
+      ${ready ? '<button class="btn small" data-practice="speaking">10 фраз</button>' : ''}
+    </section>
     ${ready ? `<p class="muted center">Фразы — из пройденных уроков: сейчас их ${phrases}</p>` : ''}`);
 
   // Чтение
@@ -309,6 +314,12 @@ async function showReviewTab() {
       window.scrollTo(0, 0);
     };
   });
+
+  screenEl.querySelector('#mic-check').onclick = () => {
+    animate();
+    renderMicCheck(screenEl, { back: () => showTab('review') });
+    window.scrollTo(0, 0);
+  };
 
   // Мои слова
   const mine = myWords().length;

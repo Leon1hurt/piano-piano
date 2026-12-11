@@ -8,6 +8,7 @@
 //   dictation — диктант: фраза звучит по 🔊, пишешь, что услышал (аудирование)
 //   hear   — послушать фразу и выбрать перевод (аудирование)
 //   translate — перевести фразу с русского на итальянский (письменно)
+//   speak  — сказать фразу вслух (распознавание речи или запись себя, см. voice.js)
 //
 // Каждое упражнение рисуется в контейнер и сообщает результат через api:
 //   api.done(ok, { correct, note, say }) — ответ дан (say — что можно послушать)
@@ -15,6 +16,7 @@
 import { checkAnswer, checkDictation, checkTranslation, normalize } from './check.js';
 import { esc } from './ui/util.js';
 import { sayButtons } from './speech.js';
+import { canRecognize, canRecord, listen, scoreSpeech, startRecording, ERRORS, FATAL } from './voice.js';
 
 // ---------- Составляем список упражнений для урока ----------
 export function makeExercises(words, drills = []) {
@@ -72,7 +74,7 @@ export function shuffle(arr) {
 
 // ---------- Рисуем упражнение ----------
 export function renderExercise(el, ex, pool, api) {
-  ({ choice, type, build, pairs, gap, dictation, hear, translate })[ex.type](el, ex, pool, api);
+  ({ choice, type, build, pairs, gap, dictation, hear, translate, speak })[ex.type](el, ex, pool, api);
 }
 
 // Выбор из 4 вариантов
@@ -424,4 +426,142 @@ function translate(el, ex, pool, api) {
   input.addEventListener('keydown', (e) => {
     if (e.key === 'Enter') { e.preventDefault(); submit(); }
   });
+}
+
+// ---------- Говорение: скажи фразу вслух ----------
+// Режим выбирается сам: распознавание речи → (если недоступно) запись себя → (если нет микрофона) «скажи и отметь сам».
+// Режим и «сейчас не могу говорить» запоминаются до закрытия приложения (sessionStorage).
+const SPEAK_MODE = 'piano-speak-mode';
+const SPEAK_OFF = 'piano-speak-off';
+
+export function speakMode() {
+  const saved = sessionStorage.getItem(SPEAK_MODE);
+  if (saved) return saved;
+  return canRecognize() ? 'recognize' : canRecord() ? 'record' : 'self';
+}
+
+function speak(el, ex, pool, api) {
+  const w = ex.word;
+  const say = w.ex;
+  const markedHTML = (marks) => marks.map((m) => (m.ok ? esc(m.w) : `<mark>${esc(m.w)}</mark>`)).join(' ');
+
+  if (sessionStorage.getItem(SPEAK_OFF)) {
+    el.innerHTML = `
+      <p class="ex-task">🗣️ Скажи вслух</p>
+      <div class="ex-prompt small">${esc(say)} ${sayButtons(say)}</div>
+      <p class="gap-ru">${esc(w.exRu)}</p>
+      <p class="muted center">Говорение выключено до конца занятия.</p>
+      <button class="btn" id="skip">Дальше</button>
+      <button class="link-btn" id="on">Включить говорение</button>`;
+    el.querySelector('#skip').onclick = () => api.done(true, { note: 'Пропущено: «сейчас не могу говорить».', say });
+    el.querySelector('#on').onclick = () => { sessionStorage.removeItem(SPEAK_OFF); speak(el, ex, pool, api); };
+    return;
+  }
+
+  let mode = speakMode();
+  let tries = 0;
+
+  el.innerHTML = `
+    <p class="ex-task">🗣️ Скажи вслух</p>
+    <div class="ex-prompt small">${esc(say)} ${sayButtons(say)}</div>
+    <p class="gap-ru">${esc(w.exRu)}</p>
+    <div class="speak-area">
+      <button class="mic" id="mic" type="button" aria-label="Микрофон">🎤</button>
+      <p class="mic-hint" id="hint"></p>
+      <div id="heard"></div>
+    </div>
+    <button class="link-btn" id="cant">Сейчас не могу говорить</button>`;
+  const mic = el.querySelector('#mic');
+  const hint = el.querySelector('#hint');
+  const heard = el.querySelector('#heard');
+
+  el.querySelector('#cant').onclick = () => {
+    if (rec) rec.stop(); // если шла запись — выключаем микрофон
+    sessionStorage.setItem(SPEAK_OFF, '1');
+    api.done(true, { note: 'Хорошо, говорение выключено до конца занятия. Включить можно в следующем задании.', say });
+  };
+
+  const HINTS = {
+    recognize: 'Послушай 🔊, потом нажми 🎤 и скажи фразу',
+    record: 'Нажми 🎤, скажи фразу, нажми ещё раз — и сравни с образцом 🔊',
+    self: 'Скажи фразу вслух и сравни с образцом 🔊',
+  };
+  function setMode(m, why = '') {
+    mode = m;
+    sessionStorage.setItem(SPEAK_MODE, m);
+    hint.textContent = (why ? `${why} ` : '') + HINTS[m];
+    mic.hidden = m === 'self';
+    if (m === 'self') {
+      heard.innerHTML = '<button class="btn" id="said">Сказал(а) ✓</button>';
+      heard.querySelector('#said').onclick = () => api.done(true, { note: 'Отмечено тобой.', say });
+    }
+  }
+  setMode(mode);
+
+  // --- Распознавание речи ---
+  async function recognize() {
+    mic.classList.add('on');
+    mic.disabled = true;
+    hint.textContent = 'Слушаю… говори 🎙️';
+    try {
+      const alts = await listen();
+      const res = scoreSpeech(alts, say);
+      tries++;
+      if (res.ok) {
+        api.done(true, { correctHtml: markedHTML(res.marks), label: 'Фраза', note: `Я услышал: «${res.heard}»`, say });
+        return;
+      }
+      if (tries >= 3) {
+        api.done(false, { correctHtml: markedHTML(res.marks), label: 'Фраза', note: `Я услышал: «${res.heard}». Послушай 🐢 и повтори медленно — фраза вернётся в конце.`, say });
+        return;
+      }
+      heard.innerHTML = `
+        <p class="heard-line">Я услышал: «${esc(res.heard)}»</p>
+        <p class="heard-marks">${markedHTML(res.marks)}</p>`;
+      hint.textContent = `Почти! Выделенные слова не расслышал. Попробуй ещё раз (${tries} из 3)`;
+    } catch (err) {
+      if (FATAL.has(err.code) && canRecord()) return setMode('record', `${ERRORS[err.code] || ''} Перехожу на запись себя.`);
+      if (FATAL.has(err.code) || err.code === 'not-allowed') return setMode('self', ERRORS[err.code] || '');
+      hint.textContent = ERRORS[err.code] || 'Не получилось распознать — попробуй ещё раз.';
+    } finally {
+      mic.classList.remove('on');
+      mic.disabled = false;
+    }
+  }
+
+  // --- Запись себя ---
+  let rec = null;
+  let autoStop = null;
+  async function record() {
+    if (!rec) {
+      try {
+        rec = await startRecording();
+      } catch {
+        return setMode('self', 'Нет доступа к микрофону.');
+      }
+      mic.classList.add('on');
+      hint.textContent = 'Идёт запись… нажми 🎤 ещё раз, чтобы остановить';
+      heard.innerHTML = '';
+      autoStop = setTimeout(record, 10000); // не дольше 10 секунд
+      return;
+    }
+    clearTimeout(autoStop);
+    const url = await rec.stop();
+    rec = null;
+    mic.classList.remove('on');
+    hint.textContent = 'Послушай себя и образец. Похоже?';
+    heard.innerHTML = `
+      <div class="compare-rec">
+        <button class="btn small secondary" id="mine">▶ Моя запись</button>
+        ${sayButtons(say)}
+      </div>
+      <button class="btn" id="like">Похоже ✓</button>
+      <button class="link-btn" id="again">Записать ещё раз</button>`;
+    const audio = new Audio(url);
+    heard.querySelector('#mine').onclick = () => { window.speechSynthesis?.cancel(); audio.currentTime = 0; audio.play(); };
+    heard.querySelector('#like').onclick = () => api.done(true, { note: 'Отмечено тобой. Чем чаще сравниваешь себя с образцом, тем лучше произношение.', say });
+    heard.querySelector('#again').onclick = () => { heard.innerHTML = ''; hint.textContent = HINTS.record; };
+  }
+
+  mic.onclick = () => (mode === 'recognize' ? recognize() : record());
 }

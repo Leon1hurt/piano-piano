@@ -1017,3 +1017,24 @@ button { font: inherit; color: inherit; }
 #done:disabled { opacity: 0.5; }
 .card .accents { gap: 6px; }
 .card .accent { min-width: 0; flex: 1; }
+
+/* ---------- Говорение ---------- */
+.speak-area { display: flex; flex-direction: column; align-items: center; margin-top: 16px; }
+.mic {
+  width: 92px; height: 92px; border-radius: 50%; font-size: 40px; cursor: pointer;
+  border: 3px solid var(--line); border-bottom-width: 6px; background: var(--card);
+}
+.mic:active { transform: translateY(2px); }
+.mic.on { border-color: var(--tomato); background: color-mix(in srgb, var(--tomato) 15%, var(--card)); animation: mic-pulse 1s ease-in-out infinite; }
+@keyframes mic-pulse { 50% { box-shadow: 0 0 0 12px color-mix(in srgb, var(--tomato) 20%, transparent); } }
+.mic-hint { text-align: center; color: var(--muted); font-weight: 700; margin: 12px 0 0; }
+#heard { width: 100%; text-align: center; }
+.heard-line { margin: 12px 0 0; font-weight: 700; }
+.heard-marks { margin: 6px 0 0; font-size: 19px; }
+.heard-marks mark { background: color-mix(in srgb, var(--lemon) 55%, transparent); border-radius: 4px; }
+.compare-rec { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 14px 0; }
+.compare-rec .say { margin: 0; }
+.link-btn.inline { display: inline; margin: 4px 0 0; padding: 0; font-size: 15px; }
+.mic-facts { list-style: none; padding: 0; margin: 0; font-weight: 700; }
+.mic-facts li { margin: 6px 0; }
+.mic-result { font-weight: 700; margin: 12px 0 0; }

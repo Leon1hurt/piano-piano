@@ -4,7 +4,7 @@
 // 2) показывает напоминания (push-уведомления), даже когда приложение закрыто.
 
 // ВАЖНО: при каждом изменении файлов увеличивай версию — иначе iPhone покажет старую.
-const VERSION = 'v22';
+const VERSION = 'v23';
 const CACHE = `piano-piano-${VERSION}`;
 
 const FILES = [
@@ -21,6 +21,7 @@ const FILES = [
   'js/srs.js',
   'js/session.js',
   'js/speech.js',
+  'js/voice.js',
   'js/progress.js',
   'js/mywords.js',
   'js/merge.js',
@@ -42,6 +43,7 @@ const FILES = [
   'js/ui/reading.js',
   'js/ui/dialogues.js',
   'js/ui/writing.js',
+  'js/ui/miccheck.js',
   'icons/icon-180.png',
   'icons/icon-192.png',
   'icons/icon-512.png',
