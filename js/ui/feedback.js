@@ -8,12 +8,12 @@ const PRAISE = ['Верно! 🎉', 'Bravo! 👏', 'Perfetto! ✨', 'Esatto! �
  * Показывает панель в элементе fb и вызывает onNext по кнопке.
  * info: { correct, correctHtml (уже безопасный HTML), note }
  */
-export function showFeedback(fb, ok, { correct, correctHtml, note, say } = {}, { button = 'Дальше', onNext }) {
+export function showFeedback(fb, ok, { correct, correctHtml, label, note, say } = {}, { button = 'Дальше', onNext }) {
   fb.hidden = false;
   fb.className = `feedback ${ok ? 'ok' : 'bad'}`;
   fb.innerHTML = `
     <div class="fb-title">${ok ? PRAISE[Math.floor(Math.random() * PRAISE.length)] : 'Не совсем 😕'}</div>
-    ${correctHtml ? `<div class="fb-correct">${ok ? 'Звучало' : 'Правильно'}: <b>${correctHtml}</b></div>` : ''}
+    ${correctHtml ? `<div class="fb-correct">${label || (ok ? 'Звучало' : 'Правильно')}: <b>${correctHtml}</b></div>` : ''}
     ${!ok && correct && !correctHtml ? `<div class="fb-correct">Правильно: <b>${esc(correct)}</b></div>` : ''}
     ${note ? `<div class="fb-note">${esc(note)}</div>` : ''}
     ${say ? `<div class="fb-say">${sayButtons(say)} ${correctHtml ? '' : `<span>${esc(say)}</span>`}</div>` : ''}

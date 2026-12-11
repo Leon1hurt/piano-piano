@@ -912,3 +912,7 @@ button { font: inherit; color: inherit; }
 .dictation-input { resize: none; min-height: 84px; margin-top: 12px; line-height: 1.4; }
 .fb-correct mark { background: color-mix(in srgb, var(--tomato) 25%, transparent); color: inherit; border-radius: 4px; padding: 0 2px; }
 .feedback.ok .fb-correct mark { background: color-mix(in srgb, var(--lemon) 45%, transparent); }
+.compare { margin-top: 14px; }
+.compare p { margin: 6px 0; }
+.compare-ref { font-size: 19px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.compare .btn { margin-top: 10px; }

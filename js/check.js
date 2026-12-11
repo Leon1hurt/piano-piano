@@ -91,7 +91,7 @@ function closeEnough(a, e) {
 /**
  * @returns {{ ok: boolean, note: string, marks: { w: string, ok: boolean }[] }}
  */
-export function checkDictation(input, expected) {
+export function checkDictation(input, expected, { wrongLabel = 'Не так услышано' } = {}) {
   const shown = String(expected).replace(/\s+/g, ' ').trim().split(' '); // слова как в оригинале (с заглавными и знаками)
   const exp = shown.map((w) => stripAccents(normalize(w)));
   const got = stripAccents(normalize(input)).split(' ').filter(Boolean);
@@ -110,13 +110,13 @@ export function checkDictation(input, expected) {
     if (closeEnough(got[i], exp[i])) {
       const doubles = got[i].replace(/(.)\1/g, '$1') === exp[i].replace(/(.)\1/g, '$1');
       const note = doubles
-        ? `Почти! Послушай двойную согласную: «${clean(shown[i])}».`
+        ? `Почти! Двойная согласная: «${clean(shown[i])}».`
         : `Почти! Опечатка в слове «${clean(shown[i])}».`;
       return { ok: true, note, marks };
     }
   }
   const words = bad.map((m) => `«${clean(m.w)}»`).join(', ');
-  return { ok: false, note: bad.length ? `Не так услышано: ${words}` : 'Есть лишние слова.', marks };
+  return { ok: false, note: bad.length ? `${wrongLabel}: ${words}` : 'Есть лишние слова.', marks };
 }
 
 const clean = (w) => w.replace(/[.,!?¿¡…;:«»"]/g, '');
@@ -141,4 +141,22 @@ function align(exp, got) {
     else j--;
   }
   return ok;
+}
+
+// ---------- Перевод с русского: проверка фразы ----------
+// Как диктант, но ещё прощаем местоимение-подлежащее: «Io sono Davide» = «Sono Davide».
+// Переводов бывает несколько — если ответ не совпал, пользователь сам может отметить «мой вариант тоже верный».
+const SUBJECT = /^(io|tu|lui|lei|noi|voi|loro)\s+/i;
+
+export function checkTranslation(input, expected) {
+  const opts = { wrongLabel: 'Сравни с эталоном' };
+  const res = checkDictation(input, expected, opts);
+  if (res.ok) return res;
+  const a = String(input).trim().replace(SUBJECT, '');
+  const e = String(expected).trim().replace(SUBJECT, '');
+  const bare = checkDictation(a, e, opts);
+  if (bare.ok) {
+    return { ...res, ok: true, note: [bare.note, 'Местоимение (io, tu, lui…) в итальянском можно не говорить.'].filter(Boolean).join(' ') };
+  }
+  return res;
 }

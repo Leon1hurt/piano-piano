@@ -10,7 +10,7 @@ import { dueCards, forecast, stats, addDays, today } from './srs.js';
 import { planToday, runSession, sessionCardHTML, plural } from './session.js';
 import { renderPath } from './ui/path.js';
 import { renderPhonetics, renderPhonLesson } from './ui/phonetics.js';
-import { renderListening, listeningCount } from './ui/listening.js';
+import { renderPractice, phraseCount } from './ui/practice.js';
 import { renderTopic } from './ui/topic.js';
 import { renderLesson } from './ui/lesson.js';
 import { renderReview } from './ui/review.js';
@@ -252,20 +252,27 @@ async function showReviewTab() {
       </div>
     </section>`;
 
-  // Аудирование
-  const phrases = await listeningCount();
+  // Тренировки на фразах: аудирование и перевод
+  const phrases = await phraseCount();
+  const ready = phrases >= 3;
   screenEl.insertAdjacentHTML('beforeend', `
     <section class="card my-entry">
-      <div><h2>🎧 Аудирование</h2><p>${phrases >= 3 ? `Диктант и понимание на слух · ${phrases} ${plural(phrases, 'фраза', 'фразы', 'фраз')} из пройденных уроков` : 'Появится после первых уроков'}</p></div>
-      ${phrases >= 3 ? '<button class="btn small" id="listen">10 фраз</button>' : ''}
-    </section>`);
-  const listenBtn = screenEl.querySelector('#listen');
-  if (listenBtn) listenBtn.onclick = () => {
-    app.classList.add('in-lesson');
-    animate();
-    renderListening(screenEl, { count: 10, close: () => showTab('review') });
-    window.scrollTo(0, 0);
-  };
+      <div><h2>🎧 Аудирование</h2><p>${ready ? 'Диктант и понимание на слух' : 'Появится после первых уроков'}</p></div>
+      ${ready ? '<button class="btn small" data-practice="listening">10 фраз</button>' : ''}
+    </section>
+    <section class="card my-entry">
+      <div><h2>✍️ Перевод</h2><p>${ready ? 'С русского на итальянский' : 'Появится после первых уроков'}</p></div>
+      ${ready ? '<button class="btn small" data-practice="translation">10 фраз</button>' : ''}
+    </section>
+    ${ready ? `<p class="muted center">Фразы — из пройденных уроков: сейчас их ${phrases}</p>` : ''}`);
+  screenEl.querySelectorAll('[data-practice]').forEach((b) => {
+    b.onclick = () => {
+      app.classList.add('in-lesson');
+      animate();
+      renderPractice(screenEl, { mode: b.dataset.practice, count: 10, close: () => showTab('review') });
+      window.scrollTo(0, 0);
+    };
+  });
 
   // Мои слова
   const mine = myWords().length;

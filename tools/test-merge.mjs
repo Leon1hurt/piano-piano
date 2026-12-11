@@ -41,7 +41,7 @@ const mac = {
   // Mac удалил «la spiaggia» после того, как она была добавлена, и добавил «il gelato»
   myWords: [{ it: 'il gelato', ru: 'мороженое', added: '2026-11-28', t: 160 }],
   deleted: { 'la spiaggia': 250 },
-  log: { '2026-11-28': { learned: 4, reviewed: 10, listened: 3, session: true } },
+  log: { '2026-11-28': { learned: 4, reviewed: 10, listened: 3, translated: 2, session: true } },
   settings: { sounds: true, plan: '1y' },
   settingsAt: 100,
   startDate: '2026-11-28',
@@ -56,7 +56,7 @@ assert.ok(m.srs['a0/01|grazie'] && m.srs['a0/03|io'], 'карточки с об�
 assert.ok(!m.srs['my|la spiaggia'], 'удалённое слово не воскресает (карточка)');
 assert.deepEqual(m.myWords.map((w) => w.it), ['il gelato'], 'удалённое слово не воскресает (список)');
 assert.ok(m.srs['my|il gelato'], 'новое слово с Mac на месте');
-assert.deepEqual(m.log['2026-11-28'], { learned: 4, reviewed: 20, listened: 3, session: true }, 'дневник — максимум');
+assert.deepEqual(m.log['2026-11-28'], { learned: 4, reviewed: 20, listened: 3, translated: 2, session: true }, 'дневник — максимум');
 assert.ok(m.log['2026-11-27'], 'день с iPhone не потерялся');
 assert.deepEqual(m.settings, { sounds: false, plan: '2y' }, 'настройки — более свежие (iPhone)');
 assert.equal(m.startDate, '2026-11-27', 'старт — самый ранний');

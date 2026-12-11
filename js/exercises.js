@@ -7,11 +7,12 @@
 //   pairs  — соединить пары на скорость
 //   dictation — диктант: фраза звучит по 🔊, пишешь, что услышал (аудирование)
 //   hear   — послушать фразу и выбрать перевод (аудирование)
+//   translate — перевести фразу с русского на итальянский (письменно)
 //
 // Каждое упражнение рисуется в контейнер и сообщает результат через api:
 //   api.done(ok, { correct, note, say }) — ответ дан (say — что можно послушать)
 //   api.lose()                     — ошибка внутри упражнения (только в парах)
-import { checkAnswer, checkDictation, normalize } from './check.js';
+import { checkAnswer, checkDictation, checkTranslation, normalize } from './check.js';
 import { esc } from './ui/util.js';
 import { sayButtons } from './speech.js';
 
@@ -35,20 +36,20 @@ export function makeExercises(words, drills = []) {
     .slice(0, 2)
     .forEach((w) => list.push({ type: 'build', word: w }));
 
-  // 3.5) диктант — 1 пример на слух
-  shuffle(words.filter(canDictate))
-    .slice(0, 1)
-    .forEach((w) => list.push({ type: 'dictation', word: w }));
+  // 3.5) диктант — 1 пример на слух, перевод с русского — 1 другой пример
+  const phrases = shuffle(words.filter(canDictate));
+  if (phrases[0]) list.push({ type: 'dictation', word: phrases[0] });
+  if (phrases[1]) list.push({ type: 'translate', word: phrases[1] });
 
-  // 4) вписать слово — 4 слова (не слишком длинные фразы)
+  // 4) вписать слово — 3 слова (не слишком длинные фразы)
   shuffle(words.filter((w) => normalize(w.it).split(' ').length <= 3))
-    .slice(0, 4)
+    .slice(0, 3)
     .forEach((w) => list.push({ type: 'type', word: w }));
 
   return list;
 }
 
-function canBuild(w) {
+export function canBuild(w) {
   if (!w.ex || w.ex.includes('—')) return false; // диалоги не собираем
   const n = w.ex.split(' ').length;
   return n >= 3 && n <= 8;
@@ -71,7 +72,7 @@ export function shuffle(arr) {
 
 // ---------- Рисуем упражнение ----------
 export function renderExercise(el, ex, pool, api) {
-  ({ choice, type, build, pairs, gap, dictation, hear })[ex.type](el, ex, pool, api);
+  ({ choice, type, build, pairs, gap, dictation, hear, translate })[ex.type](el, ex, pool, api);
 }
 
 // Выбор из 4 вариантов
@@ -362,5 +363,65 @@ function hear(el, ex, pool, api) {
       if (!ok) btn.classList.add('wrong');
       api.done(ok, { correct: w.exRu, note: `Звучало: ${w.ex}`, say: w.ex });
     };
+  });
+}
+
+// ---------- Перевод с русского ----------
+// Пишешь фразу по-итальянски. Совпало с эталоном (мягкая проверка) — верно.
+// Не совпало — показываем эталон и твой ответ рядом: переводов бывает несколько,
+// поэтому можно честно отметить «мой вариант тоже верный».
+function translate(el, ex, pool, api) {
+  const w = ex.word;
+  el.innerHTML = `
+    <p class="ex-task">✍️ Переведи на итальянский</p>
+    <div class="ex-prompt small">${esc(w.exRu)}</div>
+    <textarea class="answer-input dictation-input" id="answer" rows="2" lang="it"
+              autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"
+              placeholder="По-итальянски…"></textarea>
+    ${ACCENTS_HTML}
+    <button class="btn" id="check">Проверить</button>
+    <button class="link-btn" id="give-up">Не знаю — показать</button>
+    <div id="compare"></div>`;
+
+  const input = el.querySelector('#answer');
+  wireAccents(el, input);
+
+  const marked = (res) => res.marks.map((m) => (m.ok ? esc(m.w) : `<mark>${esc(m.w)}</mark>`)).join(' ');
+  const finish = (ok, res, note = res.note) => {
+    api.done(ok, { correctHtml: marked(res), label: 'Эталон', note, say: w.ex });
+  };
+  const lock = (cls) => {
+    input.disabled = true;
+    input.classList.add(cls);
+    ['#check', '#give-up', '.accents'].forEach((s) => el.querySelector(s)?.remove());
+  };
+
+  const submit = () => {
+    const text = input.value.trim();
+    if (!text) return input.focus();
+    const res = checkTranslation(text, w.ex);
+    if (res.ok) {
+      lock('right');
+      return finish(true, res);
+    }
+    // Не совпало: даём сравнить и решить самому
+    lock('wrong');
+    const box = el.querySelector('#compare');
+    box.innerHTML = `
+      <div class="card compare">
+        <p class="muted">Эталон:</p>
+        <p class="compare-ref"><b>${marked(res)}</b> ${sayButtons(w.ex, { small: true })}</p>
+        <p class="muted">Если твой перевод тоже правильный (другой порядок слов, синоним, «ты» вместо «Вы»), отметь это.</p>
+        <button class="btn secondary" id="wrong">Я ошибся</button>
+        <button class="link-btn" id="mine-ok">Мой вариант тоже верный ✓</button>
+      </div>`;
+    box.querySelector('#wrong').onclick = () => { box.innerHTML = ''; finish(false, res); };
+    box.querySelector('#mine-ok').onclick = () => { box.innerHTML = ''; finish(true, res, 'Засчитано по твоей отметке — запомни и вариант из эталона.'); };
+  };
+
+  el.querySelector('#check').onclick = submit;
+  el.querySelector('#give-up').onclick = () => { lock('wrong'); finish(false, checkTranslation('', w.ex)); };
+  input.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') { e.preventDefault(); submit(); }
   });
 }
