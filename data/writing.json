@@ -2,6 +2,27 @@
   "about": "Задания на письмо. Пишешь короткий текст по плану, приложение считает слова и отмечает, что из нужного уже есть. Проверка — кнопкой «Скопировать для проверки ИИ»: готовый запрос вставляешь в чат с Claude.",
   "tasks": [
     {
+      "id": "write/a1-05-famiglia",
+      "level": "A1",
+      "after": "a1/05-famiglia",
+      "emoji": "👨‍👩‍👧",
+      "title": "Моя семья",
+      "task": "Покажи итальянскому другу семейную фотографию и опиши свою семью в 5–7 предложениях.",
+      "plan": ["Сколько человек в твоей семье", "Кто они: имя, возраст, кем работают", "Где живут твои родные", "Кого ты видишь чаще всего"],
+      "phrases": [
+        { "it": "Nella mia famiglia siamo in…", "ru": "В моей семье нас…" },
+        { "it": "Mio padre si chiama… e fa…", "ru": "Моего папу зовут… он работает…" },
+        { "it": "Ho un fratello / una sorella.", "ru": "У меня есть брат / сестра." },
+        { "it": "I miei nonni abitano a…", "ru": "Мои бабушка с дедушкой живут в…" }
+      ],
+      "words": [30, 70],
+      "check": [
+        { "label": "Притяжательные: mio, mia, miei…", "any": ["mio", "mia", "miei", "mie"] },
+        { "label": "Члены семьи: padre, madre, fratello…", "any": ["padre", "madre", "papa", "mamma", "fratello", "sorella", "nonno", "nonna", "genitori", "figlio", "figlia", "moglie", "marito"] },
+        { "label": "Возраст: … anni", "any": ["anni"] }
+      ]
+    },
+    {
       "id": "write/a1-01-presentati",
       "level": "A1",
       "after": "a1/06-avere",
@@ -21,6 +42,27 @@
         { "label": "Как тебя зовут: mi chiamo / sono", "any": ["mi chiamo", "sono"] },
         { "label": "Возраст: ho … anni", "any": ["anni"] },
         { "label": "Причина: perché", "any": ["perche"] }
+      ]
+    },
+    {
+      "id": "write/a1-09-cibo",
+      "level": "A1",
+      "after": "a1/09-cibo",
+      "emoji": "🍽️",
+      "title": "Что я ем за день",
+      "task": "Расскажи, что ты обычно ешь и пьёшь в течение дня и какая твоя любимая еда.",
+      "plan": ["Что ты ешь на завтрак", "Где и что ты ешь на обед", "Что ты ешь на ужин", "Твоя любимая еда и что ты не любишь"],
+      "phrases": [
+        { "it": "A colazione mangio… e bevo…", "ru": "На завтрак я ем… и пью…" },
+        { "it": "A pranzo di solito…", "ru": "На обед обычно…" },
+        { "it": "Il mio piatto preferito è…", "ru": "Моё любимое блюдо…" },
+        { "it": "Non mi piace…", "ru": "Я не люблю…" }
+      ],
+      "words": [35, 80],
+      "check": [
+        { "label": "Приёмы пищи: colazione, pranzo, cena", "any": ["colazione", "pranzo", "cena"] },
+        { "label": "Глаголы: mangio, bevo", "any": ["mangio", "bevo"] },
+        { "label": "Вкусы: mi piace / non mi piace", "any": ["mi piace", "mi piacciono", "non mi piace"] }
       ]
     },
     {
@@ -45,6 +87,27 @@
       ]
     },
     {
+      "id": "write/a1-17-settimana",
+      "level": "A1",
+      "after": "a1/17-calendario",
+      "emoji": "📅",
+      "title": "Моя неделя",
+      "task": "Опиши свою обычную неделю: что ты делаешь в разные дни и как проводишь выходные.",
+      "plan": ["Что ты делаешь с понедельника по пятницу", "В какие дни у тебя что-то особенное (спорт, курсы)", "Что ты делаешь в субботу и воскресенье", "Твой любимый день недели и почему"],
+      "phrases": [
+        { "it": "Il lunedì lavoro / studio…", "ru": "По понедельникам я работаю / учусь…" },
+        { "it": "Il mercoledì vado in palestra.", "ru": "По средам я хожу в спортзал." },
+        { "it": "Il fine settimana…", "ru": "В выходные…" },
+        { "it": "Il mio giorno preferito è… perché…", "ru": "Мой любимый день… потому что…" }
+      ],
+      "words": [35, 80],
+      "check": [
+        { "label": "Дни недели с артиклем: il lunedì, la domenica…", "any": ["il lunedi", "il martedi", "il mercoledi", "il giovedi", "il venerdi", "il sabato", "la domenica"] },
+        { "label": "Выходные: il fine settimana / il weekend", "any": ["fine settimana", "weekend"] },
+        { "label": "Причина: perché", "any": ["perche"] }
+      ]
+    },
+    {
       "id": "write/a1-03-giornata",
       "level": "A1",
       "after": "a1/18-routine",
@@ -63,6 +126,69 @@
         { "label": "Возвратный глагол: mi sveglio, mi alzo, mi lavo…", "any": ["mi sveglio", "mi alzo", "mi lavo", "mi vesto", "mi riposo", "mi addormento", "mi preparo"] },
         { "label": "Время: alle…", "any": ["alle", "all'una", "a mezzogiorno"] },
         { "label": "Порядок: prima, poi, dopo", "any": ["prima", "poi", "dopo"] }
+      ]
+    },
+    {
+      "id": "write/a1-20-lavoro",
+      "level": "A1",
+      "after": "a1/20-lavoro",
+      "emoji": "💼",
+      "title": "Моя работа или учёба",
+      "task": "Напиши о своей работе или учёбе: что ты делаешь, где, с кем и нравится ли тебе.",
+      "plan": ["Кем ты работаешь или что изучаешь", "Где ты работаешь или учишься", "Твои коллеги или однокурсники", "Что тебе нравится и что не нравится"],
+      "phrases": [
+        { "it": "Faccio il / la… / Sono…", "ru": "Я работаю… / Я — …" },
+        { "it": "Lavoro in un'azienda / in un ufficio…", "ru": "Я работаю в компании / в офисе…" },
+        { "it": "I miei colleghi sono…", "ru": "Мои коллеги…" },
+        { "it": "Il mio lavoro è… ma…", "ru": "Моя работа… но…" }
+      ],
+      "words": [35, 80],
+      "check": [
+        { "label": "Профессия: faccio il/la…, sono…", "any": ["faccio il", "faccio la", "faccio l", "sono", "studio"] },
+        { "label": "Где: ufficio, azienda, università…", "any": ["ufficio", "azienda", "universita", "scuola", "negozio", "ospedale", "casa"] },
+        { "label": "Оценка: mi piace, interessante, difficile…", "any": ["mi piace", "non mi piace", "interessante", "difficile", "facile", "noioso", "bello"] }
+      ]
+    },
+    {
+      "id": "write/a1-23-stagione",
+      "level": "A1",
+      "after": "a1/23-meteo",
+      "emoji": "🌦️",
+      "title": "Погода и моё время года",
+      "task": "Расскажи, какая погода в твоём городе в разные времена года и какое время года ты любишь.",
+      "plan": ["Какая зима в твоём городе", "Какое лето", "Какая погода сегодня", "Твоё любимое время года и почему"],
+      "phrases": [
+        { "it": "D'inverno fa molto freddo e nevica.", "ru": "Зимой очень холодно и идёт снег." },
+        { "it": "D'estate fa caldo.", "ru": "Летом жарко." },
+        { "it": "Oggi c'è il sole / piove.", "ru": "Сегодня солнце / идёт дождь." },
+        { "it": "La mia stagione preferita è…", "ru": "Моё любимое время года —…" }
+      ],
+      "words": [35, 80],
+      "check": [
+        { "label": "Погода: fa caldo, fa freddo, piove, nevica…", "any": ["fa caldo", "fa freddo", "fa bel tempo", "fa brutto tempo", "piove", "nevica", "c'e il sole", "c'e vento"] },
+        { "label": "Времена года: inverno, estate…", "any": ["inverno", "estate", "primavera", "autunno"] },
+        { "label": "Причина: perché", "any": ["perche"] }
+      ]
+    },
+    {
+      "id": "write/a1-25-hobby",
+      "level": "A1",
+      "after": "a1/25-tempo-libero",
+      "emoji": "🎸",
+      "title": "Мои хобби",
+      "task": "Напиши, чем ты занимаешься в свободное время: спорт, музыка, кино, прогулки.",
+      "plan": ["Что ты любишь делать в свободное время", "Как часто и с кем", "Что тебе не нравится", "Что ты делаешь сегодня вечером"],
+      "phrases": [
+        { "it": "Nel tempo libero mi piace…", "ru": "В свободное время я люблю…" },
+        { "it": "Gioco a… / Suono…", "ru": "Я играю в… / Я играю на…" },
+        { "it": "Due volte alla settimana vado…", "ru": "Два раза в неделю я хожу…" },
+        { "it": "Stasera…", "ru": "Сегодня вечером…" }
+      ],
+      "words": [35, 80],
+      "check": [
+        { "label": "Нравится: mi piace / mi piacciono", "any": ["mi piace", "mi piacciono"] },
+        { "label": "Как часто: spesso, sempre, a volte, di solito…", "any": ["spesso", "sempre", "a volte", "di solito", "ogni", "volte alla settimana", "mai"] },
+        { "label": "С кем: con…", "any": ["con"] }
       ]
     },
     {
