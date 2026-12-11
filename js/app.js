@@ -12,6 +12,7 @@ import { renderPath } from './ui/path.js';
 import { renderPhonetics, renderPhonLesson } from './ui/phonetics.js';
 import { renderTexts, renderText, textsList } from './ui/reading.js';
 import { renderDialogues, renderDialogue, dialoguesList } from './ui/dialogues.js';
+import { renderWritingList, renderWriting, writingList } from './ui/writing.js';
 import { renderPractice, phraseCount } from './ui/practice.js';
 import { renderTopic } from './ui/topic.js';
 import { renderLesson } from './ui/lesson.js';
@@ -289,6 +290,17 @@ async function showReviewTab() {
       <button class="btn small" id="open-dialogues">${dOpen ? 'Слушать' : 'Открыть'}</button>
     </section>`);
   screenEl.querySelector('#open-dialogues').onclick = showDialogues;
+
+  // Письмо
+  const tasks = await writingList();
+  const wOpen = tasks.filter((x) => x.open).length;
+  const wDone = tasks.filter((x) => x.done).length;
+  screenEl.insertAdjacentHTML('beforeend', `
+    <section class="card my-entry">
+      <div><h2>📝 Письмо</h2><p>${wOpen ? `Тексты по плану + проверка ИИ · сдано ${wDone} из ${tasks.length}` : 'Первое задание — после темы «У меня есть»'}</p></div>
+      <button class="btn small" id="open-writing">${wOpen ? 'Писать' : 'Открыть'}</button>
+    </section>`);
+  screenEl.querySelector('#open-writing').onclick = showWritingList;
   screenEl.querySelectorAll('[data-practice]').forEach((b) => {
     b.onclick = () => {
       app.classList.add('in-lesson');
@@ -385,6 +397,21 @@ function showDialogue(d) {
   app.classList.add('in-lesson');
   animate();
   renderDialogue(screenEl, d, { close: showDialogues });
+  window.scrollTo(0, 0);
+}
+
+// Письмо: список заданий и задание
+function showWritingList() {
+  app.classList.remove('in-lesson');
+  animate();
+  renderWritingList(screenEl, { back: () => showTab('review'), openTask: showWriting });
+  window.scrollTo(0, 0);
+}
+
+function showWriting(task) {
+  app.classList.add('in-lesson');
+  animate();
+  renderWriting(screenEl, task, { close: showWritingList });
   window.scrollTo(0, 0);
 }
 

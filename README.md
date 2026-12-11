@@ -53,12 +53,14 @@ python3 -m http.server 8000
 | `js/ui/dialogues.js` | диалоги: реплики по одной, слово по нажатию, «сыграй роль», вопросы |
 | `data/texts/` | тексты для чтения по уровням (`a1.json`, `a2.json`) и общий словарь частых слов `dictionary.json` (им пользуются и диалоги) |
 | `data/dialogues/` | диалоги по уровням (`a1.json`, `a2.json`) |
+| `js/ui/writing.js` | письмо: задание по плану, счётчик слов, «Скопировать для проверки ИИ», черновики |
+| `data/writing.json` | задания на письмо |
 | `docs/program.md` | программа обучения к C1: график, аспекты, грамматика по уровням |
 | `data/a0/`, `data/a1/` | темы: слова, примеры, грамматика (один файл — одна тема) |
 | `icons/` | иконка: `icon.svg` — исходник, PNG сделаны из него |
 | `tools/make-icons.swift` | пересоздать PNG-иконки: `swift tools/make-icons.swift` |
 | `tools/check-content.py` | проверить контент: `python3 tools/check-content.py` |
-| `tools/check-texts.py` | проверить тексты и диалоги: каждое слово есть в словаре — `python3 tools/check-texts.py` |
+| `tools/check-texts.py` | проверить тексты, диалоги и задания на письмо: каждое слово есть в словаре — `python3 tools/check-texts.py` |
 
 ## Как устроен файл темы
 
@@ -94,4 +96,4 @@ git push
 
 ## Обновление на iPhone
 
-Изменил файлы — увеличь `VERSION` в `sw.js` (`v21` → `v22`). Тогда iPhone скачает новую версию.
+Изменил файлы — увеличь `VERSION` в `sw.js` (`v22` → `v23`). Тогда iPhone скачает новую версию.

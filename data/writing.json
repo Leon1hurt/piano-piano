@@ -1,0 +1,174 @@
+{
+  "about": "Задания на письмо. Пишешь короткий текст по плану, приложение считает слова и отмечает, что из нужного уже есть. Проверка — кнопкой «Скопировать для проверки ИИ»: готовый запрос вставляешь в чат с Claude.",
+  "tasks": [
+    {
+      "id": "write/a1-01-presentati",
+      "level": "A1",
+      "after": "a1/06-avere",
+      "emoji": "👋",
+      "title": "Расскажи о себе",
+      "task": "Ты знакомишься с итальянцами в языковом клубе. Напиши о себе 5–7 предложений.",
+      "plan": ["Как тебя зовут и сколько тебе лет", "Откуда ты и где живёшь", "Чем ты занимаешься (учёба, работа)", "Твоя семья или домашнее животное", "Почему ты учишь итальянский"],
+      "phrases": [
+        { "it": "Mi chiamo…", "ru": "Меня зовут…" },
+        { "it": "Ho … anni.", "ru": "Мне … лет." },
+        { "it": "Sono di Mosca, abito a…", "ru": "Я из Москвы, живу в…" },
+        { "it": "Studio / Lavoro come…", "ru": "Учусь / Работаю кем-то…" },
+        { "it": "Studio l'italiano perché…", "ru": "Я учу итальянский, потому что…" }
+      ],
+      "words": [30, 70],
+      "check": [
+        { "label": "Как тебя зовут: mi chiamo / sono", "any": ["mi chiamo", "sono"] },
+        { "label": "Возраст: ho … anni", "any": ["anni"] },
+        { "label": "Причина: perché", "any": ["perche"] }
+      ]
+    },
+    {
+      "id": "write/a1-02-casa",
+      "level": "A1",
+      "after": "a1/13-citta",
+      "emoji": "🏠",
+      "title": "Мой дом и мой район",
+      "task": "Друг из Италии собирается к тебе в гости. Опиши свою квартиру и что есть рядом с домом.",
+      "plan": ["Где ты живёшь: город, район", "Какая у тебя квартира: сколько комнат, какая она", "Что есть рядом: магазин, парк, метро…", "Что тебе нравится в твоём районе"],
+      "phrases": [
+        { "it": "Abito in un appartamento…", "ru": "Я живу в квартире…" },
+        { "it": "C'è / Ci sono…", "ru": "Есть… (один / несколько)" },
+        { "it": "Vicino a casa mia c'è…", "ru": "Рядом с моим домом есть…" },
+        { "it": "Mi piace molto…", "ru": "Мне очень нравится…" }
+      ],
+      "words": [35, 80],
+      "check": [
+        { "label": "Есть / имеется: c'è или ci sono", "any": ["c'e", "ci sono"] },
+        { "label": "Где: vicino, lontano, a destra…", "any": ["vicino", "lontano", "destra", "sinistra"] },
+        { "label": "Что нравится: mi piace / mi piacciono", "any": ["mi piace", "mi piacciono"] }
+      ]
+    },
+    {
+      "id": "write/a1-03-giornata",
+      "level": "A1",
+      "after": "a1/18-routine",
+      "emoji": "⏰",
+      "title": "Мой обычный день",
+      "task": "Опиши свой обычный будний день — от утра до вечера.",
+      "plan": ["Во сколько ты просыпаешься и что делаешь утром", "Учёба или работа: где и до скольки", "Что ты делаешь вечером", "Во сколько ложишься спать"],
+      "phrases": [
+        { "it": "Mi sveglio alle sette.", "ru": "Я просыпаюсь в семь." },
+        { "it": "Prima… poi… dopo…", "ru": "Сначала… потом… после…" },
+        { "it": "La sera di solito…", "ru": "Вечером обычно…" },
+        { "it": "Vado a letto alle…", "ru": "Я ложусь спать в…" }
+      ],
+      "words": [40, 90],
+      "check": [
+        { "label": "Возвратный глагол: mi sveglio, mi alzo, mi lavo…", "any": ["mi sveglio", "mi alzo", "mi lavo", "mi vesto", "mi riposo", "mi addormento", "mi preparo"] },
+        { "label": "Время: alle…", "any": ["alle", "all'una", "a mezzogiorno"] },
+        { "label": "Порядок: prima, poi, dopo", "any": ["prima", "poi", "dopo"] }
+      ]
+    },
+    {
+      "id": "write/a1-04-messaggio",
+      "level": "A1",
+      "after": "a1/26-modali",
+      "emoji": "💬",
+      "title": "Приглашение другу",
+      "task": "Напиши сообщение итальянскому другу: пригласи его в субботу куда-нибудь (кино, пицца, прогулка).",
+      "plan": ["Поздоровайся", "Предложи, что делать и куда пойти", "Скажи, когда и где встретиться", "Спроси, может ли он / хочет ли он"],
+      "phrases": [
+        { "it": "Ciao! Come stai?", "ru": "Привет! Как дела?" },
+        { "it": "Vuoi venire al cinema con me?", "ru": "Хочешь пойти со мной в кино?" },
+        { "it": "Possiamo vederci alle…", "ru": "Можем встретиться в…" },
+        { "it": "Fammi sapere!", "ru": "Дай знать!" }
+      ],
+      "words": [25, 60],
+      "check": [
+        { "label": "Приветствие: ciao / buongiorno", "any": ["ciao", "buongiorno", "salve"] },
+        { "label": "Модальный глагол: vuoi, puoi, possiamo…", "any": ["vuoi", "puoi", "possiamo", "vogliamo", "devo", "posso", "voglio"] },
+        { "label": "Когда: sabato", "any": ["sabato"] }
+      ]
+    },
+    {
+      "id": "write/a2-01-weekend",
+      "level": "A2",
+      "after": "a2/27-fine-settimana",
+      "emoji": "🌻",
+      "title": "Мои прошлые выходные",
+      "task": "Расскажи, как ты провёл прошлые выходные. Пиши в прошедшем времени (passato prossimo).",
+      "plan": ["Что ты делал в субботу", "С кем ты был и куда ходил", "Что ты делал в воскресенье", "Понравились ли тебе выходные и почему"],
+      "phrases": [
+        { "it": "Sabato mattina ho…", "ru": "В субботу утром я…" },
+        { "it": "Sono andato / andata a…", "ru": "Я пошёл / пошла в…" },
+        { "it": "Abbiamo mangiato…", "ru": "Мы ели…" },
+        { "it": "È stato un weekend…", "ru": "Это были … выходные" }
+      ],
+      "words": [50, 110],
+      "check": [
+        { "label": "Passato prossimo с avere: ho fatto, ho visto…", "any": ["ho", "abbiamo", "hai", "ha"] },
+        { "label": "Passato prossimo с essere: sono andato/a…", "any": ["sono andato", "sono andata", "siamo andati", "siamo andate", "sono stato", "sono stata", "sono uscito", "sono uscita", "sono tornato", "sono tornata"] },
+        { "label": "Дни: sabato, domenica", "any": ["sabato", "domenica"] }
+      ]
+    },
+    {
+      "id": "write/a2-02-infanzia",
+      "level": "A2",
+      "after": "a2/31-infanzia",
+      "emoji": "🧸",
+      "title": "Когда я был маленьким",
+      "task": "Опиши своё детство: где ты жил, какой был, во что играл. Используй imperfetto.",
+      "plan": ["Где ты жил в детстве", "Каким ты был ребёнком", "Во что и с кем ты играл", "Что ты любил и чего не любил"],
+      "phrases": [
+        { "it": "Da piccolo / piccola abitavo…", "ru": "В детстве я жил(а)…" },
+        { "it": "Ero un bambino molto…", "ru": "Я был очень … ребёнком" },
+        { "it": "Giocavo spesso a…", "ru": "Я часто играл(а) в…" },
+        { "it": "Mi piaceva / Non mi piaceva…", "ru": "Мне нравилось / не нравилось…" }
+      ],
+      "words": [50, 110],
+      "check": [
+        { "label": "В детстве: da piccolo / da bambino", "any": ["da piccolo", "da piccola", "da bambino", "da bambina", "quando ero"] },
+        { "label": "Imperfetto: ero, avevo, abitavo, giocavo…", "any": ["ero", "avevo", "abitavo", "giocavo", "andavo", "facevo", "era", "aveva", "mi piaceva"] },
+        { "label": "Как часто: spesso, sempre, ogni…", "any": ["spesso", "sempre", "ogni", "di solito", "a volte"] }
+      ]
+    },
+    {
+      "id": "write/a2-03-recensione",
+      "level": "A2",
+      "after": "a2/35-ristorante",
+      "emoji": "⭐",
+      "title": "Отзыв о ресторане",
+      "task": "Ты был в итальянском ресторане. Напиши отзыв для сайта с отзывами.",
+      "plan": ["Где и когда ты был, с кем", "Что вы заказали", "Как было: еда, официанты, цены", "Посоветуешь ли ты это место"],
+      "phrases": [
+        { "it": "Sono stato / stata da … con…", "ru": "Я был(а) в … с…" },
+        { "it": "Abbiamo ordinato…", "ru": "Мы заказали…" },
+        { "it": "Il cibo era buonissimo, ma…", "ru": "Еда была очень вкусной, но…" },
+        { "it": "Lo consiglio a tutti!", "ru": "Советую всем!" }
+      ],
+      "words": [50, 110],
+      "check": [
+        { "label": "Что заказали: ho / abbiamo ordinato, preso", "any": ["ordinato", "preso"] },
+        { "label": "Описание: era, erano (imperfetto)", "any": ["era", "erano"] },
+        { "label": "Совет: consiglio / non consiglio", "any": ["consiglio", "consigliamo"] }
+      ]
+    },
+    {
+      "id": "write/a2-04-futuro",
+      "level": "A2",
+      "after": "a2/39-progetti",
+      "emoji": "🚀",
+      "title": "Мои планы",
+      "task": "Напиши о своих планах на ближайший год и мечтах на будущее. Используй futuro semplice.",
+      "plan": ["Что ты будешь делать в этом году", "Куда ты поедешь", "О чём ты мечтаешь", "Каким будет твой итальянский через год"],
+      "phrases": [
+        { "it": "L'anno prossimo…", "ru": "В следующем году…" },
+        { "it": "Andrò / Farò / Studierò…", "ru": "Я поеду / сделаю / буду учить…" },
+        { "it": "Il mio sogno è…", "ru": "Моя мечта — …" },
+        { "it": "Spero di…", "ru": "Я надеюсь…" }
+      ],
+      "words": [50, 110],
+      "check": [
+        { "label": "Futuro: andrò, farò, studierò…", "any": ["andro", "faro", "studiero", "saro", "avro", "visitero", "lavorero", "parlero", "comprero", "imparero", "potro", "vorro"] },
+        { "label": "Когда: prossimo, tra…", "any": ["prossimo", "prossima", "tra", "fra"] },
+        { "label": "Мечта или надежда: sogno, spero", "any": ["sogno", "spero", "vorrei"] }
+      ]
+    }
+  ]
+}

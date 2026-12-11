@@ -95,9 +95,27 @@ for kind, text, sentences in items():
         if len(q.get("opts", [])) != 3 or len(set(q["opts"])) != 3:
             errors.append(f"{tid}: у вопроса «{q.get('q')}» должно быть 3 разных варианта")
 
+# Письмо: поля, тема after, у проверок есть варианты (строчными, без ударений)
+writing = json.loads((ROOT / "data" / "writing.json").read_text(encoding="utf-8"))["tasks"]
+if "data/writing.json" not in sw:
+    errors.append("writing.json: нет в списке FILES в sw.js")
+for t in writing:
+    for key in ("id", "level", "after", "emoji", "title", "task", "plan", "phrases", "words", "check"):
+        if key not in t:
+            errors.append(f"{t.get('id')}: нет поля {key}")
+    if t.get("after") not in topics:
+        errors.append(f"{t.get('id')}: тема after={t.get('after')!r} не найдена")
+    if t["id"] in ids:
+        errors.append(f"{t['id']}: повтор id")
+    ids.add(t["id"])
+    for c in t.get("check", []):
+        for w in c.get("any", []):
+            if w != w.lower() or re.search(r"[àèéìòù]", w):
+                errors.append(f"{t['id']}: вариант проверки «{w}» должен быть строчными и без ударений")
+
 if errors:
     print("❌ Найдены ошибки:")
     for e in errors:
         print("  -", e)
     raise SystemExit(1)
-print(f"✅ Всё в порядке: {total_texts} текстов, {total_dialogues} диалогов, {total_words} слов — все есть в словаре.")
+print(f"✅ Всё в порядке: {total_texts} текстов, {total_dialogues} диалогов, {len(writing)} заданий на письмо, {total_words} слов — все есть в словаре.")

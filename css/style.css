@@ -986,3 +986,34 @@ button { font: inherit; color: inherit; }
 .dlg-next { margin-top: 16px; }
 .dlg-next .btn { margin: 0; }
 #ex .ex-task .muted { font-weight: 600; }
+
+/* ---------- Письмо ---------- */
+.writing { margin-top: 14px; }
+.w-task { font-weight: 700; margin: 12px 0 6px; }
+.w-plan { margin: 0; padding-left: 22px; color: var(--muted); font-weight: 600; }
+.w-plan li { margin: 3px 0; }
+.w-phrases, .w-fixed { margin-top: 12px; }
+.w-phrases summary, .w-fixed summary { cursor: pointer; font-weight: 800; color: var(--sky); }
+.w-phrases ul { list-style: none; padding: 0; margin: 8px 0 0; }
+.w-phrases li { padding: 6px 0; border-bottom: 1px solid var(--line); }
+.w-phrases li:last-child { border-bottom: 0; }
+.w-phrases .say { margin: 0 0 0 6px; vertical-align: middle; }
+.w-phrases small { color: var(--muted); font-weight: 600; }
+.essay {
+  width: 100%; box-sizing: border-box; resize: vertical;
+  font: inherit; font-size: 18px; line-height: 1.5;
+  padding: 12px 14px; border: 2px solid var(--line); border-radius: 14px;
+  background: var(--card); color: var(--text);
+}
+.essay:focus { outline: none; border-color: var(--sky); }
+.essay.small { font-size: 15px; margin-top: 10px; }
+.w-count { font-weight: 800; color: var(--muted); margin: 10px 0 0; }
+.w-count.ok { color: var(--basil-dark); }
+.w-count.over { color: var(--tomato-dark); }
+.w-check { list-style: none; padding: 0; margin: 8px 0 0; color: var(--muted); font-weight: 600; }
+.w-check li { margin: 4px 0; }
+.w-check li.ok { color: var(--basil-dark); }
+.w-copied { font-weight: 700; color: var(--basil-dark); margin: 10px 0 0; }
+#done:disabled { opacity: 0.5; }
+.card .accents { gap: 6px; }
+.card .accent { min-width: 0; flex: 1; }

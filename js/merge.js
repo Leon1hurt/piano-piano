@@ -24,6 +24,8 @@ export function merge(a = {}, b = {}) {
     myWords: mergeWords(a.myWords, b.myWords, deleted),
     deleted,
     log: mergeLog(a.log, b.log),
+    // Письмо: у каждого задания — более свежая правка
+    writing: mergeNewest(a.writing, b.writing),
     // Настройки — с того устройства, где их меняли позже
     ...((b.settingsAt || 0) > (a.settingsAt || 0)
       ? { settings: { ...a.settings, ...b.settings }, settingsAt: b.settingsAt }
@@ -33,6 +35,12 @@ export function merge(a = {}, b = {}) {
   // День первого урока — самый ранний
   const starts = [a.startDate, b.startDate].filter(Boolean).sort();
   if (starts.length) out.startDate = starts[0];
+  return out;
+}
+
+function mergeNewest(a = {}, b = {}) {
+  const out = { ...a };
+  for (const [k, v] of Object.entries(b)) if (!out[k] || (v.t || 0) > (out[k].t || 0)) out[k] = v;
   return out;
 }
 
@@ -90,6 +98,7 @@ function mergeLog(a = {}, b = {}) {
       translated: Math.max(x.translated || 0, y.translated || 0),
       read: Math.max(x.read || 0, y.read || 0),
       dialogs: Math.max(x.dialogs || 0, y.dialogs || 0),
+      written: Math.max(x.written || 0, y.written || 0),
       session: Boolean(x.session || y.session),
     };
   }

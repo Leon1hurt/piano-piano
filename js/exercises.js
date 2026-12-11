@@ -282,13 +282,13 @@ export function fillGap(q, a) {
 }
 
 // ---------- Кнопки букв с ударением (для полей ввода) ----------
-const ACCENTS_HTML = `
+export const ACCENTS_HTML = `
     <div class="accents">
       ${['à', 'è', 'é', 'ì', 'ò', 'ù', "'"].map((c) => `<button class="accent" type="button">${c}</button>`).join('')}
     </div>`;
 
 // Кнопки с буквами с ударением — вставляют букву туда, где курсор
-function wireAccents(el, input) {
+export function wireAccents(el, input) {
   el.querySelectorAll('.accent').forEach((b) => {
     b.onpointerdown = (e) => e.preventDefault(); // не убирать фокус (и клавиатуру) с поля
     b.onclick = () => {
