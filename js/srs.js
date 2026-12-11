@@ -65,7 +65,7 @@ const keyOf = (topicId, it) => `${topicId}|${it}`;
  */
 export function addNewWords(topicId, words, hardWords = new Set()) {
   const srs = data().srs;
-  data().startDate ??= today(); // день первого урока — старт плана к B2
+  data().startDate ??= today(); // день первого урока — старт плана к C1
   let added = 0;
   for (const w of words) {
     const key = keyOf(topicId, w.it);

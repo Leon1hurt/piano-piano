@@ -4,7 +4,7 @@ import { data, getSetting } from '../storage.js';
 import { stats, today } from '../srs.js';
 import {
   currentStreak, bestStreak, studiedToday, thisWeek,
-  wordsKnown, milestones, scheduleStatus, currentPhase, learnedSeries, LEVELS, B2_WORDS,
+  wordsKnown, milestones, scheduleStatus, currentPhase, learnedSeries, LEVELS, GOAL_WORDS, PLANS, planId,
 } from '../progress.js';
 import { plural } from '../session.js';
 
@@ -36,16 +36,16 @@ export async function renderProgress(el) {
     </section>
 
     <section class="card">
-      <div class="row-between"><h2>Путь к B2</h2><span class="pill">Сейчас: ${level}</span></div>
-      <p>Знаю слов: <b>${words}</b> из ~${B2_WORDS}</p>
+      <div class="row-between"><h2>Путь к C1</h2><span class="pill">Сейчас: ${level}</span></div>
+      <p>Знаю слов: <b>${words}</b> из ~${GOAL_WORDS}</p>
       ${levelBar(words)}
     </section>
 
     ${started ? scheduleCard() : `
       <section class="card">
         <h2>График</h2>
-        <p>Пройди первый урок — и с этого дня начнётся твой план к B2
-           (${getSetting('plan') === '1y' ? 'за 1 год' : 'за 2 года'}).</p>
+        <p>Пройди первый урок — и с этого дня начнётся твой план к C1
+           (за ${PLANS[planId()].name}).</p>
       </section>`}
 
     <section class="card">
@@ -59,14 +59,14 @@ export async function renderProgress(el) {
     </section>`;
 }
 
-// Полоса A1 → A2 → B1 → B2 по числу слов
+// Полоса A1 → A2 → B1 → B2 → C1 по числу слов
 function levelBar(words) {
-  const pct = Math.min(100, (words / B2_WORDS) * 100);
+  const pct = Math.min(100, (words / GOAL_WORDS) * 100);
   return `
     <div class="level-track">
       <div class="level-fill" style="width:${pct}%"></div>
       ${LEVELS.map((l) => `
-        <div class="level-mark ${words >= l.words ? 'reached' : ''}" style="left:${(l.words / B2_WORDS) * 100}%">
+        <div class="level-mark ${words >= l.words ? 'reached' : ''}" style="left:${(l.words / GOAL_WORDS) * 100}%">
           <span>${l.id}</span><small>${l.words}</small>
         </div>`).join('')}
     </div>`;
@@ -101,7 +101,7 @@ function scheduleCard() {
             <small>${fmtDate(m.date)}</small>
           </li>`).join('')}
       </ul>
-      <p class="muted">План: ${getSetting('plan') === '1y' ? '1 год' : '2 года'} · изменить можно в ⚙️ Настройках</p>
+      <p class="muted">План: ${PLANS[planId()].name} · изменить можно в ⚙️ Настройках</p>
     </section>`;
 }
 

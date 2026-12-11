@@ -1,4 +1,4 @@
-// ============ Прогресс: серия дней и график к B2 ============
+// ============ Прогресс: серия дней и график к C1 ============
 import { data, getSetting } from './storage.js';
 import { today, addDays } from './srs.js';
 
@@ -48,17 +48,28 @@ export function thisWeek() {
   });
 }
 
-// ---------- План к B2 ----------
-// Этапы и цели по словам (из плана в CLAUDE.md).
-// Длительность этапов в месяцах: план на 2 года — 4 + 5 + 7 + 9 = 25 месяцев (дек 2026 – дек 2028).
-// План на 1 год — те же доли, но вдвое быстрее.
+// ---------- План к C1 («свободно владею») ----------
+// Программа — в docs/program.md (модель языкового вуза).
+// Длительность этапов в месяцах: основной план — 4 + 5 + 7 + 9 + 11 = 36 месяцев (дек 2026 – дек 2029).
 export const LEVELS = [
-  { id: 'A1', words: 600,  months: 4, adds: 'базовые фразы, presente, essere/avere, артикли' },
-  { id: 'A2', words: 1300, months: 5, adds: 'passato prossimo, imperfetto, futuro, предлоги' },
-  { id: 'B1', words: 2300, months: 7, adds: 'condizionale, congiuntivo presente, тексты и диалоги' },
-  { id: 'B2', words: 3750, months: 9, adds: 'все формы congiuntivo, passato remoto, сложные тексты' },
+  { id: 'A1', words: 600,  months: 4,  adds: 'базовые фразы, presente, essere/avere, артикли' },
+  { id: 'A2', words: 1300, months: 5,  adds: 'passato prossimo, imperfetto, futuro, предлоги' },
+  { id: 'B1', words: 2300, months: 7,  adds: 'condizionale, congiuntivo presente, тексты и диалоги' },
+  { id: 'B2', words: 3750, months: 9,  adds: 'все формы congiuntivo, passato remoto, сложные тексты' },
+  { id: 'C1', words: 5500, months: 11, adds: 'свободная речь, оттенки смысла, пресса, литература, перевод' },
 ];
-export const B2_WORDS = LEVELS[LEVELS.length - 1].words;
+export const GOAL_WORDS = LEVELS[LEVELS.length - 1].words;
+
+// Планы: основной — 3 года (~6–7 ч в неделю), интенсив — те же этапы за 2 года (~9–10 ч в неделю).
+export const PLANS = {
+  c1: { name: '3 года', hint: '~6–7 ч в неделю', speed: 1 },
+  fast: { name: '2 года', hint: 'интенсив, ~9–10 ч в неделю', speed: 25 / 36 },
+};
+
+/** Выбранный план. Старые значения ('2y', '1y') превращаются в основной план. */
+export function planId() {
+  return PLANS[getSetting('plan')] ? getSetting('plan') : 'c1';
+}
 
 const DAYS_IN_MONTH = 30.44;
 
@@ -70,7 +81,7 @@ export function wordsKnown() {
 /** Даты окончания этапов по выбранному плану */
 export function milestones() {
   const start = data().startDate || today();
-  const speed = getSetting('plan') === '1y' ? 0.5 : 1;
+  const speed = PLANS[planId()].speed;
   let offset = 0;
   return LEVELS.map((l) => {
     offset += l.months * DAYS_IN_MONTH * speed;
@@ -94,7 +105,7 @@ export function expectedWords(date = today()) {
     prevDate = m.date;
     prevWords = m.words;
   }
-  return B2_WORDS;
+  return GOAL_WORDS;
 }
 
 /** Текущий этап по плану (тот, что идёт сейчас) */

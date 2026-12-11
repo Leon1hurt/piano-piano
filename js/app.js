@@ -4,7 +4,7 @@ import { loadCourse } from './content.js';
 import { playCorrect } from './sound.js';
 import { isSupported, italianVoices, voicesReady, sayButtons, speak, setVoice } from './speech.js';
 import { esc } from './ui/util.js';
-import { currentStreak, studiedToday } from './progress.js';
+import { currentStreak, studiedToday, PLANS, planId } from './progress.js';
 import { renderProgress } from './ui/progress.js';
 import { dueCards, forecast, stats, addDays, today } from './srs.js';
 import { planToday, runSession, sessionCardHTML, plural } from './session.js';
@@ -46,10 +46,10 @@ function showSettings() {
       </label>
     </section>
     <section class="card">
-      <h2>🎯 План к B2</h2>
+      <h2>🎯 План к C1</h2>
       <div class="segmented" id="plan">
-        <button data-plan="2y" class="${getSetting('plan') !== '1y' ? 'on' : ''}">2 года<small>~5–6 ч в неделю</small></button>
-        <button data-plan="1y" class="${getSetting('plan') === '1y' ? 'on' : ''}">1 год<small>вдвое быстрее</small></button>
+        ${Object.entries(PLANS).map(([id, p]) => `
+          <button data-plan="${id}" class="${planId() === id ? 'on' : ''}">${p.name}<small>${p.hint}</small></button>`).join('')}
       </div>
       <p class="muted" style="margin-top:10px">От плана зависит, иду ли я по графику, на вкладке «Прогресс».</p>
     </section>
