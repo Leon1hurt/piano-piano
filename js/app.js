@@ -11,6 +11,7 @@ import { planToday, runSession, sessionCardHTML, plural } from './session.js';
 import { renderPath } from './ui/path.js';
 import { renderPhonetics, renderPhonLesson } from './ui/phonetics.js';
 import { renderTexts, renderText, textsList } from './ui/reading.js';
+import { renderDialogues, renderDialogue, dialoguesList } from './ui/dialogues.js';
 import { renderPractice, phraseCount } from './ui/practice.js';
 import { renderTopic } from './ui/topic.js';
 import { renderLesson } from './ui/lesson.js';
@@ -277,6 +278,17 @@ async function showReviewTab() {
       <button class="btn small" id="open-texts">${open ? 'Читать' : 'Открыть'}</button>
     </section>`);
   screenEl.querySelector('#open-texts').onclick = showTexts;
+
+  // Диалоги
+  const dlgs = await dialoguesList();
+  const dOpen = dlgs.filter((x) => x.open).length;
+  const dDone = dlgs.filter((x) => x.done).length;
+  screenEl.insertAdjacentHTML('beforeend', `
+    <section class="card my-entry">
+      <div><h2>💬 Диалоги</h2><p>${dOpen ? `Сценки из жизни · пройдено ${dDone} из ${dlgs.length}` : 'Первый диалог — после темы «Вопросы»'}</p></div>
+      <button class="btn small" id="open-dialogues">${dOpen ? 'Слушать' : 'Открыть'}</button>
+    </section>`);
+  screenEl.querySelector('#open-dialogues').onclick = showDialogues;
   screenEl.querySelectorAll('[data-practice]').forEach((b) => {
     b.onclick = () => {
       app.classList.add('in-lesson');
@@ -358,6 +370,21 @@ function showText(text) {
   app.classList.add('in-lesson');
   animate();
   renderText(screenEl, text, { close: showTexts });
+  window.scrollTo(0, 0);
+}
+
+// Диалоги: список и диалог
+function showDialogues() {
+  app.classList.remove('in-lesson');
+  animate();
+  renderDialogues(screenEl, { back: () => showTab('review'), openDialogue: showDialogue });
+  window.scrollTo(0, 0);
+}
+
+function showDialogue(d) {
+  app.classList.add('in-lesson');
+  animate();
+  renderDialogue(screenEl, d, { close: showDialogues });
   window.scrollTo(0, 0);
 }
 

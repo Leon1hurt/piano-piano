@@ -957,3 +957,32 @@ button { font: inherit; color: inherit; }
 .sheet-form { color: var(--muted); font-weight: 600; margin: 4px 0 0; }
 .word-sheet .btn { margin-top: 14px; width: 100%; }
 .sheet-added { color: var(--basil-dark); font-weight: 700; margin: 14px 0 0; }
+
+/* ---------- Диалоги ---------- */
+.dialogue { margin-top: 14px; }
+.dlg-situation { margin: 10px 0 0; font-weight: 600; }
+.chat { display: flex; flex-direction: column; gap: 10px; margin-top: 12px; }
+.bubble {
+  max-width: 88%; align-self: flex-start;
+  background: color-mix(in srgb, var(--sky) 12%, var(--card));
+  border: 2px solid color-mix(in srgb, var(--sky) 30%, transparent);
+  border-radius: 18px 18px 18px 6px; padding: 10px 14px;
+  animation: sheet-up 0.18s ease-out;
+}
+.bubble.mine {
+  align-self: flex-end;
+  background: color-mix(in srgb, var(--basil) 12%, var(--card));
+  border-color: color-mix(in srgb, var(--basil) 30%, transparent);
+  border-radius: 18px 18px 6px 18px;
+}
+@keyframes bubble-in { from { opacity: 0; transform: translateY(8px); } }
+.bubble { animation-name: bubble-in; }
+.bubble-who { font-size: 14px; font-weight: 800; color: var(--muted); }
+.bubble-it { font-size: 19px; line-height: 1.5; margin: 2px 0 0; }
+.bubble-tools { display: flex; align-items: center; gap: 10px; margin-top: 6px; }
+.bubble-tools .say { margin: 0; }
+.bubble-tools .link-btn { margin: 0; font-size: 14px; }
+.bubble-ru { color: var(--muted); font-size: 15px; margin: 6px 0 0; }
+.dlg-next { margin-top: 16px; }
+.dlg-next .btn { margin: 0; }
+#ex .ex-task .muted { font-weight: 600; }

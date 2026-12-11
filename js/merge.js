@@ -89,6 +89,7 @@ function mergeLog(a = {}, b = {}) {
       listened: Math.max(x.listened || 0, y.listened || 0),
       translated: Math.max(x.translated || 0, y.translated || 0),
       read: Math.max(x.read || 0, y.read || 0),
+      dialogs: Math.max(x.dialogs || 0, y.dialogs || 0),
       session: Boolean(x.session || y.session),
     };
   }

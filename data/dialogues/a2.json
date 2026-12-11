@@ -1,0 +1,845 @@
+{
+  "level": "A2",
+  "dialogues": [
+    {
+      "id": "dlg/a2-01-mercato",
+      "title": "На рынке",
+      "titleIt": "Al banco della frutta",
+      "emoji": "🍅",
+      "after": "a2/33-spesa",
+      "situation": "Покупатель на рынке выбирает овощи и фрукты.",
+      "speakers": {
+        "A": {
+          "name": "Fruttivendolo",
+          "emoji": "👨‍🌾"
+        },
+        "B": {
+          "name": "Cliente",
+          "emoji": "🛍️"
+        }
+      },
+      "me": "B",
+      "lines": [
+        {
+          "who": "A",
+          "it": "Buongiorno! Cosa le do oggi?",
+          "ru": "Доброе утро! Что вам сегодня дать?"
+        },
+        {
+          "who": "B",
+          "it": "Buongiorno. Vorrei un chilo di pomodori, per favore.",
+          "ru": "Доброе утро. Я бы хотел килограмм помидоров, пожалуйста."
+        },
+        {
+          "who": "A",
+          "it": "Questi sono freschissimi, arrivano dalla Sicilia. Altro?",
+          "ru": "Эти очень свежие, они с Сицилии. Что-нибудь ещё?"
+        },
+        {
+          "who": "B",
+          "it": "Sì, mezzo chilo di carote e una cipolla.",
+          "ru": "Да, полкило моркови и одну луковицу."
+        },
+        {
+          "who": "A",
+          "it": "Ecco qua. Le pesche sono in offerta, sono molto mature e dolci.",
+          "ru": "Вот, пожалуйста. Персики по акции, они очень спелые и сладкие."
+        },
+        {
+          "who": "B",
+          "it": "Allora ne prendo quattro. Avete anche l'aglio?",
+          "ru": "Тогда возьму четыре. А чеснок у вас есть?"
+        },
+        {
+          "who": "A",
+          "it": "Purtroppo è finito. Lo trova dal mio vicino, al banco accanto.",
+          "ru": "К сожалению, закончился. Найдёте у моего соседа, за соседним прилавком."
+        },
+        {
+          "who": "B",
+          "it": "Va bene, basta così. Quant'è?",
+          "ru": "Хорошо, это всё. Сколько с меня?"
+        },
+        {
+          "who": "A",
+          "it": "Sono sette euro e quaranta.",
+          "ru": "Семь евро сорок."
+        },
+        {
+          "who": "B",
+          "it": "Ecco dieci euro.",
+          "ru": "Вот десять евро."
+        },
+        {
+          "who": "A",
+          "it": "E questo è il resto: due euro e sessanta. Grazie e alla prossima!",
+          "ru": "А это сдача: два евро шестьдесят. Спасибо и до следующего раза!"
+        }
+      ],
+      "gloss": {
+        "chilo": {
+          "l": "il chilo",
+          "ru": "килограмм"
+        },
+        "pomodori": {
+          "l": "il pomodoro",
+          "ru": "помидор",
+          "f": "мн. ч."
+        },
+        "freschissimi": {
+          "l": "fresco",
+          "ru": "свежий",
+          "f": "мн. ч.: очень свежие"
+        },
+        "arrivano": {
+          "l": "arrivare",
+          "ru": "приходить, прибывать",
+          "f": "они приходят, они (родом) из"
+        },
+        "sicilia": {
+          "l": "la Sicilia",
+          "ru": "Сицилия"
+        },
+        "mezzo": {
+          "ru": "половина; mezzo chilo — полкило"
+        },
+        "carote": {
+          "l": "la carota",
+          "ru": "морковь",
+          "f": "мн. ч."
+        },
+        "cipolla": {
+          "l": "la cipolla",
+          "ru": "лук, луковица"
+        },
+        "qua": {
+          "ru": "здесь; ecco qua — вот, пожалуйста"
+        },
+        "pesche": {
+          "l": "la pesca",
+          "ru": "персик",
+          "f": "мн. ч."
+        },
+        "offerta": {
+          "l": "l'offerta",
+          "ru": "предложение; in offerta — по акции"
+        },
+        "mature": {
+          "l": "maturo",
+          "ru": "спелый",
+          "f": "ж. р. мн. ч."
+        },
+        "dolci": {
+          "l": "dolce",
+          "ru": "сладкий",
+          "f": "мн. ч."
+        },
+        "aglio": {
+          "l": "l'aglio",
+          "ru": "чеснок"
+        },
+        "finito": {
+          "l": "finire",
+          "ru": "заканчивать(ся)",
+          "f": "закончился"
+        },
+        "trova": {
+          "l": "trovare",
+          "ru": "находить",
+          "f": "Вы найдёте"
+        },
+        "banco": {
+          "l": "il banco",
+          "ru": "прилавок"
+        },
+        "accanto": {
+          "ru": "рядом, соседний"
+        },
+        "basta": {
+          "l": "bastare",
+          "ru": "хватать",
+          "f": "хватит; basta così — это всё"
+        },
+        "resto": {
+          "l": "il resto",
+          "ru": "сдача; остаток"
+        },
+        "prossima": {
+          "l": "prossimo",
+          "ru": "следующий",
+          "f": "ж. р.; alla prossima — до следующего раза"
+        }
+      },
+      "questions": [
+        {
+          "q": "Откуда помидоры?",
+          "opts": [
+            "С Сицилии",
+            "Из Тосканы",
+            "Из теплицы рядом"
+          ]
+        },
+        {
+          "q": "Почему покупатель взял персики?",
+          "opts": [
+            "Они по акции и спелые",
+            "Их попросила жена",
+            "Других фруктов не было"
+          ]
+        },
+        {
+          "q": "Сколько сдачи он получил?",
+          "opts": [
+            "2,60 евро",
+            "7,40 евро",
+            "3 евро"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg/a2-02-medico",
+      "title": "У врача",
+      "titleIt": "Dal medico",
+      "emoji": "🩺",
+      "after": "a2/37-dal-medico",
+      "situation": "Пациент приходит к врачу с простудой.",
+      "speakers": {
+        "A": {
+          "name": "Dottoressa",
+          "emoji": "👩‍⚕️"
+        },
+        "B": {
+          "name": "Paziente",
+          "emoji": "🤒"
+        }
+      },
+      "me": "B",
+      "lines": [
+        {
+          "who": "A",
+          "it": "Buongiorno, si accomodi. Mi dica, cosa si sente?",
+          "ru": "Здравствуйте, садитесь. Рассказывайте, что вы чувствуете?"
+        },
+        {
+          "who": "B",
+          "it": "Da tre giorni ho mal di testa e tossisco molto.",
+          "ru": "Уже три дня у меня болит голова и я сильно кашляю."
+        },
+        {
+          "who": "A",
+          "it": "Ha anche la febbre?",
+          "ru": "У вас ещё и температура?"
+        },
+        {
+          "who": "B",
+          "it": "Sì, ieri sera avevo trentotto.",
+          "ru": "Да, вчера вечером было тридцать восемь."
+        },
+        {
+          "who": "A",
+          "it": "Vediamo… Le misuro la pressione. È normale. Respiri profondamente.",
+          "ru": "Посмотрим… Измерю вам давление. Нормальное. Дышите глубоко."
+        },
+        {
+          "who": "B",
+          "it": "È grave, dottoressa?",
+          "ru": "Это серьёзно, доктор?"
+        },
+        {
+          "who": "A",
+          "it": "No, non si preoccupi. È solo un'influenza.",
+          "ru": "Нет, не волнуйтесь. Это просто грипп."
+        },
+        {
+          "who": "B",
+          "it": "Meno male! Devo prendere qualcosa?",
+          "ru": "Слава богу! Мне нужно что-то принимать?"
+        },
+        {
+          "who": "A",
+          "it": "Le scrivo la ricetta: uno sciroppo per la tosse, due volte al giorno.",
+          "ru": "Я выпишу вам рецепт: сироп от кашля, два раза в день."
+        },
+        {
+          "who": "B",
+          "it": "Posso andare al lavoro?",
+          "ru": "Можно мне ходить на работу?"
+        },
+        {
+          "who": "A",
+          "it": "Meglio di no. Resti a casa qualche giorno e beva molta acqua.",
+          "ru": "Лучше не надо. Побудьте дома несколько дней и пейте много воды."
+        },
+        {
+          "who": "B",
+          "it": "Va bene, grazie mille. Arrivederci!",
+          "ru": "Хорошо, большое спасибо. До свидания!"
+        }
+      ],
+      "gloss": {
+        "accomodi": {
+          "l": "accomodarsi",
+          "ru": "располагаться",
+          "f": "si accomodi — садитесь, проходите"
+        },
+        "mal": {
+          "l": "il male",
+          "ru": "боль; mal di testa — головная боль"
+        },
+        "testa": {
+          "l": "la testa",
+          "ru": "голова"
+        },
+        "tossisco": {
+          "l": "tossire",
+          "ru": "кашлять",
+          "f": "я кашляю"
+        },
+        "febbre": {
+          "l": "la febbre",
+          "ru": "температура, жар"
+        },
+        "avevo": {
+          "l": "avere",
+          "ru": "иметь",
+          "f": "imperfetto: у меня было"
+        },
+        "trentotto": {
+          "ru": "тридцать восемь"
+        },
+        "vediamo": {
+          "l": "vedere",
+          "ru": "видеть",
+          "f": "посмотрим"
+        },
+        "misuro": {
+          "l": "misurare",
+          "ru": "измерять",
+          "f": "я измеряю"
+        },
+        "pressione": {
+          "l": "la pressione",
+          "ru": "давление"
+        },
+        "normale": {
+          "ru": "нормальный"
+        },
+        "respiri": {
+          "l": "respirare",
+          "ru": "дышать",
+          "f": "дышите (на «Вы»)"
+        },
+        "profondamente": {
+          "ru": "глубоко"
+        },
+        "grave": {
+          "ru": "серьёзный, тяжёлый"
+        },
+        "dottoressa": {
+          "l": "la dottoressa",
+          "ru": "доктор (женщина)"
+        },
+        "preoccupi": {
+          "l": "preoccuparsi",
+          "ru": "волноваться",
+          "f": "non si preoccupi — не волнуйтесь"
+        },
+        "un'": {
+          "l": "una",
+          "ru": "неопределённый артикль ж. р. перед гласной"
+        },
+        "influenza": {
+          "l": "l'influenza",
+          "ru": "грипп"
+        },
+        "scrivo": {
+          "l": "scrivere",
+          "ru": "писать",
+          "f": "я пишу"
+        },
+        "ricetta": {
+          "l": "la ricetta",
+          "ru": "рецепт"
+        },
+        "sciroppo": {
+          "l": "lo sciroppo",
+          "ru": "сироп"
+        },
+        "tosse": {
+          "l": "la tosse",
+          "ru": "кашель"
+        },
+        "volte": {
+          "l": "la volta",
+          "ru": "раз",
+          "f": "мн. ч.; due volte al giorno — два раза в день"
+        },
+        "meglio": {
+          "ru": "лучше"
+        },
+        "resti": {
+          "l": "restare",
+          "ru": "оставаться",
+          "f": "оставайтесь (на «Вы»)"
+        },
+        "beva": {
+          "l": "bere",
+          "ru": "пить",
+          "f": "пейте (на «Вы»)"
+        }
+      },
+      "questions": [
+        {
+          "q": "Что беспокоит пациента?",
+          "opts": [
+            "Голова болит и кашель",
+            "Болит живот",
+            "Аллергия"
+          ]
+        },
+        {
+          "q": "Что сказала врач?",
+          "opts": [
+            "Это просто грипп",
+            "Нужно в больницу",
+            "Всё серьёзно"
+          ]
+        },
+        {
+          "q": "Можно ли пациенту на работу?",
+          "opts": [
+            "Лучше остаться дома",
+            "Да, сразу",
+            "Только после обеда"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg/a2-03-telefono",
+      "title": "Звонок насчёт квартиры",
+      "titleIt": "Pronto, chiamo per l'annuncio",
+      "emoji": "📞",
+      "after": "a2/44-al-telefono",
+      "situation": "Студентка звонит по объявлению о сдаче комнаты.",
+      "speakers": {
+        "A": {
+          "name": "Signor Rossi",
+          "emoji": "👨"
+        },
+        "B": {
+          "name": "Giulia",
+          "emoji": "👩"
+        }
+      },
+      "me": "B",
+      "lines": [
+        {
+          "who": "A",
+          "it": "Pronto?",
+          "ru": "Алло?"
+        },
+        {
+          "who": "B",
+          "it": "Pronto, buongiorno. Chiamo per l'annuncio della camera in affitto.",
+          "ru": "Алло, добрый день. Я звоню по объявлению о сдаче комнаты."
+        },
+        {
+          "who": "A",
+          "it": "Ah sì, la camera è ancora libera. Come si chiama?",
+          "ru": "А, да, комната ещё свободна. Как вас зовут?"
+        },
+        {
+          "who": "B",
+          "it": "Giulia. Scusi, la linea è disturbata. Mi sente?",
+          "ru": "Джулия. Простите, плохая связь. Вы меня слышите?"
+        },
+        {
+          "who": "A",
+          "it": "Adesso la sento bene. Mi dica pure.",
+          "ru": "Теперь слышу хорошо. Спрашивайте."
+        },
+        {
+          "who": "B",
+          "it": "Quanto costa l'affitto al mese?",
+          "ru": "Сколько стоит аренда в месяц?"
+        },
+        {
+          "who": "A",
+          "it": "Quattrocento euro, con le spese incluse.",
+          "ru": "Четыреста евро, включая коммунальные платежи."
+        },
+        {
+          "who": "B",
+          "it": "È lontano dall'università?",
+          "ru": "Это далеко от университета?"
+        },
+        {
+          "who": "A",
+          "it": "No, sono quindici minuti a piedi. E la fermata dell'autobus è proprio davanti.",
+          "ru": "Нет, пятнадцать минут пешком. А остановка автобуса прямо напротив."
+        },
+        {
+          "who": "B",
+          "it": "Perfetto. Posso venire a vederla?",
+          "ru": "Отлично. Можно прийти её посмотреть?"
+        },
+        {
+          "who": "A",
+          "it": "Certo. Domani pomeriggio alle cinque va bene?",
+          "ru": "Конечно. Завтра в пять часов дня подойдёт?"
+        },
+        {
+          "who": "B",
+          "it": "Sì, benissimo. Mi può mandare l'indirizzo con un messaggio?",
+          "ru": "Да, прекрасно. Можете прислать мне адрес сообщением?"
+        },
+        {
+          "who": "A",
+          "it": "Glielo mando subito. A domani!",
+          "ru": "Сейчас же пришлю. До завтра!"
+        }
+      ],
+      "gloss": {
+        "pronto": {
+          "ru": "алло (по телефону); готовый"
+        },
+        "annuncio": {
+          "l": "l'annuncio",
+          "ru": "объявление"
+        },
+        "affitto": {
+          "l": "l'affitto",
+          "ru": "аренда; in affitto — в аренду"
+        },
+        "libera": {
+          "l": "libero",
+          "ru": "свободный",
+          "f": "ж. р."
+        },
+        "giulia": {
+          "ru": "Джулия (имя)"
+        },
+        "linea": {
+          "l": "la linea",
+          "ru": "линия, связь"
+        },
+        "disturbata": {
+          "l": "disturbato",
+          "ru": "с помехами",
+          "f": "ж. р.; la linea è disturbata — плохая связь"
+        },
+        "sento": {
+          "l": "sentire",
+          "ru": "слышать",
+          "f": "я слышу"
+        },
+        "quattrocento": {
+          "ru": "четыреста"
+        },
+        "spese": {
+          "l": "la spesa",
+          "ru": "расход",
+          "f": "мн. ч.: расходы (коммунальные)"
+        },
+        "incluse": {
+          "l": "incluso",
+          "ru": "включённый",
+          "f": "ж. р. мн. ч."
+        },
+        "fermata": {
+          "l": "la fermata",
+          "ru": "остановка"
+        },
+        "autobus": {
+          "l": "l'autobus",
+          "ru": "автобус"
+        },
+        "davanti": {
+          "ru": "впереди, напротив"
+        },
+        "venire": {
+          "ru": "приходить"
+        },
+        "vederla": {
+          "l": "vedere + la",
+          "ru": "посмотреть её"
+        },
+        "benissimo": {
+          "l": "bene",
+          "ru": "хорошо",
+          "f": "очень хорошо, прекрасно"
+        },
+        "mandare": {
+          "ru": "посылать, присылать"
+        },
+        "indirizzo": {
+          "l": "l'indirizzo",
+          "ru": "адрес"
+        },
+        "messaggio": {
+          "l": "il messaggio",
+          "ru": "сообщение"
+        },
+        "glielo": {
+          "l": "gli + lo",
+          "ru": "его Вам (ему)"
+        },
+        "mando": {
+          "l": "mandare",
+          "ru": "посылать",
+          "f": "я посылаю"
+        }
+      },
+      "questions": [
+        {
+          "q": "Сколько стоит комната?",
+          "opts": [
+            "400 евро со всеми расходами",
+            "400 евро без расходов",
+            "500 евро"
+          ]
+        },
+        {
+          "q": "Как далеко до университета?",
+          "opts": [
+            "15 минут пешком",
+            "Полчаса на автобусе",
+            "Он рядом с вокзалом"
+          ]
+        },
+        {
+          "q": "Когда Джулия пойдёт смотреть комнату?",
+          "opts": [
+            "Завтра в пять",
+            "Сегодня вечером",
+            "В субботу утром"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg/a2-04-colloquio",
+      "title": "Собеседование",
+      "titleIt": "Il colloquio di lavoro",
+      "emoji": "💼",
+      "after": "a2/45-colloquio",
+      "situation": "Кандидат приходит на собеседование в туристическое агентство.",
+      "speakers": {
+        "A": {
+          "name": "Direttrice",
+          "emoji": "👩‍💼"
+        },
+        "B": {
+          "name": "Candidato",
+          "emoji": "🧑"
+        }
+      },
+      "me": "B",
+      "lines": [
+        {
+          "who": "A",
+          "it": "Buongiorno, si accomodi. Ho letto il suo curriculum.",
+          "ru": "Добрый день, присаживайтесь. Я прочитала ваше резюме."
+        },
+        {
+          "who": "B",
+          "it": "Buongiorno, grazie per l'invito.",
+          "ru": "Добрый день, спасибо за приглашение."
+        },
+        {
+          "who": "A",
+          "it": "Perché vuole lavorare nella nostra agenzia di viaggi?",
+          "ru": "Почему вы хотите работать в нашем турагентстве?"
+        },
+        {
+          "who": "B",
+          "it": "Perché amo viaggiare e mi piace lavorare con i clienti.",
+          "ru": "Потому что я люблю путешествовать, и мне нравится работать с клиентами."
+        },
+        {
+          "who": "A",
+          "it": "Ha già esperienza in questo settore?",
+          "ru": "У вас уже есть опыт в этой сфере?"
+        },
+        {
+          "who": "B",
+          "it": "Sì, ho fatto uno stage di sei mesi in un albergo a Roma.",
+          "ru": "Да, я полгода проходил стажировку в гостинице в Риме."
+        },
+        {
+          "who": "A",
+          "it": "Quali lingue parla?",
+          "ru": "На каких языках вы говорите?"
+        },
+        {
+          "who": "B",
+          "it": "Il russo, l'inglese e un po' di italiano, come vede.",
+          "ru": "На русском, английском и немного на итальянском, как видите."
+        },
+        {
+          "who": "A",
+          "it": "Qual è il suo punto di forza?",
+          "ru": "Какая ваша сильная сторона?"
+        },
+        {
+          "who": "B",
+          "it": "Sono affidabile e lavoro bene in squadra.",
+          "ru": "Я надёжный и хорошо работаю в команде."
+        },
+        {
+          "who": "A",
+          "it": "Il lavoro è a tempo pieno, anche il sabato. Per lei va bene?",
+          "ru": "Работа на полный день, в том числе по субботам. Вам подходит?"
+        },
+        {
+          "who": "B",
+          "it": "Sì, sono flessibile. Quando posso cominciare?",
+          "ru": "Да, у меня гибкий график. Когда я могу начать?"
+        },
+        {
+          "who": "A",
+          "it": "Le faremo sapere entro venerdì. Grazie e arrivederci!",
+          "ru": "Мы сообщим вам до пятницы. Спасибо и до свидания!"
+        }
+      ],
+      "gloss": {
+        "letto": {
+          "l": "leggere",
+          "ru": "читать",
+          "f": "причастие: прочитал(а)"
+        },
+        "curriculum": {
+          "l": "il curriculum",
+          "ru": "резюме"
+        },
+        "invito": {
+          "l": "l'invito",
+          "ru": "приглашение"
+        },
+        "agenzia": {
+          "l": "l'agenzia",
+          "ru": "агентство; agenzia di viaggi — турагентство"
+        },
+        "viaggi": {
+          "l": "il viaggio",
+          "ru": "путешествие, поездка",
+          "f": "мн. ч."
+        },
+        "amo": {
+          "l": "amare",
+          "ru": "любить",
+          "f": "я люблю"
+        },
+        "viaggiare": {
+          "ru": "путешествовать"
+        },
+        "clienti": {
+          "l": "il cliente",
+          "ru": "клиент",
+          "f": "мн. ч."
+        },
+        "esperienza": {
+          "l": "l'esperienza",
+          "ru": "опыт"
+        },
+        "settore": {
+          "l": "il settore",
+          "ru": "сфера, отрасль"
+        },
+        "stage": {
+          "l": "lo stage",
+          "ru": "стажировка"
+        },
+        "roma": {
+          "l": "Roma",
+          "ru": "Рим"
+        },
+        "quali": {
+          "l": "quale",
+          "ru": "какой",
+          "f": "мн. ч.: какие"
+        },
+        "lingue": {
+          "l": "la lingua",
+          "ru": "язык",
+          "f": "мн. ч."
+        },
+        "parla": {
+          "l": "parlare",
+          "ru": "говорить",
+          "f": "Вы говорите"
+        },
+        "inglese": {
+          "ru": "английский; английский язык"
+        },
+        "vede": {
+          "l": "vedere",
+          "ru": "видеть",
+          "f": "Вы видите; come vede — как видите"
+        },
+        "qual": {
+          "l": "quale",
+          "ru": "какой; qual è — какой (есть)"
+        },
+        "punto": {
+          "l": "il punto",
+          "ru": "точка, пункт; il punto di forza — сильная сторона"
+        },
+        "forza": {
+          "l": "la forza",
+          "ru": "сила"
+        },
+        "affidabile": {
+          "ru": "надёжный"
+        },
+        "squadra": {
+          "l": "la squadra",
+          "ru": "команда"
+        },
+        "pieno": {
+          "ru": "полный; a tempo pieno — на полный день"
+        },
+        "flessibile": {
+          "ru": "гибкий"
+        },
+        "cominciare": {
+          "ru": "начинать"
+        },
+        "sapere": {
+          "ru": "знать; far sapere — сообщить"
+        },
+        "entro": {
+          "ru": "в течение, не позднее"
+        }
+      },
+      "questions": [
+        {
+          "q": "Где кандидат проходил стажировку?",
+          "opts": [
+            "В гостинице в Риме",
+            "В турагентстве",
+            "В банке"
+          ]
+        },
+        {
+          "q": "Какая у него сильная сторона?",
+          "opts": [
+            "Надёжный, хорошо работает в команде",
+            "Знает пять языков",
+            "Умеет водить автобус"
+          ]
+        },
+        {
+          "q": "Когда ему сообщат ответ?",
+          "opts": [
+            "До пятницы",
+            "Сегодня вечером",
+            "Через месяц"
+          ]
+        }
+      ]
+    }
+  ]
+}

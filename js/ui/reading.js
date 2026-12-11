@@ -83,7 +83,7 @@ export async function renderTexts(el, { back, openText }) {
 }
 
 /** Предложение → HTML, где каждое слово можно нажать */
-function wordsHTML(sentence, known) {
+export function wordsHTML(sentence, known) {
   let html = '';
   let last = 0;
   const s = norm(sentence);
@@ -104,7 +104,6 @@ function wordsHTML(sentence, known) {
 export async function renderText(el, text, { close, finished = close }) {
   const { dict } = await loadTexts();
   const lookup = (w) => text.gloss[w] || dict[w];
-  const looked = new Set(); // какие слова смотрел
 
   // ---------- Чтение ----------
   el.innerHTML = `
@@ -129,8 +128,7 @@ export async function renderText(el, text, { close, finished = close }) {
         </div>`).join('')}
     </section>
     <button class="btn" id="to-questions">Ответить на вопросы</button>
-    <div id="sheet-space"></div>
-    <div class="word-sheet" id="sheet" hidden></div>`;
+    ${SHEET_HTML}`;
 
   el.querySelector('#close').onclick = () => close();
   el.querySelectorAll('[data-ru]').forEach((b) => {
@@ -141,77 +139,18 @@ export async function renderText(el, text, { close, finished = close }) {
     };
   });
 
-  const sheet = el.querySelector('#sheet');
-  el.querySelectorAll('.w').forEach((span) => {
-    span.onclick = (e) => {
-      e.stopPropagation();
-      el.querySelectorAll('.w.active').forEach((x) => x.classList.remove('active'));
-      span.classList.add('active', 'seen');
-      looked.add(span.dataset.w);
-      const sent = span.closest('.sent');
-      const s = text.paragraphs[+sent.dataset.p][+sent.dataset.s];
-      showWord(sheet, span.textContent, lookup(span.dataset.w), s);
-      // Место под карточкой, чтобы она не закрывала конец текста
-      el.querySelector('#sheet-space').style.height = `${sheet.offsetHeight}px`;
-    };
-  });
-  // Нажатие мимо слова закрывает подсказку
-  el.querySelector('.reading').addEventListener('click', (e) => {
-    if (!e.target.closest('.w, .word-sheet, button')) hideSheet();
-  });
-  const hideSheet = () => {
-    sheet.hidden = true;
-    el.querySelector('#sheet-space').style.height = '0';
-    el.querySelectorAll('.w.active').forEach((x) => x.classList.remove('active'));
-  };
-  sheet.addEventListener('click', (e) => { if (e.target.closest('#sheet-close')) hideSheet(); });
+  const looked = wireWords(el, el.querySelector('.reading'), lookup, (sent) => text.paragraphs[+sent.dataset.p][+sent.dataset.s]);
 
-  el.querySelector('#to-questions').onclick = () => questions(0, 0);
+  el.querySelector('#to-questions').onclick = () => questions();
 
   // ---------- Вопросы ----------
-  function questions(i, right) {
-    window.scrollTo(0, 0);
-    if (i >= text.questions.length) return finish(right);
-    const q = text.questions[i];
-    const opts = shuffle([...q.opts]); // в данных первый вариант — правильный
-    el.innerHTML = `
-      <div class="lesson-top">
-        <button class="icon-btn" id="close" aria-label="Закрыть текст">✕</button>
-        <div class="bar"><div style="width:${(i / text.questions.length) * 100}%"></div></div>
-      </div>
-      <p class="lesson-hint">📖 ${esc(text.titleIt)} · вопрос ${i + 1} из ${text.questions.length}</p>
-      <div class="exercise">
-        <p class="ex-task">Ответь по тексту</p>
-        <div class="ex-prompt">${esc(q.q)}</div>
-        <div class="options">
-          ${opts.map((o, k) => `<button class="option" data-k="${k}">${esc(o)}</button>`).join('')}
-        </div>
-        <button class="link-btn center-btn" id="reread">Перечитать текст</button>
-      </div>
-      <div class="feedback" id="feedback" hidden></div>`;
-    el.querySelector('#close').onclick = () => close();
-    el.querySelector('#reread').onclick = () => {
-      // Показываем текст ещё раз поверх вопроса — без перевода абзацев
-      const box = document.createElement('section');
-      box.className = 'card reread';
-      box.innerHTML = text.paragraphs.map((p) => `<p>${esc(p.map((s) => s.it).join(' '))}</p>`).join('');
-      el.querySelector('#reread').replaceWith(box);
-    };
-    el.querySelectorAll('.option').forEach((btn) => {
-      btn.onclick = () => {
-        const ok = opts[+btn.dataset.k] === q.opts[0];
-        el.querySelectorAll('.option').forEach((b) => {
-          b.disabled = true;
-          if (opts[+b.dataset.k] === q.opts[0]) b.classList.add('right');
-        });
-        if (!ok) btn.classList.add('wrong');
-        ok ? playCorrect() : playWrong();
-        showFeedback(el.querySelector('#feedback'), ok, { correct: ok ? '' : q.opts[0] }, {
-          onNext: () => questions(i + 1, right + (ok ? 1 : 0)),
-        });
-      };
-    });
-  }
+  const questions = () => askQuestions(el, {
+    label: `📖 ${text.titleIt}`,
+    questions: text.questions,
+    rereadHTML: text.paragraphs.map((p) => `<p>${esc(p.map((s) => s.it).join(' '))}</p>`).join(''),
+    close,
+    done: finish,
+  });
 
   // ---------- Итог ----------
   function finish(right) {
@@ -229,6 +168,92 @@ export async function renderText(el, text, { close, finished = close }) {
       </section>`;
     el.querySelector('#done').onclick = finished;
   }
+}
+
+// ---------- Общее для текстов и диалогов ----------
+
+/** Место под карточкой слова + сама карточка (вставлять в конец экрана) */
+export const SHEET_HTML = '<div id="sheet-space"></div><div class="word-sheet" id="sheet" hidden></div>';
+
+/**
+ * Делает слова (.w) внутри area нажимаемыми: показывает карточку слова внизу.
+ * sentenceOf(.sent) — предложение {it, ru}, из которого слово (пример для «Моих слов»).
+ * Возвращает набор слов, которые человек посмотрел.
+ */
+export function wireWords(el, area, lookup, sentenceOf) {
+  const looked = new Set();
+  const sheet = el.querySelector('#sheet');
+  const space = el.querySelector('#sheet-space');
+  const hide = () => {
+    sheet.hidden = true;
+    space.style.height = '0';
+    el.querySelectorAll('.w.active').forEach((x) => x.classList.remove('active'));
+  };
+  area.addEventListener('click', (e) => {
+    const span = e.target.closest('.w');
+    if (!span) {
+      if (!e.target.closest('.word-sheet, button')) hide(); // нажатие мимо слова закрывает подсказку
+      return;
+    }
+    el.querySelectorAll('.w.active').forEach((x) => x.classList.remove('active'));
+    span.classList.add('active', 'seen');
+    looked.add(span.dataset.w);
+    showWord(sheet, span.textContent, lookup(span.dataset.w), sentenceOf(span.closest('.sent')));
+    space.style.height = `${sheet.offsetHeight}px`; // чтобы карточка не закрывала конец текста
+  });
+  sheet.addEventListener('click', (e) => { if (e.target.closest('#sheet-close')) hide(); });
+  return looked;
+}
+
+/**
+ * Вопросы на понимание: по одному, 3 варианта (в данных первый — правильный).
+ * done(right) — вызывается после последнего вопроса.
+ */
+export function askQuestions(el, { label, questions, rereadHTML, close, done }) {
+  function ask(i, right) {
+    window.scrollTo(0, 0);
+    if (i >= questions.length) return done(right);
+    const q = questions[i];
+    const opts = shuffle([...q.opts]);
+    el.innerHTML = `
+      <div class="lesson-top">
+        <button class="icon-btn" id="close" aria-label="Закрыть">✕</button>
+        <div class="bar"><div style="width:${(i / questions.length) * 100}%"></div></div>
+      </div>
+      <p class="lesson-hint">${esc(label)} · вопрос ${i + 1} из ${questions.length}</p>
+      <div class="exercise">
+        <p class="ex-task">Ответь по тексту</p>
+        <div class="ex-prompt">${esc(q.q)}</div>
+        <div class="options">
+          ${opts.map((o, k) => `<button class="option" data-k="${k}">${esc(o)}</button>`).join('')}
+        </div>
+        <button class="link-btn center-btn" id="reread">Перечитать</button>
+      </div>
+      <div class="feedback" id="feedback" hidden></div>`;
+    el.querySelector('#close').onclick = () => close();
+    el.querySelector('#reread').onclick = () => {
+      // Показываем текст ещё раз под вопросом — без перевода
+      const box = document.createElement('section');
+      box.className = 'card reread';
+      box.innerHTML = rereadHTML;
+      el.querySelector('#reread').replaceWith(box);
+    };
+    el.querySelectorAll('.option').forEach((btn) => {
+      btn.onclick = () => {
+        const ok = opts[+btn.dataset.k] === q.opts[0];
+        el.querySelectorAll('.option').forEach((b) => {
+          b.disabled = true;
+          if (opts[+b.dataset.k] === q.opts[0]) b.classList.add('right');
+        });
+        if (!ok) btn.classList.add('wrong');
+        ok ? playCorrect() : playWrong();
+        showFeedback(el.querySelector('#feedback'), ok, { correct: ok ? '' : q.opts[0] }, {
+          onNext: () => ask(i + 1, right + (ok ? 1 : 0)),
+        });
+      };
+    });
+  }
+  ask(0, 0);
 }
 
 /** Карточка слова внизу экрана */

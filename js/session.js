@@ -1,7 +1,7 @@
 // ============ Занятие дня ============
 // Приложение само собирает занятие:
 //   будни    (35–40 мин): повторение до 40 слов + 1 новый урок + аудирование 5 фраз + перевод 3 фразы
-//   выходные (1,5–2 ч):   повторение до 80 слов + 3 новых урока + аудирование 10 фраз + перевод 6 фраз + 1 текст
+//   выходные (1,5–2 ч):   повторение до 80 слов + 3 новых урока + аудирование 10 фраз + перевод 6 фраз + 1 текст + 1 диалог
 // Сначала всегда повторение (пока свежая голова), потом новое, в конце — аудирование, перевод и чтение того, что уже знакомо.
 import { loadCourse } from './content.js';
 import { lessonsDone } from './storage.js';
@@ -10,6 +10,7 @@ import { renderReview } from './ui/review.js';
 import { renderLesson } from './ui/lesson.js';
 import { renderPractice, phraseCount } from './ui/practice.js';
 import { renderText, nextText } from './ui/reading.js';
+import { renderDialogue, nextDialogue } from './ui/dialogues.js';
 import { esc } from './ui/util.js';
 
 const PLANS = {
@@ -28,9 +29,11 @@ export async function planToday() {
   const available = await phraseCount();
   const listening = available >= 3 ? Math.min(p.listening, available) : 0;
   const translation = available >= 3 ? Math.min(p.translation, available) : 0;
-  const text = p.reading ? await nextText() : null; // текст — только по выходным, если есть непрочитанный
-  const minutes = Math.round(reviews.length * 0.25 + lessons.length * 6 + listening * 0.7 + translation * 1 + (text ? 8 : 0));
-  return { kind, name: p.name, reviews, lessons, listening, translation, text, minutes, done: todayLog().session };
+  // Текст и диалог — только по выходным, если есть непройденные
+  const text = p.reading ? await nextText() : null;
+  const dialogue = p.reading ? await nextDialogue() : null;
+  const minutes = Math.round(reviews.length * 0.25 + lessons.length * 6 + listening * 0.7 + translation * 1 + (text ? 8 : 0) + (dialogue ? 8 : 0));
+  return { kind, name: p.name, reviews, lessons, listening, translation, text, dialogue, minutes, done: todayLog().session };
 }
 
 /** Следующие n уроков по порядку курса (могут перейти в следующую тему) */
@@ -56,6 +59,7 @@ export function runSession(el, plan, { exit, onStep }) {
   if (plan.listening) steps.push({ kind: 'listening' });
   if (plan.translation) steps.push({ kind: 'translation' });
   if (plan.text) steps.push({ kind: 'reading' });
+  if (plan.dialogue) steps.push({ kind: 'dialogue' });
 
   function run(i) {
     onStep?.();
@@ -68,6 +72,7 @@ export function runSession(el, plan, { exit, onStep }) {
       renderPractice(el, { mode: s.kind, count: plan[s.kind], close: exit, finished: next });
     }
     else if (s.kind === 'reading') renderText(el, plan.text, { close: exit, finished: next });
+    else if (s.kind === 'dialogue') renderDialogue(el, plan.dialogue, { close: exit, finished: next });
     else renderLesson(el, s.topic.id, s.index, { close: exit, finished: next });
   }
 
@@ -78,7 +83,7 @@ export function runSession(el, plan, { exit, onStep }) {
       <section class="card hero finish">
         <div class="big">🏆</div>
         <h2>Занятие на сегодня выполнено!</h2>
-        <p>Повторено слов: <b>${log.reviewed}</b><br>Новых слов: <b>${log.learned}</b>${log.listened ? `<br>Фраз на слух: <b>${log.listened}</b>` : ''}${log.translated ? `<br>Фраз переведено: <b>${log.translated}</b>` : ''}${log.read ? `<br>Текстов прочитано: <b>${log.read}</b>` : ''}</p>
+        <p>Повторено слов: <b>${log.reviewed}</b><br>Новых слов: <b>${log.learned}</b>${log.listened ? `<br>Фраз на слух: <b>${log.listened}</b>` : ''}${log.translated ? `<br>Фраз переведено: <b>${log.translated}</b>` : ''}${log.read ? `<br>Текстов прочитано: <b>${log.read}</b>` : ''}${log.dialogs ? `<br>Диалогов: <b>${log.dialogs}</b>` : ''}</p>
         <p class="muted" style="margin-top:10px">${
           plan.kind === 'weekend' ? 'Отличный выходной — buon fine settimana! ☀️' : 'A domani — до завтра! 👋'
         }</p>
@@ -112,6 +117,7 @@ export function sessionCardHTML(plan) {
   if (plan.listening) parts.push(`🎧 Аудирование: <b>${plan.listening}</b> ${plural(plan.listening, 'фраза', 'фразы', 'фраз')}`);
   if (plan.translation) parts.push(`✍️ Перевод: <b>${plan.translation}</b> ${plural(plan.translation, 'фраза', 'фразы', 'фраз')}`);
   if (plan.text) parts.push(`📖 Чтение: ${plan.text.emoji} ${esc(plan.text.title)}`);
+  if (plan.dialogue) parts.push(`💬 Диалог: ${plan.dialogue.emoji} ${esc(plan.dialogue.title)}`);
   if (!parts.length) parts.push('Все уроки пройдены и всё повторено. Новые уроки скоро появятся!');
   return `
     <section class="card session">
@@ -121,7 +127,7 @@ export function sessionCardHTML(plan) {
       </div>
       <h2>Занятие дня</h2>
       <ul class="session-parts">${parts.map((p) => `<li>${p}</li>`).join('')}</ul>
-      ${plan.reviews.length || plan.lessons.length || plan.listening || plan.translation || plan.text ? `<button class="btn" id="start-session">Начать занятие</button>` : ''}
+      ${plan.reviews.length || plan.lessons.length || plan.listening || plan.translation || plan.text || plan.dialogue ? `<button class="btn" id="start-session">Начать занятие</button>` : ''}
     </section>`;
 }
 

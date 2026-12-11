@@ -1,0 +1,669 @@
+{
+  "level": "A1",
+  "dialogues": [
+    {
+      "id": "dlg/a1-01-universita",
+      "title": "Знакомство в университете",
+      "titleIt": "Piacere, Marta!",
+      "emoji": "🎓",
+      "after": "a1/07-domande",
+      "situation": "Первый день курсов. Студент из России знакомится с итальянской студенткой.",
+      "speakers": {
+        "A": {
+          "name": "Marta",
+          "emoji": "👩‍🎓"
+        },
+        "B": {
+          "name": "Ivan",
+          "emoji": "🙋‍♂️"
+        }
+      },
+      "me": "B",
+      "lines": [
+        {
+          "who": "A",
+          "it": "Ciao! Sei nuovo qui?",
+          "ru": "Привет! Ты здесь новенький?"
+        },
+        {
+          "who": "B",
+          "it": "Sì, è il mio primo giorno. Mi chiamo Ivan.",
+          "ru": "Да, это мой первый день. Меня зовут Иван."
+        },
+        {
+          "who": "A",
+          "it": "Piacere, io sono Marta. Di dove sei?",
+          "ru": "Очень приятно, я Марта. Откуда ты?"
+        },
+        {
+          "who": "B",
+          "it": "Sono russo, di Mosca. E tu?",
+          "ru": "Я русский, из Москвы. А ты?"
+        },
+        {
+          "who": "A",
+          "it": "Io sono di Napoli. Perché studi l'italiano?",
+          "ru": "Я из Неаполя. Почему ты учишь итальянский?"
+        },
+        {
+          "who": "B",
+          "it": "Scusa, non capisco. Puoi ripetere più piano?",
+          "ru": "Извини, не понимаю. Можешь повторить помедленнее?"
+        },
+        {
+          "who": "A",
+          "it": "Certo! Perché… studi… l'italiano?",
+          "ru": "Конечно! Почему… ты учишь… итальянский?"
+        },
+        {
+          "who": "B",
+          "it": "Ah! Perché amo la musica e il cinema italiano.",
+          "ru": "А! Потому что я люблю итальянскую музыку и кино."
+        },
+        {
+          "who": "A",
+          "it": "Bravo! Il tuo italiano è già buono.",
+          "ru": "Молодец! Твой итальянский уже хороший."
+        },
+        {
+          "who": "B",
+          "it": "Grazie! Come si dice «пара» in italiano?",
+          "ru": "Спасибо! Как сказать «пара» по-итальянски?"
+        },
+        {
+          "who": "A",
+          "it": "Si dice «lezione». Andiamo, la lezione comincia!",
+          "ru": "Говорят «lezione». Пойдём, занятие начинается!"
+        }
+      ],
+      "gloss": {
+        "nuovo": {
+          "ru": "новый; новенький"
+        },
+        "primo": {
+          "ru": "первый"
+        },
+        "ivan": {
+          "ru": "Иван (имя)"
+        },
+        "marta": {
+          "ru": "Марта (имя)"
+        },
+        "mosca": {
+          "l": "Mosca",
+          "ru": "Москва"
+        },
+        "napoli": {
+          "l": "Napoli",
+          "ru": "Неаполь"
+        },
+        "studi": {
+          "l": "studiare",
+          "ru": "учить, изучать",
+          "f": "ты учишь"
+        },
+        "capisco": {
+          "l": "capire",
+          "ru": "понимать",
+          "f": "я понимаю"
+        },
+        "ripetere": {
+          "ru": "повторять"
+        },
+        "piano": {
+          "ru": "тихо, медленно; più piano — помедленнее"
+        },
+        "amo": {
+          "l": "amare",
+          "ru": "любить",
+          "f": "я люблю"
+        },
+        "musica": {
+          "l": "la musica",
+          "ru": "музыка"
+        },
+        "cinema": {
+          "l": "il cinema",
+          "ru": "кино, кинотеатр"
+        },
+        "bravo": {
+          "ru": "молодец; умелый"
+        },
+        "lezione": {
+          "l": "la lezione",
+          "ru": "урок, занятие, пара"
+        },
+        "andiamo": {
+          "l": "andare",
+          "ru": "идти",
+          "f": "пойдём; мы идём"
+        },
+        "comincia": {
+          "l": "cominciare",
+          "ru": "начинаться",
+          "f": "начинается"
+        }
+      },
+      "questions": [
+        {
+          "q": "Откуда Марта?",
+          "opts": [
+            "Из Неаполя",
+            "Из Москвы",
+            "Из Рима"
+          ]
+        },
+        {
+          "q": "Почему Иван учит итальянский?",
+          "opts": [
+            "Любит итальянскую музыку и кино",
+            "Для работы",
+            "Его девушка итальянка"
+          ]
+        },
+        {
+          "q": "О чём Иван просит Марту?",
+          "opts": [
+            "Повторить помедленнее",
+            "Говорить по-английски",
+            "Написать вопрос"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg/a1-02-strada",
+      "title": "Как пройти к вокзалу?",
+      "titleIt": "Scusi, dov'è la stazione?",
+      "emoji": "🗺️",
+      "after": "a1/13-citta",
+      "situation": "Турист на улице спрашивает дорогу у прохожей.",
+      "speakers": {
+        "A": {
+          "name": "Signora",
+          "emoji": "👵"
+        },
+        "B": {
+          "name": "Turista",
+          "emoji": "🧳"
+        }
+      },
+      "me": "B",
+      "lines": [
+        {
+          "who": "B",
+          "it": "Scusi, signora, dov'è la stazione?",
+          "ru": "Простите, синьора, где вокзал?"
+        },
+        {
+          "who": "A",
+          "it": "La stazione? Non è lontano. Va dritto fino alla piazza.",
+          "ru": "Вокзал? Это недалеко. Идите прямо до площади."
+        },
+        {
+          "who": "B",
+          "it": "Fino alla piazza, va bene. E poi?",
+          "ru": "До площади, хорошо. А потом?"
+        },
+        {
+          "who": "A",
+          "it": "Poi gira a destra, dopo la chiesa.",
+          "ru": "Потом поверните направо, после церкви."
+        },
+        {
+          "who": "B",
+          "it": "A destra dopo la chiesa. Quanto ci vuole a piedi?",
+          "ru": "Направо после церкви. Сколько идти пешком?"
+        },
+        {
+          "who": "A",
+          "it": "Dieci minuti, più o meno.",
+          "ru": "Минут десять, примерно."
+        },
+        {
+          "who": "B",
+          "it": "C'è anche una farmacia qui vicino?",
+          "ru": "А аптека здесь рядом есть?"
+        },
+        {
+          "who": "A",
+          "it": "Sì, è proprio lì, a sinistra della banca.",
+          "ru": "Да, вон она, слева от банка."
+        },
+        {
+          "who": "B",
+          "it": "Perfetto, grazie mille!",
+          "ru": "Отлично, большое спасибо!"
+        },
+        {
+          "who": "A",
+          "it": "Prego, buona giornata!",
+          "ru": "Пожалуйста, хорошего дня!"
+        }
+      ],
+      "gloss": {
+        "signora": {
+          "l": "la signora",
+          "ru": "синьора, госпожа"
+        },
+        "va": {
+          "l": "andare",
+          "ru": "идти",
+          "f": "Вы идёте; идите; va bene — хорошо"
+        },
+        "dritto": {
+          "ru": "прямо"
+        },
+        "fino": {
+          "ru": "fino a — до"
+        },
+        "piazza": {
+          "l": "la piazza",
+          "ru": "площадь"
+        },
+        "gira": {
+          "l": "girare",
+          "ru": "поворачивать",
+          "f": "поверните (на «Вы»)"
+        },
+        "chiesa": {
+          "l": "la chiesa",
+          "ru": "церковь"
+        },
+        "farmacia": {
+          "l": "la farmacia",
+          "ru": "аптека"
+        },
+        "banca": {
+          "l": "la banca",
+          "ru": "банк"
+        }
+      },
+      "questions": [
+        {
+          "q": "Далеко ли вокзал?",
+          "opts": [
+            "Минут десять пешком",
+            "Очень далеко",
+            "Нужно ехать на автобусе"
+          ]
+        },
+        {
+          "q": "Где повернуть к вокзалу?",
+          "opts": [
+            "Направо после церкви",
+            "Налево у банка",
+            "Сразу за площадью налево"
+          ]
+        },
+        {
+          "q": "Где аптека?",
+          "opts": [
+            "Слева от банка",
+            "Рядом с вокзалом",
+            "Справа от церкви"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg/a1-03-negozio",
+      "title": "В магазине одежды",
+      "titleIt": "Posso provarla?",
+      "emoji": "👕",
+      "after": "a1/22-vestiti",
+      "situation": "Покупательница выбирает куртку в магазине.",
+      "speakers": {
+        "A": {
+          "name": "Commesso",
+          "emoji": "🧑‍💼"
+        },
+        "B": {
+          "name": "Cliente",
+          "emoji": "🙋‍♀️"
+        }
+      },
+      "me": "B",
+      "lines": [
+        {
+          "who": "A",
+          "it": "Buongiorno! Posso aiutarla?",
+          "ru": "Добрый день! Могу вам помочь?"
+        },
+        {
+          "who": "B",
+          "it": "Sì, grazie. Cerco una giacca per l'inverno.",
+          "ru": "Да, спасибо. Я ищу куртку на зиму."
+        },
+        {
+          "who": "A",
+          "it": "Che taglia porta?",
+          "ru": "Какой у вас размер?"
+        },
+        {
+          "who": "B",
+          "it": "La quarantadue, credo.",
+          "ru": "Сорок второй, кажется."
+        },
+        {
+          "who": "A",
+          "it": "Ecco, questa è nuova. Le piace?",
+          "ru": "Вот, эта новая. Вам нравится?"
+        },
+        {
+          "who": "B",
+          "it": "Sì, è bella! Posso provarla?",
+          "ru": "Да, красивая! Можно её примерить?"
+        },
+        {
+          "who": "A",
+          "it": "Certo, il camerino è lì in fondo.",
+          "ru": "Конечно, примерочная вон там в конце."
+        },
+        {
+          "who": "B",
+          "it": "Mmm, è un po' stretta. Avete la quarantaquattro?",
+          "ru": "Ммм, немного узковата. У вас есть сорок четвёртый?"
+        },
+        {
+          "who": "A",
+          "it": "Sì, eccola. Com'è?",
+          "ru": "Да, вот она. Как?"
+        },
+        {
+          "who": "B",
+          "it": "Perfetta, è molto comoda. Quanto costa?",
+          "ru": "Идеально, очень удобная. Сколько стоит?"
+        },
+        {
+          "who": "A",
+          "it": "Novanta euro, ma oggi c'è lo sconto del venti per cento.",
+          "ru": "Девяносто евро, но сегодня скидка двадцать процентов."
+        },
+        {
+          "who": "B",
+          "it": "Ottimo! La prendo. Posso pagare con la carta?",
+          "ru": "Отлично! Беру. Можно оплатить картой?"
+        },
+        {
+          "who": "A",
+          "it": "Sì, alla cassa. Grazie e arrivederci!",
+          "ru": "Да, на кассе. Спасибо и до свидания!"
+        }
+      ],
+      "gloss": {
+        "aiutarla": {
+          "l": "aiutare + la",
+          "ru": "помочь Вам"
+        },
+        "cerco": {
+          "l": "cercare",
+          "ru": "искать",
+          "f": "я ищу"
+        },
+        "giacca": {
+          "l": "la giacca",
+          "ru": "куртка, пиджак"
+        },
+        "inverno": {
+          "l": "l'inverno",
+          "ru": "зима"
+        },
+        "taglia": {
+          "l": "la taglia",
+          "ru": "размер (одежды)"
+        },
+        "porta": {
+          "l": "portare",
+          "ru": "носить",
+          "f": "Вы носите"
+        },
+        "quarantadue": {
+          "ru": "сорок два"
+        },
+        "credo": {
+          "l": "credere",
+          "ru": "верить, думать",
+          "f": "я думаю, кажется"
+        },
+        "nuova": {
+          "l": "nuovo",
+          "ru": "новый",
+          "f": "ж. р."
+        },
+        "provarla": {
+          "l": "provare + la",
+          "ru": "примерить её"
+        },
+        "camerino": {
+          "l": "il camerino",
+          "ru": "примерочная"
+        },
+        "fondo": {
+          "l": "il fondo",
+          "ru": "дно, конец; in fondo — в конце, в глубине"
+        },
+        "mmm": {
+          "ru": "ммм (раздумье)"
+        },
+        "stretta": {
+          "l": "stretto",
+          "ru": "узкий, тесный",
+          "f": "ж. р."
+        },
+        "avete": {
+          "l": "avere",
+          "ru": "иметь",
+          "f": "у вас есть"
+        },
+        "quarantaquattro": {
+          "ru": "сорок четыре"
+        },
+        "eccola": {
+          "l": "ecco + la",
+          "ru": "вот она"
+        },
+        "com'": {
+          "l": "come",
+          "ru": "как; com'è? — как она?"
+        },
+        "perfetta": {
+          "l": "perfetto",
+          "ru": "идеальный",
+          "f": "ж. р."
+        },
+        "comoda": {
+          "l": "comodo",
+          "ru": "удобный",
+          "f": "ж. р."
+        },
+        "sconto": {
+          "l": "lo sconto",
+          "ru": "скидка"
+        },
+        "ottimo": {
+          "ru": "отлично; отличный"
+        },
+        "carta": {
+          "l": "la carta",
+          "ru": "бумага; карта (банковская)"
+        },
+        "cassa": {
+          "l": "la cassa",
+          "ru": "касса"
+        }
+      },
+      "questions": [
+        {
+          "q": "Что ищет покупательница?",
+          "opts": [
+            "Куртку на зиму",
+            "Платье",
+            "Обувь"
+          ]
+        },
+        {
+          "q": "Почему первая куртка не подошла?",
+          "opts": [
+            "Узковата",
+            "Слишком дорогая",
+            "Не тот цвет"
+          ]
+        },
+        {
+          "q": "Как она платит?",
+          "opts": [
+            "Картой",
+            "Наличными",
+            "Пока не платит"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg/a1-04-treno",
+      "title": "Билет на поезд",
+      "titleIt": "Un biglietto per Firenze",
+      "emoji": "🚆",
+      "after": "a1/24-viaggi",
+      "situation": "Пассажир покупает билет в кассе вокзала.",
+      "speakers": {
+        "A": {
+          "name": "Impiegata",
+          "emoji": "👩‍💼"
+        },
+        "B": {
+          "name": "Viaggiatore",
+          "emoji": "🧳"
+        }
+      },
+      "me": "B",
+      "lines": [
+        {
+          "who": "A",
+          "it": "Buongiorno, mi dica.",
+          "ru": "Добрый день, слушаю вас."
+        },
+        {
+          "who": "B",
+          "it": "Buongiorno. Un biglietto per Firenze, per favore.",
+          "ru": "Добрый день. Один билет до Флоренции, пожалуйста."
+        },
+        {
+          "who": "A",
+          "it": "Solo andata o andata e ritorno?",
+          "ru": "Только туда или туда и обратно?"
+        },
+        {
+          "who": "B",
+          "it": "Andata e ritorno. Torno domenica.",
+          "ru": "Туда и обратно. Я возвращаюсь в воскресенье."
+        },
+        {
+          "who": "A",
+          "it": "C'è un treno veloce alle dieci e uno regionale alle dieci e mezza.",
+          "ru": "Есть скоростной поезд в десять и региональный в половине одиннадцатого."
+        },
+        {
+          "who": "B",
+          "it": "Quanto costa il treno veloce?",
+          "ru": "Сколько стоит скоростной?"
+        },
+        {
+          "who": "A",
+          "it": "Sessanta euro andata e ritorno. Il regionale costa trenta, ma è più lento.",
+          "ru": "Шестьдесят евро туда и обратно. Региональный стоит тридцать, но он медленнее."
+        },
+        {
+          "who": "B",
+          "it": "Prendo il regionale, non ho fretta. Da quale binario parte?",
+          "ru": "Беру региональный, я не спешу. С какого пути он отправляется?"
+        },
+        {
+          "who": "A",
+          "it": "Dal binario sette. Ecco il biglietto.",
+          "ru": "С седьмого пути. Вот билет."
+        },
+        {
+          "who": "B",
+          "it": "Grazie. Buona giornata!",
+          "ru": "Спасибо. Хорошего дня!"
+        }
+      ],
+      "gloss": {
+        "biglietto": {
+          "l": "il biglietto",
+          "ru": "билет"
+        },
+        "firenze": {
+          "l": "Firenze",
+          "ru": "Флоренция"
+        },
+        "andata": {
+          "l": "l'andata",
+          "ru": "поездка туда; andata e ritorno — туда и обратно"
+        },
+        "ritorno": {
+          "l": "il ritorno",
+          "ru": "возвращение, обратный путь"
+        },
+        "torno": {
+          "l": "tornare",
+          "ru": "возвращаться",
+          "f": "я возвращаюсь"
+        },
+        "treno": {
+          "l": "il treno",
+          "ru": "поезд"
+        },
+        "veloce": {
+          "ru": "быстрый, скоростной"
+        },
+        "regionale": {
+          "ru": "региональный (поезд со всеми остановками)"
+        },
+        "mezza": {
+          "ru": "половина; alle dieci e mezza — в половине одиннадцатого"
+        },
+        "lento": {
+          "ru": "медленный"
+        },
+        "binario": {
+          "l": "il binario",
+          "ru": "путь (на вокзале), платформа"
+        },
+        "parte": {
+          "l": "partire",
+          "ru": "отправляться, уезжать",
+          "f": "отправляется"
+        }
+      },
+      "questions": [
+        {
+          "q": "Куда едет пассажир?",
+          "opts": [
+            "Во Флоренцию",
+            "В Рим",
+            "В Милан"
+          ]
+        },
+        {
+          "q": "Какой поезд он выбирает?",
+          "opts": [
+            "Региональный — дешевле",
+            "Скоростной — быстрее",
+            "Ночной"
+          ]
+        },
+        {
+          "q": "С какого пути поезд?",
+          "opts": [
+            "С седьмого",
+            "С десятого",
+            "С третьего"
+          ]
+        }
+      ]
+    }
+  ]
+}

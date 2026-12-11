@@ -1,10 +1,11 @@
-"""Проверка текстов для чтения в папке data/texts/.
+"""Проверка текстов (data/texts/) и диалогов (data/dialogues/).
 
 Запуск из папки проекта:  python3 tools/check-texts.py
 
 Проверяет: у каждого предложения есть перевод, каждое слово текста
 находится в словарике текста (gloss) или в общем словаре (dictionary.json),
 у каждого вопроса 3 варианта, тема «after» существует, файлы есть в sw.js.
+В диалогах: реплики от известных собеседников, у «моей» роли не меньше 3 реплик.
 Слова режутся так же, как в приложении (js/ui/reading.js → tokenize).
 """
 import json
@@ -30,47 +31,73 @@ sw = (ROOT / "sw.js").read_text(encoding="utf-8")
 ids = set()
 total_texts = total_words = 0
 
-for file in sorted(TEXTS.glob("*.json")):
-    if file.name == "dictionary.json":
-        continue
-    if f"data/texts/{file.name}" not in sw:
-        errors.append(f"{file.name}: нет в списке FILES в sw.js")
-    pack = json.loads(file.read_text(encoding="utf-8"))
-    for text in pack["texts"]:
-        tid = text["id"]
+def items():
+    """(папка, вещь, список предложений) для всех текстов и диалогов"""
+    for folder, key in (("texts", "texts"), ("dialogues", "dialogues")):
+        for file in sorted((ROOT / "data" / folder).glob("*.json")):
+            if file.name == "dictionary.json":
+                continue
+            if f"data/{folder}/{file.name}" not in sw:
+                errors.append(f"{folder}/{file.name}: нет в списке FILES в sw.js")
+            pack = json.loads(file.read_text(encoding="utf-8"))
+            for item in pack[key]:
+                if key == "texts":
+                    yield key, item, [s for para in item.get("paragraphs", []) for s in para]
+                else:
+                    yield key, item, item.get("lines", [])
+
+
+NEED = {
+    "texts": ("title", "titleIt", "emoji", "after", "paragraphs", "gloss", "questions"),
+    "dialogues": ("title", "titleIt", "emoji", "after", "situation", "speakers", "me", "lines", "gloss", "questions"),
+}
+total_dialogues = 0
+
+for kind, text, sentences in items():
+    tid = text["id"]
+    if kind == "texts":
         total_texts += 1
-        if tid in ids:
-            errors.append(f"{tid}: повтор id")
-        ids.add(tid)
-        for key in ("title", "titleIt", "emoji", "after", "paragraphs", "gloss", "questions"):
-            if key not in text:
-                errors.append(f"{tid}: нет поля {key}")
-        if text.get("after") not in topics:
-            errors.append(f"{tid}: тема after={text.get('after')!r} не найдена")
-        gloss = text.get("gloss", {})
-        used = set()
-        for para in text.get("paragraphs", []):
-            for s in para:
-                if not s.get("it") or not s.get("ru"):
-                    errors.append(f"{tid}: предложение без it/ru: {s}")
-                    continue
-                for w in words(s["it"]):
-                    total_words += 1
-                    used.add(w)
-                    if w not in gloss and w not in dictionary:
-                        errors.append(f"{tid}: слова «{w}» нет в словарике — «{s['it']}»")
-        for w in gloss:
-            if w not in used:
-                errors.append(f"{tid}: в словарике лишнее слово «{w}»")
-            if w != w.lower():
-                errors.append(f"{tid}: ключ словарика не строчными «{w}»")
-        for q in text.get("questions", []):
-            if len(q.get("opts", [])) != 3 or len(set(q["opts"])) != 3:
-                errors.append(f"{tid}: у вопроса «{q.get('q')}» должно быть 3 разных варианта")
+    else:
+        total_dialogues += 1
+        sp = text.get("speakers", {})
+        if text.get("me") not in sp:
+            errors.append(f"{tid}: роль me={text.get('me')!r} не среди собеседников")
+        for line in sentences:
+            if line.get("who") not in sp:
+                errors.append(f"{tid}: реплика от неизвестного собеседника: {line}")
+        if sum(1 for l in sentences if l.get("who") == text.get("me")) < 3:
+            errors.append(f"{tid}: у моей роли меньше 3 реплик — не из чего делать варианты")
+    if tid in ids:
+        errors.append(f"{tid}: повтор id")
+    ids.add(tid)
+    for key in NEED[kind]:
+        if key not in text:
+            errors.append(f"{tid}: нет поля {key}")
+    if text.get("after") not in topics:
+        errors.append(f"{tid}: тема after={text.get('after')!r} не найдена")
+    gloss = text.get("gloss", {})
+    used = set()
+    for s in sentences:
+        if not s.get("it") or not s.get("ru"):
+            errors.append(f"{tid}: предложение без it/ru: {s}")
+            continue
+        for w in words(s["it"]):
+            total_words += 1
+            used.add(w)
+            if w not in gloss and w not in dictionary:
+                errors.append(f"{tid}: слова «{w}» нет в словарике — «{s['it']}»")
+    for w in gloss:
+        if w not in used:
+            errors.append(f"{tid}: в словарике лишнее слово «{w}»")
+        if w != w.lower():
+            errors.append(f"{tid}: ключ словарика не строчными «{w}»")
+    for q in text.get("questions", []):
+        if len(q.get("opts", [])) != 3 or len(set(q["opts"])) != 3:
+            errors.append(f"{tid}: у вопроса «{q.get('q')}» должно быть 3 разных варианта")
 
 if errors:
     print("❌ Найдены ошибки:")
     for e in errors:
         print("  -", e)
     raise SystemExit(1)
-print(f"✅ Тексты в порядке: {total_texts} текстов, {total_words} слов, все слова есть в словаре.")
+print(f"✅ Всё в порядке: {total_texts} текстов, {total_dialogues} диалогов, {total_words} слов — все есть в словаре.")
