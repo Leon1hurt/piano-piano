@@ -907,3 +907,8 @@ button { font: inherit; color: inherit; }
 .syl.right { background: color-mix(in srgb, var(--basil) 18%, var(--card)); border-color: var(--basil); color: var(--basil-dark); }
 .syl.wrong { background: color-mix(in srgb, var(--tomato) 18%, var(--card)); border-color: var(--tomato); color: var(--tomato-dark); }
 .syl:disabled { cursor: default; }
+
+/* ---------- Аудирование ---------- */
+.dictation-input { resize: none; min-height: 84px; margin-top: 12px; line-height: 1.4; }
+.fb-correct mark { background: color-mix(in srgb, var(--tomato) 25%, transparent); color: inherit; border-radius: 4px; padding: 0 2px; }
+.feedback.ok .fb-correct mark { background: color-mix(in srgb, var(--lemon) 45%, transparent); }

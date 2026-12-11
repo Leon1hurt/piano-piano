@@ -10,6 +10,7 @@ import { dueCards, forecast, stats, addDays, today } from './srs.js';
 import { planToday, runSession, sessionCardHTML, plural } from './session.js';
 import { renderPath } from './ui/path.js';
 import { renderPhonetics, renderPhonLesson } from './ui/phonetics.js';
+import { renderListening, listeningCount } from './ui/listening.js';
 import { renderTopic } from './ui/topic.js';
 import { renderLesson } from './ui/lesson.js';
 import { renderReview } from './ui/review.js';
@@ -250,6 +251,21 @@ async function showReviewTab() {
           </div>`).join('')}
       </div>
     </section>`;
+
+  // Аудирование
+  const phrases = await listeningCount();
+  screenEl.insertAdjacentHTML('beforeend', `
+    <section class="card my-entry">
+      <div><h2>🎧 Аудирование</h2><p>${phrases >= 3 ? `Диктант и понимание на слух · ${phrases} ${plural(phrases, 'фраза', 'фразы', 'фраз')} из пройденных уроков` : 'Появится после первых уроков'}</p></div>
+      ${phrases >= 3 ? '<button class="btn small" id="listen">10 фраз</button>' : ''}
+    </section>`);
+  const listenBtn = screenEl.querySelector('#listen');
+  if (listenBtn) listenBtn.onclick = () => {
+    app.classList.add('in-lesson');
+    animate();
+    renderListening(screenEl, { count: 10, close: () => showTab('review') });
+    window.scrollTo(0, 0);
+  };
 
   // Мои слова
   const mine = myWords().length;

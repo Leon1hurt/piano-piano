@@ -86,6 +86,7 @@ function mergeLog(a = {}, b = {}) {
     out[day] = {
       learned: Math.max(x.learned || 0, y.learned || 0),
       reviewed: Math.max(x.reviewed || 0, y.reviewed || 0),
+      listened: Math.max(x.listened || 0, y.listened || 0),
       session: Boolean(x.session || y.session),
     };
   }

@@ -1,18 +1,19 @@
 // ============ Занятие дня ============
 // Приложение само собирает занятие:
-//   будни    (20–30 мин): повторение до 40 слов + 1 новый урок
-//   выходные (1,5–2 ч):   повторение до 80 слов + 3 новых урока
-// Сначала всегда повторение (пока свежая голова), потом новое.
+//   будни    (35–40 мин): повторение до 40 слов + 1 новый урок + аудирование 5 фраз
+//   выходные (1,5–2 ч):   повторение до 80 слов + 3 новых урока + аудирование 10 фраз
+// Сначала всегда повторение (пока свежая голова), потом новое, в конце — на слух то, что уже знакомо.
 import { loadCourse } from './content.js';
 import { lessonsDone } from './storage.js';
 import { dueCards, isWeekend, todayLog, logToday } from './srs.js';
 import { renderReview } from './ui/review.js';
 import { renderLesson } from './ui/lesson.js';
+import { renderListening, listeningCount } from './ui/listening.js';
 import { esc } from './ui/util.js';
 
 const PLANS = {
-  weekday: { name: 'Будний день', reviews: 40, lessons: 1 },
-  weekend: { name: 'Выходной', reviews: 80, lessons: 3 },
+  weekday: { name: 'Будний день', reviews: 40, lessons: 1, listening: 5 },
+  weekend: { name: 'Выходной', reviews: 80, lessons: 3, listening: 10 },
 };
 
 /** Составляет план на сегодня */
@@ -22,8 +23,11 @@ export async function planToday() {
   const p = PLANS[kind];
   const reviews = dueCards(p.reviews);
   const lessons = nextLessons(course, p.lessons);
-  const minutes = Math.round(reviews.length * 0.25 + lessons.length * 6);
-  return { kind, name: p.name, reviews, lessons, minutes, done: todayLog().session };
+  // Аудирование — только когда уже есть пройденные фразы (минимум 3)
+  const available = await listeningCount();
+  const listening = available >= 3 ? Math.min(p.listening, available) : 0;
+  const minutes = Math.round(reviews.length * 0.25 + lessons.length * 6 + listening * 0.7);
+  return { kind, name: p.name, reviews, lessons, listening, minutes, done: todayLog().session };
 }
 
 /** Следующие n уроков по порядку курса (могут перейти в следующую тему) */
@@ -46,6 +50,7 @@ export function runSession(el, plan, { exit, onStep }) {
   const steps = [];
   if (plan.reviews.length) steps.push({ kind: 'review' });
   plan.lessons.forEach((l) => steps.push({ kind: 'lesson', ...l }));
+  if (plan.listening) steps.push({ kind: 'listening' });
 
   function run(i) {
     onStep?.();
@@ -54,6 +59,7 @@ export function runSession(el, plan, { exit, onStep }) {
     const s = steps[i];
     const next = () => run(i + 1);
     if (s.kind === 'review') renderReview(el, plan.reviews, { close: exit, finished: next });
+    else if (s.kind === 'listening') renderListening(el, { count: plan.listening, close: exit, finished: next });
     else renderLesson(el, s.topic.id, s.index, { close: exit, finished: next });
   }
 
@@ -64,7 +70,7 @@ export function runSession(el, plan, { exit, onStep }) {
       <section class="card hero finish">
         <div class="big">🏆</div>
         <h2>Занятие на сегодня выполнено!</h2>
-        <p>Повторено слов: <b>${log.reviewed}</b><br>Новых слов: <b>${log.learned}</b></p>
+        <p>Повторено слов: <b>${log.reviewed}</b><br>Новых слов: <b>${log.learned}</b>${log.listened ? `<br>Фраз на слух: <b>${log.listened}</b>` : ''}</p>
         <p class="muted" style="margin-top:10px">${
           plan.kind === 'weekend' ? 'Отличный выходной — buon fine settimana! ☀️' : 'A domani — до завтра! 👋'
         }</p>
@@ -95,6 +101,7 @@ export function sessionCardHTML(plan) {
     const first = plan.lessons[0].topic;
     parts.push(`✨ Новое: <b>${plan.lessons.length}</b> ${plural(plan.lessons.length, 'урок', 'урока', 'уроков')} · ${first.emoji} ${esc(first.title)}`);
   }
+  if (plan.listening) parts.push(`🎧 Аудирование: <b>${plan.listening}</b> ${plural(plan.listening, 'фраза', 'фразы', 'фраз')}`);
   if (!parts.length) parts.push('Все уроки пройдены и всё повторено. Новые уроки скоро появятся!');
   return `
     <section class="card session">
@@ -104,7 +111,7 @@ export function sessionCardHTML(plan) {
       </div>
       <h2>Занятие дня</h2>
       <ul class="session-parts">${parts.map((p) => `<li>${p}</li>`).join('')}</ul>
-      ${plan.reviews.length || plan.lessons.length ? `<button class="btn" id="start-session">Начать занятие</button>` : ''}
+      ${plan.reviews.length || plan.lessons.length || plan.listening ? `<button class="btn" id="start-session">Начать занятие</button>` : ''}
     </section>`;
 }
 

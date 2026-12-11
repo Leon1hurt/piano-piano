@@ -81,3 +81,64 @@ function closeEnough(a, e) {
     a === e.slice(0, -1) || e === a.slice(0, -1);                    // нет или лишняя последняя буква
   return !endingOnly;
 }
+
+// ---------- Диктант: проверка целой фразы ----------
+// Засчитываем, если фраза совпала (регистр и знаки препинания не важны), а также
+//   • без ударений (perche вместо perché),
+//   • с одной опечаткой во всей фразе (по правилам closeEnough — не в окончании).
+// Возвращаем ещё и разметку слов правильной фразы: какие услышаны верно, какие нет.
+
+/**
+ * @returns {{ ok: boolean, note: string, marks: { w: string, ok: boolean }[] }}
+ */
+export function checkDictation(input, expected) {
+  const shown = String(expected).replace(/\s+/g, ' ').trim().split(' '); // слова как в оригинале (с заглавными и знаками)
+  const exp = shown.map((w) => stripAccents(normalize(w)));
+  const got = stripAccents(normalize(input)).split(' ').filter(Boolean);
+  const marks = align(exp, got).map((ok, i) => ({ w: shown[i], ok }));
+
+  const a = normalize(input);
+  const e = normalize(expected);
+  if (!a) return { ok: false, note: '', marks: marks.map((m) => ({ ...m, ok: false })) };
+  if (a === e) return { ok: true, note: '', marks };
+  if (stripAccents(a) === stripAccents(e)) return { ok: true, note: 'Всё верно, только проверь ударения.', marks };
+
+  const bad = marks.filter((m) => !m.ok);
+  // Одна опечатка в одном слове при правильном количестве слов
+  if (bad.length === 1 && got.length === exp.length) {
+    const i = marks.indexOf(bad[0]);
+    if (closeEnough(got[i], exp[i])) {
+      const doubles = got[i].replace(/(.)\1/g, '$1') === exp[i].replace(/(.)\1/g, '$1');
+      const note = doubles
+        ? `Почти! Послушай двойную согласную: «${clean(shown[i])}».`
+        : `Почти! Опечатка в слове «${clean(shown[i])}».`;
+      return { ok: true, note, marks };
+    }
+  }
+  const words = bad.map((m) => `«${clean(m.w)}»`).join(', ');
+  return { ok: false, note: bad.length ? `Не так услышано: ${words}` : 'Есть лишние слова.', marks };
+}
+
+const clean = (w) => w.replace(/[.,!?¿¡…;:«»"]/g, '');
+
+/** Выравнивание слов (как «опечатки», только на уровне слов): для каждого слова оригинала — найдено ли оно на своём месте */
+function align(exp, got) {
+  const n = exp.length, m = got.length;
+  const d = Array.from({ length: n + 1 }, (_, i) => Array.from({ length: m + 1 }, (_, j) => (i === 0 ? j : j === 0 ? i : 0)));
+  for (let i = 1; i <= n; i++) {
+    for (let j = 1; j <= m; j++) {
+      const cost = exp[i - 1] === got[j - 1] ? 0 : 1;
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + cost);
+    }
+  }
+  // Обратный проход: какие слова оригинала совпали
+  const ok = Array(n).fill(false);
+  let i = n, j = m;
+  while (i > 0 && j > 0) {
+    if (exp[i - 1] === got[j - 1] && d[i][j] === d[i - 1][j - 1]) { ok[i - 1] = true; i--; j--; }
+    else if (d[i][j] === d[i - 1][j - 1] + 1) { i--; j--; }
+    else if (d[i][j] === d[i - 1][j] + 1) i--;
+    else j--;
+  }
+  return ok;
+}

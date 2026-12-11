@@ -5,11 +5,13 @@
 //   type   — вписать слово по-итальянски (мягкая проверка)
 //   build  — собрать фразу из слов
 //   pairs  — соединить пары на скорость
+//   dictation — диктант: фраза звучит по 🔊, пишешь, что услышал (аудирование)
+//   hear   — послушать фразу и выбрать перевод (аудирование)
 //
 // Каждое упражнение рисуется в контейнер и сообщает результат через api:
 //   api.done(ok, { correct, note, say }) — ответ дан (say — что можно послушать)
 //   api.lose()                     — ошибка внутри упражнения (только в парах)
-import { checkAnswer, normalize } from './check.js';
+import { checkAnswer, checkDictation, normalize } from './check.js';
 import { esc } from './ui/util.js';
 import { sayButtons } from './speech.js';
 
@@ -33,6 +35,11 @@ export function makeExercises(words, drills = []) {
     .slice(0, 2)
     .forEach((w) => list.push({ type: 'build', word: w }));
 
+  // 3.5) диктант — 1 пример на слух
+  shuffle(words.filter(canDictate))
+    .slice(0, 1)
+    .forEach((w) => list.push({ type: 'dictation', word: w }));
+
   // 4) вписать слово — 4 слова (не слишком длинные фразы)
   shuffle(words.filter((w) => normalize(w.it).split(' ').length <= 3))
     .slice(0, 4)
@@ -47,6 +54,13 @@ function canBuild(w) {
   return n >= 3 && n <= 8;
 }
 
+/** Подходит ли пример слова для диктанта: 2–9 слов, не диалог */
+export function canDictate(w) {
+  if (!w.ex || !w.exRu || w.ex.includes('—')) return false;
+  const n = w.ex.split(' ').length;
+  return n >= 2 && n <= 9;
+}
+
 export function shuffle(arr) {
   for (let i = arr.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
@@ -57,7 +71,7 @@ export function shuffle(arr) {
 
 // ---------- Рисуем упражнение ----------
 export function renderExercise(el, ex, pool, api) {
-  ({ choice, type, build, pairs, gap })[ex.type](el, ex, pool, api);
+  ({ choice, type, build, pairs, gap, dictation, hear })[ex.type](el, ex, pool, api);
 }
 
 // Выбор из 4 вариантов
@@ -111,24 +125,12 @@ function type(el, ex, pool, api) {
     <input class="answer-input" id="answer" type="text" lang="it"
            autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"
            placeholder="Твой ответ…">
-    <div class="accents">
-      ${['à', 'è', 'é', 'ì', 'ò', 'ù', "'"].map((c) => `<button class="accent" type="button">${c}</button>`).join('')}
-    </div>
+    ${ACCENTS_HTML}
     <button class="btn" id="check">Проверить</button>`;
 
   const input = el.querySelector('#answer');
   input.focus();
-
-  // Кнопки с буквами с ударением — вставляют букву туда, где курсор
-  el.querySelectorAll('.accent').forEach((b) => {
-    b.onpointerdown = (e) => e.preventDefault(); // не убирать фокус (и клавиатуру) с поля
-    b.onclick = () => {
-      const { selectionStart: s, selectionEnd: e, value } = input;
-      input.value = value.slice(0, s) + b.textContent + value.slice(e);
-      input.setSelectionRange(s + 1, s + 1);
-      input.focus();
-    };
-  });
+  wireAccents(el, input);
 
   const submit = () => {
     if (!input.value.trim()) return input.focus();
@@ -276,4 +278,89 @@ function gap(el, ex, pool, api) {
 /** Подставляет ответ в пропуск. «l'» и «un'» пишутся слитно со следующим словом: l'orologio */
 export function fillGap(q, a) {
   return a.endsWith("'") ? q.replace(/___\s*/, a) : q.replace('___', a);
+}
+
+// ---------- Кнопки букв с ударением (для полей ввода) ----------
+const ACCENTS_HTML = `
+    <div class="accents">
+      ${['à', 'è', 'é', 'ì', 'ò', 'ù', "'"].map((c) => `<button class="accent" type="button">${c}</button>`).join('')}
+    </div>`;
+
+// Кнопки с буквами с ударением — вставляют букву туда, где курсор
+function wireAccents(el, input) {
+  el.querySelectorAll('.accent').forEach((b) => {
+    b.onpointerdown = (e) => e.preventDefault(); // не убирать фокус (и клавиатуру) с поля
+    b.onclick = () => {
+      const { selectionStart: s, selectionEnd: e, value } = input;
+      input.value = value.slice(0, s) + b.textContent + value.slice(e);
+      input.setSelectionRange(s + 1, s + 1);
+      input.focus();
+    };
+  });
+}
+
+// ---------- Аудирование ----------
+
+// Диктант: фраза звучит только по нажатию 🔊 / 🐢, пишешь услышанное
+function dictation(el, ex, pool, api) {
+  const w = ex.word;
+  el.innerHTML = `
+    <p class="ex-task">🎧 Послушай и напиши, что услышал</p>
+    <div class="ex-prompt listen-prompt">${sayButtons(w.ex)}</div>
+    <p class="muted center">Слушай сколько угодно раз. Не успеваешь — нажми 🐢</p>
+    <textarea class="answer-input dictation-input" id="answer" rows="2" lang="it"
+              autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"
+              placeholder="Пиши по-итальянски…"></textarea>
+    ${ACCENTS_HTML}
+    <button class="btn" id="check">Проверить</button>
+    <button class="link-btn" id="give-up">Не могу разобрать — показать</button>`;
+
+  const input = el.querySelector('#answer');
+  wireAccents(el, input);
+
+  const finish = (res) => {
+    input.disabled = true;
+    input.classList.add(res.ok ? 'right' : 'wrong');
+    ['#check', '#give-up', '.accents'].forEach((s) => el.querySelector(s)?.remove());
+    const marked = res.marks.map((m) => (m.ok ? esc(m.w) : `<mark>${esc(m.w)}</mark>`)).join(' ');
+    api.done(res.ok, {
+      correctHtml: marked,
+      note: [res.note, `Перевод: ${w.exRu}`].filter(Boolean).join(' · '),
+      say: w.ex,
+    });
+  };
+
+  const submit = () => {
+    if (!input.value.trim()) return input.focus();
+    finish(checkDictation(input.value, w.ex));
+  };
+  el.querySelector('#check').onclick = submit;
+  el.querySelector('#give-up').onclick = () => finish(checkDictation('', w.ex));
+  input.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') { e.preventDefault(); submit(); }
+  });
+}
+
+// Понимание на слух: послушать фразу и выбрать перевод из 4
+function hear(el, ex, pool, api) {
+  const w = ex.word;
+  const others = pool.filter((o) => o.ex && o.exRu && !o.ex.includes('—'));
+  const options = shuffle([w, ...distractors(w, others, 'exRu', 3)]);
+  el.innerHTML = `
+    <p class="ex-task">🎧 Послушай фразу и выбери перевод</p>
+    <div class="ex-prompt listen-prompt">${sayButtons(w.ex)}</div>
+    <div class="options">
+      ${options.map((o, i) => `<button class="option" data-i="${i}">${esc(o.exRu)}</button>`).join('')}
+    </div>`;
+  el.querySelectorAll('.option').forEach((btn) => {
+    btn.onclick = () => {
+      const ok = options[+btn.dataset.i] === w;
+      el.querySelectorAll('.option').forEach((b) => {
+        b.disabled = true;
+        if (options[+b.dataset.i] === w) b.classList.add('right');
+      });
+      if (!ok) btn.classList.add('wrong');
+      api.done(ok, { correct: w.exRu, note: `Звучало: ${w.ex}`, say: w.ex });
+    };
+  });
 }
