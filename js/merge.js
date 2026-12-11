@@ -26,6 +26,8 @@ export function merge(a = {}, b = {}) {
     log: mergeLog(a.log, b.log),
     // Письмо: у каждого задания — более свежая правка
     writing: mergeNewest(a.writing, b.writing),
+    // Итоговые работы: запись с лучшим результатом; «устный сдан» — если сдан хоть где-то
+    exams: mergeExams(a.exams, b.exams),
     // Настройки — с того устройства, где их меняли позже
     ...((b.settingsAt || 0) > (a.settingsAt || 0)
       ? { settings: { ...a.settings, ...b.settings }, settingsAt: b.settingsAt }
@@ -35,6 +37,20 @@ export function merge(a = {}, b = {}) {
   // День первого урока — самый ранний
   const starts = [a.startDate, b.startDate].filter(Boolean).sort();
   if (starts.length) out.startDate = starts[0];
+  return out;
+}
+
+function mergeExams(a = {}, b = {}) {
+  const out = { ...a };
+  for (const [k, y] of Object.entries(b)) {
+    const x = out[k];
+    if (!x) { out[k] = y; continue; }
+    const yWins = (y.best || 0) > (x.best || 0) || ((y.best || 0) === (x.best || 0) && (y.t || 0) > (x.t || 0));
+    const rec = { ...(yWins ? y : x) };
+    const orals = [x.oral, y.oral].filter(Boolean).sort();
+    if (orals.length) rec.oral = orals[0];
+    out[k] = rec;
+  }
   return out;
 }
 

@@ -53,6 +53,7 @@ export function countWords(text) {
 export function hasAny(text, list) {
   const t = ` ${stripAccents(String(text).toLowerCase().replace(/’/g, "'")).replace(/\s+/g, ' ')} `;
   return list.some((w) => {
+    if (!/[a-z]/.test(w)) return t.includes(w); // знак, например «?»
     const re = new RegExp(`(^|[^a-z'])${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}($|[^a-z])`);
     return re.test(t);
   });

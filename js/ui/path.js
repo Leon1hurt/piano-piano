@@ -3,10 +3,13 @@ import { loadCourse, topicStatus } from '../content.js';
 import { lessonsDone } from '../storage.js';
 import { esc } from './util.js';
 import { phoneticsBannerHTML } from './phonetics.js';
+import { examBannerHTML } from './exam.js';
 
-export async function renderPath(el, { openTopic, openPhonetics }) {
+export async function renderPath(el, { openTopic, openPhonetics, openExam }) {
   const course = await loadCourse();
   const phon = await phoneticsBannerHTML();
+  // Итоговая работа — после тем своего уровня
+  const exams = Object.fromEntries(await Promise.all(course.levels.map(async (l) => [l.id, await examBannerHTML(l.id)])));
 
   el.innerHTML = phon + course.levels
     .map((level) => {
@@ -36,11 +39,13 @@ export async function renderPath(el, { openTopic, openPhonetics }) {
           <div class="level-id">${level.id}</div>
           <div><b>${esc(level.title)}</b><br><small>${level.topics.length} тем</small></div>
         </section>
-        <div class="path">${nodes}</div>`;
+        <div class="path">${nodes}</div>
+        ${exams[level.id]}`;
     })
     .join('');
 
   el.querySelector('#open-phonetics').onclick = openPhonetics;
+  el.querySelectorAll('[data-exam]').forEach((b) => (b.onclick = () => openExam(b.dataset.exam)));
 
   el.querySelectorAll('.node').forEach((btn) => {
     btn.onclick = () => {

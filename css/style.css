@@ -1038,3 +1038,36 @@ button { font: inherit; color: inherit; }
 .mic-facts { list-style: none; padding: 0; margin: 0; font-weight: 700; }
 .mic-facts li { margin: 6px 0; }
 .mic-result { font-weight: 700; margin: 12px 0 0; }
+
+/* ---------- Итоговые работы ---------- */
+.exam-entry {
+  display: flex; align-items: center; gap: 14px; width: 100%; text-align: left; cursor: pointer;
+  margin-top: 18px; border-color: var(--lemon);
+  background: color-mix(in srgb, var(--lemon) 14%, var(--card));
+}
+.exam-entry.early { opacity: .75; }
+.exam-entry.done { border-color: var(--basil); background: color-mix(in srgb, var(--basil) 10%, var(--card)); }
+.exam-parts { margin: 0; padding-left: 22px; }
+.exam-parts li { margin: 6px 0; }
+.exam-text p { font-size: 17px; line-height: 1.55; margin: 0 0 10px; }
+.q-block { margin: 16px 0; }
+.q-title { font-weight: 800; margin: 0 0 8px; }
+.option.picked { border-color: var(--sky); background: color-mix(in srgb, var(--sky) 14%, var(--card)); }
+.exam-play { display: flex; gap: 10px; margin-top: 12px; }
+.exam-play .btn { margin: 0; }
+.exam-score { font-size: 48px; font-weight: 900; margin: 6px 0; }
+.exam-bar { display: grid; grid-template-columns: 1fr 90px 44px; align-items: center; gap: 10px; margin: 8px 0; font-weight: 700; }
+.exam-bar > div { height: 10px; background: var(--line); border-radius: 6px; overflow: hidden; }
+.exam-bar i { display: block; height: 100%; background: var(--basil); }
+.exam-bar b { text-align: right; }
+.exam-mistakes { list-style: none; padding: 0; margin: 0; }
+.exam-mistakes li { padding: 8px 0; border-bottom: 1px solid var(--line); }
+.exam-mistakes li:last-child { border-bottom: 0; }
+.exam-mistakes s { color: var(--tomato-dark); }
+.exam-mistakes b { color: var(--basil-dark); }
+.exam-summary { list-style: none; padding: 0; margin: 0; }
+.exam-summary li { margin: 6px 0; }
+.oral-it { margin: 0; }
+.oral-it .say { vertical-align: middle; margin-left: 6px; }
+.oral-q .btn { margin-top: 8px; }
+.oral-mic.on { background: var(--tomato); box-shadow: 0 5px 0 var(--tomato-dark); }

@@ -1,0 +1,152 @@
+{
+  "about": "Итоговые работы по уровням (по образцу вузовских): 4 части — лексика и грамматика, чтение, аудирование, письмо — и устный экзамен через запрос для Claude. В вариантах ответа первый — правильный (на экране перемешиваются). Порог: 70% за всю работу.",
+  "pass": 0.7,
+  "exams": [
+    {
+      "level": "A1",
+      "title": "Итоговая работа A1",
+      "covers": "Темы A0 и A1: essere и avere, артикли, presente, модальные глаголы, предлоги, время и даты, mi piace, повседневная лексика.",
+      "grammar": [
+        { "q": "Io ___ di Mosca.", "opts": ["sono", "sei", "è"] },
+        { "q": "Noi ___ due gatti.", "opts": ["abbiamo", "avete", "hanno"] },
+        { "q": "___ studente è molto simpatico.", "opts": ["Lo", "Il", "La"] },
+        { "q": "___ amica di Anna si chiama Sara.", "opts": ["L'", "La", "Lo"] },
+        { "q": "Quanti anni ___? — Ho trent'anni.", "opts": ["hai", "ha", "sei"] },
+        { "q": "Marco ___ in una banca. (lavorare)", "opts": ["lavora", "lavori", "lavoro"] },
+        { "q": "Voi ___ la pizza o la pasta? (prendere)", "opts": ["prendete", "prendono", "prendiamo"] },
+        { "q": "I miei amici ___ domani mattina. (partire)", "opts": ["partono", "partite", "partiamo"] },
+        { "q": "Stasera io ___ andare al cinema.", "opts": ["voglio", "vuole", "vuoi"] },
+        { "q": "Domani noi ___ fare la spesa.", "opts": ["dobbiamo", "devono", "devi"] },
+        { "q": "Vicino a casa mia ___ due parchi.", "opts": ["ci sono", "c'è", "è"] },
+        { "q": "Mi ___ molto i gatti.", "opts": ["piacciono", "piace", "piaci"] },
+        { "q": "Che ore sono? — ___ le tre e mezza.", "opts": ["Sono", "È", "Ha"] },
+        { "q": "Domani vado ___ Roma in treno.", "opts": ["a", "in", "da"] },
+        { "q": "Anna abita ___ Italia.", "opts": ["in", "a", "di"] },
+        { "q": "Il libro è ___ tavolo.", "opts": ["sul", "nel", "al"] },
+        { "q": "Io ___ alle sette ogni mattina. (svegliarsi)", "opts": ["mi sveglio", "si sveglia", "ti svegli"] },
+        { "q": "Le ragazze sono molto ___.", "opts": ["simpatiche", "simpatici", "simpatica"] },
+        { "q": "Io ___ colazione alle otto. (fare)", "opts": ["faccio", "fai", "fa"] },
+        { "q": "Ciao! Come ___ chiami?", "opts": ["ti", "mi", "si"] },
+        { "q": "Как по-итальянски «вторник»?", "opts": ["martedì", "mercoledì", "giovedì"] },
+        { "q": "Как по-итальянски «Мне холодно»?", "opts": ["Ho freddo.", "Sono freddo.", "È freddo a me."] },
+        { "q": "Как спросить цену?", "opts": ["Quanto costa?", "Quanti anni hai?", "Come stai?"] },
+        { "q": "Как по-итальянски «поздно»?", "opts": ["tardi", "presto", "subito"] },
+        { "q": "Что значит «la camicia»?", "opts": ["рубашка", "куртка", "юбка"] }
+      ],
+      "reading": {
+        "title": "Un messaggio da Firenze",
+        "text": "Cara Elena,\nsono a Firenze da una settimana e sto benissimo! Abito in un piccolo appartamento vicino alla stazione, con due ragazze spagnole, Lucía e Marta. Sono molto simpatiche, ma la mattina il bagno è sempre occupato!\nLa mattina vado a lezione di italiano: la scuola comincia alle nove e finisce all'una. La nostra insegnante si chiama Paola, è giovane e parla molto piano. Il pomeriggio visito la città: i musei, le chiese, i ponti sul fiume. Firenze è bellissima, ma ci sono troppi turisti.\nLa sera mangio con le mie amiche. Il cibo qui è buonissimo, ma io non so cucinare, così prendo sempre la pizza!\nE tu come stai? Quando vieni a trovarmi?\nUn abbraccio,\nIrina",
+        "questions": [
+          { "q": "Где живёт Ирина во Флоренции?", "opts": ["В квартире рядом с вокзалом", "В гостинице в центре", "У итальянской семьи"] },
+          { "q": "С кем она живёт?", "opts": ["С двумя испанками", "С подругой Эленой", "Одна"] },
+          { "q": "Когда заканчиваются занятия в школе?", "opts": ["В час дня", "В девять утра", "Вечером"] },
+          { "q": "Что Ирине не нравится во Флоренции?", "opts": ["Слишком много туристов", "Еда", "Её учительница"] },
+          { "q": "Почему Ирина всегда берёт пиццу?", "opts": ["Она не умеет готовить", "Пицца дешёвая", "Так делают её подруги"] }
+        ]
+      },
+      "listening": {
+        "title": "Голосовое сообщение",
+        "intro": "Подруга оставила тебе голосовое сообщение. Можно прослушать до 3 раз.",
+        "text": "Ciao, sono Giulia! Sabato è il mio compleanno e faccio una piccola festa a casa mia. Vuoi venire? La festa comincia alle otto di sera. Abito in via Garibaldi, numero dodici, al terzo piano. Vicino a casa mia c'è una farmacia grande. Porta tu le bibite, io preparo la torta e le pizzette. Ci sono anche Marco e sua sorella. Chiamami domani, va bene? Ciao, a presto!",
+        "questions": [
+          { "q": "Почему Джулия устраивает праздник?", "opts": ["У неё день рождения", "Она переехала", "Она сдала экзамен"] },
+          { "q": "Во сколько начинается праздник?", "opts": ["В восемь вечера", "В шесть вечера", "В двенадцать"] },
+          { "q": "На каком этаже живёт Джулия?", "opts": ["На третьем", "На первом", "На двенадцатом"] },
+          { "q": "Что нужно принести?", "opts": ["Напитки", "Торт", "Пиццу"] },
+          { "q": "Что Джулия просит сделать?", "opts": ["Позвонить ей завтра", "Написать сообщение", "Прийти пораньше"] }
+        ]
+      },
+      "writing": {
+        "task": "Напиши письмо итальянскому другу: где ты живёшь, как проходит твой обычный день и что ты делаешь в выходные.",
+        "plan": ["Поздоровайся и расскажи, где ты живёшь", "Твой обычный день: утро, работа или учёба, вечер", "Что ты любишь делать в выходные", "Попрощайся и задай другу вопрос"],
+        "words": [50, 100],
+        "check": [
+          { "label": "Приветствие и прощание: caro/cara, ciao, un abbraccio…", "any": ["caro", "cara", "ciao", "un abbraccio", "a presto", "un bacio", "saluti"] },
+          { "label": "Возвратный глагол: mi sveglio, mi alzo…", "any": ["mi sveglio", "mi alzo", "mi lavo", "mi vesto", "mi riposo", "mi preparo", "mi addormento"] },
+          { "label": "Что нравится: mi piace / mi piacciono", "any": ["mi piace", "mi piacciono"] },
+          { "label": "Вопрос другу: ? в конце предложения", "any": ["?"] }
+        ]
+      },
+      "oral": [
+        { "q": "Come ti chiami e di dove sei?", "ru": "Как тебя зовут и откуда ты?" },
+        { "q": "Dove abiti? Com'è la tua casa?", "ru": "Где ты живёшь? Какой у тебя дом?" },
+        { "q": "Che cosa fai di solito la mattina?", "ru": "Что ты обычно делаешь утром?" },
+        { "q": "Che cosa ti piace mangiare? E che cosa non ti piace?", "ru": "Что ты любишь есть? А что не любишь?" },
+        { "q": "Che cosa fai nel fine settimana?", "ru": "Что ты делаешь в выходные?" }
+      ]
+    },
+    {
+      "level": "A2",
+      "title": "Итоговая работа A2",
+      "covers": "Темы A2: passato prossimo и imperfetto, futuro, condizionale, imperativo, местоимения (lo, gli, ne, ci), сравнения, возвратные глаголы в прошедшем, лексика повседневной жизни.",
+      "grammar": [
+        { "q": "Ieri Marco ___ al mare.", "opts": ["è andato", "ha andato", "è andata"] },
+        { "q": "Ieri sera noi ___ una pizza buonissima.", "opts": ["abbiamo mangiato", "siamo mangiati", "mangiamo"] },
+        { "q": "Da bambino ___ sempre a calcio con mio fratello.", "opts": ["giocavo", "ho giocato", "giocherò"] },
+        { "q": "Mentre ___ la TV, è arrivata Anna.", "opts": ["guardavo", "ho guardato", "guarderò"] },
+        { "q": "L'anno prossimo ___ in Italia per sei mesi.", "opts": ["andrò", "andavo", "sono andato"] },
+        { "q": "Al bar, gentilmente: «___ un caffè, per favore.»", "opts": ["Vorrei", "Vorrò", "Ho voluto"] },
+        { "q": "Hai visto Maria? — Sì, ___ ho vista ieri.", "opts": ["l'", "le", "gli"] },
+        { "q": "Telefoni a Marco? — Sì, ___ telefono stasera.", "opts": ["gli", "lo", "le"] },
+        { "q": "Quanti caffè bevi? — ___ bevo tre al giorno.", "opts": ["Ne", "Li", "Ci"] },
+        { "q": "Vai spesso a Roma? — Sì, ___ vado ogni mese.", "opts": ["ci", "ne", "la"] },
+        { "q": "Marco, ___ la finestra, per favore! (aprire)", "opts": ["apri", "apre", "aprite"] },
+        { "q": "Signora, ___ pure! (accomodarsi)", "opts": ["si accomodi", "accomodati", "si accomoda"] },
+        { "q": "Milano è ___ grande ___ Bologna.", "opts": ["più … di", "più … che", "tanto … di"] },
+        { "q": "Secondo me, è il ristorante ___ della città.", "opts": ["migliore", "più buono di", "meglio"] },
+        { "q": "Sara è ___ di sua sorella.", "opts": ["più alta", "la più alta", "altissima"] },
+        { "q": "Le ragazze ___ divertite molto alla festa.", "opts": ["si sono", "si hanno", "hanno"] },
+        { "q": "___ libri sono sul tavolo.", "opts": ["I miei", "Il mio", "Miei"] },
+        { "q": "Ieri ho incontrato ___ madre al mercato.", "opts": ["mia", "la mia", "le mie"] },
+        { "q": "Se ho tempo, ti ___ domani.", "opts": ["chiamerò", "chiamavo", "ho chiamato"] },
+        { "q": "Quando ero piccolo, ___ a Mosca.", "opts": ["abitavo", "ho abitato", "abiterò"] },
+        { "q": "Как по-итальянски «записаться на курс»?", "opts": ["iscriversi a un corso", "laurearsi", "trasferirsi"] },
+        { "q": "Как по-итальянски «чаевые»?", "opts": ["la mancia", "il coperto", "il conto"] },
+        { "q": "Что значит «la ricetta» у врача?", "opts": ["рецепт", "таблетка", "приём"] },
+        { "q": "Как по-итальянски «собеседование»?", "opts": ["il colloquio", "il curriculum", "lo stage"] },
+        { "q": "Как ответить на телефонный звонок?", "opts": ["Pronto, chi parla?", "Ciao, come stai?", "Scusi, dov'è?"] }
+      ],
+      "reading": {
+        "title": "Una nuova vita",
+        "text": "Due anni fa Paolo lavorava in una grande banca a Milano. Guadagnava bene, ma non era felice: lavorava dieci ore al giorno, non vedeva mai gli amici e non aveva tempo per i suoi hobby. Un giorno, durante una vacanza in Puglia, ha conosciuto un vecchio signore che aveva un piccolo agriturismo vicino al mare. Il signore voleva andare in pensione e cercava qualcuno per continuare il suo lavoro.\nPaolo ci ha pensato per tre mesi. Poi ha lasciato la banca, ha venduto il suo appartamento e si è trasferito in Puglia. All'inizio è stato difficile: non sapeva cucinare per venti persone e non conosceva nessuno. Adesso, però, il suo agriturismo è famoso: molti turisti arrivano dall'estero per assaggiare le sue orecchiette.\n«Guadagno meno di prima», dice Paolo, «ma la mattina mi sveglio con il rumore del mare. L'anno prossimo aprirò anche una piccola scuola di cucina.»",
+        "questions": [
+          { "q": "Почему Паоло был недоволен работой в банке?", "opts": ["Работал слишком много и не видел друзей", "Мало зарабатывал", "Начальник был строгий"] },
+          { "q": "Где Паоло познакомился с пожилым синьором?", "opts": ["В отпуске в Апулии", "В банке в Милане", "На курсах кулинарии"] },
+          { "q": "Что было трудно вначале?", "opts": ["Готовить на 20 человек, никого не знал", "Найти дом", "Выучить диалект"] },
+          { "q": "Как сейчас идут дела агротуризма?", "opts": ["Он стал известным", "Почти нет гостей", "Паоло хочет его продать"] },
+          { "q": "Что Паоло планирует на следующий год?", "opts": ["Открыть кулинарную школу", "Вернуться в банк", "Переехать к морю"] }
+        ]
+      },
+      "listening": {
+        "title": "Рассказ о поездке",
+        "intro": "Марта рассказывает о своей поездке. Можно прослушать до 3 раз.",
+        "text": "L'estate scorsa sono andata in Sardegna con due amiche. Siamo partite da Roma in aereo e abbiamo noleggiato una macchina all'aeroporto. Il primo giorno pioveva e faceva freddo, così siamo rimaste in albergo e abbiamo giocato a carte. Ma poi è uscito il sole! Ogni mattina andavamo in una spiaggia diversa: l'acqua era trasparente e non c'era quasi nessuno. Una sera abbiamo mangiato in un piccolo ristorante di pesce e il cameriere ci ha insegnato una canzone sarda. Purtroppo l'ultimo giorno ho perso il telefono con tutte le foto! L'anno prossimo voglio tornare, ma in settembre, quando ci sono meno turisti.",
+        "questions": [
+          { "q": "Как Марта добралась до Сардинии?", "opts": ["На самолёте из Рима", "На пароме", "На машине из Рима"] },
+          { "q": "Что подруги делали в первый день?", "opts": ["Играли в карты в гостинице", "Ходили на пляж", "Ездили в горы"] },
+          { "q": "Какими были пляжи?", "opts": ["Почти пустыми, вода прозрачная", "Полными туристов", "Грязными"] },
+          { "q": "Что случилось в последний день?", "opts": ["Марта потеряла телефон", "Пошёл дождь", "Они опоздали на самолёт"] },
+          { "q": "Когда Марта хочет вернуться?", "opts": ["В сентябре", "В августе", "Зимой"] }
+        ]
+      },
+      "writing": {
+        "task": "Напиши письмо другу о своём последнем отпуске или интересной поездке: где ты был, что делал, какая была погода, что понравилось — и куда поедешь в следующий раз.",
+        "plan": ["Куда, когда и с кем ты ездил", "Что вы делали (passato prossimo)", "Какой была погода, город, люди (imperfetto)", "Что тебе понравилось или не понравилось", "Куда ты поедешь в следующий раз (futuro)"],
+        "words": [80, 140],
+        "check": [
+          { "label": "Passato prossimo: sono andato/a, ho visto…", "any": ["sono andato", "sono andata", "siamo andati", "siamo andate", "ho visto", "abbiamo visto", "ho visitato", "abbiamo visitato", "ho mangiato", "abbiamo mangiato", "sono stato", "sono stata"] },
+          { "label": "Imperfetto для описания: era, faceva, c'era…", "any": ["era", "erano", "faceva", "c'era", "c'erano", "aveva", "pioveva"] },
+          { "label": "Futuro: andrò, tornerò, visiterò…", "any": ["andro", "tornero", "visitero", "faro", "andremo", "torneremo", "saro", "partiro"] },
+          { "label": "Мнение: mi è piaciuto/a, mi sono piaciuti…", "any": ["mi e piaciuto", "mi e piaciuta", "mi sono piaciuti", "mi sono piaciute", "non mi e piaciuto", "non mi e piaciuta"] }
+        ]
+      },
+      "oral": [
+        { "q": "Raccontami che cosa hai fatto lo scorso fine settimana.", "ru": "Расскажи, что ты делал в прошлые выходные." },
+        { "q": "Com'eri da bambino? Dove abitavi e che cosa ti piaceva fare?", "ru": "Каким ты был в детстве? Где жил и что любил делать?" },
+        { "q": "Che lavoro fai o che cosa studi? Ti piace? Perché?", "ru": "Кем ты работаешь или что изучаешь? Тебе нравится? Почему?" },
+        { "q": "Quali sono i tuoi progetti per il prossimo anno?", "ru": "Какие у тебя планы на следующий год?" },
+        { "q": "Preferisci vivere in città o in campagna? Perché?", "ru": "Где ты предпочитаешь жить — в городе или за городом? Почему?" }
+      ]
+    }
+  ]
+}

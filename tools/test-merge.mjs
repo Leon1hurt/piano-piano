@@ -22,6 +22,7 @@ const iphone = {
   myWords: [{ it: 'la spiaggia', ru: 'пляж', added: '2026-11-28', t: 150 }],
   deleted: {},
   writing: { 'write/a1-01': { text: 'Mi chiamo Ivan, ho 30 anni.', t: 500 } }, // дописал на iPhone позже
+  exams: { A1: { best: 0.82, last: { date: '2026-12-01', score: 0.6 }, t: 700 } }, // лучший результат — на iPhone
   log: { '2026-11-27': { learned: 6, reviewed: 0, session: true }, '2026-11-28': { learned: 0, reviewed: 20, session: false } },
   settings: { sounds: false, plan: '2y' },
   settingsAt: 300,
@@ -43,6 +44,7 @@ const mac = {
   myWords: [{ it: 'il gelato', ru: 'мороженое', added: '2026-11-28', t: 160 }],
   deleted: { 'la spiaggia': 250 },
   writing: { 'write/a1-01': { text: 'Mi chiamo Ivan.', t: 400 }, 'write/a1-02': { text: 'Abito a Mosca.', t: 300 } },
+  exams: { A1: { best: 0.75, last: { date: '2026-12-02', score: 0.75 }, oral: '2026-12-02', t: 800 } }, // устный сдан на Mac
   log: { '2026-11-28': { learned: 4, reviewed: 10, listened: 3, translated: 2, read: 1, dialogs: 1, written: 1, spoken: 2, session: true } },
   settings: { sounds: true, plan: '1y' },
   settingsAt: 100,
@@ -63,6 +65,8 @@ assert.ok(m.log['2026-11-27'], 'день с iPhone не потерялся');
 assert.deepEqual(m.settings, { sounds: false, plan: '2y' }, 'настройки — более свежие (iPhone)');
 assert.equal(m.writing['write/a1-01'].text, 'Mi chiamo Ivan, ho 30 anni.', 'письмо — более свежий черновик');
 assert.ok(m.writing['write/a1-02'], 'письмо с Mac не потерялось');
+assert.equal(m.exams.A1.best, 0.82, 'итоговая — лучший результат');
+assert.equal(m.exams.A1.oral, '2026-12-02', 'устный сдан — не теряется');
 assert.equal(m.startDate, '2026-11-27', 'старт — самый ранний');
 assert.ok(!('lastExport' in m), 'дата копии в облако не уезжает');
 

@@ -14,6 +14,7 @@ import { renderTexts, renderText, textsList } from './ui/reading.js';
 import { renderDialogues, renderDialogue, dialoguesList } from './ui/dialogues.js';
 import { renderWritingList, renderWriting, writingList } from './ui/writing.js';
 import { renderMicCheck } from './ui/miccheck.js';
+import { renderExamIntro, runExam, renderOral } from './ui/exam.js';
 import { renderPractice, phraseCount } from './ui/practice.js';
 import { renderTopic } from './ui/topic.js';
 import { renderLesson } from './ui/lesson.js';
@@ -214,7 +215,7 @@ async function showPath() {
   on('#extra-lesson', () => showLesson(plan.lessons[0].topic.id, plan.lessons[0].index, () => showTab('path')));
   on('#extra-review', () => startReview(dueCards(80)));
 
-  await renderPath(screenEl.querySelector('#map'), { openTopic: showTopic, openPhonetics: showPhonetics });
+  await renderPath(screenEl.querySelector('#map'), { openTopic: showTopic, openPhonetics: showPhonetics, openExam: showExam });
 }
 
 // Вкладка «Повтор»: сколько слов ждут, прогноз на неделю, кнопка «Повторить»
@@ -423,6 +424,30 @@ function showWriting(task) {
   app.classList.add('in-lesson');
   animate();
   renderWriting(screenEl, task, { close: showWritingList });
+  window.scrollTo(0, 0);
+}
+
+// Итоговая работа уровня и устный экзамен
+function showExam(level) {
+  app.classList.remove('in-lesson');
+  animate();
+  renderExamIntro(screenEl, level, {
+    back: () => showTab('path'),
+    start: (exam) => {
+      app.classList.add('in-lesson');
+      animate();
+      runExam(screenEl, exam, { close: () => showExam(level), oral: showOral });
+      window.scrollTo(0, 0);
+    },
+    oral: showOral,
+  });
+  window.scrollTo(0, 0);
+}
+
+function showOral(exam) {
+  app.classList.add('in-lesson');
+  animate();
+  renderOral(screenEl, exam, { close: () => showExam(exam.level) });
   window.scrollTo(0, 0);
 }
 

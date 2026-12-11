@@ -113,9 +113,32 @@ for t in writing:
             if w != w.lower() or re.search(r"[àèéìòù]", w):
                 errors.append(f"{t['id']}: вариант проверки «{w}» должен быть строчными и без ударений")
 
+# Итоговые работы: части на месте, у вопросов по 3 разных варианта, проверки письма — строчными без ударений
+exams = json.loads((ROOT / "data" / "exams.json").read_text(encoding="utf-8"))
+if "data/exams.json" not in sw:
+    errors.append("exams.json: нет в списке FILES в sw.js")
+level_ids = {lv["id"] for lv in levels["levels"]}
+for ex in exams["exams"]:
+    lv = ex.get("level")
+    if lv not in level_ids:
+        errors.append(f"итоговая {lv}: нет такого уровня")
+    qs = ex.get("grammar", []) + ex.get("reading", {}).get("questions", []) + ex.get("listening", {}).get("questions", [])
+    for q in qs:
+        if len(q.get("opts", [])) != 3 or len(set(q["opts"])) != 3:
+            errors.append(f"итоговая {lv}: у вопроса «{q.get('q')}» должно быть 3 разных варианта")
+    for key in ("text",):
+        if not ex.get("reading", {}).get(key) or not ex.get("listening", {}).get(key):
+            errors.append(f"итоговая {lv}: нет текста для чтения или аудирования")
+    for c in ex.get("writing", {}).get("check", []):
+        for w in c.get("any", []):
+            if w != w.lower() or re.search(r"[àèéìòù]", w):
+                errors.append(f"итоговая {lv}: вариант проверки «{w}» должен быть строчными и без ударений")
+    if len(ex.get("oral", [])) < 3:
+        errors.append(f"итоговая {lv}: мало вопросов устного экзамена")
+
 if errors:
     print("❌ Найдены ошибки:")
     for e in errors:
         print("  -", e)
     raise SystemExit(1)
-print(f"✅ Всё в порядке: {total_texts} текстов, {total_dialogues} диалогов, {len(writing)} заданий на письмо, {total_words} слов — все есть в словаре.")
+print(f"✅ Всё в порядке: {total_texts} текстов, {total_dialogues} диалогов, {len(writing)} заданий на письмо, {len(exams['exams'])} итоговые работы, {total_words} слов — все есть в словаре.")

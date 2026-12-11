@@ -59,6 +59,35 @@ export function listen({ lang = 'it-IT', maxMs = 8000 } = {}) {
   });
 }
 
+/**
+ * Диктовка длинного ответа (устный экзамен): слушает, пока не нажмёшь «стоп» или не пройдёт maxMs.
+ * Возвращает { done: Promise<текст>, stop() }. Ошибки — как в listen().
+ */
+export function dictate({ lang = 'it-IT', maxMs = 60000 } = {}) {
+  let r = null;
+  const done = new Promise((resolve, reject) => {
+    if (!Recognition) return reject(Object.assign(new Error('unsupported'), { code: 'service-not-allowed' }));
+    window.speechSynthesis?.cancel();
+    stop();
+    r = new Recognition();
+    active = r;
+    r.lang = lang;
+    r.interimResults = false;
+    r.continuous = true;
+    const parts = [];
+    const timer = setTimeout(() => { try { r.stop(); } catch { /* уже */ } }, maxMs);
+    r.onresult = (e) => {
+      for (let i = e.resultIndex; i < e.results.length; i++) {
+        if (e.results[i].isFinal) parts.push(e.results[i][0].transcript.trim());
+      }
+    };
+    r.onerror = (e) => { if (e.error !== 'no-speech' && e.error !== 'aborted') { clearTimeout(timer); active = null; reject(Object.assign(new Error(e.error), { code: e.error })); } };
+    r.onend = () => { clearTimeout(timer); active = null; resolve(parts.join(' ')); };
+    try { r.start(); } catch (err) { clearTimeout(timer); reject(Object.assign(err, { code: 'service-not-allowed' })); }
+  });
+  return { done, stop: () => { try { r?.stop(); } catch { /* уже */ } } };
+}
+
 /** Остановить распознавание (если идёт) */
 export function stop() {
   if (active) { try { active.stop(); } catch { /* ничего */ } active = null; }

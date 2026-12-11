@@ -12,6 +12,7 @@ const EMPTY = {
   theorySeen: {},  // { 'a0/03-chi-sono': true } — теорию темы уже показывали перед уроком
   myWords: [],     // мои слова: [{ it, ru, ex?, exRu?, added, t }]
   deleted: {},     // удалённые мои слова: { 'la spiaggia': время удаления } — чтобы удаление дошло до других устройств
+  exams: {},       // итоговые работы: { A1: { best, last: { date, score, parts }, oral, oralAnswers, t } }
   writing: {},     // письмо: { 'write/a1-01-presentati': { text, fixed, t } } — черновик и исправленный вариант
   log: {},         // дневник занятий: { '2026-11-28': { learned: 6, reviewed: 20, listened: 5, translated: 3, read: 1, dialogs: 1, written: 1, spoken: 3, session: true } }
   settings: {

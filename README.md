@@ -57,12 +57,14 @@ python3 -m http.server 8000
 | `data/writing.json` | задания на письмо |
 | `js/voice.js` | говорение: распознавание речи (Web Speech API), оценка сказанного, запись себя |
 | `js/ui/miccheck.js` | экран «Проверить микрофон» |
+| `js/ui/exam.js` | итоговые работы по уровням (4 части, результат, разбор) и устный экзамен |
+| `data/exams.json` | итоговые работы A1, A2 |
 | `docs/program.md` | программа обучения к C1: график, аспекты, грамматика по уровням |
 | `data/a0/`, `data/a1/` | темы: слова, примеры, грамматика (один файл — одна тема) |
 | `icons/` | иконка: `icon.svg` — исходник, PNG сделаны из него |
 | `tools/make-icons.swift` | пересоздать PNG-иконки: `swift tools/make-icons.swift` |
 | `tools/check-content.py` | проверить контент: `python3 tools/check-content.py` |
-| `tools/check-texts.py` | проверить тексты, диалоги и задания на письмо: каждое слово есть в словаре — `python3 tools/check-texts.py` |
+| `tools/check-texts.py` | проверить тексты, диалоги, письмо и итоговые работы: каждое слово есть в словаре — `python3 tools/check-texts.py` |
 
 ## Как устроен файл темы
 
@@ -98,4 +100,4 @@ git push
 
 ## Обновление на iPhone
 
-Изменил файлы — увеличь `VERSION` в `sw.js` (`v23` → `v24`). Тогда iPhone скачает новую версию.
+Изменил файлы — увеличь `VERSION` в `sw.js` (`v24` → `v25`). Тогда iPhone скачает новую версию.

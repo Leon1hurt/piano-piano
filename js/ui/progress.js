@@ -7,6 +7,7 @@ import {
   wordsKnown, milestones, scheduleStatus, currentPhase, learnedSeries, LEVELS, GOAL_WORDS, PLANS, planId,
 } from '../progress.js';
 import { plural } from '../session.js';
+import { examsSummaryHTML } from './exam.js';
 
 const DAY_NAMES = ['пн', 'вт', 'ср', 'чт', 'пт', 'сб', 'вс'];
 
@@ -56,7 +57,9 @@ export async function renderProgress(el) {
         <div><b>${lessons}</b><small>${plural(lessons, 'урок пройден', 'урока пройдено', 'уроков пройдено')}</small></div>
         <div><b>${daysStudied}</b><small>${plural(daysStudied, 'день', 'дня', 'дней')} занятий</small></div>
       </div>
-    </section>`;
+    </section>
+
+    ${await examsSummaryHTML()}`;
 }
 
 // Полоса A1 → A2 → B1 → B2 → C1 по числу слов
