@@ -453,7 +453,7 @@ function speak(el, ex, pool, api) {
       <p class="muted center">Говорение выключено до конца занятия.</p>
       <button class="btn" id="skip">Дальше</button>
       <button class="link-btn" id="on">Включить говорение</button>`;
-    el.querySelector('#skip').onclick = () => api.done(true, { note: 'Пропущено: «сейчас не могу говорить».', say });
+    el.querySelector('#skip').onclick = () => api.done(true, { title: 'Пропускаем 👌', note: 'Говорение выключено до конца занятия.', say });
     el.querySelector('#on').onclick = () => { sessionStorage.removeItem(SPEAK_OFF); speak(el, ex, pool, api); };
     return;
   }
@@ -478,7 +478,7 @@ function speak(el, ex, pool, api) {
   el.querySelector('#cant').onclick = () => {
     if (rec) rec.stop(); // если шла запись — выключаем микрофон
     sessionStorage.setItem(SPEAK_OFF, '1');
-    api.done(true, { note: 'Хорошо, говорение выключено до конца занятия. Включить можно в следующем задании.', say });
+    api.done(true, { title: 'Хорошо, пропускаем 👌', note: 'Говорение выключено до конца занятия. Включить можно в следующем задании.', say });
   };
 
   const HINTS = {
