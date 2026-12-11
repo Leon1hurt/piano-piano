@@ -1,0 +1,257 @@
+{
+  "level": "A1",
+  "texts": [
+    {
+      "id": "text/a1-01-anna",
+      "title": "Привет, я Анна",
+      "titleIt": "Ciao, sono Anna",
+      "emoji": "👩",
+      "after": "a1/06-avere",
+      "paragraphs": [
+        [
+          { "it": "Ciao!", "ru": "Привет!" },
+          { "it": "Mi chiamo Anna e ho ventidue anni.", "ru": "Меня зовут Анна, мне двадцать два года." },
+          { "it": "Sono italiana, di Bologna.", "ru": "Я итальянка, из Болоньи." },
+          { "it": "Studio medicina all'università.", "ru": "Я изучаю медицину в университете." },
+          { "it": "Ho un fratello, Luca, e una sorella, Giulia.", "ru": "У меня есть брат Лука и сестра Джулия." },
+          { "it": "Luca ha quindici anni e va a scuola.", "ru": "Луке пятнадцать лет, он ходит в школу." },
+          { "it": "Giulia lavora in una banca.", "ru": "Джулия работает в банке." }
+        ],
+        [
+          { "it": "Abbiamo un cane, Bruno, e un gatto, Micio.", "ru": "У нас есть собака Бруно и кот Мичо." },
+          { "it": "Bruno è grande e simpatico, Micio è piccolo e pigro.", "ru": "Бруно большой и милый, Мичо маленький и ленивый." }
+        ],
+        [
+          { "it": "La sera ho sempre fame!", "ru": "Вечером я всегда голодная!" },
+          { "it": "Mangio con la mia famiglia e poi guardo un film.", "ru": "Я ем вместе с семьёй, а потом смотрю фильм." },
+          { "it": "E tu?", "ru": "А ты?" },
+          { "it": "Come ti chiami?", "ru": "Как тебя зовут?" },
+          { "it": "Quanti anni hai?", "ru": "Сколько тебе лет?" }
+        ]
+      ],
+      "gloss": {
+        "chiamo": { "l": "chiamarsi", "ru": "называться", "f": "mi chiamo — меня зовут" },
+        "chiami": { "l": "chiamarsi", "ru": "называться", "f": "ti chiami — тебя зовут" },
+        "anna": { "ru": "Анна (имя)" },
+        "ventidue": { "ru": "двадцать два" },
+        "italiana": { "l": "italiano", "ru": "итальянец, итальянский", "f": "ж. р.: итальянка" },
+        "bologna": { "ru": "Болонья (город)" },
+        "studio": { "l": "studiare", "ru": "учиться, изучать", "f": "я изучаю" },
+        "medicina": { "l": "la medicina", "ru": "медицина" },
+        "università": { "l": "l'università", "ru": "университет" },
+        "fratello": { "l": "il fratello", "ru": "брат" },
+        "luca": { "ru": "Лука (имя)" },
+        "sorella": { "l": "la sorella", "ru": "сестра" },
+        "giulia": { "ru": "Джулия (имя)" },
+        "quindici": { "ru": "пятнадцать" },
+        "scuola": { "l": "la scuola", "ru": "школа" },
+        "lavora": { "l": "lavorare", "ru": "работать", "f": "он/она работает" },
+        "banca": { "l": "la banca", "ru": "банк" },
+        "cane": { "l": "il cane", "ru": "собака" },
+        "bruno": { "ru": "Бруно (кличка)" },
+        "gatto": { "l": "il gatto", "ru": "кот, кошка" },
+        "micio": { "ru": "Мичо (кличка; micio — котик)" },
+        "simpatico": { "ru": "милый, симпатичный" },
+        "pigro": { "ru": "ленивый" },
+        "fame": { "l": "la fame", "ru": "голод; ho fame — я голоден" },
+        "mangio": { "l": "mangiare", "ru": "есть, кушать", "f": "я ем" },
+        "famiglia": { "l": "la famiglia", "ru": "семья" },
+        "guardo": { "l": "guardare", "ru": "смотреть", "f": "я смотрю" },
+        "film": { "l": "il film", "ru": "фильм" }
+      },
+      "questions": [
+        { "q": "Сколько лет Анне?", "opts": ["22", "15", "25"] },
+        { "q": "Где работает Джулия?", "opts": ["В банке", "В школе", "В университете"] },
+        { "q": "Какой Мичо?", "opts": ["Маленький и ленивый", "Большой и милый", "Маленький и весёлый"] }
+      ]
+    },
+    {
+      "id": "text/a1-02-bar",
+      "title": "Утро в баре",
+      "titleIt": "La mattina al bar",
+      "emoji": "☕",
+      "after": "a1/10-al-bar",
+      "paragraphs": [
+        [
+          { "it": "Sono le otto di mattina.", "ru": "Восемь часов утра." },
+          { "it": "Marco entra in un bar vicino alla stazione.", "ru": "Марко заходит в бар рядом с вокзалом." }
+        ],
+        [
+          { "it": "— Buongiorno! Un cappuccino e un cornetto, per favore.", "ru": "— Доброе утро! Капучино и круассан, пожалуйста." },
+          { "it": "— Vuoto o alla marmellata?", "ru": "— Пустой или с джемом?" },
+          { "it": "— Alla marmellata, grazie.", "ru": "— С джемом, спасибо." }
+        ],
+        [
+          { "it": "Il barista prepara il cappuccino.", "ru": "Бариста готовит капучино." },
+          { "it": "Marco mangia il cornetto al banco, come tutti gli italiani.", "ru": "Марко ест круассан у стойки, как все итальянцы." },
+          { "it": "Il cappuccino è caldo e buonissimo.", "ru": "Капучино горячий и очень вкусный." }
+        ],
+        [
+          { "it": "— Quant'è?", "ru": "— Сколько с меня?" },
+          { "it": "— Tre euro e cinquanta.", "ru": "— Три евро пятьдесят." },
+          { "it": "Marco paga, prende lo scontrino e va al lavoro.", "ru": "Марко платит, берёт чек и идёт на работу." }
+        ]
+      ],
+      "gloss": {
+        "le": { "l": "la", "ru": "артикль ж. р. мн. ч.; sono le otto — восемь часов" },
+        "marco": { "ru": "Марко (имя)" },
+        "entra": { "l": "entrare", "ru": "входить", "f": "он входит" },
+        "bar": { "l": "il bar", "ru": "бар, кафе" },
+        "vicino": { "ru": "рядом; vicino a — рядом с" },
+        "stazione": { "l": "la stazione", "ru": "вокзал, станция" },
+        "buongiorno": { "ru": "доброе утро, добрый день" },
+        "cappuccino": { "l": "il cappuccino", "ru": "капучино" },
+        "cornetto": { "l": "il cornetto", "ru": "круассан" },
+        "favore": { "l": "il favore", "ru": "одолжение; per favore — пожалуйста" },
+        "vuoto": { "ru": "пустой (без начинки)" },
+        "marmellata": { "l": "la marmellata", "ru": "джем, варенье" },
+        "barista": { "l": "il barista", "ru": "бариста, бармен" },
+        "prepara": { "l": "preparare", "ru": "готовить", "f": "он готовит" },
+        "mangia": { "l": "mangiare", "ru": "есть, кушать", "f": "он ест" },
+        "banco": { "l": "il banco", "ru": "стойка, прилавок" },
+        "italiani": { "l": "italiano", "ru": "итальянец", "f": "мн. ч.: итальянцы" },
+        "caldo": { "ru": "горячий, тёплый" },
+        "buonissimo": { "l": "buono", "ru": "вкусный, хороший", "f": "очень вкусный" },
+        "euro": { "l": "l'euro", "ru": "евро" },
+        "cinquanta": { "ru": "пятьдесят" },
+        "paga": { "l": "pagare", "ru": "платить", "f": "он платит" },
+        "prende": { "l": "prendere", "ru": "брать", "f": "он берёт" },
+        "scontrino": { "l": "lo scontrino", "ru": "чек" }
+      },
+      "questions": [
+        { "q": "Что заказывает Марко?", "opts": ["Капучино и круассан", "Кофе и сок", "Чай и круассан"] },
+        { "q": "Где Марко ест?", "opts": ["У стойки", "За столиком", "На улице"] },
+        { "q": "Сколько он платит?", "opts": ["3,50 евро", "2,50 евро", "5 евро"] }
+      ]
+    },
+    {
+      "id": "text/a1-03-verona",
+      "title": "Мой город",
+      "titleIt": "La mia città",
+      "emoji": "🏛️",
+      "after": "a1/13-citta",
+      "paragraphs": [
+        [
+          { "it": "Mi chiamo Elena e abito a Verona, una città nel nord dell'Italia.", "ru": "Меня зовут Элена, я живу в Вероне, городе на севере Италии." },
+          { "it": "Verona non è grande, ma è molto bella.", "ru": "Верона не большая, но очень красивая." }
+        ],
+        [
+          { "it": "Nel centro c'è una piazza famosa, Piazza Bra, con l'Arena.", "ru": "В центре есть знаменитая площадь — Пьяцца Бра, с Ареной." },
+          { "it": "L'Arena è un teatro antico: d'estate qui ci sono concerti e opere.", "ru": "Арена — это древний театр: летом здесь проходят концерты и оперы." }
+        ],
+        [
+          { "it": "Io abito vicino al centro.", "ru": "Я живу рядом с центром." },
+          { "it": "La mia via è piccola e tranquilla.", "ru": "Моя улица маленькая и тихая." },
+          { "it": "A destra di casa mia c'è una farmacia, a sinistra un supermercato.", "ru": "Справа от моего дома аптека, слева — супермаркет." },
+          { "it": "La stazione è un po' lontana, ma vado in bicicletta.", "ru": "Вокзал немного далеко, но я езжу на велосипеде." }
+        ],
+        [
+          { "it": "La domenica vado al parco o in montagna con gli amici.", "ru": "По воскресеньям я хожу в парк или езжу в горы с друзьями." },
+          { "it": "Il mare è lontano, purtroppo!", "ru": "Море, к сожалению, далеко!" }
+        ]
+      ],
+      "gloss": {
+        "chiamo": { "l": "chiamarsi", "ru": "называться", "f": "mi chiamo — меня зовут" },
+        "elena": { "ru": "Элена (имя)" },
+        "abito": { "l": "abitare", "ru": "жить (где-то)", "f": "я живу" },
+        "verona": { "ru": "Верона (город)" },
+        "città": { "l": "la città", "ru": "город" },
+        "nord": { "l": "il nord", "ru": "север" },
+        "italia": { "l": "l'Italia", "ru": "Италия" },
+        "centro": { "l": "il centro", "ru": "центр" },
+        "piazza": { "l": "la piazza", "ru": "площадь" },
+        "famosa": { "l": "famoso", "ru": "знаменитый", "f": "ж. р." },
+        "bra": { "ru": "Бра (название площади)" },
+        "arena": { "l": "l'Arena", "ru": "Арена (древний амфитеатр в Вероне)" },
+        "teatro": { "l": "il teatro", "ru": "театр" },
+        "antico": { "ru": "древний, старинный" },
+        "estate": { "l": "l'estate", "ru": "лето; d'estate — летом" },
+        "concerti": { "l": "il concerto", "ru": "концерт", "f": "мн. ч." },
+        "opere": { "l": "l'opera", "ru": "опера; произведение", "f": "мн. ч." },
+        "via": { "l": "la via", "ru": "улица" },
+        "tranquilla": { "l": "tranquillo", "ru": "тихий, спокойный", "f": "ж. р." },
+        "destra": { "l": "la destra", "ru": "правая сторона; a destra — справа" },
+        "farmacia": { "l": "la farmacia", "ru": "аптека" },
+        "sinistra": { "l": "la sinistra", "ru": "левая сторона; a sinistra — слева" },
+        "supermercato": { "l": "il supermercato", "ru": "супермаркет" },
+        "stazione": { "l": "la stazione", "ru": "вокзал, станция" },
+        "lontana": { "l": "lontano", "ru": "далёкий, далеко", "f": "ж. р." },
+        "lontano": { "ru": "далеко, далёкий" },
+        "bicicletta": { "l": "la bicicletta", "ru": "велосипед; in bicicletta — на велосипеде" },
+        "domenica": { "l": "la domenica", "ru": "воскресенье; la domenica — по воскресеньям" },
+        "parco": { "l": "il parco", "ru": "парк" },
+        "montagna": { "l": "la montagna", "ru": "гора, горы" },
+        "amici": { "l": "l'amico", "ru": "друг", "f": "мн. ч.: друзья" },
+        "mare": { "l": "il mare", "ru": "море" },
+        "purtroppo": { "ru": "к сожалению" },
+        "vicino": { "ru": "рядом; vicino a — рядом с" }
+      },
+      "questions": [
+        { "q": "Где находится Верона?", "opts": ["На севере Италии", "На юге Италии", "У моря"] },
+        { "q": "Что такое Арена?", "opts": ["Древний театр", "Музей", "Вокзал"] },
+        { "q": "Как Элена добирается до вокзала?", "opts": ["На велосипеде", "На машине", "На автобусе"] }
+      ]
+    },
+    {
+      "id": "text/a1-04-paolo",
+      "title": "День Паоло",
+      "titleIt": "Una giornata di Paolo",
+      "emoji": "🩺",
+      "after": "a1/18-routine",
+      "paragraphs": [
+        [
+          { "it": "Paolo fa l'infermiere in un ospedale di Milano.", "ru": "Паоло работает медбратом в одной из больниц Милана." },
+          { "it": "La sua giornata comincia presto.", "ru": "Его день начинается рано." }
+        ],
+        [
+          { "it": "Si sveglia alle sei, si alza subito e si fa la doccia.", "ru": "Он просыпается в шесть, сразу встаёт и принимает душ." },
+          { "it": "Poi si veste, beve un caffè e prende la metro.", "ru": "Потом одевается, пьёт кофе и едет на метро." }
+        ],
+        [
+          { "it": "Lavora dalle sette alle tre.", "ru": "Он работает с семи до трёх." },
+          { "it": "Il lavoro è difficile, ma Paolo è contento: aiuta le persone.", "ru": "Работа трудная, но Паоло доволен: он помогает людям." }
+        ],
+        [
+          { "it": "Il pomeriggio torna a casa e si riposa un po'.", "ru": "Днём он возвращается домой и немного отдыхает." },
+          { "it": "La sera cucina, chiama la mamma e legge un libro.", "ru": "Вечером он готовит, звонит маме и читает книгу." },
+          { "it": "Alle undici va a letto e si addormenta subito.", "ru": "В одиннадцать он ложится спать и сразу засыпает." }
+        ]
+      ],
+      "gloss": {
+        "paolo": { "ru": "Паоло (имя)" },
+        "infermiere": { "l": "l'infermiere", "ru": "медбрат; fare l'infermiere — работать медбратом" },
+        "ospedale": { "l": "l'ospedale", "ru": "больница" },
+        "milano": { "ru": "Милан (город)" },
+        "giornata": { "l": "la giornata", "ru": "день (как он проходит)" },
+        "comincia": { "l": "cominciare", "ru": "начинаться, начинать", "f": "начинается" },
+        "sveglia": { "l": "svegliarsi", "ru": "просыпаться", "f": "si sveglia — он просыпается" },
+        "alza": { "l": "alzarsi", "ru": "вставать", "f": "si alza — он встаёт" },
+        "doccia": { "l": "la doccia", "ru": "душ; farsi la doccia — принимать душ" },
+        "veste": { "l": "vestirsi", "ru": "одеваться", "f": "si veste — он одевается" },
+        "beve": { "l": "bere", "ru": "пить", "f": "он пьёт" },
+        "caffè": { "l": "il caffè", "ru": "кофе" },
+        "prende": { "l": "prendere", "ru": "брать; садиться на (транспорт)", "f": "он берёт / едет на" },
+        "metro": { "l": "la metro", "ru": "метро" },
+        "lavora": { "l": "lavorare", "ru": "работать", "f": "он работает" },
+        "difficile": { "ru": "трудный" },
+        "contento": { "ru": "довольный" },
+        "aiuta": { "l": "aiutare", "ru": "помогать", "f": "он помогает" },
+        "persone": { "l": "la persona", "ru": "человек", "f": "мн. ч.: люди" },
+        "torna": { "l": "tornare", "ru": "возвращаться", "f": "он возвращается" },
+        "riposa": { "l": "riposarsi", "ru": "отдыхать", "f": "si riposa — он отдыхает" },
+        "cucina": { "l": "cucinare", "ru": "готовить (еду)", "f": "он готовит; la cucina — кухня" },
+        "chiama": { "l": "chiamare", "ru": "звать; звонить", "f": "он звонит" },
+        "mamma": { "l": "la mamma", "ru": "мама" },
+        "legge": { "l": "leggere", "ru": "читать", "f": "он читает" },
+        "libro": { "l": "il libro", "ru": "книга" },
+        "letto": { "l": "il letto", "ru": "кровать; andare a letto — ложиться спать" },
+        "addormenta": { "l": "addormentarsi", "ru": "засыпать", "f": "si addormenta — он засыпает" }
+      },
+      "questions": [
+        { "q": "Кем работает Паоло?", "opts": ["Медбратом", "Врачом", "Официантом"] },
+        { "q": "Во сколько он просыпается?", "opts": ["В шесть", "В семь", "В три"] },
+        { "q": "Что Паоло делает вечером?", "opts": ["Готовит, звонит маме и читает", "Смотрит фильм и спит", "Работает в больнице"] }
+      ]
+    }
+  ]
+}

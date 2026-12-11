@@ -1,0 +1,282 @@
+{
+  "level": "A2",
+  "texts": [
+    {
+      "id": "text/a2-01-weekend",
+      "title": "Спокойные выходные",
+      "titleIt": "Un weekend tranquillo",
+      "emoji": "🌻",
+      "after": "a2/27-fine-settimana",
+      "paragraphs": [
+        [
+          { "it": "Sabato scorso non ho lavorato.", "ru": "В прошлую субботу я не работала." },
+          { "it": "Ho dormito fino a tardi e poi ho fatto colazione con calma.", "ru": "Я спала допоздна, а потом не спеша позавтракала." }
+        ],
+        [
+          { "it": "Nel pomeriggio sono andata al mercato con la mia amica Sara.", "ru": "Днём я пошла на рынок с подругой Сарой." },
+          { "it": "Abbiamo comprato frutta, formaggio e dei fiori.", "ru": "Мы купили фрукты, сыр и цветы." },
+          { "it": "Poi abbiamo preso un gelato in piazza e abbiamo chiacchierato per un'ora.", "ru": "Потом мы взяли мороженое на площади и болтали целый час." }
+        ],
+        [
+          { "it": "La sera Sara è venuta a casa mia.", "ru": "Вечером Сара пришла ко мне домой." },
+          { "it": "Abbiamo cucinato insieme e abbiamo guardato una serie tv.", "ru": "Мы вместе готовили и смотрели сериал." }
+        ],
+        [
+          { "it": "Domenica invece ho riordinato la casa, ho fatto il bucato e ho telefonato ai miei genitori.", "ru": "А в воскресенье я убралась дома, постирала и позвонила родителям." },
+          { "it": "È stato un weekend semplice, ma molto rilassante.", "ru": "Это были простые, но очень спокойные выходные." }
+        ]
+      ],
+      "gloss": {
+        "sabato": { "l": "il sabato", "ru": "суббота" },
+        "scorso": { "ru": "прошлый" },
+        "lavorato": { "l": "lavorare", "ru": "работать", "f": "причастие: работал(а)" },
+        "dormito": { "l": "dormire", "ru": "спать", "f": "причастие: спал(а)" },
+        "fino": { "ru": "fino a — до; fino a tardi — допоздна" },
+        "fatto": { "l": "fare", "ru": "делать", "f": "причастие: сделал(а)" },
+        "colazione": { "l": "la colazione", "ru": "завтрак; fare colazione — завтракать" },
+        "calma": { "l": "la calma", "ru": "спокойствие; con calma — не спеша" },
+        "andata": { "l": "andare", "ru": "идти, ехать", "f": "причастие ж. р.: пошла" },
+        "mercato": { "l": "il mercato", "ru": "рынок" },
+        "amica": { "l": "l'amica", "ru": "подруга" },
+        "sara": { "ru": "Сара (имя)" },
+        "comprato": { "l": "comprare", "ru": "покупать", "f": "причастие: купил(а)" },
+        "frutta": { "l": "la frutta", "ru": "фрукты" },
+        "formaggio": { "l": "il formaggio", "ru": "сыр" },
+        "fiori": { "l": "il fiore", "ru": "цветок", "f": "мн. ч.: цветы" },
+        "preso": { "l": "prendere", "ru": "брать", "f": "причастие: взял(а)" },
+        "gelato": { "l": "il gelato", "ru": "мороженое" },
+        "piazza": { "l": "la piazza", "ru": "площадь" },
+        "chiacchierato": { "l": "chiacchierare", "ru": "болтать", "f": "причастие: болтал(а)" },
+        "venuta": { "l": "venire", "ru": "приходить", "f": "причастие ж. р.: пришла" },
+        "cucinato": { "l": "cucinare", "ru": "готовить (еду)", "f": "причастие: готовил(а)" },
+        "guardato": { "l": "guardare", "ru": "смотреть", "f": "причастие: смотрел(а)" },
+        "serie": { "l": "la serie", "ru": "серия; la serie tv — сериал" },
+        "tv": { "l": "la tv", "ru": "телевизор, ТВ" },
+        "domenica": { "l": "la domenica", "ru": "воскресенье" },
+        "riordinato": { "l": "riordinare", "ru": "наводить порядок", "f": "причастие: убрал(а)" },
+        "bucato": { "l": "il bucato", "ru": "стирка; fare il bucato — стирать" },
+        "telefonato": { "l": "telefonare", "ru": "звонить по телефону", "f": "причастие: позвонил(а)" },
+        "genitori": { "l": "i genitori", "ru": "родители" },
+        "weekend": { "l": "il weekend", "ru": "выходные" },
+        "semplice": { "ru": "простой" },
+        "rilassante": { "ru": "расслабляющий, спокойный" }
+      },
+      "questions": [
+        { "q": "Что подруги купили на рынке?", "opts": ["Фрукты, сыр и цветы", "Хлеб и вино", "Одежду"] },
+        { "q": "Что они делали вечером в субботу?", "opts": ["Готовили и смотрели сериал", "Ходили в кино", "Гуляли в парке"] },
+        { "q": "Что рассказчица делала в воскресенье?", "opts": ["Убиралась, стирала, звонила родителям", "Работала", "Снова ходила на рынок"] }
+      ]
+    },
+    {
+      "id": "text/a2-02-infanzia",
+      "title": "Когда я был маленьким",
+      "titleIt": "Quando ero piccolo",
+      "emoji": "⛄",
+      "after": "a2/31-infanzia",
+      "paragraphs": [
+        [
+          { "it": "Quando ero piccolo, abitavo in un paese di montagna con i miei genitori e mia nonna.", "ru": "Когда я был маленьким, я жил в горной деревне с родителями и бабушкой." },
+          { "it": "La nostra casa era vecchia, ma aveva un grande cortile.", "ru": "Наш дом был старым, но у него был большой двор." }
+        ],
+        [
+          { "it": "Ogni mattina andavo a scuola a piedi con mio fratello.", "ru": "Каждое утро я ходил в школу пешком с братом." },
+          { "it": "La maestra era severa, ma raccontava storie bellissime.", "ru": "Учительница была строгой, но рассказывала чудесные истории." }
+        ],
+        [
+          { "it": "Il pomeriggio giocavamo a pallone o a nascondino con gli altri bambini.", "ru": "Днём мы играли в мяч или в прятки с другими детьми." },
+          { "it": "D'inverno c'era sempre la neve e facevamo i pupazzi di neve.", "ru": "Зимой всегда лежал снег, и мы лепили снеговиков." }
+        ],
+        [
+          { "it": "La sera la nonna preparava la cena e io l'aiutavo.", "ru": "Вечером бабушка готовила ужин, а я ей помогал." },
+          { "it": "Non avevamo la televisione, così dopo cena lei ci raccontava le favole.", "ru": "Телевизора у нас не было, поэтому после ужина она рассказывала нам сказки." },
+          { "it": "Che nostalgia!", "ru": "Как я скучаю по тем временам!" },
+          { "it": "Era una vita semplice, ma io ero molto felice.", "ru": "Это была простая жизнь, но я был очень счастлив." }
+        ]
+      ],
+      "gloss": {
+        "piccolo": { "ru": "маленький; da piccolo — в детстве" },
+        "abitavo": { "l": "abitare", "ru": "жить (где-то)", "f": "imperfetto: я жил" },
+        "paese": { "l": "il paese", "ru": "деревня, городок; страна" },
+        "montagna": { "l": "la montagna", "ru": "гора, горы; di montagna — горный" },
+        "genitori": { "l": "i genitori", "ru": "родители" },
+        "nonna": { "l": "la nonna", "ru": "бабушка" },
+        "vecchia": { "l": "vecchio", "ru": "старый", "f": "ж. р." },
+        "cortile": { "l": "il cortile", "ru": "двор" },
+        "andavo": { "l": "andare", "ru": "идти, ходить", "f": "imperfetto: я ходил" },
+        "scuola": { "l": "la scuola", "ru": "школа" },
+        "piedi": { "l": "il piede", "ru": "нога (ступня)", "f": "мн. ч.; a piedi — пешком" },
+        "fratello": { "l": "il fratello", "ru": "брат" },
+        "maestra": { "l": "la maestra", "ru": "учительница (в начальной школе)" },
+        "severa": { "l": "severo", "ru": "строгий", "f": "ж. р." },
+        "raccontava": { "l": "raccontare", "ru": "рассказывать", "f": "imperfetto: рассказывала" },
+        "storie": { "l": "la storia", "ru": "история, рассказ", "f": "мн. ч." },
+        "bellissime": { "l": "bello", "ru": "красивый", "f": "ж. р. мн. ч.: прекрасные" },
+        "giocavamo": { "l": "giocare", "ru": "играть", "f": "imperfetto: мы играли" },
+        "pallone": { "l": "il pallone", "ru": "мяч; giocare a pallone — играть в мяч, в футбол" },
+        "nascondino": { "l": "il nascondino", "ru": "прятки" },
+        "bambini": { "l": "il bambino", "ru": "ребёнок", "f": "мн. ч.: дети" },
+        "inverno": { "l": "l'inverno", "ru": "зима; d'inverno — зимой" },
+        "era": { "l": "essere", "ru": "быть", "f": "imperfetto: был(а); c'era — был, имелся" },
+        "neve": { "l": "la neve", "ru": "снег" },
+        "facevamo": { "l": "fare", "ru": "делать", "f": "imperfetto: мы делали" },
+        "pupazzi": { "l": "il pupazzo", "ru": "кукла, фигурка; il pupazzo di neve — снеговик", "f": "мн. ч." },
+        "preparava": { "l": "preparare", "ru": "готовить", "f": "imperfetto: готовила" },
+        "cena": { "l": "la cena", "ru": "ужин" },
+        "aiutavo": { "l": "aiutare", "ru": "помогать", "f": "imperfetto: я помогал" },
+        "televisione": { "l": "la televisione", "ru": "телевидение, телевизор" },
+        "favole": { "l": "la favola", "ru": "сказка", "f": "мн. ч." },
+        "nostalgia": { "l": "la nostalgia", "ru": "тоска по прошлому, ностальгия" },
+        "vita": { "l": "la vita", "ru": "жизнь" },
+        "semplice": { "ru": "простой" },
+        "felice": { "ru": "счастливый" }
+      },
+      "questions": [
+        { "q": "Где жил рассказчик в детстве?", "opts": ["В горной деревне", "В большом городе", "У моря"] },
+        { "q": "Как он ходил в школу?", "opts": ["Пешком с братом", "На автобусе", "На велосипеде"] },
+        { "q": "Почему бабушка рассказывала сказки после ужина?", "opts": ["Не было телевизора", "Он плохо спал", "Так просила учительница"] }
+      ]
+    },
+    {
+      "id": "text/a2-03-trattoria",
+      "title": "Ужин в траттории",
+      "titleIt": "Una cena in trattoria",
+      "emoji": "🍝",
+      "after": "a2/35-ristorante",
+      "paragraphs": [
+        [
+          { "it": "Venerdì sera Luca e Chiara sono andati in una trattoria in centro per festeggiare il compleanno di Chiara.", "ru": "В пятницу вечером Лука и Кьяра пошли в тратторию в центре, чтобы отпраздновать день рождения Кьяры." },
+          { "it": "Il cameriere li ha accompagnati a un tavolo vicino alla finestra e ha portato il menù.", "ru": "Официант проводил их к столику у окна и принёс меню." }
+        ],
+        [
+          { "it": "Per antipasto hanno ordinato bruschette e salumi.", "ru": "На закуску они заказали брускетты и мясную нарезку." },
+          { "it": "Poi Chiara ha preso un primo piatto, le tagliatelle al ragù, e Luca un secondo, una bistecca ben cotta con patate al forno.", "ru": "Потом Кьяра взяла первое — тальятелле с рагу, а Лука второе — хорошо прожаренный стейк с печёным картофелем." },
+          { "it": "Chiara voleva assaggiare la bistecca e Luca le ha dato un pezzo.", "ru": "Кьяра хотела попробовать стейк, и Лука дал ей кусочек." },
+          { "it": "Era molto saporita!", "ru": "Он был очень вкусным!" }
+        ],
+        [
+          { "it": "Alla fine il cameriere ha portato una torta con una candelina.", "ru": "В конце официант принёс торт со свечкой." },
+          { "it": "Hanno pagato il conto e hanno lasciato una piccola mancia.", "ru": "Они оплатили счёт и оставили небольшие чаевые." },
+          { "it": "È stata una serata perfetta.", "ru": "Это был идеальный вечер." }
+        ]
+      ],
+      "gloss": {
+        "venerdì": { "l": "il venerdì", "ru": "пятница" },
+        "luca": { "ru": "Лука (имя)" },
+        "chiara": { "ru": "Кьяра (имя)" },
+        "andati": { "l": "andare", "ru": "идти, ехать", "f": "причастие мн. ч.: пошли" },
+        "trattoria": { "l": "la trattoria", "ru": "траттория (простой ресторан)" },
+        "centro": { "l": "il centro", "ru": "центр" },
+        "festeggiare": { "ru": "праздновать" },
+        "compleanno": { "l": "il compleanno", "ru": "день рождения" },
+        "cameriere": { "l": "il cameriere", "ru": "официант" },
+        "accompagnati": { "l": "accompagnare", "ru": "провожать, сопровождать", "f": "причастие мн. ч.: проводил (их)" },
+        "tavolo": { "l": "il tavolo", "ru": "стол, столик" },
+        "vicino": { "ru": "рядом; vicino a — рядом с, у" },
+        "finestra": { "l": "la finestra", "ru": "окно" },
+        "portato": { "l": "portare", "ru": "приносить", "f": "причастие: принёс" },
+        "menù": { "l": "il menù", "ru": "меню" },
+        "antipasto": { "l": "l'antipasto", "ru": "закуска" },
+        "ordinato": { "l": "ordinare", "ru": "заказывать", "f": "причастие: заказали" },
+        "bruschette": { "l": "la bruschetta", "ru": "брускетта (поджаренный хлеб с начинкой)", "f": "мн. ч." },
+        "salumi": { "l": "i salumi", "ru": "мясные деликатесы, нарезка" },
+        "preso": { "l": "prendere", "ru": "брать", "f": "причастие: взял(а)" },
+        "primo": { "ru": "первый; il primo (piatto) — первое блюдо" },
+        "piatto": { "l": "il piatto", "ru": "блюдо; тарелка" },
+        "tagliatelle": { "l": "le tagliatelle", "ru": "тальятелле (паста-лапша)" },
+        "ragù": { "l": "il ragù", "ru": "рагу (мясной соус)" },
+        "secondo": { "ru": "второй; il secondo (piatto) — второе блюдо" },
+        "bistecca": { "l": "la bistecca", "ru": "стейк, бифштекс" },
+        "ben": { "l": "bene", "ru": "хорошо; ben cotto — хорошо прожаренный" },
+        "cotta": { "l": "cotto", "ru": "приготовленный, сваренный", "f": "ж. р." },
+        "patate": { "l": "la patata", "ru": "картофелина", "f": "мн. ч.: картофель" },
+        "forno": { "l": "il forno", "ru": "духовка; al forno — запечённый" },
+        "voleva": { "l": "volere", "ru": "хотеть", "f": "imperfetto: хотела" },
+        "assaggiare": { "ru": "пробовать (на вкус)" },
+        "dato": { "l": "dare", "ru": "давать", "f": "причастие: дал" },
+        "pezzo": { "l": "il pezzo", "ru": "кусок, кусочек" },
+        "saporita": { "l": "saporito", "ru": "вкусный, ароматный", "f": "ж. р." },
+        "fine": { "l": "la fine", "ru": "конец; alla fine — в конце" },
+        "torta": { "l": "la torta", "ru": "торт, пирог" },
+        "candelina": { "l": "la candelina", "ru": "свечка (на торте)" },
+        "pagato": { "l": "pagare", "ru": "платить", "f": "причастие: заплатили" },
+        "conto": { "l": "il conto", "ru": "счёт" },
+        "lasciato": { "l": "lasciare", "ru": "оставлять", "f": "причастие: оставили" },
+        "mancia": { "l": "la mancia", "ru": "чаевые" },
+        "serata": { "l": "la serata", "ru": "вечер (как он прошёл)" },
+        "perfetta": { "l": "perfetto", "ru": "идеальный, совершенный", "f": "ж. р." }
+      },
+      "questions": [
+        { "q": "Что праздновали Лука и Кьяра?", "opts": ["День рождения Кьяры", "Новый год", "Новую работу Луки"] },
+        { "q": "Что Лука заказал на второе?", "opts": ["Хорошо прожаренный стейк", "Тальятелле с рагу", "Рыбу"] },
+        { "q": "Что принёс официант в конце?", "opts": ["Торт со свечкой", "Счёт и кофе", "Бесплатный десерт"] }
+      ]
+    },
+    {
+      "id": "text/a2-04-sofia",
+      "title": "Планы Софии",
+      "titleIt": "I progetti di Sofia",
+      "emoji": "📷",
+      "after": "a2/39-progetti",
+      "paragraphs": [
+        [
+          { "it": "Mi chiamo Sofia, ho venticinque anni e lavoro in un ufficio a Torino.", "ru": "Меня зовут София, мне двадцать пять лет, и я работаю в офисе в Турине." },
+          { "it": "Il mio lavoro non è male, ma ho tanti sogni.", "ru": "Работа у меня неплохая, но у меня много мечтаний." }
+        ],
+        [
+          { "it": "Il prossimo anno mi iscriverò a un corso di fotografia.", "ru": "В следующем году я запишусь на курс фотографии." },
+          { "it": "Da sempre amo fare foto e prima o poi vorrei farlo per lavoro.", "ru": "Я всегда любила фотографировать и рано или поздно хотела бы заниматься этим профессионально." }
+        ],
+        [
+          { "it": "Per questo adesso risparmio: ogni mese metto da parte un po' di soldi.", "ru": "Поэтому сейчас я коплю: каждый месяц откладываю немного денег." },
+          { "it": "In estate andrò in Sicilia con il mio ragazzo e farò tante foto del mare e dei paesi.", "ru": "Летом я поеду на Сицилию со своим парнем и сделаю много фотографий моря и деревень." }
+        ],
+        [
+          { "it": "Tra qualche anno probabilmente ci trasferiremo in una casa più grande, forse vicino al mare.", "ru": "Через несколько лет мы, наверное, переедем в дом побольше, может быть, у моря." },
+          { "it": "Non so se tutti i miei progetti si realizzeranno, ma spero di sì!", "ru": "Не знаю, сбудутся ли все мои планы, но надеюсь, что да!" }
+        ]
+      ],
+      "gloss": {
+        "chiamo": { "l": "chiamarsi", "ru": "называться", "f": "mi chiamo — меня зовут" },
+        "sofia": { "ru": "София (имя)" },
+        "venticinque": { "ru": "двадцать пять" },
+        "lavoro": { "l": "lavorare", "ru": "работать", "f": "я работаю; il lavoro — работа" },
+        "ufficio": { "l": "l'ufficio", "ru": "офис, контора" },
+        "torino": { "ru": "Турин (город)" },
+        "sogni": { "l": "il sogno", "ru": "мечта; сон", "f": "мн. ч." },
+        "prossimo": { "ru": "следующий" },
+        "iscriverò": { "l": "iscriversi", "ru": "записываться", "f": "futuro: я запишусь" },
+        "corso": { "l": "il corso", "ru": "курс, курсы" },
+        "fotografia": { "l": "la fotografia", "ru": "фотография" },
+        "amo": { "l": "amare", "ru": "любить", "f": "я люблю" },
+        "fare": { "ru": "делать" },
+        "foto": { "l": "la foto", "ru": "фото, фотография (мн. ч. тоже foto)" },
+        "vorrei": { "l": "volere", "ru": "хотеть", "f": "я хотел(а) бы" },
+        "farlo": { "l": "fare + lo", "ru": "делать это" },
+        "risparmio": { "l": "risparmiare", "ru": "копить, экономить", "f": "я коплю" },
+        "mese": { "l": "il mese", "ru": "месяц" },
+        "metto": { "l": "mettere", "ru": "класть, ставить", "f": "я кладу; mettere da parte — откладывать" },
+        "parte": { "l": "la parte", "ru": "часть, сторона; da parte — в сторону" },
+        "soldi": { "l": "i soldi", "ru": "деньги" },
+        "estate": { "l": "l'estate", "ru": "лето; in estate — летом" },
+        "andrò": { "l": "andare", "ru": "идти, ехать", "f": "futuro: я поеду" },
+        "sicilia": { "l": "la Sicilia", "ru": "Сицилия" },
+        "ragazzo": { "l": "il ragazzo", "ru": "парень; il mio ragazzo — мой парень" },
+        "farò": { "l": "fare", "ru": "делать", "f": "futuro: я сделаю" },
+        "mare": { "l": "il mare", "ru": "море" },
+        "paesi": { "l": "il paese", "ru": "деревня, городок; страна", "f": "мн. ч." },
+        "qualche": { "ru": "несколько, какой-нибудь" },
+        "probabilmente": { "ru": "вероятно, наверное" },
+        "trasferiremo": { "l": "trasferirsi", "ru": "переезжать", "f": "futuro: ci trasferiremo — мы переедем" },
+        "vicino": { "ru": "рядом; vicino a — рядом с, у" },
+        "progetti": { "l": "il progetto", "ru": "план, проект", "f": "мн. ч." },
+        "realizzeranno": { "l": "realizzarsi", "ru": "осуществляться, сбываться", "f": "futuro: si realizzeranno — сбудутся" },
+        "spero": { "l": "sperare", "ru": "надеяться", "f": "я надеюсь; spero di sì — надеюсь, что да" }
+      },
+      "questions": [
+        { "q": "Где работает София?", "opts": ["В офисе в Турине", "В фотостудии", "В школе на Сицилии"] },
+        { "q": "Что она сделает в следующем году?", "opts": ["Запишется на курс фотографии", "Переедет к морю", "Сменит работу"] },
+        { "q": "Куда София поедет летом?", "opts": ["На Сицилию", "В Турин", "В горы"] }
+      ]
+    }
+  ]
+}

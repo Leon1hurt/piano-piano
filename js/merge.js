@@ -88,6 +88,7 @@ function mergeLog(a = {}, b = {}) {
       reviewed: Math.max(x.reviewed || 0, y.reviewed || 0),
       listened: Math.max(x.listened || 0, y.listened || 0),
       translated: Math.max(x.translated || 0, y.translated || 0),
+      read: Math.max(x.read || 0, y.read || 0),
       session: Boolean(x.session || y.session),
     };
   }

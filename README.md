@@ -49,11 +49,14 @@ python3 -m http.server 8000
 | `data/phonetics.json` | вводная фонетика: 6 уроков (теория + упражнения read/listen/spell/stress) |
 | `js/ui/phonetics.js` | экран и уроки вводной фонетики |
 | `js/ui/practice.js` | тренировки на фразах из пройденных уроков: аудирование (диктант, на слух) и перевод с русского |
+| `js/ui/reading.js` | чтение: тексты, перевод слова по нажатию, «В мои слова», вопросы |
+| `data/texts/` | тексты для чтения по уровням (`a1.json`, `a2.json`) и общий словарь частых слов `dictionary.json` |
 | `docs/program.md` | программа обучения к C1: график, аспекты, грамматика по уровням |
 | `data/a0/`, `data/a1/` | темы: слова, примеры, грамматика (один файл — одна тема) |
 | `icons/` | иконка: `icon.svg` — исходник, PNG сделаны из него |
 | `tools/make-icons.swift` | пересоздать PNG-иконки: `swift tools/make-icons.swift` |
 | `tools/check-content.py` | проверить контент: `python3 tools/check-content.py` |
+| `tools/check-texts.py` | проверить тексты: каждое слово есть в словаре — `python3 tools/check-texts.py` |
 
 ## Как устроен файл темы
 
@@ -89,4 +92,4 @@ git push
 
 ## Обновление на iPhone
 
-Изменил файлы — увеличь `VERSION` в `sw.js` (`v19` → `v20`). Тогда iPhone скачает новую версию.
+Изменил файлы — увеличь `VERSION` в `sw.js` (`v20` → `v21`). Тогда iPhone скачает новую версию.

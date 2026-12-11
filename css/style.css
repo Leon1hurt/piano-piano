@@ -916,3 +916,44 @@ button { font: inherit; color: inherit; }
 .compare p { margin: 6px 0; }
 .compare-ref { font-size: 19px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .compare .btn { margin-top: 10px; }
+
+/* ---------- Чтение ---------- */
+.read-level { margin: 0; font-weight: 800; color: var(--muted); }
+.reading { margin-top: 14px; }
+.read-head { display: flex; align-items: center; gap: 12px; }
+.read-head h2 { margin: 0; }
+.read-head p { margin: 2px 0 0; }
+.read-emoji { font-size: 40px; }
+.read-tip { color: var(--muted); font-weight: 600; font-size: 15px; margin: 10px 0 4px; }
+.para { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.para:last-child { border-bottom: 0; padding-bottom: 0; }
+.para-it { font-size: 20px; line-height: 1.6; margin: 0; }
+.para-tools { display: flex; align-items: center; gap: 12px; margin-top: 8px; }
+.para-tools .say { margin: 0; }
+.para-tools .link-btn { margin: 0; font-size: 15px; }
+.para-ru { color: var(--muted); font-size: 16px; margin: 8px 0 0; }
+.w { cursor: pointer; border-radius: 6px; padding: 1px 0; -webkit-tap-highlight-color: transparent; }
+.w.seen { text-decoration: underline dotted color-mix(in srgb, var(--sky) 60%, transparent); text-underline-offset: 4px; }
+.w.active { background: color-mix(in srgb, var(--sky) 25%, transparent); }
+.phon-list .locked b { color: var(--muted); }
+.reread { margin-top: 14px; font-size: 16px; line-height: 1.5; }
+.reread p { margin: 0 0 8px; }
+.center-btn { margin-top: 18px; }
+
+.word-sheet {
+  position: fixed; left: 50%; bottom: 0; z-index: 30;
+  width: min(100%, 520px); transform: translateX(-50%);
+  background: var(--card); border: 2px solid var(--line); border-bottom: 0;
+  border-radius: 22px 22px 0 0; padding: 18px 20px calc(18px + env(safe-area-inset-bottom));
+  box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.12);
+  animation: sheet-up 0.18s ease-out;
+}
+@keyframes sheet-up { from { transform: translate(-50%, 30px); opacity: 0; } }
+.word-sheet #sheet-close { position: absolute; top: 12px; right: 12px; }
+.sheet-word { display: flex; align-items: center; gap: 10px; font-size: 26px; padding-right: 44px; }
+.sheet-word .say { margin: 0; }
+.sheet-lemma { margin: 4px 0 0; color: var(--sky); font-weight: 800; }
+.sheet-ru { font-size: 19px; font-weight: 700; margin: 6px 0 0; }
+.sheet-form { color: var(--muted); font-weight: 600; margin: 4px 0 0; }
+.word-sheet .btn { margin-top: 14px; width: 100%; }
+.sheet-added { color: var(--basil-dark); font-weight: 700; margin: 14px 0 0; }

@@ -10,6 +10,7 @@ import { dueCards, forecast, stats, addDays, today } from './srs.js';
 import { planToday, runSession, sessionCardHTML, plural } from './session.js';
 import { renderPath } from './ui/path.js';
 import { renderPhonetics, renderPhonLesson } from './ui/phonetics.js';
+import { renderTexts, renderText, textsList } from './ui/reading.js';
 import { renderPractice, phraseCount } from './ui/practice.js';
 import { renderTopic } from './ui/topic.js';
 import { renderLesson } from './ui/lesson.js';
@@ -265,6 +266,17 @@ async function showReviewTab() {
       ${ready ? '<button class="btn small" data-practice="translation">10 фраз</button>' : ''}
     </section>
     ${ready ? `<p class="muted center">Фразы — из пройденных уроков: сейчас их ${phrases}</p>` : ''}`);
+
+  // Чтение
+  const texts = await textsList();
+  const open = texts.filter((x) => x.open).length;
+  const read = texts.filter((x) => x.read).length;
+  screenEl.insertAdjacentHTML('beforeend', `
+    <section class="card my-entry">
+      <div><h2>📖 Чтение</h2><p>${open ? `Тексты с переводом слов · прочитано ${read} из ${texts.length}` : 'Первый текст — после темы «У меня есть»'}</p></div>
+      <button class="btn small" id="open-texts">${open ? 'Читать' : 'Открыть'}</button>
+    </section>`);
+  screenEl.querySelector('#open-texts').onclick = showTexts;
   screenEl.querySelectorAll('[data-practice]').forEach((b) => {
     b.onclick = () => {
       app.classList.add('in-lesson');
@@ -331,6 +343,21 @@ function showLesson(topicId, lessonIndex, after = () => showTopic(topicId)) {
   app.classList.add('in-lesson'); // во время урока прячем меню
   animate();
   renderLesson(screenEl, topicId, lessonIndex, { close: after });
+  window.scrollTo(0, 0);
+}
+
+// Чтение: список текстов и текст
+function showTexts() {
+  app.classList.remove('in-lesson');
+  animate();
+  renderTexts(screenEl, { back: () => showTab('review'), openText: showText });
+  window.scrollTo(0, 0);
+}
+
+function showText(text) {
+  app.classList.add('in-lesson');
+  animate();
+  renderText(screenEl, text, { close: showTexts });
   window.scrollTo(0, 0);
 }
 
