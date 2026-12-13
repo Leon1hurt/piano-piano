@@ -823,7 +823,7 @@ button { font: inherit; color: inherit; }
 .my-list li { display: flex; gap: 8px; align-items: flex-start; padding: 12px 0; border-bottom: 1px solid var(--line); }
 .my-list li:last-child { border-bottom: 0; }
 .my-main { flex: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
-.my-main span { width: 100%; color: var(--muted); }
+.my-main > span { width: 100%; color: var(--muted); }
 .my-main i { width: 100%; font-size: 14px; color: var(--muted); }
 .my-actions { display: flex; }
 .my-actions .icon-btn { font-size: 18px; }
@@ -1084,14 +1084,28 @@ button { font: inherit; color: inherit; }
 .oral-mic.on { background: var(--tomato); box-shadow: 0 5px 0 var(--tomato-dark); }
 
 /* ============ Цвет рода (немецкий) ============
-   der — синий, die — красный, das — зелёный, только мн. ч. — оранжевый */
+   der — синий, die — красный, das — зелёный, только мн. ч. — оранжевый
+   (.word-list span — чтобы серый цвет перевода в списках не перебивал цвет рода) */
 :root { --g-m: #1F63D6; --g-f: #D6333A; --g-n: #158A45; --g-pl: #C46A00; }
 @media (prefers-color-scheme: dark) {
   :root { --g-m: #6FA8FF; --g-f: #FF7A7F; --g-n: #4FD08A; --g-pl: #FFAE4D; }
 }
-.g-m { color: var(--g-m); }
-.g-f { color: var(--g-f); }
-.g-n { color: var(--g-n); }
-.g-pl { color: var(--g-pl); }
+.g-m, .word-list span.g-m { color: var(--g-m); }
+.g-f, .word-list span.g-f { color: var(--g-f); }
+.g-n, .word-list span.g-n { color: var(--g-n); }
+.g-pl, .word-list span.g-pl { color: var(--g-pl); }
 .g-legend { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin: 8px 0 0; font-size: 14px; font-weight: 800; }
 .g-legend span { padding: 2px 10px; border-radius: 999px; background: color-mix(in srgb, currentColor 12%, transparent); }
+
+/* ============ Тренажёр артиклей ============ */
+.art-noun { font-size: 36px; font-weight: 900; text-align: center; }
+.art-ru { text-align: center; color: var(--muted); font-weight: 600; margin: 4px 0 18px; }
+.art-buttons { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.art-btn { text-align: center; font-size: 22px; font-weight: 900; padding: 18px 8px; }
+.art-der { color: var(--g-m); }
+.art-die { color: var(--g-f); }
+.art-das { color: var(--g-n); }
+.art-sheet { text-align: left; margin: 14px 0; }
+.art-sheet summary { cursor: pointer; font-weight: 800; color: var(--sky); }
+.art-sheet ul { padding-left: 20px; margin: 8px 0 0; }
+.art-sheet li { margin: 6px 0; }

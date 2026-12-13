@@ -17,6 +17,7 @@ import { renderWritingList, renderWriting, writingList } from './ui/writing.js';
 import { renderMicCheck } from './ui/miccheck.js';
 import { renderExamIntro, runExam, renderOral } from './ui/exam.js';
 import { renderPractice, phraseCount } from './ui/practice.js';
+import { renderArticles, articleCount } from './ui/articles.js';
 import { renderTopic } from './ui/topic.js';
 import { renderLesson } from './ui/lesson.js';
 import { renderReview } from './ui/review.js';
@@ -288,6 +289,24 @@ async function showReviewTab() {
       ${ready ? '<button class="btn small" data-practice="speaking">10 фраз</button>' : ''}
     </section>
     ${ready ? `<p class="muted center">Фразы — из пройденных уроков: сейчас их ${phrases}</p>` : ''}`);
+
+  // Тренажёр артиклей der / die / das — только для немецкого
+  if (LANG.code === 'de') {
+    const nouns = await articleCount();
+    const enough = nouns >= 5;
+    screenEl.insertAdjacentHTML('beforeend', `
+      <section class="card my-entry">
+        <div><h2>🎨 Артикли</h2><p>${enough ? `<span class="g-m">der</span>, <span class="g-f">die</span> или <span class="g-n">das</span>? · слов: ${nouns}` : 'Появится после первых уроков с существительными'}</p></div>
+        ${enough ? '<button class="btn small" id="articles">15 слов</button>' : ''}
+      </section>`);
+    const artBtn = screenEl.querySelector('#articles');
+    if (artBtn) artBtn.onclick = () => {
+      app.classList.add('in-lesson');
+      animate();
+      renderArticles(screenEl, { count: 15, close: () => showTab('review') });
+      window.scrollTo(0, 0);
+    };
+  }
 
   // Чтение
   const texts = await textsList();

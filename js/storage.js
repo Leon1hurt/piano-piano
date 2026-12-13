@@ -17,7 +17,7 @@ const EMPTY = {
   deleted: {},     // удалённые мои слова: { 'la spiaggia': время удаления } — чтобы удаление дошло до других устройств
   exams: {},       // итоговые работы: { A1: { best, last: { date, score, parts }, oral, oralAnswers, t } }
   writing: {},     // письмо: { 'write/a1-01-presentati': { text, fixed, t } } — черновик и исправленный вариант
-  log: {},         // дневник занятий: { '2026-11-28': { learned: 6, reviewed: 20, listened: 5, translated: 3, read: 1, dialogs: 1, written: 1, spoken: 3, session: true } }
+  log: {},         // дневник занятий: { '2026-11-28': { learned: 6, reviewed: 20, listened: 5, translated: 3, read: 1, dialogs: 1, written: 1, spoken: 3, articles: 15, session: true } }
   settings: {
     sounds: true, // звуки за правильный/неправильный ответ
     plan: 'c1',   // план к C1: 'c1' — 3 года (основной), 'fast' — 2 года (интенсив); см. PLANS в progress.js

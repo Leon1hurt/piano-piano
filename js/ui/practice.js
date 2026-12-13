@@ -20,7 +20,7 @@ import { showFeedback } from './feedback.js';
 import { header } from './lesson.js';
 
 /** Все слова, которые уже встречались в пройденных уроках (+ мои слова) */
-async function learnedWords() {
+export async function learnedWords() {
   const course = await loadCourse();
   const fromLessons = course.topics.flatMap((t) => t.lessons.slice(0, lessonsDone(t.id)).flat());
   return [...fromLessons, ...myWords()];

@@ -116,6 +116,7 @@ function mergeLog(a = {}, b = {}) {
       dialogs: Math.max(x.dialogs || 0, y.dialogs || 0),
       written: Math.max(x.written || 0, y.written || 0),
       spoken: Math.max(x.spoken || 0, y.spoken || 0),
+      articles: Math.max(x.articles || 0, y.articles || 0),
       session: Boolean(x.session || y.session),
     };
   }
