@@ -47,6 +47,11 @@ def check(lang):
                 if key not in topic:
                     errors.append(f"{topic_path}: нет поля {key}")
 
+            # Сценка для «Поговорить с Claude» (необязательна: без неё — общий разговор на тему)
+            talk = topic.get("talk")
+            if talk is not None and not (talk.get("role") and talk.get("scene") and len(talk.get("tasks", [])) >= 2):
+                errors.append(f"{topic_path}: в talk нужны role, scene и хотя бы 2 задачи (tasks)")
+
             g = topic.get("grammar")
             if g:
                 width = len(g["table"]["head"])

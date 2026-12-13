@@ -3,6 +3,7 @@
   "title": "Город",
   "titleDe": "In der Stadt",
   "emoji": "🏙️",
+  "talk": {"role": "прохожий в центре Дрездена", "scene": "Ты ищешь дорогу в незнакомом городе.", "tasks": ["вежливо обратись (Entschuldigung…)", "спроси, где вокзал, аптека или банк", "повтори дорогу своими словами (links, rechts, geradeaus, neben, gegenüber)"]},
   "grammar": {
     "title": "Где? — предлоги с дательным падежом",
     "text": [

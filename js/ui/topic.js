@@ -3,6 +3,8 @@ import { findTopic } from '../content.js';
 import { lessonsDone } from '../storage.js';
 import { esc, genderHTML, genderLegend } from './util.js';
 import { sayButtons } from '../speech.js';
+import { talkScene, talkPrompt } from '../talk.js';
+import { copyText } from './writing.js';
 
 export function renderTopic(el, topicId, { back, startLesson }) {
   const t = findTopic(topicId);
@@ -39,6 +41,8 @@ export function renderTopic(el, topicId, { back, startLesson }) {
       </div>
     </section>
 
+    ${talkCard(t, done)}
+
     ${t.grammar ? grammarCard(t.grammar) : ''}
 
     <section class="card">
@@ -55,6 +59,48 @@ export function renderTopic(el, topicId, { back, startLesson }) {
   el.querySelector('#back').onclick = back;
   el.querySelector('#start').onclick = () => startLesson(t.id, next);
   el.querySelectorAll('.lesson-chip:not([disabled])').forEach((b) => (b.onclick = () => startLesson(t.id, +b.dataset.i)));
+  wireTalk(el, t, learned);
+}
+
+/** Карточка «Поговорить с Claude»: сценка темы и кнопка, которая копирует готовый запрос */
+function talkCard(t, done) {
+  const s = talkScene(t);
+  return `
+    <section class="card talk">
+      <h2>💬 Поговорить с Claude</h2>
+      <p><b>Claude — ${esc(s.role)}.</b> ${esc(s.scene)}</p>
+      <ol class="talk-tasks">${s.tasks.map((x) => `<li>${esc(x)}</li>`).join('')}</ol>
+      <button class="btn secondary" id="talk-copy">📋 Скопировать запрос</button>
+      ${navigator.share ? '<button class="link-btn" id="talk-share">или «Поделиться…» — сразу в приложение Claude</button>' : ''}
+      <p class="w-copied" id="copied" hidden></p>
+      <textarea id="prompt" class="essay small" rows="6" readonly hidden></textarea>
+      <p class="muted talk-note">Вставь запрос в чат с Claude (приложение или claude.ai) — он начнёт сценку. В приложении Claude можно отвечать голосом.${done ? '' : ' Лучше — после первого урока темы.'}</p>
+    </section>`;
+}
+
+function wireTalk(el, t, learned) {
+  const prompt = () => talkPrompt(t, learned);
+  el.querySelector('#talk-copy').onclick = async () => {
+    const msg = el.querySelector('#copied');
+    const box = el.querySelector('#prompt');
+    msg.hidden = false;
+    if (await copyText(prompt(), box)) {
+      box.hidden = true;
+      msg.textContent = '✓ Скопировано! Открой чат с Claude, вставь (долгое нажатие → «Вставить») и отправь.';
+    } else {
+      // Браузер не дал доступ к буферу — показываем запрос, его можно выделить вручную
+      box.hidden = false;
+      box.value = prompt();
+      box.select();
+      msg.textContent = 'Не получилось скопировать само — выдели текст ниже и скопируй вручную.';
+    }
+  };
+  const share = el.querySelector('#talk-share');
+  if (share) {
+    share.onclick = async () => {
+      try { await navigator.share({ text: prompt() }); } catch { /* закрыли меню — ничего страшного */ }
+    };
+  }
 }
 
 export function grammarCard(g, { open = false } = {}) {

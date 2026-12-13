@@ -78,7 +78,7 @@ export function aiPrompt(task, text) {
 }
 
 /** Скопировать текст: сначала современным способом, потом старым (через скрытое поле) */
-async function copyText(text, box) {
+export async function copyText(text, box) {
   try {
     await navigator.clipboard.writeText(text);
     return true;

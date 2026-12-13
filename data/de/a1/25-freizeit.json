@@ -3,6 +3,7 @@
   "title": "Свободное время",
   "titleDe": "Freizeit",
   "emoji": "🎸",
+  "talk": {"role": "Лукас, участник клуба по интересам", "scene": "Вы знакомитесь и ищете общее хобби.", "tasks": ["расскажи, что ты делаешь в свободное время", "используй gern, lieber, am liebsten", "предложи вместе чем-то заняться"]},
   "grammar": {
     "title": "gern, lieber, am liebsten и mögen",
     "text": [

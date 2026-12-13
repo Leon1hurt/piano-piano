@@ -3,6 +3,7 @@
   "title": "Тело и здоровье",
   "titleDe": "Körper und Gesundheit",
   "emoji": "🩺",
+  "talk": {"role": "врач в приёмной в Берлине", "scene": "Ты плохо себя чувствуешь и пришёл к врачу.", "tasks": ["скажи, что болит (Mein Kopf tut weh / Ich habe…)", "ответь на вопросы врача", "пойми совет врача (Imperativ: Trinken Sie…, Nehmen Sie…)"]},
   "grammar": {
     "title": "Повелительное наклонение (Imperativ)",
     "text": [

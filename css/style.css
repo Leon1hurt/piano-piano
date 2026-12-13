@@ -1109,3 +1109,8 @@ button { font: inherit; color: inherit; }
 .art-sheet summary { cursor: pointer; font-weight: 800; color: var(--sky); }
 .art-sheet ul { padding-left: 20px; margin: 8px 0 0; }
 .art-sheet li { margin: 6px 0; }
+
+/* ============ Поговорить с Claude (карточка в теме) ============ */
+.talk-tasks { margin: 8px 0 14px; padding-left: 22px; font-weight: 600; }
+.talk-tasks li { margin: 4px 0; }
+.talk-note { font-size: 14px; margin: 10px 0 0; }
