@@ -3,7 +3,7 @@ import { loadCourse, topicStatus } from '../content.js';
 import { data, getSetting } from '../storage.js';
 import { stats, today } from '../srs.js';
 import {
-  currentStreak, bestStreak, studiedToday, thisWeek,
+  currentStreak, bestStreak, studiedToday, streakAtRisk, thisWeek,
   wordsKnown, milestones, scheduleStatus, currentPhase, learnedSeries, LEVELS, GOAL_WORDS, PLANS, planId,
 } from '../progress.js';
 import { plural } from '../session.js';
@@ -26,14 +26,14 @@ export async function renderProgress(el) {
     <section class="card hero streak-card">
       <div class="big">${streak ? '🔥' : '🌱'}</div>
       <h2>${streak ? `${streak} ${plural(streak, 'день', 'дня', 'дней')} подряд` : 'Начни серию сегодня'}</h2>
-      <p>${studiedToday() ? 'Сегодня уже занимался — так держать!' : streak ? 'Позанимайся сегодня, чтобы не прервать серию.' : 'Один урок в день — и огонёк загорится.'}</p>
+      <p>${studiedToday() ? 'Сегодня уже занимался — так держать!' : streakAtRisk() ? '❄️ Вчера пропустил — серия заморожена. Позанимайся сегодня, иначе сгорит!' : streak ? 'Позанимайся сегодня, чтобы не прервать серию.' : 'Один урок в день — и огонёк загорится.'}</p>
       <div class="week">
         ${thisWeek().map((d, i) => `
-          <div class="week-day ${d.active ? 'active' : ''} ${d.isToday ? 'today' : ''} ${d.future ? 'future' : ''}">
-            <span>${d.active ? '🔥' : ''}</span><small>${DAY_NAMES[i]}</small>
+          <div class="week-day ${d.active ? 'active' : ''} ${d.frozen ? 'frozen' : ''} ${d.isToday ? 'today' : ''} ${d.future ? 'future' : ''}">
+            <span>${d.active ? '🔥' : d.frozen ? '❄️' : ''}</span><small>${DAY_NAMES[i]}</small>
           </div>`).join('')}
       </div>
-      <p class="muted">Лучшая серия: ${bestStreak()} ${plural(bestStreak(), 'день', 'дня', 'дней')}</p>
+      <p class="muted">Лучшая серия: ${bestStreak()} ${plural(bestStreak(), 'день', 'дня', 'дней')}<br>❄️ Один пропущенный день серию не обрывает — он замерзает. Два подряд — серия сгорает.</p>
     </section>
 
     <section class="card">

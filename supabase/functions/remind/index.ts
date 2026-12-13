@@ -97,8 +97,9 @@ const plural = (n: number, one: string, few: string, many: string) => {
   return m10 === 1 && m100 !== 11 ? one : m10 >= 2 && m10 <= 4 && (m100 < 10 || m100 >= 20) ? few : many;
 };
 
-type Day = { learned?: number; reviewed?: number; session?: boolean };
-const studied = (d?: Day) => Boolean(d && ((d.learned || 0) > 0 || (d.reviewed || 0) > 0 || d.session));
+type Day = Record<string, number | boolean>;
+// День засчитан, если в нём было хоть что-то (урок, повторение, тренировка) — как в приложении
+const studied = (d?: Day) => Boolean(d && Object.values(d).some((v) => v === true || (typeof v === 'number' && v > 0)));
 
 /** SHA-256 в виде hex — так же, как в js/sync.js */
 async function sha256(text: string) {
@@ -106,36 +107,78 @@ async function sha256(text: string) {
   return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
 }
 
+// Уровни и сколько слов к концу каждого — как в js/lang.js
+type Lang = 'it' | 'de';
+const LANGS: Record<Lang, { flag: string; levels: [string, number][] }> = {
+  it: { flag: '🇮🇹', levels: [['A1', 600], ['A2', 1300], ['B1', 2300], ['B2', 3750], ['C1', 5500]] },
+  de: { flag: '🇩🇪', levels: [['A1', 650], ['A2', 1300], ['B1', 2400], ['B2', 4000], ['C1', 6000]] },
+};
+type Progress = { lang: Lang; data: any };
+
 /**
  * Прогресс по обоим языкам. Итальянский лежит под sync_id,
  * немецкий — под SHA-256('piano-piano-de:' + sync_id) (см. idOf в js/sync.js).
- * Возвращает список прогрессов (пустой, если ничего нет).
  */
-async function progressOf(syncId: string | null) {
+async function progressOf(syncId: string | null): Promise<Progress[]> {
   if (!syncId) return [];
-  const ids = [syncId, await sha256(`piano-piano-de:${syncId}`)];
-  const { data } = await db.from('sync').select('data').in('id', ids);
-  return (data || []).map((r: any) => r.data).filter(Boolean);
+  const deId = await sha256(`piano-piano-de:${syncId}`);
+  const { data } = await db.from('sync').select('id, data').in('id', [syncId, deId]);
+  return (data || [])
+    .filter((r: any) => r.data)
+    .map((r: any) => ({ lang: (r.id === deId ? 'de' : 'it') as Lang, data: r.data }));
 }
 
-/** Текст напоминания по прогрессу (или null, если сегодня уже занимался хоть одним языком) */
-function reminderFor(all: any[], today: string) {
+/**
+ * Серия с заморозкой — как в js/progress.js: один пропущенный день подряд серию не обрывает,
+ * два — обрывают. Сегодня ещё не занимался, поэтому считаем со вчера.
+ */
+function streakOf(log: Record<string, Day>, today: string) {
+  let n = 0;
+  let d = addDays(today, -1);
+  const frozenYesterday = !studied(log[d]);
+  for (;;) {
+    if (studied(log[d])) { n++; d = addDays(d, -1); }
+    else if (studied(log[addDays(d, -1)])) d = addDays(d, -1);
+    else break;
+  }
+  return { n, frozen: n > 0 && frozenYesterday };
+}
+
+/** «🇩🇪 A1: 312 из 650 слов (48%) — ещё 338 до A2» */
+function levelLine({ lang, data }: Progress) {
+  const known = Object.keys(data.srs || {}).length;
+  const { flag, levels } = LANGS[lang];
+  const i = levels.findIndex(([, words]) => known < words);
+  if (i === -1) return `${flag} ${known} слов — уровень C1 пройден! 🎉`;
+  const [id, goal] = levels[i];
+  const next = levels[i + 1]?.[0];
+  const pct = Math.floor((known / goal) * 100);
+  return `${flag} ${id}: ${known} из ${goal} слов (${pct}%) — ещё ${goal - known}${next ? ` до ${next}` : ' до финиша'}`;
+}
+
+/**
+ * Текст напоминания по прогрессу.
+ * null — если сегодня уже занимался хоть одним языком (кроме force: пробное уведомление).
+ */
+function reminderFor(all: Progress[], today: string, force = false) {
   if (!all.length) return { title: 'Piano piano 🍅', body: 'Пора позаниматься! Piano piano — потихоньку, но каждый день.', url: './' };
-  if (all.some((p) => studied((p.log || {})[today]))) return null;
+  if (!force && all.some((p) => studied((p.data.log || {})[today]))) return null;
   // Серия — самая длинная из языков; слова к повторению — сумма
-  let streak = 0;
+  let streak = { n: 0, frozen: false };
   for (const p of all) {
-    const log: Record<string, Day> = p.log || {};
-    let n = 0;
-    for (let d = addDays(today, -1); studied(log[d]); d = addDays(d, -1)) n++;
-    streak = Math.max(streak, n);
+    const s = streakOf(p.data.log || {}, today);
+    if (s.n > streak.n) streak = s;
   }
-  const due = all.reduce((sum, p) => sum + Object.values(p.srs || {}).filter((c: any) => c.due <= today).length, 0);
-  const dueText = due ? `${due} ${plural(due, 'слово ждёт', 'слова ждут', 'слов ждут')} повторения.` : 'Самое время для нового урока.';
-  if (streak > 0) {
-    return { title: `🔥 Серия ${streak} ${plural(streak, 'день', 'дня', 'дней')} — не прерывай!`, body: `${dueText} 10 минут — и серия продолжается.`, url: './' };
-  }
-  return { title: 'Piano piano 🍅', body: `${dueText} Начнём новую серию?`, url: './' };
+  const due = all.reduce((sum, p) => sum + Object.values(p.data.srs || {}).filter((c: any) => c.due <= today).length, 0);
+  const lines = all.filter((p) => Object.keys(p.data.srs || {}).length).map(levelLine);
+  lines.push(due ? `🔁 ${due} ${plural(due, 'слово ждёт', 'слова ждут', 'слов ждут')} повторения` : '✨ Самое время для нового урока');
+  const days = `${streak.n} ${plural(streak.n, 'день', 'дня', 'дней')}`;
+  const title = streak.frozen
+    ? `❄️ Серия ${days} заморожена — сегодня последний шанс!`
+    : streak.n > 0
+      ? `🔥 Серия ${days} — не прерывай!`
+      : 'Piano piano 🍅 Начнём новую серию?';
+  return { title, body: lines.join('\n'), url: './' };
 }
 
 async function cron() {
@@ -167,7 +210,10 @@ Deno.serve(async (req) => {
     if (body.action === 'test') {
       const { data: sub } = await db.from('push_subs').select('*').eq('endpoint', String(body.endpoint || '')).maybeSingle();
       if (!sub) return json({ error: 'not subscribed' }, 404);
-      const ok = await send(sub as Sub, { title: 'Piano piano 🎉', body: 'Работает! Так будут выглядеть напоминания. A domani!', url: './' });
+      // Пробное — сразу в настоящем виде: серия и прогресс по языкам (даже если сегодня уже занимался)
+      const local = localNow((sub as Sub).tz);
+      const msg = reminderFor(await progressOf((sub as Sub).sync_id), local.date, true)!;
+      const ok = await send(sub as Sub, { ...msg, title: `Проверка ✓ ${msg.title}` });
       return json({ ok });
     }
     if (body.action === 'cron') return json(await cron());

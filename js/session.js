@@ -6,7 +6,8 @@
 import { LANG } from './lang.js';
 import { loadCourse } from './content.js';
 import { lessonsDone } from './storage.js';
-import { dueCards, isWeekend, todayLog, logToday } from './srs.js';
+import { dueCards, isWeekend, todayLog, logToday, today } from './srs.js';
+import { currentStreak, frozenYesterday } from './progress.js';
 import { renderReview } from './ui/review.js';
 import { renderLesson } from './ui/lesson.js';
 import { renderPractice, phraseCount } from './ui/practice.js';
@@ -90,17 +91,55 @@ export function runSession(el, plan, { exit, onStep }) {
       <section class="card hero finish">
         <div class="big">🏆</div>
         <h2>Занятие на сегодня выполнено!</h2>
+        ${streakHTML()}
         <p>Повторено слов: <b>${log.reviewed}</b><br>Новых слов: <b>${log.learned}</b>${log.listened ? `<br>Фраз на слух: <b>${log.listened}</b>` : ''}${log.translated ? `<br>Фраз переведено: <b>${log.translated}</b>` : ''}${log.spoken ? `<br>Фраз сказано вслух: <b>${log.spoken}</b>` : ''}${log.read ? `<br>Текстов прочитано: <b>${log.read}</b>` : ''}${log.dialogs ? `<br>Диалогов: <b>${log.dialogs}</b>` : ''}${log.written ? `<br>Текстов написано: <b>${log.written}</b>` : ''}${log.articles ? `<br>Артиклей угадано: <b>${log.articles}</b>` : ''}</p>
         <p class="muted" style="margin-top:10px">${
           plan.kind === 'weekend' ? `Отличный выходной — ${LANG.cheer.weekend}! ☀️` : `${LANG.cheer.bye} — до завтра! 👋`
         }</p>
+        <div class="joke" id="joke" hidden>
+          <p class="joke-head">😂 Анекдот дня</p>
+          <p class="joke-text" id="joke-text"></p>
+          <button class="link-btn" id="more-joke">Ещё один, такой же тупой</button>
+        </div>
         <button class="btn" id="home">На главную</button>
       </section>
       <div class="confetti" aria-hidden="true">${'<i></i>'.repeat(24)}</div>`;
     el.querySelector('#home').onclick = exit;
+    showJoke(el);
   }
 
   run(0);
+}
+
+/** Серия в итоге дня: число дней, и «спасена», если вчера был пропуск (заморозка) */
+function streakHTML() {
+  const n = currentStreak();
+  const saved = frozenYesterday() ? '<br><small>❄️ → 🔥 Вчера был пропуск — серия была заморожена, а теперь спасена!</small>' : '';
+  return `<div class="day-streak">🔥 <b>${n}</b> ${plural(n, 'день', 'дня', 'дней')} подряд${saved}</div>`;
+}
+
+// ---------- Анекдот дня ----------
+// data/jokes.json — общий для обоих языков. Каждый день — следующий по кругу, «Ещё» — случайный.
+let jokes = null;
+
+async function showJoke(el) {
+  try {
+    jokes ??= (await (await fetch('data/jokes.json')).json()).jokes;
+  } catch {
+    return; // нет сети и нет в кэше — просто без анекдота
+  }
+  if (!jokes?.length) return;
+  const day = Math.floor(new Date(`${today()}T12:00`).getTime() / 86400000);
+  let i = day % jokes.length;
+  const box = el.querySelector('#joke');
+  if (!box) return;
+  const text = el.querySelector('#joke-text');
+  text.textContent = jokes[i];
+  box.hidden = false;
+  el.querySelector('#more-joke').onclick = () => {
+    i = (i + 1 + Math.floor(Math.random() * (jokes.length - 1))) % jokes.length; // любой, кроме текущего
+    text.textContent = jokes[i];
+  };
 }
 
 /** Карточка «Занятие дня» для главного экрана */

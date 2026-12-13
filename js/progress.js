@@ -4,30 +4,54 @@ import { today, addDays } from './srs.js';
 import { LANG } from './lang.js';
 
 // ---------- Серия дней ----------
-// День засчитан, если в нём было хоть какое-то занятие (урок или повторение).
+// День засчитан, если в нём было хоть какое-то занятие (урок, повторение, тренировка).
+// Заморозка ❄️: один пропущенный день подряд серию не обрывает — он «замерзает» (в серию не считается).
+// Два пропущенных дня подряд — серия сгорает. Считается по дневнику, поэтому одинаково на всех устройствах.
 
 function activeDays() {
   return new Set(Object.keys(data().log));
 }
 
-/** Текущая серия. Если сегодня ещё не занимался — серия жива, считаем со вчера. */
-export function currentStreak() {
+/** Серия и замороженные дни в ней: { n, frozen: Set<дата> } */
+function streakInfo() {
   const days = activeDays();
+  const frozen = new Set();
   let d = today();
-  if (!days.has(d)) d = addDays(d, -1);
+  if (!days.has(d)) d = addDays(d, -1); // сегодня ещё можно успеть — считаем со вчера
   let n = 0;
-  while (days.has(d)) {
-    n++;
-    d = addDays(d, -1);
+  for (;;) {
+    if (days.has(d)) {
+      n++;
+      d = addDays(d, -1);
+    } else if (days.has(addDays(d, -1))) {
+      frozen.add(d); // один пропуск — замораживаем и идём дальше
+      d = addDays(d, -1);
+    } else break;
   }
-  return n;
+  return { n, frozen };
+}
+
+/** Текущая серия (замороженные дни не считаются, но и не обрывают её) */
+export function currentStreak() {
+  return streakInfo().n;
+}
+
+/** Вчерашний день был заморожен (пропуск), а серия жива — для «серия спасена!» */
+export function frozenYesterday() {
+  return streakInfo().frozen.has(addDays(today(), -1));
+}
+
+/** Серия жива только благодаря заморозке: вчера пропустил, сегодня ещё не занимался */
+export function streakAtRisk() {
+  return !studiedToday() && currentStreak() > 0 && !activeDays().has(addDays(today(), -1));
 }
 
 export function bestStreak() {
   const sorted = [...activeDays()].sort();
   let best = 0, run = 0, prev = null;
   for (const d of sorted) {
-    run = prev && addDays(prev, 1) === d ? run + 1 : 1;
+    // следующий день или через один (пропуск заморожен) — серия продолжается
+    run = prev && (addDays(prev, 1) === d || addDays(prev, 2) === d) ? run + 1 : 1;
     best = Math.max(best, run);
     prev = d;
   }
@@ -41,11 +65,12 @@ export function studiedToday() {
 /** Последние 7 дней: [{ date, active, isToday }] — от понедельника этой недели */
 export function thisWeek() {
   const days = activeDays();
+  const { frozen } = streakInfo();
   const t = new Date(`${today()}T12:00`);
   const monday = addDays(today(), -((t.getDay() + 6) % 7));
   return Array.from({ length: 7 }, (_, i) => {
     const date = addDays(monday, i);
-    return { date, active: days.has(date), isToday: date === today(), future: date > today() };
+    return { date, active: days.has(date), frozen: frozen.has(date), isToday: date === today(), future: date > today() };
   });
 }
 

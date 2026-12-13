@@ -1114,3 +1114,14 @@ button { font: inherit; color: inherit; }
 .talk-tasks { margin: 8px 0 14px; padding-left: 22px; font-weight: 600; }
 .talk-tasks li { margin: 4px 0; }
 .talk-note { font-size: 14px; margin: 10px 0 0; }
+
+/* ============ Заморозка серии ============ */
+.streak.frozen { opacity: 1; filter: none; background: color-mix(in srgb, var(--sky) 18%, var(--card)); }
+.week-day.frozen span { background: color-mix(in srgb, var(--sky) 25%, var(--card)); }
+
+/* ============ Итог дня: серия и анекдот ============ */
+.day-streak { margin: 10px auto 4px; padding: 10px 16px; border-radius: 16px; font-size: 20px; font-weight: 900; background: color-mix(in srgb, var(--lemon) 35%, var(--card)); }
+.day-streak small { font-size: 14px; font-weight: 700; color: var(--muted); }
+.joke { text-align: left; margin: 14px 0; padding: 12px 14px; border-radius: 16px; border: 2px dashed var(--line); }
+.joke-head { margin: 0 0 6px; font-weight: 800; color: var(--muted); }
+.joke-text { margin: 0 0 6px; white-space: pre-line; font-weight: 600; }

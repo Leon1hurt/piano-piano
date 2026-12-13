@@ -5,7 +5,7 @@ import { playCorrect } from './sound.js';
 import { isSupported, langVoices, voicesReady, sayButtons, speak, setVoice } from './speech.js';
 import { LANG, LANGS, setLang } from './lang.js';
 import { esc } from './ui/util.js';
-import { currentStreak, studiedToday, PLANS, planId } from './progress.js';
+import { currentStreak, studiedToday, streakAtRisk, PLANS, planId } from './progress.js';
 import { renderProgress } from './ui/progress.js';
 import { dueCards, forecast, stats, addDays, today } from './srs.js';
 import { planToday, runSession, sessionCardHTML, plural } from './session.js';
@@ -527,7 +527,14 @@ function updateStreak() {
   document.getElementById('streak-count').textContent = n;
   // Сегодня ещё не занимался — огонёк бледный, чтобы напомнить
   streakBox.classList.toggle('cold', !studiedToday());
-  streakBox.title = studiedToday() ? `Серия: ${n} дн. подряд` : 'Позанимайся сегодня, чтобы не прервать серию';
+  // Вчера пропустил — серия держится на заморозке: показываем снежинку
+  streakBox.classList.toggle('frozen', streakAtRisk());
+  document.getElementById('streak-icon').textContent = streakAtRisk() ? '❄️' : '🔥';
+  streakBox.title = studiedToday()
+    ? `Серия: ${n} дн. подряд`
+    : streakAtRisk()
+      ? '❄️ Серия заморожена: вчера пропустил. Позанимайся сегодня, иначе сгорит'
+      : 'Позанимайся сегодня, чтобы не прервать серию';
 }
 
 // Первое занятие за день: огонёк «вспыхивает» и всплывает поздравление
