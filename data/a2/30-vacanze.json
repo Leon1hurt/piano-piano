@@ -3,6 +3,7 @@
   "title": "Отпуск",
   "titleIt": "Le vacanze",
   "emoji": "🏖️",
+  "talk": {"role": "сотрудник турагентства в Риме", "scene": "Ты планируешь отпуск и рассказываешь, где отдыхал раньше.", "tasks": ["скажи, где ты был и когда (due anni fa, l’estate scorsa…)", "скажи, где ты уже был и где ещё нет (già, non ancora)", "спроси о цене и датах"]},
   "grammar": {
     "title": "Когда это было: fa, scorso, già, ancora",
     "text": [

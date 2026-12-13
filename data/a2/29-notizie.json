@@ -3,6 +3,7 @@
   "title": "Новости",
   "titleIt": "Le notizie",
   "emoji": "📰",
+  "talk": {"role": "Сильвия, соседка", "scene": "Утром у подъезда вы обсуждаете новости.", "tasks": ["расскажи новость (Ho letto che …)", "используй 2 неправильных причастия (fatto, detto, visto, scritto…)", "скажи своё мнение (Secondo me …)"]},
   "grammar": {
     "title": "Неправильные причастия",
     "text": [

@@ -3,6 +3,7 @@
   "title": "За покупками",
   "titleIt": "Fare la spesa",
   "emoji": "🛒",
+  "talk": {"role": "продавщица в продуктовой лавке", "scene": "Ты покупаешь продукты по списку.", "tasks": ["попроси продукты с количеством (un etto di …, mezzo chilo di …)", "ответь на вопросы с lo, la, li, le (Li prendo! / La vuole?)", "заплати и поблагодари"]},
   "grammar": {
     "title": "Местоимения lo, la, li, le",
     "text": [

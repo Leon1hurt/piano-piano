@@ -3,6 +3,7 @@
   "title": "Подарки",
   "titleIt": "I regali",
   "emoji": "🎁",
+  "talk": {"role": "Валерия, подруга", "scene": "Вы выбираете подарки для общих друзей.", "tasks": ["предложи подарки с gli / le (Gli regaliamo …, Le compriamo …)", "объясни, почему им это понравится", "договоритесь, кто что купит"]},
   "grammar": {
     "title": "Кому? mi, ti, gli, le…",
     "text": [

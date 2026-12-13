@@ -3,6 +3,7 @@
   "title": "Неправильные глаголы",
   "titleIt": "Verbi irregolari",
   "emoji": "🌀",
+  "talk": {"role": "Федерика, подруга", "scene": "Вы планируете вечер пятницы.", "tasks": ["скажи, куда ты идёшь и что делаешь (vado, faccio)", "спроси, придёт ли она (Vieni con me?)", "скажи, как у тебя дела (Sto bene / Sto male…)"]},
   "grammar": {
     "title": "andare, fare, venire, stare",
     "text": [

@@ -3,6 +3,7 @@
   "title": "Мои выходные",
   "titleIt": "Il mio weekend",
   "emoji": "🎉",
+  "talk": {"role": "Мартина, коллега, в понедельник утром", "scene": "Вы рассказываете друг другу, как прошли выходные.", "tasks": ["расскажи 3 вещи, которые ты делал (Ho mangiato, ho visto…)", "спроси, что делала она", "отреагируй: Che bello! / Davvero? / Peccato!"]},
   "grammar": {
     "title": "Прошедшее время с avere",
     "text": [

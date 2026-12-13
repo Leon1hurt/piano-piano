@@ -3,6 +3,7 @@
   "title": "Истории",
   "titleIt": "I racconti",
   "emoji": "📖",
+  "talk": {"role": "Николо, друг, который любит странные истории", "scene": "Вечером в баре вы рассказываете друг другу забавные случаи.", "tasks": ["расскажи историю: фон в imperfetto (era tardi, pioveva…)", "события в passato prossimo (all’improvviso è successo …)", "спроси, что случилось с ним"]},
   "grammar": {
     "title": "Imperfetto или passato prossimo?",
     "text": [

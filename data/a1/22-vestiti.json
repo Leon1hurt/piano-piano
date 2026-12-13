@@ -3,6 +3,7 @@
   "title": "Одежда и покупки",
   "titleIt": "Vestiti e negozi",
   "emoji": "👕",
+  "talk": {"role": "продавец в магазине одежды в Милане", "scene": "Ты выбираешь куртку или рубашку.", "tasks": ["скажи, что ищешь: цвет и размер (la taglia)", "спроси о двух вещах: questo o quello?", "спроси, можно ли примерить (Posso provare?), и купи"]},
   "grammar": {
     "title": "Questo и quello — «этот» и «тот»",
     "text": [

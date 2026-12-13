@@ -3,6 +3,7 @@
   "title": "Привет!",
   "titleIt": "Saluti",
   "emoji": "👋",
+  "talk": {"role": "Марко, сосед по отелю в Риме", "scene": "Утром вы встретились у лифта.", "tasks": ["поздоровайся (Buongiorno!) и представься", "спроси, как у него дела (Come sta? / Come stai?)", "попрощайся (Arrivederci! / A presto!)"]},
   "grammar": {
     "title": "«Ты» и «Вы»",
     "text": [

@@ -3,6 +3,7 @@
   "title": "Желания и просьбы",
   "titleIt": "Vorrei…",
   "emoji": "💭",
+  "talk": {"role": "фея, которая исполнит три желания (шуточная сценка)", "scene": "К тебе прилетела фея и спрашивает, чего ты хочешь.", "tasks": ["назови 3 желания в condizionale (Vorrei, mi piacerebbe…)", "вежливо попроси о чём-то (Potrebbe …?)", "дай совет другу: Al tuo posto …"]},
   "grammar": {
     "title": "Condizionale — «бы»",
     "text": [
