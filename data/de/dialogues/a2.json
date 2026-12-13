@@ -1,0 +1,202 @@
+{
+  "level": "A2",
+  "dialogues": [
+    {
+      "id": "dlg/a2-30-urlaub",
+      "title": "Как прошёл отпуск?",
+      "titleDe": "Wie war der Urlaub?",
+      "emoji": "🏝️",
+      "after": "a2/30-urlaub",
+      "situation": "Понедельник, офис. Коллега вернулась из отпуска.",
+      "speakers": { "A": { "name": "David", "emoji": "🧑" }, "B": { "name": "Sabine", "emoji": "👩" } },
+      "me": "A",
+      "lines": [
+        { "who": "A", "de": "Hallo Sabine! Du bist ja ganz braun! Wie war der Urlaub?", "ru": "Привет, Сабина! Ты так загорела! Как отпуск?" },
+        { "who": "B", "de": "Super, danke! Ich war zwei Wochen in Kroatien, direkt am Meer.", "ru": "Супер, спасибо! Я была две недели в Хорватии, прямо у моря." },
+        { "who": "A", "de": "Toll! Bist du geflogen oder mit dem Auto gefahren?", "ru": "Здорово! Ты летала или ехала на машине?" },
+        { "who": "B", "de": "Wir sind mit dem Auto gefahren. Die Fahrt hat zwölf Stunden gedauert!", "ru": "Мы ехали на машине. Дорога заняла двенадцать часов!" },
+        { "who": "A", "de": "Zwölf Stunden? Das ist lang! Und wo habt ihr gewohnt?", "ru": "Двенадцать часов? Это долго! А где вы жили?" },
+        { "who": "B", "de": "In einer Ferienwohnung mit Blick aufs Meer. Wir sind jeden Tag baden gegangen.", "ru": "В квартире с видом на море. Мы каждый день ходили купаться." },
+        { "who": "A", "de": "Das klingt herrlich. Und das Wetter?", "ru": "Звучит чудесно. А погода?" },
+        { "who": "B", "de": "Sehr heiß, über dreißig Grad. Am ersten Tag hatte ich einen Sonnenbrand. Und du? Was hast du gemacht?", "ru": "Очень жарко, за тридцать. В первый день я обгорела. А ты? Что делал ты?" },
+        { "who": "A", "de": "Ich war zu Hause. Ich habe viel gearbeitet und am Wochenende ausgeschlafen.", "ru": "Я был дома. Много работал, а в выходные отсыпался." },
+        { "who": "B", "de": "Oh, schade! Aber dein Urlaub kommt ja bald, oder?", "ru": "Ой, жаль! Но твой отпуск ведь скоро?" },
+        { "who": "A", "de": "Ja, im August fahre ich nach Österreich. Ich freue mich schon!", "ru": "Да, в августе я еду в Австрию. Уже жду не дождусь!" }
+      ],
+      "gloss": {
+        "sabine": { "ru": "Сабина (имя)" }
+      },
+      "questions": [
+        { "q": "Где отдыхала Сабина?", "opts": ["В Хорватии", "В Австрии", "В Италии"] },
+        { "q": "Сколько длилась дорога?", "opts": ["Двенадцать часов", "Два часа", "Две недели"] },
+        { "q": "Куда Давид поедет в августе?", "opts": ["В Австрию", "В Хорватию", "Никуда"] }
+      ]
+    },
+    {
+      "id": "dlg/a2-34-geschenk",
+      "title": "Подарок для мамы",
+      "titleDe": "Ein Geschenk für Mama",
+      "emoji": "🎁",
+      "after": "a2/34-geschenke",
+      "situation": "Ты в универмаге, ищешь подарок маме на день рождения.",
+      "speakers": { "A": { "name": "David", "emoji": "🧑" }, "B": { "name": "Verkäuferin", "emoji": "👩‍💼" } },
+      "me": "A",
+      "lines": [
+        { "who": "B", "de": "Guten Tag! Kann ich Ihnen helfen?", "ru": "Добрый день! Могу я Вам помочь?" },
+        { "who": "A", "de": "Ja, gern. Ich suche ein Geschenk für meine Mutter. Sie hat am Freitag Geburtstag.", "ru": "Да, пожалуйста. Я ищу подарок для мамы. У неё в пятницу день рождения." },
+        { "who": "B", "de": "Wie schön! Was mag Ihre Mutter denn?", "ru": "Как здорово! А что любит Ваша мама?" },
+        { "who": "A", "de": "Sie liest gern und trinkt viel Tee. Und sie mag Blumen.", "ru": "Она любит читать и пьёт много чая. И любит цветы." },
+        { "who": "B", "de": "Wir haben hier eine schöne Teetasse mit Blumen. Oder vielleicht einen Gutschein für die Buchhandlung?", "ru": "У нас есть красивая чашка с цветами. Или, может, сертификат в книжный?" },
+        { "who": "A", "de": "Die Tasse gefällt mir sehr! Was kostet sie?", "ru": "Чашка мне очень нравится! Сколько она стоит?" },
+        { "who": "B", "de": "Neunzehn Euro neunzig. Soll ich sie als Geschenk verpacken?", "ru": "Девятнадцать евро девяносто. Упаковать её как подарок?" },
+        { "who": "A", "de": "Ja, bitte. Und kann ich sie umtauschen, wenn sie ihr nicht gefällt?", "ru": "Да, пожалуйста. А можно её обменять, если ей не понравится?" },
+        { "who": "B", "de": "Natürlich, innerhalb von vierzehn Tagen. Heben Sie bitte die Quittung auf.", "ru": "Конечно, в течение четырнадцати дней. Сохраните, пожалуйста, чек." },
+        { "who": "A", "de": "Prima. Dann nehme ich sie. Kann ich mit Karte zahlen?", "ru": "Отлично. Тогда я её беру. Можно картой?" },
+        { "who": "B", "de": "Ja, gern. Ich wünsche Ihrer Mutter alles Gute zum Geburtstag!", "ru": "Да, конечно. Поздравьте маму от меня с днём рождения!" }
+      ],
+      "gloss": {},
+      "questions": [
+        { "q": "Когда у мамы день рождения?", "opts": ["В пятницу", "В субботу", "Сегодня"] },
+        { "q": "Что покупает Давид?", "opts": ["Чашку с цветами", "Сертификат в книжный", "Букет"] },
+        { "q": "Сколько дней можно обменять подарок?", "opts": ["Четырнадцать", "Семь", "Тридцать"] }
+      ]
+    },
+    {
+      "id": "dlg/a2-37-arzt",
+      "title": "На приёме у врача",
+      "titleDe": "In der Arztpraxis",
+      "emoji": "🩺",
+      "after": "a2/37-beim-arzt",
+      "situation": "Ты пришёл к семейному врачу, потому что плохо себя чувствуешь.",
+      "speakers": { "A": { "name": "David", "emoji": "🧑" }, "B": { "name": "Dr. Weber", "emoji": "👩‍⚕️" } },
+      "me": "A",
+      "lines": [
+        { "who": "B", "de": "Guten Morgen, Herr Petrow. Was fehlt Ihnen denn?", "ru": "Доброе утро, господин Петров. Что Вас беспокоит?" },
+        { "who": "A", "de": "Guten Morgen. Ich fühle mich seit drei Tagen nicht gut. Ich habe Halsschmerzen und Husten.", "ru": "Доброе утро. Я уже три дня плохо себя чувствую. Болит горло и кашель." },
+        { "who": "B", "de": "Haben Sie auch Fieber?", "ru": "Температура тоже есть?" },
+        { "who": "A", "de": "Ja, gestern Abend hatte ich achtunddreißig Grad. Und ich bin sehr müde.", "ru": "Да, вчера вечером было тридцать восемь. И я очень устал." },
+        { "who": "B", "de": "Ich untersuche Sie mal. Machen Sie bitte den Mund auf … Ja, der Hals ist sehr rot.", "ru": "Давайте я Вас осмотрю. Откройте, пожалуйста, рот… Да, горло очень красное." },
+        { "who": "A", "de": "Ist es schlimm?", "ru": "Это серьёзно?" },
+        { "who": "B", "de": "Nein, keine Sorge. Das ist eine Erkältung, keine Grippe. Ich verschreibe Ihnen Tabletten und Tropfen.", "ru": "Нет, не волнуйтесь. Это простуда, не грипп. Я выпишу Вам таблетки и капли." },
+        { "who": "A", "de": "Wie oft muss ich die Tabletten nehmen?", "ru": "Как часто мне принимать таблетки?" },
+        { "who": "B", "de": "Dreimal täglich nach dem Essen. Und trinken Sie viel Tee. Sie sollten drei Tage im Bett bleiben.", "ru": "Три раза в день после еды. И пейте много чая. Вам стоит три дня полежать." },
+        { "who": "A", "de": "Brauche ich eine Krankmeldung? Ich muss es meinem Chef sagen.", "ru": "Мне нужен больничный? Мне надо сообщить начальнику." },
+        { "who": "B", "de": "Ja, natürlich, die bekommen Sie vorne bei der Anmeldung. Gute Besserung!", "ru": "Да, конечно, его Вы получите на ресепшене. Выздоравливайте!" }
+      ],
+      "gloss": {
+        "petrow": { "ru": "Петров (фамилия)" }
+      },
+      "questions": [
+        { "q": "Сколько дней Давид болеет?", "opts": ["Три дня", "Неделю", "Один день"] },
+        { "q": "Что у Давида по словам врача?", "opts": ["Простуда", "Грипп", "Аллергия"] },
+        { "q": "Как принимать таблетки?", "opts": ["Три раза в день после еды", "Утром натощак", "Раз в день перед сном"] }
+      ]
+    },
+    {
+      "id": "dlg/a2-40-lotto",
+      "title": "Если бы я выиграл в лотерею",
+      "titleDe": "Wenn ich im Lotto gewinnen würde",
+      "emoji": "🍀",
+      "after": "a2/40-wuensche",
+      "situation": "Вечер, вы с другом сидите в кафе и мечтаете.",
+      "speakers": { "A": { "name": "David", "emoji": "🧑" }, "B": { "name": "Tom", "emoji": "👱" } },
+      "me": "A",
+      "lines": [
+        { "who": "B", "de": "Schau mal, ich habe ein Lottoticket gekauft! Was würdest du mit einer Million machen?", "ru": "Смотри, я купил лотерейный билет! Что бы ты сделал с миллионом?" },
+        { "who": "A", "de": "Hm, gute Frage. Zuerst würde ich eine Weltreise machen.", "ru": "Хм, хороший вопрос. Сначала я бы отправился в кругосветку." },
+        { "who": "B", "de": "Wohin würdest du fahren?", "ru": "Куда бы ты поехал?" },
+        { "who": "A", "de": "Nach Japan, nach Australien und nach Kanada. Und du?", "ru": "В Японию, в Австралию и в Канаду. А ты?" },
+        { "who": "B", "de": "Ich würde ein Haus am Meer kaufen. Und ich hätte gern einen großen Hund.", "ru": "Я бы купил дом у моря. И мне бы хотелось большую собаку." },
+        { "who": "A", "de": "Würdest du noch arbeiten?", "ru": "Ты бы продолжил работать?" },
+        { "who": "B", "de": "Nein, nie wieder! Ich würde jeden Tag lange schlafen. Und du?", "ru": "Нет, никогда больше! Я бы каждый день долго спал. А ты?" },
+        { "who": "A", "de": "Ich glaube, ich würde weiterarbeiten, aber nur drei Tage pro Woche.", "ru": "Думаю, я бы продолжил работать, но только три дня в неделю." },
+        { "who": "B", "de": "Das wäre auch nicht schlecht. Und wem würdest du Geld geben?", "ru": "Тоже неплохо. А кому бы ты дал денег?" },
+        { "who": "A", "de": "Meinen Eltern natürlich. Sie könnten dann endlich in Rente gehen.", "ru": "Родителям, конечно. Тогда они наконец могли бы выйти на пенсию." },
+        { "who": "B", "de": "Du bist so nett! Okay, dann teilen wir, wenn ich gewinne.", "ru": "Ты такой хороший! Ладно, если я выиграю, поделимся." },
+        { "who": "A", "de": "Abgemacht! Aber zuerst bezahlst du den Kaffee.", "ru": "Договорились! Но сначала ты платишь за кофе." }
+      ],
+      "gloss": {
+        "hm": { "ru": "хм" }
+      },
+      "questions": [
+        { "q": "Что Давид сделал бы сначала?", "opts": ["Отправился бы в кругосветку", "Купил бы дом", "Ушёл бы с работы"] },
+        { "q": "Что хотел бы Том?", "opts": ["Дом у моря и большую собаку", "Новую машину", "Поехать в Японию"] },
+        { "q": "Кому Давид дал бы денег?", "opts": ["Родителям", "Тому", "Друзьям с работы"] }
+      ]
+    },
+    {
+      "id": "dlg/a2-44-termin",
+      "title": "Перенести приём",
+      "titleDe": "Den Termin verschieben",
+      "emoji": "📞",
+      "after": "a2/44-telefon",
+      "situation": "Ты звонишь в зубную клинику, чтобы перенести приём.",
+      "speakers": { "A": { "name": "David", "emoji": "🧑" }, "B": { "name": "Frau Lang", "emoji": "👩‍💼" } },
+      "me": "A",
+      "lines": [
+        { "who": "B", "de": "Zahnarztpraxis Dr. Klein, Lang am Apparat. Was kann ich für Sie tun?", "ru": "Стоматология доктора Кляйна, у телефона Ланг. Чем могу помочь?" },
+        { "who": "A", "de": "Guten Tag, hier ist David Petrow. Ich habe am Donnerstag um zehn Uhr einen Termin.", "ru": "Добрый день, это Давид Петров. У меня приём в четверг в десять." },
+        { "who": "B", "de": "Einen Moment, bitte … Ja, Herr Petrow, Donnerstag, zehn Uhr. Richtig.", "ru": "Минутку… Да, господин Петров, четверг, десять часов. Верно." },
+        { "who": "A", "de": "Leider kann ich nicht kommen, weil ich an dem Tag arbeiten muss. Kann ich den Termin verschieben?", "ru": "К сожалению, я не смогу прийти, потому что в этот день мне надо работать. Можно перенести приём?" },
+        { "who": "B", "de": "Natürlich. Passt Ihnen Montag um acht Uhr?", "ru": "Конечно. Вам подойдёт понедельник в восемь?" },
+        { "who": "A", "de": "Acht Uhr ist ein bisschen früh. Haben Sie auch etwas am Nachmittag?", "ru": "Восемь — немного рано. А есть что-нибудь после обеда?" },
+        { "who": "B", "de": "Dienstag um sechzehn Uhr dreißig ist noch frei.", "ru": "Во вторник в шестнадцать тридцать ещё свободно." },
+        { "who": "A", "de": "Perfekt, das passt mir gut.", "ru": "Отлично, мне это подходит." },
+        { "who": "B", "de": "Gut, dann Dienstag, sechzehn Uhr dreißig. Können Sie Ihren Namen bitte buchstabieren?", "ru": "Хорошо, тогда вторник, шестнадцать тридцать. Продиктуйте, пожалуйста, фамилию по буквам." },
+        { "who": "A", "de": "P – E – T – R – O – W. Vielen Dank und auf Wiederhören!", "ru": "П-Е-Т-Р-О-В. Большое спасибо, до свидания!" },
+        { "who": "B", "de": "Gern geschehen. Auf Wiederhören, Herr Petrow!", "ru": "Пожалуйста. До свидания, господин Петров!" }
+      ],
+      "gloss": {
+        "dr": { "l": "Doktor", "ru": "доктор (сокращение)" },
+        "david": { "ru": "Давид (имя)" },
+        "petrow": { "ru": "Петров (фамилия)" },
+        "p": { "ru": "буква P" },
+        "e": { "ru": "буква E" },
+        "t": { "ru": "буква T" },
+        "r": { "ru": "буква R" },
+        "o": { "ru": "буква O" },
+        "w": { "ru": "буква W" },
+        "klein": { "ru": "Кляйн (фамилия); klein — маленький" },
+        "lang": { "ru": "Ланг (фамилия); lang — длинный, долго" }
+      },
+      "questions": [
+        { "q": "Почему Давид не может прийти в четверг?", "opts": ["Ему надо работать", "Он заболел", "Он уезжает"] },
+        { "q": "Почему ему не подходит понедельник?", "opts": ["Восемь утра — рано", "Он занят весь день", "Клиника закрыта"] },
+        { "q": "Когда новый приём?", "opts": ["Во вторник в 16:30", "В понедельник в 8:00", "В четверг в 10:00"] }
+      ]
+    },
+    {
+      "id": "dlg/a2-45-gespraech",
+      "title": "Собеседование",
+      "titleDe": "Das Vorstellungsgespräch",
+      "emoji": "💼",
+      "after": "a2/45-bewerbung",
+      "situation": "Ты на собеседовании в IT-фирме в Кёльне.",
+      "speakers": { "A": { "name": "David", "emoji": "🧑" }, "B": { "name": "Frau Becker", "emoji": "👩‍💼" } },
+      "me": "A",
+      "lines": [
+        { "who": "B", "de": "Guten Tag, Herr Petrow. Schön, dass Sie da sind. Bitte nehmen Sie Platz.", "ru": "Добрый день, господин Петров. Рада, что Вы пришли. Присаживайтесь." },
+        { "who": "A", "de": "Guten Tag, Frau Becker. Vielen Dank für die Einladung.", "ru": "Добрый день, госпожа Беккер. Большое спасибо за приглашение." },
+        { "who": "B", "de": "Erzählen Sie doch bitte etwas über sich.", "ru": "Расскажите, пожалуйста, немного о себе." },
+        { "who": "A", "de": "Ich komme aus Moskau und habe dort Informatik studiert. Danach habe ich fünf Jahre als Programmierer gearbeitet.", "ru": "Я из Москвы и учился там на информатика. Потом пять лет работал программистом." },
+        { "who": "B", "de": "Warum möchten Sie bei uns arbeiten?", "ru": "Почему Вы хотите работать у нас?" },
+        { "who": "A", "de": "Ihre Firma ist sehr modern, und es macht mir Spaß, im Team neue Apps zu entwickeln.", "ru": "Ваша фирма очень современная, и мне нравится разрабатывать новые приложения в команде." },
+        { "who": "B", "de": "Was sind Ihre Stärken?", "ru": "Каковы Ваши сильные стороны?" },
+        { "who": "A", "de": "Ich bin zuverlässig und lerne schnell. Und ich versuche, jeden Tag besser Deutsch zu sprechen.", "ru": "Я надёжный и быстро учусь. И стараюсь каждый день говорить по-немецки лучше." },
+        { "who": "B", "de": "Das hört man! Haben Sie noch Fragen an uns?", "ru": "Это слышно! У Вас есть к нам вопросы?" },
+        { "who": "A", "de": "Ja. Wie sind die Arbeitszeiten, und kann man auch von zu Hause arbeiten?", "ru": "Да. Какой график работы и можно ли работать из дома?" },
+        { "who": "B", "de": "Wir arbeiten flexibel, und zwei Tage pro Woche können Sie zu Hause arbeiten. Wir melden uns nächste Woche bei Ihnen.", "ru": "У нас гибкий график, и два дня в неделю можно работать из дома. Мы свяжемся с Вами на следующей неделе." },
+        { "who": "A", "de": "Wunderbar. Ich freue mich auf Ihre Antwort. Auf Wiedersehen!", "ru": "Замечательно. Буду ждать Вашего ответа. До свидания!" }
+      ],
+      "gloss": {
+        "petrow": { "ru": "Петров (фамилия)" },
+        "becker": { "ru": "Беккер (фамилия)" }
+      },
+      "questions": [
+        { "q": "Кем работал Давид?", "opts": ["Программистом", "Учителем", "Продавцом"] },
+        { "q": "Какие сильные стороны он называет?", "opts": ["Надёжный и быстро учится", "Пунктуальный и весёлый", "Много опыта в Германии"] },
+        { "q": "Сколько дней в неделю можно работать из дома?", "opts": ["Два", "Пять", "Ни одного"] }
+      ]
+    }
+  ]
+}

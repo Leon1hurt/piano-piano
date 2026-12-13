@@ -74,6 +74,79 @@
         {"q": "Was machst du an einem normalen Tag?", "ru": "Что ты делаешь в обычный день?"},
         {"q": "Was machst du gern in deiner Freizeit?", "ru": "Что ты любишь делать в свободное время?"}
       ]
+    },
+    {
+      "level": "A2",
+      "title": "Итоговая работа A2",
+      "covers": "Темы A2: Perfekt с haben и sein, Präteritum (war, hatte, модальные), Dativ и глаголы с Dativ, предлоги с Akkusativ и с двумя падежами, придаточные с weil, wenn, dass, Konjunktiv II (würde, hätte, wäre), сравнение, возвратные глаголы, zu + Infinitiv, окончания прилагательных, повседневная лексика.",
+      "grammar": [
+        {"q": "Am Samstag ___ ich lange geschlafen.", "opts": ["habe", "bin", "hat"]},
+        {"q": "Wir sind mit dem Zug nach Hamburg ___.", "opts": ["gefahren", "gefahrt", "fahren"]},
+        {"q": "Gestern ___ sie zu Hause geblieben.", "opts": ["ist", "hat", "war"]},
+        {"q": "Hast du das Buch schon ___?", "opts": ["gelesen", "gelest", "lesen"]},
+        {"q": "Ich habe meine Oma ___.", "opts": ["besucht", "gebesucht", "besuchen"]},
+        {"q": "Als Kind ___ ich keinen Computer.", "opts": ["hatte", "habe", "hätte"]},
+        {"q": "Früher ___ wir jeden Tag zu Fuß zur Schule gehen.", "opts": ["mussten", "müssen", "musste"]},
+        {"q": "Ich lerne ___ einem Jahr Deutsch.", "opts": ["seit", "vor", "für"]},
+        {"q": "Ich fahre mit ___ U-Bahn zur Arbeit.", "opts": ["der", "die", "dem"]},
+        {"q": "Was schenkst du ___ Bruder?", "opts": ["deinem", "deinen", "dein"]},
+        {"q": "Der Pullover gefällt ___ nicht.", "opts": ["mir", "mich", "ich"]},
+        {"q": "Kannst du ___ bitte helfen?", "opts": ["uns", "wir", "unser"]},
+        {"q": "Der Kuchen ist für ___ Vater.", "opts": ["meinen", "meinem", "mein"]},
+        {"q": "Ich stelle die Vase auf ___ Tisch.", "opts": ["den", "dem", "der"]},
+        {"q": "Das Bild hängt an ___ Wand.", "opts": ["der", "die", "den"]},
+        {"q": "Ich bleibe zu Hause, weil ich krank ___.", "opts": ["bin", "ist", "sein"]},
+        {"q": "Wenn es regnet, ___ wir ins Museum.", "opts": ["gehen", "wir gehen", "gegangen"]},
+        {"q": "Ich glaube, ___ er heute nicht kommt.", "opts": ["dass", "das", "was"]},
+        {"q": "Ich ___ gern ein Haus am Meer.", "opts": ["hätte", "habe", "hatte"]},
+        {"q": "Berlin ist größer ___ München.", "opts": ["als", "wie", "so"]},
+        {"q": "Das ist der ___ Berg in Deutschland.", "opts": ["höchste", "höher", "hoch"]},
+        {"q": "Ich freue ___ auf den Urlaub.", "opts": ["mich", "mir", "sich"]},
+        {"q": "Es ist wichtig, pünktlich ___ sein.", "opts": ["zu", "um", "für"]},
+        {"q": "Ich kaufe den ___ Laptop.", "opts": ["neuen", "neue", "neuer"]},
+        {"q": "Er interessiert sich ___ Fußball.", "opts": ["für", "an", "über"]}
+      ],
+      "reading": {
+        "title": "Neu im Job",
+        "text": "Hallo Mama, hallo Papa,\njetzt bin ich schon einen Monat in Köln und habe endlich Zeit für eine lange Mail. Die ersten Wochen waren anstrengend. Ich habe eine Wohnung gesucht und viele Formulare ausgefüllt. Jetzt wohne ich in einer kleinen Wohnung im dritten Stock. Sie ist nicht so groß wie meine Wohnung in Moskau, aber sie ist hell und gemütlich.\nDie Arbeit gefällt mir sehr gut. Meine Kollegen sind nett und helfen mir immer, wenn ich etwas nicht verstehe. Am Anfang konnte ich in Meetings nur wenig sagen, weil alle so schnell gesprochen haben. Aber jetzt geht es schon viel besser!\nLetztes Wochenende bin ich mit zwei Kollegen an den Rhein gefahren. Wir haben eine Fahrradtour gemacht und danach in einem Biergarten gegessen. Das Wetter war herrlich.\nIch vermisse euch und das russische Essen. Wenn ich im Dezember Urlaub habe, komme ich nach Hause. Ich freue mich schon sehr!\nViele Grüße\nEuer David",
+        "questions": [
+          {"q": "Что было трудно в первые недели?", "opts": ["Искать квартиру и заполнять бумаги", "Работа", "Немецкая еда"]},
+          {"q": "Какая у Давида квартира?", "opts": ["Маленькая, светлая и уютная", "Больше, чем в Москве", "Тёмная, но дешёвая"]},
+          {"q": "Почему вначале на встречах он говорил мало?", "opts": ["Все говорили очень быстро", "Он стеснялся", "Встречи были по-английски"]},
+          {"q": "Что он делал в прошлые выходные?", "opts": ["Катался на велосипеде у Рейна", "Был в музее", "Работал"]},
+          {"q": "Когда Давид приедет домой?", "opts": ["В декабре, в отпуск", "Летом", "Через месяц"]}
+        ]
+      },
+      "listening": {
+        "title": "Сообщение на автоответчике",
+        "intro": "Тебе позвонили из гостиницы и оставили сообщение. Можно прослушать до 3 раз.",
+        "text": "Guten Tag, hier ist das Hotel Alpenblick in Salzburg, Maria Huber am Apparat. Sie haben bei uns ein Doppelzimmer vom zwölften bis zum fünfzehnten August reserviert. Leider ist in dem Zimmer die Dusche kaputt. Wir können Ihnen aber ein größeres Zimmer mit Balkon und Blick auf die Berge geben, und das kostet nicht mehr. Das Frühstück ist natürlich inklusive. Bitte rufen Sie uns bis Freitag zurück und sagen Sie uns, ob Sie das Zimmer nehmen möchten. Unsere Nummer ist null sechs zwei, vier fünf, sieben acht. Vielen Dank und auf Wiederhören!",
+        "questions": [
+          {"q": "Откуда звонят?", "opts": ["Из гостиницы в Зальцбурге", "Из турагентства", "Из аэропорта"]},
+          {"q": "На какие даты бронь?", "opts": ["С 12 по 15 августа", "С 15 по 20 августа", "С 2 по 5 августа"]},
+          {"q": "В чём проблема?", "opts": ["В номере сломался душ", "Номер уже занят", "Отель закрыт"]},
+          {"q": "Что предлагает гостиница?", "opts": ["Номер больше, с балконом, без доплаты", "Скидку 20%", "Другой отель"]},
+          {"q": "До какого дня надо перезвонить?", "opts": ["До пятницы", "До понедельника", "До 12 августа"]}
+        ]
+      },
+      "writing": {
+        "task": "Напиши письмо немецкому другу о своём последнем отпуске или поездке: где ты был, что делал, как тебе понравилось и какие у тебя планы на следующий отпуск.",
+        "plan": ["Поздоровайся, скажи, где и когда ты был", "Что ты делал и видел (Perfekt)", "Что понравилось больше всего и почему (weil)", "Планы на следующий отпуск (wenn, würde gern), прощание"],
+        "words": [70, 130],
+        "check": [
+          {"label": "Perfekt: habe … gemacht, bin … gefahren", "any": ["habe", "bin", "sind", "haben"]},
+          {"label": "Причина: weil …", "any": ["weil"]},
+          {"label": "Желание или план: würde gern, möchte, wenn, werde", "any": ["wurde", "mochte", "wenn", "werde"]},
+          {"label": "Приветствие и прощание: liebe/lieber, viele Grüße…", "any": ["liebe", "lieber", "hallo", "liebe grusse", "viele grusse", "bis bald"]}
+        ]
+      },
+      "oral": [
+        {"q": "Was hast du letztes Wochenende gemacht?", "ru": "Что ты делал в прошлые выходные?"},
+        {"q": "Erzähl von deiner Kindheit. Wo bist du aufgewachsen?", "ru": "Расскажи о детстве. Где ты вырос?"},
+        {"q": "Wie war deine letzte Reise?", "ru": "Как прошла твоя последняя поездка?"},
+        {"q": "Was würdest du machen, wenn du viel Geld hättest?", "ru": "Что бы ты сделал, если бы у тебя было много денег?"},
+        {"q": "Was sind deine Pläne für das nächste Jahr?", "ru": "Какие у тебя планы на следующий год?"}
+      ]
     }
   ]
 }

@@ -1,0 +1,220 @@
+{
+  "level": "A2",
+  "texts": [
+    {
+      "id": "text/a2-28-see",
+      "title": "Поездка на озеро",
+      "titleDe": "Ein Ausflug an den See",
+      "emoji": "🚣",
+      "after": "a2/28-ausflug",
+      "paragraphs": [
+        [
+          { "de": "Letzten Sonntag hat Lea mit ihren Freunden einen Ausflug gemacht.", "ru": "В прошлое воскресенье Леа съездила с друзьями за город." },
+          { "de": "Sie sind schon um sieben Uhr aufgestanden und mit dem Zug an einen See gefahren.", "ru": "Они встали уже в семь и поехали на поезде к озеру." }
+        ],
+        [
+          { "de": "Am See haben sie ein Boot gemietet.", "ru": "На озере они взяли напрокат лодку." },
+          { "de": "Das Wasser war kalt, aber Lea ist trotzdem geschwommen.", "ru": "Вода была холодная, но Леа всё равно поплавала." },
+          { "de": "Danach haben sie am Ufer gegrillt und viel gelacht.", "ru": "Потом они жарили на гриле на берегу и много смеялись." }
+        ],
+        [
+          { "de": "Am Nachmittag sind sie auf einen kleinen Berg gestiegen.", "ru": "Днём они поднялись на небольшую гору." },
+          { "de": "Der Weg war anstrengend, aber oben war die Aussicht herrlich.", "ru": "Дорога была тяжёлой, но наверху вид был чудесный." },
+          { "de": "Plötzlich hat es angefangen zu regnen.", "ru": "Вдруг начался дождь." }
+        ],
+        [
+          { "de": "Sie sind schnell zum Bahnhof gelaufen, aber der Zug war schon weg.", "ru": "Они быстро побежали на вокзал, но поезд уже ушёл." },
+          { "de": "Sie mussten eine Stunde warten und sind erst um zehn nach Hause gekommen.", "ru": "Им пришлось ждать час, и домой они вернулись только в десять." },
+          { "de": "Lea war nass und müde, aber sehr glücklich.", "ru": "Леа была мокрая и уставшая, но очень счастливая." }
+        ]
+      ],
+      "gloss": {
+        "lea": { "ru": "Леа (имя)" }
+      },
+      "questions": [
+        { "q": "Как друзья добрались до озера?", "opts": ["На поезде", "На машине", "На велосипедах"] },
+        { "q": "Что случилось днём?", "opts": ["Пошёл дождь", "Сломалась лодка", "Они потерялись"] },
+        { "q": "Почему они вернулись поздно?", "opts": ["Поезд уже ушёл", "Они заблудились в лесу", "Они долго ужинали"] }
+      ]
+    },
+    {
+      "id": "text/a2-31-oma",
+      "title": "Бабушка рассказывает",
+      "titleDe": "Oma erzählt",
+      "emoji": "👵",
+      "after": "a2/31-kindheit",
+      "paragraphs": [
+        [
+          { "de": "Meine Oma Hilde ist achtzig Jahre alt.", "ru": "Моей бабушке Хильде восемьдесят лет." },
+          { "de": "Sie erzählt gern von ihrer Kindheit in einem kleinen Dorf in Bayern.", "ru": "Она любит рассказывать о своём детстве в маленькой деревне в Баварии." }
+        ],
+        [
+          { "de": "Damals hatte die Familie kein Auto und keinen Fernseher.", "ru": "Тогда у семьи не было ни машины, ни телевизора." },
+          { "de": "Die Kinder mussten jeden Tag zu Fuß zur Schule gehen, auch im Winter.", "ru": "Дети должны были каждый день ходить в школу пешком, даже зимой." },
+          { "de": "Der Schulweg war drei Kilometer lang.", "ru": "Дорога в школу была длиной три километра." }
+        ],
+        [
+          { "de": "Nach der Schule musste Hilde ihrer Mutter helfen.", "ru": "После школы Хильде надо было помогать маме." },
+          { "de": "Sie hat die Kühe gefüttert und im Garten gearbeitet.", "ru": "Она кормила коров и работала в саду." },
+          { "de": "Aber am Sonntag durften die Kinder spielen, so lange sie wollten.", "ru": "Зато в воскресенье детям можно было играть сколько хочется." }
+        ],
+        [
+          { "de": "Oma sagt: Wir waren arm, aber wir waren glücklich.", "ru": "Бабушка говорит: мы были бедные, но счастливые." },
+          { "de": "Heute hat sie ein Handy und schreibt mir jeden Tag eine Nachricht.", "ru": "Сегодня у неё есть мобильный, и она каждый день пишет мне сообщение." },
+          { "de": "Sie ist die modernste Oma der Welt!", "ru": "Она самая современная бабушка на свете!" }
+        ]
+      ],
+      "gloss": {
+        "hilde": { "ru": "Хильде (имя)" }
+      },
+      "questions": [
+        { "q": "Где выросла бабушка Хильде?", "opts": ["В деревне в Баварии", "В Берлине", "В Вене"] },
+        { "q": "Что Хильде делала после школы?", "opts": ["Помогала маме", "Смотрела телевизор", "Играла с друзьями"] },
+        { "q": "Что бабушка делает сегодня каждый день?", "opts": ["Пишет внуку сообщение", "Ходит в школу", "Кормит коров"] }
+      ]
+    },
+    {
+      "id": "text/a2-35-restaurant",
+      "title": "Отзыв о ресторане",
+      "titleDe": "Eine Bewertung",
+      "emoji": "⭐",
+      "after": "a2/35-restaurant",
+      "paragraphs": [
+        [
+          { "de": "Gestern war ich mit meiner Freundin im Restaurant „Zur Linde“.", "ru": "Вчера я была с подругой в ресторане «У липы»." },
+          { "de": "Wir hatten keinen Tisch reserviert, aber der Kellner hat uns sofort einen Platz am Fenster gegeben.", "ru": "Мы не бронировали столик, но официант сразу дал нам место у окна." }
+        ],
+        [
+          { "de": "Als Vorspeise haben wir eine Kartoffelsuppe bestellt.", "ru": "На закуску мы заказали картофельный суп." },
+          { "de": "Sie war heiß und hat sehr gut geschmeckt.", "ru": "Он был горячий и очень вкусный." },
+          { "de": "Als Hauptgericht hatte ich ein Schnitzel mit Salat, meine Freundin hat Fisch gegessen.", "ru": "На горячее у меня был шницель с салатом, а подруга ела рыбу." }
+        ],
+        [
+          { "de": "Das Schnitzel war leider ein bisschen zu salzig.", "ru": "Шницель, к сожалению, был немного пересолен." },
+          { "de": "Ich habe es dem Kellner gesagt, und er hat uns zum Nachtisch zwei Stück Kuchen geschenkt.", "ru": "Я сказала об этом официанту, и он подарил нам на десерт два куска пирога." }
+        ],
+        [
+          { "de": "Das Restaurant ist nicht billig, aber die Preise sind fair.", "ru": "Ресторан не дешёвый, но цены честные." },
+          { "de": "Der Service ist freundlich und schnell.", "ru": "Обслуживание приветливое и быстрое." },
+          { "de": "Ich gebe vier von fünf Sternen und komme bestimmt wieder!", "ru": "Ставлю четыре звезды из пяти и обязательно приду снова!" }
+        ]
+      ],
+      "gloss": {
+        "linde": { "l": "die Linde", "ru": "липа", "f": "„Zur Linde“ — «У липы» (название ресторана)" }
+      },
+      "questions": [
+        { "q": "Где они сидели?", "opts": ["У окна", "На террасе", "У барной стойки"] },
+        { "q": "Что было не так со шницелем?", "opts": ["Он был пересолен", "Он был холодный", "Он был слишком маленький"] },
+        { "q": "Что сделал официант?", "opts": ["Подарил им пирог", "Дал скидку 50%", "Принёс новый шницель"] }
+      ]
+    },
+    {
+      "id": "text/a2-38-wohnung",
+      "title": "Наконец-то своя квартира",
+      "titleDe": "Endlich eine eigene Wohnung",
+      "emoji": "🔑",
+      "after": "a2/38-umzug",
+      "paragraphs": [
+        [
+          { "de": "Jonas ist dreiundzwanzig und hat bis jetzt bei seinen Eltern gewohnt.", "ru": "Йонасу двадцать три, и до сих пор он жил у родителей." },
+          { "de": "Letzten Monat ist er endlich ausgezogen, weil er in Leipzig eine Stelle gefunden hat.", "ru": "В прошлом месяце он наконец съехал, потому что нашёл работу в Лейпциге." }
+        ],
+        [
+          { "de": "Seine neue Wohnung hat zwei Zimmer, eine kleine Küche und einen Balkon.", "ru": "В его новой квартире две комнаты, маленькая кухня и балкон." },
+          { "de": "Die Miete ist nicht hoch, aber die Wohnung liegt im vierten Stock, und es gibt keinen Aufzug.", "ru": "Аренда невысокая, но квартира на пятом этаже, а лифта нет." }
+        ],
+        [
+          { "de": "Am Umzugstag haben ihm drei Freunde geholfen.", "ru": "В день переезда ему помогали трое друзей." },
+          { "de": "Sie haben die schweren Kisten und Möbel nach oben getragen.", "ru": "Они таскали наверх тяжёлые коробки и мебель." },
+          { "de": "Das Sofa stand zuerst im Flur, weil es nicht durch die Tür gepasst hat!", "ru": "Диван сначала стоял в коридоре, потому что не пролезал в дверь!" }
+        ],
+        [
+          { "de": "Jetzt steht das Sofa im Wohnzimmer, und über dem Sofa hängt ein großes Bild.", "ru": "Теперь диван стоит в гостиной, а над ним висит большая картина." },
+          { "de": "Am Samstag macht Jonas eine Party für die Nachbarn.", "ru": "В субботу Йонас устраивает вечеринку для соседей." },
+          { "de": "Er freut sich schon sehr darauf.", "ru": "Он уже очень её ждёт." }
+        ]
+      ],
+      "gloss": {
+        "jonas": { "ru": "Йонас (имя)" }
+      },
+      "questions": [
+        { "q": "Почему Йонас переехал?", "opts": ["Нашёл работу в Лейпциге", "Поссорился с родителями", "Начал учиться"] },
+        { "q": "Чего нет в доме?", "opts": ["Лифта", "Балкона", "Кухни"] },
+        { "q": "Какая была проблема с диваном?", "opts": ["Он не пролезал в дверь", "Он сломался", "Он был слишком дорогой"] }
+      ]
+    },
+    {
+      "id": "text/a2-43-neu",
+      "title": "Новенькая в Германии",
+      "titleDe": "Neu in Deutschland",
+      "emoji": "🧳",
+      "after": "a2/43-gefuehle",
+      "paragraphs": [
+        [
+          { "de": "Vor einem Jahr ist Olga aus Kasan nach Hamburg gezogen.", "ru": "Год назад Ольга переехала из Казани в Гамбург." },
+          { "de": "Am Anfang hat sie sich oft einsam gefühlt.", "ru": "Вначале ей часто было одиноко." },
+          { "de": "Sie hatte keine Freunde und konnte nur wenig Deutsch.", "ru": "У неё не было друзей, и по-немецки она знала совсем немного." }
+        ],
+        [
+          { "de": "In Hamburg ist vieles anders als in Russland.", "ru": "В Гамбурге многое не так, как в России." },
+          { "de": "Das Wetter ist schlechter, es regnet öfter, und die Geschäfte sind am Sonntag geschlossen.", "ru": "Погода хуже, дождь идёт чаще, а магазины по воскресеньям закрыты." },
+          { "de": "Darüber hat sie sich am Anfang sehr geärgert.", "ru": "Вначале её это очень злило." }
+        ],
+        [
+          { "de": "Dann hat sie einen Deutschkurs angefangen.", "ru": "Потом она пошла на курсы немецкого." },
+          { "de": "Im Kurs hat sie Menschen aus der ganzen Welt kennengelernt.", "ru": "На курсе она познакомилась с людьми со всего мира." },
+          { "de": "Ihre beste Freundin heißt jetzt Ana und kommt aus Brasilien.", "ru": "Её лучшую подругу теперь зовут Ана, и она из Бразилии." }
+        ],
+        [
+          { "de": "Heute spricht Olga schon viel besser Deutsch und ist zufrieden.", "ru": "Сегодня Ольга говорит по-немецки уже гораздо лучше и довольна." },
+          { "de": "Manchmal hat sie noch Heimweh, aber sie freut sich auf jeden neuen Tag.", "ru": "Иногда она ещё скучает по дому, но радуется каждому новому дню." }
+        ]
+      ],
+      "gloss": {
+        "olga": { "ru": "Ольга (имя)" },
+        "kasan": { "ru": "Казань" },
+        "ana": { "ru": "Ана (имя)" }
+      },
+      "questions": [
+        { "q": "Как Ольга чувствовала себя вначале?", "opts": ["Одиноко", "Счастливо", "Спокойно"] },
+        { "q": "Что её злило в Гамбурге?", "opts": ["Магазины закрыты по воскресеньям", "Высокие цены", "Шумные соседи"] },
+        { "q": "Где она познакомилась с Аной?", "opts": ["На курсах немецкого", "На работе", "В кафе"] }
+      ]
+    },
+    {
+      "id": "text/a2-50-dach",
+      "title": "Три страны — один язык",
+      "titleDe": "Drei Länder, eine Sprache",
+      "emoji": "🗺️",
+      "after": "a2/50-dach",
+      "paragraphs": [
+        [
+          { "de": "Deutsch spricht man nicht nur in Deutschland, sondern auch in Österreich und in der Schweiz.", "ru": "На немецком говорят не только в Германии, но и в Австрии, и в Швейцарии." },
+          { "de": "Deutschland ist das größte Land, es hat über achtzig Millionen Einwohner.", "ru": "Германия — самая большая страна, в ней больше восьмидесяти миллионов жителей." }
+        ],
+        [
+          { "de": "In Österreich sagt man nicht „Guten Tag“, sondern oft „Grüß Gott“.", "ru": "В Австрии говорят не «Guten Tag», а часто «Grüß Gott»." },
+          { "de": "Die Hauptstadt Wien ist berühmt für ihre Kaffeehäuser und ihre Musik.", "ru": "Столица Вена знаменита своими кофейнями и музыкой." },
+          { "de": "Hier hat Mozart lange gelebt.", "ru": "Здесь долго жил Моцарт." }
+        ],
+        [
+          { "de": "Die Schweiz ist kleiner, aber sie hat vier Sprachen: Deutsch, Französisch, Italienisch und Rätoromanisch.", "ru": "Швейцария меньше, но у неё четыре языка: немецкий, французский, итальянский и ретороманский." },
+          { "de": "Die Schweizer sprechen untereinander oft Dialekt.", "ru": "Между собой швейцарцы часто говорят на диалекте." },
+          { "de": "Den verstehen sogar viele Deutsche nicht!", "ru": "Его не понимают даже многие немцы!" }
+        ],
+        [
+          { "de": "Alle drei Länder haben die Alpen, schöne Seen und gutes Essen.", "ru": "Во всех трёх странах есть Альпы, красивые озёра и вкусная еда." },
+          { "de": "Welches Land ist am schönsten? Das musst du selbst herausfinden!", "ru": "Какая страна самая красивая? Это тебе придётся выяснить самому!" }
+        ]
+      ],
+      "gloss": {
+        "mozart": { "ru": "Моцарт" }
+      },
+      "questions": [
+        { "q": "Сколько жителей в Германии?", "opts": ["Больше 80 миллионов", "Около 10 миллионов", "Больше 200 миллионов"] },
+        { "q": "Чем знаменита Вена?", "opts": ["Кофейнями и музыкой", "Горами и озёрами", "Футболом"] },
+        { "q": "Сколько языков в Швейцарии?", "opts": ["Четыре", "Два", "Один"] }
+      ]
+    }
+  ]
+}

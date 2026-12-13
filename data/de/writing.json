@@ -167,6 +167,135 @@
         {"label": "mögen: ich mag…", "any": ["mag", "magst", "mogen"]},
         {"label": "Отрицание: nicht / kein", "any": ["nicht", "kein", "keine", "keinen"]}
       ]
+    },
+    {
+      "id": "write/a2-01-wochenende",
+      "level": "A2",
+      "after": "a2/27-wochenende",
+      "emoji": "🛋️",
+      "title": "Мои выходные",
+      "task": "Напиши другу сообщение: как прошли твои выходные (6–8 предложений). Используй Perfekt.",
+      "plan": ["Что ты делал в субботу", "Что ты делал в воскресенье", "С кем ты был", "Как тебе было"],
+      "phrases": [
+        {"de": "Am Samstag habe ich … gemacht.", "ru": "В субботу я …"},
+        {"de": "Am Sonntag bin ich … gefahren / gegangen.", "ru": "В воскресенье я поехал / пошёл …"},
+        {"de": "Danach haben wir …", "ru": "Потом мы …"},
+        {"de": "Das Wochenende war super / langweilig.", "ru": "Выходные были супер / скучные."}
+      ],
+      "words": [50, 100],
+      "check": [
+        {"label": "Perfekt с haben: habe … gemacht", "any": ["habe", "hast", "hat", "haben"]},
+        {"label": "Perfekt с sein: bin … gefahren / gegangen", "any": ["bin", "bist", "ist", "sind"]},
+        {"label": "Причастие на ge-: gemacht, gespielt, gegessen…", "any": ["gemacht", "gespielt", "gegessen", "getrunken", "gesehen", "gekocht", "gekauft", "gelesen", "gefahren", "gegangen", "geschlafen", "getroffen", "gearbeitet"]},
+        {"label": "Связки: zuerst, dann, danach", "any": ["zuerst", "dann", "danach", "spater"]}
+      ]
+    },
+    {
+      "id": "write/a2-02-kindheit",
+      "level": "A2",
+      "after": "a2/31-kindheit",
+      "emoji": "🧸",
+      "title": "Моё детство",
+      "task": "Напиши о своём детстве (6–8 предложений): где ты жил, каким был, что любил, что можно было и что нельзя.",
+      "plan": ["Где ты вырос", "Каким ты был ребёнком", "Что ты любил делать", "Что ты мог, должен был, хотел"],
+      "phrases": [
+        {"de": "Als Kind war ich …", "ru": "В детстве я был …"},
+        {"de": "Ich bin in … aufgewachsen.", "ru": "Я вырос в …"},
+        {"de": "Wir hatten …", "ru": "У нас был(а) …"},
+        {"de": "Ich konnte / musste / wollte …", "ru": "Я мог / должен был / хотел …"}
+      ],
+      "words": [50, 110],
+      "check": [
+        {"label": "war / hatte", "any": ["war", "waren", "hatte", "hatten"]},
+        {"label": "Модальные в прошедшем: konnte, musste, wollte, durfte", "any": ["konnte", "musste", "wollte", "durfte", "konnten", "mussten", "wollten", "durften"]},
+        {"label": "Время: als Kind, damals, früher", "any": ["als kind", "damals", "fruher"]}
+      ]
+    },
+    {
+      "id": "write/a2-03-bewertung",
+      "level": "A2",
+      "after": "a2/35-restaurant",
+      "emoji": "⭐",
+      "title": "Отзыв о ресторане",
+      "task": "Напиши отзыв о кафе или ресторане для сайта отзывов (6–8 предложений): что ты ел, как было на вкус, обслуживание и цены.",
+      "plan": ["Где и с кем ты был", "Что вы заказали", "Как было на вкус", "Обслуживание, цены и оценка"],
+      "phrases": [
+        {"de": "Gestern war ich im Restaurant …", "ru": "Вчера я был в ресторане …"},
+        {"de": "Als Vorspeise / Hauptgericht hatte ich …", "ru": "На закуску / горячее у меня был(о) …"},
+        {"de": "Das Essen hat mir sehr gut geschmeckt.", "ru": "Еда мне очень понравилась."},
+        {"de": "Ich gebe … von fünf Sternen.", "ru": "Ставлю … звёзд из пяти."}
+      ],
+      "words": [50, 110],
+      "check": [
+        {"label": "Еда в ресторане: Vorspeise, Hauptgericht, Nachtisch", "any": ["vorspeise", "hauptgericht", "nachtisch", "suppe", "salat"]},
+        {"label": "Вкус: schmeckt / hat geschmeckt, lecker, salzig…", "any": ["schmeckt", "geschmeckt", "lecker", "salzig", "suss", "scharf"]},
+        {"label": "Dativ: mir, dem Kellner, mit meiner…", "any": ["mir", "dem", "meiner", "meinem", "uns"]}
+      ]
+    },
+    {
+      "id": "write/a2-04-plaene",
+      "level": "A2",
+      "after": "a2/39-plaene",
+      "emoji": "🗓️",
+      "title": "Мои планы",
+      "task": "Напиши о своих планах на следующий год (6–8 предложений). Используй wenn и werden.",
+      "plan": ["Что ты сделаешь в следующем году", "Куда ты поедешь", "Что ты сделаешь, если будет время или деньги", "Каким будет твой немецкий"],
+      "phrases": [
+        {"de": "Nächstes Jahr werde ich …", "ru": "В следующем году я буду …"},
+        {"de": "Wenn ich Zeit habe, …", "ru": "Если у меня будет время, …"},
+        {"de": "Ich möchte unbedingt …", "ru": "Я очень хочу …"},
+        {"de": "Mein Ziel ist …", "ru": "Моя цель — …"}
+      ],
+      "words": [50, 110],
+      "check": [
+        {"label": "Будущее: werde / wird / werden", "any": ["werde", "wirst", "wird", "werden"]},
+        {"label": "Если: wenn …", "any": ["wenn"]},
+        {"label": "Когда: nächstes Jahr, bald, im Sommer…", "any": ["nachstes", "nachste", "nachsten", "bald", "im sommer", "im winter", "irgendwann"]}
+      ]
+    },
+    {
+      "id": "write/a2-05-termin",
+      "level": "A2",
+      "after": "a2/44-telefon",
+      "emoji": "✉️",
+      "title": "Официальное письмо: перенести встречу",
+      "task": "Напиши официальное письмо: у тебя встреча (курс, врач, квартира), но ты не можешь прийти. Извинись, объясни причину и предложи другое время.",
+      "plan": ["Обращение: Sehr geehrte …", "У тебя встреча — когда", "Почему ты не можешь (weil …)", "Предложи другое время, попрощайся"],
+      "phrases": [
+        {"de": "Sehr geehrte Damen und Herren,", "ru": "Уважаемые дамы и господа,"},
+        {"de": "leider kann ich am … nicht kommen, weil …", "ru": "к сожалению, я не смогу прийти …, потому что …"},
+        {"de": "Ich hoffe, dass … möglich ist.", "ru": "Надеюсь, что … возможно."},
+        {"de": "Mit freundlichen Grüßen", "ru": "С уважением"}
+      ],
+      "words": [50, 100],
+      "check": [
+        {"label": "Официальное обращение и прощание", "any": ["sehr geehrte", "sehr geehrter", "mit freundlichen grussen"]},
+        {"label": "Причина: weil …", "any": ["weil"]},
+        {"label": "Придаточное с dass", "any": ["dass"]},
+        {"label": "Вежливо: Sie / Ihnen, könnten, würde", "any": ["sie", "ihnen", "konnten", "wurde", "wurden"]}
+      ]
+    },
+    {
+      "id": "write/a2-06-bewerbung",
+      "level": "A2",
+      "after": "a2/45-bewerbung",
+      "emoji": "💼",
+      "title": "Письмо работодателю",
+      "task": "Ты нашёл объявление о работе. Напиши короткое письмо: кто ты, какой у тебя опыт, почему тебе интересна эта работа.",
+      "plan": ["Обращение и где ты увидел вакансию", "Твоё образование и опыт", "Твои сильные стороны", "Почему эта работа, прощание"],
+      "phrases": [
+        {"de": "Ich habe Ihre Stellenanzeige im Internet gelesen.", "ru": "Я прочитал Ваше объявление в интернете."},
+        {"de": "Ich habe … Jahre als … gearbeitet.", "ru": "Я … лет работал …"},
+        {"de": "Es macht mir Spaß, … zu …", "ru": "Мне нравится …"},
+        {"de": "Ich freue mich auf Ihre Antwort.", "ru": "Буду рад Вашему ответу."}
+      ],
+      "words": [60, 120],
+      "check": [
+        {"label": "zu + инфинитив: … zu arbeiten", "any": ["zu"]},
+        {"label": "Опыт в Perfekt: habe … gearbeitet / studiert", "any": ["gearbeitet", "studiert", "gemacht", "gelernt"]},
+        {"label": "Сильные стороны: zuverlässig, flexibel, pünktlich…", "any": ["zuverlassig", "flexibel", "punktlich", "selbststandig", "freundlich", "team"]},
+        {"label": "Официальное прощание", "any": ["mit freundlichen grussen", "freue mich auf"]}
+      ]
     }
   ]
 }

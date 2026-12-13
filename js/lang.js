@@ -77,7 +77,7 @@ export const LANGS = {
     storageKey: 'piano-piano-progress-de',
     appId: 'piano-piano-de',
     syncSalt: 'piano-piano-de',
-    packs: ['a1'],
+    packs: ['a1', 'a2'],
     accents: ['ä', 'ö', 'ü', 'ß', 'Ä', 'Ö', 'Ü'],
     accentWord: 'умлаут и ß',
     // der/die/das, ein/eine и формы, которые чаще всего встречаются в словаре и ответах
