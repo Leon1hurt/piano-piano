@@ -3,6 +3,7 @@
 // голос берётся из iPhone/Mac. Звучит ТОЛЬКО по нажатию на кнопку — ничего не играет само.
 import { getSetting, setSetting } from './storage.js';
 import { esc } from './ui/util.js';
+import { LANG } from './lang.js';
 
 const synth = window.speechSynthesis;
 const RATE = { normal: 0.95, slow: 0.6 };
@@ -11,10 +12,10 @@ export function isSupported() {
   return Boolean(synth && window.SpeechSynthesisUtterance);
 }
 
-/** Итальянские голоса, которые есть на устройстве (список может появиться не сразу) */
-export function italianVoices() {
+/** Голоса изучаемого языка, которые есть на устройстве (список может появиться не сразу) */
+export function langVoices() {
   if (!isSupported()) return [];
-  return synth.getVoices().filter((v) => v.lang.replace('_', '-').toLowerCase().startsWith('it'));
+  return synth.getVoices().filter((v) => v.lang.replace('_', '-').toLowerCase().startsWith(LANG.code));
 }
 
 /** Дождаться, пока браузер загрузит список голосов (на iPhone/Mac бывает задержка) */
@@ -26,14 +27,14 @@ export function voicesReady() {
   });
 }
 
-// Обычные «человеческие» итальянские голоса Apple. На русском iPhone/Mac их имена
-// бывают по-русски («Элис»), поэтому ищем оба написания.
-const GOOD = /alice|элис|federica|федерика|paola|паола|luca|лука/i;
+// Обычные «человеческие» голоса Apple (список — в lang.js). На русском iPhone/Mac их имена
+// бывают по-русски («Элис»), поэтому там оба написания.
+const GOOD = LANG.goodVoices;
 // Голоса-«персонажи» (Grandma, Rocko и т.п.) звучат роботизированно — берём их в последнюю очередь
 const NOVELTY = /eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley/i;
 
 function pickVoice() {
-  const voices = italianVoices();
+  const voices = langVoices();
   const chosen = getSetting('voice');
   const id = (v) => `${v.name} ${v.voiceURI}`;
   return (
@@ -47,13 +48,13 @@ function pickVoice() {
   );
 }
 
-/** Произнести текст по-итальянски. slow = true — медленно (🐢) */
+/** Произнести текст на изучаемом языке. slow = true — медленно (🐢) */
 export function speak(text, slow = false) {
   if (!isSupported()) return false;
   synth.cancel(); // если что-то ещё звучит — останавливаем
   const clean = String(text).replace(/[—«»…]/g, ' ').replace(/\s+/g, ' ').trim();
   const u = new SpeechSynthesisUtterance(clean);
-  u.lang = 'it-IT';
+  u.lang = LANG.speech;
   const voice = pickVoice();
   if (voice) u.voice = voice;
   u.rate = slow ? RATE.slow : RATE.normal;

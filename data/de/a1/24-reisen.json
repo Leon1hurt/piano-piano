@@ -1,0 +1,59 @@
+{
+  "id": "a1/24-reisen",
+  "title": "Путешествия",
+  "titleDe": "Reisen",
+  "emoji": "🧳",
+  "grammar": {
+    "title": "Прошлое: war и hatte",
+    "text": [
+      "Два самых частых глагола — sein и haben — в прошедшем времени говорят коротко, формой Präteritum: ich war (я был), ich hatte (у меня был).",
+      "Формы ich и er/sie/es совпадают и не имеют окончания: ich war, er war; ich hatte, sie hatte.",
+      "Wo warst du im Urlaub? — Ich war in Wien. Wir hatten schönes Wetter. Остальные глаголы в прошлом (Perfekt) — в первой теме A2."
+    ],
+    "table": {
+      "head": ["Кто", "sein → war", "haben → hatte"],
+      "rows": [
+        ["ich", "war", "hatte"],
+        ["du", "warst", "hattest"],
+        ["er / sie / es", "war", "hatte"],
+        ["wir", "waren", "hatten"],
+        ["ihr", "wart", "hattet"],
+        ["sie / Sie", "waren", "hatten"]
+      ]
+    },
+    "drills": [
+      {"q": "Letztes Jahr ___ ich in Italien.", "a": "war", "opts": ["war", "bin", "warst", "waren"], "ru": "В прошлом году я был в Италии."},
+      {"q": "Wo ___ du gestern?", "a": "warst", "opts": ["warst", "war", "wart", "bist"], "ru": "Где ты был вчера?"},
+      {"q": "Wir ___ viel Glück mit dem Wetter.", "a": "hatten", "opts": ["hatten", "hatte", "haben", "hattet"], "ru": "Нам очень повезло с погодой."},
+      {"q": "___ ihr schon in Berlin?", "a": "Wart", "opts": ["Wart", "Waren", "Warst", "Seid"], "ru": "Вы (ребята) уже были в Берлине?"},
+      {"q": "Das Hotel ___ ein Schwimmbad.", "a": "hatte", "opts": ["hatte", "hatten", "war", "hattest"], "ru": "В отеле был бассейн."},
+      {"q": "Ich möchte ein Zimmer ___.", "a": "buchen", "opts": ["buchen", "bucht", "buche", "gebucht"], "ru": "Я хотел бы забронировать номер."}
+    ]
+  },
+  "words": [
+    {"de": "die Reise", "ru": "путешествие, поездка", "ex": "Gute Reise!", "exRu": "Счастливого пути!"},
+    {"de": "der Urlaub", "ru": "отпуск", "ex": "Im Urlaub war ich in Spanien.", "exRu": "В отпуске я был в Испании."},
+    {"de": "der Koffer", "ru": "чемодан", "ex": "Mein Koffer ist zu schwer.", "exRu": "Мой чемодан слишком тяжёлый."},
+    {"de": "der Pass", "ru": "паспорт", "ex": "Vergiss deinen Pass nicht!", "exRu": "Не забудь паспорт!"},
+    {"de": "das Meer", "ru": "море", "ex": "Das Meer war warm.", "exRu": "Море было тёплым."},
+    {"de": "der Strand", "ru": "пляж", "ex": "Wir waren jeden Tag am Strand.", "exRu": "Мы каждый день были на пляже."},
+    {"de": "die Berge", "ru": "горы", "ex": "Im Winter fahren wir in die Berge.", "exRu": "Зимой мы едем в горы."},
+    {"de": "das Land", "ru": "страна; деревня (сельская местность)", "ex": "Österreich ist ein schönes Land.", "exRu": "Австрия — красивая страна."},
+    {"de": "die Sehenswürdigkeit", "ru": "достопримечательность", "ex": "Berlin hat viele Sehenswürdigkeiten.", "exRu": "В Берлине много достопримечательностей."},
+    {"de": "das Foto", "ru": "фотография", "ex": "Schau mal, ein Foto vom Meer!", "exRu": "Смотри, фото моря!"},
+    {"de": "buchen", "ru": "бронировать", "ex": "Ich buche ein Hotel.", "exRu": "Я бронирую отель."},
+    {"de": "reservieren", "ru": "резервировать", "ex": "Wir möchten einen Tisch reservieren.", "exRu": "Мы хотели бы забронировать столик."},
+    {"de": "packen", "ru": "упаковывать, собирать (вещи)", "ex": "Ich packe meinen Koffer.", "exRu": "Я собираю чемодан."},
+    {"de": "besichtigen", "ru": "осматривать (достопримечательности)", "ex": "Wir besichtigen die Stadt.", "exRu": "Мы осматриваем город."},
+    {"de": "das Einzelzimmer", "ru": "одноместный номер", "ex": "Ein Einzelzimmer, bitte.", "exRu": "Одноместный номер, пожалуйста."},
+    {"de": "das Doppelzimmer", "ru": "двухместный номер", "ex": "Das Doppelzimmer kostet neunzig Euro.", "exRu": "Двухместный номер стоит девяносто евро."},
+    {"de": "die Übernachtung", "ru": "ночёвка, проживание (за ночь)", "ex": "Die Übernachtung kostet sechzig Euro.", "exRu": "Ночь стоит шестьдесят евро."},
+    {"de": "war", "ru": "был (от sein)", "ex": "Das war super!", "exRu": "Это было супер!"},
+    {"de": "hatte", "ru": "имел, у меня был (от haben)", "ex": "Ich hatte keine Zeit.", "exRu": "У меня не было времени."},
+    {"de": "letzte Woche", "ru": "на прошлой неделе", "ex": "Letzte Woche war ich in Bonn.", "exRu": "На прошлой неделе я был в Бонне."},
+    {"de": "letztes Jahr", "ru": "в прошлом году", "ex": "Letztes Jahr waren wir in Wien.", "exRu": "В прошлом году мы были в Вене."},
+    {"de": "das Ausland", "ru": "заграница", "ex": "Sie arbeitet im Ausland.", "exRu": "Она работает за границей."},
+    {"de": "der Tourist", "ru": "турист", "ex": "Im Sommer gibt es viele Touristen.", "exRu": "Летом много туристов."},
+    {"de": "der Stadtplan", "ru": "карта города", "ex": "Hast du einen Stadtplan?", "exRu": "У тебя есть карта города?"}
+  ]
+}

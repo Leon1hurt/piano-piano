@@ -1,0 +1,1229 @@
+{
+ "about": "Общий словарь частых слов для текстов и диалогов. Ключ — форма слова в тексте (строчными). l — начальная форма (если отличается), ru — перевод, f — что это за форма. Остальные слова — в словарике каждого текста (gloss).",
+ "words": {
+  "ab": {
+   "ru": "от, с; (приставка глагола: abholen, abfahren)"
+  },
+  "abend": {
+   "l": "der Abend",
+   "ru": "вечер"
+  },
+  "aber": {
+   "ru": "но"
+  },
+  "acht": {
+   "ru": "восемь"
+  },
+  "alt": {
+   "ru": "старый; … лет"
+  },
+  "am": {
+   "l": "an + dem",
+   "ru": "у, на; (о дне, части дня) в",
+   "f": "am Montag — в понедельник"
+  },
+  "ampel": {
+   "l": "die Ampel",
+   "ru": "светофор"
+  },
+  "an": {
+   "ru": "у, на (вертикальной поверхности), к; (приставка глагола)"
+  },
+  "anprobieren": {
+   "ru": "примерять"
+  },
+  "arbeit": {
+   "l": "die Arbeit",
+   "ru": "работа"
+  },
+  "arbeitet": {
+   "l": "arbeiten",
+   "ru": "работать",
+   "f": "er/sie arbeitet — работает"
+  },
+  "auch": {
+   "ru": "тоже, также"
+  },
+  "auf": {
+   "ru": "на; (приставка глагола: aufstehen)"
+  },
+  "aufzug": {
+   "l": "der Aufzug",
+   "ru": "лифт"
+  },
+  "aus": {
+   "ru": "из"
+  },
+  "bad": {
+   "l": "das Bad",
+   "ru": "ванная"
+  },
+  "bahnhof": {
+   "l": "der Bahnhof",
+   "ru": "вокзал"
+  },
+  "bald": {
+   "ru": "скоро"
+  },
+  "balkon": {
+   "l": "der Balkon",
+   "ru": "балкон"
+  },
+  "beginnt": {
+   "l": "beginnen",
+   "ru": "начинаться",
+   "f": "beginnt — начинается"
+  },
+  "berlin": {
+   "ru": "Берлин"
+  },
+  "besserung": {
+   "l": "die Besserung",
+   "ru": "выздоровление",
+   "f": "Gute Besserung! — Выздоравливай!"
+  },
+  "bestellen": {
+   "ru": "заказывать"
+  },
+  "besuchen": {
+   "ru": "навещать, посещать"
+  },
+  "bezahlen": {
+   "ru": "платить"
+  },
+  "billig": {
+   "ru": "дешёвый"
+  },
+  "bin": {
+   "l": "sein",
+   "ru": "быть",
+   "f": "ich bin — я есть"
+  },
+  "bitte": {
+   "ru": "пожалуйста"
+  },
+  "blau": {
+   "ru": "синий, голубой"
+  },
+  "bleiben": {
+   "ru": "оставаться"
+  },
+  "brauche": {
+   "l": "brauchen",
+   "ru": "нуждаться",
+   "f": "ich brauche — мне нужно"
+  },
+  "bruder": {
+   "l": "der Bruder",
+   "ru": "брат"
+  },
+  "brötchen": {
+   "l": "das Brötchen",
+   "ru": "булочка"
+  },
+  "buch": {
+   "l": "das Buch",
+   "ru": "книга"
+  },
+  "büro": {
+   "l": "das Büro",
+   "ru": "офис"
+  },
+  "café": {
+   "l": "das Café",
+   "ru": "кафе"
+  },
+  "dank": {
+   "l": "der Dank",
+   "ru": "благодарность",
+   "f": "vielen Dank — большое спасибо"
+  },
+  "danke": {
+   "ru": "спасибо"
+  },
+  "dann": {
+   "ru": "потом, затем"
+  },
+  "das": {
+   "ru": "артикль ср. р.; это"
+  },
+  "dauert": {
+   "l": "dauern",
+   "ru": "длиться",
+   "f": "dauert — длится"
+  },
+  "dem": {
+   "l": "der / das",
+   "ru": "артикль м. и ср. р.",
+   "f": "дательный падеж"
+  },
+  "den": {
+   "l": "der",
+   "ru": "артикль м. р.",
+   "f": "винительный падеж (или дательный мн. ч.)"
+  },
+  "der": {
+   "ru": "определённый артикль м. р.; (дат. п. ж. р.)"
+  },
+  "deutsch": {
+   "ru": "немецкий язык"
+  },
+  "deutschland": {
+   "ru": "Германия"
+  },
+  "die": {
+   "ru": "определённый артикль ж. р. и мн. ч."
+  },
+  "dort": {
+   "ru": "там"
+  },
+  "drei": {
+   "ru": "три"
+  },
+  "du": {
+   "ru": "ты"
+  },
+  "ei": {
+   "l": "das Ei",
+   "ru": "яйцо"
+  },
+  "ein": {
+   "ru": "неопределённый артикль м. и ср. р.; один"
+  },
+  "eine": {
+   "l": "ein",
+   "ru": "неопределённый артикль ж. р.; одна"
+  },
+  "einem": {
+   "l": "ein",
+   "ru": "неопределённый артикль м. и ср. р.",
+   "f": "дательный падеж"
+  },
+  "einen": {
+   "l": "ein",
+   "ru": "неопределённый артикль м. р.",
+   "f": "винительный падеж"
+  },
+  "einer": {
+   "l": "ein",
+   "ru": "неопределённый артикль ж. р.",
+   "f": "дательный падеж"
+  },
+  "eltern": {
+   "l": "die Eltern",
+   "ru": "родители"
+  },
+  "empfehlen": {
+   "ru": "рекомендовать"
+  },
+  "entschuldigung": {
+   "ru": "Извините!"
+  },
+  "er": {
+   "ru": "он"
+  },
+  "erkältung": {
+   "l": "die Erkältung",
+   "ru": "простуда"
+  },
+  "erst": {
+   "ru": "только (о времени, возрасте); сначала"
+  },
+  "es": {
+   "ru": "оно; (безличное) es regnet — идёт дождь"
+  },
+  "essen": {
+   "l": "das Essen",
+   "ru": "еда"
+  },
+  "etwas": {
+   "ru": "что-нибудь, что-то; немного"
+  },
+  "euro": {
+   "l": "der Euro",
+   "ru": "евро"
+  },
+  "fahrkarte": {
+   "l": "die Fahrkarte",
+   "ru": "проездной билет"
+  },
+  "fahrrad": {
+   "l": "das Fahrrad",
+   "ru": "велосипед"
+  },
+  "farbe": {
+   "l": "die Farbe",
+   "ru": "цвет; краска"
+  },
+  "fern": {
+   "l": "fernsehen",
+   "ru": "смотреть телевизор",
+   "f": "sehen … fern — смотрят телевизор"
+  },
+  "fieber": {
+   "l": "das Fieber",
+   "ru": "температура, жар"
+  },
+  "finden": {
+   "ru": "находить; считать (мнение)"
+  },
+  "frau": {
+   "ru": "госпожа; женщина; жена"
+  },
+  "freizeit": {
+   "l": "die Freizeit",
+   "ru": "свободное время"
+  },
+  "freut": {
+   "l": "sich freuen",
+   "ru": "радоваться",
+   "f": "Freut mich! — Очень приятно!"
+  },
+  "frisch": {
+   "ru": "свежий"
+  },
+  "früh": {
+   "ru": "рано"
+  },
+  "frühstück": {
+   "l": "das Frühstück",
+   "ru": "завтрак"
+  },
+  "fuß": {
+   "l": "der Fuß",
+   "ru": "ступня, нога"
+  },
+  "fußball": {
+   "l": "der Fußball",
+   "ru": "футбол; футбольный мяч"
+  },
+  "fährt": {
+   "l": "fahren",
+   "ru": "ехать",
+   "f": "er/sie fährt — едет (a → ä)"
+  },
+  "fängt": {
+   "l": "anfangen",
+   "ru": "начинаться",
+   "f": "fängt … an — начинается"
+  },
+  "fünfzehn": {
+   "ru": "пятнадцать"
+  },
+  "fünfzig": {
+   "ru": "пятьдесят"
+  },
+  "für": {
+   "ru": "для, за"
+  },
+  "garten": {
+   "l": "der Garten",
+   "ru": "сад"
+  },
+  "gefällt": {
+   "l": "gefallen",
+   "ru": "нравиться",
+   "f": "es gefällt mir — мне нравится"
+  },
+  "gegenüber": {
+   "ru": "напротив"
+  },
+  "gehe": {
+   "l": "gehen",
+   "ru": "идти",
+   "f": "ich gehe — я иду"
+  },
+  "gehen": {
+   "ru": "идти, ходить"
+  },
+  "geht": {
+   "l": "gehen",
+   "ru": "идти",
+   "f": "er/sie geht — идёт"
+  },
+  "gemütlich": {
+   "ru": "уютный"
+  },
+  "geradeaus": {
+   "ru": "прямо"
+  },
+  "gern": {
+   "ru": "с удовольствием"
+  },
+  "gestern": {
+   "ru": "вчера"
+  },
+  "gibt": {
+   "l": "geben",
+   "ru": "давать",
+   "f": "es gibt — есть, имеется"
+  },
+  "gitarre": {
+   "l": "die Gitarre",
+   "ru": "гитара"
+  },
+  "glaube": {
+   "l": "glauben",
+   "ru": "думать, верить",
+   "f": "ich glaube — я думаю, кажется"
+  },
+  "gleis": {
+   "l": "das Gleis",
+   "ru": "путь (на вокзале)"
+  },
+  "grad": {
+   "l": "der Grad",
+   "ru": "градус"
+  },
+  "groß": {
+   "ru": "большой"
+  },
+  "großes": {
+   "l": "groß",
+   "ru": "большой",
+   "f": "ein großes Regal — большой стеллаж"
+  },
+  "größe": {
+   "l": "die Größe",
+   "ru": "размер"
+  },
+  "gut": {
+   "ru": "хорошо; хороший"
+  },
+  "gute": {
+   "l": "gut",
+   "ru": "хороший",
+   "f": "Gute Besserung! — Выздоравливай!"
+  },
+  "guten": {
+   "l": "gut",
+   "ru": "хороший",
+   "f": "Guten Tag! — Добрый день!"
+  },
+  "habe": {
+   "l": "haben",
+   "ru": "иметь",
+   "f": "ich habe — у меня есть"
+  },
+  "haben": {
+   "ru": "иметь; у меня есть"
+  },
+  "halb": {
+   "ru": "половина"
+  },
+  "hallo": {
+   "ru": "Привет!"
+  },
+  "hals": {
+   "l": "der Hals",
+   "ru": "горло; шея"
+  },
+  "hat": {
+   "l": "haben",
+   "ru": "иметь",
+   "f": "er/sie hat — у него/неё есть"
+  },
+  "hause": {
+   "l": "das Haus",
+   "ru": "дом",
+   "f": "zu Hause — дома; nach Hause — домой"
+  },
+  "heiße": {
+   "l": "heißen",
+   "ru": "называться",
+   "f": "ich heiße — меня зовут"
+  },
+  "heißt": {
+   "l": "heißen",
+   "ru": "называться",
+   "f": "du heißt / er heißt — тебя / его зовут"
+  },
+  "helfen": {
+   "ru": "помогать"
+  },
+  "hell": {
+   "ru": "светлый"
+  },
+  "herr": {
+   "ru": "господин"
+  },
+  "heute": {
+   "ru": "сегодня"
+  },
+  "hier": {
+   "ru": "здесь"
+  },
+  "hätte": {
+   "l": "haben",
+   "ru": "иметь",
+   "f": "Ich hätte gern… — Мне, пожалуйста… (вежливо)"
+  },
+  "ich": {
+   "ru": "я"
+  },
+  "ihr": {
+   "ru": "её; вы (ребята); Ihr — Ваш"
+  },
+  "im": {
+   "l": "in + dem",
+   "ru": "в",
+   "f": "im Park — в парке"
+  },
+  "immer": {
+   "ru": "всегда"
+  },
+  "in": {
+   "ru": "в"
+  },
+  "ins": {
+   "l": "in + das",
+   "ru": "в (куда?)",
+   "f": "ins Kino — в кино"
+  },
+  "isst": {
+   "l": "essen",
+   "ru": "есть (кушать)",
+   "f": "du/er isst — ешь, ест"
+  },
+  "ist": {
+   "l": "sein",
+   "ru": "быть",
+   "f": "er/sie/es ist — он/она/оно есть"
+  },
+  "ja": {
+   "ru": "да"
+  },
+  "jacke": {
+   "l": "die Jacke",
+   "ru": "куртка; пиджак"
+  },
+  "jahre": {
+   "l": "das Jahr",
+   "ru": "год",
+   "f": "Jahre — годы (мн. ч.)"
+  },
+  "jeden": {
+   "l": "jeder",
+   "ru": "каждый",
+   "f": "jeden Tag — каждый день"
+  },
+  "joggt": {
+   "l": "joggen",
+   "ru": "бегать трусцой",
+   "f": "er joggt — бегает"
+  },
+  "juli": {
+   "l": "der Juli",
+   "ru": "июль"
+  },
+  "kaffee": {
+   "l": "der Kaffee",
+   "ru": "кофе"
+  },
+  "kalt": {
+   "ru": "холодный; холодно"
+  },
+  "kann": {
+   "l": "können",
+   "ru": "мочь, уметь",
+   "f": "ich/er kann — могу, может"
+  },
+  "karte": {
+   "l": "die Karte",
+   "ru": "карта; карточка"
+  },
+  "kauft": {
+   "l": "einkaufen",
+   "ru": "покупать",
+   "f": "kauft … ein — делает покупки"
+  },
+  "kein": {
+   "ru": "никакой, не (перед сущ.)"
+  },
+  "keinen": {
+   "l": "kein",
+   "ru": "никакой, нет",
+   "f": "винительный падеж м. р."
+  },
+  "kellnerin": {
+   "l": "die Kellnerin",
+   "ru": "официантка"
+  },
+  "kennt": {
+   "l": "kennen",
+   "ru": "знать (кого-то)",
+   "f": "sie kennt — знает"
+  },
+  "kinder": {
+   "l": "das Kind",
+   "ru": "ребёнок",
+   "f": "Kinder — дети (мн. ч.)"
+  },
+  "kino": {
+   "l": "das Kino",
+   "ru": "кинотеатр"
+  },
+  "kirche": {
+   "l": "die Kirche",
+   "ru": "церковь"
+  },
+  "kleidung": {
+   "l": "die Kleidung",
+   "ru": "одежда"
+  },
+  "klein": {
+   "ru": "маленький"
+  },
+  "kleinen": {
+   "l": "klein",
+   "ru": "маленький",
+   "f": "in einem kleinen Dorf — в маленькой деревне"
+  },
+  "kleines": {
+   "l": "klein",
+   "ru": "маленький",
+   "f": "ein kleines Café — маленькое кафе"
+  },
+  "kochen": {
+   "ru": "готовить (еду)"
+  },
+  "komme": {
+   "l": "kommen",
+   "ru": "приходить; быть родом",
+   "f": "ich komme"
+  },
+  "kommen": {
+   "ru": "приходить; быть родом"
+  },
+  "kommst": {
+   "l": "kommen",
+   "ru": "приходить; быть родом",
+   "f": "du kommst"
+  },
+  "kommt": {
+   "l": "kommen",
+   "ru": "приходить; быть родом",
+   "f": "er/sie kommt"
+  },
+  "kostet": {
+   "l": "kosten",
+   "ru": "стоить",
+   "f": "kostet — стоит"
+  },
+  "krankenhaus": {
+   "l": "das Krankenhaus",
+   "ru": "больница"
+  },
+  "kuchen": {
+   "l": "der Kuchen",
+   "ru": "пирог, торт"
+  },
+  "kurze": {
+   "l": "kurz",
+   "ru": "короткий",
+   "f": "eine kurze Pause — короткий перерыв"
+  },
+  "käse": {
+   "l": "der Käse",
+   "ru": "сыр"
+  },
+  "küche": {
+   "l": "die Küche",
+   "ru": "кухня"
+  },
+  "kühlschrank": {
+   "l": "der Kühlschrank",
+   "ru": "холодильник"
+  },
+  "land": {
+   "l": "das Land",
+   "ru": "страна; деревня (сельская местность)"
+  },
+  "lange": {
+   "ru": "долго"
+  },
+  "lehrerin": {
+   "l": "die Lehrerin",
+   "ru": "учительница"
+  },
+  "lerne": {
+   "l": "lernen",
+   "ru": "учить",
+   "f": "ich lerne"
+  },
+  "lernst": {
+   "l": "lernen",
+   "ru": "учить",
+   "f": "du lernst"
+  },
+  "lese": {
+   "l": "lesen",
+   "ru": "читать",
+   "f": "ich lese"
+  },
+  "liebe": {
+   "l": "lieb",
+   "ru": "дорогой, милый",
+   "f": "Liebe Olga — Дорогая Ольга"
+  },
+  "liebsten": {
+   "l": "am liebsten",
+   "ru": "больше всего",
+   "f": "am liebsten — охотнее всего"
+  },
+  "liest": {
+   "l": "lesen",
+   "ru": "читать",
+   "f": "er/sie liest — читает (e → ie)"
+  },
+  "links": {
+   "ru": "слева, налево"
+  },
+  "mache": {
+   "l": "machen",
+   "ru": "делать",
+   "f": "ich mache"
+  },
+  "machen": {
+   "ru": "делать"
+  },
+  "machst": {
+   "l": "machen",
+   "ru": "делать",
+   "f": "du machst"
+  },
+  "macht": {
+   "l": "machen",
+   "ru": "делать",
+   "f": "er/sie macht; Das macht… — С Вас… (о сумме)"
+  },
+  "malt": {
+   "l": "malen",
+   "ru": "рисовать",
+   "f": "sie malt — рисует"
+  },
+  "mein": {
+   "ru": "мой"
+  },
+  "meine": {
+   "l": "mein",
+   "ru": "моя; мои",
+   "f": "ж. р. или мн. ч."
+  },
+  "mich": {
+   "l": "ich",
+   "ru": "меня"
+  },
+  "miete": {
+   "l": "die Miete",
+   "ru": "арендная плата"
+  },
+  "milch": {
+   "l": "die Milch",
+   "ru": "молоко"
+  },
+  "minuten": {
+   "l": "die Minute",
+   "ru": "минута",
+   "f": "мн. ч."
+  },
+  "mir": {
+   "l": "ich",
+   "ru": "мне"
+  },
+  "mit": {
+   "ru": "с"
+  },
+  "modern": {
+   "ru": "модный, современный"
+  },
+  "monat": {
+   "l": "der Monat",
+   "ru": "месяц"
+  },
+  "montag": {
+   "l": "der Montag",
+   "ru": "понедельник"
+  },
+  "morgen": {
+   "l": "der Morgen",
+   "ru": "утро"
+  },
+  "moskau": {
+   "ru": "Москва"
+  },
+  "mund": {
+   "l": "der Mund",
+   "ru": "рот"
+  },
+  "muss": {
+   "l": "müssen",
+   "ru": "быть должным",
+   "f": "ich/er muss — должен"
+  },
+  "mutter": {
+   "l": "die Mutter",
+   "ru": "мать"
+  },
+  "möchten": {
+   "ru": "хотел бы"
+  },
+  "müde": {
+   "ru": "усталый"
+  },
+  "nach": {
+   "ru": "после; (о времени) … минут после"
+  },
+  "nachmittag": {
+   "l": "der Nachmittag",
+   "ru": "вторая половина дня"
+  },
+  "natürlich": {
+   "ru": "конечно"
+  },
+  "neben": {
+   "ru": "рядом с"
+  },
+  "nehme": {
+   "l": "nehmen",
+   "ru": "брать",
+   "f": "ich nehme — я беру"
+  },
+  "nehmen": {
+   "ru": "брать"
+  },
+  "nein": {
+   "ru": "нет"
+  },
+  "neue": {
+   "l": "neu",
+   "ru": "новый",
+   "f": "eine neue Wohnung — новая квартира"
+  },
+  "nicht": {
+   "ru": "не"
+  },
+  "noch": {
+   "ru": "ещё"
+  },
+  "nur": {
+   "ru": "только"
+  },
+  "oder": {
+   "ru": "или"
+  },
+  "oft": {
+   "ru": "часто"
+  },
+  "ohne": {
+   "ru": "без"
+  },
+  "park": {
+   "l": "der Park",
+   "ru": "парк"
+  },
+  "party": {
+   "l": "die Party",
+   "ru": "вечеринка"
+  },
+  "passt": {
+   "l": "passen",
+   "ru": "подходить по размеру",
+   "f": "sie passt — сидит (об одежде)"
+  },
+  "pause": {
+   "l": "die Pause",
+   "ru": "перерыв"
+  },
+  "post": {
+   "l": "die Post",
+   "ru": "почта"
+  },
+  "pullover": {
+   "l": "der Pullover",
+   "ru": "свитер"
+  },
+  "rechnung": {
+   "l": "die Rechnung",
+   "ru": "счёт"
+  },
+  "regal": {
+   "l": "das Regal",
+   "ru": "полка, стеллаж"
+  },
+  "regenschirm": {
+   "l": "der Regenschirm",
+   "ru": "зонт"
+  },
+  "regnet": {
+   "l": "regnen",
+   "ru": "идти (о дожде)",
+   "f": "es regnet — идёт дождь"
+  },
+  "reise": {
+   "l": "die Reise",
+   "ru": "путешествие, поездка"
+  },
+  "ruhig": {
+   "ru": "тихий, спокойный"
+  },
+  "russland": {
+   "ru": "Россия"
+  },
+  "sage": {
+   "l": "sagen",
+   "ru": "говорить",
+   "f": "ich sage"
+  },
+  "sagt": {
+   "l": "sagen",
+   "ru": "говорить",
+   "f": "sie sagt"
+  },
+  "samstag": {
+   "l": "der Samstag",
+   "ru": "суббота"
+  },
+  "schlafzimmer": {
+   "l": "das Schlafzimmer",
+   "ru": "спальня"
+  },
+  "schläft": {
+   "l": "schlafen",
+   "ru": "спать",
+   "f": "er/sie schläft — спит (a → ä)"
+  },
+  "schmerzen": {
+   "l": "die Schmerzen",
+   "ru": "боли"
+  },
+  "schnell": {
+   "ru": "быстро; быстрый"
+  },
+  "schon": {
+   "ru": "уже"
+  },
+  "schule": {
+   "l": "die Schule",
+   "ru": "школа"
+  },
+  "schwarz": {
+   "ru": "чёрный"
+  },
+  "schwimmt": {
+   "l": "schwimmen",
+   "ru": "плавать",
+   "f": "er schwimmt"
+  },
+  "schön": {
+   "ru": "красивый"
+  },
+  "sechs": {
+   "ru": "шесть"
+  },
+  "sehen": {
+   "ru": "видеть; смотреть"
+  },
+  "sehr": {
+   "ru": "очень"
+  },
+  "sein": {
+   "ru": "быть"
+  },
+  "seit": {
+   "ru": "с (какого-то времени), уже … как"
+  },
+  "sie": {
+   "ru": "она; они"
+  },
+  "sieben": {
+   "ru": "семь"
+  },
+  "sind": {
+   "l": "sein",
+   "ru": "быть",
+   "f": "wir/sie/Sie sind"
+  },
+  "so": {
+   "ru": "так"
+  },
+  "sofa": {
+   "l": "das Sofa",
+   "ru": "диван"
+  },
+  "sohn": {
+   "l": "der Sohn",
+   "ru": "сын"
+  },
+  "sonne": {
+   "l": "die Sonne",
+   "ru": "солнце"
+  },
+  "sonnig": {
+   "ru": "солнечный"
+  },
+  "sonntag": {
+   "l": "der Sonntag",
+   "ru": "воскресенье"
+  },
+  "spielt": {
+   "l": "spielen",
+   "ru": "играть",
+   "f": "er/sie spielt"
+  },
+  "sport": {
+   "l": "der Sport",
+   "ru": "спорт"
+  },
+  "stadt": {
+   "l": "die Stadt",
+   "ru": "город"
+  },
+  "steht": {
+   "l": "aufstehen",
+   "ru": "вставать",
+   "f": "steht … auf — встаёт"
+  },
+  "stimmt": {
+   "l": "stimmen",
+   "ru": "быть верным",
+   "f": "Stimmt so! — Сдачи не надо!"
+  },
+  "stock": {
+   "l": "der Stock",
+   "ru": "этаж"
+  },
+  "stück": {
+   "l": "das Stück",
+   "ru": "кусок, штука"
+  },
+  "suche": {
+   "l": "suchen",
+   "ru": "искать",
+   "f": "ich suche"
+  },
+  "super": {
+   "ru": "супер, отлично"
+  },
+  "supermarkt": {
+   "l": "der Supermarkt",
+   "ru": "супермаркет"
+  },
+  "tag": {
+   "l": "der Tag",
+   "ru": "день"
+  },
+  "tage": {
+   "l": "der Tag",
+   "ru": "день",
+   "f": "Tage — дни (мн. ч.)"
+  },
+  "tee": {
+   "l": "der Tee",
+   "ru": "чай"
+  },
+  "telefonieren": {
+   "ru": "говорить по телефону"
+  },
+  "tisch": {
+   "l": "der Tisch",
+   "ru": "стол"
+  },
+  "toll": {
+   "ru": "классный, отличный"
+  },
+  "trinke": {
+   "l": "trinken",
+   "ru": "пить",
+   "f": "ich trinke"
+  },
+  "trinken": {
+   "ru": "пить"
+  },
+  "trinkt": {
+   "l": "trinken",
+   "ru": "пить",
+   "f": "sie trinkt"
+  },
+  "tut": {
+   "l": "wehtun",
+   "ru": "болеть",
+   "f": "tut weh — болит"
+  },
+  "uhr": {
+   "l": "die Uhr",
+   "ru": "часы"
+  },
+  "um": {
+   "ru": "в (о времени)"
+  },
+  "umkleidekabine": {
+   "l": "die Umkleidekabine",
+   "ru": "примерочная"
+  },
+  "umsteigen": {
+   "ru": "пересаживаться"
+  },
+  "unbedingt": {
+   "ru": "обязательно"
+  },
+  "und": {
+   "ru": "и"
+  },
+  "vater": {
+   "l": "der Vater",
+   "ru": "отец"
+  },
+  "verheiratet": {
+   "ru": "женат; замужем"
+  },
+  "viel": {
+   "ru": "много"
+  },
+  "viele": {
+   "l": "viel",
+   "ru": "много (мн. ч.)"
+  },
+  "vielen": {
+   "l": "viel",
+   "ru": "много",
+   "f": "vielen Dank — большое спасибо"
+  },
+  "vier": {
+   "ru": "четыре"
+  },
+  "von": {
+   "ru": "от, из; (принадлежность) …"
+  },
+  "wann": {
+   "ru": "когда"
+  },
+  "warm": {
+   "ru": "тёплый; тепло"
+  },
+  "warum": {
+   "ru": "почему"
+  },
+  "was": {
+   "ru": "что"
+  },
+  "weh": {
+   "l": "wehtun",
+   "ru": "болеть",
+   "f": "… tut weh — болит"
+  },
+  "weit": {
+   "ru": "далеко; широкий"
+  },
+  "welche": {
+   "l": "welcher",
+   "ru": "какой, какая"
+  },
+  "wenig": {
+   "ru": "мало"
+  },
+  "wetter": {
+   "l": "das Wetter",
+   "ru": "погода"
+  },
+  "wie": {
+   "ru": "как"
+  },
+  "wiedersehen": {
+   "l": "das Wiedersehen",
+   "ru": "новая встреча",
+   "f": "Auf Wiedersehen! — До свидания!"
+  },
+  "will": {
+   "l": "wollen",
+   "ru": "хотеть",
+   "f": "ich/er will — хочу, хочет"
+  },
+  "windig": {
+   "ru": "ветрено"
+  },
+  "winter": {
+   "l": "der Winter",
+   "ru": "зима"
+  },
+  "wir": {
+   "ru": "мы"
+  },
+  "woche": {
+   "l": "die Woche",
+   "ru": "неделя"
+  },
+  "wochenende": {
+   "l": "das Wochenende",
+   "ru": "выходные"
+  },
+  "woher": {
+   "ru": "откуда"
+  },
+  "wohne": {
+   "l": "wohnen",
+   "ru": "жить",
+   "f": "ich wohne"
+  },
+  "wohnen": {
+   "ru": "жить (где-то)"
+  },
+  "wohnt": {
+   "l": "wohnen",
+   "ru": "жить",
+   "f": "er/sie wohnt"
+  },
+  "wohnung": {
+   "l": "die Wohnung",
+   "ru": "квартира"
+  },
+  "wohnzimmer": {
+   "l": "das Wohnzimmer",
+   "ru": "гостиная"
+  },
+  "zehn": {
+   "ru": "десять"
+  },
+  "zeitung": {
+   "l": "die Zeitung",
+   "ru": "газета"
+  },
+  "zimmer": {
+   "l": "das Zimmer",
+   "ru": "комната"
+  },
+  "zu": {
+   "ru": "к; в (место)"
+  },
+  "zug": {
+   "l": "der Zug",
+   "ru": "поезд"
+  },
+  "zum": {
+   "l": "zu + dem",
+   "ru": "к, в (куда?)",
+   "f": "zum Bahnhof — к вокзалу"
+  },
+  "zur": {
+   "l": "zu + der",
+   "ru": "к, в (куда?)",
+   "f": "zur Arbeit — на работу"
+  },
+  "zusammen": {
+   "ru": "вместе"
+  },
+  "zwanzig": {
+   "ru": "двадцать"
+  },
+  "zwei": {
+   "ru": "два"
+  },
+  "zwölf": {
+   "ru": "двенадцать"
+  },
+  "ärztin": {
+   "l": "die Ärztin",
+   "ru": "врач (женщина)"
+  }
+ }
+}

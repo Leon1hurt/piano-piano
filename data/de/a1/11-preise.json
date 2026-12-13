@@ -1,0 +1,59 @@
+{
+  "id": "a1/11-preise",
+  "title": "Числа и цены",
+  "titleDe": "Zahlen und Preise",
+  "emoji": "💶",
+  "grammar": {
+    "title": "Числа от 21 до 1000: «один-и-двадцать»",
+    "text": [
+      "Немецкие числа от 21 до 99 читаются «задом наперёд»: сначала единицы, потом und, потом десятки. 21 = ein·und·zwanzig — «один и двадцать». 45 = fünf·und·vierzig.",
+      "Пишутся слитно, одним словом. Запомни особые десятки: dreißig (30, с ß!), sechzig (60), siebzig (70).",
+      "Сотни: (ein)hundert, zweihundert. 365 = dreihundertfünfundsechzig. Цена: 3,50 € читается drei Euro fünfzig."
+    ],
+    "table": {
+      "head": ["Число", "По-немецки"],
+      "rows": [
+        ["21", "einundzwanzig"],
+        ["30", "dreißig"],
+        ["47", "siebenundvierzig"],
+        ["66", "sechsundsechzig"],
+        ["100", "hundert"],
+        ["3,50 €", "drei Euro fünfzig"]
+      ]
+    },
+    "drills": [
+      {"q": "25 = fünf___zwanzig", "a": "und", "opts": ["und", "zehn", "oder", "auf"], "ru": "двадцать пять"},
+      {"q": "30 = ___", "a": "dreißig", "opts": ["dreißig", "dreizig", "dreizehn", "dreihundert"], "ru": "тридцать"},
+      {"q": "Das kostet ___ Euro.", "a": "siebzig", "opts": ["siebzig", "siebenzig", "siebzehn", "sieben"], "ru": "Это стоит семьдесят евро.", "hint": "70"},
+      {"q": "Wie viel ___ das?", "a": "kostet", "opts": ["kostet", "kosten", "kostest", "koste"], "ru": "Сколько это стоит?"},
+      {"q": "Die Schuhe ___ sechzig Euro.", "a": "kosten", "opts": ["kosten", "kostet", "kostest", "kostete"], "ru": "Туфли стоят шестьдесят евро.", "hint": "мн. ч."},
+      {"q": "43 = drei___", "a": "undvierzig", "opts": ["undvierzig", "vierzig", "undvierzehn", "zehnvier"], "ru": "сорок три"}
+    ]
+  },
+  "words": [
+    {"de": "einundzwanzig", "ru": "двадцать один", "ex": "Mein Bruder ist einundzwanzig.", "exRu": "Моему брату двадцать один."},
+    {"de": "dreißig", "ru": "тридцать", "ex": "Ich bin dreißig Jahre alt.", "exRu": "Мне тридцать лет."},
+    {"de": "vierzig", "ru": "сорок", "ex": "Der Mantel kostet vierzig Euro.", "exRu": "Пальто стоит сорок евро."},
+    {"de": "fünfzig", "ru": "пятьдесят", "ex": "Fünfzig Prozent billiger!", "exRu": "На пятьдесят процентов дешевле!"},
+    {"de": "sechzig", "ru": "шестьдесят", "ex": "Eine Stunde hat sechzig Minuten.", "exRu": "В часе шестьдесят минут."},
+    {"de": "siebzig", "ru": "семьдесят", "ex": "Meine Oma ist siebzig.", "exRu": "Моей бабушке семьдесят."},
+    {"de": "achtzig", "ru": "восемьдесят", "ex": "Das Ticket kostet achtzig Euro.", "exRu": "Билет стоит восемьдесят евро."},
+    {"de": "neunzig", "ru": "девяносто", "ex": "Er ist neunzig Jahre alt.", "exRu": "Ему девяносто лет."},
+    {"de": "hundert", "ru": "сто", "ex": "Hundert Euro sind zu viel.", "exRu": "Сто евро — это слишком много."},
+    {"de": "tausend", "ru": "тысяча", "ex": "Das Fahrrad kostet tausend Euro.", "exRu": "Велосипед стоит тысячу евро."},
+    {"de": "der Euro", "ru": "евро", "ex": "Das kostet drei Euro.", "exRu": "Это стоит три евро."},
+    {"de": "der Cent", "ru": "цент", "ex": "Ich habe nur fünfzig Cent.", "exRu": "У меня только пятьдесят центов."},
+    {"de": "der Preis", "ru": "цена", "ex": "Der Preis ist gut.", "exRu": "Цена хорошая."},
+    {"de": "kosten", "ru": "стоить", "ex": "Was kostet das Brot?", "exRu": "Сколько стоит хлеб?"},
+    {"de": "Wie viel kostet das?", "ru": "Сколько это стоит?", "ex": "Entschuldigung, wie viel kostet das?", "exRu": "Извините, сколько это стоит?"},
+    {"de": "teuer", "ru": "дорогой", "ex": "Das Hotel ist zu teuer.", "exRu": "Отель слишком дорогой."},
+    {"de": "billig", "ru": "дешёвый", "ex": "Der Markt ist billig.", "exRu": "Рынок дешёвый."},
+    {"de": "günstig", "ru": "выгодный, недорогой", "ex": "Das Angebot ist günstig.", "exRu": "Предложение выгодное."},
+    {"de": "das Angebot", "ru": "предложение; скидка", "ex": "Heute gibt es ein Angebot.", "exRu": "Сегодня есть акция."},
+    {"de": "bar", "ru": "наличными", "ex": "Ich zahle bar.", "exRu": "Я плачу наличными."},
+    {"de": "die Karte", "ru": "карта; карточка", "ex": "Nehmen Sie Karte?", "exRu": "Вы принимаете карту?"},
+    {"de": "die Kasse", "ru": "касса", "ex": "Die Kasse ist dort.", "exRu": "Касса там."},
+    {"de": "zahlen", "ru": "платить", "ex": "Wo kann ich zahlen?", "exRu": "Где можно заплатить?"},
+    {"de": "zu viel", "ru": "слишком много", "ex": "Das ist zu viel!", "exRu": "Это слишком много!"}
+  ]
+}

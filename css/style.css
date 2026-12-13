@@ -66,6 +66,17 @@ button { font: inherit; color: inherit; }
 }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; }
 .brand-icon { width: 32px; height: 32px; border-radius: 9px; }
+.top-right { display: flex; align-items: center; gap: 8px; }
+.lang-switch {
+  background: var(--card);
+  border: 2px solid var(--line);
+  border-radius: 999px;
+  width: 40px; height: 36px;
+  font-size: 20px; line-height: 1;
+  padding: 0;
+  cursor: pointer;
+}
+.lang-switch:active { transform: scale(.92); }
 .streak {
   background: var(--card);
   border: 2px solid var(--line);

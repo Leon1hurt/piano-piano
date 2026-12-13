@@ -1,0 +1,61 @@
+{
+  "id": "a1/09-essen",
+  "title": "Еда и напитки",
+  "titleDe": "Essen und Trinken",
+  "emoji": "🥨",
+  "grammar": {
+    "title": "Множественное число",
+    "text": [
+      "Единого правила для множественного числа нет — его учат вместе со словом, как артикль. Но есть 5 частых типов окончаний.",
+      "-e (часто с умлаутом): der Tisch → die Tische, der Apfel → die Äpfel (без окончания, только умлаут). -(e)n — почти все слова женского рода: die Tomate → die Tomaten, die Frau → die Frauen.",
+      "-er (с умлаутом): das Ei → die Eier, das Buch → die Bücher. -s — заимствования: das Auto → die Autos. А у слов на -er, -el, -en часто ничего не меняется: der Lehrer → die Lehrer.",
+      "Артикль во множественном числе всегда die."
+    ],
+    "table": {
+      "head": ["Тип", "Ед. число", "Мн. число"],
+      "rows": [
+        ["-e", "der Tisch", "die Tische"],
+        ["-(e)n", "die Kartoffel", "die Kartoffeln"],
+        ["-er", "das Ei", "die Eier"],
+        ["-s", "das Auto", "die Autos"],
+        ["умлаут", "der Apfel", "die Äpfel"]
+      ]
+    },
+    "drills": [
+      {"q": "Ich kaufe zwei ___.", "a": "Äpfel", "opts": ["Äpfel", "Apfels", "Apfeln", "Apfel"], "ru": "Я покупаю два яблока.", "hint": "der Apfel"},
+      {"q": "Wir brauchen sechs ___.", "a": "Eier", "opts": ["Eier", "Eis", "Eie", "Eien"], "ru": "Нам нужно шесть яиц.", "hint": "das Ei"},
+      {"q": "Die ___ sind rot.", "a": "Tomaten", "opts": ["Tomaten", "Tomates", "Tomate", "Tomatener"], "ru": "Помидоры красные.", "hint": "die Tomate"},
+      {"q": "___ Kartoffeln sind gut.", "a": "Die", "opts": ["Die", "Der", "Das", "Den"], "ru": "Картошка хорошая.", "hint": "мн. ч."},
+      {"q": "Ich esse gern ___.", "a": "Nudeln", "opts": ["Nudeln", "Nudels", "Nudelen", "Nudele"], "ru": "Я люблю макароны.", "hint": "die Nudel"},
+      {"q": "Zwei ___, bitte!", "a": "Brötchen", "opts": ["Brötchen", "Brötchens", "Brötchene", "Brötchenen"], "ru": "Две булочки, пожалуйста!", "hint": "-chen: без изменений"}
+    ]
+  },
+  "words": [
+    {"de": "das Essen", "ru": "еда", "ex": "Das Essen ist lecker.", "exRu": "Еда вкусная."},
+    {"de": "das Brot", "ru": "хлеб", "ex": "Das Brot ist frisch.", "exRu": "Хлеб свежий."},
+    {"de": "die Butter", "ru": "сливочное масло", "ex": "Brot mit Butter, bitte.", "exRu": "Хлеб с маслом, пожалуйста."},
+    {"de": "der Käse", "ru": "сыр", "ex": "Der Käse kommt aus der Schweiz.", "exRu": "Сыр из Швейцарии."},
+    {"de": "die Wurst", "ru": "колбаса; сосиска", "ex": "Die Wurst ist sehr gut.", "exRu": "Колбаса очень хорошая."},
+    {"de": "das Fleisch", "ru": "мясо", "ex": "Ich esse kein Fleisch.", "exRu": "Я не ем мясо."},
+    {"de": "der Fisch", "ru": "рыба", "ex": "Heute gibt es Fisch.", "exRu": "Сегодня на обед рыба."},
+    {"de": "das Ei", "ru": "яйцо", "ex": "Ich möchte ein Ei.", "exRu": "Я хотел бы яйцо."},
+    {"de": "das Gemüse", "ru": "овощи", "ex": "Gemüse ist gesund.", "exRu": "Овощи полезны."},
+    {"de": "das Obst", "ru": "фрукты", "ex": "Ich esse viel Obst.", "exRu": "Я ем много фруктов."},
+    {"de": "der Apfel", "ru": "яблоко", "ex": "Der Apfel ist grün.", "exRu": "Яблоко зелёное."},
+    {"de": "die Banane", "ru": "банан", "ex": "Die Banane ist süß.", "exRu": "Банан сладкий."},
+    {"de": "die Kartoffel", "ru": "картофелина", "ex": "Die Kartoffeln sind heiß.", "exRu": "Картошка горячая."},
+    {"de": "die Tomate", "ru": "помидор", "ex": "Ich kaufe Tomaten.", "exRu": "Я покупаю помидоры."},
+    {"de": "der Reis", "ru": "рис", "ex": "Der Reis ist fertig.", "exRu": "Рис готов."},
+    {"de": "die Nudeln", "ru": "макароны, лапша", "ex": "Die Kinder essen gern Nudeln.", "exRu": "Дети любят макароны."},
+    {"de": "der Salat", "ru": "салат", "ex": "Ein Salat ohne Zwiebeln, bitte.", "exRu": "Салат без лука, пожалуйста."},
+    {"de": "die Suppe", "ru": "суп", "ex": "Die Suppe ist kalt.", "exRu": "Суп холодный."},
+    {"de": "das Wasser", "ru": "вода", "ex": "Ein Glas Wasser, bitte.", "exRu": "Стакан воды, пожалуйста."},
+    {"de": "die Milch", "ru": "молоко", "ex": "Die Milch ist alle.", "exRu": "Молоко закончилось."},
+    {"de": "der Saft", "ru": "сок", "ex": "Ich trinke Orangensaft.", "exRu": "Я пью апельсиновый сок."},
+    {"de": "das Bier", "ru": "пиво", "ex": "Ein Bier, bitte!", "exRu": "Пиво, пожалуйста!"},
+    {"de": "der Wein", "ru": "вино", "ex": "Der Wein ist aus Österreich.", "exRu": "Вино из Австрии."},
+    {"de": "trinken", "ru": "пить", "ex": "Was trinkst du?", "exRu": "Что ты пьёшь?"},
+    {"de": "lecker", "ru": "вкусный", "ex": "Hmm, sehr lecker!", "exRu": "М-м, очень вкусно!"},
+    {"de": "frisch", "ru": "свежий", "ex": "Das Obst ist frisch.", "exRu": "Фрукты свежие."}
+  ]
+}

@@ -1,8 +1,9 @@
 // Общая панель «Верно! / Не совсем» — для уроков и повторения
+import { LANG } from '../lang.js';
 import { esc } from './util.js';
 import { sayButtons } from '../speech.js';
 
-const PRAISE = ['Верно! 🎉', 'Bravo! 👏', 'Perfetto! ✨', 'Esatto! 💪'];
+const PRAISE = LANG.cheer.praise;
 
 /**
  * Показывает панель в элементе fb и вызывает onNext по кнопке.

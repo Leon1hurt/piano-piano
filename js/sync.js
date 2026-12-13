@@ -8,6 +8,7 @@
 import { data, applySynced } from './storage.js';
 import { merge, syncable, same } from './merge.js';
 import { SUPABASE_URL, SUPABASE_KEY } from './sync-config.js';
+import { LANG, LANGS } from './lang.js';
 
 const META_KEY = 'piano-piano-sync'; // { code, rev, lastSync } — только на этом устройстве
 const ALPHABET = '23456789ABCDEFGHJKMNPQRSTUVWXYZ'; // без похожих 0/O, 1/I/L
@@ -45,15 +46,29 @@ export function normalizeCode(input) {
   return raw.match(/.{4}/g).join('-');
 }
 
-/** Отпечаток текущего кода (нужен напоминаниям, чтобы знать, занимался ли сегодня) */
+/**
+ * Отпечаток кода для напоминаний — всегда «основной» (итальянский).
+ * Отпечаток немецкого функция напоминаний вычисляет из него сама (см. idOf).
+ */
 export async function syncId() {
-  return syncCode() ? idOf(syncCode()) : null;
+  return syncCode() ? baseId(syncCode()) : null;
 }
 
-/** В базу уходит не сам код, а его «отпечаток» SHA-256 */
-async function idOf(code) {
-  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`piano-piano:${code}`));
+const sha256 = async (text) => {
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
   return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
+};
+
+/** Основной отпечаток кода: под ним в базе лежит итальянский прогресс */
+const baseId = (code) => sha256(`piano-piano:${code}`);
+
+/**
+ * В базу уходит не сам код, а его «отпечаток» SHA-256. Код один на оба языка,
+ * а строки в базе разные: немецкий = SHA-256('piano-piano-de:' + основной отпечаток).
+ */
+async function idOf(code, lang = LANG) {
+  const base = await baseId(code);
+  return lang.code === 'it' ? base : sha256(`${lang.syncSalt}:${base}`);
 }
 
 // ---------- Запросы к базе ----------
@@ -159,8 +174,12 @@ export async function createCode() {
 export async function joinCode(input) {
   const code = normalizeCode(input);
   if (!code) throw new SyncError('Код выглядит неправильно: нужно 16 букв и цифр');
-  const remote = await pull(await idOf(code));
-  if (!remote) throw new SyncError('Такого кода нет. Проверь, нет ли опечатки');
+  // Код могли создать, когда был открыт другой язык, — ищем его прогресс по всем языкам
+  let found = false;
+  for (const lang of Object.values(LANGS)) {
+    if (await pull(await idOf(code, lang))) { found = true; break; }
+  }
+  if (!found) throw new SyncError('Такого кода нет. Проверь, нет ли опечатки');
   setMeta({ code });
   await syncNow();
   window.dispatchEvent(new CustomEvent('sync-code-changed'));

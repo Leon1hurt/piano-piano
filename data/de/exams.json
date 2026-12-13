@@ -1,0 +1,79 @@
+{
+  "about": "Итоговые работы по уровням (по образцу экзаменов Goethe-Zertifikat и вузовских итоговых работ): 4 части — лексика и грамматика, чтение, аудирование, письмо — и устный экзамен через запрос для Claude. В вариантах ответа первый — правильный (на экране перемешиваются). Порог: 70% за всю работу.",
+  "pass": 0.7,
+  "exams": [
+    {
+      "level": "A1",
+      "title": "Итоговая работа A1",
+      "covers": "Темы A0 и A1: sein и haben, артикли и род, Akkusativ, Dativ после предлогов места, Präsens (включая сильные и отделяемые глаголы), модальные глаголы, порядок слов, время и даты, war/hatte, повседневная лексика.",
+      "grammar": [
+        {"q": "Ich ___ aus Russland.", "opts": ["komme", "kommst", "kommt"]},
+        {"q": "Wir ___ zwei Katzen.", "opts": ["haben", "habt", "hat"]},
+        {"q": "Das ist ___ Tisch.", "opts": ["der", "die", "das"]},
+        {"q": "Ich habe ___ Bruder.", "opts": ["einen", "ein", "eine"]},
+        {"q": "Wir haben ___ Zeit.", "opts": ["keine", "kein", "nicht"]},
+        {"q": "Das Auto ist ___ neu.", "opts": ["nicht", "kein", "keine"]},
+        {"q": "Heute ___ ich Deutsch.", "opts": ["lerne", "lernen", "lernst"]},
+        {"q": "___ wohnst du? — In Köln.", "opts": ["Wo", "Wohin", "Woher"]},
+        {"q": "Er ___ gern Bücher.", "opts": ["liest", "lest", "lesen"]},
+        {"q": "___ du Englisch?", "opts": ["Sprichst", "Sprechst", "Spricht"]},
+        {"q": "Sie ___ mit dem Bus zur Arbeit.", "opts": ["fährt", "fahrt", "fahren"]},
+        {"q": "Ich stehe um sieben Uhr ___.", "opts": ["auf", "an", "ab"]},
+        {"q": "Die Post ist neben ___ Bank.", "opts": ["der", "die", "dem"]},
+        {"q": "Wir treffen uns ___ Bahnhof.", "opts": ["am", "im", "an die"]},
+        {"q": "Ich fahre ___ Berlin.", "opts": ["nach", "zu", "in"]},
+        {"q": "Es ist 8:30. Es ist halb ___.", "opts": ["neun", "acht", "zehn"]},
+        {"q": "Mein Geburtstag ist ___ Juni.", "opts": ["im", "am", "um"]},
+        {"q": "Ich ___ gut schwimmen.", "opts": ["kann", "kannst", "können"]},
+        {"q": "Wir müssen heute lange ___.", "opts": ["arbeiten", "arbeitet", "arbeite"]},
+        {"q": "Gestern ___ ich krank.", "opts": ["war", "bin", "hatte"]},
+        {"q": "Der Rock ist schön. Ich kaufe ___.", "opts": ["ihn", "er", "es"]},
+        {"q": "___ Sie bitte langsam!", "opts": ["Sprechen", "Sprich", "Sprecht"]},
+        {"q": "Ich ___ einen Kaffee, bitte.", "opts": ["möchte", "möchtest", "möchten"]},
+        {"q": "In der Küche gibt es ___ Kühlschrank.", "opts": ["einen", "ein", "eine"]},
+        {"q": "Ich trinke ___ Tee als Kaffee.", "opts": ["lieber", "gern", "am liebsten"]}
+      ],
+      "reading": {
+        "title": "Eine Nachricht aus Wien",
+        "text": "Liebe Anna,\nich bin jetzt seit zwei Wochen in Wien und es geht mir sehr gut! Ich wohne bei einer Familie in einem alten Haus im Zentrum. Die Familie hat zwei Kinder und einen großen Hund. Mein Zimmer ist klein, aber hell.\nVon Montag bis Freitag habe ich Deutschkurs. Der Kurs beginnt um neun und endet um eins. Mein Lehrer heißt Herr Huber, er ist sehr lustig und spricht langsam. Am Nachmittag besichtige ich die Stadt: die Museen, die Kirchen, den Park. Wien ist wunderschön, aber sehr teuer!\nAm Abend essen wir alle zusammen. Die Mutter kocht super, ich koche leider nicht gut.\nUnd du? Wie geht es dir? Wann besuchst du mich?\nLiebe Grüße\nIrina",
+        "questions": [
+          {"q": "Где живёт Ирина в Вене?", "opts": ["У семьи в старом доме", "В гостинице", "В общежитии"]},
+          {"q": "Какие животные есть у семьи?", "opts": ["Большая собака", "Кошка", "Никаких"]},
+          {"q": "Когда заканчиваются занятия?", "opts": ["В час дня", "В девять утра", "Вечером"]},
+          {"q": "Что Ирине не нравится в Вене?", "opts": ["Там всё дорого", "Еда", "Её учитель"]},
+          {"q": "Кто готовит ужин?", "opts": ["Мама в семье", "Ирина", "Все по очереди"]}
+        ]
+      },
+      "listening": {
+        "title": "Голосовое сообщение",
+        "intro": "Подруга оставила тебе голосовое сообщение. Можно прослушать до 3 раз.",
+        "text": "Hallo, hier ist Julia! Am Samstag habe ich Geburtstag und ich mache eine kleine Party bei mir zu Hause. Hast du Zeit? Die Party beginnt um acht Uhr am Abend. Meine Adresse ist Lindenstraße zwölf, im dritten Stock. Neben meinem Haus ist eine große Apotheke. Bring bitte etwas zu trinken mit, ich mache einen Kuchen und Salat. Mein Bruder Max kommt auch. Ruf mich morgen an, okay? Tschüss, bis bald!",
+        "questions": [
+          {"q": "Почему Юлия устраивает вечеринку?", "opts": ["У неё день рождения", "Она переехала", "Она сдала экзамен"]},
+          {"q": "Во сколько начинается вечеринка?", "opts": ["В восемь вечера", "В шесть вечера", "В двенадцать"]},
+          {"q": "Что находится рядом с домом Юлии?", "opts": ["Аптека", "Супермаркет", "Почта"]},
+          {"q": "Что нужно принести?", "opts": ["Что-нибудь попить", "Торт", "Салат"]},
+          {"q": "Что Юлия просит сделать?", "opts": ["Позвонить ей завтра", "Написать сообщение", "Прийти пораньше"]}
+        ]
+      },
+      "writing": {
+        "task": "Напиши письмо немецкому другу: где ты живёшь, как проходит твой обычный день и что ты делаешь в выходные.",
+        "plan": ["Поздоровайся и расскажи, где ты живёшь", "Твой обычный день: утро, работа или учёба, вечер", "Что ты любишь делать в выходные", "Попрощайся и задай другу вопрос"],
+        "words": [50, 100],
+        "check": [
+          {"label": "Приветствие и прощание: liebe/lieber, hallo, liebe Grüße…", "any": ["liebe", "lieber", "hallo", "liebe grusse", "viele grusse", "bis bald", "tschuss"]},
+          {"label": "Отделяемый глагол: ich stehe … auf, ich kaufe … ein…", "any": ["auf", "ein", "an", "fern", "ab"]},
+          {"label": "Что нравится: gern / am liebsten / ich mag", "any": ["gern", "am liebsten", "lieber", "mag"]},
+          {"label": "Время: um … Uhr, am Wochenende", "any": ["uhr", "am wochenende", "am samstag", "am sonntag"]}
+        ]
+      },
+      "oral": [
+        {"q": "Wie heißt du und woher kommst du?", "ru": "Как тебя зовут и откуда ты?"},
+        {"q": "Wo wohnst du? Wie ist deine Wohnung?", "ru": "Где ты живёшь? Какая у тебя квартира?"},
+        {"q": "Erzähl von deiner Familie.", "ru": "Расскажи о своей семье."},
+        {"q": "Was machst du an einem normalen Tag?", "ru": "Что ты делаешь в обычный день?"},
+        {"q": "Was machst du gern in deiner Freizeit?", "ru": "Что ты любишь делать в свободное время?"}
+      ]
+    }
+  ]
+}

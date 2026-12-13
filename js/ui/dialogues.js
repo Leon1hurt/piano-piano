@@ -6,6 +6,7 @@
 //   2) Сыграй роль — за «свою» роль выбираешь правильную реплику из трёх (по русской подсказке).
 //   3) Вопросы на понимание.
 // Диалог «открывается» после темы из поля after; открыть раньше тоже можно.
+import { LANG, getData } from '../lang.js';
 import { loadCourse } from '../content.js';
 import { lessonsDone, completeLesson } from '../storage.js';
 import { logToday } from '../srs.js';
@@ -16,17 +17,13 @@ import { showFeedback } from './feedback.js';
 import { loadTexts, wordsHTML, wireWords, askQuestions, SHEET_HTML } from './reading.js';
 import { esc } from './util.js';
 
-const FILES = ['a1', 'a2']; // data/dialogues/<имя>.json
+const FILES = LANG.packs; // data/dialogues/<имя>.json (немецкий — data/de/dialogues/), список — в lang.js
 
 let cache = null;
 
 async function loadDialogues() {
   if (cache) return cache;
-  const packs = await Promise.all(FILES.map(async (name) => {
-    const res = await fetch(`data/dialogues/${name}.json`);
-    if (!res.ok) throw new Error(`Не удалось загрузить диалоги: ${name}`);
-    return res.json();
-  }));
+  const packs = await Promise.all(FILES.map((name) => getData(`dialogues/${name}.json`)));
   cache = packs.flatMap((p) => p.dialogues.map((d) => ({ ...d, level: p.level })));
   return cache;
 }

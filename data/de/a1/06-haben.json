@@ -1,0 +1,57 @@
+{
+  "id": "a1/06-haben",
+  "title": "У меня есть",
+  "titleDe": "Ich habe…",
+  "emoji": "🐶",
+  "grammar": {
+    "title": "haben и винительный падеж (Akkusativ)",
+    "text": [
+      "«У меня есть» по-немецки — «я имею»: Ich habe einen Hund. Глагол haben неправильный: du hast, er hat.",
+      "После haben (и многих других глаголов) существительное стоит в винительном падеже — Akkusativ. Меняется только мужской род: der → den, ein → einen. Женский и средний род не меняются.",
+      "«Нет» перед существительным — kein, оно склоняется как ein: Ich habe keinen Hund, keine Katze, kein Auto."
+    ],
+    "table": {
+      "head": ["Род", "Кто? (Nominativ)", "Что? (Akkusativ)", "Отрицание"],
+      "rows": [
+        ["мужской", "der / ein Hund", "den / einen Hund", "keinen Hund"],
+        ["женский", "die / eine Katze", "die / eine Katze", "keine Katze"],
+        ["средний", "das / ein Auto", "das / ein Auto", "kein Auto"],
+        ["мн. ч.", "die Kinder", "die Kinder", "keine Kinder"]
+      ]
+    },
+    "drills": [
+      {"q": "Ich ___ einen Bruder.", "a": "habe", "opts": ["habe", "hast", "hat", "haben"], "ru": "У меня есть брат."},
+      {"q": "Hast du ___ Hund?", "a": "einen", "opts": ["einen", "ein", "eine", "einem"], "ru": "У тебя есть собака?", "hint": "der Hund"},
+      {"q": "Wir haben ___ Zeit.", "a": "keine", "opts": ["keine", "kein", "keinen", "nicht"], "ru": "У нас нет времени.", "hint": "die Zeit"},
+      {"q": "Anna ___ eine Katze.", "a": "hat", "opts": ["hat", "habt", "hast", "habe"], "ru": "У Анны есть кошка."},
+      {"q": "Ich habe ___ Auto.", "a": "kein", "opts": ["kein", "keinen", "keine", "nicht"], "ru": "У меня нет машины.", "hint": "das Auto"},
+      {"q": "___ ihr Hunger?", "a": "Habt", "opts": ["Habt", "Hat", "Haben", "Hast"], "ru": "Вы (ребята) голодные?"}
+    ]
+  },
+  "words": [
+    {"de": "haben", "ru": "иметь; у меня есть", "ex": "Ich habe eine Idee!", "exRu": "У меня есть идея!"},
+    {"de": "der Hund", "ru": "собака", "ex": "Wir haben einen Hund.", "exRu": "У нас есть собака."},
+    {"de": "die Katze", "ru": "кошка", "ex": "Die Katze schläft.", "exRu": "Кошка спит."},
+    {"de": "das Haustier", "ru": "домашнее животное", "ex": "Hast du ein Haustier?", "exRu": "У тебя есть домашнее животное?"},
+    {"de": "der Freund", "ru": "друг; парень", "ex": "Ich habe einen Freund in Berlin.", "exRu": "У меня есть друг в Берлине."},
+    {"de": "die Freundin", "ru": "подруга; девушка", "ex": "Das ist meine Freundin Lena.", "exRu": "Это моя подруга Лена."},
+    {"de": "die Zeit", "ru": "время", "ex": "Hast du heute Zeit?", "exRu": "У тебя сегодня есть время?"},
+    {"de": "das Geld", "ru": "деньги", "ex": "Ich habe kein Geld.", "exRu": "У меня нет денег."},
+    {"de": "der Hunger", "ru": "голод", "ex": "Ich habe Hunger!", "exRu": "Я голоден!"},
+    {"de": "der Durst", "ru": "жажда", "ex": "Hast du Durst?", "exRu": "Хочешь пить?"},
+    {"de": "die Idee", "ru": "идея", "ex": "Das ist eine gute Idee.", "exRu": "Это хорошая идея."},
+    {"de": "das Problem", "ru": "проблема", "ex": "Kein Problem!", "exRu": "Без проблем!"},
+    {"de": "das Glück", "ru": "счастье; удача", "ex": "Du hast Glück!", "exRu": "Тебе повезло!"},
+    {"de": "kein", "ru": "никакой, не (перед сущ.)", "ex": "Ich habe keinen Hund.", "exRu": "У меня нет собаки."},
+    {"de": "viel", "ru": "много", "ex": "Er hat viel Arbeit.", "exRu": "У него много работы."},
+    {"de": "wenig", "ru": "мало", "ex": "Wir haben wenig Zeit.", "exRu": "У нас мало времени."},
+    {"de": "brauchen", "ru": "нуждаться; нужно", "ex": "Ich brauche einen Stift.", "exRu": "Мне нужна ручка."},
+    {"de": "suchen", "ru": "искать", "ex": "Ich suche meinen Schlüssel.", "exRu": "Я ищу свой ключ."},
+    {"de": "kaufen", "ru": "покупать", "ex": "Wir kaufen ein Auto.", "exRu": "Мы покупаем машину."},
+    {"de": "finden", "ru": "находить; считать (мнение)", "ex": "Ich finde das Buch toll.", "exRu": "Я считаю, книга классная."},
+    {"de": "toll", "ru": "классный, отличный", "ex": "Das ist toll!", "exRu": "Это здорово!"},
+    {"de": "der Termin", "ru": "встреча, приём (по записи)", "ex": "Ich habe morgen einen Termin.", "exRu": "У меня завтра встреча."},
+    {"de": "der Ausweis", "ru": "удостоверение личности", "ex": "Haben Sie einen Ausweis?", "exRu": "У Вас есть удостоверение?"},
+    {"de": "die Adresse", "ru": "адрес", "ex": "Hast du seine Adresse?", "exRu": "У тебя есть его адрес?"}
+  ]
+}

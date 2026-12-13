@@ -4,6 +4,7 @@
 // слово можно сразу добавить в «Мои слова» (вместе с предложением из текста как примером).
 // У абзаца есть 🔊/🐢 и кнопка «Перевод». После текста — 3 вопроса на понимание.
 // Текст «открывается», когда пройдена тема из поля after; открыть раньше тоже можно.
+import { LANG, getData } from '../lang.js';
 import { loadCourse } from '../content.js';
 import { lessonsDone, completeLesson } from '../storage.js';
 import { logToday } from '../srs.js';
@@ -14,18 +15,14 @@ import { sayButtons } from '../speech.js';
 import { showFeedback } from './feedback.js';
 import { esc } from './util.js';
 
-const FILES = ['a1', 'a2']; // data/texts/<имя>.json — новые уровни добавляются сюда
+const FILES = LANG.packs; // data/texts/<имя>.json (немецкий — data/de/texts/) — новые уровни добавляются в lang.js
 
 let cache = null;
 
 /** Загружает общий словарь и все тексты (один раз) */
 export async function loadTexts() {
   if (cache) return cache;
-  const get = async (name) => {
-    const res = await fetch(`data/texts/${name}.json`);
-    if (!res.ok) throw new Error(`Не удалось загрузить тексты: ${name}`);
-    return res.json();
-  };
+  const get = (name) => getData(`texts/${name}.json`);
   const [dict, ...packs] = await Promise.all([get('dictionary'), ...FILES.map(get)]);
   const texts = packs.flatMap((p) => p.texts.map((t) => ({ ...t, level: p.level })));
   cache = { dict: dict.words, texts };
@@ -163,7 +160,7 @@ export async function renderText(el, text, { close, finished = close }) {
         <div class="big">${text.emoji}</div>
         <h2>Текст прочитан!</h2>
         <p>Вопросы: ${right} из ${text.questions.length}<br>Слов посмотрел: ${looked.size}</p>
-        <p class="muted" style="margin-top:10px">${right === text.questions.length ? 'Всё понял — complimenti! 🎉' : 'Перечитай текст завтра — станет понятнее.'}</p>
+        <p class="muted" style="margin-top:10px">${right === text.questions.length ? `Всё понял — ${LANG.cheer.congrats}! 🎉` : 'Перечитай текст завтра — станет понятнее.'}</p>
         <button class="btn" id="done">Продолжить</button>
       </section>`;
     el.querySelector('#done').onclick = finished;
@@ -259,7 +256,8 @@ export function askQuestions(el, { label, questions, rereadHTML, close, done }) 
 /** Карточка слова внизу экрана */
 function showWord(sheet, surface, entry, sentence) {
   // Что добавлять в «Мои слова»: начальную форму, если она одна и это не «di + il»
-  const lemma = entry.l && !/[+/]/.test(entry.l) ? entry.l : surface.toLowerCase();
+  // В немецком существительные с большой буквы — их не опускаем в строчные
+  const lemma = entry.l && !/[+/]/.test(entry.l) ? entry.l : LANG.code === 'de' ? surface : surface.toLowerCase();
   const mine = findMine(lemma);
   sheet.innerHTML = `
     <button class="icon-btn" id="sheet-close" aria-label="Закрыть">✕</button>

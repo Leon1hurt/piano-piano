@@ -5,7 +5,10 @@
 //   • забыт артикль (pane вместо il pane).
 // Но в этих случаях показываем, как пишется правильно.
 
-const ARTICLE = /^(il|lo|la|i|gli|le|un|uno|una) |^(l'|un')/;
+import { LANG } from './lang.js';
+
+const ARTICLE = LANG.article; // il/la/lo… или der/die/das…
+const DE = LANG.code === 'de';
 
 /** Приводим к общему виду: строчные буквы, без знаков препинания и лишних пробелов */
 export function normalize(text) {
@@ -18,9 +21,39 @@ export function normalize(text) {
     .trim();
 }
 
-/** Убираем ударения: perché → perche */
+/** Убираем ударения и умлауты: perché → perche, schön → schon; в немецком ещё ß → ss */
 export function stripAccents(text) {
-  return text.normalize('NFD').replace(/[̀-ͯ]/g, '');
+  const s = text.normalize('NFD').replace(/[̀-ͯ]/g, '');
+  return DE ? s.replace(/ß/g, 'ss') : s;
+}
+
+// Немецкий без умлаутов на клавиатуре пишут так: ä → ae, ö → oe, ü → ue. Это тоже засчитываем.
+function foldUmlauts(text) {
+  return DE ? text.replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss') : text;
+}
+
+// Существительные в немецком пишутся с большой буквы: das Haus, nicht das haus.
+// Ответ засчитываем, но подсказываем. Ищем слова, которые в эталоне с большой, а в ответе — с маленькой.
+function capsNote(input, expected) {
+  if (!DE) return '';
+  const words = (s) => String(s).replace(/[.,!?¿¡…;:«»"—–]/g, ' ').split(/\s+/).filter(Boolean);
+  const exp = words(expected).slice(1); // первое слово фразы и так с большой
+  const got = new Set(words(input));
+  const missed = exp.filter((w) => /^[A-ZÄÖÜ]/.test(w) && !got.has(w) && got.has(w.toLowerCase()));
+  return missed.length ? `Существительные и имена пишутся с большой буквы: ${missed.join(', ')}.` : '';
+}
+
+/** Общий вид слова для сравнения по словам: в немецком schön = schon = schoen */
+function canon(text) {
+  const s = stripAccents(foldUmlauts(text));
+  return DE ? s.replace(/ae/g, 'a').replace(/oe/g, 'o').replace(/ue/g, 'u') : s;
+}
+
+/** Добавить к результату подсказку про большие буквы (немецкий) */
+function withCaps(res, input, expected) {
+  const note = res.ok ? capsNote(input, expected) : '';
+  const dot = (t) => (/[.!?]$/.test(t) ? t : `${t}.`);
+  return note ? { ...res, note: [res.note && dot(res.note), note].filter(Boolean).join(' ') } : res;
 }
 
 /**
@@ -47,6 +80,10 @@ function distance(a, b) {
  * Возвращает { ok: true/false, note: 'подсказка или пусто' }.
  */
 export function checkAnswer(input, expected) {
+  return withCaps(checkWord(input, expected), input, expected);
+}
+
+function checkWord(input, expected) {
   const a = normalize(input);
   const e = normalize(expected);
   if (!a) return { ok: false, note: '' };
@@ -54,7 +91,8 @@ export function checkAnswer(input, expected) {
 
   const a0 = stripAccents(a);
   const e0 = stripAccents(e);
-  if (a0 === e0) return { ok: true, note: `Обрати внимание на ударение: ${expected}` };
+  if (a0 === e0) return { ok: true, note: `Обрати внимание на ${LANG.accentWord}: ${expected}` };
+  if (DE && foldUmlauts(a) === foldUmlauts(e)) return { ok: true, note: `Верно! С умлаутами пишется так: ${expected}` };
 
   // Артикль: забыл — засчитываем с подсказкой; перепутал — это ошибка
   if (ARTICLE.test(e0)) {
@@ -91,17 +129,22 @@ function closeEnough(a, e) {
 /**
  * @returns {{ ok: boolean, note: string, marks: { w: string, ok: boolean }[] }}
  */
-export function checkDictation(input, expected, { wrongLabel = 'Не так услышано' } = {}) {
+export function checkDictation(input, expected, opts) {
+  return withCaps(dictation(input, expected, opts), input, expected);
+}
+
+function dictation(input, expected, { wrongLabel = 'Не так услышано' } = {}) {
   const shown = String(expected).replace(/\s+/g, ' ').trim().split(' '); // слова как в оригинале (с заглавными и знаками)
-  const exp = shown.map((w) => stripAccents(normalize(w)));
-  const got = stripAccents(normalize(input)).split(' ').filter(Boolean);
+  const exp = shown.map((w) => canon(normalize(w)));
+  const got = canon(normalize(input)).split(' ').filter(Boolean);
   const marks = align(exp, got).map((ok, i) => ({ w: shown[i], ok }));
 
   const a = normalize(input);
   const e = normalize(expected);
   if (!a) return { ok: false, note: '', marks: marks.map((m) => ({ ...m, ok: false })) };
   if (a === e) return { ok: true, note: '', marks };
-  if (stripAccents(a) === stripAccents(e)) return { ok: true, note: 'Всё верно, только проверь ударения.', marks };
+  if (stripAccents(a) === stripAccents(e)) return { ok: true, note: DE ? 'Всё верно, только проверь умлауты (ä, ö, ü) и ß.' : 'Всё верно, только проверь ударения.', marks };
+  if (DE && foldUmlauts(a) === foldUmlauts(e)) return { ok: true, note: 'Всё верно! С умлаутами: ' + expected, marks };
 
   const bad = marks.filter((m) => !m.ok);
   // Одна опечатка в одном слове при правильном количестве слов
@@ -146,17 +189,17 @@ function align(exp, got) {
 // ---------- Перевод с русского: проверка фразы ----------
 // Как диктант, но ещё прощаем местоимение-подлежащее: «Io sono Davide» = «Sono Davide».
 // Переводов бывает несколько — если ответ не совпал, пользователь сам может отметить «мой вариант тоже верный».
-const SUBJECT = /^(io|tu|lui|lei|noi|voi|loro)\s+/i;
+const SUBJECT = LANG.subject; // в немецком null: подлежащее обязательно
 
 export function checkTranslation(input, expected) {
   const opts = { wrongLabel: 'Сравни с эталоном' };
   const res = checkDictation(input, expected, opts);
-  if (res.ok) return res;
+  if (res.ok || !SUBJECT) return res;
   const a = String(input).trim().replace(SUBJECT, '');
   const e = String(expected).trim().replace(SUBJECT, '');
   const bare = checkDictation(a, e, opts);
   if (bare.ok) {
-    return { ...res, ok: true, note: [bare.note, 'Местоимение (io, tu, lui…) в итальянском можно не говорить.'].filter(Boolean).join(' ') };
+    return { ...res, ok: true, note: [bare.note, LANG.subjectNote].filter(Boolean).join(' ') };
   }
   return res;
 }

@@ -1,0 +1,172 @@
+{
+  "tasks": [
+    {
+      "id": "write/a1-01-vorstellen",
+      "level": "A1",
+      "after": "a0/03-ich-bin",
+      "emoji": "🙋",
+      "title": "О себе",
+      "task": "Ты пишешь в чат языкового курса. Представься в 4–6 предложениях.",
+      "plan": ["Как тебя зовут", "Откуда ты и где живёшь", "Какие языки ты говоришь", "Почему учишь немецкий"],
+      "phrases": [
+        {"de": "Ich heiße… / Mein Name ist…", "ru": "Меня зовут…"},
+        {"de": "Ich komme aus… und wohne in…", "ru": "Я из… и живу в…"},
+        {"de": "Ich spreche Russisch und ein bisschen Deutsch.", "ru": "Я говорю по-русски и немного по-немецки."},
+        {"de": "Ich lerne Deutsch, weil…", "ru": "Я учу немецкий, потому что…"}
+      ],
+      "words": [25, 60],
+      "check": [
+        {"label": "Имя: ich heiße / mein Name ist", "any": ["ich heisse", "mein name ist", "ich bin"]},
+        {"label": "Откуда: ich komme aus…", "any": ["komme aus", "kommst aus", "aus russland"]},
+        {"label": "Где живёшь: ich wohne in…", "any": ["wohne in", "ich wohne"]}
+      ]
+    },
+    {
+      "id": "write/a1-02-familie",
+      "level": "A1",
+      "after": "a1/05-familie",
+      "emoji": "👨‍👩‍👧",
+      "title": "Моя семья",
+      "task": "Покажи немецкому другу семейную фотографию и опиши свою семью в 5–7 предложениях.",
+      "plan": ["Сколько человек в семье", "Кто они: имя, возраст, кем работают", "Где живут твои родные", "Кого ты видишь чаще всего"],
+      "phrases": [
+        {"de": "Meine Familie ist klein / groß.", "ru": "Моя семья маленькая / большая."},
+        {"de": "Mein Vater heißt… und ist… Jahre alt.", "ru": "Моего отца зовут… ему… лет."},
+        {"de": "Ich habe einen Bruder / eine Schwester.", "ru": "У меня есть брат / сестра."},
+        {"de": "Meine Großeltern wohnen in…", "ru": "Мои бабушка и дедушка живут в…"}
+      ],
+      "words": [30, 70],
+      "check": [
+        {"label": "Притяжательные: mein, meine, dein…", "any": ["mein", "meine", "dein", "deine", "sein", "seine", "ihr", "ihre"]},
+        {"label": "Члены семьи: Vater, Mutter, Bruder…", "any": ["vater", "mutter", "bruder", "schwester", "eltern", "oma", "opa", "sohn", "tochter", "mama", "papa", "grosseltern"]},
+        {"label": "Возраст: … Jahre alt", "any": ["jahre alt", "jahre"]}
+      ]
+    },
+    {
+      "id": "write/a1-03-wohnung",
+      "level": "A1",
+      "after": "a1/12-wohnung",
+      "emoji": "🏠",
+      "title": "Мой дом",
+      "task": "Опиши свою квартиру или дом для сайта обмена жильём (5–7 предложений).",
+      "plan": ["Где находится квартира", "Сколько комнат, какие", "Что есть в квартире", "Что тебе нравится больше всего"],
+      "phrases": [
+        {"de": "Meine Wohnung ist in…", "ru": "Моя квартира находится в…"},
+        {"de": "Die Wohnung hat… Zimmer.", "ru": "В квартире… комнат(ы)."},
+        {"de": "Im Wohnzimmer gibt es…", "ru": "В гостиной есть…"},
+        {"de": "Am besten finde ich…", "ru": "Больше всего мне нравится…"}
+      ],
+      "words": [35, 80],
+      "check": [
+        {"label": "es gibt + Akkusativ: es gibt einen…", "any": ["es gibt", "gibt es"]},
+        {"label": "Комнаты: Küche, Bad, Zimmer…", "any": ["kuche", "bad", "zimmer", "wohnzimmer", "schlafzimmer", "balkon"]},
+        {"label": "Описание: hell, ruhig, gemütlich…", "any": ["hell", "ruhig", "gemutlich", "gross", "klein", "laut", "modern", "bequem"]}
+      ]
+    },
+    {
+      "id": "write/a1-04-tag",
+      "level": "A1",
+      "after": "a1/18-tagesablauf",
+      "emoji": "🌅",
+      "title": "Мой обычный день",
+      "task": "Расскажи в блоге, как проходит твой обычный будний день (6–8 предложений).",
+      "plan": ["Когда ты встаёшь и что делаешь утром", "Работа или учёба", "Что делаешь после работы", "Когда ложишься спать"],
+      "phrases": [
+        {"de": "Ich stehe um… Uhr auf.", "ru": "Я встаю в… часов."},
+        {"de": "Zuerst… dann… danach…", "ru": "Сначала… потом… после этого…"},
+        {"de": "Am Abend sehe ich fern / lese ich.", "ru": "Вечером я смотрю телевизор / читаю."},
+        {"de": "Um… Uhr gehe ich ins Bett.", "ru": "В… часов я ложусь спать."}
+      ],
+      "words": [40, 90],
+      "check": [
+        {"label": "Отделяемый глагол: ich stehe … auf", "any": ["auf", "an", "ein", "fern", "ab", "mit"]},
+        {"label": "Время: um … Uhr", "any": ["uhr", "halb"]},
+        {"label": "Порядок: zuerst, dann, danach", "any": ["zuerst", "dann", "danach", "spater"]}
+      ]
+    },
+    {
+      "id": "write/a1-05-einladung",
+      "level": "A1",
+      "after": "a1/17-kalender",
+      "emoji": "🎉",
+      "title": "Приглашение",
+      "task": "Напиши другу сообщение: пригласи его на свой день рождения (4–6 предложений).",
+      "plan": ["Поздоровайся", "Когда праздник: день, дата, время", "Где он будет", "Попроси ответить"],
+      "phrases": [
+        {"de": "Hallo…, wie geht's?", "ru": "Привет…, как дела?"},
+        {"de": "Am Samstag, den… habe ich Geburtstag.", "ru": "В субботу… у меня день рождения."},
+        {"de": "Die Party beginnt um… Uhr.", "ru": "Вечеринка начинается в…"},
+        {"de": "Kommst du? Schreib mir bitte!", "ru": "Придёшь? Напиши мне, пожалуйста!"}
+      ],
+      "words": [25, 60],
+      "check": [
+        {"label": "Приветствие: hallo, liebe/lieber…", "any": ["hallo", "hi", "liebe", "lieber"]},
+        {"label": "День: am Samstag / am Freitag…", "any": ["am montag", "am dienstag", "am mittwoch", "am donnerstag", "am freitag", "am samstag", "am sonntag", "am wochenende"]},
+        {"label": "Вопрос: Kommst du? / Hast du Zeit?", "any": ["?"]}
+      ]
+    },
+    {
+      "id": "write/a1-06-arbeit",
+      "level": "A1",
+      "after": "a1/20-arbeit",
+      "emoji": "💼",
+      "title": "Моя работа",
+      "task": "Заполни анкету на сайте знакомств по интересам: расскажи о работе или учёбе (5–7 предложений).",
+      "plan": ["Кем ты работаешь или где учишься", "Где находится работа", "Что тебе нравится и что нет", "Какие у тебя коллеги"],
+      "phrases": [
+        {"de": "Ich bin… von Beruf.", "ru": "По профессии я…"},
+        {"de": "Ich arbeite bei einer Firma in…", "ru": "Я работаю в фирме в…"},
+        {"de": "Die Arbeit macht mir Spaß, aber…", "ru": "Работа мне нравится, но…"},
+        {"de": "Meine Kollegen sind nett.", "ru": "Мои коллеги милые."}
+      ],
+      "words": [35, 80],
+      "check": [
+        {"label": "Профессия: ich bin … / ich arbeite als…", "any": ["von beruf", "arbeite als", "ich bin", "studiere"]},
+        {"label": "Где: im Büro, bei einer Firma…", "any": ["buro", "firma", "zu hause", "im krankenhaus", "in der schule"]},
+        {"label": "aber — противопоставление", "any": ["aber"]}
+      ]
+    },
+    {
+      "id": "write/a1-07-urlaub",
+      "level": "A1",
+      "after": "a1/24-reisen",
+      "emoji": "🧳",
+      "title": "Открытка из отпуска",
+      "task": "Напиши открытку другу из поездки (5–7 предложений). Используй war и hatte.",
+      "plan": ["Где ты сейчас", "Какая погода", "Что ты уже видел", "Где ты был вчера"],
+      "phrases": [
+        {"de": "Viele Grüße aus…!", "ru": "Привет из…!"},
+        {"de": "Das Wetter ist…", "ru": "Погода…"},
+        {"de": "Gestern war ich in / am…", "ru": "Вчера я был в / на…"},
+        {"de": "Liebe Grüße, dein / deine…", "ru": "С любовью, твой / твоя…"}
+      ],
+      "words": [35, 80],
+      "check": [
+        {"label": "Прошлое: war / hatte", "any": ["war", "waren", "hatte", "hatten", "warst"]},
+        {"label": "Погода: Sonne, es regnet, warm…", "any": ["wetter", "sonne", "regnet", "warm", "kalt", "sonnig", "grad"]},
+        {"label": "Прощание: liebe Grüße / bis bald", "any": ["liebe grusse", "viele grusse", "bis bald", "tschuss"]}
+      ]
+    },
+    {
+      "id": "write/a1-08-freizeit",
+      "level": "A1",
+      "after": "a1/25-freizeit",
+      "emoji": "🎸",
+      "title": "Моё свободное время",
+      "task": "Напиши о своих хобби для страницы клуба (6–8 предложений). Используй gern, lieber, am liebsten.",
+      "plan": ["Что ты делаешь в свободное время", "Что любишь больше", "Что любишь больше всего", "Что не любишь"],
+      "phrases": [
+        {"de": "In meiner Freizeit… ich gern…", "ru": "В свободное время я люблю…"},
+        {"de": "Ich… lieber…", "ru": "Мне больше нравится…"},
+        {"de": "Am liebsten…", "ru": "Больше всего я люблю…"},
+        {"de": "Ich mag kein / keine…", "ru": "Я не люблю…"}
+      ],
+      "words": [40, 90],
+      "check": [
+        {"label": "gern / lieber / am liebsten", "any": ["gern", "lieber", "am liebsten"]},
+        {"label": "mögen: ich mag…", "any": ["mag", "magst", "mogen"]},
+        {"label": "Отрицание: nicht / kein", "any": ["nicht", "kein", "keine", "keinen"]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "a1/05-familie",
+  "title": "Семья",
+  "titleDe": "Die Familie",
+  "emoji": "👨‍👩‍👧",
+  "grammar": {
+    "title": "Притяжательные: mein, dein, sein…",
+    "text": [
+      "Притяжательное слово согласуется с предметом, о котором говорим: mein Vater (der), meine Mutter (die), mein Kind (das), meine Eltern (мн. ч.).",
+      "Правило простое: для der и das — без окончания (mein), для die и множественного — с окончанием -e (meine). Так же, как ein / eine.",
+      "«Его» — sein, «её» — ihr: Das ist sein Bruder (брат Тима). Das ist ihr Bruder (брат Анны). Ihr с большой буквы — «Ваш»."
+    ],
+    "table": {
+      "head": ["Чей", "der / das", "die / мн. ч."],
+      "rows": [
+        ["мой", "mein", "meine"],
+        ["твой", "dein", "deine"],
+        ["его", "sein", "seine"],
+        ["её", "ihr", "ihre"],
+        ["наш", "unser", "unsere"],
+        ["ваш (ребята)", "euer", "eure"],
+        ["их / Ваш", "ihr / Ihr", "ihre / Ihre"]
+      ]
+    },
+    "drills": [
+      {"q": "Das ist ___ Mutter.", "a": "meine", "opts": ["meine", "mein", "meinen", "meiner"], "ru": "Это моя мама.", "hint": "die Mutter"},
+      {"q": "Wie heißt ___ Bruder?", "a": "dein", "opts": ["dein", "deine", "deinen", "du"], "ru": "Как зовут твоего брата?", "hint": "der Bruder"},
+      {"q": "Anna und ___ Mann wohnen in Köln.", "a": "ihr", "opts": ["ihr", "sein", "ihre", "seine"], "ru": "Анна и её муж живут в Кёльне.", "hint": "её"},
+      {"q": "Tim und ___ Schwester sind hier.", "a": "seine", "opts": ["seine", "sein", "ihre", "ihr"], "ru": "Тим и его сестра здесь.", "hint": "его"},
+      {"q": "___ Eltern sind sehr nett.", "a": "Unsere", "opts": ["Unsere", "Unser", "Eure", "Euer"], "ru": "Наши родители очень милые.", "hint": "наш, мн. ч."},
+      {"q": "Ist das ___ Kind, Frau Weber?", "a": "Ihr", "opts": ["Ihr", "Ihre", "dein", "sein"], "ru": "Это Ваш ребёнок, госпожа Вебер?", "hint": "das Kind, на «Вы»"}
+    ]
+  },
+  "words": [
+    {"de": "die Familie", "ru": "семья", "ex": "Meine Familie ist groß.", "exRu": "Моя семья большая."},
+    {"de": "der Vater", "ru": "отец", "ex": "Mein Vater ist Arzt.", "exRu": "Мой отец — врач."},
+    {"de": "die Mutter", "ru": "мать", "ex": "Meine Mutter heißt Elena.", "exRu": "Мою маму зовут Елена."},
+    {"de": "der Papa", "ru": "папа", "ex": "Papa, wo bist du?", "exRu": "Папа, где ты?"},
+    {"de": "die Mama", "ru": "мама", "ex": "Danke, Mama!", "exRu": "Спасибо, мама!"},
+    {"de": "die Eltern", "ru": "родители", "ex": "Meine Eltern wohnen in Moskau.", "exRu": "Мои родители живут в Москве."},
+    {"de": "der Sohn", "ru": "сын", "ex": "Ihr Sohn ist klein.", "exRu": "Её сын маленький."},
+    {"de": "die Tochter", "ru": "дочь", "ex": "Meine Tochter ist Studentin.", "exRu": "Моя дочь — студентка."},
+    {"de": "der Bruder", "ru": "брат", "ex": "Mein Bruder ist groß.", "exRu": "Мой брат высокий."},
+    {"de": "die Schwester", "ru": "сестра", "ex": "Deine Schwester ist nett.", "exRu": "Твоя сестра милая."},
+    {"de": "die Geschwister", "ru": "братья и сёстры", "ex": "Hast du Geschwister?", "exRu": "У тебя есть братья или сёстры?"},
+    {"de": "der Mann", "ru": "мужчина; муж", "ex": "Ihr Mann ist Deutscher.", "exRu": "Её муж — немец."},
+    {"de": "die Ehefrau", "ru": "жена", "ex": "Seine Ehefrau ist Russin.", "exRu": "Его жена — русская."},
+    {"de": "der Opa", "ru": "дедушка", "ex": "Mein Opa ist achtzig Jahre alt.", "exRu": "Моему дедушке восемьдесят лет."},
+    {"de": "die Oma", "ru": "бабушка", "ex": "Die Oma ist in der Küche.", "exRu": "Бабушка на кухне."},
+    {"de": "die Großeltern", "ru": "бабушка и дедушка", "ex": "Meine Großeltern wohnen auf dem Land.", "exRu": "Мои бабушка с дедушкой живут в деревне."},
+    {"de": "der Onkel", "ru": "дядя", "ex": "Mein Onkel kommt aus Hamburg.", "exRu": "Мой дядя из Гамбурга."},
+    {"de": "die Tante", "ru": "тётя", "ex": "Meine Tante ist jung.", "exRu": "Моя тётя молодая."},
+    {"de": "der Cousin", "ru": "двоюродный брат", "ex": "Mein Cousin ist lustig.", "exRu": "Мой двоюродный брат весёлый."},
+    {"de": "die Cousine", "ru": "двоюродная сестра", "ex": "Meine Cousine wohnt in Wien.", "exRu": "Моя двоюродная сестра живёт в Вене."},
+    {"de": "das Kind", "ru": "ребёнок", "ex": "Das Kind ist fünf Jahre alt.", "exRu": "Ребёнку пять лет."},
+    {"de": "das Baby", "ru": "младенец", "ex": "Das Baby schläft.", "exRu": "Малыш спит."},
+    {"de": "verheiratet", "ru": "женат; замужем", "ex": "Bist du verheiratet?", "exRu": "Ты женат?"},
+    {"de": "ledig", "ru": "холост; не замужем", "ex": "Nein, ich bin ledig.", "exRu": "Нет, я не женат."},
+    {"de": "mein", "ru": "мой", "ex": "Das ist mein Bruder.", "exRu": "Это мой брат."},
+    {"de": "dein", "ru": "твой", "ex": "Ist das dein Vater?", "exRu": "Это твой папа?"}
+  ]
+}

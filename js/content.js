@@ -1,6 +1,7 @@
-// ============ Загрузка учебного контента из папки data/ ============
+// ============ Загрузка учебного контента из папки data/ (немецкий — data/de/) ============
 import { lessonsDone } from './storage.js';
 import { myWords, MY } from './mywords.js';
+import { getData } from './lang.js';
 
 let course = null; // загружаем один раз и запоминаем
 
@@ -10,12 +11,12 @@ let course = null; // загружаем один раз и запоминаем
  */
 export async function loadCourse() {
   if (course) return course;
-  const levelsFile = await getJSON('data/levels.json');
+  const levelsFile = await getData('levels.json');
   const size = levelsFile.lessonSize;
 
   const levels = await Promise.all(
     levelsFile.levels.map(async (level) => {
-      const topics = await Promise.all(level.topics.map((path) => getJSON(`data/${path}.json`)));
+      const topics = await Promise.all(level.topics.map((path) => getData(`${path}.json`)));
       topics.forEach((t) => {
         t.level = level.id;
         t.lessons = splitIntoLessons(t.words, size);
@@ -26,12 +27,6 @@ export async function loadCourse() {
 
   course = { levels, topics: levels.flatMap((l) => l.topics) };
   return course;
-}
-
-async function getJSON(url) {
-  const res = await fetch(url);
-  if (!res.ok) throw new Error(`Не удалось загрузить ${url}`);
-  return res.json();
 }
 
 /** Делит слова на уроки по size штук. Слишком короткий хвост (1–2 слова) добавляет к последнему уроку. */

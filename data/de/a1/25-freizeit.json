@@ -1,0 +1,57 @@
+{
+  "id": "a1/25-freizeit",
+  "title": "Свободное время",
+  "titleDe": "Freizeit",
+  "emoji": "🎸",
+  "grammar": {
+    "title": "gern, lieber, am liebsten и mögen",
+    "text": [
+      "«Я люблю что-то делать» = глагол + gern: Ich spiele gern Gitarre. — Я люблю играть на гитаре. Не люблю — nicht gern.",
+      "Сравнение: gern → lieber → am liebsten (охотно → охотнее → охотнее всего). Ich lese gern, aber ich tanze lieber. Am liebsten schlafe ich!",
+      "«Любить что-то» (без действия) — mögen: Ich mag Musik. Формы: ich mag, du magst, er mag, wir mögen, ihr mögt, sie mögen. После mögen — Akkusativ: Ich mag den Sommer."
+    ],
+    "table": {
+      "head": ["Степень", "Пример", "Перевод"],
+      "rows": [
+        ["gern", "Ich schwimme gern.", "Я люблю плавать."],
+        ["lieber", "Ich laufe lieber.", "Я больше люблю бегать."],
+        ["am liebsten", "Am liebsten tanze ich.", "Больше всего я люблю танцевать."],
+        ["mögen", "Er mag Jazz.", "Он любит джаз."]
+      ]
+    },
+    "drills": [
+      {"q": "Ich spiele ___ Fußball.", "a": "gern", "opts": ["gern", "lieber", "am liebsten", "mag"], "ru": "Я люблю играть в футбол."},
+      {"q": "Tee oder Kaffee? — Ich trinke ___ Tee.", "a": "lieber", "opts": ["lieber", "gern", "am liebsten", "gut"], "ru": "Чай или кофе? — Я больше люблю чай."},
+      {"q": "___ liebsten lese ich Krimis.", "a": "Am", "opts": ["Am", "Im", "Um", "Das"], "ru": "Больше всего я люблю читать детективы."},
+      {"q": "___ du Musik?", "a": "Magst", "opts": ["Magst", "Mag", "Mögt", "Möchtest gern"], "ru": "Ты любишь музыку?"},
+      {"q": "Wir ___ den Winter nicht.", "a": "mögen", "opts": ["mögen", "mag", "mögt", "magst"], "ru": "Мы не любим зиму."},
+      {"q": "Hast du ___ auf Kino?", "a": "Lust", "opts": ["Lust", "Zeit", "gern", "Spaß"], "ru": "Хочешь в кино?"}
+    ]
+  },
+  "words": [
+    {"de": "die Freizeit", "ru": "свободное время", "ex": "Was machst du in deiner Freizeit?", "exRu": "Что ты делаешь в свободное время?"},
+    {"de": "das Hobby", "ru": "хобби", "ex": "Mein Hobby ist Kochen.", "exRu": "Моё хобби — готовка."},
+    {"de": "der Sport", "ru": "спорт", "ex": "Ich mache jeden Tag Sport.", "exRu": "Я каждый день занимаюсь спортом."},
+    {"de": "der Fußball", "ru": "футбол; футбольный мяч", "ex": "Er spielt Fußball im Verein.", "exRu": "Он играет в футбол в клубе."},
+    {"de": "das Tennis", "ru": "теннис", "ex": "Spielst du Tennis?", "exRu": "Ты играешь в теннис?"},
+    {"de": "die Musik", "ru": "музыка", "ex": "Welche Musik hörst du?", "exRu": "Какую музыку ты слушаешь?"},
+    {"de": "die Gitarre", "ru": "гитара", "ex": "Ich lerne Gitarre.", "exRu": "Я учусь играть на гитаре."},
+    {"de": "das Konzert", "ru": "концерт", "ex": "Das Konzert war super.", "exRu": "Концерт был супер."},
+    {"de": "das Theater", "ru": "театр", "ex": "Wir gehen ins Theater.", "exRu": "Мы идём в театр."},
+    {"de": "das Spiel", "ru": "игра; матч", "ex": "Das Spiel beginnt um acht.", "exRu": "Матч начинается в восемь."},
+    {"de": "der Verein", "ru": "клуб, общество", "ex": "Ich bin in einem Sportverein.", "exRu": "Я состою в спортклубе."},
+    {"de": "die Party", "ru": "вечеринка", "ex": "Kommst du zur Party?", "exRu": "Придёшь на вечеринку?"},
+    {"de": "einladen", "ru": "приглашать", "ex": "Ich lade dich ein!", "exRu": "Я тебя приглашаю!"},
+    {"de": "die Einladung", "ru": "приглашение", "ex": "Danke für die Einladung!", "exRu": "Спасибо за приглашение!"},
+    {"de": "joggen", "ru": "бегать трусцой", "ex": "Am Morgen jogge ich im Park.", "exRu": "Утром я бегаю в парке."},
+    {"de": "Rad fahren", "ru": "кататься на велосипеде", "ex": "Am Sonntag fahren wir Rad.", "exRu": "В воскресенье мы катаемся на велосипедах."},
+    {"de": "spazieren gehen", "ru": "гулять", "ex": "Wir gehen im Park spazieren.", "exRu": "Мы гуляем в парке."},
+    {"de": "mögen", "ru": "любить, нравиться", "ex": "Ich mag Schokolade.", "exRu": "Я люблю шоколад."},
+    {"de": "lieber", "ru": "охотнее, больше нравится", "ex": "Ich bleibe lieber zu Hause.", "exRu": "Я лучше останусь дома."},
+    {"de": "am liebsten", "ru": "больше всего", "ex": "Am liebsten reise ich.", "exRu": "Больше всего я люблю путешествовать."},
+    {"de": "die Lust", "ru": "желание, охота", "ex": "Ich habe keine Lust.", "exRu": "Мне не хочется."},
+    {"de": "der Krimi", "ru": "детектив", "ex": "Am Abend lese ich einen Krimi.", "exRu": "Вечером я читаю детектив."},
+    {"de": "die Schokolade", "ru": "шоколад", "ex": "Die Schokolade ist aus der Schweiz.", "exRu": "Шоколад из Швейцарии."},
+    {"de": "zusammen mit", "ru": "вместе с", "ex": "Ich spiele zusammen mit meinem Bruder.", "exRu": "Я играю вместе с братом."}
+  ]
+}

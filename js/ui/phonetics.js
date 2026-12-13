@@ -6,6 +6,7 @@
 //   spell  — видишь транскрипцию, выбираешь правильное написание
 //   stress — нажимаешь на ударный слог
 // Жизней здесь нет: ошибка — упражнение просто повторится в конце.
+import { LANG, getData } from '../lang.js';
 import { lessonsDone, completeLesson } from '../storage.js';
 import { logToday } from '../srs.js';
 import { shuffle } from '../exercises.js';
@@ -20,9 +21,7 @@ let course = null;
 
 export async function loadPhonetics() {
   if (!course) {
-    const res = await fetch('data/phonetics.json');
-    if (!res.ok) throw new Error('Не удалось загрузить фонетику');
-    course = await res.json();
+    course = await getData('phonetics.json');
   }
   return course;
 }
@@ -141,9 +140,9 @@ export async function renderPhonLesson(el, index, { close }) {
     el.innerHTML = `
       <section class="card hero finish">
         <div class="big">🎉</div>
-        <h2>Bravo!</h2>
+        <h2>${LANG.cheer.bravo}!</h2>
         <p>«${esc(lesson.title)}» — пройдено.<br>
-           ${mistakes === 0 ? 'Без единой ошибки — perfetto! ⭐' : 'Ошибки — это нормально: ухо привыкает постепенно.'}</p>
+           ${mistakes === 0 ? `Без единой ошибки — ${LANG.cheer.perfect}! ⭐` : 'Ошибки — это нормально: ухо привыкает постепенно.'}</p>
         ${nextIdx >= 0 ? `<button class="btn" id="next">Следующий: ${esc(c.lessons[nextIdx].title)}</button>` : '<p>Вся вводная фонетика пройдена! 🗣️</p>'}
         <button class="btn secondary" id="done">Готово</button>
       </section>

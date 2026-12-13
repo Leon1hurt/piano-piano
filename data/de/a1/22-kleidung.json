@@ -1,0 +1,57 @@
+{
+  "id": "a1/22-kleidung",
+  "title": "Одежда",
+  "titleDe": "Kleidung",
+  "emoji": "👕",
+  "grammar": {
+    "title": "ihn, sie, es — «его, её» в винительном",
+    "text": [
+      "Чтобы не повторять существительное, его заменяют местоимением. В винительном падеже (Akkusativ): der Rock → ihn, die Jacke → sie, das Hemd → es, мн. ч. → sie.",
+      "Wie findest du den Rock? — Ich finde ihn schön. (der Rock → ihn). Wie findest du die Hose? — Ich finde sie zu eng.",
+      "Личные местоимения в Akkusativ: mich (меня), dich (тебя), ihn (его), sie (её), es (его, ср. р.), uns (нас), euch (вас), sie / Sie (их / Вас)."
+    ],
+    "table": {
+      "head": ["Предмет", "Nominativ", "Akkusativ", "Пример"],
+      "rows": [
+        ["der Pullover", "er", "ihn", "Ich kaufe ihn."],
+        ["die Jacke", "sie", "sie", "Ich nehme sie."],
+        ["das Kleid", "es", "es", "Ich finde es toll."],
+        ["die Schuhe", "sie", "sie", "Ich probiere sie an."]
+      ]
+    },
+    "drills": [
+      {"q": "Der Mantel ist schön. Ich kaufe ___.", "a": "ihn", "opts": ["ihn", "er", "sie", "es"], "ru": "Пальто красивое. Я его куплю.", "hint": "der Mantel"},
+      {"q": "Wie findest du das Kleid? — Ich finde ___ toll!", "a": "es", "opts": ["es", "ihn", "sie", "er"], "ru": "Как тебе платье? — По-моему, классное!", "hint": "das Kleid"},
+      {"q": "Die Hose ist zu eng. Ich nehme ___ nicht.", "a": "sie", "opts": ["sie", "ihn", "es", "er"], "ru": "Брюки слишком узкие. Я их не возьму.", "hint": "die Hose"},
+      {"q": "Kann ich die Schuhe ___?", "a": "anprobieren", "opts": ["anprobieren", "probieren an", "anprobiert", "anprobiere"], "ru": "Можно примерить туфли?"},
+      {"q": "Welche ___ haben Sie?", "a": "Größe", "opts": ["Größe", "Groß", "Größer", "Großes"], "ru": "Какой у Вас размер?"},
+      {"q": "Das T-Shirt ___ mir gut.", "a": "gefällt", "opts": ["gefällt", "gefallen", "gefallt", "gefällst"], "ru": "Мне нравится футболка."}
+    ]
+  },
+  "words": [
+    {"de": "die Kleidung", "ru": "одежда", "ex": "Die Kleidung hier ist teuer.", "exRu": "Одежда здесь дорогая."},
+    {"de": "die Hose", "ru": "брюки", "ex": "Die Hose ist zu lang.", "exRu": "Брюки слишком длинные."},
+    {"de": "das Hemd", "ru": "рубашка", "ex": "Er trägt ein weißes Hemd.", "exRu": "Он в белой рубашке."},
+    {"de": "die Bluse", "ru": "блузка", "ex": "Die Bluse ist aus Seide.", "exRu": "Блузка из шёлка."},
+    {"de": "das Kleid", "ru": "платье", "ex": "Das Kleid ist sehr elegant.", "exRu": "Платье очень элегантное."},
+    {"de": "der Rock", "ru": "юбка", "ex": "Der Rock ist zu kurz.", "exRu": "Юбка слишком короткая."},
+    {"de": "der Pullover", "ru": "свитер", "ex": "Im Winter trage ich einen Pullover.", "exRu": "Зимой я ношу свитер."},
+    {"de": "die Jacke", "ru": "куртка; пиджак", "ex": "Nimm eine Jacke mit!", "exRu": "Возьми с собой куртку!"},
+    {"de": "der Mantel", "ru": "пальто", "ex": "Der Mantel ist warm.", "exRu": "Пальто тёплое."},
+    {"de": "das T-Shirt", "ru": "футболка", "ex": "Das T-Shirt kostet zehn Euro.", "exRu": "Футболка стоит десять евро."},
+    {"de": "die Schuhe", "ru": "обувь, туфли", "ex": "Die Schuhe sind bequem.", "exRu": "Туфли удобные."},
+    {"de": "die Socken", "ru": "носки", "ex": "Wo sind meine Socken?", "exRu": "Где мои носки?"},
+    {"de": "die Mütze", "ru": "шапка", "ex": "Es ist kalt, trag eine Mütze!", "exRu": "Холодно, надень шапку!"},
+    {"de": "der Schal", "ru": "шарф", "ex": "Der Schal ist ein Geschenk.", "exRu": "Шарф — это подарок."},
+    {"de": "die Größe", "ru": "размер", "ex": "Haben Sie das in Größe M?", "exRu": "У Вас есть это в размере M?"},
+    {"de": "passen", "ru": "подходить (по размеру)", "ex": "Die Hose passt gut.", "exRu": "Брюки хорошо сидят."},
+    {"de": "gefallen", "ru": "нравиться", "ex": "Das Kleid gefällt mir.", "exRu": "Мне нравится это платье."},
+    {"de": "anprobieren", "ru": "примерять", "ex": "Kann ich das anprobieren?", "exRu": "Можно это примерить?"},
+    {"de": "die Umkleidekabine", "ru": "примерочная", "ex": "Die Umkleidekabine ist dort hinten.", "exRu": "Примерочная там, сзади."},
+    {"de": "eng", "ru": "узкий, тесный", "ex": "Die Jeans ist zu eng.", "exRu": "Джинсы слишком узкие."},
+    {"de": "modern", "ru": "модный, современный", "ex": "Die Jacke ist sehr modern.", "exRu": "Куртка очень модная."},
+    {"de": "elegant", "ru": "элегантный", "ex": "Du siehst elegant aus!", "exRu": "Ты выглядишь элегантно!"},
+    {"de": "ihn", "ru": "его (вин. п., м. р.)", "ex": "Ich finde ihn schön.", "exRu": "По-моему, он красивый."},
+    {"de": "Wie findest du…?", "ru": "Как тебе…?", "ex": "Wie findest du den Rock?", "exRu": "Как тебе юбка?"}
+  ]
+}

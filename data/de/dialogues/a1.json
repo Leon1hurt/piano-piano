@@ -1,0 +1,219 @@
+{
+  "level": "A1",
+  "dialogues": [
+    {
+      "id": "dlg/a1-07-kennenlernen",
+      "title": "Знакомство на курсе",
+      "titleDe": "Wer bist du?",
+      "emoji": "🤝",
+      "after": "a1/07-fragen",
+      "situation": "Первый день на курсах немецкого. Двое садятся рядом.",
+      "speakers": { "A": { "name": "David", "emoji": "🧑" }, "B": { "name": "Marta", "emoji": "👩" } },
+      "me": "A",
+      "lines": [
+        { "who": "B", "de": "Hallo! Ist hier noch frei?", "ru": "Привет! Здесь свободно?" },
+        { "who": "A", "de": "Ja, klar! Ich bin David. Und wie heißt du?", "ru": "Да, конечно! Я Давид. А тебя как зовут?" },
+        { "who": "B", "de": "Ich heiße Marta. Freut mich! Woher kommst du?", "ru": "Меня зовут Марта. Приятно познакомиться! Откуда ты?" },
+        { "who": "A", "de": "Ich komme aus Russland, aus Moskau. Und du?", "ru": "Я из России, из Москвы. А ты?" },
+        { "who": "B", "de": "Aus Spanien. Ich wohne seit zwei Monaten in Berlin.", "ru": "Из Испании. Я живу в Берлине уже два месяца." },
+        { "who": "A", "de": "Warum lernst du Deutsch?", "ru": "Почему ты учишь немецкий?" },
+        { "who": "B", "de": "Für die Arbeit. Ich bin Ärztin. Und du? Was machst du hier?", "ru": "Для работы. Я врач. А ты? Что ты здесь делаешь?" },
+        { "who": "A", "de": "Ich lerne Deutsch für die Seele. Ich liebe die Sprache!", "ru": "Я учу немецкий для души. Я люблю этот язык!" },
+        { "who": "B", "de": "Super! Oh, die Lehrerin kommt.", "ru": "Супер! О, учительница идёт." }
+      ],
+      "gloss": {
+        "frei": { "ru": "свободный" },
+        "klar": { "ru": "конечно; ясно" },
+        "david": { "ru": "Давид (имя)" },
+        "marta": { "ru": "Марта (имя)" },
+        "spanien": { "ru": "Испания" },
+        "monaten": { "l": "der Monat", "ru": "месяц", "f": "seit zwei Monaten — уже два месяца" },
+        "seele": { "l": "die Seele", "ru": "душа" },
+        "sprache": { "l": "die Sprache", "ru": "язык" },
+        "oh": { "ru": "о!" }
+      },
+      "questions": [
+        { "q": "Откуда Марта?", "opts": ["Из Испании", "Из России", "Из Берлина"] },
+        { "q": "Зачем Марта учит немецкий?", "opts": ["Для работы", "Для души", "Для учёбы"] },
+        { "q": "Кем работает Марта?", "opts": ["Врачом", "Учительницей", "Продавщицей"] }
+      ]
+    },
+    {
+      "id": "dlg/a1-10-cafe",
+      "title": "В кафе",
+      "titleDe": "Was darf es sein?",
+      "emoji": "☕",
+      "after": "a1/10-im-cafe",
+      "situation": "Ты в кафе в Мюнхене. Подходит официант.",
+      "speakers": { "A": { "name": "Ich", "emoji": "🧑" }, "B": { "name": "Kellner", "emoji": "🧑‍🍳" } },
+      "me": "A",
+      "lines": [
+        { "who": "B", "de": "Guten Tag! Was darf es sein?", "ru": "Добрый день! Что желаете?" },
+        { "who": "A", "de": "Guten Tag! Ich hätte gern einen Kaffee mit Milch.", "ru": "Добрый день! Мне, пожалуйста, кофе с молоком." },
+        { "who": "B", "de": "Gern. Möchten Sie auch etwas essen?", "ru": "С удовольствием. Хотите что-нибудь поесть?" },
+        { "who": "A", "de": "Ja. Was empfehlen Sie?", "ru": "Да. Что Вы посоветуете?" },
+        { "who": "B", "de": "Der Apfelkuchen ist heute sehr frisch.", "ru": "Яблочный пирог сегодня очень свежий." },
+        { "who": "A", "de": "Gut, dann nehme ich ein Stück Apfelkuchen.", "ru": "Хорошо, тогда я возьму кусок яблочного пирога." },
+        { "who": "B", "de": "Mit Sahne?", "ru": "Со сливками?" },
+        { "who": "A", "de": "Nein, danke, ohne Sahne. Und die Rechnung, bitte.", "ru": "Нет, спасибо, без сливок. И счёт, пожалуйста." },
+        { "who": "B", "de": "Das macht sieben Euro zwanzig.", "ru": "С Вас семь евро двадцать." },
+        { "who": "A", "de": "Hier sind acht Euro. Stimmt so!", "ru": "Вот восемь евро. Сдачи не надо!" },
+        { "who": "B", "de": "Vielen Dank! Guten Appetit!", "ru": "Большое спасибо! Приятного аппетита!" }
+      ],
+      "gloss": {
+        "darf": { "l": "dürfen", "ru": "мочь (иметь разрешение)", "f": "Was darf es sein? — Что желаете?" },
+        "apfelkuchen": { "l": "der Apfelkuchen", "ru": "яблочный пирог" },
+        "sahne": { "l": "die Sahne", "ru": "сливки" },
+        "macht": { "l": "machen", "ru": "делать", "f": "Das macht… — С Вас… (о сумме)" },
+        "appetit": { "l": "der Appetit", "ru": "аппетит", "f": "Guten Appetit! — Приятного аппетита!" }
+      },
+      "questions": [
+        { "q": "Что ты заказываешь пить?", "opts": ["Кофе с молоком", "Чай", "Воду"] },
+        { "q": "Что советует официант?", "opts": ["Яблочный пирог", "Булочку с сыром", "Суп"] },
+        { "q": "Сколько стоит заказ?", "opts": ["7,20 €", "8 €", "2,70 €"] }
+      ]
+    },
+    {
+      "id": "dlg/a1-13-weg",
+      "title": "Как пройти к вокзалу?",
+      "titleDe": "Wie komme ich zum Bahnhof?",
+      "emoji": "🗺️",
+      "after": "a1/13-stadt",
+      "situation": "Ты в незнакомом городе и спрашиваешь дорогу у прохожей.",
+      "speakers": { "A": { "name": "Ich", "emoji": "🧑" }, "B": { "name": "Frau", "emoji": "👵" } },
+      "me": "A",
+      "lines": [
+        { "who": "A", "de": "Entschuldigung! Wie komme ich zum Bahnhof?", "ru": "Извините! Как мне пройти к вокзалу?" },
+        { "who": "B", "de": "Zum Bahnhof? Das ist nicht weit. Gehen Sie hier geradeaus.", "ru": "К вокзалу? Это недалеко. Идите здесь прямо." },
+        { "who": "A", "de": "Geradeaus, gut. Und dann?", "ru": "Прямо, хорошо. А потом?" },
+        { "who": "B", "de": "An der Ampel gehen Sie links. Dann sehen Sie eine Kirche.", "ru": "У светофора поверните налево. Потом увидите церковь." },
+        { "who": "A", "de": "Ist der Bahnhof neben der Kirche?", "ru": "Вокзал рядом с церковью?" },
+        { "who": "B", "de": "Nein, gegenüber. Neben der Kirche ist die Post.", "ru": "Нет, напротив. Рядом с церковью почта." },
+        { "who": "A", "de": "Wie lange dauert es zu Fuß?", "ru": "Сколько идти пешком?" },
+        { "who": "B", "de": "Ungefähr zehn Minuten.", "ru": "Примерно десять минут." },
+        { "who": "A", "de": "Vielen Dank! Auf Wiedersehen!", "ru": "Большое спасибо! До свидания!" }
+      ],
+      "gloss": {
+        "lange": { "l": "lange", "ru": "долго", "f": "Wie lange? — Как долго?" },
+        "ungefähr": { "ru": "примерно" }
+      },
+      "questions": [
+        { "q": "Куда надо идти сначала?", "opts": ["Прямо", "Налево", "Направо"] },
+        { "q": "Где находится вокзал?", "opts": ["Напротив церкви", "Рядом с церковью", "За почтой"] },
+        { "q": "Сколько идти пешком?", "opts": ["Около 10 минут", "Около часа", "2 минуты"] }
+      ]
+    },
+    {
+      "id": "dlg/a1-19-fahrkarte",
+      "title": "В кассе вокзала",
+      "titleDe": "Am Schalter",
+      "emoji": "🚆",
+      "after": "a1/19-unterwegs",
+      "situation": "Ты покупаешь билет на поезд в кассе.",
+      "speakers": { "A": { "name": "Ich", "emoji": "🧑" }, "B": { "name": "Verkäuferin", "emoji": "👩‍💼" } },
+      "me": "A",
+      "lines": [
+        { "who": "B", "de": "Guten Morgen! Was kann ich für Sie tun?", "ru": "Доброе утро! Чем могу помочь?" },
+        { "who": "A", "de": "Guten Morgen! Eine Fahrkarte nach Dresden, bitte.", "ru": "Доброе утро! Билет до Дрездена, пожалуйста." },
+        { "who": "B", "de": "Einfach oder hin und zurück?", "ru": "В одну сторону или туда и обратно?" },
+        { "who": "A", "de": "Hin und zurück, bitte. Wann fährt der nächste Zug?", "ru": "Туда и обратно, пожалуйста. Когда следующий поезд?" },
+        { "who": "B", "de": "Um zehn Uhr fünfzehn, von Gleis vier.", "ru": "В десять пятнадцать, с четвёртого пути." },
+        { "who": "A", "de": "Muss ich umsteigen?", "ru": "Мне нужно пересаживаться?" },
+        { "who": "B", "de": "Ja, in Leipzig. Sie kommen um zwölf Uhr an.", "ru": "Да, в Лейпциге. Вы прибываете в двенадцать." },
+        { "who": "A", "de": "Gut. Was kostet die Fahrkarte?", "ru": "Хорошо. Сколько стоит билет?" },
+        { "who": "B", "de": "Neunundfünfzig Euro.", "ru": "Пятьдесят девять евро." },
+        { "who": "A", "de": "Kann ich mit Karte bezahlen?", "ru": "Можно заплатить картой?" },
+        { "who": "B", "de": "Natürlich. Gute Reise!", "ru": "Конечно. Счастливого пути!" }
+      ],
+      "gloss": {
+        "tun": { "ru": "делать", "f": "Was kann ich für Sie tun? — Чем могу помочь?" },
+        "dresden": { "ru": "Дрезден (город)" },
+        "einfach": { "ru": "простой; в одну сторону (о билете)" },
+        "hin": { "ru": "туда", "f": "hin und zurück — туда и обратно" },
+        "zurück": { "ru": "назад, обратно" },
+        "nächste": { "l": "nächster", "ru": "следующий" },
+        "leipzig": { "ru": "Лейпциг (город)" },
+        "neunundfünfzig": { "ru": "пятьдесят девять" }
+      },
+      "questions": [
+        { "q": "Какой билет ты покупаешь?", "opts": ["Туда и обратно", "В одну сторону", "Проездной на месяц"] },
+        { "q": "Где пересадка?", "opts": ["В Лейпциге", "В Дрездене", "Пересадки нет"] },
+        { "q": "Сколько стоит билет?", "opts": ["59 €", "95 €", "15 €"] }
+      ]
+    },
+    {
+      "id": "dlg/a1-21-arzt",
+      "title": "У врача",
+      "titleDe": "Beim Arzt",
+      "emoji": "🩺",
+      "after": "a1/21-koerper",
+      "situation": "Тебе плохо, ты пришёл к врачу.",
+      "speakers": { "A": { "name": "Ich", "emoji": "🤒" }, "B": { "name": "Dr. Weber", "emoji": "👨‍⚕️" } },
+      "me": "A",
+      "lines": [
+        { "who": "B", "de": "Guten Tag! Was fehlt Ihnen?", "ru": "Добрый день! Что Вас беспокоит?" },
+        { "who": "A", "de": "Guten Tag, Herr Doktor. Mein Hals tut weh, und ich habe Kopfschmerzen.", "ru": "Здравствуйте, доктор. У меня болит горло и голова." },
+        { "who": "B", "de": "Seit wann haben Sie die Schmerzen?", "ru": "С какого времени у Вас боли?" },
+        { "who": "A", "de": "Seit gestern. Ich bin sehr müde.", "ru": "Со вчерашнего дня. Я очень устал." },
+        { "who": "B", "de": "Haben Sie auch Fieber?", "ru": "Температура тоже есть?" },
+        { "who": "A", "de": "Ja, achtunddreißig Grad.", "ru": "Да, тридцать восемь." },
+        { "who": "B", "de": "Machen Sie bitte den Mund auf. Hm, Sie haben eine Erkältung.", "ru": "Откройте, пожалуйста, рот. Хм, у Вас простуда." },
+        { "who": "A", "de": "Was muss ich machen?", "ru": "Что мне нужно делать?" },
+        { "who": "B", "de": "Bleiben Sie drei Tage zu Hause, trinken Sie viel Tee und nehmen Sie diese Tabletten.", "ru": "Побудьте три дня дома, пейте много чая и принимайте эти таблетки." },
+        { "who": "A", "de": "Danke, Herr Doktor!", "ru": "Спасибо, доктор!" },
+        { "who": "B", "de": "Gute Besserung!", "ru": "Выздоравливайте!" }
+      ],
+      "gloss": {
+        "fehlt": { "l": "fehlen", "ru": "не хватать", "f": "Was fehlt Ihnen? — Что Вас беспокоит?" },
+        "ihnen": { "l": "Sie", "ru": "Вам" },
+        "doktor": { "l": "der Doktor", "ru": "доктор" },
+        "kopfschmerzen": { "l": "die Kopfschmerzen", "ru": "головная боль" },
+        "seit": { "ru": "с (какого-то времени)" },
+        "achtunddreißig": { "ru": "тридцать восемь" },
+        "hm": { "ru": "хм" },
+        "auf": { "l": "aufmachen", "ru": "открывать", "f": "Machen Sie den Mund auf — Откройте рот" },
+        "diese": { "l": "dieser", "ru": "этот, эти" },
+        "tabletten": { "l": "die Tablette", "ru": "таблетка", "f": "мн. ч." }
+      },
+      "questions": [
+        { "q": "Что у тебя болит?", "opts": ["Горло и голова", "Живот", "Спина"] },
+        { "q": "Какая у тебя температура?", "opts": ["38", "36,6", "40"] },
+        { "q": "Что советует врач?", "opts": ["Три дня дома, чай и таблетки", "Идти в больницу", "Заниматься спортом"] }
+      ]
+    },
+    {
+      "id": "dlg/a1-22-kleidung",
+      "title": "В магазине одежды",
+      "titleDe": "Im Kleidungsgeschäft",
+      "emoji": "👕",
+      "after": "a1/22-kleidung",
+      "situation": "Ты ищешь тёплую куртку. К тебе подходит продавщица.",
+      "speakers": { "A": { "name": "Ich", "emoji": "🧑" }, "B": { "name": "Verkäuferin", "emoji": "👩" } },
+      "me": "A",
+      "lines": [
+        { "who": "B", "de": "Hallo! Kann ich Ihnen helfen?", "ru": "Здравствуйте! Могу я Вам помочь?" },
+        { "who": "A", "de": "Ja, bitte. Ich suche eine warme Jacke für den Winter.", "ru": "Да, пожалуйста. Я ищу тёплую куртку на зиму." },
+        { "who": "B", "de": "Welche Größe haben Sie?", "ru": "Какой у Вас размер?" },
+        { "who": "A", "de": "Größe L, glaube ich.", "ru": "Размер L, кажется." },
+        { "who": "B", "de": "Wie finden Sie diese Jacke hier? Sie ist sehr warm.", "ru": "Как Вам вот эта куртка? Она очень тёплая." },
+        { "who": "A", "de": "Die Farbe gefällt mir nicht. Haben Sie die Jacke auch in Blau?", "ru": "Цвет мне не нравится. У Вас есть эта куртка в синем?" },
+        { "who": "B", "de": "Ja, hier, in Blau und in Schwarz.", "ru": "Да, вот, в синем и в чёрном." },
+        { "who": "A", "de": "Kann ich die blaue Jacke anprobieren?", "ru": "Можно примерить синюю куртку?" },
+        { "who": "B", "de": "Natürlich. Die Umkleidekabine ist dort.", "ru": "Конечно. Примерочная там." },
+        { "who": "A", "de": "Sie passt super! Ich nehme sie.", "ru": "Сидит отлично! Я её беру." }
+      ],
+      "gloss": {
+        "ihnen": { "l": "Sie", "ru": "Вам" },
+        "warme": { "l": "warm", "ru": "тёплый", "f": "eine warme Jacke — тёплая куртка" },
+        "l": { "ru": "L (размер)" },
+        "diese": { "l": "dieser", "ru": "этот, эта" },
+        "blaue": { "l": "blau", "ru": "синий", "f": "die blaue Jacke — синяя куртка" }
+      },
+      "questions": [
+        { "q": "Что ты ищешь?", "opts": ["Тёплую куртку", "Брюки", "Шарф"] },
+        { "q": "Почему тебе не нравится первая куртка?", "opts": ["Цвет", "Размер", "Цена"] },
+        { "q": "Какую куртку ты покупаешь?", "opts": ["Синюю", "Чёрную", "Никакую"] }
+      ]
+    }
+  ]
+}

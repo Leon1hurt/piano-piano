@@ -5,7 +5,7 @@
   <!-- viewport-fit=cover: рисуем до краёв экрана iPhone (под «чёлкой») -->
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Piano piano</title>
-  <meta name="description" content="Итальянский потихоньку: от A0 до C1">
+  <meta name="description" content="Итальянский и немецкий потихоньку: от A0 до C1">
 
   <!-- Всё, что нужно, чтобы iPhone поставил сайт на «Домой» как приложение -->
   <link rel="manifest" href="manifest.json">
@@ -27,7 +27,10 @@
         <img src="icons/icon-192.png" alt="" class="brand-icon">
         <span>Piano piano</span>
       </div>
-      <div class="streak" title="Серия дней подряд">🔥 <b id="streak-count">0</b></div>
+      <div class="top-right">
+        <button class="lang-switch" id="lang-switch" aria-label="Сменить язык">🇮🇹</button>
+        <div class="streak" title="Серия дней подряд">🔥 <b id="streak-count">0</b></div>
+      </div>
     </header>
 
     <!-- Сюда app.js подставляет текущий экран -->

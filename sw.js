@@ -4,7 +4,7 @@
 // 2) показывает напоминания (push-уведомления), даже когда приложение закрыто.
 
 // ВАЖНО: при каждом изменении файлов увеличивай версию — иначе iPhone покажет старую.
-const VERSION = 'v26';
+const VERSION = 'v27';
 const CACHE = `piano-piano-${VERSION}`;
 
 const FILES = [
@@ -13,6 +13,7 @@ const FILES = [
   'manifest.json',
   'css/style.css',
   'js/app.js',
+  'js/lang.js',
   'js/storage.js',
   'js/content.js',
   'js/check.js',
@@ -107,6 +108,40 @@ const FILES = [
   'data/a2/48-feste.json',
   'data/a2/49-sport.json',
   'data/a2/50-italia.json',
+  // Немецкий (data/de/)
+  'data/de/levels.json',
+  'data/de/phonetics.json',
+  'data/de/texts/dictionary.json',
+  'data/de/texts/a1.json',
+  'data/de/dialogues/a1.json',
+  'data/de/writing.json',
+  'data/de/exams.json',
+  'data/de/a0/01-hallo.json',
+  'data/de/a0/02-zahlen.json',
+  'data/de/a0/03-ich-bin.json',
+  'data/de/a0/04-dinge.json',
+  'data/de/a1/05-familie.json',
+  'data/de/a1/06-haben.json',
+  'data/de/a1/07-fragen.json',
+  'data/de/a1/08-farben.json',
+  'data/de/a1/09-essen.json',
+  'data/de/a1/10-im-cafe.json',
+  'data/de/a1/11-preise.json',
+  'data/de/a1/12-wohnung.json',
+  'data/de/a1/13-stadt.json',
+  'data/de/a1/14-verben.json',
+  'data/de/a1/15-starke-verben.json',
+  'data/de/a1/16-uhrzeit.json',
+  'data/de/a1/17-kalender.json',
+  'data/de/a1/18-tagesablauf.json',
+  'data/de/a1/19-unterwegs.json',
+  'data/de/a1/20-arbeit.json',
+  'data/de/a1/21-koerper.json',
+  'data/de/a1/22-kleidung.json',
+  'data/de/a1/23-wetter.json',
+  'data/de/a1/24-reisen.json',
+  'data/de/a1/25-freizeit.json',
+  'data/de/a1/26-modalverben.json',
 ];
 
 // Установка: скачиваем все файлы в кэш
@@ -146,7 +181,7 @@ self.addEventListener('push', (event) => {
   try { msg = event.data ? event.data.json() : {}; } catch { msg = { body: event.data?.text() }; }
   event.waitUntil(
     self.registration.showNotification(msg.title || 'Piano piano', {
-      body: msg.body || 'Пора позаниматься итальянским!',
+      body: msg.body || 'Пора позаниматься!',
       icon: 'icons/icon-192.png',
       badge: 'icons/icon-192.png',
       tag: 'reminder', // новое напоминание заменяет старое, а не копится

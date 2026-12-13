@@ -1,0 +1,25 @@
+{
+  "lessonSize": 6,
+  "levels": [
+    {
+      "id": "A0",
+      "title": "Первые шаги",
+      "topics": ["a0/01-hallo", "a0/02-zahlen", "a0/03-ich-bin", "a0/04-dinge"]
+    },
+    {
+      "id": "A1",
+      "title": "Базовый уровень",
+      "topics": [
+        "a1/05-familie", "a1/06-haben", "a1/07-fragen", "a1/08-farben", "a1/09-essen",
+        "a1/10-im-cafe", "a1/11-preise", "a1/12-wohnung", "a1/13-stadt", "a1/14-verben",
+        "a1/15-starke-verben", "a1/16-uhrzeit", "a1/17-kalender", "a1/18-tagesablauf", "a1/19-unterwegs",
+        "a1/20-arbeit", "a1/21-koerper", "a1/22-kleidung", "a1/23-wetter", "a1/24-reisen",
+        "a1/25-freizeit", "a1/26-modalverben"
+      ]
+    },
+    { "id": "A2", "title": "Элементарный", "topics": [] },
+    { "id": "B1", "title": "Средний", "topics": [] },
+    { "id": "B2", "title": "Выше среднего", "topics": [] },
+    { "id": "C1", "title": "Продвинутый", "topics": [] }
+  ]
+}

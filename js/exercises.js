@@ -13,6 +13,7 @@
 // Каждое упражнение рисуется в контейнер и сообщает результат через api:
 //   api.done(ok, { correct, note, say }) — ответ дан (say — что можно послушать)
 //   api.lose()                     — ошибка внутри упражнения (только в парах)
+import { LANG, getData } from './lang.js';
 import { checkAnswer, checkDictation, checkTranslation, normalize } from './check.js';
 import { esc } from './ui/util.js';
 import { sayButtons } from './speech.js';
@@ -85,7 +86,7 @@ function choice(el, ex, pool, api) {
   const options = shuffle([w, ...distractors(w, pool, field, 3)]);
 
   el.innerHTML = `
-    <p class="ex-task">${toRu ? 'Выбери перевод' : 'Как это по-итальянски?'}</p>
+    <p class="ex-task">${toRu ? 'Выбери перевод' : `Как это ${LANG.adv}?`}</p>
     <div class="ex-prompt">${esc(toRu ? w.it : w.ru)} ${toRu ? sayButtons(w.it) : ''}</div>
     <div class="options">
       ${options.map((o, i) => `<button class="option" data-i="${i}">${esc(o[field])}</button>`).join('')}
@@ -123,9 +124,9 @@ function distractors(w, pool, field, n) {
 function type(el, ex, pool, api) {
   const w = ex.word;
   el.innerHTML = `
-    <p class="ex-task">Напиши по-итальянски</p>
+    <p class="ex-task">Напиши ${LANG.adv}</p>
     <div class="ex-prompt">${esc(w.ru)}</div>
-    <input class="answer-input" id="answer" type="text" lang="it"
+    <input class="answer-input" id="answer" type="text" lang="${LANG.code}"
            autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"
            placeholder="Твой ответ…">
     ${ACCENTS_HTML}
@@ -283,10 +284,10 @@ export function fillGap(q, a) {
   return a.endsWith("'") ? q.replace(/___\s*/, a) : q.replace('___', a);
 }
 
-// ---------- Кнопки букв с ударением (для полей ввода) ----------
+// ---------- Кнопки особых букв (для полей ввода): à è é… или ä ö ü ß ----------
 export const ACCENTS_HTML = `
     <div class="accents">
-      ${['à', 'è', 'é', 'ì', 'ò', 'ù', "'"].map((c) => `<button class="accent" type="button">${c}</button>`).join('')}
+      ${LANG.accents.map((c) => `<button class="accent" type="button">${c}</button>`).join('')}
     </div>`;
 
 // Кнопки с буквами с ударением — вставляют букву туда, где курсор
@@ -311,9 +312,9 @@ function dictation(el, ex, pool, api) {
     <p class="ex-task">🎧 Послушай и напиши, что услышал</p>
     <div class="ex-prompt listen-prompt">${sayButtons(w.ex)}</div>
     <p class="muted center">Слушай сколько угодно раз. Не успеваешь — нажми 🐢</p>
-    <textarea class="answer-input dictation-input" id="answer" rows="2" lang="it"
+    <textarea class="answer-input dictation-input" id="answer" rows="2" lang="${LANG.code}"
               autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"
-              placeholder="Пиши по-итальянски…"></textarea>
+              placeholder="Пиши ${LANG.adv}…"></textarea>
     ${ACCENTS_HTML}
     <button class="btn" id="check">Проверить</button>
     <button class="link-btn" id="give-up">Не могу разобрать — показать</button>`;
@@ -375,11 +376,11 @@ function hear(el, ex, pool, api) {
 function translate(el, ex, pool, api) {
   const w = ex.word;
   el.innerHTML = `
-    <p class="ex-task">✍️ Переведи на итальянский</p>
+    <p class="ex-task">✍️ Переведи ${LANG.to}</p>
     <div class="ex-prompt small">${esc(w.exRu)}</div>
-    <textarea class="answer-input dictation-input" id="answer" rows="2" lang="it"
+    <textarea class="answer-input dictation-input" id="answer" rows="2" lang="${LANG.code}"
               autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"
-              placeholder="По-итальянски…"></textarea>
+              placeholder="${LANG.adv[0].toUpperCase() + LANG.adv.slice(1)}…"></textarea>
     ${ACCENTS_HTML}
     <button class="btn" id="check">Проверить</button>
     <button class="link-btn" id="give-up">Не знаю — показать</button>

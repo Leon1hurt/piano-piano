@@ -1,12 +1,13 @@
 // ============ Экран «Мои слова» ============
+import { LANG, getData } from '../lang.js';
 import { myWords, addMyWord, updateMyWord, removeMyWord } from '../mywords.js';
 import { sayButtons } from '../speech.js';
 import { esc } from './util.js';
 
-const ACCENTS = ['à', 'è', 'é', 'ì', 'ò', 'ù'];
+const ACCENTS = LANG.accents.filter((c) => c !== "'");
 
 export function renderMyWords(el, { back }) {
-  let editing = null; // итальянское слово, которое сейчас редактируем
+  let editing = null; // слово на изучаемом языке, которое сейчас редактируем
   let filter = '';
 
   function draw(message = '') {
@@ -22,18 +23,18 @@ export function renderMyWords(el, { back }) {
       <section class="card">
         <h2>${w ? '✏️ Исправить слово' : '✍️ Новое слово'}</h2>
         <form id="form" class="word-form" autocomplete="off">
-          <label class="field">По-итальянски
-            <input name="it" lang="it" autocapitalize="off" autocorrect="off" spellcheck="false"
-                   placeholder="например: la spiaggia" value="${esc(w?.it)}" required>
+          <label class="field">${LANG.adv[0].toUpperCase() + LANG.adv.slice(1)}
+            <input name="it" lang="${LANG.code}" autocapitalize="off" autocorrect="off" spellcheck="false"
+                   placeholder="например: ${LANG.exampleWord}" value="${esc(w?.it)}" required>
           </label>
           <div class="accents">${ACCENTS.map((c) => `<button type="button" class="accent">${c}</button>`).join('')}</div>
           <label class="field">Перевод
-            <input name="ru" placeholder="пляж" value="${esc(w?.ru)}" required>
+            <input name="ru" placeholder="${LANG.exampleRu}" value="${esc(w?.ru)}" required>
           </label>
           <details class="more" ${w?.ex ? 'open' : ''}>
             <summary>+ Пример (необязательно)</summary>
-            <label class="field">Пример по-итальянски
-              <input name="ex" lang="it" autocapitalize="sentences" placeholder="Andiamo in spiaggia!" value="${esc(w?.ex)}">
+            <label class="field">Пример ${LANG.adv}
+              <input name="ex" lang="${LANG.code}" autocapitalize="sentences" placeholder="${LANG.exampleSentence}" value="${esc(w?.ex)}">
             </label>
             <label class="field">Перевод примера
               <input name="exRu" placeholder="Пойдём на пляж!" value="${esc(w?.exRu)}">
@@ -71,7 +72,7 @@ export function renderMyWords(el, { back }) {
     const form = el.querySelector('#form');
     const itInput = form.elements.it;
 
-    // Кнопки с ударениями — в поле, где курсор (по умолчанию — итальянское слово)
+    // Кнопки особых букв — в поле, где курсор (по умолчанию — само слово)
     let lastIt = itInput;
     [itInput, form.elements.ex].forEach((inp) => inp.addEventListener('focus', () => (lastIt = inp)));
     el.querySelectorAll('.accent').forEach((b) => {

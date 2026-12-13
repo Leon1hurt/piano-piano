@@ -1,0 +1,59 @@
+{
+  "id": "a1/07-fragen",
+  "title": "Вопросы",
+  "titleDe": "Fragen",
+  "emoji": "❓",
+  "grammar": {
+    "title": "Порядок слов: глагол на 2-м месте",
+    "text": [
+      "Главное правило немецкого: в утверждении глагол стоит на ВТОРОМ месте. Heute lerne ich Deutsch. — на первом месте «heute», поэтому ich уходит за глагол.",
+      "В вопросе с вопросительным словом (W-Frage) глагол тоже второй: Wo wohnst du? Was machst du?",
+      "В вопросе «да/нет» глагол выходит на ПЕРВОЕ место: Wohnst du in Berlin? — Ja / Nein."
+    ],
+    "table": {
+      "head": ["Тип", "1-е место", "2-е место", "Дальше"],
+      "rows": [
+        ["утверждение", "Ich", "wohne", "in Moskau."],
+        ["утверждение", "Heute", "lerne", "ich Deutsch."],
+        ["W-вопрос", "Wo", "wohnst", "du?"],
+        ["вопрос да/нет", "Wohnst", "du", "in Berlin?"]
+      ]
+    },
+    "drills": [
+      {"q": "___ wohnst du? — In Moskau.", "a": "Wo", "opts": ["Wo", "Wer", "Was", "Wann"], "ru": "Где ты живёшь? — В Москве."},
+      {"q": "___ ist das? — Das ist mein Onkel.", "a": "Wer", "opts": ["Wer", "Was", "Wie", "Wo"], "ru": "Кто это? — Это мой дядя."},
+      {"q": "Heute ___ ich Deutsch.", "a": "lerne", "opts": ["lerne", "lernst", "lernen", "lernt"], "ru": "Сегодня я учу немецкий.", "hint": "глагол на 2-м месте"},
+      {"q": "___ du Kinder?", "a": "Hast", "opts": ["Hast", "Habe", "Hat", "Haben"], "ru": "У тебя есть дети?", "hint": "вопрос да/нет"},
+      {"q": "___ kommst du nicht? — Ich bin krank.", "a": "Warum", "opts": ["Warum", "Wann", "Woher", "Wie"], "ru": "Почему ты не придёшь? — Я болен."},
+      {"q": "___ kostet das? — Zehn Euro.", "a": "Wie viel", "opts": ["Wie viel", "Wie", "Was", "Wann"], "ru": "Сколько это стоит? — Десять евро."}
+    ]
+  },
+  "words": [
+    {"de": "was", "ru": "что", "ex": "Was machst du?", "exRu": "Что ты делаешь?"},
+    {"de": "wer", "ru": "кто", "ex": "Wer ist das?", "exRu": "Кто это?"},
+    {"de": "wie", "ru": "как", "ex": "Wie ist dein Name?", "exRu": "Как тебя зовут?"},
+    {"de": "wann", "ru": "когда", "ex": "Wann kommst du?", "exRu": "Когда ты придёшь?"},
+    {"de": "warum", "ru": "почему", "ex": "Warum lernst du Deutsch?", "exRu": "Почему ты учишь немецкий?"},
+    {"de": "wie viel", "ru": "сколько", "ex": "Wie viel Zeit hast du?", "exRu": "Сколько у тебя времени?"},
+    {"de": "wohin", "ru": "куда", "ex": "Wohin gehst du?", "exRu": "Куда ты идёшь?"},
+    {"de": "welcher", "ru": "какой, который", "ex": "Welcher Tag ist heute?", "exRu": "Какой сегодня день?"},
+    {"de": "die Frage", "ru": "вопрос", "ex": "Ich habe eine Frage.", "exRu": "У меня есть вопрос."},
+    {"de": "die Antwort", "ru": "ответ", "ex": "Die Antwort ist richtig.", "exRu": "Ответ правильный."},
+    {"de": "fragen", "ru": "спрашивать", "ex": "Darf ich etwas fragen?", "exRu": "Можно спросить?"},
+    {"de": "antworten", "ru": "отвечать", "ex": "Er antwortet nicht.", "exRu": "Он не отвечает."},
+    {"de": "verstehen", "ru": "понимать", "ex": "Ich verstehe dich gut.", "exRu": "Я тебя хорошо понимаю."},
+    {"de": "wissen", "ru": "знать (факт)", "ex": "Ich weiß es nicht.", "exRu": "Я не знаю."},
+    {"de": "sagen", "ru": "говорить, сказать", "ex": "Was sagst du?", "exRu": "Что ты говоришь?"},
+    {"de": "Wie bitte?", "ru": "Простите, как? (переспросить)", "ex": "Wie bitte? Noch einmal, bitte.", "exRu": "Простите? Ещё раз, пожалуйста."},
+    {"de": "noch einmal", "ru": "ещё раз", "ex": "Bitte noch einmal langsam!", "exRu": "Пожалуйста, ещё раз медленно!"},
+    {"de": "langsam", "ru": "медленно", "ex": "Sprechen Sie bitte langsam.", "exRu": "Говорите, пожалуйста, медленно."},
+    {"de": "das Wort", "ru": "слово", "ex": "Was bedeutet das Wort?", "exRu": "Что значит это слово?"},
+    {"de": "bedeuten", "ru": "значить", "ex": "Was bedeutet „Glück“?", "exRu": "Что значит «Glück»?"},
+    {"de": "richtig", "ru": "правильно; правильный", "ex": "Das ist richtig!", "exRu": "Это правильно!"},
+    {"de": "falsch", "ru": "неправильно; неправильный", "ex": "Die Antwort ist falsch.", "exRu": "Ответ неправильный."},
+    {"de": "vielleicht", "ru": "может быть", "ex": "Vielleicht morgen.", "exRu": "Может быть, завтра."},
+    {"de": "aber", "ru": "но", "ex": "Ich bin müde, aber glücklich.", "exRu": "Я устал, но счастлив."},
+    {"de": "oder", "ru": "или", "ex": "Tee oder Kaffee?", "exRu": "Чай или кофе?"},
+    {"de": "und", "ru": "и", "ex": "Ich und du.", "exRu": "Я и ты."}
+  ]
+}

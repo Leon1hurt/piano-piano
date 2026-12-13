@@ -1,0 +1,59 @@
+{
+  "id": "a1/16-uhrzeit",
+  "title": "Который час?",
+  "titleDe": "Die Uhrzeit",
+  "emoji": "⏰",
+  "grammar": {
+    "title": "Время: официально и в разговоре",
+    "text": [
+      "Официально (вокзал, радио) время говорят по 24 часам: 14:30 — vierzehn Uhr dreißig.",
+      "В разговоре — по 12 часам и с «половинами» и «четвертями». Главная ловушка: halb drei — это 2:30 («половина третьего», как в русском!), а не 3:30.",
+      "Viertel nach drei — 3:15 (четверть после трёх), Viertel vor drei — 2:45 (без четверти три), zehn nach drei — 3:10. «Во сколько?» — Um wie viel Uhr? — Um acht."
+    ],
+    "table": {
+      "head": ["Время", "В разговоре", "Официально"],
+      "rows": [
+        ["8:00", "acht (Uhr)", "acht Uhr"],
+        ["8:15", "Viertel nach acht", "acht Uhr fünfzehn"],
+        ["8:30", "halb neun", "acht Uhr dreißig"],
+        ["8:45", "Viertel vor neun", "acht Uhr fünfundvierzig"],
+        ["20:10", "zehn nach acht", "zwanzig Uhr zehn"]
+      ]
+    },
+    "drills": [
+      {"q": "Es ist 7:30. Es ist halb ___.", "a": "acht", "opts": ["acht", "sieben", "neun", "sechs"], "ru": "Сейчас половина восьмого."},
+      {"q": "Der Film beginnt ___ acht Uhr.", "a": "um", "opts": ["um", "am", "im", "in"], "ru": "Фильм начинается в восемь часов."},
+      {"q": "Es ist Viertel ___ zehn. (9:45)", "a": "vor", "opts": ["vor", "nach", "halb", "um"], "ru": "Сейчас без четверти десять."},
+      {"q": "Es ist Viertel ___ zwei. (2:15)", "a": "nach", "opts": ["nach", "vor", "halb", "um"], "ru": "Сейчас четверть третьего."},
+      {"q": "Wie ___ ist es?", "a": "spät", "opts": ["spät", "viel", "lang", "früh"], "ru": "Который час?"},
+      {"q": "Am ___ esse ich zu Mittag.", "a": "Mittag", "opts": ["Mittag", "Nacht", "Morgen früh", "Abendessen"], "ru": "В полдень я обедаю."}
+    ]
+  },
+  "words": [
+    {"de": "die Uhrzeit", "ru": "время (по часам)", "ex": "Welche Uhrzeit passt dir?", "exRu": "Какое время тебе подходит?"},
+    {"de": "Wie spät ist es?", "ru": "Который час?", "ex": "Entschuldigung, wie spät ist es?", "exRu": "Извините, который час?"},
+    {"de": "Uhr", "ru": "час (при указании времени)", "ex": "Es ist drei Uhr.", "exRu": "Три часа."},
+    {"de": "die Stunde", "ru": "час (длительность); урок", "ex": "Ich warte schon eine Stunde.", "exRu": "Я жду уже час."},
+    {"de": "die Minute", "ru": "минута", "ex": "Nur fünf Minuten!", "exRu": "Всего пять минут!"},
+    {"de": "halb", "ru": "половина", "ex": "Es ist halb acht.", "exRu": "Половина восьмого."},
+    {"de": "das Viertel", "ru": "четверть", "ex": "Es ist Viertel nach zwei.", "exRu": "Четверть третьего."},
+    {"de": "nach", "ru": "после; (о времени) … минут после", "ex": "Es ist zehn nach vier.", "exRu": "Десять минут пятого."},
+    {"de": "um", "ru": "в (о времени)", "ex": "Ich komme um sechs.", "exRu": "Я приду в шесть."},
+    {"de": "der Morgen", "ru": "утро", "ex": "Am Morgen trinke ich Kaffee.", "exRu": "Утром я пью кофе."},
+    {"de": "der Vormittag", "ru": "первая половина дня", "ex": "Am Vormittag arbeite ich.", "exRu": "До обеда я работаю."},
+    {"de": "der Mittag", "ru": "полдень", "ex": "Am Mittag habe ich Pause.", "exRu": "В полдень у меня перерыв."},
+    {"de": "der Nachmittag", "ru": "вторая половина дня", "ex": "Am Nachmittag gehe ich spazieren.", "exRu": "Днём я гуляю."},
+    {"de": "der Abend", "ru": "вечер", "ex": "Am Abend lese ich.", "exRu": "Вечером я читаю."},
+    {"de": "die Nacht", "ru": "ночь", "ex": "In der Nacht schlafe ich.", "exRu": "Ночью я сплю."},
+    {"de": "früh", "ru": "рано", "ex": "Es ist noch früh.", "exRu": "Ещё рано."},
+    {"de": "spät", "ru": "поздно", "ex": "Es ist schon spät!", "exRu": "Уже поздно!"},
+    {"de": "pünktlich", "ru": "вовремя, пунктуально", "ex": "Der Zug ist pünktlich.", "exRu": "Поезд вовремя."},
+    {"de": "jetzt", "ru": "сейчас", "ex": "Ich habe jetzt keine Zeit.", "exRu": "У меня сейчас нет времени."},
+    {"de": "gleich", "ru": "сейчас, сразу", "ex": "Ich komme gleich!", "exRu": "Я сейчас приду!"},
+    {"de": "schon", "ru": "уже", "ex": "Bist du schon da?", "exRu": "Ты уже на месте?"},
+    {"de": "noch", "ru": "ещё", "ex": "Ich arbeite noch.", "exRu": "Я ещё работаю."},
+    {"de": "beginnen", "ru": "начинаться, начинать", "ex": "Der Kurs beginnt um neun.", "exRu": "Курс начинается в девять."},
+    {"de": "dauern", "ru": "длиться", "ex": "Wie lange dauert der Film?", "exRu": "Сколько длится фильм?"},
+    {"de": "die Pause", "ru": "перерыв", "ex": "Jetzt machen wir Pause.", "exRu": "Сейчас сделаем перерыв."}
+  ]
+}

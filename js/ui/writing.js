@@ -5,6 +5,7 @@
 // кнопка «Скопировать для проверки ИИ» кладёт в буфер готовый запрос — его вставляешь в чат с Claude.
 // Исправленный вариант можно вставить обратно и сохранить рядом со своим.
 // Черновик сохраняется сам и синхронизируется между устройствами (поле writing в прогрессе).
+import { LANG, getData } from '../lang.js';
 import { loadCourse } from '../content.js';
 import { data, save, lessonsDone, completeLesson } from '../storage.js';
 import { logToday } from '../srs.js';
@@ -18,9 +19,7 @@ let cache = null;
 
 async function loadWriting() {
   if (!cache) {
-    const res = await fetch('data/writing.json');
-    if (!res.ok) throw new Error('Не удалось загрузить задания на письмо');
-    cache = (await res.json()).tasks;
+    cache = (await getData('writing.json')).tasks;
   }
   return cache;
 }
@@ -62,7 +61,7 @@ export function hasAny(text, list) {
 /** Запрос для ИИ: задание, уровень, текст и что именно сделать */
 export function aiPrompt(task, text) {
   return [
-    `Я изучаю итальянский, мой уровень — ${task.level}. Проверь, пожалуйста, мой текст.`,
+    `Я изучаю ${LANG.acc}, мой уровень — ${task.level}. Проверь, пожалуйста, мой текст.`,
     '',
     `Задание: ${task.task}`,
     `План: ${task.plan.join('; ')}.`,
@@ -150,7 +149,7 @@ export function renderWriting(el, task, { close, finished = close }) {
 
     <section class="card">
       <textarea id="essay" class="essay" rows="9" placeholder="Scrivi qui… — пиши здесь"
-        autocapitalize="sentences" autocorrect="off" spellcheck="false" lang="it">${esc(s.text || '')}</textarea>
+        autocapitalize="sentences" autocorrect="off" spellcheck="false" lang="${LANG.code}">${esc(s.text || '')}</textarea>
       ${ACCENTS_HTML}
       <p class="w-count" id="count"></p>
       <ul class="w-check" id="check"></ul>
@@ -165,7 +164,7 @@ export function renderWriting(el, task, { close, finished = close }) {
       <textarea id="prompt" class="essay small" rows="6" readonly hidden></textarea>
       <details class="w-fixed" ${s.fixed ? 'open' : ''}>
         <summary>Вставить исправленный вариант</summary>
-        <textarea id="fixed" class="essay small" rows="6" placeholder="Сюда — исправленный текст от ИИ, чтобы он сохранился рядом с твоим" lang="it">${esc(s.fixed || '')}</textarea>
+        <textarea id="fixed" class="essay small" rows="6" placeholder="Сюда — исправленный текст от ИИ, чтобы он сохранился рядом с твоим" lang="${LANG.code}">${esc(s.fixed || '')}</textarea>
       </details>
     </section>
 

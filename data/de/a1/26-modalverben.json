@@ -1,0 +1,59 @@
+{
+  "id": "a1/26-modalverben",
+  "title": "Могу, должен, хочу",
+  "titleDe": "Modalverben",
+  "emoji": "💪",
+  "grammar": {
+    "title": "Модальные глаголы и «рамка»",
+    "text": [
+      "Модальные глаголы: können (мочь, уметь), müssen (быть должным), wollen (хотеть), dürfen (иметь разрешение), sollen (следует). У них особые формы: ich и er/sie/es совпадают и без окончания — ich kann, er kann.",
+      "С модальным глаголом второй глагол уходит в самый конец предложения в неопределённой форме. Получается «рамка»: Ich kann gut schwimmen. Wir müssen heute arbeiten.",
+      "Внимание: ich will — «я хочу», а не «я буду»! Вежливо — ich möchte. «Нельзя» — nicht dürfen: Hier darf man nicht rauchen."
+    ],
+    "table": {
+      "head": ["Кто", "können", "müssen", "wollen", "dürfen"],
+      "rows": [
+        ["ich", "kann", "muss", "will", "darf"],
+        ["du", "kannst", "musst", "willst", "darfst"],
+        ["er / sie / es", "kann", "muss", "will", "darf"],
+        ["wir", "können", "müssen", "wollen", "dürfen"],
+        ["ihr", "könnt", "müsst", "wollt", "dürft"],
+        ["sie / Sie", "können", "müssen", "wollen", "dürfen"]
+      ]
+    },
+    "drills": [
+      {"q": "Ich ___ gut schwimmen.", "a": "kann", "opts": ["kann", "kannst", "können", "könne"], "ru": "Я хорошо умею плавать."},
+      {"q": "Wir müssen morgen früh ___.", "a": "aufstehen", "opts": ["aufstehen", "stehen auf", "aufsteht", "aufstehe"], "ru": "Завтра нам нужно рано вставать.", "hint": "глагол — в конец"},
+      {"q": "Hier ___ man nicht parken.", "a": "darf", "opts": ["darf", "dürft", "darfst", "dürfen"], "ru": "Здесь нельзя парковаться."},
+      {"q": "___ du mir helfen?", "a": "Kannst", "opts": ["Kannst", "Kann", "Könnt", "Kanst"], "ru": "Ты можешь мне помочь?"},
+      {"q": "Er ___ Arzt werden.", "a": "will", "opts": ["will", "willst", "wollt", "wollen"], "ru": "Он хочет стать врачом."},
+      {"q": "Ihr ___ mehr lernen!", "a": "müsst", "opts": ["müsst", "muss", "müssen", "musst"], "ru": "Вам надо больше учиться!"}
+    ]
+  },
+  "words": [
+    {"de": "können", "ru": "мочь, уметь", "ex": "Kannst du kochen?", "exRu": "Ты умеешь готовить?"},
+    {"de": "müssen", "ru": "быть должным, надо", "ex": "Ich muss jetzt gehen.", "exRu": "Мне надо идти."},
+    {"de": "wollen", "ru": "хотеть", "ex": "Wir wollen nach Berlin fahren.", "exRu": "Мы хотим поехать в Берлин."},
+    {"de": "dürfen", "ru": "иметь разрешение, можно", "ex": "Darf ich hier sitzen?", "exRu": "Можно здесь сесть?"},
+    {"de": "sollen", "ru": "следует, должен (по чужой воле)", "ex": "Der Arzt sagt, ich soll viel schlafen.", "exRu": "Врач говорит, что мне надо много спать."},
+    {"de": "man", "ru": "(безличное) «люди», «можно»", "ex": "Hier darf man nicht rauchen.", "exRu": "Здесь нельзя курить."},
+    {"de": "rauchen", "ru": "курить", "ex": "Rauchen ist hier verboten.", "exRu": "Курение здесь запрещено."},
+    {"de": "parken", "ru": "парковаться", "ex": "Kann man hier parken?", "exRu": "Здесь можно парковаться?"},
+    {"de": "sitzen", "ru": "сидеть", "ex": "Wir sitzen im Garten.", "exRu": "Мы сидим в саду."},
+    {"de": "fotografieren", "ru": "фотографировать", "ex": "Im Museum darf man nicht fotografieren.", "exRu": "В музее нельзя фотографировать."},
+    {"de": "verboten", "ru": "запрещено", "ex": "Das ist verboten!", "exRu": "Это запрещено!"},
+    {"de": "erlaubt", "ru": "разрешено", "ex": "Hunde sind hier erlaubt.", "exRu": "Собакам здесь можно."},
+    {"de": "der Führerschein", "ru": "водительские права", "ex": "Ich mache den Führerschein.", "exRu": "Я получаю права."},
+    {"de": "die Hausaufgabe", "ru": "домашнее задание", "ex": "Ich muss noch Hausaufgaben machen.", "exRu": "Мне ещё нужно сделать домашку."},
+    {"de": "das Formular", "ru": "бланк, анкета", "ex": "Bitte füllen Sie das Formular aus.", "exRu": "Заполните, пожалуйста, бланк."},
+    {"de": "ausfüllen", "ru": "заполнять", "ex": "Ich fülle das Formular aus.", "exRu": "Я заполняю бланк."},
+    {"de": "unterschreiben", "ru": "подписывать", "ex": "Hier müssen Sie unterschreiben.", "exRu": "Здесь Вам нужно расписаться."},
+    {"de": "die Prüfung", "ru": "экзамен", "ex": "Morgen habe ich eine Prüfung.", "exRu": "Завтра у меня экзамен."},
+    {"de": "bestehen", "ru": "сдать (экзамен)", "ex": "Ich will die Prüfung bestehen.", "exRu": "Я хочу сдать экзамен."},
+    {"de": "leider", "ru": "к сожалению", "ex": "Leider kann ich nicht kommen.", "exRu": "К сожалению, я не могу прийти."},
+    {"de": "natürlich", "ru": "конечно", "ex": "Natürlich helfe ich dir!", "exRu": "Конечно, я тебе помогу!"},
+    {"de": "unbedingt", "ru": "обязательно", "ex": "Du musst das unbedingt sehen!", "exRu": "Тебе обязательно надо это увидеть!"},
+    {"de": "sofort", "ru": "сразу, немедленно", "ex": "Komm sofort nach Hause!", "exRu": "Немедленно иди домой!"},
+    {"de": "mehr", "ru": "больше", "ex": "Ich möchte mehr Deutsch sprechen.", "exRu": "Я хочу больше говорить по-немецки."}
+  ]
+}

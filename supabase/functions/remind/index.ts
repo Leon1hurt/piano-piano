@@ -100,14 +100,37 @@ const plural = (n: number, one: string, few: string, many: string) => {
 type Day = { learned?: number; reviewed?: number; session?: boolean };
 const studied = (d?: Day) => Boolean(d && ((d.learned || 0) > 0 || (d.reviewed || 0) > 0 || d.session));
 
-/** Текст напоминания по прогрессу (или null, если сегодня уже занимался) */
-function reminderFor(progress: any, today: string) {
-  if (!progress) return { title: 'Piano piano 🍅', body: 'Пора позаниматься итальянским! Piano piano — потихоньку, но каждый день.', url: './' };
-  const log: Record<string, Day> = progress.log || {};
-  if (studied(log[today])) return null;
+/** SHA-256 в виде hex — так же, как в js/sync.js */
+async function sha256(text: string) {
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
+  return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
+}
+
+/**
+ * Прогресс по обоим языкам. Итальянский лежит под sync_id,
+ * немецкий — под SHA-256('piano-piano-de:' + sync_id) (см. idOf в js/sync.js).
+ * Возвращает список прогрессов (пустой, если ничего нет).
+ */
+async function progressOf(syncId: string | null) {
+  if (!syncId) return [];
+  const ids = [syncId, await sha256(`piano-piano-de:${syncId}`)];
+  const { data } = await db.from('sync').select('data').in('id', ids);
+  return (data || []).map((r: any) => r.data).filter(Boolean);
+}
+
+/** Текст напоминания по прогрессу (или null, если сегодня уже занимался хоть одним языком) */
+function reminderFor(all: any[], today: string) {
+  if (!all.length) return { title: 'Piano piano 🍅', body: 'Пора позаниматься! Piano piano — потихоньку, но каждый день.', url: './' };
+  if (all.some((p) => studied((p.log || {})[today]))) return null;
+  // Серия — самая длинная из языков; слова к повторению — сумма
   let streak = 0;
-  for (let d = addDays(today, -1); studied(log[d]); d = addDays(d, -1)) streak++;
-  const due = Object.values(progress.srs || {}).filter((c: any) => c.due <= today).length;
+  for (const p of all) {
+    const log: Record<string, Day> = p.log || {};
+    let n = 0;
+    for (let d = addDays(today, -1); studied(log[d]); d = addDays(d, -1)) n++;
+    streak = Math.max(streak, n);
+  }
+  const due = all.reduce((sum, p) => sum + Object.values(p.srs || {}).filter((c: any) => c.due <= today).length, 0);
   const dueText = due ? `${due} ${plural(due, 'слово ждёт', 'слова ждут', 'слов ждут')} повторения.` : 'Самое время для нового урока.';
   if (streak > 0) {
     return { title: `🔥 Серия ${streak} ${plural(streak, 'день', 'дня', 'дней')} — не прерывай!`, body: `${dueText} 10 минут — и серия продолжается.`, url: './' };
@@ -124,12 +147,7 @@ async function cron() {
     const target = sub.hour * 60 + sub.minute;
     // Пора: время наступило, сегодня ещё не напоминали, и прошло не больше 3 часов (не будим ночью)
     if (now.minutes < target || now.minutes > target + 180 || sub.last_sent === now.date) continue;
-    let progress = null;
-    if (sub.sync_id) {
-      const { data } = await db.from('sync').select('data').eq('id', sub.sync_id).maybeSingle();
-      progress = data?.data ?? null;
-    }
-    const msg = reminderFor(progress, now.date);
+    const msg = reminderFor(await progressOf(sub.sync_id), now.date);
     if (msg && (await send(sub, msg))) sent++;
     // Отмечаем день в любом случае: напомнили или он уже позанимался
     await db.from('push_subs').update({ last_sent: now.date }).eq('endpoint', sub.endpoint);

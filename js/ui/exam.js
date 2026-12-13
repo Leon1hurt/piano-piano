@@ -7,6 +7,7 @@
 // Во время работы правильные ответы не показываются — только в конце, с разбором ошибок.
 // Порог — 70% за всю работу. Лучший результат сохраняется и синхронизируется (поле exams).
 // Плюс «устный экзамен»: отвечаешь голосом на 5 вопросов, ответы копируются для Claude-экзаменатора.
+import { LANG, getData } from '../lang.js';
 import { loadCourse } from '../content.js';
 import { data, save, lessonsDone } from '../storage.js';
 import { today } from '../srs.js';
@@ -21,9 +22,7 @@ let cache = null;
 
 export async function loadExams() {
   if (!cache) {
-    const res = await fetch('data/exams.json');
-    if (!res.ok) throw new Error('Не удалось загрузить итоговые работы');
-    cache = await res.json();
+    cache = await getData('exams.json');
   }
   return cache;
 }
@@ -237,7 +236,7 @@ export async function runExam(el, exam, { close, finished = close, oral }) {
         <ol class="w-plan">${w.plan.map((p) => `<li>${esc(p)}</li>`).join('')}</ol>
       </section>
       <section class="card">
-        <textarea id="essay" class="essay" rows="10" placeholder="Scrivi qui…" autocapitalize="sentences" autocorrect="off" spellcheck="false" lang="it">${esc(answers.writing)}</textarea>
+        <textarea id="essay" class="essay" rows="10" placeholder="${LANG.write}" autocapitalize="sentences" autocorrect="off" spellcheck="false" lang="${LANG.code}">${esc(answers.writing)}</textarea>
         ${ACCENTS_HTML}
         <p class="w-count" id="count"></p>
       </section>
@@ -296,7 +295,7 @@ export async function runExam(el, exam, { close, finished = close, oral }) {
         <div class="big">${passed ? '🎓' : '📚'}</div>
         <h2>${passed ? `${esc(exam.title)} сдана!` : 'Пока не сдана'}</h2>
         <p class="exam-score">${pct(score)}</p>
-        <p class="muted">${passed ? 'Complimenti! Уровень засчитан.' : `Нужно ${pct(pass)}. Повтори темы с ошибками и попробуй снова — piano piano.`}</p>
+        <p class="muted">${passed ? `${LANG.cheer.congrats[0].toUpperCase() + LANG.cheer.congrats.slice(1)}! Уровень засчитан.` : `Нужно ${pct(pass)}. Повтори темы с ошибками и попробуй снова — piano piano.`}</p>
       </section>
       <section class="card">
         ${bar('Лексика и грамматика', parts.grammar)}
@@ -352,7 +351,7 @@ async function copyPrompt(el, text) {
 /** Запрос для Claude-экзаменатора */
 export function oralPrompt(exam, answers) {
   return [
-    `Ты — доброжелательный экзаменатор по итальянскому. Я сдаю устный экзамен уровня ${exam.level}.`,
+    `Ты — доброжелательный экзаменатор ${LANG.examiner}. Я сдаю устный экзамен уровня ${exam.level}.`,
     'Мои ответы распознаны с голоса, поэтому мелкие ошибки распознавания (знаки препинания, заглавные буквы) не считай.',
     '',
     ...exam.oral.flatMap((q, i) => [`Вопрос ${i + 1}: ${q.q}`, `Мой ответ: ${(answers[i] || '').trim() || '(нет ответа)'}`, '']),
@@ -360,7 +359,7 @@ export function oralPrompt(exam, answers) {
     `1. Оцени каждый ответ: понятно ли, по теме ли, грамматика и словарь для уровня ${exam.level}. Исправь ошибки и объясни их по-русски коротко.`,
     '2. Покажи, как можно было ответить лучше (простыми фразами моего уровня).',
     `3. Поставь итог по шкале: «сдал» / «не сдал» для уровня ${exam.level}.`,
-    '4. Потом продолжи экзамен как разговор: задай мне 3 дополнительных вопроса по-итальянски — по одному, жди мой ответ после каждого.',
+    '4. Потом продолжи экзамен как разговор: задай мне 3 дополнительных вопроса ${LANG.adv} — по одному, жди мой ответ после каждого.',
   ].join('\n');
 }
 
@@ -383,7 +382,7 @@ export function renderOral(el, exam, { close }) {
       <section class="card oral-q">
         <p class="oral-it"><b>${i + 1}. ${esc(q.q)}</b> ${sayButtons(q.q, { small: true })}</p>
         <p class="muted">${esc(q.ru)}</p>
-        <textarea class="essay small" data-i="${i}" rows="3" lang="it" placeholder="La tua risposta…">${esc(answers[i] || '')}</textarea>
+        <textarea class="essay small" data-i="${i}" rows="3" lang="${LANG.code}" placeholder="${LANG.answer}">${esc(answers[i] || '')}</textarea>
         ${mic ? `<button class="btn small secondary oral-mic" data-i="${i}">🎤 Ответить голосом</button>` : ''}
         <p class="mic-hint" id="oh-${i}"></p>
       </section>`).join('')}

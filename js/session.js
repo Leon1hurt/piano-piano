@@ -3,6 +3,7 @@
 //   будни    (35–40 мин): повторение до 40 слов + 1 новый урок + аудирование 5 фраз + перевод 3 фразы + говорение 3 фразы
 //   выходные (1,5–2 ч):   повторение до 80 слов + 3 новых урока + аудирование 10 фраз + перевод 6 фраз + говорение 5 фраз + 1 текст + 1 диалог + 1 письмо
 // Сначала всегда повторение (пока свежая голова), потом новое, в конце — аудирование, перевод и чтение того, что уже знакомо.
+import { LANG } from './lang.js';
 import { loadCourse } from './content.js';
 import { lessonsDone } from './storage.js';
 import { dueCards, isWeekend, todayLog, logToday } from './srs.js';
@@ -91,7 +92,7 @@ export function runSession(el, plan, { exit, onStep }) {
         <h2>Занятие на сегодня выполнено!</h2>
         <p>Повторено слов: <b>${log.reviewed}</b><br>Новых слов: <b>${log.learned}</b>${log.listened ? `<br>Фраз на слух: <b>${log.listened}</b>` : ''}${log.translated ? `<br>Фраз переведено: <b>${log.translated}</b>` : ''}${log.spoken ? `<br>Фраз сказано вслух: <b>${log.spoken}</b>` : ''}${log.read ? `<br>Текстов прочитано: <b>${log.read}</b>` : ''}${log.dialogs ? `<br>Диалогов: <b>${log.dialogs}</b>` : ''}${log.written ? `<br>Текстов написано: <b>${log.written}</b>` : ''}</p>
         <p class="muted" style="margin-top:10px">${
-          plan.kind === 'weekend' ? 'Отличный выходной — buon fine settimana! ☀️' : 'A domani — до завтра! 👋'
+          plan.kind === 'weekend' ? `Отличный выходной — ${LANG.cheer.weekend}! ☀️` : `${LANG.cheer.bye} — до завтра! 👋`
         }</p>
         <button class="btn" id="home">На главную</button>
       </section>
@@ -108,7 +109,7 @@ export function sessionCardHTML(plan) {
     return `
       <section class="card session done">
         <div class="session-head"><span class="pill">✅ Сегодня</span></div>
-        <h2>Занятие выполнено — bravo!</h2>
+        <h2>Занятие выполнено — ${LANG.cheer.bravo.toLowerCase()}!</h2>
         <p>Можно отдохнуть, а можно ещё немного:</p>
         ${plan.lessons.length ? `<button class="btn" id="extra-lesson">Ещё один урок</button>` : ''}
         ${plan.reviews.length ? `<button class="btn secondary" id="extra-review">Повторить ${plan.reviews.length} слов</button>` : ''}

@@ -1,0 +1,58 @@
+{
+  "id": "a1/12-wohnung",
+  "title": "Квартира",
+  "titleDe": "Die Wohnung",
+  "emoji": "🏠",
+  "grammar": {
+    "title": "es gibt — «есть, имеется»",
+    "text": [
+      "Чтобы сказать, что где-то что-то есть, используют es gibt: In der Küche gibt es einen Tisch. — На кухне есть стол.",
+      "es gibt не меняется — ни для единственного, ни для множественного числа: Es gibt zwei Zimmer.",
+      "После es gibt — винительный падеж (Akkusativ): es gibt einen Balkon (der → einen). Отрицание — kein: Es gibt keinen Aufzug."
+    ],
+    "table": {
+      "head": ["Что", "es gibt +", "Нет"],
+      "rows": [
+        ["der Balkon", "einen Balkon", "keinen Balkon"],
+        ["die Küche", "eine Küche", "keine Küche"],
+        ["das Bad", "ein Bad", "kein Bad"],
+        ["мн. ч.", "zwei Zimmer", "keine Zimmer"]
+      ]
+    },
+    "drills": [
+      {"q": "In der Wohnung ___ es drei Zimmer.", "a": "gibt", "opts": ["gibt", "geben", "ist", "sind"], "ru": "В квартире три комнаты."},
+      {"q": "Es gibt ___ Balkon.", "a": "einen", "opts": ["einen", "ein", "eine", "der"], "ru": "Есть балкон.", "hint": "der Balkon"},
+      {"q": "Leider gibt es ___ Garten.", "a": "keinen", "opts": ["keinen", "kein", "keine", "nicht"], "ru": "К сожалению, сада нет.", "hint": "der Garten"},
+      {"q": "Im Bad gibt es ___ Dusche.", "a": "eine", "opts": ["eine", "einen", "ein", "einer"], "ru": "В ванной есть душ.", "hint": "die Dusche"},
+      {"q": "Die Küche ist ___.", "a": "klein", "opts": ["klein", "kleine", "kleiner", "kleines"], "ru": "Кухня маленькая."},
+      {"q": "Wie hoch ist die ___?", "a": "Miete", "opts": ["Miete", "Mieten", "Mieter", "Mietung"], "ru": "Какая квартплата?"}
+    ]
+  },
+  "words": [
+    {"de": "die Wohnung", "ru": "квартира", "ex": "Die Wohnung ist hell.", "exRu": "Квартира светлая."},
+    {"de": "das Haus", "ru": "дом", "ex": "Das Haus hat einen Garten.", "exRu": "У дома есть сад."},
+    {"de": "das Zimmer", "ru": "комната", "ex": "Die Wohnung hat drei Zimmer.", "exRu": "В квартире три комнаты."},
+    {"de": "die Küche", "ru": "кухня", "ex": "Wir essen in der Küche.", "exRu": "Мы едим на кухне."},
+    {"de": "das Bad", "ru": "ванная", "ex": "Das Bad ist klein.", "exRu": "Ванная маленькая."},
+    {"de": "das Schlafzimmer", "ru": "спальня", "ex": "Das Schlafzimmer ist ruhig.", "exRu": "Спальня тихая."},
+    {"de": "das Wohnzimmer", "ru": "гостиная", "ex": "Im Wohnzimmer gibt es ein Sofa.", "exRu": "В гостиной есть диван."},
+    {"de": "der Balkon", "ru": "балкон", "ex": "Es gibt auch einen Balkon.", "exRu": "Есть ещё и балкон."},
+    {"de": "der Garten", "ru": "сад", "ex": "Im Garten spielen die Kinder.", "exRu": "Дети играют в саду."},
+    {"de": "das Sofa", "ru": "диван", "ex": "Das Sofa ist bequem.", "exRu": "Диван удобный."},
+    {"de": "das Bett", "ru": "кровать", "ex": "Das Bett ist zu kurz.", "exRu": "Кровать слишком короткая."},
+    {"de": "der Schrank", "ru": "шкаф", "ex": "Der Schrank ist voll.", "exRu": "Шкаф полный."},
+    {"de": "das Regal", "ru": "полка, стеллаж", "ex": "Die Bücher sind im Regal.", "exRu": "Книги на полке."},
+    {"de": "der Kühlschrank", "ru": "холодильник", "ex": "Der Kühlschrank ist leer.", "exRu": "Холодильник пустой."},
+    {"de": "die Dusche", "ru": "душ", "ex": "Die Dusche ist kaputt.", "exRu": "Душ сломан."},
+    {"de": "der Stock", "ru": "этаж", "ex": "Ich wohne im dritten Stock.", "exRu": "Я живу на четвёртом этаже."},
+    {"de": "die Miete", "ru": "арендная плата", "ex": "Die Miete ist hoch.", "exRu": "Аренда высокая."},
+    {"de": "es gibt", "ru": "есть, имеется", "ex": "Hier gibt es keinen Aufzug.", "exRu": "Здесь нет лифта."},
+    {"de": "der Aufzug", "ru": "лифт", "ex": "Der Aufzug ist dort.", "exRu": "Лифт там."},
+    {"de": "gemütlich", "ru": "уютный", "ex": "Dein Zimmer ist gemütlich.", "exRu": "Твоя комната уютная."},
+    {"de": "ruhig", "ru": "тихий, спокойный", "ex": "Die Straße ist ruhig.", "exRu": "Улица тихая."},
+    {"de": "laut", "ru": "громкий, шумный", "ex": "Die Musik ist zu laut.", "exRu": "Музыка слишком громкая."},
+    {"de": "bequem", "ru": "удобный", "ex": "Der Sessel ist bequem.", "exRu": "Кресло удобное."},
+    {"de": "links", "ru": "слева, налево", "ex": "Das Bad ist links.", "exRu": "Ванная слева."},
+    {"de": "rechts", "ru": "справа, направо", "ex": "Die Küche ist rechts.", "exRu": "Кухня справа."}
+  ]
+}

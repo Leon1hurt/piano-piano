@@ -1,0 +1,61 @@
+{
+  "id": "a1/10-im-cafe",
+  "title": "В кафе",
+  "titleDe": "Im Café",
+  "emoji": "☕",
+  "grammar": {
+    "title": "möchten — «хотел бы»",
+    "text": [
+      "Вежливая просьба в кафе и магазине: Ich möchte einen Kaffee. — Я хотел бы кофе. Это вежливее, чем «ich will» (я хочу).",
+      "У möchten формы для ich и er/sie/es одинаковые: ich möchte, er möchte — без -t на конце!",
+      "Ещё один вежливый оборот: Ich hätte gern einen Tee. — Мне, пожалуйста, чай. После обоих — винительный падеж: einen Kaffee, eine Cola, ein Wasser."
+    ],
+    "table": {
+      "head": ["Кто", "möchten", "Пример"],
+      "rows": [
+        ["ich", "möchte", "Ich möchte bestellen."],
+        ["du", "möchtest", "Was möchtest du?"],
+        ["er / sie / es", "möchte", "Sie möchte einen Tee."],
+        ["wir", "möchten", "Wir möchten zahlen."],
+        ["ihr", "möchtet", "Möchtet ihr Kuchen?"],
+        ["sie / Sie", "möchten", "Was möchten Sie trinken?"]
+      ]
+    },
+    "drills": [
+      {"q": "Ich ___ einen Kaffee, bitte.", "a": "möchte", "opts": ["möchte", "möchtest", "möchtet", "möchten"], "ru": "Я хотел бы кофе, пожалуйста."},
+      {"q": "Was ___ du trinken?", "a": "möchtest", "opts": ["möchtest", "möchte", "möchten", "möchtet"], "ru": "Что ты хочешь пить?"},
+      {"q": "Er möchte ___ Tee.", "a": "einen", "opts": ["einen", "ein", "eine", "einer"], "ru": "Он хотел бы чай.", "hint": "der Tee"},
+      {"q": "Ich hätte ___ ein Stück Kuchen.", "a": "gern", "opts": ["gern", "bitte", "lieber", "gut"], "ru": "Мне, пожалуйста, кусок пирога."},
+      {"q": "Zusammen oder ___?", "a": "getrennt", "opts": ["getrennt", "allein", "zwei", "extra"], "ru": "Вместе или раздельно (платите)?"},
+      {"q": "___ Sie noch etwas?", "a": "Möchten", "opts": ["Möchten", "Möchte", "Möchtest", "Möchtet"], "ru": "Хотите ещё что-нибудь?"}
+    ]
+  },
+  "words": [
+    {"de": "das Café", "ru": "кафе", "ex": "Das Café ist gemütlich.", "exRu": "Кафе уютное."},
+    {"de": "der Kaffee", "ru": "кофе", "ex": "Ein Kaffee mit Milch, bitte.", "exRu": "Кофе с молоком, пожалуйста."},
+    {"de": "der Tee", "ru": "чай", "ex": "Der Tee ist zu heiß.", "exRu": "Чай слишком горячий."},
+    {"de": "der Kuchen", "ru": "пирог, торт", "ex": "Der Kuchen ist hausgemacht.", "exRu": "Пирог домашний."},
+    {"de": "das Stück", "ru": "кусок, штука", "ex": "Ein Stück Kuchen, bitte.", "exRu": "Кусок пирога, пожалуйста."},
+    {"de": "das Brötchen", "ru": "булочка", "ex": "Ich nehme zwei Brötchen.", "exRu": "Я возьму две булочки."},
+    {"de": "die Speisekarte", "ru": "меню", "ex": "Die Speisekarte, bitte!", "exRu": "Меню, пожалуйста!"},
+    {"de": "die Rechnung", "ru": "счёт", "ex": "Die Rechnung, bitte.", "exRu": "Счёт, пожалуйста."},
+    {"de": "bestellen", "ru": "заказывать", "ex": "Wir möchten bestellen.", "exRu": "Мы хотели бы заказать."},
+    {"de": "bezahlen", "ru": "платить", "ex": "Kann ich mit Karte bezahlen?", "exRu": "Можно заплатить картой?"},
+    {"de": "möchten", "ru": "хотел бы", "ex": "Ich möchte einen Tee.", "exRu": "Я хотел бы чай."},
+    {"de": "Ich hätte gern…", "ru": "Мне, пожалуйста… (вежливо)", "ex": "Ich hätte gern ein Wasser.", "exRu": "Мне, пожалуйста, воду."},
+    {"de": "der Kellner", "ru": "официант", "ex": "Der Kellner ist sehr freundlich.", "exRu": "Официант очень дружелюбный."},
+    {"de": "die Kellnerin", "ru": "официантка", "ex": "Die Kellnerin bringt den Kaffee.", "exRu": "Официантка приносит кофе."},
+    {"de": "bringen", "ru": "приносить", "ex": "Bringen Sie mir bitte die Rechnung.", "exRu": "Принесите мне, пожалуйста, счёт."},
+    {"de": "zusammen", "ru": "вместе", "ex": "Zahlen Sie zusammen?", "exRu": "Вы платите вместе?"},
+    {"de": "getrennt", "ru": "раздельно", "ex": "Getrennt, bitte.", "exRu": "Раздельно, пожалуйста."},
+    {"de": "das Trinkgeld", "ru": "чаевые", "ex": "Das ist für Sie — Trinkgeld.", "exRu": "Это Вам — чаевые."},
+    {"de": "Stimmt so!", "ru": "Сдачи не надо!", "ex": "Zehn Euro. Stimmt so!", "exRu": "Десять евро. Сдачи не надо!"},
+    {"de": "der Zucker", "ru": "сахар", "ex": "Tee ohne Zucker, bitte.", "exRu": "Чай без сахара, пожалуйста."},
+    {"de": "mit", "ru": "с", "ex": "Kaffee mit Milch.", "exRu": "Кофе с молоком."},
+    {"de": "ohne", "ru": "без", "ex": "Einen Tee ohne Zucker.", "exRu": "Чай без сахара."},
+    {"de": "das Glas", "ru": "стакан; бокал; стекло", "ex": "Ein Glas Wein, bitte.", "exRu": "Бокал вина, пожалуйста."},
+    {"de": "die Tasse", "ru": "чашка", "ex": "Eine Tasse Tee, bitte.", "exRu": "Чашку чая, пожалуйста."},
+    {"de": "heiß", "ru": "горячий; жаркий", "ex": "Vorsicht, heiß!", "exRu": "Осторожно, горячо!"},
+    {"de": "noch etwas", "ru": "ещё что-нибудь", "ex": "Möchten Sie noch etwas?", "exRu": "Хотите ещё что-нибудь?"}
+  ]
+}

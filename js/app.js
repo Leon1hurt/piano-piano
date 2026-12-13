@@ -2,7 +2,8 @@
 import { getSetting, setSetting, lessonsDone, theorySeen } from './storage.js';
 import { loadCourse } from './content.js';
 import { playCorrect } from './sound.js';
-import { isSupported, italianVoices, voicesReady, sayButtons, speak, setVoice } from './speech.js';
+import { isSupported, langVoices, voicesReady, sayButtons, speak, setVoice } from './speech.js';
+import { LANG, LANGS, setLang } from './lang.js';
 import { esc } from './ui/util.js';
 import { currentStreak, studiedToday, PLANS, planId } from './progress.js';
 import { renderProgress } from './ui/progress.js';
@@ -46,6 +47,15 @@ const tabs = {
 function showSettings() {
   screenEl.innerHTML = `
     <section class="card">
+      <h2>🌍 Какой язык учу</h2>
+      <div class="segmented" id="lang">
+        ${Object.values(LANGS).map((l) => `
+          <button data-lang="${l.code}" class="${l.code === LANG.code ? 'on' : ''}">${l.flag} ${l.name}<small>${l.levels.length ? `до C1 · план ${l.plans.c1.name}` : ''}</small></button>`).join('')}
+      </div>
+      <p class="muted" style="margin-top:10px">У каждого языка свой прогресс, своя серия дней и своё повторение.
+         Код синхронизации — один на оба языка. Язык выбирается на каждом устройстве отдельно.</p>
+    </section>
+    <section class="card">
       <h2>⚙️ Настройки</h2>
       <label class="setting">
         <span>Звуки за ответы<small>«динь» за правильный, низкий звук за ошибку</small></span>
@@ -58,11 +68,11 @@ function showSettings() {
         ${Object.entries(PLANS).map(([id, p]) => `
           <button data-plan="${id}" class="${planId() === id ? 'on' : ''}">${p.name}<small>${p.hint}</small></button>`).join('')}
       </div>
-      <p class="muted" style="margin-top:10px">От плана зависит, иду ли я по графику, на вкладке «Прогресс».</p>
+      <p class="muted" style="margin-top:10px">${LANG.flag} План для языка «${LANG.name}». От плана зависит, иду ли я по графику, на вкладке «Прогресс».</p>
     </section>
     <section class="card" id="sync-card"></section>
     <section class="card" id="push-card"></section>
-    <section class="card" id="voice-card"><h2>🔊 Озвучка</h2><p>Ищу итальянский голос…</p></section>
+    <section class="card" id="voice-card"><h2>🔊 Озвучка</h2><p>Ищу голос для ${LANG.gen}…</p></section>
     <section class="card">
       <h2>💾 Резервная копия</h2>
       <p>Весь прогресс в одном файле: уроки, повторение, серия дней, мои слова, настройки.
@@ -73,6 +83,7 @@ function showSettings() {
       <input type="file" id="import-file" accept="application/json,.json" hidden>
       ${hasBackupBeforeImport() ? '<button class="link-btn" id="undo-import">↩︎ Вернуть прогресс, который был до загрузки</button>' : ''}
     </section>`;
+  screenEl.querySelectorAll('#lang button').forEach((b) => (b.onclick = () => setLang(b.dataset.lang)));
   screenEl.querySelector('#sounds').onchange = (e) => {
     setSetting('sounds', e.target.checked);
     if (e.target.checked) playCorrect(); // сразу дать послушать
@@ -99,11 +110,11 @@ function showSettings() {
 // Сохранить копию: на iPhone — через «Поделиться» (там есть «Сохранить в Файлы»), на Mac — обычная загрузка файла
 async function saveBackup() {
   const json = JSON.stringify(exportData(), null, 1);
-  const name = `piano-piano-${new Date().toISOString().slice(0, 10)}.json`;
+  const name = `${LANG.appId}-${new Date().toISOString().slice(0, 10)}.json`;
   const file = new File([json], name, { type: 'application/json' });
   if (navigator.canShare?.({ files: [file] }) && isIOS) {
     try {
-      await navigator.share({ files: [file], title: 'Piano piano — резервная копия' });
+      await navigator.share({ files: [file], title: `Piano piano ${LANG.flag} — резервная копия` });
       toast('💾 Копия готова');
     } catch (err) {
       if (err.name !== 'AbortError') downloadFile(file);
@@ -142,14 +153,14 @@ async function loadBackup(file) {
 async function renderVoiceSettings(card) {
   await voicesReady();
   if (!card.isConnected) return; // пока ждали голоса, ушли на другую вкладку
-  const voices = italianVoices();
+  const voices = langVoices();
   const help = `
     <details class="voice-help">
-      <summary>Как добавить итальянский голос получше</summary>
-      <p><b>iPhone:</b> Настройки → Универсальный доступ → Устный контент → Голоса → Итальянский →
-         выбери голос (например, Alice или Federica) и скачай версию «Улучшенный».</p>
+      <summary>Как добавить голос для ${LANG.gen} получше</summary>
+      <p><b>iPhone:</b> Настройки → Универсальный доступ → Устный контент → Голоса → ${LANG.name} →
+         выбери голос (например, ${LANG.voiceNames}) и скачай версию «Улучшенный».</p>
       <p><b>Mac:</b> Системные настройки → Универсальный доступ → Устный контент → Системный голос →
-         Управлять голосами… → Итальянский → отметь голос.</p>
+         Управлять голосами… → ${LANG.name} → отметь голос.</p>
       <p>После скачивания перезапусти Piano piano.</p>
     </details>`;
 
@@ -160,7 +171,7 @@ async function renderVoiceSettings(card) {
   if (!voices.length) {
     card.innerHTML = `
       <h2>🔊 Озвучка</h2>
-      <p>На этом устройстве нет итальянского голоса — слова будут звучать с акцентом или не прозвучат совсем.</p>
+      <p>На этом устройстве нет голоса для ${LANG.gen} — слова будут звучать с акцентом или не прозвучат совсем.</p>
       ${help}`;
     return;
   }
@@ -174,11 +185,11 @@ async function renderVoiceSettings(card) {
         ${voices.map((v) => `<option value="${esc(v.name)}" ${v.name === current ? 'selected' : ''}>${esc(v.name)}</option>`).join('')}
       </select>
     </label>
-    <div class="voice-test"><span>Ciao! Come stai?</span> ${sayButtons('Ciao! Come stai?')}</div>
+    <div class="voice-test"><span>${LANG.hello}</span> ${sayButtons(LANG.hello)}</div>
     ${help}`;
   card.querySelector('#voice').onchange = (e) => {
     setVoice(e.target.value);
-    speak('Ciao! Come stai?');
+    speak(LANG.hello);
   };
 }
 
@@ -223,6 +234,9 @@ async function showReviewTab() {
   const course = await loadCourse();
   const due = dueCards(80);
   const st = stats();
+  // Самая ранняя по курсу тема, после которой открывается что-то из списка (тексты, диалоги, письмо)
+  const firstTopic = (list) => esc(list.map((x) => x.topic).filter(Boolean)
+    .sort((a, b) => course.topics.indexOf(a) - course.topics.indexOf(b))[0]?.title || '');
   const fc = forecast(7);
   const max = Math.max(1, ...fc);
   const dayName = (i) => (i === 0 ? 'сег' : i === 1 ? 'завт' : new Date(`${addDays(today(), i)}T12:00`).toLocaleDateString('ru-RU', { weekday: 'short' }));
@@ -266,7 +280,7 @@ async function showReviewTab() {
       ${ready ? '<button class="btn small" data-practice="listening">10 фраз</button>' : ''}
     </section>
     <section class="card my-entry">
-      <div><h2>✍️ Перевод</h2><p>${ready ? 'С русского на итальянский' : 'Появится после первых уроков'}</p></div>
+      <div><h2>✍️ Перевод</h2><p>${ready ? `С русского ${LANG.to}` : 'Появится после первых уроков'}</p></div>
       ${ready ? '<button class="btn small" data-practice="translation">10 фраз</button>' : ''}
     </section>
     <section class="card my-entry">
@@ -281,7 +295,7 @@ async function showReviewTab() {
   const read = texts.filter((x) => x.read).length;
   screenEl.insertAdjacentHTML('beforeend', `
     <section class="card my-entry">
-      <div><h2>📖 Чтение</h2><p>${open ? `Тексты с переводом слов · прочитано ${read} из ${texts.length}` : 'Первый текст — после темы «У меня есть»'}</p></div>
+      <div><h2>📖 Чтение</h2><p>${open ? `Тексты с переводом слов · прочитано ${read} из ${texts.length}` : `Первый текст — после темы «${firstTopic(texts)}»`}</p></div>
       <button class="btn small" id="open-texts">${open ? 'Читать' : 'Открыть'}</button>
     </section>`);
   screenEl.querySelector('#open-texts').onclick = showTexts;
@@ -292,7 +306,7 @@ async function showReviewTab() {
   const dDone = dlgs.filter((x) => x.done).length;
   screenEl.insertAdjacentHTML('beforeend', `
     <section class="card my-entry">
-      <div><h2>💬 Диалоги</h2><p>${dOpen ? `Сценки из жизни · пройдено ${dDone} из ${dlgs.length}` : 'Первый диалог — после темы «Вопросы»'}</p></div>
+      <div><h2>💬 Диалоги</h2><p>${dOpen ? `Сценки из жизни · пройдено ${dDone} из ${dlgs.length}` : `Первый диалог — после темы «${firstTopic(dlgs)}»`}</p></div>
       <button class="btn small" id="open-dialogues">${dOpen ? 'Слушать' : 'Открыть'}</button>
     </section>`);
   screenEl.querySelector('#open-dialogues').onclick = showDialogues;
@@ -303,7 +317,7 @@ async function showReviewTab() {
   const wDone = tasks.filter((x) => x.done).length;
   screenEl.insertAdjacentHTML('beforeend', `
     <section class="card my-entry">
-      <div><h2>📝 Письмо</h2><p>${wOpen ? `Тексты по плану + проверка ИИ · сдано ${wDone} из ${tasks.length}` : 'Первое задание — после темы «У меня есть»'}</p></div>
+      <div><h2>📝 Письмо</h2><p>${wOpen ? `Тексты по плану + проверка ИИ · сдано ${wDone} из ${tasks.length}` : `Первое задание — после темы «${firstTopic(tasks)}»`}</p></div>
       <button class="btn small" id="open-writing">${wOpen ? 'Писать' : 'Открыть'}</button>
     </section>`);
   screenEl.querySelector('#open-writing').onclick = showWritingList;
@@ -504,7 +518,7 @@ window.addEventListener('streak-extended', () => {
   void streakBox.offsetWidth;
   streakBox.classList.add('flash');
   const n = currentStreak();
-  toast(n === 1 ? '🔥 Серия началась! Возвращайся завтра' : `🔥 ${n} ${plural(n, 'день', 'дня', 'дней')} подряд — bravo!`);
+  toast(n === 1 ? '🔥 Серия началась! Возвращайся завтра' : `🔥 ${n} ${plural(n, 'день', 'дня', 'дней')} подряд — ${LANG.bravo}!`);
 });
 
 function toast(text) {
@@ -514,6 +528,17 @@ function toast(text) {
   document.body.append(t);
   setTimeout(() => t.remove(), 3200);
 }
+
+// ---------- Язык в шапке: флажок, по нажатию — переключение ----------
+const langBtn = document.getElementById('lang-switch');
+langBtn.textContent = LANG.flag;
+langBtn.title = `Учу: ${LANG.name.toLowerCase()}. Нажми, чтобы переключить`;
+document.documentElement.dataset.lang = LANG.code;
+langBtn.onclick = () => {
+  const other = Object.values(LANGS).find((l) => l.code !== LANG.code);
+  if (app.classList.contains('in-lesson')) return; // не посреди урока
+  if (confirm(`Переключиться на язык «${other.name}» ${other.flag}?\nПрогресс каждого языка сохраняется отдельно.`)) setLang(other.code);
+};
 
 // ---------- Старт ----------
 history.scrollRestoration = 'manual'; // при открытии всегда начинаем сверху

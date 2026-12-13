@@ -9,6 +9,7 @@
 // Говорение (mode 'speaking'):
 //   speak     — фраза → говоришь вслух (распознавание или запись себя).
 // Всё звучит только по нажатию 🔊 / 🐢. Жизней нет. Ошибся — задание вернётся в конце.
+import { LANG } from '../lang.js';
 import { loadCourse } from '../content.js';
 import { lessonsDone } from '../storage.js';
 import { myWords } from '../mywords.js';
@@ -44,12 +45,12 @@ const MODES = {
   translation: {
     icon: '✍️', title: 'Перевод', log: 'translated',
     type: (i, w) => (i % 3 === 2 && canBuild(w) ? 'build' : 'translate'),
-    done: 'Перевод — лучший способ заговорить. Bravo!',
+    done: `Перевод — лучший способ заговорить. ${LANG.cheer.bravo}!`,
   },
   speaking: {
     icon: '🗣️', title: 'Говорение', log: 'spoken',
     type: () => 'speak',
-    done: 'Чем больше говоришь вслух, тем легче потом в разговоре. Bravo!',
+    done: `Чем больше говоришь вслух, тем легче потом в разговоре. ${LANG.cheer.bravo}!`,
   },
 };
 

@@ -1,0 +1,59 @@
+{
+  "id": "a0/03-ich-bin",
+  "title": "Кто я",
+  "titleDe": "Wer bin ich?",
+  "emoji": "🙋",
+  "grammar": {
+    "title": "Глагол sein — «быть»",
+    "text": [
+      "В русском «быть» в настоящем времени часто пропускают: «Я — студент». В немецком глагол обязателен: Ich bin Student.",
+      "sein — неправильный глагол, его формы нужно просто запомнить. Обрати внимание: sie (она), sie (они) и Sie (Вы) пишутся почти одинаково — помогает форма глагола и большая буква у Sie.",
+      "Профессию и национальность говорят без артикля: Ich bin Lehrerin. Er ist Russe."
+    ],
+    "table": {
+      "head": ["Кто", "sein", "Пример"],
+      "rows": [
+        ["ich — я", "bin", "Ich bin David."],
+        ["du — ты", "bist", "Du bist nett."],
+        ["er / sie / es — он / она / оно", "ist", "Sie ist Ärztin."],
+        ["wir — мы", "sind", "Wir sind Freunde."],
+        ["ihr — вы (несколько)", "seid", "Ihr seid toll!"],
+        ["sie / Sie — они / Вы", "sind", "Sind Sie Herr Weber?"]
+      ]
+    },
+    "drills": [
+      {"q": "Ich ___ David.", "a": "bin", "opts": ["bin", "bist", "ist", "sind"], "ru": "Я Давид."},
+      {"q": "Woher ___ du?", "a": "kommst", "opts": ["kommst", "komme", "kommt", "kommen"], "ru": "Откуда ты?"},
+      {"q": "Anna ___ Lehrerin.", "a": "ist", "opts": ["ist", "bist", "sind", "seid"], "ru": "Анна — учительница."},
+      {"q": "Wir ___ aus Russland.", "a": "sind", "opts": ["sind", "seid", "ist", "bin"], "ru": "Мы из России."},
+      {"q": "Ihr ___ sehr nett!", "a": "seid", "opts": ["seid", "sind", "ist", "bist"], "ru": "Вы (ребята) очень милые!"},
+      {"q": "Wie ___ du?", "a": "heißt", "opts": ["heißt", "heiße", "heißen", "heiß"], "ru": "Как тебя зовут?"}
+    ]
+  },
+  "words": [
+    {"de": "ich", "ru": "я", "ex": "Ich bin David.", "exRu": "Я Давид."},
+    {"de": "du", "ru": "ты", "ex": "Du bist sehr nett.", "exRu": "Ты очень милый."},
+    {"de": "er", "ru": "он", "ex": "Er ist mein Freund.", "exRu": "Он мой друг."},
+    {"de": "sie", "ru": "она; они", "ex": "Sie ist aus Wien.", "exRu": "Она из Вены."},
+    {"de": "wir", "ru": "мы", "ex": "Wir sind Freunde.", "exRu": "Мы друзья."},
+    {"de": "ihr", "ru": "вы (несколько человек на «ты»)", "ex": "Ihr seid toll!", "exRu": "Вы классные!"},
+    {"de": "Sie", "ru": "Вы (вежливо)", "ex": "Sind Sie Herr Weber?", "exRu": "Вы господин Вебер?"},
+    {"de": "sein", "ru": "быть", "ex": "Ich bin Student.", "exRu": "Я студент."},
+    {"de": "heißen", "ru": "называться; меня зовут…", "ex": "Ich heiße Anna.", "exRu": "Меня зовут Анна."},
+    {"de": "Wie heißt du?", "ru": "Как тебя зовут?", "ex": "Hallo! Wie heißt du?", "exRu": "Привет! Как тебя зовут?"},
+    {"de": "der Name", "ru": "имя; фамилия", "ex": "Mein Name ist Max Bauer.", "exRu": "Меня зовут Макс Бауэр."},
+    {"de": "kommen", "ru": "приходить; быть родом", "ex": "Ich komme aus Moskau.", "exRu": "Я из Москвы."},
+    {"de": "aus", "ru": "из", "ex": "Sie kommt aus Österreich.", "exRu": "Она из Австрии."},
+    {"de": "woher", "ru": "откуда", "ex": "Woher kommst du?", "exRu": "Откуда ты?"},
+    {"de": "wohnen", "ru": "жить (где-то)", "ex": "Ich wohne in Moskau.", "exRu": "Я живу в Москве."},
+    {"de": "wo", "ru": "где", "ex": "Wo wohnst du?", "exRu": "Где ты живёшь?"},
+    {"de": "in", "ru": "в", "ex": "Er wohnt in Berlin.", "exRu": "Он живёт в Берлине."},
+    {"de": "Deutschland", "ru": "Германия", "ex": "Deutschland ist groß.", "exRu": "Германия большая."},
+    {"de": "Russland", "ru": "Россия", "ex": "Ich komme aus Russland.", "exRu": "Я из России."},
+    {"de": "Deutsch", "ru": "немецкий язык", "ex": "Ich lerne Deutsch.", "exRu": "Я учу немецкий."},
+    {"de": "Russisch", "ru": "русский язык", "ex": "Sprichst du Russisch?", "exRu": "Ты говоришь по-русски?"},
+    {"de": "sprechen", "ru": "говорить", "ex": "Ich spreche ein bisschen Deutsch.", "exRu": "Я немного говорю по-немецки."},
+    {"de": "lernen", "ru": "учить, учиться", "ex": "Wir lernen zusammen.", "exRu": "Мы учимся вместе."},
+    {"de": "freut mich", "ru": "очень приятно", "ex": "Ich bin Lena. — Freut mich!", "exRu": "Я Лена. — Очень приятно!"}
+  ]
+}

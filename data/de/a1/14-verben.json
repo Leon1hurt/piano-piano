@@ -1,0 +1,60 @@
+{
+  "id": "a1/14-verben",
+  "title": "Глаголы: настоящее время",
+  "titleDe": "Verben im Präsens",
+  "emoji": "⚽",
+  "grammar": {
+    "title": "Präsens правильных глаголов",
+    "text": [
+      "У немецкого глагола есть основа и окончание -en: spiel-en, mach-en, wohn-en. В настоящем времени к основе добавляют окончания: -e, -st, -t, -en, -t, -en.",
+      "Формы для wir и sie/Sie совпадают с неопределённой формой: wir spielen, sie spielen.",
+      "Если основа кончается на -t или -d, перед -st и -t вставляют -e-, чтобы было легче произносить: du arbeitest, er arbeitet. Если на -s, -ß, -z — у du просто -t: du tanzt, du reist."
+    ],
+    "table": {
+      "head": ["Кто", "spielen", "arbeiten", "tanzen"],
+      "rows": [
+        ["ich", "spiele", "arbeite", "tanze"],
+        ["du", "spielst", "arbeitest", "tanzt"],
+        ["er / sie / es", "spielt", "arbeitet", "tanzt"],
+        ["wir", "spielen", "arbeiten", "tanzen"],
+        ["ihr", "spielt", "arbeitet", "tanzt"],
+        ["sie / Sie", "spielen", "arbeiten", "tanzen"]
+      ]
+    },
+    "drills": [
+      {"q": "Ich ___ gern Tennis.", "a": "spiele", "opts": ["spiele", "spielst", "spielt", "spielen"], "ru": "Я люблю играть в теннис."},
+      {"q": "Was ___ du heute?", "a": "machst", "opts": ["machst", "macht", "mache", "machen"], "ru": "Что ты сегодня делаешь?"},
+      {"q": "Er ___ in einer Bank.", "a": "arbeitet", "opts": ["arbeitet", "arbeit", "arbeitt", "arbeiten"], "ru": "Он работает в банке.", "hint": "основа на -t"},
+      {"q": "Wir ___ Musik.", "a": "hören", "opts": ["hören", "hört", "hörst", "höre"], "ru": "Мы слушаем музыку."},
+      {"q": "___ ihr gern?", "a": "Tanzt", "opts": ["Tanzt", "Tanzen", "Tanzest", "Tanze"], "ru": "Вы любите танцевать?"},
+      {"q": "Du ___ sehr gut!", "a": "kochst", "opts": ["kochst", "kocht", "koche", "kochen"], "ru": "Ты очень хорошо готовишь!"}
+    ]
+  },
+  "words": [
+    {"de": "spielen", "ru": "играть", "ex": "Die Kinder spielen im Park.", "exRu": "Дети играют в парке."},
+    {"de": "machen", "ru": "делать", "ex": "Was machst du am Abend?", "exRu": "Что ты делаешь вечером?"},
+    {"de": "arbeiten", "ru": "работать", "ex": "Ich arbeite in Moskau.", "exRu": "Я работаю в Москве."},
+    {"de": "kochen", "ru": "готовить (еду)", "ex": "Mein Vater kocht gut.", "exRu": "Мой отец хорошо готовит."},
+    {"de": "hören", "ru": "слушать; слышать", "ex": "Ich höre gern Musik.", "exRu": "Я люблю слушать музыку."},
+    {"de": "reisen", "ru": "путешествовать", "ex": "Wir reisen im Sommer.", "exRu": "Мы путешествуем летом."},
+    {"de": "tanzen", "ru": "танцевать", "ex": "Tanzt du gern?", "exRu": "Ты любишь танцевать?"},
+    {"de": "singen", "ru": "петь", "ex": "Sie singt sehr schön.", "exRu": "Она очень красиво поёт."},
+    {"de": "schwimmen", "ru": "плавать", "ex": "Im Sommer schwimme ich viel.", "exRu": "Летом я много плаваю."},
+    {"de": "malen", "ru": "рисовать (красками)", "ex": "Das Kind malt ein Haus.", "exRu": "Ребёнок рисует дом."},
+    {"de": "warten", "ru": "ждать", "ex": "Ich warte auf den Bus.", "exRu": "Я жду автобус."},
+    {"de": "öffnen", "ru": "открывать", "ex": "Die Bank öffnet um neun.", "exRu": "Банк открывается в девять."},
+    {"de": "glauben", "ru": "верить; думать", "ex": "Ich glaube, er kommt nicht.", "exRu": "Думаю, он не придёт."},
+    {"de": "lieben", "ru": "любить", "ex": "Ich liebe dich.", "exRu": "Я тебя люблю."},
+    {"de": "besuchen", "ru": "навещать, посещать", "ex": "Wir besuchen die Oma.", "exRu": "Мы навещаем бабушку."},
+    {"de": "zeigen", "ru": "показывать", "ex": "Zeig mal dein Foto!", "exRu": "Покажи-ка своё фото!"},
+    {"de": "bleiben", "ru": "оставаться", "ex": "Heute bleibe ich zu Hause.", "exRu": "Сегодня я останусь дома."},
+    {"de": "gehen", "ru": "идти, ходить", "ex": "Wir gehen nach Hause.", "exRu": "Мы идём домой."},
+    {"de": "schreiben", "ru": "писать", "ex": "Ich schreibe eine E-Mail.", "exRu": "Я пишу электронное письмо."},
+    {"de": "studieren", "ru": "учиться (в вузе)", "ex": "Sie studiert Medizin.", "exRu": "Она учится на медицинском."},
+    {"de": "telefonieren", "ru": "говорить по телефону", "ex": "Er telefoniert mit seiner Mutter.", "exRu": "Он говорит по телефону с мамой."},
+    {"de": "wandern", "ru": "ходить в походы", "ex": "Am Wochenende wandern wir.", "exRu": "В выходные мы ходим в поход."},
+    {"de": "kennen", "ru": "знать (кого-то, что-то)", "ex": "Kennst du Berlin?", "exRu": "Ты знаешь Берлин?"},
+    {"de": "zu Hause", "ru": "дома", "ex": "Bist du zu Hause?", "exRu": "Ты дома?"},
+    {"de": "nach Hause", "ru": "домой", "ex": "Ich gehe jetzt nach Hause.", "exRu": "Я сейчас иду домой."}
+  ]
+}

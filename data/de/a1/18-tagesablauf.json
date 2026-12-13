@@ -1,0 +1,58 @@
+{
+  "id": "a1/18-tagesablauf",
+  "title": "Мой день",
+  "titleDe": "Mein Tag",
+  "emoji": "🌅",
+  "grammar": {
+    "title": "Отделяемые приставки",
+    "text": [
+      "У многих глаголов есть приставка, которая «отрывается» и уходит в самый конец предложения: aufstehen → Ich stehe um sieben auf.",
+      "Отделяемые приставки обычно ударные и похожи на отдельные слова: auf-, an-, ein-, aus-, mit-, fern-, zu-, ab-, zurück-.",
+      "Глагол без приставки — на своём 2-м месте, приставка — в конце: Er ruft seine Mutter an. Вместе пишутся только в неопределённой форме: anrufen, einkaufen."
+    ],
+    "table": {
+      "head": ["Глагол", "Пример", "Перевод"],
+      "rows": [
+        ["aufstehen", "Ich stehe früh auf.", "Я встаю рано."],
+        ["einkaufen", "Wir kaufen am Samstag ein.", "Мы делаем покупки в субботу."],
+        ["anrufen", "Er ruft mich an.", "Он мне звонит."],
+        ["fernsehen", "Sie sieht am Abend fern.", "Вечером она смотрит телевизор."]
+      ]
+    },
+    "drills": [
+      {"q": "Ich stehe um sechs Uhr ___.", "a": "auf", "opts": ["auf", "an", "ein", "aus"], "ru": "Я встаю в шесть часов.", "hint": "aufstehen"},
+      {"q": "Am Samstag ___ wir ein.", "a": "kaufen", "opts": ["kaufen", "einkaufen", "kauft", "kaufe"], "ru": "В субботу мы делаем покупки."},
+      {"q": "Ruf mich morgen ___!", "a": "an", "opts": ["an", "auf", "mit", "zu"], "ru": "Позвони мне завтра!", "hint": "anrufen"},
+      {"q": "Der Film fängt um acht ___.", "a": "an", "opts": ["an", "auf", "ab", "aus"], "ru": "Фильм начинается в восемь.", "hint": "anfangen"},
+      {"q": "Kommst du ___? — Ja, gern!", "a": "mit", "opts": ["mit", "an", "auf", "zu"], "ru": "Пойдёшь со мной? — Да, с удовольствием!", "hint": "mitkommen"},
+      {"q": "Zuerst frühstücke ich, ___ gehe ich zur Arbeit.", "a": "dann", "opts": ["dann", "zuerst", "nie", "gestern"], "ru": "Сначала я завтракаю, потом иду на работу."}
+    ]
+  },
+  "words": [
+    {"de": "aufstehen", "ru": "вставать", "ex": "Ich stehe um sieben Uhr auf.", "exRu": "Я встаю в семь часов."},
+    {"de": "aufwachen", "ru": "просыпаться", "ex": "Ich wache früh auf.", "exRu": "Я просыпаюсь рано."},
+    {"de": "frühstücken", "ru": "завтракать", "ex": "Wir frühstücken zusammen.", "exRu": "Мы завтракаем вместе."},
+    {"de": "das Frühstück", "ru": "завтрак", "ex": "Das Frühstück ist fertig!", "exRu": "Завтрак готов!"},
+    {"de": "das Mittagessen", "ru": "обед", "ex": "Was gibt es zum Mittagessen?", "exRu": "Что на обед?"},
+    {"de": "das Abendessen", "ru": "ужин", "ex": "Das Abendessen ist um sieben.", "exRu": "Ужин в семь."},
+    {"de": "anrufen", "ru": "звонить (по телефону)", "ex": "Ich rufe dich später an.", "exRu": "Я позвоню тебе позже."},
+    {"de": "einkaufen", "ru": "делать покупки", "ex": "Ich kaufe im Supermarkt ein.", "exRu": "Я делаю покупки в супермаркете."},
+    {"de": "fernsehen", "ru": "смотреть телевизор", "ex": "Am Abend sehen wir fern.", "exRu": "Вечером мы смотрим телевизор."},
+    {"de": "anfangen", "ru": "начинать(ся)", "ex": "Die Arbeit fängt um neun an.", "exRu": "Работа начинается в девять."},
+    {"de": "aufräumen", "ru": "убирать (наводить порядок)", "ex": "Ich räume mein Zimmer auf.", "exRu": "Я убираю свою комнату."},
+    {"de": "mitkommen", "ru": "пойти вместе", "ex": "Kommst du mit ins Kino?", "exRu": "Пойдёшь со мной в кино?"},
+    {"de": "ankommen", "ru": "прибывать", "ex": "Der Zug kommt um zehn an.", "exRu": "Поезд прибывает в десять."},
+    {"de": "abholen", "ru": "забирать (кого-то)", "ex": "Ich hole dich am Bahnhof ab.", "exRu": "Я заберу тебя на вокзале."},
+    {"de": "einschlafen", "ru": "засыпать", "ex": "Ich schlafe schnell ein.", "exRu": "Я быстро засыпаю."},
+    {"de": "zurückkommen", "ru": "возвращаться", "ex": "Wann kommst du zurück?", "exRu": "Когда ты вернёшься?"},
+    {"de": "zuerst", "ru": "сначала", "ex": "Zuerst trinke ich Kaffee.", "exRu": "Сначала я пью кофе."},
+    {"de": "dann", "ru": "потом, затем", "ex": "Dann gehe ich zur Arbeit.", "exRu": "Потом я иду на работу."},
+    {"de": "danach", "ru": "после этого", "ex": "Danach lese ich ein Buch.", "exRu": "После этого я читаю книгу."},
+    {"de": "später", "ru": "позже", "ex": "Bis später!", "exRu": "До скорого!"},
+    {"de": "immer", "ru": "всегда", "ex": "Ich trinke immer Tee.", "exRu": "Я всегда пью чай."},
+    {"de": "oft", "ru": "часто", "ex": "Wir kochen oft zusammen.", "exRu": "Мы часто готовим вместе."},
+    {"de": "manchmal", "ru": "иногда", "ex": "Manchmal sehe ich fern.", "exRu": "Иногда я смотрю телевизор."},
+    {"de": "nie", "ru": "никогда", "ex": "Ich frühstücke nie.", "exRu": "Я никогда не завтракаю."},
+    {"de": "müde", "ru": "усталый", "ex": "Am Abend bin ich müde.", "exRu": "Вечером я устаю."}
+  ]
+}

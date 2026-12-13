@@ -1,0 +1,59 @@
+{
+  "id": "a1/21-koerper",
+  "title": "Тело и здоровье",
+  "titleDe": "Körper und Gesundheit",
+  "emoji": "🩺",
+  "grammar": {
+    "title": "Повелительное наклонение (Imperativ)",
+    "text": [
+      "Просьба на «Вы» — глагол на первом месте и Sie после него: Nehmen Sie die Tablette! Kommen Sie bitte!",
+      "Просьба на «ты» — форма du без -st и без du: du kommst → Komm! du trinkst → Trink viel Wasser! Глаголы с e → i сохраняют i: du nimmst → Nimm! du isst → Iss!",
+      "Глаголы с a → ä в просьбе умлаут теряют: du schläfst → Schlaf gut! Отделяемая приставка — в конце: Ruf mich an! bitte смягчает просьбу: Komm bitte!"
+    ],
+    "table": {
+      "head": ["Глагол", "на «ты»", "на «Вы»"],
+      "rows": [
+        ["kommen", "Komm!", "Kommen Sie!"],
+        ["trinken", "Trink!", "Trinken Sie!"],
+        ["nehmen", "Nimm!", "Nehmen Sie!"],
+        ["schlafen", "Schlaf!", "Schlafen Sie!"],
+        ["sein", "Sei ruhig!", "Seien Sie ruhig!"]
+      ]
+    },
+    "drills": [
+      {"q": "___ Sie die Tablette dreimal am Tag!", "a": "Nehmen", "opts": ["Nehmen", "Nimm", "Nehmt", "Nimmst"], "ru": "Принимайте таблетку три раза в день!"},
+      {"q": "___ viel Wasser, Max!", "a": "Trink", "opts": ["Trink", "Trinkst", "Trinken Sie", "Trinkt"], "ru": "Пей много воды, Макс!"},
+      {"q": "___ das Medikament!", "a": "Nimm", "opts": ["Nimm", "Nehm", "Nimmst", "Nehme"], "ru": "Прими лекарство!", "hint": "на «ты», nehmen"},
+      {"q": "Mein Kopf ___ weh.", "a": "tut", "opts": ["tut", "tun", "ist", "hat"], "ru": "У меня болит голова."},
+      {"q": "Mir tun die Füße ___.", "a": "weh", "opts": ["weh", "krank", "schlecht", "Schmerzen"], "ru": "У меня болят ноги."},
+      {"q": "___ gut, mein Schatz!", "a": "Schlaf", "opts": ["Schlaf", "Schläf", "Schläfst", "Schlafen"], "ru": "Спи сладко, дорогой!", "hint": "без умлаута"}
+    ]
+  },
+  "words": [
+    {"de": "der Körper", "ru": "тело", "ex": "Sport ist gut für den Körper.", "exRu": "Спорт полезен для тела."},
+    {"de": "der Kopf", "ru": "голова", "ex": "Mein Kopf tut weh.", "exRu": "У меня болит голова."},
+    {"de": "das Auge", "ru": "глаз", "ex": "Sie hat blaue Augen.", "exRu": "У неё голубые глаза."},
+    {"de": "das Ohr", "ru": "ухо", "ex": "Mein Ohr tut weh.", "exRu": "У меня болит ухо."},
+    {"de": "die Nase", "ru": "нос", "ex": "Meine Nase läuft.", "exRu": "У меня насморк."},
+    {"de": "der Mund", "ru": "рот", "ex": "Mach den Mund auf!", "exRu": "Открой рот!"},
+    {"de": "der Zahn", "ru": "зуб", "ex": "Ich habe Zahnschmerzen.", "exRu": "У меня болит зуб."},
+    {"de": "der Hals", "ru": "горло; шея", "ex": "Mein Hals tut weh.", "exRu": "У меня болит горло."},
+    {"de": "der Arm", "ru": "рука (от плеча)", "ex": "Mein Arm ist gebrochen.", "exRu": "У меня сломана рука."},
+    {"de": "die Hand", "ru": "рука (кисть)", "ex": "Gib mir die Hand!", "exRu": "Дай мне руку!"},
+    {"de": "der Finger", "ru": "палец", "ex": "Die Hand hat fünf Finger.", "exRu": "На руке пять пальцев."},
+    {"de": "der Bauch", "ru": "живот", "ex": "Ich habe Bauchschmerzen.", "exRu": "У меня болит живот."},
+    {"de": "der Rücken", "ru": "спина", "ex": "Mein Rücken tut weh.", "exRu": "У меня болит спина."},
+    {"de": "das Bein", "ru": "нога", "ex": "Sie hat lange Beine.", "exRu": "У неё длинные ноги."},
+    {"de": "der Fuß", "ru": "ступня, нога", "ex": "Mein Fuß tut weh.", "exRu": "У меня болит нога."},
+    {"de": "wehtun", "ru": "болеть (о части тела)", "ex": "Was tut dir weh?", "exRu": "Что у тебя болит?"},
+    {"de": "die Schmerzen", "ru": "боли", "ex": "Haben Sie Schmerzen?", "exRu": "У Вас есть боли?"},
+    {"de": "krank", "ru": "больной", "ex": "Ich bin krank.", "exRu": "Я болен."},
+    {"de": "gesund", "ru": "здоровый; полезный", "ex": "Obst ist gesund.", "exRu": "Фрукты полезны."},
+    {"de": "das Fieber", "ru": "температура, жар", "ex": "Das Kind hat Fieber.", "exRu": "У ребёнка температура."},
+    {"de": "die Erkältung", "ru": "простуда", "ex": "Ich habe eine Erkältung.", "exRu": "Я простудился."},
+    {"de": "die Tablette", "ru": "таблетка", "ex": "Nehmen Sie eine Tablette.", "exRu": "Примите таблетку."},
+    {"de": "das Medikament", "ru": "лекарство", "ex": "Das Medikament hilft.", "exRu": "Лекарство помогает."},
+    {"de": "die Arztpraxis", "ru": "приёмная врача", "ex": "Die Arztpraxis ist im ersten Stock.", "exRu": "Приёмная врача на втором этаже."},
+    {"de": "Gute Besserung!", "ru": "Выздоравливай(те)!", "ex": "Du bist krank? Gute Besserung!", "exRu": "Ты болеешь? Выздоравливай!"}
+  ]
+}

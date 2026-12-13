@@ -1,0 +1,59 @@
+{
+  "id": "a1/20-arbeit",
+  "title": "Работа и профессии",
+  "titleDe": "Arbeit und Beruf",
+  "emoji": "💼",
+  "grammar": {
+    "title": "Профессии: мужской и женский род",
+    "text": [
+      "Почти у каждой профессии есть женская форма на -in: der Lehrer → die Lehrerin, der Student → die Studentin. Во множественном числе: die Lehrerinnen (-nnen).",
+      "Иногда добавляется умлаут: der Arzt → die Ärztin, der Koch → die Köchin.",
+      "Профессию называют без артикля: Ich bin Ingenieur. Sie ist Ärztin. Вопрос: Was bist du von Beruf? — Кем ты работаешь?"
+    ],
+    "table": {
+      "head": ["Он", "Она", "Перевод"],
+      "rows": [
+        ["der Lehrer", "die Lehrerin", "учитель"],
+        ["der Arzt", "die Ärztin", "врач"],
+        ["der Koch", "die Köchin", "повар"],
+        ["der Verkäufer", "die Verkäuferin", "продавец"],
+        ["der Kollege", "die Kollegin", "коллега"]
+      ]
+    },
+    "drills": [
+      {"q": "Anna ist ___.", "a": "Lehrerin", "opts": ["Lehrerin", "Lehrer", "eine Lehrer", "die Lehrer"], "ru": "Анна — учительница."},
+      {"q": "Meine Mutter ist ___.", "a": "Ärztin", "opts": ["Ärztin", "Arztin", "Arzt", "Ärzte"], "ru": "Моя мама — врач."},
+      {"q": "Was bist du von ___?", "a": "Beruf", "opts": ["Beruf", "Arbeit", "Job", "Firma"], "ru": "Кем ты работаешь?"},
+      {"q": "Er arbeitet ___ Koch in einem Hotel.", "a": "als", "opts": ["als", "wie", "von", "für"], "ru": "Он работает поваром в гостинице."},
+      {"q": "Das ist meine ___ Lena.", "a": "Kollegin", "opts": ["Kollegin", "Kollege", "Kollegen", "Kolleginnen"], "ru": "Это моя коллега Лена."},
+      {"q": "Sie ___ bei einer Firma in Hamburg.", "a": "arbeitet", "opts": ["arbeitet", "arbeit", "arbeiten", "arbeitest"], "ru": "Она работает в фирме в Гамбурге."}
+    ]
+  },
+  "words": [
+    {"de": "die Arbeit", "ru": "работа", "ex": "Die Arbeit macht Spaß.", "exRu": "Работа приносит удовольствие."},
+    {"de": "der Beruf", "ru": "профессия", "ex": "Was bist du von Beruf?", "exRu": "Кем ты работаешь?"},
+    {"de": "der Job", "ru": "работа (разг.), подработка", "ex": "Ich suche einen Job.", "exRu": "Я ищу работу."},
+    {"de": "der Lehrer", "ru": "учитель", "ex": "Der Lehrer erklärt gut.", "exRu": "Учитель хорошо объясняет."},
+    {"de": "die Lehrerin", "ru": "учительница", "ex": "Meine Lehrerin ist sehr nett.", "exRu": "Моя учительница очень милая."},
+    {"de": "der Arzt", "ru": "врач", "ex": "Ich gehe zum Arzt.", "exRu": "Я иду к врачу."},
+    {"de": "die Ärztin", "ru": "врач (женщина)", "ex": "Sie ist Ärztin.", "exRu": "Она врач."},
+    {"de": "der Ingenieur", "ru": "инженер", "ex": "Mein Bruder ist Ingenieur.", "exRu": "Мой брат — инженер."},
+    {"de": "der Verkäufer", "ru": "продавец", "ex": "Der Verkäufer hilft mir.", "exRu": "Продавец помогает мне."},
+    {"de": "die Verkäuferin", "ru": "продавщица", "ex": "Die Verkäuferin ist freundlich.", "exRu": "Продавщица дружелюбная."},
+    {"de": "der Koch", "ru": "повар", "ex": "Der Koch macht eine Suppe.", "exRu": "Повар варит суп."},
+    {"de": "die Köchin", "ru": "повар (женщина)", "ex": "Sie ist eine gute Köchin.", "exRu": "Она хороший повар."},
+    {"de": "der Student", "ru": "студент", "ex": "Er ist Student in Berlin.", "exRu": "Он студент в Берлине."},
+    {"de": "die Studentin", "ru": "студентка", "ex": "Die Studentin lernt viel.", "exRu": "Студентка много учится."},
+    {"de": "der Kollege", "ru": "коллега (м.)", "ex": "Mein Kollege ist krank.", "exRu": "Мой коллега болен."},
+    {"de": "die Kollegin", "ru": "коллега (ж.)", "ex": "Meine Kollegin kommt aus Polen.", "exRu": "Моя коллега из Польши."},
+    {"de": "der Chef", "ru": "начальник", "ex": "Der Chef ist heute nicht da.", "exRu": "Начальника сегодня нет."},
+    {"de": "die Chefin", "ru": "начальница", "ex": "Meine Chefin ist streng.", "exRu": "Моя начальница строгая."},
+    {"de": "das Büro", "ru": "офис", "ex": "Ich arbeite im Büro.", "exRu": "Я работаю в офисе."},
+    {"de": "die Firma", "ru": "фирма", "ex": "Die Firma ist groß.", "exRu": "Фирма большая."},
+    {"de": "verdienen", "ru": "зарабатывать", "ex": "Er verdient gut.", "exRu": "Он хорошо зарабатывает."},
+    {"de": "arbeitslos", "ru": "безработный", "ex": "Sie ist zurzeit arbeitslos.", "exRu": "Сейчас она без работы."},
+    {"de": "als", "ru": "в качестве, кем", "ex": "Ich arbeite als Verkäufer.", "exRu": "Я работаю продавцом."},
+    {"de": "erklären", "ru": "объяснять", "ex": "Kannst du das erklären?", "exRu": "Можешь это объяснить?"},
+    {"de": "der Spaß", "ru": "удовольствие, веселье", "ex": "Viel Spaß!", "exRu": "Удачи, повеселись!"}
+  ]
+}

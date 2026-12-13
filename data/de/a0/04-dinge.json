@@ -1,0 +1,57 @@
+{
+  "id": "a0/04-dinge",
+  "title": "Предметы вокруг",
+  "titleDe": "Die Dinge",
+  "emoji": "🎒",
+  "grammar": {
+    "title": "Род и артикль: der, die, das",
+    "text": [
+      "В немецком три рода, как в русском: мужской (der), женский (die) и средний (das). Но род часто не совпадает с русским: der Tisch — стол, но die Tür — дверь, das Buch — книга.",
+      "Поэтому слово учим сразу с артиклем, как единое целое: не «Buch», а «das Buch». Все существительные пишутся с большой буквы.",
+      "Неопределённый артикль («какой-то, один»): ein (м. р. и ср. р.), eine (ж. р.). Во множественном числе определённый артикль всегда die."
+    ],
+    "table": {
+      "head": ["Род", "Этот (определённый)", "Какой-то (неопределённый)", "Пример"],
+      "rows": [
+        ["мужской", "der", "ein", "der / ein Tisch"],
+        ["женский", "die", "eine", "die / eine Tasche"],
+        ["средний", "das", "ein", "das / ein Buch"],
+        ["мн. число", "die", "—", "die Bücher"]
+      ]
+    },
+    "drills": [
+      {"q": "___ Buch ist neu.", "a": "Das", "opts": ["Das", "Der", "Die", "Ein"], "ru": "Книга новая.", "hint": "das Buch"},
+      {"q": "___ Tisch ist groß.", "a": "Der", "opts": ["Der", "Die", "Das", "Eine"], "ru": "Стол большой.", "hint": "der Tisch"},
+      {"q": "Das ist ___ Tasche.", "a": "eine", "opts": ["eine", "ein", "der", "das"], "ru": "Это сумка.", "hint": "die Tasche"},
+      {"q": "Das ist ___ Handy.", "a": "ein", "opts": ["ein", "eine", "die", "der"], "ru": "Это мобильный телефон.", "hint": "das Handy"},
+      {"q": "___ Tür ist offen.", "a": "Die", "opts": ["Die", "Der", "Das", "Ein"], "ru": "Дверь открыта.", "hint": "die Tür"},
+      {"q": "Was ist ___? — Das ist ein Stuhl.", "a": "das", "opts": ["das", "der", "die", "ein"], "ru": "Что это? — Это стул."}
+    ]
+  },
+  "words": [
+    {"de": "das Buch", "ru": "книга", "ex": "Das Buch ist interessant.", "exRu": "Книга интересная."},
+    {"de": "das Heft", "ru": "тетрадь", "ex": "Das Heft ist blau.", "exRu": "Тетрадь синяя."},
+    {"de": "der Stift", "ru": "ручка; карандаш", "ex": "Hast du einen Stift?", "exRu": "У тебя есть ручка?"},
+    {"de": "der Tisch", "ru": "стол", "ex": "Der Tisch ist groß.", "exRu": "Стол большой."},
+    {"de": "der Stuhl", "ru": "стул", "ex": "Der Stuhl ist bequem.", "exRu": "Стул удобный."},
+    {"de": "die Tasche", "ru": "сумка", "ex": "Die Tasche ist schwer.", "exRu": "Сумка тяжёлая."},
+    {"de": "das Handy", "ru": "мобильный телефон", "ex": "Wo ist mein Handy?", "exRu": "Где мой телефон?"},
+    {"de": "der Schlüssel", "ru": "ключ", "ex": "Der Schlüssel ist auf dem Tisch.", "exRu": "Ключ на столе."},
+    {"de": "die Tür", "ru": "дверь", "ex": "Die Tür ist offen.", "exRu": "Дверь открыта."},
+    {"de": "das Fenster", "ru": "окно", "ex": "Das Fenster ist zu.", "exRu": "Окно закрыто."},
+    {"de": "die Lampe", "ru": "лампа", "ex": "Die Lampe ist neu.", "exRu": "Лампа новая."},
+    {"de": "der Computer", "ru": "компьютер", "ex": "Der Computer ist alt.", "exRu": "Компьютер старый."},
+    {"de": "die Uhr", "ru": "часы", "ex": "Die Uhr ist kaputt.", "exRu": "Часы сломаны."},
+    {"de": "die Brille", "ru": "очки", "ex": "Wo ist meine Brille?", "exRu": "Где мои очки?"},
+    {"de": "das Bild", "ru": "картина; картинка", "ex": "Das Bild ist schön.", "exRu": "Картина красивая."},
+    {"de": "die Zeitung", "ru": "газета", "ex": "Die Zeitung ist von heute.", "exRu": "Газета сегодняшняя."},
+    {"de": "das Auto", "ru": "машина", "ex": "Das Auto ist rot.", "exRu": "Машина красная."},
+    {"de": "das Fahrrad", "ru": "велосипед", "ex": "Das Fahrrad ist neu.", "exRu": "Велосипед новый."},
+    {"de": "Was ist das?", "ru": "Что это?", "ex": "Was ist das? — Das ist ein Heft.", "exRu": "Что это? — Это тетрадь."},
+    {"de": "das", "ru": "это; артикль ср. р.", "ex": "Das ist mein Buch.", "exRu": "Это моя книга."},
+    {"de": "neu", "ru": "новый", "ex": "Das Handy ist neu.", "exRu": "Телефон новый."},
+    {"de": "groß", "ru": "большой", "ex": "Das Fenster ist groß.", "exRu": "Окно большое."},
+    {"de": "klein", "ru": "маленький", "ex": "Die Tasche ist klein.", "exRu": "Сумка маленькая."},
+    {"de": "schön", "ru": "красивый", "ex": "Die Lampe ist schön.", "exRu": "Лампа красивая."}
+  ]
+}

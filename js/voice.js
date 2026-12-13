@@ -7,6 +7,7 @@
 //    сравнил с образцом 🔊 и сам решил, похоже ли.
 // Микрофон включается ТОЛЬКО по нажатию кнопки 🎤, браузер один раз спросит разрешение.
 import { stripAccents } from './check.js';
+import { LANG } from './lang.js';
 
 const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
 
@@ -21,7 +22,7 @@ export const ERRORS = {
   'audio-capture': 'Не нашёл микрофон.',
   network: 'Нет связи с сервисом распознавания (нужен интернет).',
   aborted: 'Остановлено.',
-  'language-not-supported': 'Итальянский язык распознавания недоступен на этом устройстве.',
+  'language-not-supported': `${LANG.name} язык распознавания недоступен на этом устройстве.`,
 };
 
 /** Ошибки, после которых распознавание пробовать бессмысленно — переходим на запись себя */
@@ -30,11 +31,11 @@ export const FATAL = new Set(['service-not-allowed', 'network', 'language-not-su
 let active = null;
 
 /**
- * Слушает одну фразу по-итальянски.
+ * Слушает одну фразу на изучаемом языке.
  * Возвращает Promise со списком вариантов того, что услышано: ['buongiorno a tutti', ...]
  * или ошибкой с полем code (см. ERRORS).
  */
-export function listen({ lang = 'it-IT', maxMs = 8000 } = {}) {
+export function listen({ lang = LANG.speech, maxMs = 8000 } = {}) {
   return new Promise((resolve, reject) => {
     if (!Recognition) return reject(Object.assign(new Error('unsupported'), { code: 'service-not-allowed' }));
     window.speechSynthesis?.cancel(); // чтобы 🔊 не попал в микрофон
@@ -63,7 +64,7 @@ export function listen({ lang = 'it-IT', maxMs = 8000 } = {}) {
  * Диктовка длинного ответа (устный экзамен): слушает, пока не нажмёшь «стоп» или не пройдёт maxMs.
  * Возвращает { done: Promise<текст>, stop() }. Ошибки — как в listen().
  */
-export function dictate({ lang = 'it-IT', maxMs = 60000 } = {}) {
+export function dictate({ lang = LANG.speech, maxMs = 60000 } = {}) {
   let r = null;
   const done = new Promise((resolve, reject) => {
     if (!Recognition) return reject(Object.assign(new Error('unsupported'), { code: 'service-not-allowed' }));

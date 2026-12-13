@@ -1,0 +1,59 @@
+{
+  "id": "a1/17-kalender",
+  "title": "Дни и месяцы",
+  "titleDe": "Der Kalender",
+  "emoji": "📅",
+  "grammar": {
+    "title": "am Montag, im Mai, am 1. Mai",
+    "text": [
+      "Дни недели и части дня — с am: am Montag (в понедельник), am Wochenende (в выходные), am Abend. Исключение: in der Nacht.",
+      "Месяцы и времена года — с im: im Mai, im Sommer. Год — без предлога: Ich bin 1995 geboren.",
+      "Дата — порядковое числительное: am ersten Mai (1 мая), am dritten Juli. До 19 прибавляют -ten (am zweiten, am vierten), с 20 — -sten (am zwanzigsten). Особые: erste, dritte, siebte."
+    ],
+    "table": {
+      "head": ["Что", "Предлог", "Пример"],
+      "rows": [
+        ["день недели", "am", "am Freitag"],
+        ["часть дня", "am", "am Morgen"],
+        ["месяц, сезон", "im", "im Dezember"],
+        ["дата", "am … -ten", "am zehnten März"],
+        ["часы", "um", "um zehn Uhr"]
+      ]
+    },
+    "drills": [
+      {"q": "___ Montag arbeite ich.", "a": "Am", "opts": ["Am", "Im", "Um", "In"], "ru": "В понедельник я работаю."},
+      {"q": "Mein Geburtstag ist ___ Mai.", "a": "im", "opts": ["im", "am", "um", "in der"], "ru": "Мой день рождения в мае."},
+      {"q": "Heute ist der ___ Juni.", "a": "dritte", "opts": ["dritte", "dreite", "dreiste", "drei"], "ru": "Сегодня третье июня."},
+      {"q": "Wir fahren am ___ April.", "a": "ersten", "opts": ["ersten", "einsten", "einten", "erste"], "ru": "Мы уезжаем первого апреля."},
+      {"q": "Was machst du ___ Wochenende?", "a": "am", "opts": ["am", "im", "um", "in"], "ru": "Что ты делаешь в выходные?"},
+      {"q": "Gestern war ___, heute ist Mittwoch.", "a": "Dienstag", "opts": ["Dienstag", "Donnerstag", "Montag", "Freitag"], "ru": "Вчера был вторник, сегодня среда."}
+    ]
+  },
+  "words": [
+    {"de": "der Tag", "ru": "день", "ex": "Der Tag war lang.", "exRu": "День был длинный."},
+    {"de": "die Woche", "ru": "неделя", "ex": "Die Woche hat sieben Tage.", "exRu": "В неделе семь дней."},
+    {"de": "der Monat", "ru": "месяц", "ex": "Der Kurs dauert einen Monat.", "exRu": "Курс длится месяц."},
+    {"de": "der Montag", "ru": "понедельник", "ex": "Am Montag beginnt die Arbeit.", "exRu": "В понедельник начинается работа."},
+    {"de": "der Dienstag", "ru": "вторник", "ex": "Am Dienstag habe ich Deutsch.", "exRu": "Во вторник у меня немецкий."},
+    {"de": "der Mittwoch", "ru": "среда", "ex": "Heute ist Mittwoch.", "exRu": "Сегодня среда."},
+    {"de": "der Donnerstag", "ru": "четверг", "ex": "Am Donnerstag gehe ich schwimmen.", "exRu": "В четверг я иду плавать."},
+    {"de": "der Freitag", "ru": "пятница", "ex": "Endlich Freitag!", "exRu": "Наконец-то пятница!"},
+    {"de": "der Samstag", "ru": "суббота", "ex": "Am Samstag schlafe ich lange.", "exRu": "В субботу я долго сплю."},
+    {"de": "der Sonntag", "ru": "воскресенье", "ex": "Am Sonntag besuche ich meine Eltern.", "exRu": "В воскресенье я навещаю родителей."},
+    {"de": "das Wochenende", "ru": "выходные", "ex": "Schönes Wochenende!", "exRu": "Хороших выходных!"},
+    {"de": "heute", "ru": "сегодня", "ex": "Heute ist es kalt.", "exRu": "Сегодня холодно."},
+    {"de": "morgen", "ru": "завтра", "ex": "Morgen habe ich frei.", "exRu": "Завтра у меня выходной."},
+    {"de": "gestern", "ru": "вчера", "ex": "Gestern war Sonntag.", "exRu": "Вчера было воскресенье."},
+    {"de": "der Januar", "ru": "январь", "ex": "Im Januar ist es kalt.", "exRu": "В январе холодно."},
+    {"de": "der März", "ru": "март", "ex": "Im März kommt der Frühling.", "exRu": "В марте приходит весна."},
+    {"de": "der Mai", "ru": "май", "ex": "Im Mai ist alles grün.", "exRu": "В мае всё зелёное."},
+    {"de": "der Juli", "ru": "июль", "ex": "Im Juli haben wir Urlaub.", "exRu": "В июле у нас отпуск."},
+    {"de": "der Oktober", "ru": "октябрь", "ex": "Im Oktober ist Oktoberfest.", "exRu": "В октябре — Октоберфест."},
+    {"de": "der Dezember", "ru": "декабрь", "ex": "Im Dezember feiern wir Weihnachten.", "exRu": "В декабре мы празднуем Рождество."},
+    {"de": "der Geburtstag", "ru": "день рождения", "ex": "Alles Gute zum Geburtstag!", "exRu": "С днём рождения!"},
+    {"de": "das Datum", "ru": "дата", "ex": "Welches Datum ist heute?", "exRu": "Какое сегодня число?"},
+    {"de": "erste", "ru": "первый", "ex": "Heute ist der erste Mai.", "exRu": "Сегодня первое мая."},
+    {"de": "frei haben", "ru": "быть свободным, не работать", "ex": "Am Freitag habe ich frei.", "exRu": "В пятницу у меня выходной."},
+    {"de": "geboren", "ru": "рождён(а)", "ex": "Ich bin im Mai geboren.", "exRu": "Я родился в мае."}
+  ]
+}

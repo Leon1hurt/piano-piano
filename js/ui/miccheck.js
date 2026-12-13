@@ -1,6 +1,7 @@
 // ============ Проверка микрофона и распознавания речи ============
 // Показывает, что умеет это устройство: распознавание речи (Safari/Apple или Chrome/Google)
 // и запись голоса. Даёт попробовать оба и запоминает, каким способом заниматься.
+import { LANG, getData } from '../lang.js';
 import { canRecognize, canRecord, listen, scoreSpeech, startRecording, ERRORS } from '../voice.js';
 import { speakMode } from '../exercises.js';
 import { esc } from './util.js';
@@ -20,7 +21,7 @@ export function renderMicCheck(el, { back }) {
     <section class="card hero">
       <div class="big">🎤</div>
       <h2>Проверка микрофона</h2>
-      <p>Узнаем, умеет ли это устройство распознавать итальянскую речь. Микрофон включается только по кнопке.</p>
+      <p>Узнаем, умеет ли это устройство распознавать речь ${LANG.adv}. Микрофон включается только по кнопке.</p>
     </section>
     <section class="card">
       <ul class="mic-facts">

@@ -1,0 +1,57 @@
+{
+  "id": "a1/19-unterwegs",
+  "title": "Транспорт",
+  "titleDe": "Unterwegs",
+  "emoji": "🚋",
+  "grammar": {
+    "title": "mit, nach, zu + дательный падеж",
+    "text": [
+      "На чём едем: mit + Dativ. Ich fahre mit dem Bus (der Bus), mit der U-Bahn (die U-Bahn), mit dem Auto (das Auto). Но: zu Fuß — пешком.",
+      "Куда едем: в город или страну без артикля — nach: nach Berlin, nach Deutschland. Домой — nach Hause.",
+      "К человеку или в место (здание, учреждение) — zu + Dativ: zum Bahnhof (zu + dem), zur Arbeit (zu + der), zu meiner Oma."
+    ],
+    "table": {
+      "head": ["Предлог", "Когда", "Пример"],
+      "rows": [
+        ["mit", "транспорт, «с»", "mit dem Zug"],
+        ["nach", "город, страна", "nach Wien"],
+        ["zu (zum / zur)", "место, человек", "zum Arzt, zur Post"],
+        ["in (+ Akk.)", "внутрь", "ins Kino"]
+      ]
+    },
+    "drills": [
+      {"q": "Ich fahre mit ___ Bus.", "a": "dem", "opts": ["dem", "den", "der", "die"], "ru": "Я еду на автобусе.", "hint": "der Bus"},
+      {"q": "Wir fahren mit ___ U-Bahn.", "a": "der", "opts": ["der", "die", "dem", "den"], "ru": "Мы едем на метро.", "hint": "die U-Bahn"},
+      {"q": "Morgen fliege ich ___ München.", "a": "nach", "opts": ["nach", "zu", "in", "mit"], "ru": "Завтра я лечу в Мюнхен."},
+      {"q": "Wie komme ich ___ Bahnhof?", "a": "zum", "opts": ["zum", "zur", "nach", "zu"], "ru": "Как мне добраться до вокзала?", "hint": "der Bahnhof"},
+      {"q": "Sie geht ___ Arbeit.", "a": "zur", "opts": ["zur", "zum", "nach", "zu"], "ru": "Она идёт на работу.", "hint": "die Arbeit"},
+      {"q": "Am Hauptbahnhof müssen Sie ___.", "a": "umsteigen", "opts": ["umsteigen", "steigen um", "umgestiegen", "umsteigt"], "ru": "На главном вокзале Вам нужно пересесть."}
+    ]
+  },
+  "words": [
+    {"de": "der Bus", "ru": "автобус", "ex": "Der Bus kommt gleich.", "exRu": "Автобус сейчас придёт."},
+    {"de": "die U-Bahn", "ru": "метро", "ex": "Ich fahre mit der U-Bahn.", "exRu": "Я еду на метро."},
+    {"de": "die S-Bahn", "ru": "городская электричка", "ex": "Die S-Bahn fährt zum Flughafen.", "exRu": "Электричка идёт в аэропорт."},
+    {"de": "die Straßenbahn", "ru": "трамвай", "ex": "Die Straßenbahn ist voll.", "exRu": "Трамвай переполнен."},
+    {"de": "der Zug", "ru": "поезд", "ex": "Der Zug hat Verspätung.", "exRu": "Поезд опаздывает."},
+    {"de": "das Flugzeug", "ru": "самолёт", "ex": "Das Flugzeug landet um acht.", "exRu": "Самолёт приземляется в восемь."},
+    {"de": "das Taxi", "ru": "такси", "ex": "Wir nehmen ein Taxi.", "exRu": "Мы возьмём такси."},
+    {"de": "die Haltestelle", "ru": "остановка", "ex": "Wo ist die Haltestelle?", "exRu": "Где остановка?"},
+    {"de": "die Fahrkarte", "ru": "проездной билет", "ex": "Eine Fahrkarte nach Bonn, bitte.", "exRu": "Билет до Бонна, пожалуйста."},
+    {"de": "der Flughafen", "ru": "аэропорт", "ex": "Der Flughafen ist weit.", "exRu": "Аэропорт далеко."},
+    {"de": "der Hauptbahnhof", "ru": "главный вокзал", "ex": "Wir treffen uns am Hauptbahnhof.", "exRu": "Встречаемся на главном вокзале."},
+    {"de": "das Gleis", "ru": "путь (на вокзале)", "ex": "Der Zug fährt von Gleis drei.", "exRu": "Поезд отходит с третьего пути."},
+    {"de": "die Verspätung", "ru": "опоздание", "ex": "Der Bus hat zehn Minuten Verspätung.", "exRu": "Автобус опаздывает на десять минут."},
+    {"de": "einsteigen", "ru": "садиться (в транспорт)", "ex": "Bitte einsteigen!", "exRu": "Пожалуйста, заходите в вагон!"},
+    {"de": "aussteigen", "ru": "выходить (из транспорта)", "ex": "Ich steige hier aus.", "exRu": "Я здесь выхожу."},
+    {"de": "umsteigen", "ru": "пересаживаться", "ex": "Wir steigen in Köln um.", "exRu": "Мы пересаживаемся в Кёльне."},
+    {"de": "abfahren", "ru": "отправляться", "ex": "Wann fährt der Zug ab?", "exRu": "Когда отправляется поезд?"},
+    {"de": "fliegen", "ru": "летать, лететь", "ex": "Ich fliege nach Wien.", "exRu": "Я лечу в Вену."},
+    {"de": "zu", "ru": "к; в (место)", "ex": "Ich gehe zu meiner Oma.", "exRu": "Я иду к бабушке."},
+    {"de": "der Weg", "ru": "дорога, путь", "ex": "Ist das der Weg zum Zentrum?", "exRu": "Это дорога в центр?"},
+    {"de": "die Richtung", "ru": "направление", "ex": "Fährt der Bus in Richtung Zentrum?", "exRu": "Этот автобус идёт в сторону центра?"},
+    {"de": "die Ecke", "ru": "угол", "ex": "Das Café ist an der Ecke.", "exRu": "Кафе на углу."},
+    {"de": "schnell", "ru": "быстро; быстрый", "ex": "Die U-Bahn ist schnell.", "exRu": "Метро быстрое."},
+    {"de": "unterwegs", "ru": "в пути", "ex": "Ich bin schon unterwegs.", "exRu": "Я уже в пути."}
+  ]
+}

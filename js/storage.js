@@ -3,7 +3,10 @@
 // (это небольшая «память» браузера, она не стирается при закрытии).
 // Этот же объект синхронизируется между iPhone и Mac (см. sync.js).
 
-const KEY = 'piano-piano-progress';
+import { LANG } from './lang.js';
+
+// У каждого языка свой прогресс: итальянский — 'piano-piano-progress', немецкий — 'piano-piano-progress-de'
+const KEY = LANG.storageKey;
 
 const EMPTY = {
   version: 1,
@@ -92,8 +95,8 @@ export function markTheorySeen(topicId) {
 }
 
 // ---------- Резервная копия ----------
-const APP_ID = 'piano-piano';
-const BACKUP_KEY = 'piano-piano-before-import'; // копия «до импорта» — на случай, если файл был не тот
+const APP_ID = LANG.appId; // в файле копии записано, чей это прогресс: итальянского или немецкого
+const BACKUP_KEY = `${KEY}-before-import`; // копия «до импорта» — на случай, если файл был не тот
 
 /** Весь прогресс одним объектом для файла */
 export function exportData() {
@@ -108,7 +111,9 @@ export function exportData() {
  */
 export function importData(file) {
   if (!file || file.app !== APP_ID || typeof file.data !== 'object' || !file.data.lessonsDone) {
-    throw new Error('Это не файл Piano piano');
+    throw new Error(file?.app?.startsWith?.('piano-piano')
+      ? `Это копия другого языка. Сначала переключи язык в ⚙️ Настройках`
+      : 'Это не файл Piano piano');
   }
   localStorage.setItem(BACKUP_KEY, JSON.stringify(state));
   localStorage.setItem(KEY, JSON.stringify(file.data));

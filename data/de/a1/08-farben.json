@@ -1,0 +1,59 @@
+{
+  "id": "a1/08-farben",
+  "title": "Цвета и описания",
+  "titleDe": "Farben",
+  "emoji": "🎨",
+  "grammar": {
+    "title": "nicht или kein?",
+    "text": [
+      "В немецком два «не». kein — перед существительным без артикля или с ein: Das ist kein Hund. Ich habe keine Zeit.",
+      "nicht — во всех остальных случаях: перед прилагательным (Das ist nicht rot), после глагола (Ich komme nicht), перед существительным с der/die/das или «моим» (Das ist nicht mein Hund).",
+      "Прилагательное после sein не меняется: Der Rock ist rot. Die Jacke ist rot. Das Auto ist rot. Окончания у прилагательных появятся позже — когда они стоят перед существительным."
+    ],
+    "table": {
+      "head": ["Утверждение", "Отрицание", "Почему"],
+      "rows": [
+        ["Das ist ein Auto.", "Das ist kein Auto.", "ein → kein"],
+        ["Ich habe Zeit.", "Ich habe keine Zeit.", "без артикля → kein"],
+        ["Das Auto ist rot.", "Das Auto ist nicht rot.", "прилагательное → nicht"],
+        ["Das ist mein Auto.", "Das ist nicht mein Auto.", "«мой» → nicht"]
+      ]
+    },
+    "drills": [
+      {"q": "Die Tasche ist ___ schwarz, sie ist braun.", "a": "nicht", "opts": ["nicht", "kein", "keine", "nein"], "ru": "Сумка не чёрная, она коричневая."},
+      {"q": "Das ist ___ Hund, das ist eine Katze!", "a": "kein", "opts": ["kein", "nicht", "keine", "keinen"], "ru": "Это не собака, это кошка!"},
+      {"q": "Ich habe ___ Brille.", "a": "keine", "opts": ["keine", "kein", "nicht", "keinen"], "ru": "У меня нет очков.", "hint": "die Brille"},
+      {"q": "Das ist ___ mein Stift.", "a": "nicht", "opts": ["nicht", "kein", "keine", "nein"], "ru": "Это не моя ручка."},
+      {"q": "Der Himmel ist ___.", "a": "blau", "opts": ["blau", "blaue", "blauer", "blaues"], "ru": "Небо голубое.", "hint": "после sein — без окончания"},
+      {"q": "Er ist ___ langweilig, er ist lustig!", "a": "nicht", "opts": ["nicht", "kein", "keiner", "nein"], "ru": "Он не скучный, он весёлый!"}
+    ]
+  },
+  "words": [
+    {"de": "die Farbe", "ru": "цвет; краска", "ex": "Welche Farbe hat dein Auto?", "exRu": "Какого цвета твоя машина?"},
+    {"de": "rot", "ru": "красный", "ex": "Die Tomate ist rot.", "exRu": "Помидор красный."},
+    {"de": "blau", "ru": "синий, голубой", "ex": "Der Himmel ist blau.", "exRu": "Небо голубое."},
+    {"de": "grün", "ru": "зелёный", "ex": "Das Gras ist grün.", "exRu": "Трава зелёная."},
+    {"de": "gelb", "ru": "жёлтый", "ex": "Die Banane ist gelb.", "exRu": "Банан жёлтый."},
+    {"de": "schwarz", "ru": "чёрный", "ex": "Meine Katze ist schwarz.", "exRu": "Моя кошка чёрная."},
+    {"de": "weiß", "ru": "белый", "ex": "Der Schnee ist weiß.", "exRu": "Снег белый."},
+    {"de": "grau", "ru": "серый", "ex": "Heute ist alles grau.", "exRu": "Сегодня всё серое."},
+    {"de": "braun", "ru": "коричневый", "ex": "Der Tisch ist braun.", "exRu": "Стол коричневый."},
+    {"de": "rosa", "ru": "розовый", "ex": "Das Kleid ist rosa.", "exRu": "Платье розовое."},
+    {"de": "orange", "ru": "оранжевый", "ex": "Die Lampe ist orange.", "exRu": "Лампа оранжевая."},
+    {"de": "lila", "ru": "фиолетовый", "ex": "Lila ist meine Lieblingsfarbe.", "exRu": "Фиолетовый — мой любимый цвет."},
+    {"de": "bunt", "ru": "разноцветный", "ex": "Das Bild ist sehr bunt.", "exRu": "Картина очень яркая."},
+    {"de": "hell", "ru": "светлый", "ex": "Das Zimmer ist hell.", "exRu": "Комната светлая."},
+    {"de": "dunkel", "ru": "тёмный", "ex": "Es ist schon dunkel.", "exRu": "Уже темно."},
+    {"de": "hübsch", "ru": "симпатичный, хорошенький", "ex": "Deine Schwester ist hübsch.", "exRu": "Твоя сестра симпатичная."},
+    {"de": "hässlich", "ru": "некрасивый, уродливый", "ex": "Die Lampe ist hässlich.", "exRu": "Лампа уродливая."},
+    {"de": "lang", "ru": "длинный", "ex": "Ihre Haare sind lang.", "exRu": "У неё длинные волосы."},
+    {"de": "kurz", "ru": "короткий", "ex": "Der Film ist kurz.", "exRu": "Фильм короткий."},
+    {"de": "jung", "ru": "молодой", "ex": "Mein Lehrer ist jung.", "exRu": "Мой учитель молодой."},
+    {"de": "nett", "ru": "милый, приятный", "ex": "Die Leute hier sind nett.", "exRu": "Люди здесь приятные."},
+    {"de": "freundlich", "ru": "дружелюбный", "ex": "Der Verkäufer ist freundlich.", "exRu": "Продавец дружелюбный."},
+    {"de": "lustig", "ru": "весёлый, смешной", "ex": "Mein Cousin ist sehr lustig.", "exRu": "Мой двоюродный брат очень весёлый."},
+    {"de": "langweilig", "ru": "скучный", "ex": "Der Film ist langweilig.", "exRu": "Фильм скучный."},
+    {"de": "interessant", "ru": "интересный", "ex": "Das Buch ist interessant.", "exRu": "Книга интересная."},
+    {"de": "nicht", "ru": "не", "ex": "Ich komme heute nicht.", "exRu": "Я сегодня не приду."}
+  ]
+}

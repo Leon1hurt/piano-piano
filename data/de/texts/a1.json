@@ -1,0 +1,272 @@
+{
+  "level": "A1",
+  "texts": [
+    {
+      "id": "text/a1-05-familie",
+      "title": "Моя семья",
+      "titleDe": "Meine Familie",
+      "emoji": "👨‍👩‍👧",
+      "after": "a1/05-familie",
+      "paragraphs": [
+        [
+          { "de": "Ich heiße Jonas und bin vierunddreißig Jahre alt.", "ru": "Меня зовут Йонас, мне тридцать четыре года." },
+          { "de": "Ich bin verheiratet, meine Frau heißt Sabine.", "ru": "Я женат, мою жену зовут Сабина." },
+          { "de": "Wir haben zwei Kinder: Paul und Mia.", "ru": "У нас двое детей: Пауль и Мия." }
+        ],
+        [
+          { "de": "Paul ist acht Jahre alt und spielt gern Fußball.", "ru": "Паулю восемь лет, он любит играть в футбол." },
+          { "de": "Mia ist erst vier, aber sie malt schon sehr schön.", "ru": "Мие всего четыре, но она уже очень красиво рисует." }
+        ],
+        [
+          { "de": "Meine Eltern wohnen auf dem Land, in einem kleinen Dorf.", "ru": "Мои родители живут в сельской местности, в маленькой деревне." },
+          { "de": "Mein Vater hat einen Garten, und meine Mutter backt jeden Sonntag einen Kuchen.", "ru": "У моего отца есть сад, а мама каждое воскресенье печёт пирог." },
+          { "de": "Wir besuchen sie oft am Wochenende.", "ru": "Мы часто навещаем их в выходные." }
+        ],
+        [
+          { "de": "Ich habe auch einen Bruder, Felix.", "ru": "У меня есть ещё брат, Феликс." },
+          { "de": "Er wohnt in Kanada und kommt nicht oft nach Deutschland.", "ru": "Он живёт в Канаде и нечасто приезжает в Германию." },
+          { "de": "Aber wir telefonieren jede Woche!", "ru": "Но мы созваниваемся каждую неделю!" }
+        ]
+      ],
+      "gloss": {
+        "jonas": { "ru": "Йонас (имя)" },
+        "vierunddreißig": { "ru": "тридцать четыре" },
+        "sabine": { "ru": "Сабина (имя)" },
+        "paul": { "ru": "Пауль (имя)" },
+        "mia": { "ru": "Мия (имя)" },
+        "erst": { "ru": "только, всего лишь" },
+        "dorf": { "l": "das Dorf", "ru": "деревня" },
+        "backt": { "l": "backen", "ru": "печь (выпекать)", "f": "backt — печёт" },
+        "felix": { "ru": "Феликс (имя)" },
+        "kanada": { "ru": "Канада" },
+        "jede": { "l": "jeder", "ru": "каждый", "f": "jede Woche — каждую неделю" }
+      },
+      "questions": [
+        { "q": "Сколько детей у Йонаса?", "opts": ["Двое", "Один", "Трое"] },
+        { "q": "Что любит делать Пауль?", "opts": ["Играть в футбол", "Рисовать", "Печь пироги"] },
+        { "q": "Где живёт брат Йонаса?", "opts": ["В Канаде", "В деревне у родителей", "В Германии"] }
+      ]
+    },
+    {
+      "id": "text/a1-10-cafe",
+      "title": "Кафе на рыночной площади",
+      "titleDe": "Das Café am Markt",
+      "emoji": "☕",
+      "after": "a1/10-im-cafe",
+      "paragraphs": [
+        [
+          { "de": "Am Marktplatz gibt es ein kleines Café.", "ru": "На рыночной площади есть маленькое кафе." },
+          { "de": "Es heißt „Café Sonne“ und ist sehr gemütlich.", "ru": "Оно называется «Кафе Солнце», и там очень уютно." }
+        ],
+        [
+          { "de": "Am Morgen kommen viele Leute zum Frühstück.", "ru": "Утром многие приходят позавтракать." },
+          { "de": "Sie bestellen Kaffee, Brötchen mit Käse oder ein Ei.", "ru": "Они заказывают кофе, булочки с сыром или яйцо." },
+          { "de": "Die Kellnerin heißt Frau Berger und kennt alle Gäste.", "ru": "Официантку зовут госпожа Бергер, и она знает всех посетителей." }
+        ],
+        [
+          { "de": "Am Nachmittag ist der Kuchen sehr beliebt.", "ru": "Днём очень популярен пирог." },
+          { "de": "Der Apfelkuchen ist hausgemacht und kostet nur drei Euro fünfzig.", "ru": "Яблочный пирог домашний и стоит всего три евро пятьдесят." }
+        ],
+        [
+          { "de": "Ich gehe jeden Samstag dorthin.", "ru": "Я хожу туда каждую субботу." },
+          { "de": "Ich trinke einen Tee mit Milch und lese die Zeitung.", "ru": "Я пью чай с молоком и читаю газету." },
+          { "de": "Am Ende sage ich immer: „Stimmt so!“", "ru": "В конце я всегда говорю: «Сдачи не надо!»" }
+        ]
+      ],
+      "gloss": {
+        "marktplatz": { "l": "der Marktplatz", "ru": "рыночная площадь" },
+        "leute": { "l": "die Leute", "ru": "люди" },
+        "berger": { "ru": "Бергер (фамилия)" },
+        "alle": { "ru": "все" },
+        "gäste": { "l": "der Gast", "ru": "гость; посетитель", "f": "Gäste — мн. ч." },
+        "beliebt": { "ru": "популярный, любимый" },
+        "apfelkuchen": { "l": "der Apfelkuchen", "ru": "яблочный пирог" },
+        "hausgemacht": { "ru": "домашний (сделанный дома)" },
+        "nur": { "ru": "только" },
+        "dorthin": { "ru": "туда" },
+        "ende": { "l": "das Ende", "ru": "конец" }
+      },
+      "questions": [
+        { "q": "Как называется кафе?", "opts": ["«Кафе Солнце»", "«Кафе на рынке»", "«Кафе Бергер»"] },
+        { "q": "Сколько стоит яблочный пирог?", "opts": ["3,50 €", "5,30 €", "3 €"] },
+        { "q": "Что автор делает в кафе по субботам?", "opts": ["Пьёт чай и читает газету", "Завтракает с семьёй", "Работает официантом"] }
+      ]
+    },
+    {
+      "id": "text/a1-12-wohnung",
+      "title": "Моя новая квартира",
+      "titleDe": "Meine neue Wohnung",
+      "emoji": "🏠",
+      "after": "a1/12-wohnung",
+      "paragraphs": [
+        [
+          { "de": "Seit einem Monat habe ich eine neue Wohnung in Leipzig.", "ru": "Уже месяц у меня новая квартира в Лейпциге." },
+          { "de": "Sie ist nicht groß, aber hell und ruhig.", "ru": "Она небольшая, но светлая и тихая." }
+        ],
+        [
+          { "de": "Die Wohnung hat zwei Zimmer, eine Küche und ein Bad.", "ru": "В квартире две комнаты, кухня и ванная." },
+          { "de": "Im Wohnzimmer gibt es ein Sofa, einen Tisch und ein großes Regal mit Büchern.", "ru": "В гостиной есть диван, стол и большой стеллаж с книгами." },
+          { "de": "Das Schlafzimmer ist klein, aber gemütlich.", "ru": "Спальня маленькая, но уютная." }
+        ],
+        [
+          { "de": "Die Küche ist modern, nur der Kühlschrank ist sehr alt.", "ru": "Кухня современная, только холодильник очень старый." },
+          { "de": "Es gibt auch einen Balkon. Dort trinke ich am Morgen Kaffee.", "ru": "Есть и балкон. Там я по утрам пью кофе." }
+        ],
+        [
+          { "de": "Die Wohnung ist im vierten Stock, und es gibt keinen Aufzug.", "ru": "Квартира на пятом этаже, а лифта нет." },
+          { "de": "Das ist mein Sport!", "ru": "Это мой спорт!" },
+          { "de": "Die Miete ist nicht billig, aber ich bin sehr glücklich hier.", "ru": "Аренда недешёвая, но я здесь очень счастлив." }
+        ]
+      ],
+      "gloss": {
+        "seit": { "ru": "с (какого-то времени), уже … как", "f": "seit einem Monat — уже месяц" },
+        "leipzig": { "ru": "Лейпциг (город)" },
+        "büchern": { "l": "das Buch", "ru": "книга", "f": "Büchern — книгами (мн. ч., дат. п.)" },
+        "dort": { "ru": "там" },
+        "vierten": { "l": "vierte", "ru": "четвёртый", "f": "im vierten Stock — на четвёртом этаже (по-русски — на пятом)" },
+        "glücklich": { "ru": "счастливый" },
+        "hier": { "ru": "здесь" }
+      },
+      "questions": [
+        { "q": "Сколько комнат в квартире?", "opts": ["Две", "Одна", "Три"] },
+        { "q": "Что на кухне старое?", "opts": ["Холодильник", "Стол", "Плита"] },
+        { "q": "Почему подъём в квартиру — «мой спорт»?", "opts": ["Нет лифта", "Рядом спортзал", "Он бегает по утрам"] }
+      ]
+    },
+    {
+      "id": "text/a1-18-tag",
+      "title": "Обычный день",
+      "titleDe": "Ein ganz normaler Tag",
+      "emoji": "🌅",
+      "after": "a1/18-tagesablauf",
+      "paragraphs": [
+        [
+          { "de": "Lena ist Krankenschwester und arbeitet in einem Krankenhaus in Köln.", "ru": "Лена — медсестра и работает в больнице в Кёльне." },
+          { "de": "Ihr Tag beginnt sehr früh.", "ru": "Её день начинается очень рано." }
+        ],
+        [
+          { "de": "Sie steht um halb sechs auf und duscht schnell.", "ru": "Она встаёт в половине шестого и быстро принимает душ." },
+          { "de": "Zum Frühstück isst sie ein Brötchen und trinkt einen Kaffee.", "ru": "На завтрак она ест булочку и пьёт кофе." },
+          { "de": "Um sechs Uhr fährt sie mit dem Fahrrad zur Arbeit.", "ru": "В шесть часов она едет на работу на велосипеде." }
+        ],
+        [
+          { "de": "Die Arbeit fängt um halb sieben an und ist oft anstrengend.", "ru": "Работа начинается в половине седьмого и часто бывает тяжёлой." },
+          { "de": "Mittags hat sie eine kurze Pause.", "ru": "В обед у неё короткий перерыв." }
+        ],
+        [
+          { "de": "Am Nachmittag kauft sie im Supermarkt ein und holt ihren Sohn von der Schule ab.", "ru": "Днём она делает покупки в супермаркете и забирает сына из школы." },
+          { "de": "Am Abend kochen sie zusammen, dann sehen sie ein bisschen fern.", "ru": "Вечером они вместе готовят, потом немного смотрят телевизор." },
+          { "de": "Um zehn Uhr schläft Lena schon.", "ru": "В десять часов Лена уже спит." }
+        ]
+      ],
+      "gloss": {
+        "lena": { "ru": "Лена (имя)" },
+        "krankenschwester": { "l": "die Krankenschwester", "ru": "медсестра" },
+        "köln": { "ru": "Кёльн (город)" },
+        "duscht": { "l": "duschen", "ru": "принимать душ", "f": "duscht — принимает душ" },
+        "anstrengend": { "ru": "утомительный, тяжёлый" },
+        "mittags": { "ru": "в обед, в полдень" },
+        "holt": { "l": "abholen", "ru": "забирать", "f": "holt … ab — забирает" },
+        "ihren": { "l": "ihr", "ru": "её", "f": "ihren Sohn — своего (её) сына, вин. п." },
+        "bisschen": { "l": "ein bisschen", "ru": "немного" }
+      },
+      "questions": [
+        { "q": "Кем работает Лена?", "opts": ["Медсестрой", "Учительницей", "Продавщицей"] },
+        { "q": "Как Лена добирается до работы?", "opts": ["На велосипеде", "На метро", "Пешком"] },
+        { "q": "Что Лена делает днём после работы?", "opts": ["Делает покупки и забирает сына", "Спит", "Ходит в кафе с подругой"] }
+      ]
+    },
+    {
+      "id": "text/a1-23-mail",
+      "title": "Письмо из Гамбурга",
+      "titleDe": "Eine E-Mail aus Hamburg",
+      "emoji": "🌦️",
+      "after": "a1/23-wetter",
+      "paragraphs": [
+        [
+          { "de": "Liebe Olga,", "ru": "Дорогая Ольга," },
+          { "de": "viele Grüße aus Hamburg!", "ru": "большой привет из Гамбурга!" },
+          { "de": "Ich bin seit Montag hier und mache einen Deutschkurs.", "ru": "Я здесь с понедельника и хожу на курс немецкого." }
+        ],
+        [
+          { "de": "Die Stadt ist toll, aber das Wetter ist schrecklich!", "ru": "Город классный, но погода ужасная!" },
+          { "de": "Es regnet jeden Tag, und es ist windig und kalt.", "ru": "Каждый день идёт дождь, ветрено и холодно." },
+          { "de": "Heute sind es nur zwölf Grad, und wir haben Juli!", "ru": "Сегодня всего двенадцать градусов, а у нас июль!" }
+        ],
+        [
+          { "de": "Ich brauche unbedingt einen Regenschirm und einen warmen Pullover.", "ru": "Мне срочно нужны зонт и тёплый свитер." },
+          { "de": "Meine Lehrerin sagt: „In Hamburg gibt es kein schlechtes Wetter, nur falsche Kleidung.“", "ru": "Моя учительница говорит: «В Гамбурге не бывает плохой погоды, есть только неправильная одежда»." }
+        ],
+        [
+          { "de": "Wie ist das Wetter in Moskau? Ist es warm und sonnig?", "ru": "Какая погода в Москве? Тепло и солнечно?" },
+          { "de": "Schreib mir bald!", "ru": "Напиши мне скорее!" },
+          { "de": "Liebe Grüße, deine Katja", "ru": "С любовью, твоя Катя" }
+        ]
+      ],
+      "gloss": {
+        "liebe": { "l": "lieb", "ru": "дорогой, милый", "f": "Liebe Olga — Дорогая Ольга; liebe Grüße — с любовью" },
+        "olga": { "ru": "Ольга (имя)" },
+        "viele": { "l": "viel", "ru": "много", "f": "viele Grüße — большой привет" },
+        "grüße": { "l": "der Gruß", "ru": "привет", "f": "Grüße — приветы (мн. ч.)" },
+        "hamburg": { "ru": "Гамбург (город)" },
+        "deutschkurs": { "l": "der Deutschkurs", "ru": "курс немецкого языка" },
+        "schrecklich": { "ru": "ужасный" },
+        "warmen": { "l": "warm", "ru": "тёплый", "f": "einen warmen Pullover — тёплый свитер (вин. п.)" },
+        "schlechtes": { "l": "schlecht", "ru": "плохой", "f": "schlechtes Wetter — плохая погода" },
+        "falsche": { "l": "falsch", "ru": "неправильный", "f": "falsche Kleidung — неправильная одежда" },
+        "schreib": { "l": "schreiben", "ru": "писать", "f": "Schreib! — Пиши! (на «ты»)" },
+        "mir": { "l": "ich", "ru": "мне" },
+        "deine": { "l": "dein", "ru": "твоя" },
+        "katja": { "ru": "Катя (имя)" }
+      },
+      "questions": [
+        { "q": "Зачем Катя приехала в Гамбург?", "opts": ["На курс немецкого", "В отпуск", "По работе"] },
+        { "q": "Какая погода в Гамбурге?", "opts": ["Дождливо, ветрено и холодно", "Жарко и солнечно", "Идёт снег"] },
+        { "q": "Что Кате срочно нужно купить?", "opts": ["Зонт и тёплый свитер", "Билет домой", "Учебник"] }
+      ]
+    },
+    {
+      "id": "text/a1-25-wochenende",
+      "title": "Выходные",
+      "titleDe": "Das Wochenende",
+      "emoji": "🎸",
+      "after": "a1/25-freizeit",
+      "paragraphs": [
+        [
+          { "de": "In der Woche hat Tim wenig Freizeit.", "ru": "На неделе у Тима мало свободного времени." },
+          { "de": "Er arbeitet in einem Büro und kommt erst um sieben nach Hause.", "ru": "Он работает в офисе и приходит домой только в семь." }
+        ],
+        [
+          { "de": "Aber am Wochenende macht er, was er will!", "ru": "Зато в выходные он делает что хочет!" },
+          { "de": "Am Samstagmorgen joggt er im Park, und am Nachmittag spielt er Gitarre.", "ru": "В субботу утром он бегает в парке, а днём играет на гитаре." },
+          { "de": "Er spielt in einer Band mit drei Freunden.", "ru": "Он играет в группе с тремя друзьями." }
+        ],
+        [
+          { "de": "Am Samstagabend geht er gern ins Kino oder auf eine Party.", "ru": "В субботу вечером он любит ходить в кино или на вечеринку." },
+          { "de": "Am Sonntag schläft er lange.", "ru": "В воскресенье он долго спит." }
+        ],
+        [
+          { "de": "Am liebsten fährt er am Sonntag mit dem Rad an einen See.", "ru": "Больше всего он любит в воскресенье поехать на велосипеде на озеро." },
+          { "de": "Dort schwimmt er, liest ein Buch und macht nichts.", "ru": "Там он плавает, читает книгу и ничего не делает." },
+          { "de": "Das ist für Tim der perfekte Tag.", "ru": "Для Тима это идеальный день." }
+        ]
+      ],
+      "gloss": {
+        "tim": { "ru": "Тим (имя)" },
+        "samstagmorgen": { "l": "der Samstagmorgen", "ru": "утро субботы", "f": "am Samstagmorgen — в субботу утром" },
+        "band": { "l": "die Band", "ru": "музыкальная группа" },
+        "freunden": { "l": "der Freund", "ru": "друг", "f": "mit drei Freunden — с тремя друзьями (дат. п.)" },
+        "samstagabend": { "l": "der Samstagabend", "ru": "вечер субботы" },
+        "rad": { "l": "das Rad", "ru": "велосипед (= Fahrrad); колесо" },
+        "see": { "l": "der See", "ru": "озеро" },
+        "nichts": { "ru": "ничего" },
+        "perfekte": { "l": "perfekt", "ru": "идеальный", "f": "der perfekte Tag — идеальный день" }
+      },
+      "questions": [
+        { "q": "Во сколько Тим приходит домой на неделе?", "opts": ["В семь", "В пять", "В десять"] },
+        { "q": "Что Тим делает в субботу днём?", "opts": ["Играет на гитаре", "Спит", "Работает"] },
+        { "q": "Какой день для Тима идеальный?", "opts": ["Воскресенье на озере", "Суббота на вечеринке", "Понедельник в офисе"] }
+      ]
+    }
+  ]
+}

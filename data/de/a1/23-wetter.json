@@ -1,0 +1,59 @@
+{
+  "id": "a1/23-wetter",
+  "title": "Погода и времена года",
+  "titleDe": "Das Wetter",
+  "emoji": "🌦️",
+  "grammar": {
+    "title": "Безличное es: es regnet",
+    "text": [
+      "В русском «идёт дождь», «холодно» — без подлежащего. В немецком подлежащее нужно всегда, поэтому ставят безличное es: Es regnet. Es ist kalt.",
+      "Если в начале стоит другое слово, es уходит за глагол (глагол на 2-м месте!): Heute regnet es. Im Winter schneit es oft.",
+      "Времена года — мужского рода, с im: im Frühling, im Sommer, im Herbst, im Winter. Температура: Es sind zwanzig Grad."
+    ],
+    "table": {
+      "head": ["По-русски", "По-немецки"],
+      "rows": [
+        ["Идёт дождь.", "Es regnet."],
+        ["Идёт снег.", "Es schneit."],
+        ["Холодно.", "Es ist kalt."],
+        ["Сегодня тепло.", "Heute ist es warm."],
+        ["+20 градусов.", "Es sind zwanzig Grad."]
+      ]
+    },
+    "drills": [
+      {"q": "Heute regnet ___.", "a": "es", "opts": ["es", "er", "sie", "das"], "ru": "Сегодня идёт дождь."},
+      {"q": "Im Winter ___ es oft.", "a": "schneit", "opts": ["schneit", "schneien", "Schnee", "schneist"], "ru": "Зимой часто идёт снег."},
+      {"q": "___ Sommer ist es heiß.", "a": "Im", "opts": ["Im", "Am", "Um", "In"], "ru": "Летом жарко."},
+      {"q": "Es ___ zwanzig Grad.", "a": "sind", "opts": ["sind", "ist", "hat", "gibt"], "ru": "Двадцать градусов."},
+      {"q": "Wie ist das ___ heute?", "a": "Wetter", "opts": ["Wetter", "Klima", "Himmel", "Grad"], "ru": "Какая сегодня погода?"},
+      {"q": "Die Sonne ___.", "a": "scheint", "opts": ["scheint", "schneit", "regnet", "ist sonnig"], "ru": "Светит солнце."}
+    ]
+  },
+  "words": [
+    {"de": "das Wetter", "ru": "погода", "ex": "Das Wetter ist heute schön.", "exRu": "Сегодня хорошая погода."},
+    {"de": "die Sonne", "ru": "солнце", "ex": "Die Sonne scheint.", "exRu": "Светит солнце."},
+    {"de": "scheinen", "ru": "светить", "ex": "Heute scheint die Sonne.", "exRu": "Сегодня светит солнце."},
+    {"de": "der Regen", "ru": "дождь", "ex": "Ich mag Regen nicht.", "exRu": "Я не люблю дождь."},
+    {"de": "regnen", "ru": "идти (о дожде)", "ex": "Es regnet schon wieder.", "exRu": "Опять идёт дождь."},
+    {"de": "der Schnee", "ru": "снег", "ex": "Die Kinder spielen im Schnee.", "exRu": "Дети играют в снегу."},
+    {"de": "schneien", "ru": "идти (о снеге)", "ex": "Es schneit!", "exRu": "Идёт снег!"},
+    {"de": "der Wind", "ru": "ветер", "ex": "Der Wind ist kalt.", "exRu": "Ветер холодный."},
+    {"de": "die Wolke", "ru": "облако, туча", "ex": "Am Himmel sind keine Wolken.", "exRu": "На небе ни облачка."},
+    {"de": "der Himmel", "ru": "небо", "ex": "Der Himmel ist grau.", "exRu": "Небо серое."},
+    {"de": "das Gewitter", "ru": "гроза", "ex": "Heute Abend gibt es ein Gewitter.", "exRu": "Сегодня вечером будет гроза."},
+    {"de": "warm", "ru": "тёплый; тепло", "ex": "Heute ist es warm.", "exRu": "Сегодня тепло."},
+    {"de": "kalt", "ru": "холодный; холодно", "ex": "Mir ist kalt.", "exRu": "Мне холодно."},
+    {"de": "kühl", "ru": "прохладный", "ex": "Am Abend ist es kühl.", "exRu": "Вечером прохладно."},
+    {"de": "sonnig", "ru": "солнечный", "ex": "Morgen wird es sonnig.", "exRu": "Завтра будет солнечно."},
+    {"de": "bewölkt", "ru": "облачно", "ex": "Es ist bewölkt.", "exRu": "Облачно."},
+    {"de": "windig", "ru": "ветрено", "ex": "Am Meer ist es oft windig.", "exRu": "У моря часто ветрено."},
+    {"de": "der Grad", "ru": "градус", "ex": "Es sind dreißig Grad!", "exRu": "Тридцать градусов!"},
+    {"de": "die Temperatur", "ru": "температура", "ex": "Die Temperatur ist niedrig.", "exRu": "Температура низкая."},
+    {"de": "der Frühling", "ru": "весна", "ex": "Im Frühling ist alles grün.", "exRu": "Весной всё зелёное."},
+    {"de": "der Sommer", "ru": "лето", "ex": "Im Sommer fahren wir ans Meer.", "exRu": "Летом мы едем на море."},
+    {"de": "der Herbst", "ru": "осень", "ex": "Im Herbst regnet es viel.", "exRu": "Осенью много дождей."},
+    {"de": "der Winter", "ru": "зима", "ex": "Der Winter in Moskau ist lang.", "exRu": "Зима в Москве длинная."},
+    {"de": "die Jahreszeit", "ru": "время года", "ex": "Welche Jahreszeit magst du?", "exRu": "Какое время года ты любишь?"},
+    {"de": "der Regenschirm", "ru": "зонт", "ex": "Vergiss den Regenschirm nicht!", "exRu": "Не забудь зонт!"}
+  ]
+}

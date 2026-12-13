@@ -1,0 +1,57 @@
+{
+  "id": "a0/01-hallo",
+  "title": "Привет!",
+  "titleDe": "Hallo!",
+  "emoji": "👋",
+  "grammar": {
+    "title": "«Ты» и «Вы»: du и Sie",
+    "text": [
+      "Как и в русском, в немецком есть «ты» (du) и вежливое «Вы» (Sie).",
+      "На «ты» говорят с друзьями, семьёй, детьми и часто с ровесниками. На «Вы» — с незнакомыми взрослыми, в магазине, в офисе, с врачом.",
+      "Вежливое Sie всегда пишется с большой буквы, а глагол стоит в той же форме, что и для «они»: Wie heißen Sie? — Как Вас зовут?"
+    ],
+    "table": {
+      "head": ["По-русски", "на «ты»", "на «Вы»"],
+      "rows": [
+        ["Привет / Здравствуйте", "Hallo!", "Guten Tag!"],
+        ["Как дела?", "Wie geht's dir?", "Wie geht es Ihnen?"],
+        ["Как тебя / Вас зовут?", "Wie heißt du?", "Wie heißen Sie?"],
+        ["Пока / До свидания", "Tschüss!", "Auf Wiedersehen!"]
+      ]
+    },
+    "drills": [
+      {"q": "___, Frau Schmidt! Wie geht es Ihnen?", "a": "Guten Tag", "opts": ["Guten Tag", "Tschüss", "Gute Nacht", "Bitte"], "ru": "Здравствуйте, госпожа Шмидт! Как Ваши дела?"},
+      {"q": "Hallo Tim, wie geht's ___?", "a": "dir", "opts": ["dir", "Ihnen", "mir", "Sie"], "ru": "Привет, Тим, как дела?", "hint": "на «ты»"},
+      {"q": "Guten Tag, Herr Weber! Wie geht es ___?", "a": "Ihnen", "opts": ["Ihnen", "dir", "du", "mich"], "ru": "Добрый день, господин Вебер! Как Ваши дела?", "hint": "на «Вы»"},
+      {"q": "Wie ___ Sie?", "a": "heißen", "opts": ["heißen", "heißt", "heiße", "heißt du"], "ru": "Как Вас зовут?", "hint": "на «Вы»"},
+      {"q": "— Danke! — ___!", "a": "Bitte", "opts": ["Bitte", "Danke", "Hallo", "Tschüss"], "ru": "— Спасибо! — Пожалуйста!"},
+      {"q": "Bis morgen! ___!", "a": "Tschüss", "opts": ["Tschüss", "Guten Morgen", "Hallo", "Willkommen"], "ru": "До завтра! Пока!"}
+    ]
+  },
+  "words": [
+    {"de": "Hallo!", "ru": "Привет!", "ex": "Hallo, Anna!", "exRu": "Привет, Анна!"},
+    {"de": "Guten Morgen!", "ru": "Доброе утро!", "ex": "Guten Morgen, Herr Weber!", "exRu": "Доброе утро, господин Вебер!"},
+    {"de": "Guten Tag!", "ru": "Добрый день! Здравствуйте!", "ex": "Guten Tag, Frau Schmidt!", "exRu": "Здравствуйте, госпожа Шмидт!"},
+    {"de": "Guten Abend!", "ru": "Добрый вечер!", "ex": "Guten Abend und willkommen!", "exRu": "Добрый вечер и добро пожаловать!"},
+    {"de": "Gute Nacht!", "ru": "Спокойной ночи!", "ex": "Gute Nacht, Mama!", "exRu": "Спокойной ночи, мама!"},
+    {"de": "Tschüss!", "ru": "Пока!", "ex": "Tschüss, bis morgen!", "exRu": "Пока, до завтра!"},
+    {"de": "Auf Wiedersehen!", "ru": "До свидания!", "ex": "Danke und auf Wiedersehen!", "exRu": "Спасибо и до свидания!"},
+    {"de": "bis morgen", "ru": "до завтра", "ex": "Tschüss, bis morgen!", "exRu": "Пока, до завтра!"},
+    {"de": "bis bald", "ru": "до скорого", "ex": "Bis bald, Lena!", "exRu": "До скорого, Лена!"},
+    {"de": "Wie geht's?", "ru": "Как дела?", "ex": "Hallo, Tim! Wie geht's?", "exRu": "Привет, Тим! Как дела?"},
+    {"de": "gut", "ru": "хорошо; хороший", "ex": "Mir geht es gut.", "exRu": "У меня всё хорошо."},
+    {"de": "sehr gut", "ru": "очень хорошо", "ex": "Danke, sehr gut!", "exRu": "Спасибо, очень хорошо!"},
+    {"de": "nicht so gut", "ru": "не очень", "ex": "Heute geht es mir nicht so gut.", "exRu": "Сегодня у меня не очень."},
+    {"de": "und dir?", "ru": "а у тебя?", "ex": "Gut, danke. Und dir?", "exRu": "Хорошо, спасибо. А у тебя?"},
+    {"de": "danke", "ru": "спасибо", "ex": "Danke, Anna!", "exRu": "Спасибо, Анна!"},
+    {"de": "vielen Dank", "ru": "большое спасибо", "ex": "Vielen Dank für alles!", "exRu": "Большое спасибо за всё!"},
+    {"de": "bitte", "ru": "пожалуйста", "ex": "Einen Tee, bitte.", "exRu": "Чай, пожалуйста."},
+    {"de": "Entschuldigung!", "ru": "Извините!", "ex": "Entschuldigung, wo ist der Bahnhof?", "exRu": "Извините, где вокзал?"},
+    {"de": "ja", "ru": "да", "ex": "Ja, gern!", "exRu": "Да, с удовольствием!"},
+    {"de": "nein", "ru": "нет", "ex": "Nein, danke.", "exRu": "Нет, спасибо."},
+    {"de": "gern", "ru": "с удовольствием", "ex": "Kaffee? — Ja, gern!", "exRu": "Кофе? — Да, с удовольствием!"},
+    {"de": "Herr", "ru": "господин", "ex": "Guten Tag, Herr Müller!", "exRu": "Добрый день, господин Мюллер!"},
+    {"de": "Frau", "ru": "госпожа; женщина; жена", "ex": "Das ist Frau Schmidt.", "exRu": "Это госпожа Шмидт."},
+    {"de": "Willkommen!", "ru": "Добро пожаловать!", "ex": "Willkommen in Berlin!", "exRu": "Добро пожаловать в Берлин!"}
+  ]
+}

@@ -1,6 +1,7 @@
 // ============ Прогресс: серия дней и график к C1 ============
 import { data, getSetting } from './storage.js';
 import { today, addDays } from './srs.js';
+import { LANG } from './lang.js';
 
 // ---------- Серия дней ----------
 // День засчитан, если в нём было хоть какое-то занятие (урок или повторение).
@@ -49,22 +50,14 @@ export function thisWeek() {
 }
 
 // ---------- План к C1 («свободно владею») ----------
-// Программа — в docs/program.md (модель языкового вуза).
-// Длительность этапов в месяцах: основной план — 4 + 5 + 7 + 9 + 11 = 36 месяцев (дек 2026 – дек 2029).
-export const LEVELS = [
-  { id: 'A1', words: 600,  months: 4,  adds: 'базовые фразы, presente, essere/avere, артикли' },
-  { id: 'A2', words: 1300, months: 5,  adds: 'passato prossimo, imperfetto, futuro, предлоги' },
-  { id: 'B1', words: 2300, months: 7,  adds: 'condizionale, congiuntivo presente, тексты и диалоги' },
-  { id: 'B2', words: 3750, months: 9,  adds: 'все формы congiuntivo, passato remoto, сложные тексты' },
-  { id: 'C1', words: 5500, months: 11, adds: 'свободная речь, оттенки смысла, пресса, литература, перевод' },
-];
+// Программы — docs/program.md (итальянский) и docs/program-de.md (немецкий), модель языкового вуза.
+// Длительность этапов в месяцах и сами планы — в lang.js: итальянский — 36 месяцев (3 года),
+// немецкий — 48 месяцев (4 года): он требует примерно на 30% больше часов.
+export const LEVELS = LANG.levels;
 export const GOAL_WORDS = LEVELS[LEVELS.length - 1].words;
 
-// Планы: основной — 3 года (~6–7 ч в неделю), интенсив — те же этапы за 2 года (~9–10 ч в неделю).
-export const PLANS = {
-  c1: { name: '3 года', hint: '~6–7 ч в неделю', speed: 1 },
-  fast: { name: '2 года', hint: 'интенсив, ~9–10 ч в неделю', speed: 25 / 36 },
-};
+// Планы: основной (~6–7 ч в неделю) и интенсив (~9–10 ч в неделю) — те же этапы быстрее.
+export const PLANS = LANG.plans;
 
 /** Выбранный план. Старые значения ('2y', '1y') превращаются в основной план. */
 export function planId() {

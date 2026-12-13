@@ -1,0 +1,59 @@
+{
+  "id": "a1/15-starke-verben",
+  "title": "Глаголы с сюрпризом",
+  "titleDe": "Starke Verben",
+  "emoji": "🚲",
+  "grammar": {
+    "title": "Глаголы, которые меняют гласную",
+    "text": [
+      "У некоторых частых глаголов в формах du и er/sie/es меняется гласная корня. Остальные формы — обычные.",
+      "Три типа: a → ä (fahren → du fährst, er fährt), e → i (sprechen → du sprichst, er spricht), e → ie (lesen → du liest, er liest; sehen → er sieht).",
+      "Особые: essen → du isst, er isst; nehmen → du nimmst, er nimmt. В словаре такие глаголы помечают, поэтому их формы учим сразу."
+    ],
+    "table": {
+      "head": ["Кто", "fahren (a→ä)", "sprechen (e→i)", "lesen (e→ie)"],
+      "rows": [
+        ["ich", "fahre", "spreche", "lese"],
+        ["du", "fährst", "sprichst", "liest"],
+        ["er / sie / es", "fährt", "spricht", "liest"],
+        ["wir", "fahren", "sprechen", "lesen"],
+        ["ihr", "fahrt", "sprecht", "lest"],
+        ["sie / Sie", "fahren", "sprechen", "lesen"]
+      ]
+    },
+    "drills": [
+      {"q": "Er ___ nach Berlin.", "a": "fährt", "opts": ["fährt", "fahrt", "fahrst", "fähre"], "ru": "Он едет в Берлин.", "hint": "fahren"},
+      {"q": "___ du Deutsch?", "a": "Sprichst", "opts": ["Sprichst", "Sprechst", "Spricht", "Spreche"], "ru": "Ты говоришь по-немецки?", "hint": "sprechen"},
+      {"q": "Anna ___ ein Buch.", "a": "liest", "opts": ["liest", "lest", "lesst", "lieset"], "ru": "Анна читает книгу.", "hint": "lesen"},
+      {"q": "Was ___ du? — Einen Salat.", "a": "isst", "opts": ["isst", "esst", "ist", "essen"], "ru": "Что ты ешь? — Салат.", "hint": "essen"},
+      {"q": "Ich ___ den Bus.", "a": "nehme", "opts": ["nehme", "nimme", "nimmst", "nimmt"], "ru": "Я сажусь на автобус.", "hint": "nehmen"},
+      {"q": "Das Baby ___ schon.", "a": "schläft", "opts": ["schläft", "schlaft", "schlafst", "schläfe"], "ru": "Малыш уже спит.", "hint": "schlafen"}
+    ]
+  },
+  "words": [
+    {"de": "fahren", "ru": "ехать; водить", "ex": "Ich fahre mit dem Fahrrad.", "exRu": "Я еду на велосипеде."},
+    {"de": "schlafen", "ru": "спать", "ex": "Er schläft bis zehn.", "exRu": "Он спит до десяти."},
+    {"de": "tragen", "ru": "носить; нести", "ex": "Sie trägt eine Brille.", "exRu": "Она носит очки."},
+    {"de": "waschen", "ru": "мыть, стирать", "ex": "Er wäscht das Auto.", "exRu": "Он моет машину."},
+    {"de": "laufen", "ru": "бегать; идти пешком", "ex": "Sie läuft jeden Morgen.", "exRu": "Она бегает каждое утро."},
+    {"de": "essen", "ru": "есть (кушать)", "ex": "Was isst du gern?", "exRu": "Что ты любишь есть?"},
+    {"de": "lesen", "ru": "читать", "ex": "Er liest die Zeitung.", "exRu": "Он читает газету."},
+    {"de": "sehen", "ru": "видеть; смотреть", "ex": "Siehst du das Haus?", "exRu": "Ты видишь дом?"},
+    {"de": "geben", "ru": "давать", "ex": "Gibst du mir das Salz?", "exRu": "Дашь мне соль?"},
+    {"de": "nehmen", "ru": "брать", "ex": "Ich nehme den Kuchen.", "exRu": "Я возьму пирог."},
+    {"de": "helfen", "ru": "помогать", "ex": "Kannst du mir helfen?", "exRu": "Можешь мне помочь?"},
+    {"de": "treffen", "ru": "встречать", "ex": "Ich treffe Anna im Café.", "exRu": "Я встречаюсь с Анной в кафе."},
+    {"de": "vergessen", "ru": "забывать", "ex": "Er vergisst immer alles.", "exRu": "Он всегда всё забывает."},
+    {"de": "empfehlen", "ru": "рекомендовать", "ex": "Was empfiehlst du?", "exRu": "Что ты посоветуешь?"},
+    {"de": "werden", "ru": "становиться", "ex": "Es wird dunkel.", "exRu": "Темнеет."},
+    {"de": "der Film", "ru": "фильм", "ex": "Der Film ist spannend.", "exRu": "Фильм захватывающий."},
+    {"de": "spannend", "ru": "захватывающий", "ex": "Das Buch ist sehr spannend.", "exRu": "Книга очень захватывающая."},
+    {"de": "die Zeitschrift", "ru": "журнал", "ex": "Sie liest eine Zeitschrift.", "exRu": "Она читает журнал."},
+    {"de": "das Salz", "ru": "соль", "ex": "Die Suppe braucht Salz.", "exRu": "Супу нужна соль."},
+    {"de": "das Geschenk", "ru": "подарок", "ex": "Das Geschenk ist für dich.", "exRu": "Подарок для тебя."},
+    {"de": "die Hilfe", "ru": "помощь", "ex": "Danke für die Hilfe!", "exRu": "Спасибо за помощь!"},
+    {"de": "jeden Tag", "ru": "каждый день", "ex": "Ich lerne jeden Tag Deutsch.", "exRu": "Я учу немецкий каждый день."},
+    {"de": "zu Fuß", "ru": "пешком", "ex": "Ich gehe zu Fuß.", "exRu": "Я иду пешком."},
+    {"de": "alles", "ru": "всё", "ex": "Alles klar!", "exRu": "Всё понятно!"}
+  ]
+}

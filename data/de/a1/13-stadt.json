@@ -1,0 +1,59 @@
+{
+  "id": "a1/13-stadt",
+  "title": "Город",
+  "titleDe": "In der Stadt",
+  "emoji": "🏙️",
+  "grammar": {
+    "title": "Где? — предлоги с дательным падежом",
+    "text": [
+      "На вопрос Wo? (где?) после предлогов in, an, auf, neben, vor, hinter, zwischen ставят дательный падеж — Dativ.",
+      "Артикль в Dativ: der → dem, das → dem, die → der. Мн. ч. — den (и -n у слова).",
+      "Слияния: in + dem = im, an + dem = am. Die Bank ist im Zentrum. Das Café ist am Bahnhof."
+    ],
+    "table": {
+      "head": ["Род", "Nominativ", "Dativ", "Пример"],
+      "rows": [
+        ["мужской", "der Park", "dem Park", "im Park"],
+        ["средний", "das Kino", "dem Kino", "neben dem Kino"],
+        ["женский", "die Post", "der Post", "vor der Post"],
+        ["мн. ч.", "die Häuser", "den Häusern", "zwischen den Häusern"]
+      ]
+    },
+    "drills": [
+      {"q": "Die Apotheke ist neben ___ Bank.", "a": "der", "opts": ["der", "die", "dem", "den"], "ru": "Аптека рядом с банком.", "hint": "die Bank"},
+      {"q": "Wir treffen uns ___ Park.", "a": "im", "opts": ["im", "in die", "am", "in der"], "ru": "Встретимся в парке.", "hint": "der Park"},
+      {"q": "Das Taxi wartet vor ___ Hotel.", "a": "dem", "opts": ["dem", "der", "das", "den"], "ru": "Такси ждёт перед отелем.", "hint": "das Hotel"},
+      {"q": "Das Café ist ___ Bahnhof.", "a": "am", "opts": ["am", "an der", "in das", "an"], "ru": "Кафе у вокзала.", "hint": "der Bahnhof"},
+      {"q": "___ ist die Post? — Geradeaus.", "a": "Wo", "opts": ["Wo", "Wohin", "Woher", "Wer"], "ru": "Где почта? — Прямо."},
+      {"q": "Die Kirche ist ___ der Schule und dem Museum.", "a": "zwischen", "opts": ["zwischen", "neben", "gegenüber", "hinter"], "ru": "Церковь между школой и музеем."}
+    ]
+  },
+  "words": [
+    {"de": "die Stadt", "ru": "город", "ex": "Die Stadt ist alt und schön.", "exRu": "Город старый и красивый."},
+    {"de": "die Straße", "ru": "улица", "ex": "Ich wohne in der Goethestraße.", "exRu": "Я живу на улице Гёте."},
+    {"de": "der Platz", "ru": "площадь; место", "ex": "Der Platz ist voll.", "exRu": "Площадь полна людей."},
+    {"de": "das Zentrum", "ru": "центр", "ex": "Das Hotel ist im Zentrum.", "exRu": "Отель в центре."},
+    {"de": "der Bahnhof", "ru": "вокзал", "ex": "Wo ist der Bahnhof?", "exRu": "Где вокзал?"},
+    {"de": "die Bank", "ru": "банк; скамейка", "ex": "Die Bank ist geschlossen.", "exRu": "Банк закрыт."},
+    {"de": "die Post", "ru": "почта", "ex": "Die Post ist neben der Bank.", "exRu": "Почта рядом с банком."},
+    {"de": "die Apotheke", "ru": "аптека", "ex": "Gibt es hier eine Apotheke?", "exRu": "Здесь есть аптека?"},
+    {"de": "der Supermarkt", "ru": "супермаркет", "ex": "Der Supermarkt ist um die Ecke.", "exRu": "Супермаркет за углом."},
+    {"de": "das Kino", "ru": "кинотеатр", "ex": "Wir gehen ins Kino.", "exRu": "Мы идём в кино."},
+    {"de": "das Museum", "ru": "музей", "ex": "Das Museum ist heute offen.", "exRu": "Музей сегодня открыт."},
+    {"de": "die Kirche", "ru": "церковь", "ex": "Die Kirche ist sehr alt.", "exRu": "Церковь очень старая."},
+    {"de": "der Park", "ru": "парк", "ex": "Im Park ist es ruhig.", "exRu": "В парке тихо."},
+    {"de": "das Hotel", "ru": "гостиница", "ex": "Das Hotel ist am Bahnhof.", "exRu": "Гостиница у вокзала."},
+    {"de": "das Restaurant", "ru": "ресторан", "ex": "Das Restaurant ist teuer.", "exRu": "Ресторан дорогой."},
+    {"de": "die Schule", "ru": "школа", "ex": "Die Schule ist hinter dem Park.", "exRu": "Школа за парком."},
+    {"de": "das Krankenhaus", "ru": "больница", "ex": "Das Krankenhaus ist nicht weit.", "exRu": "Больница недалеко."},
+    {"de": "neben", "ru": "рядом с", "ex": "Ich wohne neben dem Kino.", "exRu": "Я живу рядом с кинотеатром."},
+    {"de": "vor", "ru": "перед", "ex": "Ich warte vor der Tür.", "exRu": "Я жду перед дверью."},
+    {"de": "hinter", "ru": "за, позади", "ex": "Hinter dem Haus ist ein Garten.", "exRu": "За домом сад."},
+    {"de": "zwischen", "ru": "между", "ex": "Die Bank ist zwischen der Post und dem Hotel.", "exRu": "Банк между почтой и отелем."},
+    {"de": "gegenüber", "ru": "напротив", "ex": "Die Apotheke ist gegenüber.", "exRu": "Аптека напротив."},
+    {"de": "geradeaus", "ru": "прямо", "ex": "Gehen Sie immer geradeaus.", "exRu": "Идите всё время прямо."},
+    {"de": "die Ampel", "ru": "светофор", "ex": "An der Ampel links.", "exRu": "У светофора налево."},
+    {"de": "weit", "ru": "далеко; широкий", "ex": "Ist es weit?", "exRu": "Это далеко?"},
+    {"de": "in der Nähe", "ru": "поблизости", "ex": "Gibt es hier in der Nähe ein Café?", "exRu": "Есть здесь поблизости кафе?"}
+  ]
+}
