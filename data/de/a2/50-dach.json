@@ -1,0 +1,61 @@
+{
+  "id": "a2/50-dach",
+  "title": "Германия, Австрия, Швейцария",
+  "titleDe": "Deutschland, Österreich, die Schweiz",
+  "emoji": "🏔️",
+  "talk": {"role": "Йонас, студент из Цюриха, с которым ты едешь в одном поезде", "scene": "Вы едете из Мюнхена в Вену и болтаете о немецкоязычных странах.", "tasks": ["расскажи, где ты уже был и куда хочешь поехать (in die Schweiz / nach Österreich)", "спроси, чем отличаются немецкий в Швейцарии, Австрии и Германии", "скажи, что тебе больше всего понравилось или хочется увидеть"]},
+  "grammar": {
+    "title": "Страны с предлогами: nach Österreich, in die Schweiz",
+    "text": [
+      "Куда? Большинство стран без артикля: nach Deutschland, nach Österreich. Страны с артиклем — с in + Akkusativ: in die Schweiz, in die Türkei, in die USA (мн. ч.).",
+      "Где? in + Dativ: in Deutschland, in Österreich, in der Schweiz, in den USA. Откуда? aus: aus Österreich, aus der Schweiz.",
+      "Города — тоже nach (куда), in (где), aus (откуда): nach Wien, in Wien, aus Wien. А к людям — zu: Ich fahre zu meinem Freund nach Zürich."
+    ],
+    "table": {
+      "head": ["Страна", "Куда?", "Где?", "Откуда?"],
+      "rows": [
+        ["Österreich", "nach Österreich", "in Österreich", "aus Österreich"],
+        ["die Schweiz", "in die Schweiz", "in der Schweiz", "aus der Schweiz"],
+        ["Deutschland", "nach Deutschland", "in Deutschland", "aus Deutschland"],
+        ["die USA", "in die USA", "in den USA", "aus den USA"]
+      ]
+    },
+    "drills": [
+      {"q": "Im Sommer fahren wir ___ Österreich.", "a": "nach", "opts": ["nach", "in", "zu", "aus"], "ru": "Летом мы едем в Австрию."},
+      {"q": "Mein Freund wohnt in ___ Schweiz.", "a": "der", "opts": ["der", "die", "dem", "den"], "ru": "Мой друг живёт в Швейцарии.", "hint": "где? → Dativ"},
+      {"q": "Nächstes Jahr reise ich in ___ Schweiz.", "a": "die", "opts": ["die", "der", "den", "dem"], "ru": "В следующем году я поеду в Швейцарию.", "hint": "куда? → Akkusativ"},
+      {"q": "Sie kommt aus ___ Schweiz.", "a": "der", "opts": ["der", "die", "den", "dem"], "ru": "Она из Швейцарии."},
+      {"q": "Wir fliegen morgen ___ Wien.", "a": "nach", "opts": ["nach", "in", "zu", "an"], "ru": "Завтра мы летим в Вену."},
+      {"q": "Ich fahre ___ meiner Tante nach Graz.", "a": "zu", "opts": ["zu", "nach", "in", "bei"], "ru": "Я еду к тёте в Грац."}
+    ]
+  },
+  "words": [
+    {"de": "Österreich", "ru": "Австрия", "ex": "Österreich ist ein schönes Land.", "exRu": "Австрия — красивая страна."},
+    {"de": "die Schweiz", "ru": "Швейцария", "ex": "Die Schweiz ist sehr teuer.", "exRu": "Швейцария очень дорогая."},
+    {"de": "der Österreicher", "ru": "австриец", "ex": "Mozart war Österreicher.", "exRu": "Моцарт был австрийцем."},
+    {"de": "der Schweizer", "ru": "швейцарец", "ex": "Die Schweizer sprechen vier Sprachen.", "exRu": "Швейцарцы говорят на четырёх языках."},
+    {"de": "der Deutsche", "ru": "немец", "ex": "Viele Deutsche fahren im Urlaub nach Italien.", "exRu": "Многие немцы ездят в отпуск в Италию."},
+    {"de": "Wien", "ru": "Вена", "ex": "Wien ist die Hauptstadt von Österreich.", "exRu": "Вена — столица Австрии."},
+    {"de": "Zürich", "ru": "Цюрих", "ex": "Zürich liegt an einem See.", "exRu": "Цюрих стоит на озере."},
+    {"de": "München", "ru": "Мюнхен", "ex": "München ist die Hauptstadt von Bayern.", "exRu": "Мюнхен — столица Баварии."},
+    {"de": "die Alpen", "ru": "Альпы (мн. ч.)", "ex": "Die Alpen sind im Winter voller Skifahrer.", "exRu": "Зимой в Альпах полно лыжников."},
+    {"de": "der Rhein", "ru": "Рейн", "ex": "Der Rhein fließt durch vier Länder.", "exRu": "Рейн протекает через четыре страны."},
+    {"de": "die Donau", "ru": "Дунай", "ex": "Die Donau fließt durch Wien.", "exRu": "Дунай течёт через Вену."},
+    {"de": "das Bundesland", "ru": "федеральная земля", "ex": "Deutschland hat 16 Bundesländer.", "exRu": "В Германии 16 федеральных земель."},
+    {"de": "der Kanton", "ru": "кантон (в Швейцарии)", "ex": "Die Schweiz hat 26 Kantone.", "exRu": "В Швейцарии 26 кантонов."},
+    {"de": "der Dialekt", "ru": "диалект", "ex": "In Bayern spricht man Dialekt.", "exRu": "В Баварии говорят на диалекте."},
+    {"de": "die Sprache", "ru": "язык (речь)", "ex": "Deutsch ist eine schöne Sprache.", "exRu": "Немецкий — красивый язык."},
+    {"de": "Grüß Gott!", "ru": "Здравствуйте! (на юге Германии и в Австрии)", "ex": "Grüß Gott! Was darf es sein?", "exRu": "Здравствуйте! Что желаете?"},
+    {"de": "Grüezi!", "ru": "Здравствуйте! (в Швейцарии)", "ex": "Grüezi! Wie geht es Ihnen?", "exRu": "Здравствуйте! Как поживаете?"},
+    {"de": "Servus!", "ru": "Привет! Пока! (в Австрии и Баварии)", "ex": "Servus, bis morgen!", "exRu": "Пока, до завтра!"},
+    {"de": "die Mauer", "ru": "стена (Берлинская)", "ex": "Die Berliner Mauer ist 1989 gefallen.", "exRu": "Берлинская стена пала в 1989 году."},
+    {"de": "das Denkmal", "ru": "памятник", "ex": "Das Denkmal steht mitten auf dem Platz.", "exRu": "Памятник стоит посреди площади."},
+    {"de": "typisch", "ru": "типичный", "ex": "Das ist typisch deutsch!", "exRu": "Это типично по-немецки!"},
+    {"de": "das Klischee", "ru": "клише, стереотип", "ex": "Sind alle Deutschen pünktlich? Das ist ein Klischee.", "exRu": "Все немцы пунктуальны? Это стереотип."},
+    {"de": "weltberühmt", "ru": "всемирно известный", "ex": "Die Schweizer Schokolade ist weltberühmt.", "exRu": "Швейцарский шоколад известен на весь мир."},
+    {"de": "die Altstadt", "ru": "старый город", "ex": "Die Altstadt von Salzburg ist wunderschön.", "exRu": "Старый город Зальцбурга прекрасен."},
+    {"de": "der Wiener Kaffee", "ru": "венский кофе", "ex": "Ein Wiener Kaffee mit Sahne, bitte.", "exRu": "Венский кофе со сливками, пожалуйста."},
+    {"de": "das Kaffeehaus", "ru": "кофейня (венская)", "ex": "In Wien sitzt man lange im Kaffeehaus.", "exRu": "В Вене подолгу сидят в кофейнях."},
+    {"de": "das Nachbarland", "ru": "соседняя страна", "ex": "Österreich ist ein Nachbarland von Deutschland.", "exRu": "Австрия — соседняя с Германией страна."}
+  ]
+}

@@ -1,4 +1,5 @@
 // ============ Экран «Путь»: карта уроков ============
+import { plural } from '../session.js';
 import { loadCourse, topicStatus } from '../content.js';
 import { lessonsDone } from '../storage.js';
 import { esc } from './util.js';
@@ -37,7 +38,7 @@ export async function renderPath(el, { openTopic, openPhonetics, openExam }) {
       return `
         <section class="level-banner">
           <div class="level-id">${level.id}</div>
-          <div><b>${esc(level.title)}</b><br><small>${level.topics.length} тем</small></div>
+          <div><b>${esc(level.title)}</b><br><small>${level.topics.length} ${plural(level.topics.length, 'тема', 'темы', 'тем')}</small></div>
         </section>
         <div class="path">${nodes}</div>
         ${exams[level.id]}`;

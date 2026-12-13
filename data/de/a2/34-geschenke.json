@@ -1,0 +1,61 @@
+{
+  "id": "a2/34-geschenke",
+  "title": "Подарки",
+  "titleDe": "Geschenke",
+  "emoji": "🎁",
+  "talk": {"role": "Юлиан, друг, с которым вы выбираете подарок общей подруге", "scene": "У Анны скоро день рождения, вы решаете, что ей подарить.", "tasks": ["предложи 2 идеи подарка (Wir können ihr … schenken)", "объясни, почему ей это понравится", "договоритесь, кто что купит и сколько потратить"]},
+  "grammar": {
+    "title": "Кому и что: Ich schenke meiner Mutter einen Schal",
+    "text": [
+      "У глаголов geben, schenken, schicken, zeigen, kaufen, bringen два дополнения: кому (Dativ) и что (Akkusativ): Ich schenke meiner Mutter einen Schal.",
+      "Личные местоимения в Dativ: mir (мне), dir (тебе), ihm (ему), ihr (ей), uns (нам), euch (вам), ihnen / Ihnen (им / Вам). Ich gebe dir das Buch. Kannst du mir helfen?",
+      "Обычно сначала «кому», потом «что»: Ich kaufe meinem Sohn ein Fahrrad. Но если «что» — местоимение, оно идёт первым: Ich kaufe es ihm."
+    ],
+    "table": {
+      "head": ["Nominativ", "Akkusativ", "Dativ", "Пример"],
+      "rows": [
+        ["ich", "mich", "mir", "Gib mir bitte das Salz."],
+        ["du", "dich", "dir", "Ich schenke dir Blumen."],
+        ["er", "ihn", "ihm", "Wir kaufen ihm ein Buch."],
+        ["sie", "sie", "ihr", "Ich schicke ihr eine Karte."]
+      ]
+    },
+    "drills": [
+      {"q": "Ich schenke ___ Mutter Blumen.", "a": "meiner", "opts": ["meiner", "meine", "meinem", "meinen"], "ru": "Я дарю маме цветы.", "hint": "die Mutter → Dativ"},
+      {"q": "Was schenkst du ___ Vater?", "a": "deinem", "opts": ["deinem", "deinen", "deine", "deiner"], "ru": "Что ты подаришь отцу?"},
+      {"q": "Kannst du ___ bitte helfen?", "a": "mir", "opts": ["mir", "mich", "ich", "mein"], "ru": "Можешь мне помочь?", "hint": "helfen + Dativ"},
+      {"q": "Ich gebe ___ das Buch morgen.", "a": "dir", "opts": ["dir", "dich", "du", "dein"], "ru": "Я дам тебе книгу завтра."},
+      {"q": "Peter hat Geburtstag. Wir kaufen ___ ein Fahrrad.", "a": "ihm", "opts": ["ihm", "ihn", "er", "sein"], "ru": "У Петера день рождения. Мы купим ему велосипед."},
+      {"q": "Anna mag Musik. Ich schenke ___ ein Konzertticket.", "a": "ihr", "opts": ["ihr", "sie", "ihm", "ihre"], "ru": "Анна любит музыку. Я подарю ей билет на концерт."}
+    ]
+  },
+  "words": [
+    {"de": "schenken", "ru": "дарить", "ex": "Was schenkst du deiner Schwester?", "exRu": "Что ты подаришь сестре?"},
+    {"de": "das Geburtstagsgeschenk", "ru": "подарок на день рождения", "ex": "Das Geburtstagsgeschenk ist schon verpackt.", "exRu": "Подарок на день рождения уже упакован."},
+    {"de": "der Blumenstrauß", "ru": "букет", "ex": "Er hat ihr einen Blumenstrauß gebracht.", "exRu": "Он принёс ей букет."},
+    {"de": "die Blume", "ru": "цветок", "ex": "Welche Blumen magst du?", "exRu": "Какие цветы ты любишь?"},
+    {"de": "die Kerze", "ru": "свеча", "ex": "Auf dem Kuchen sind zehn Kerzen.", "exRu": "На торте десять свечей."},
+    {"de": "der Gutschein", "ru": "подарочный сертификат", "ex": "Ich schenke ihm einen Gutschein.", "exRu": "Я подарю ему сертификат."},
+    {"de": "das Parfüm", "ru": "духи", "ex": "Das Parfüm riecht sehr gut.", "exRu": "Эти духи очень хорошо пахнут."},
+    {"de": "der Schmuck", "ru": "украшения", "ex": "Sie trägt gern Schmuck.", "exRu": "Она любит носить украшения."},
+    {"de": "die Kette", "ru": "цепочка, ожерелье", "ex": "Die Kette ist aus Silber.", "exRu": "Цепочка серебряная."},
+    {"de": "der Ring", "ru": "кольцо", "ex": "Er hat ihr einen Ring geschenkt.", "exRu": "Он подарил ей кольцо."},
+    {"de": "verpacken", "ru": "упаковывать", "ex": "Können Sie das als Geschenk verpacken?", "exRu": "Можете упаковать это как подарок?"},
+    {"de": "das Geschenkpapier", "ru": "подарочная бумага", "ex": "Wir brauchen noch Geschenkpapier.", "exRu": "Нам ещё нужна подарочная бумага."},
+    {"de": "die Glückwunschkarte", "ru": "поздравительная открытка", "ex": "Alle haben die Glückwunschkarte unterschrieben.", "exRu": "Все подписали поздравительную открытку."},
+    {"de": "gratulieren", "ru": "поздравлять", "ex": "Ich gratuliere dir zum Geburtstag!", "exRu": "Поздравляю тебя с днём рождения!"},
+    {"de": "Herzlichen Glückwunsch!", "ru": "Поздравляю!", "ex": "Herzlichen Glückwunsch zum Geburtstag!", "exRu": "С днём рождения!"},
+    {"de": "Alles Gute!", "ru": "Всего хорошего! Всех благ!", "ex": "Alles Gute zum Geburtstag!", "exRu": "С днём рождения, всего наилучшего!"},
+    {"de": "wünschen", "ru": "желать", "ex": "Ich wünsche dir viel Glück!", "exRu": "Желаю тебе удачи!"},
+    {"de": "der Wunsch", "ru": "желание", "ex": "Hast du einen Wunsch?", "exRu": "У тебя есть желание?"},
+    {"de": "die Freude", "ru": "радость", "ex": "Das Geschenk hat ihr viel Freude gemacht.", "exRu": "Подарок её очень обрадовал."},
+    {"de": "schicken", "ru": "посылать", "ex": "Ich schicke dir ein Foto.", "exRu": "Я пришлю тебе фото."},
+    {"de": "das Paket", "ru": "посылка", "ex": "Das Paket ist heute angekommen.", "exRu": "Посылка пришла сегодня."},
+    {"de": "danken", "ru": "благодарить", "ex": "Ich danke dir für das Geschenk.", "exRu": "Спасибо тебе за подарок."},
+    {"de": "mir", "ru": "мне", "ex": "Gib mir bitte die Karte.", "exRu": "Дай мне, пожалуйста, открытку."},
+    {"de": "dir", "ru": "тебе", "ex": "Das ist für dich — ich schenke es dir.", "exRu": "Это тебе — я тебе это дарю."},
+    {"de": "ihm", "ru": "ему", "ex": "Wir kaufen ihm einen Ball.", "exRu": "Мы купим ему мяч."},
+    {"de": "originell", "ru": "оригинальный", "ex": "Das ist eine originelle Idee!", "exRu": "Это оригинальная идея!"},
+    {"de": "praktisch", "ru": "практичный", "ex": "Ein Rucksack ist ein praktisches Geschenk.", "exRu": "Рюкзак — практичный подарок."}
+  ]
+}

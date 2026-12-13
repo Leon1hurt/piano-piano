@@ -1,0 +1,61 @@
+{
+  "id": "a2/28-ausflug",
+  "title": "Поездка на природу",
+  "titleDe": "Der Ausflug",
+  "emoji": "🥾",
+  "talk": {"role": "Томас, друг, который пропустил вашу поездку", "scene": "Ты рассказываешь ему, как вы съездили на выходных в горы к озеру.", "tasks": ["расскажи, куда и на чём ты поехал (Ich bin … gefahren)", "опиши, что вы видели и делали", "скажи, когда вы вернулись и как было"]},
+  "grammar": {
+    "title": "Perfekt с sein: ich bin gefahren",
+    "text": [
+      "Глаголы движения (куда-то) и перемены состояния образуют Perfekt с sein: fahren → ich bin gefahren, gehen → ich bin gegangen, kommen → ich bin gekommen.",
+      "Тоже с sein: bleiben (geblieben), sein (gewesen), passieren (passiert), aufstehen (aufgestanden), einschlafen (eingeschlafen).",
+      "Partizip II неправильных глаголов кончается на -en, гласная часто меняется: fliegen → geflogen, laufen → gelaufen, steigen → gestiegen. Учи их сразу парой: fahren — ist gefahren."
+    ],
+    "table": {
+      "head": ["Инфинитив", "Perfekt", "Перевод"],
+      "rows": [
+        ["fahren", "ist gefahren", "ехал"],
+        ["gehen", "ist gegangen", "шёл"],
+        ["fliegen", "ist geflogen", "летел"],
+        ["bleiben", "ist geblieben", "оставался"]
+      ]
+    },
+    "drills": [
+      {"q": "Wir ___ mit dem Zug nach Potsdam gefahren.", "a": "sind", "opts": ["sind", "haben", "ist", "seid"], "ru": "Мы поехали на поезде в Потсдам."},
+      {"q": "Ich bin um sechs Uhr ___.", "a": "aufgestanden", "opts": ["aufgestanden", "aufgesteht", "geaufstanden", "aufstehen"], "ru": "Я встал в шесть утра."},
+      {"q": "Seid ihr zu Fuß ___?", "a": "gegangen", "opts": ["gegangen", "gegeht", "gehen", "gegangt"], "ru": "Вы шли пешком?"},
+      {"q": "Er ___ zu Hause geblieben.", "a": "ist", "opts": ["ist", "hat", "bist", "sind"], "ru": "Он остался дома."},
+      {"q": "Was ist ___?", "a": "passiert", "opts": ["passiert", "gepassiert", "passieren", "passierte"], "ru": "Что случилось?", "hint": "на -ieren — без ge-"},
+      {"q": "Wir sind auf den Berg ___.", "a": "gestiegen", "opts": ["gestiegen", "gesteigt", "steigen", "gestegen"], "ru": "Мы поднялись на гору."}
+    ]
+  },
+  "words": [
+    {"de": "der Ausflug", "ru": "поездка, вылазка (на день)", "ex": "Am Sonntag machen wir einen Ausflug.", "exRu": "В воскресенье мы едем на прогулку за город."},
+    {"de": "die Wanderung", "ru": "поход, прогулка пешком", "ex": "Die Wanderung hat fünf Stunden gedauert.", "exRu": "Поход длился пять часов."},
+    {"de": "der Wald", "ru": "лес", "ex": "Wir sind durch den Wald gelaufen.", "exRu": "Мы шли через лес."},
+    {"de": "der See", "ru": "озеро", "ex": "Der See ist sehr sauber.", "exRu": "Озеро очень чистое."},
+    {"de": "der Fluss", "ru": "река", "ex": "Der Rhein ist ein langer Fluss.", "exRu": "Рейн — длинная река."},
+    {"de": "die Insel", "ru": "остров", "ex": "Wir sind mit dem Schiff zur Insel gefahren.", "exRu": "Мы поплыли на корабле на остров."},
+    {"de": "das Schiff", "ru": "корабль", "ex": "Das Schiff fährt um zehn ab.", "exRu": "Корабль отправляется в десять."},
+    {"de": "das Boot", "ru": "лодка", "ex": "Wir haben ein Boot gemietet.", "exRu": "Мы взяли лодку напрокат."},
+    {"de": "der Berg", "ru": "гора", "ex": "Der Berg ist 2000 Meter hoch.", "exRu": "Высота горы — 2000 метров."},
+    {"de": "der Gipfel", "ru": "вершина", "ex": "Oben auf dem Gipfel war es kalt.", "exRu": "На вершине было холодно."},
+    {"de": "die Aussicht", "ru": "вид (сверху, вдаль)", "ex": "Die Aussicht ist fantastisch!", "exRu": "Вид потрясающий!"},
+    {"de": "steigen", "ru": "подниматься; садиться (в транспорт)", "ex": "Wir sind auf den Turm gestiegen.", "exRu": "Мы поднялись на башню."},
+    {"de": "klettern", "ru": "лазать", "ex": "Die Kinder klettern gern.", "exRu": "Дети любят лазать."},
+    {"de": "passieren", "ru": "случаться", "ex": "Was ist passiert?", "exRu": "Что случилось?"},
+    {"de": "losfahren", "ru": "отправляться, трогаться", "ex": "Wir sind um acht Uhr losgefahren.", "exRu": "Мы выехали в восемь."},
+    {"de": "zurückfahren", "ru": "ехать обратно", "ex": "Am Abend sind wir zurückgefahren.", "exRu": "Вечером мы поехали обратно."},
+    {"de": "die Burg", "ru": "крепость", "ex": "Auf dem Berg steht eine alte Burg.", "exRu": "На горе стоит старая крепость."},
+    {"de": "das Schloss", "ru": "замок, дворец", "ex": "Das Schloss ist sehr berühmt.", "exRu": "Этот замок очень знаменит."},
+    {"de": "der Eintritt", "ru": "вход; плата за вход", "ex": "Der Eintritt kostet fünf Euro.", "exRu": "Вход стоит пять евро."},
+    {"de": "die Führung", "ru": "экскурсия (с гидом)", "ex": "Die Führung beginnt um elf.", "exRu": "Экскурсия начинается в одиннадцать."},
+    {"de": "der Rucksack", "ru": "рюкзак", "ex": "Mein Rucksack ist zu schwer.", "exRu": "Мой рюкзак слишком тяжёлый."},
+    {"de": "die Landkarte", "ru": "карта (местности)", "ex": "Hast du die Landkarte dabei?", "exRu": "Карта у тебя с собой?"},
+    {"de": "das Dorf", "ru": "деревня", "ex": "Wir haben in einem kleinen Dorf gegessen.", "exRu": "Мы поели в маленькой деревне."},
+    {"de": "die Brücke", "ru": "мост", "ex": "Wir sind über die Brücke gegangen.", "exRu": "Мы перешли через мост."},
+    {"de": "nass", "ru": "мокрый", "ex": "Nach dem Regen waren wir ganz nass.", "exRu": "После дождя мы были совсем мокрые."},
+    {"de": "anstrengend", "ru": "утомительный, тяжёлый", "ex": "Der Weg war anstrengend, aber schön.", "exRu": "Дорога была тяжёлой, но красивой."},
+    {"de": "herrlich", "ru": "чудесный", "ex": "Das Wetter war herrlich.", "exRu": "Погода была чудесная."}
+  ]
+}

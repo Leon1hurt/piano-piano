@@ -1,0 +1,61 @@
+{
+  "id": "a2/41-vergleiche",
+  "title": "Сравнения",
+  "titleDe": "Vergleiche",
+  "emoji": "⚖️",
+  "talk": {"role": "Макс, друг из Гамбурга", "scene": "Ты выбираешь, где жить: в большом городе или в маленьком, и вы спорите.", "tasks": ["сравни город и деревню (… ist teurer als …)", "скажи, что одинаково (genauso … wie)", "спроси его мнение и скажи, что ты выбираешь"]},
+  "grammar": {
+    "title": "Сравнительная степень: schneller als, so groß wie",
+    "text": [
+      "Сравнительная степень (Komparativ) = прилагательное + -er: schnell → schneller, billig → billiger. «Чем» = als: Der Zug ist schneller als der Bus.",
+      "Короткие слова с a, o, u часто получают умлаут: alt → älter, groß → größer, jung → jünger, warm → wärmer, kalt → kälter. Неправильные: gut → besser, viel → mehr, gern → lieber, hoch → höher.",
+      "Одинаково = genauso / so … wie: Berlin ist genauso schön wie Wien. Не так … как = nicht so … wie: Das Dorf ist nicht so laut wie die Stadt."
+    ],
+    "table": {
+      "head": ["Прилагательное", "Komparativ", "Пример"],
+      "rows": [
+        ["billig", "billiger", "Das Dorf ist billiger als die Stadt."],
+        ["alt", "älter", "Mein Bruder ist älter als ich."],
+        ["gut", "besser", "Tee ist besser als Kaffee."],
+        ["viel", "mehr", "In Berlin gibt es mehr Leute."]
+      ]
+    },
+    "drills": [
+      {"q": "Der Zug ist schneller ___ das Auto.", "a": "als", "opts": ["als", "wie", "so", "dann"], "ru": "Поезд быстрее машины."},
+      {"q": "Meine Schwester ist ___ als ich.", "a": "älter", "opts": ["älter", "alter", "mehr alt", "älteste"], "ru": "Моя сестра старше меня."},
+      {"q": "Heute ist das Wetter ___ als gestern.", "a": "besser", "opts": ["besser", "guter", "gutter", "mehr gut"], "ru": "Сегодня погода лучше, чем вчера."},
+      {"q": "Wien ist genauso schön ___ Berlin.", "a": "wie", "opts": ["wie", "als", "so", "wann"], "ru": "Вена такая же красивая, как Берлин."},
+      {"q": "In der Stadt gibt es ___ Autos.", "a": "mehr", "opts": ["mehr", "vieler", "meist", "mehrer"], "ru": "В городе больше машин."},
+      {"q": "Das Dorf ist nicht so laut ___ die Stadt.", "a": "wie", "opts": ["wie", "als", "dass", "so"], "ru": "Деревня не такая шумная, как город."}
+    ]
+  },
+  "words": [
+    {"de": "der Vergleich", "ru": "сравнение", "ex": "Im Vergleich zu Moskau ist Wien klein.", "exRu": "По сравнению с Москвой Вена маленькая."},
+    {"de": "vergleichen", "ru": "сравнивать", "ex": "Vergleich mal die Preise!", "exRu": "Сравни-ка цены!"},
+    {"de": "kleiner", "ru": "меньше", "ex": "Mein Zimmer ist kleiner als deins.", "exRu": "Моя комната меньше твоей."},
+    {"de": "genauso", "ru": "точно так же", "ex": "Ich sehe das genauso.", "exRu": "Я думаю точно так же."},
+    {"de": "besser", "ru": "лучше", "ex": "Es geht mir schon besser.", "exRu": "Мне уже лучше."},
+    {"de": "älter", "ru": "старше", "ex": "Wer ist älter, du oder dein Bruder?", "exRu": "Кто старше, ты или брат?"},
+    {"de": "jünger", "ru": "младше", "ex": "Meine Frau ist zwei Jahre jünger.", "exRu": "Жена младше на два года."},
+    {"de": "größer", "ru": "больше; выше", "ex": "Unsere neue Wohnung ist größer.", "exRu": "Наша новая квартира больше."},
+    {"de": "höher", "ru": "выше (о предметах)", "ex": "Der Berg ist höher als der Turm.", "exRu": "Гора выше башни."},
+    {"de": "hoch", "ru": "высокий", "ex": "Die Preise sind sehr hoch.", "exRu": "Цены очень высокие."},
+    {"de": "niedrig", "ru": "низкий", "ex": "Die Miete ist hier niedrig.", "exRu": "Аренда здесь низкая."},
+    {"de": "breit", "ru": "широкий", "ex": "Die Straße ist sehr breit.", "exRu": "Улица очень широкая."},
+    {"de": "schmal", "ru": "узкий", "ex": "Die Gassen in der Altstadt sind schmal.", "exRu": "Улочки в старом городе узкие."},
+    {"de": "dick", "ru": "толстый", "ex": "Das Buch ist sehr dick.", "exRu": "Книга очень толстая."},
+    {"de": "dünn", "ru": "тонкий; худой", "ex": "Die Wand ist zu dünn.", "exRu": "Стена слишком тонкая."},
+    {"de": "schwer", "ru": "тяжёлый; трудный", "ex": "Deutsch ist schwerer als Englisch.", "exRu": "Немецкий труднее английского."},
+    {"de": "leicht", "ru": "лёгкий", "ex": "Die Aufgabe ist leicht.", "exRu": "Задание лёгкое."},
+    {"de": "einfach", "ru": "простой; просто", "ex": "Das ist ganz einfach.", "exRu": "Это совсем просто."},
+    {"de": "schwierig", "ru": "сложный", "ex": "Die Prüfung war schwierig.", "exRu": "Экзамен был сложный."},
+    {"de": "sauber", "ru": "чистый", "ex": "Die Stadt ist sehr sauber.", "exRu": "Город очень чистый."},
+    {"de": "schmutzig", "ru": "грязный", "ex": "Meine Schuhe sind schmutzig.", "exRu": "Мои ботинки грязные."},
+    {"de": "voll", "ru": "полный", "ex": "Der Bus ist voll.", "exRu": "Автобус переполнен."},
+    {"de": "leer", "ru": "пустой", "ex": "Der Kühlschrank ist leer.", "exRu": "Холодильник пустой."},
+    {"de": "der Unterschied", "ru": "разница", "ex": "Was ist der Unterschied?", "exRu": "В чём разница?"},
+    {"de": "ähnlich", "ru": "похожий", "ex": "Die Brüder sind sich sehr ähnlich.", "exRu": "Братья очень похожи."},
+    {"de": "anders", "ru": "по-другому, иначе", "ex": "In Deutschland ist vieles anders.", "exRu": "В Германии многое по-другому."},
+    {"de": "das Dorfleben", "ru": "деревенская жизнь", "ex": "Das Dorfleben ist ruhiger.", "exRu": "Деревенская жизнь спокойнее."}
+  ]
+}

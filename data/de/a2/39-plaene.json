@@ -1,0 +1,61 @@
+{
+  "id": "a2/39-plaene",
+  "title": "Планы",
+  "titleDe": "Pläne",
+  "emoji": "🗓️",
+  "talk": {"role": "Нико, друг, с которым вы обсуждаете планы на лето", "scene": "Вы сидите в парке и мечтаете, что будете делать, когда будет время и деньги.", "tasks": ["расскажи 2 плана с wenn (Wenn ich Zeit habe, …)", "скажи, что ты сделаешь в следующем году (Nächstes Jahr werde ich …)", "спроси о его планах и предложи что-то сделать вместе"]},
+  "grammar": {
+    "title": "Если и когда: Wenn ich Zeit habe, …",
+    "text": [
+      "wenn — «если» или «когда» (о повторяющемся и будущем). Глагол уходит в конец, как после weil: Wenn ich Zeit habe, gehe ich ins Kino.",
+      "Если предложение начинается с wenn-части, главная часть начинается сразу с глагола: Wenn es regnet, bleiben wir zu Hause. (глагол — глагол, через запятую)",
+      "О будущем немцы часто говорят просто в Präsens с указанием времени: Morgen fahre ich nach Hamburg. Futur с werden — для обещаний и планов: Ich werde mehr Sport machen."
+    ],
+    "table": {
+      "head": ["wenn-часть", "Главная часть", "Перевод"],
+      "rows": [
+        ["Wenn ich Zeit habe,", "besuche ich dich.", "Если будет время, навещу тебя."],
+        ["Wenn es regnet,", "bleiben wir zu Hause.", "Если пойдёт дождь, останемся дома."],
+        ["Wenn ich Geld habe,", "kaufe ich ein Auto.", "Когда будут деньги, куплю машину."],
+        ["Wenn du willst,", "komme ich mit.", "Если хочешь, пойду с тобой."]
+      ]
+    },
+    "drills": [
+      {"q": "Wenn ich Zeit ___, rufe ich dich an.", "a": "habe", "opts": ["habe", "hat", "haben", "hast"], "ru": "Если будет время, я тебе позвоню."},
+      {"q": "Wenn es morgen regnet, ___ wir zu Hause.", "a": "bleiben", "opts": ["bleiben", "wir bleiben", "bleibt", "geblieben"], "ru": "Если завтра пойдёт дождь, мы останемся дома.", "hint": "глагол сразу после запятой"},
+      {"q": "___ du willst, komme ich mit.", "a": "Wenn", "opts": ["Wenn", "Weil", "Dass", "Denn"], "ru": "Если хочешь, я пойду с тобой."},
+      {"q": "Nächstes Jahr ___ ich mehr Sport machen.", "a": "werde", "opts": ["werde", "wird", "werden", "wirst"], "ru": "В следующем году я буду больше заниматься спортом."},
+      {"q": "Wir ___ im Sommer nach Österreich fahren.", "a": "werden", "opts": ["werden", "wird", "werde", "werdet"], "ru": "Летом мы поедем в Австрию."},
+      {"q": "Wenn ich fertig bin, ___ ich spazieren.", "a": "gehe", "opts": ["gehe", "ich gehe", "gehen", "ging"], "ru": "Когда закончу, пойду гулять."}
+    ]
+  },
+  "words": [
+    {"de": "der Plan", "ru": "план", "ex": "Was ist dein Plan für morgen?", "exRu": "Какой у тебя план на завтра?"},
+    {"de": "planen", "ru": "планировать", "ex": "Wir planen eine Reise nach Wien.", "exRu": "Мы планируем поездку в Вену."},
+    {"de": "vorhaben", "ru": "намереваться, планировать", "ex": "Hast du heute Abend etwas vor?", "exRu": "У тебя есть планы на вечер?"},
+    {"de": "die Zukunft", "ru": "будущее", "ex": "In der Zukunft möchte ich in Berlin leben.", "exRu": "В будущем я хочу жить в Берлине."},
+    {"de": "nächstes Jahr", "ru": "в следующем году", "ex": "Nächstes Jahr mache ich die Prüfung.", "exRu": "В следующем году я сдам экзамен."},
+    {"de": "nächste Woche", "ru": "на следующей неделе", "ex": "Nächste Woche habe ich frei.", "exRu": "На следующей неделе я свободен."},
+    {"de": "übermorgen", "ru": "послезавтра", "ex": "Übermorgen fliege ich nach Hause.", "exRu": "Послезавтра я лечу домой."},
+    {"de": "bald", "ru": "скоро", "ex": "Bald sind Ferien!", "exRu": "Скоро каникулы!"},
+    {"de": "irgendwann", "ru": "когда-нибудь", "ex": "Irgendwann fahre ich nach Island.", "exRu": "Когда-нибудь я поеду в Исландию."},
+    {"de": "das Ziel", "ru": "цель", "ex": "Mein Ziel ist B1 bis zum Sommer.", "exRu": "Моя цель — B1 к лету."},
+    {"de": "der Traum", "ru": "мечта; сон", "ex": "Das ist mein Traum!", "exRu": "Это моя мечта!"},
+    {"de": "träumen", "ru": "мечтать; видеть сны", "ex": "Ich träume von einem Haus am Meer.", "exRu": "Я мечтаю о доме у моря."},
+    {"de": "sparen", "ru": "копить, экономить", "ex": "Ich spare für ein neues Auto.", "exRu": "Я коплю на новую машину."},
+    {"de": "verreisen", "ru": "уезжать (в поездку)", "ex": "Im August verreisen wir.", "exRu": "В августе мы уезжаем."},
+    {"de": "sich vornehmen", "ru": "решить, поставить цель", "ex": "Ich habe mir vorgenommen, jeden Tag zu lernen.", "exRu": "Я решил заниматься каждый день."},
+    {"de": "entscheiden", "ru": "решать (принимать решение)", "ex": "Ich kann mich nicht entscheiden.", "exRu": "Я не могу решиться."},
+    {"de": "die Entscheidung", "ru": "решение", "ex": "Das war eine gute Entscheidung.", "exRu": "Это было хорошее решение."},
+    {"de": "verschieben", "ru": "переносить, откладывать", "ex": "Wir müssen das Treffen verschieben.", "exRu": "Нам придётся перенести встречу."},
+    {"de": "absagen", "ru": "отменять, отказываться", "ex": "Sie hat die Party abgesagt.", "exRu": "Она отменила вечеринку."},
+    {"de": "vorschlagen", "ru": "предлагать", "ex": "Ich schlage vor, wir gehen ins Kino.", "exRu": "Предлагаю пойти в кино."},
+    {"de": "der Vorschlag", "ru": "предложение (идея)", "ex": "Das ist ein guter Vorschlag!", "exRu": "Это хорошее предложение!"},
+    {"de": "sicher", "ru": "уверенный; точно; безопасный", "ex": "Ich bin nicht sicher.", "exRu": "Я не уверен."},
+    {"de": "wahrscheinlich", "ru": "вероятно", "ex": "Wahrscheinlich komme ich später.", "exRu": "Вероятно, я приду позже."},
+    {"de": "hoffentlich", "ru": "надеюсь; хоть бы", "ex": "Hoffentlich klappt es!", "exRu": "Надеюсь, получится!"},
+    {"de": "wenn", "ru": "если; когда", "ex": "Wenn du Zeit hast, komm vorbei!", "exRu": "Если будет время, заходи!"},
+    {"de": "die Weltreise", "ru": "кругосветное путешествие", "ex": "Nach dem Studium mache ich eine Weltreise.", "exRu": "После учёбы я отправлюсь в кругосветку."},
+    {"de": "kündigen", "ru": "увольняться; расторгать договор", "ex": "Er will seinen Job kündigen.", "exRu": "Он хочет уволиться."}
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "a2/31-kindheit",
+  "title": "Детство",
+  "titleDe": "Die Kindheit",
+  "emoji": "🧸",
+  "talk": {"role": "Лиза, новая подруга, которая показывает свои детские фото", "scene": "Вы рассказываете друг другу о детстве.", "tasks": ["расскажи, где ты вырос и каким ты был (Ich war …)", "скажи, что ты мог, должен был и хотел в детстве (konnte, musste, wollte)", "задай ей 2 вопроса о её детстве"]},
+  "grammar": {
+    "title": "Präteritum: war, hatte, konnte, musste…",
+    "text": [
+      "В рассказе о прошлом sein, haben и модальные глаголы обычно ставят в Präteritum, а не в Perfekt: Ich war klein. Wir hatten einen Hund.",
+      "Модальные в Präteritum — без умлаута и с -te: können → konnte, müssen → musste, wollen → wollte, dürfen → durfte, sollen → sollte, mögen → mochte.",
+      "Окончания: ich konnte, du konntest, er/sie konnte, wir konnten, ihr konntet, sie/Sie konnten. У ich и er/sie форма одинаковая — без окончания."
+    ],
+    "table": {
+      "head": ["Инфинитив", "ich / er", "wir / sie", "Перевод"],
+      "rows": [
+        ["können", "konnte", "konnten", "мог"],
+        ["müssen", "musste", "mussten", "должен был"],
+        ["wollen", "wollte", "wollten", "хотел"],
+        ["dürfen", "durfte", "durften", "было можно"]
+      ]
+    },
+    "drills": [
+      {"q": "Als Kind ___ ich sehr schüchtern.", "a": "war", "opts": ["war", "bin", "hatte", "wäre"], "ru": "В детстве я был очень застенчивым."},
+      {"q": "Wir ___ einen großen Garten.", "a": "hatten", "opts": ["hatten", "hattet", "haben", "hätten"], "ru": "У нас был большой сад."},
+      {"q": "Ich ___ schon mit fünf Jahren schwimmen.", "a": "konnte", "opts": ["konnte", "könnte", "kann", "konnten"], "ru": "Я уже в пять лет умел плавать."},
+      {"q": "Er ___ jeden Tag um acht ins Bett gehen.", "a": "musste", "opts": ["musste", "müsste", "muss", "musstet"], "ru": "Он должен был каждый день ложиться в восемь."},
+      {"q": "Als Kind ___ sie Ärztin werden.", "a": "wollte", "opts": ["wollte", "will", "wolltet", "willst"], "ru": "В детстве она хотела стать врачом."},
+      {"q": "Wir ___ abends nicht fernsehen.", "a": "durften", "opts": ["durften", "durfte", "dürfen", "dürften"], "ru": "Нам нельзя было смотреть телевизор по вечерам."}
+    ]
+  },
+  "words": [
+    {"de": "die Kindheit", "ru": "детство", "ex": "Ich hatte eine schöne Kindheit.", "exRu": "У меня было счастливое детство."},
+    {"de": "als Kind", "ru": "в детстве", "ex": "Als Kind habe ich viel gelesen.", "exRu": "В детстве я много читал."},
+    {"de": "der Kindergarten", "ru": "детский сад", "ex": "Mit drei bin ich in den Kindergarten gekommen.", "exRu": "В три года я пошёл в детский сад."},
+    {"de": "die Grundschule", "ru": "начальная школа", "ex": "Die Grundschule war gleich neben unserem Haus.", "exRu": "Начальная школа была прямо рядом с домом."},
+    {"de": "der Schüler", "ru": "школьник, ученик", "ex": "Er war ein guter Schüler.", "exRu": "Он был хорошим учеником."},
+    {"de": "die Schülerin", "ru": "школьница, ученица", "ex": "Die Schülerin hat eine Frage.", "exRu": "У ученицы вопрос."},
+    {"de": "die Klasse", "ru": "класс", "ex": "In meiner Klasse waren 25 Kinder.", "exRu": "В моём классе было 25 детей."},
+    {"de": "der Spielplatz", "ru": "детская площадка", "ex": "Wir waren jeden Tag auf dem Spielplatz.", "exRu": "Мы каждый день были на площадке."},
+    {"de": "das Spielzeug", "ru": "игрушки; игрушка", "ex": "Das Spielzeug liegt überall.", "exRu": "Игрушки валяются повсюду."},
+    {"de": "die Puppe", "ru": "кукла", "ex": "Meine Schwester hatte viele Puppen.", "exRu": "У моей сестры было много кукол."},
+    {"de": "der Teddy", "ru": "плюшевый мишка", "ex": "Ohne meinen Teddy konnte ich nicht schlafen.", "exRu": "Без мишки я не мог уснуть."},
+    {"de": "das Märchen", "ru": "сказка", "ex": "Meine Oma hat mir Märchen erzählt.", "exRu": "Бабушка рассказывала мне сказки."},
+    {"de": "die Erinnerung", "ru": "воспоминание", "ex": "Das ist eine schöne Erinnerung.", "exRu": "Это приятное воспоминание."},
+    {"de": "aufwachsen", "ru": "вырасти, расти", "ex": "Ich bin in Moskau aufgewachsen.", "exRu": "Я вырос в Москве."},
+    {"de": "streng", "ru": "строгий", "ex": "Mein Vater war sehr streng.", "exRu": "Мой отец был очень строгим."},
+    {"de": "schüchtern", "ru": "застенчивый", "ex": "Als Kind war ich schüchtern.", "exRu": "В детстве я был застенчивым."},
+    {"de": "frech", "ru": "дерзкий, озорной", "ex": "Mein Bruder war ziemlich frech.", "exRu": "Мой брат был довольно озорным."},
+    {"de": "brav", "ru": "послушный", "ex": "Sei brav!", "exRu": "Веди себя хорошо!"},
+    {"de": "damals", "ru": "тогда, в то время", "ex": "Damals gab es noch keine Handys.", "exRu": "Тогда ещё не было мобильных."},
+    {"de": "früher", "ru": "раньше", "ex": "Früher habe ich in Sankt Petersburg gewohnt.", "exRu": "Раньше я жил в Санкт-Петербурге."},
+    {"de": "das Lieblingsessen", "ru": "любимая еда", "ex": "Mein Lieblingsessen war Omas Suppe.", "exRu": "Моей любимой едой был бабушкин суп."},
+    {"de": "die Note", "ru": "оценка", "ex": "In Mathe hatte ich immer gute Noten.", "exRu": "По математике у меня всегда были хорошие оценки."},
+    {"de": "das Zeugnis", "ru": "табель; аттестат", "ex": "Am Ende des Jahres gibt es Zeugnisse.", "exRu": "В конце года выдают табели."},
+    {"de": "streiten", "ru": "ссориться", "ex": "Wir haben oft gestritten.", "exRu": "Мы часто ссорились."},
+    {"de": "weinen", "ru": "плакать", "ex": "Das Baby weint.", "exRu": "Малыш плачет."},
+    {"de": "lachen", "ru": "смеяться", "ex": "Wir haben viel gelacht.", "exRu": "Мы много смеялись."},
+    {"de": "der Schulweg", "ru": "дорога в школу", "ex": "Mein Schulweg war zwei Kilometer lang.", "exRu": "Дорога в школу была два километра."}
+  ]
+}

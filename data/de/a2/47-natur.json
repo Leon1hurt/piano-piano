@@ -1,0 +1,61 @@
+{
+  "id": "a2/47-natur",
+  "title": "Природа",
+  "titleDe": "Die Natur",
+  "emoji": "🌲",
+  "talk": {"role": "Лена, лесничая в национальном парке Шварцвальд", "scene": "Ты на экскурсии по лесу и задаёшь ей вопросы о природе.", "tasks": ["опиши, что видишь: ein großer Baum, eine kleine Blume … (окончания!)", "спроси, какие животные тут живут и можно ли их встретить", "скажи, что ты делаешь для природы (Ich trenne Müll …)"]},
+  "grammar": {
+    "title": "Прилагательные после ein/kein/mein",
+    "text": [
+      "После ein, kein, mein прилагательное само «показывает» род, когда у артикля окончания нет: ein großer Baum (м. р.), ein kleines Tier (ср. р.), eine schöne Blume (ж. р.).",
+      "В Akkusativ меняется только мужской род: Ich sehe einen großen Baum. В Dativ везде -en: mit einem kleinen Hund, in einer schönen Gegend.",
+      "Без артикля во мн. ч.: grüne Wälder, hohe Berge. С keine / meine во мн. ч. — -en: keine hohen Berge."
+    ],
+    "table": {
+      "head": ["Падеж", "м. р.", "ж. р.", "ср. р."],
+      "rows": [
+        ["Nominativ", "ein großer Baum", "eine schöne Blume", "ein kleines Tier"],
+        ["Akkusativ", "einen großen Baum", "eine schöne Blume", "ein kleines Tier"],
+        ["Dativ", "einem großen Baum", "einer schönen Blume", "einem kleinen Tier"],
+        ["мн. ч.", "große Bäume", "keine schönen Blumen", "kleine Tiere"]
+      ]
+    },
+    "drills": [
+      {"q": "Das ist ein ___ Baum.", "a": "alter", "opts": ["alter", "alte", "alten", "altes"], "ru": "Это старое дерево.", "hint": "der Baum"},
+      {"q": "Im Wald lebt ein ___ Tier.", "a": "kleines", "opts": ["kleines", "kleine", "kleiner", "kleinen"], "ru": "В лесу живёт маленький зверёк.", "hint": "das Tier"},
+      {"q": "Ich sehe einen ___ Vogel.", "a": "bunten", "opts": ["bunten", "bunter", "bunte", "buntes"], "ru": "Я вижу пёструю птицу.", "hint": "Akkusativ м. р."},
+      {"q": "Wir wohnen in einer ___ Gegend.", "a": "ruhigen", "opts": ["ruhigen", "ruhige", "ruhiger", "ruhiges"], "ru": "Мы живём в тихом районе.", "hint": "Dativ → -en"},
+      {"q": "Das ist eine ___ Blume.", "a": "seltene", "opts": ["seltene", "seltenen", "seltener", "seltenes"], "ru": "Это редкий цветок."},
+      {"q": "In Bayern gibt es ___ Berge.", "a": "hohe", "opts": ["hohe", "hohen", "hoher", "hohes"], "ru": "В Баварии есть высокие горы.", "hint": "мн. ч. без артикля"}
+    ]
+  },
+  "words": [
+    {"de": "die Natur", "ru": "природа", "ex": "Ich bin gern in der Natur.", "exRu": "Я люблю бывать на природе."},
+    {"de": "der Baum", "ru": "дерево", "ex": "Vor dem Haus steht ein alter Baum.", "exRu": "Перед домом стоит старое дерево."},
+    {"de": "das Blatt", "ru": "лист", "ex": "Im Herbst werden die Blätter gelb.", "exRu": "Осенью листья желтеют."},
+    {"de": "die Pflanze", "ru": "растение", "ex": "Die Pflanze braucht viel Wasser.", "exRu": "Растению нужно много воды."},
+    {"de": "das Gras", "ru": "трава", "ex": "Die Kinder liegen im Gras.", "exRu": "Дети лежат на траве."},
+    {"de": "die Wiese", "ru": "луг", "ex": "Auf der Wiese stehen Kühe.", "exRu": "На лугу стоят коровы."},
+    {"de": "das Feld", "ru": "поле", "ex": "Hinter dem Dorf sind Felder.", "exRu": "За деревней поля."},
+    {"de": "der Vogel", "ru": "птица", "ex": "Die Vögel singen schon früh.", "exRu": "Птицы поют уже рано утром."},
+    {"de": "die Kuh", "ru": "корова", "ex": "Die Kuh gibt Milch.", "exRu": "Корова даёт молоко."},
+    {"de": "das Pferd", "ru": "лошадь", "ex": "Sie reitet gern auf ihrem Pferd.", "exRu": "Она любит кататься на своей лошади."},
+    {"de": "das Schwein", "ru": "свинья", "ex": "Auf dem Bauernhof gibt es Schweine.", "exRu": "На ферме есть свиньи."},
+    {"de": "der Bauernhof", "ru": "ферма", "ex": "Wir haben Urlaub auf dem Bauernhof gemacht.", "exRu": "Мы отдыхали на ферме."},
+    {"de": "der Bär", "ru": "медведь", "ex": "In Russland gibt es viele Bären.", "exRu": "В России много медведей."},
+    {"de": "der Fuchs", "ru": "лиса", "ex": "Der Fuchs ist sehr schlau.", "exRu": "Лиса очень хитрая."},
+    {"de": "die Gegend", "ru": "местность, район", "ex": "Die Gegend ist sehr schön.", "exRu": "Местность очень красивая."},
+    {"de": "die Landschaft", "ru": "пейзаж, ландшафт", "ex": "Die Landschaft in Österreich ist herrlich.", "exRu": "Пейзажи в Австрии чудесные."},
+    {"de": "die Umwelt", "ru": "окружающая среда", "ex": "Wir müssen die Umwelt schützen.", "exRu": "Мы должны беречь окружающую среду."},
+    {"de": "schützen", "ru": "защищать", "ex": "Der Wald ist geschützt.", "exRu": "Лес под охраной."},
+    {"de": "der Müll", "ru": "мусор", "ex": "Bitte keinen Müll in den Wald werfen!", "exRu": "Пожалуйста, не бросайте мусор в лесу!"},
+    {"de": "trennen", "ru": "разделять; сортировать", "ex": "In Deutschland trennt man den Müll.", "exRu": "В Германии мусор сортируют."},
+    {"de": "werfen", "ru": "бросать", "ex": "Wirf das Papier in den blauen Container.", "exRu": "Брось бумагу в синий контейнер."},
+    {"de": "die Luft", "ru": "воздух", "ex": "Die Luft in den Bergen ist frisch.", "exRu": "В горах свежий воздух."},
+    {"de": "die Erde", "ru": "земля; Земля", "ex": "Die Erde wird immer wärmer.", "exRu": "Земля становится всё теплее."},
+    {"de": "der Stein", "ru": "камень", "ex": "Am Fluss liegen viele Steine.", "exRu": "У реки много камней."},
+    {"de": "wild", "ru": "дикий", "ex": "Hier leben wilde Tiere.", "exRu": "Здесь живут дикие животные."},
+    {"de": "selten", "ru": "редкий; редко", "ex": "Diese Blume ist sehr selten.", "exRu": "Этот цветок очень редкий."},
+    {"de": "der Nationalpark", "ru": "национальный парк", "ex": "Der Nationalpark ist riesig.", "exRu": "Национальный парк огромный."}
+  ]
+}

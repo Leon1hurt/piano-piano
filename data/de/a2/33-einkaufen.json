@@ -1,0 +1,61 @@
+{
+  "id": "a2/33-einkaufen",
+  "title": "Покупки",
+  "titleDe": "Einkaufen",
+  "emoji": "🛍️",
+  "talk": {"role": "продавец в универмаге в Берлине", "scene": "Ты хочешь обменять вещь, которая не подошла, и купить что-то ещё.", "tasks": ["объясни, что хочешь обменять и почему (Ich möchte … umtauschen, hier ist die Quittung)", "спроси, где нужный отдел и есть ли скидка", "заплати и спроси про часы работы"]},
+  "grammar": {
+    "title": "Dativ: dem, der, dem, den …-n",
+    "text": [
+      "Дательный падеж (Dativ) отвечает на вопрос «кому?» и стоит после предлогов mit, bei, von, zu, aus, nach, seit: mit dem Bus, bei der Bank.",
+      "Артикли в Dativ: der → dem, die → der, das → dem, мн. ч. die → den, а к существительному добавляется -n: mit den Kindern. Неопределённый: einem, einer, einem.",
+      "Притяжательные так же: meinem Bruder, meiner Mutter, meinen Freunden. Kann ich mit der Karte zahlen? Ich kaufe Brot bei einem Bäcker."
+    ],
+    "table": {
+      "head": ["Род", "Nominativ", "Dativ", "Пример"],
+      "rows": [
+        ["м. р.", "der / ein", "dem / einem", "mit dem Verkäufer"],
+        ["ж. р.", "die / eine", "der / einer", "an der Kasse"],
+        ["ср. р.", "das / ein", "dem / einem", "im (in dem) Geschäft"],
+        ["мн. ч.", "die / —", "den …-n", "mit den Tüten"]
+      ]
+    },
+    "drills": [
+      {"q": "Kann ich mit ___ Karte zahlen?", "a": "der", "opts": ["der", "die", "dem", "den"], "ru": "Можно заплатить картой?", "hint": "die Karte"},
+      {"q": "Ich kaufe Brot bei ___ Bäcker.", "a": "dem", "opts": ["dem", "der", "den", "das"], "ru": "Я покупаю хлеб у пекаря.", "hint": "der Bäcker"},
+      {"q": "Wir sprechen mit ___ Verkäuferin.", "a": "der", "opts": ["der", "dem", "die", "den"], "ru": "Мы говорим с продавщицей."},
+      {"q": "Sie geht mit ___ Kindern einkaufen.", "a": "den", "opts": ["den", "die", "dem", "der"], "ru": "Она идёт за покупками с детьми.", "hint": "мн. ч."},
+      {"q": "Ich komme gerade aus ___ Supermarkt.", "a": "dem", "opts": ["dem", "den", "der", "das"], "ru": "Я как раз из супермаркета."},
+      {"q": "Das Hemd habe ich von ___ Bruder.", "a": "meinem", "opts": ["meinem", "meinen", "meiner", "mein"], "ru": "Эту рубашку мне дал брат."}
+    ]
+  },
+  "words": [
+    {"de": "das Geschäft", "ru": "магазин", "ex": "Das Geschäft macht um acht zu.", "exRu": "Магазин закрывается в восемь."},
+    {"de": "der Laden", "ru": "лавка, магазин", "ex": "Der kleine Laden an der Ecke ist billig.", "exRu": "Маленький магазин на углу дешёвый."},
+    {"de": "das Kaufhaus", "ru": "универмаг", "ex": "Im Kaufhaus gibt es alles.", "exRu": "В универмаге есть всё."},
+    {"de": "die Bäckerei", "ru": "пекарня", "ex": "Ich hole Brötchen in der Bäckerei.", "exRu": "Я схожу за булочками в пекарню."},
+    {"de": "der Bäcker", "ru": "пекарь", "ex": "Der Bäcker fängt um vier Uhr an.", "exRu": "Пекарь начинает в четыре утра."},
+    {"de": "die Metzgerei", "ru": "мясная лавка", "ex": "Die Wurst ist aus der Metzgerei.", "exRu": "Колбаса из мясной лавки."},
+    {"de": "das Einkaufszentrum", "ru": "торговый центр", "ex": "Am Samstag ist das Einkaufszentrum voll.", "exRu": "В субботу торговый центр полон людей."},
+    {"de": "die Öffnungszeiten", "ru": "часы работы (мн. ч.)", "ex": "Wie sind die Öffnungszeiten?", "exRu": "Какие часы работы?"},
+    {"de": "geöffnet", "ru": "открыто", "ex": "Sonntags ist nicht geöffnet.", "exRu": "По воскресеньям не работает."},
+    {"de": "geschlossen", "ru": "закрыто", "ex": "Die Apotheke ist schon geschlossen.", "exRu": "Аптека уже закрыта."},
+    {"de": "die Tüte", "ru": "пакет", "ex": "Brauchen Sie eine Tüte?", "exRu": "Вам нужен пакет?"},
+    {"de": "der Einkaufswagen", "ru": "тележка для покупок", "ex": "Für den Einkaufswagen braucht man einen Euro.", "exRu": "Для тележки нужна монета в евро."},
+    {"de": "der Einkaufszettel", "ru": "список покупок", "ex": "Ich habe den Einkaufszettel vergessen.", "exRu": "Я забыл список покупок."},
+    {"de": "die Packung", "ru": "упаковка, пачка", "ex": "Eine Packung Milch, bitte.", "exRu": "Пачку молока, пожалуйста."},
+    {"de": "die Flasche", "ru": "бутылка", "ex": "Zwei Flaschen Wasser, bitte.", "exRu": "Две бутылки воды, пожалуйста."},
+    {"de": "die Dose", "ru": "банка (жестяная)", "ex": "Eine Dose Tomaten kostet einen Euro.", "exRu": "Банка томатов стоит евро."},
+    {"de": "das Kilo", "ru": "килограмм", "ex": "Ein Kilo Äpfel, bitte.", "exRu": "Килограмм яблок, пожалуйста."},
+    {"de": "das Gramm", "ru": "грамм", "ex": "Ich nehme 200 Gramm Käse.", "exRu": "Я возьму 200 граммов сыра."},
+    {"de": "der Liter", "ru": "литр", "ex": "Ein Liter Milch reicht.", "exRu": "Литра молока хватит."},
+    {"de": "die Quittung", "ru": "чек", "ex": "Kann ich bitte die Quittung haben?", "exRu": "Можно мне чек?"},
+    {"de": "umtauschen", "ru": "обменять (товар)", "ex": "Kann ich die Hose umtauschen?", "exRu": "Можно обменять брюки?"},
+    {"de": "zurückgeben", "ru": "вернуть, сдать обратно", "ex": "Ich möchte die Schuhe zurückgeben.", "exRu": "Я хочу вернуть туфли."},
+    {"de": "der Rabatt", "ru": "скидка", "ex": "Heute gibt es zehn Prozent Rabatt.", "exRu": "Сегодня скидка десять процентов."},
+    {"de": "reduziert", "ru": "уценённый", "ex": "Die Jacke ist stark reduziert.", "exRu": "Куртка сильно уценена."},
+    {"de": "ausverkauft", "ru": "распродан", "ex": "Die Größe ist leider ausverkauft.", "exRu": "Этого размера, к сожалению, нет."},
+    {"de": "die Auswahl", "ru": "выбор, ассортимент", "ex": "Hier ist die Auswahl größer.", "exRu": "Здесь выбор больше."},
+    {"de": "die Marke", "ru": "марка, бренд", "ex": "Welche Marke ist das?", "exRu": "Какая это марка?"}
+  ]
+}

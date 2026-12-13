@@ -1,0 +1,61 @@
+{
+  "id": "a2/32-geschichten",
+  "title": "Истории",
+  "titleDe": "Geschichten",
+  "emoji": "📖",
+  "talk": {"role": "Пауль, друг, который любит странные истории", "scene": "Вы сидите вечером в баре и рассказываете друг другу смешные или странные истории.", "tasks": ["расскажи историю по порядку: zuerst, dann, danach, zum Schluss", "используй plötzlich хотя бы один раз", "спроси, что случилось с ним (Und was ist dir passiert?)"]},
+  "grammar": {
+    "title": "Рассказ по порядку: zuerst, dann, plötzlich",
+    "text": [
+      "Чтобы рассказать историю по порядку, используют связки: zuerst (сначала), dann (потом), danach (после этого), später (позже), plötzlich (вдруг), zum Schluss (в конце).",
+      "После такой связки на 1-м месте глагол остаётся на 2-м, а подлежащее встаёт после него: Dann sind wir ins Kino gegangen. Plötzlich hat das Telefon geklingelt.",
+      "А связки und, aber, oder, denn порядок слов не меняют: Wir hatten Hunger, aber das Restaurant war zu."
+    ],
+    "table": {
+      "head": ["Связка", "Перевод", "Пример"],
+      "rows": [
+        ["zuerst", "сначала", "Zuerst haben wir gegessen."],
+        ["plötzlich", "вдруг", "Plötzlich hat es geregnet."],
+        ["danach", "после этого", "Danach sind wir nach Hause gefahren."],
+        ["zum Schluss", "в конце", "Zum Schluss haben alle gelacht."]
+      ]
+    },
+    "drills": [
+      {"q": "Danach ___ wir ins Kino gegangen.", "a": "sind", "opts": ["sind", "haben", "hat", "seid"], "ru": "После этого мы пошли в кино."},
+      {"q": "Zuerst ___ ich einen Kaffee getrunken.", "a": "habe", "opts": ["habe", "bin", "hat", "hast"], "ru": "Сначала я выпил кофе."},
+      {"q": "Plötzlich ___ das Telefon geklingelt.", "a": "hat", "opts": ["hat", "ist", "haben", "bin"], "ru": "Вдруг зазвонил телефон."},
+      {"q": "Wir hatten Hunger, ___ das Restaurant war zu.", "a": "aber", "opts": ["aber", "dann", "danach", "zuerst"], "ru": "Мы были голодны, но ресторан был закрыт.", "hint": "aber не меняет порядок слов"},
+      {"q": "___ sind wir nach Hause gefahren.", "a": "Dann", "opts": ["Dann", "Und", "Aber", "Denn"], "ru": "Потом мы поехали домой.", "hint": "глагол сразу после связки"},
+      {"q": "Am ___ war alles gut.", "a": "Ende", "opts": ["Ende", "Anfang", "Ziel", "Enden"], "ru": "В конце всё было хорошо."}
+    ]
+  },
+  "words": [
+    {"de": "die Geschichte", "ru": "история; рассказ", "ex": "Erzähl mir eine Geschichte!", "exRu": "Расскажи мне историю!"},
+    {"de": "der Anfang", "ru": "начало", "ex": "Am Anfang war alles neu.", "exRu": "Вначале всё было новым."},
+    {"de": "das Ende", "ru": "конец", "ex": "Das Ende des Films war traurig.", "exRu": "Конец фильма был грустным."},
+    {"de": "plötzlich", "ru": "вдруг", "ex": "Plötzlich ging das Licht aus.", "exRu": "Вдруг погас свет."},
+    {"de": "zum Schluss", "ru": "в конце, напоследок", "ex": "Zum Schluss haben wir getanzt.", "exRu": "В конце мы танцевали."},
+    {"de": "klingeln", "ru": "звонить (о звонке)", "ex": "Es hat an der Tür geklingelt.", "exRu": "В дверь позвонили."},
+    {"de": "verlieren", "ru": "терять", "ex": "Ich habe meinen Schlüssel verloren.", "exRu": "Я потерял ключ."},
+    {"de": "der Dieb", "ru": "вор", "ex": "Der Dieb ist weggelaufen.", "exRu": "Вор убежал."},
+    {"de": "stehlen", "ru": "красть", "ex": "Jemand hat mein Fahrrad gestohlen.", "exRu": "Кто-то украл мой велосипед."},
+    {"de": "die Überraschung", "ru": "сюрприз", "ex": "Das war eine tolle Überraschung!", "exRu": "Это был отличный сюрприз!"},
+    {"de": "überrascht", "ru": "удивлённый", "ex": "Ich war total überrascht.", "exRu": "Я был совершенно удивлён."},
+    {"de": "erschrecken", "ru": "пугаться; пугать", "ex": "Hast du mich erschreckt!", "exRu": "Ну ты меня и напугал!"},
+    {"de": "das Abenteuer", "ru": "приключение", "ex": "Die Reise war ein echtes Abenteuer.", "exRu": "Поездка была настоящим приключением."},
+    {"de": "der Held", "ru": "герой", "ex": "Der Held der Geschichte ist ein Hund.", "exRu": "Герой истории — собака."},
+    {"de": "der Witz", "ru": "анекдот, шутка", "ex": "Kennst du diesen Witz?", "exRu": "Знаешь этот анекдот?"},
+    {"de": "komisch", "ru": "странный; смешной", "ex": "Das ist komisch, die Tür ist offen.", "exRu": "Странно, дверь открыта."},
+    {"de": "wirklich", "ru": "действительно, правда", "ex": "Ist das wirklich passiert?", "exRu": "Это правда случилось?"},
+    {"de": "die Wahrheit", "ru": "правда", "ex": "Sag mir die Wahrheit!", "exRu": "Скажи мне правду!"},
+    {"de": "lügen", "ru": "врать", "ex": "Er hat gelogen.", "exRu": "Он соврал."},
+    {"de": "zum Glück", "ru": "к счастью", "ex": "Zum Glück ist nichts passiert.", "exRu": "К счастью, ничего не случилось."},
+    {"de": "leise", "ru": "тихо, тихий", "ex": "Sprich bitte leise, das Baby schläft.", "exRu": "Говори тише, малыш спит."},
+    {"de": "rufen", "ru": "звать, кричать", "ex": "Wir haben laut um Hilfe gerufen.", "exRu": "Мы громко звали на помощь."},
+    {"de": "rennen", "ru": "бежать, мчаться", "ex": "Ich bin zum Bus gerannt.", "exRu": "Я побежал к автобусу."},
+    {"de": "fallen", "ru": "падать", "ex": "Das Glas ist auf den Boden gefallen.", "exRu": "Стакан упал на пол."},
+    {"de": "der Moment", "ru": "момент, миг", "ex": "Einen Moment, bitte!", "exRu": "Минутку, пожалуйста!"},
+    {"de": "der Schatz", "ru": "сокровище; солнышко (ласково)", "ex": "Die Kinder haben einen Schatz gesucht.", "exRu": "Дети искали клад."},
+    {"de": "geheim", "ru": "секретный, тайный", "ex": "Das ist ein geheimer Plan.", "exRu": "Это секретный план."}
+  ]
+}

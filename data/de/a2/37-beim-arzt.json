@@ -1,0 +1,61 @@
+{
+  "id": "a2/37-beim-arzt",
+  "title": "У врача",
+  "titleDe": "Beim Arzt",
+  "emoji": "🩺",
+  "talk": {"role": "доктор Шмидт, семейный врач", "scene": "Ты пришёл на приём, потому что плохо себя чувствуешь уже несколько дней.", "tasks": ["опиши, что болит и с каких пор (seit drei Tagen)", "объясни причину с weil (Ich bin hier, weil …)", "спроси, что принимать и нужен ли больничный"]},
+  "grammar": {
+    "title": "Придаточное с weil: глагол в конец",
+    "text": [
+      "weil — «потому что». После weil глагол уходит в самый конец: Ich bleibe zu Hause, weil ich Fieber habe. Перед weil всегда запятая.",
+      "Если глаголов два, в конце стоит изменяемый: …, weil ich zum Arzt gehen muss. …, weil ich schlecht geschlafen habe.",
+      "Отделяемая приставка в придаточном не отрывается: Ich bin müde, weil ich früh aufstehe. Вопрос «почему?» — Warum? В ответе можно начать прямо с weil: Weil ich krank bin."
+    ],
+    "table": {
+      "head": ["Главное", "Придаточное", "Перевод"],
+      "rows": [
+        ["Ich bleibe im Bett,", "weil ich krank bin.", "…потому что я болен."],
+        ["Er geht zum Arzt,", "weil er Fieber hat.", "…потому что у него жар."],
+        ["Sie kommt nicht,", "weil sie arbeiten muss.", "…потому что ей надо работать."],
+        ["Ich bin müde,", "weil ich schlecht geschlafen habe.", "…потому что плохо спал."]
+      ]
+    },
+    "drills": [
+      {"q": "Ich gehe zum Arzt, weil ich Kopfschmerzen ___.", "a": "habe", "opts": ["habe", "hatte gehabt", "haben", "hast"], "ru": "Я иду к врачу, потому что у меня болит голова."},
+      {"q": "Er kann nicht kommen, weil er krank ___.", "a": "ist", "opts": ["ist", "sind", "bin", "sein"], "ru": "Он не может прийти, потому что болен."},
+      {"q": "Ich bleibe zu Hause, ___ ich Fieber habe.", "a": "weil", "opts": ["weil", "denn", "aber", "und"], "ru": "Я остаюсь дома, потому что у меня жар.", "hint": "глагол в конце → weil"},
+      {"q": "Sie ist müde, weil sie nicht gut ___ hat.", "a": "geschlafen", "opts": ["geschlafen", "schlafen", "geschlaft", "schläft"], "ru": "Она устала, потому что плохо спала."},
+      {"q": "Ich nehme Tabletten, weil mir der Rücken ___.", "a": "wehtut", "opts": ["wehtut", "tut weh", "wehtun", "weh tut es"], "ru": "Я пью таблетки, потому что болит спина.", "hint": "приставка не отрывается"},
+      {"q": "Warum warst du nicht da? — ___ ich krank war.", "a": "Weil", "opts": ["Weil", "Denn", "Dass", "Wenn"], "ru": "Почему тебя не было? — Потому что я болел."}
+    ]
+  },
+  "words": [
+    {"de": "der Hausarzt", "ru": "семейный врач, терапевт", "ex": "Mein Hausarzt ist sehr nett.", "exRu": "Мой семейный врач очень милый."},
+    {"de": "der Zahnarzt", "ru": "стоматолог", "ex": "Ich habe morgen einen Termin beim Zahnarzt.", "exRu": "Завтра я записан к стоматологу."},
+    {"de": "der Patient", "ru": "пациент", "ex": "Der Patient wartet schon lange.", "exRu": "Пациент ждёт уже давно."},
+    {"de": "das Wartezimmer", "ru": "приёмная (комната ожидания)", "ex": "Bitte nehmen Sie im Wartezimmer Platz.", "exRu": "Пожалуйста, присядьте в приёмной."},
+    {"de": "die Versichertenkarte", "ru": "карточка медицинской страховки", "ex": "Haben Sie Ihre Versichertenkarte dabei?", "exRu": "У Вас с собой страховая карточка?"},
+    {"de": "die Krankenversicherung", "ru": "медицинская страховка", "ex": "Die Krankenversicherung bezahlt das.", "exRu": "Это оплачивает страховка."},
+    {"de": "die Sprechstunde", "ru": "приёмные часы", "ex": "Die Sprechstunde ist von 8 bis 12 Uhr.", "exRu": "Приём с 8 до 12."},
+    {"de": "untersuchen", "ru": "осматривать, обследовать", "ex": "Der Arzt hat mich untersucht.", "exRu": "Врач меня осмотрел."},
+    {"de": "die Behandlung", "ru": "лечение", "ex": "Die Behandlung dauert zwei Wochen.", "exRu": "Лечение длится две недели."},
+    {"de": "verschreiben", "ru": "выписывать (лекарство)", "ex": "Die Ärztin hat mir Tropfen verschrieben.", "exRu": "Врач выписала мне капли."},
+    {"de": "die Krankmeldung", "ru": "больничный лист", "ex": "Ich brauche eine Krankmeldung für die Arbeit.", "exRu": "Мне нужен больничный для работы."},
+    {"de": "der Husten", "ru": "кашель", "ex": "Ich habe seit einer Woche Husten.", "exRu": "У меня кашель уже неделю."},
+    {"de": "der Schnupfen", "ru": "насморк", "ex": "Mit Schnupfen kann ich nicht gut schlafen.", "exRu": "С насморком я плохо сплю."},
+    {"de": "die Grippe", "ru": "грипп", "ex": "Er liegt mit Grippe im Bett.", "exRu": "Он лежит с гриппом."},
+    {"de": "die Halsschmerzen", "ru": "боль в горле (мн. ч.)", "ex": "Ich habe starke Halsschmerzen.", "exRu": "У меня сильно болит горло."},
+    {"de": "die Kopfschmerzen", "ru": "головная боль (мн. ч.)", "ex": "Gegen Kopfschmerzen hilft Tee.", "exRu": "От головной боли помогает чай."},
+    {"de": "die Allergie", "ru": "аллергия", "ex": "Haben Sie eine Allergie?", "exRu": "У Вас есть аллергия?"},
+    {"de": "husten", "ru": "кашлять", "ex": "Das Kind hustet die ganze Nacht.", "exRu": "Ребёнок кашляет всю ночь."},
+    {"de": "sich fühlen", "ru": "чувствовать себя", "ex": "Ich fühle mich nicht gut.", "exRu": "Я плохо себя чувствую."},
+    {"de": "schwach", "ru": "слабый", "ex": "Nach der Grippe bin ich noch schwach.", "exRu": "После гриппа я ещё слабый."},
+    {"de": "schlimm", "ru": "плохой, тяжёлый, страшный", "ex": "Ist es schlimm, Herr Doktor?", "exRu": "Это серьёзно, доктор?"},
+    {"de": "die Spritze", "ru": "укол", "ex": "Die Spritze tut nicht weh.", "exRu": "Укол не больно."},
+    {"de": "die Tropfen", "ru": "капли (мн. ч.)", "ex": "Nehmen Sie dreimal täglich zehn Tropfen.", "exRu": "Принимайте по десять капель три раза в день."},
+    {"de": "dreimal täglich", "ru": "три раза в день", "ex": "Die Tabletten dreimal täglich nehmen.", "exRu": "Таблетки принимать три раза в день."},
+    {"de": "der Notfall", "ru": "экстренный случай", "ex": "Im Notfall rufen Sie 112 an.", "exRu": "В экстренном случае звоните 112."},
+    {"de": "verletzt", "ru": "травмированный, раненый", "ex": "Bei dem Unfall war niemand verletzt.", "exRu": "В аварии никто не пострадал."},
+    {"de": "weil", "ru": "потому что", "ex": "Ich komme nicht, weil ich krank bin.", "exRu": "Я не приду, потому что болею."}
+  ]
+}

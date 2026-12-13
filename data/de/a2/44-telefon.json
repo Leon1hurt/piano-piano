@@ -1,0 +1,61 @@
+{
+  "id": "a2/44-telefon",
+  "title": "Телефон и письма",
+  "titleDe": "Telefon und Briefe",
+  "emoji": "📞",
+  "talk": {"role": "администратор зубной клиники", "scene": "Ты звонишь, чтобы перенести приём, а администратор просит передать информацию.", "tasks": ["представься и скажи, зачем звонишь", "перенеси приём на другой день и время", "перескажи, что тебе сказали, с dass (Sie sagt, dass …)"]},
+  "grammar": {
+    "title": "Придаточное с dass: Ich glaube, dass …",
+    "text": [
+      "dass — «что» (союз). Глагол уходит в конец, как после weil и wenn: Ich glaube, dass er heute kommt. Er sagt, dass er krank ist.",
+      "Часто после: Ich denke / glaube / finde / weiß / hoffe, dass … и Es ist wichtig, dass … Перед dass ставится запятая.",
+      "Не путай: dass — союз «что» (Ich weiß, dass du da bist), das — артикль или «это» (Das ist gut). В вопросе «что?» — was."
+    ],
+    "table": {
+      "head": ["Главное", "dass-часть", "Перевод"],
+      "rows": [
+        ["Ich hoffe,", "dass du bald anrufst.", "Надеюсь, что ты скоро позвонишь."],
+        ["Er sagt,", "dass er später kommt.", "Он говорит, что придёт позже."],
+        ["Ich weiß,", "dass sie krank ist.", "Я знаю, что она болеет."],
+        ["Es ist wichtig,", "dass Sie zurückrufen.", "Важно, чтобы Вы перезвонили."]
+      ]
+    },
+    "drills": [
+      {"q": "Ich glaube, ___ er heute nicht kommt.", "a": "dass", "opts": ["dass", "das", "was", "weil"], "ru": "Думаю, что он сегодня не придёт."},
+      {"q": "Sie sagt, dass sie später ___.", "a": "anruft", "opts": ["anruft", "ruft an", "anrufen", "angerufen"], "ru": "Она говорит, что позвонит позже.", "hint": "приставка не отрывается"},
+      {"q": "Ich hoffe, dass du bald ___ wirst.", "a": "gesund", "opts": ["gesund", "gesunde", "Gesundheit", "gesunden"], "ru": "Надеюсь, что ты скоро поправишься."},
+      {"q": "Weißt du, dass Anna ein Baby ___?", "a": "hat", "opts": ["hat", "haben", "hast", "hatte gehabt"], "ru": "Ты знаешь, что у Анны ребёнок?"},
+      {"q": "Es ist wichtig, dass Sie ___ zurückrufen.", "a": "mich", "opts": ["mich", "mir", "ich", "mein"], "ru": "Важно, чтобы Вы мне перезвонили.", "hint": "zurückrufen + Akkusativ"},
+      {"q": "Kann ich eine Nachricht ___?", "a": "hinterlassen", "opts": ["hinterlassen", "hinterlasse", "hinterlässt", "gelassen"], "ru": "Можно оставить сообщение?"}
+    ]
+  },
+  "words": [
+    {"de": "der Anruf", "ru": "звонок", "ex": "Danke für deinen Anruf!", "exRu": "Спасибо, что позвонил!"},
+    {"de": "zurückrufen", "ru": "перезванивать", "ex": "Ich rufe Sie morgen zurück.", "exRu": "Я перезвоню Вам завтра."},
+    {"de": "die Telefonnummer", "ru": "номер телефона", "ex": "Wie ist Ihre Telefonnummer?", "exRu": "Какой у Вас номер телефона?"},
+    {"de": "am Apparat", "ru": "у телефона", "ex": "Hier ist Müller am Apparat.", "exRu": "Мюллер у телефона."},
+    {"de": "verbinden", "ru": "соединять", "ex": "Ich verbinde Sie mit Frau Klein.", "exRu": "Соединяю Вас с госпожой Кляйн."},
+    {"de": "die Mailbox", "ru": "голосовая почта", "ex": "Sprich mir auf die Mailbox!", "exRu": "Оставь мне голосовое!"},
+    {"de": "hinterlassen", "ru": "оставлять (сообщение)", "ex": "Möchten Sie eine Nachricht hinterlassen?", "exRu": "Хотите оставить сообщение?"},
+    {"de": "erreichen", "ru": "дозвониться; достичь", "ex": "Ich kann ihn nicht erreichen.", "exRu": "Не могу до него дозвониться."},
+    {"de": "die Verbindung", "ru": "связь", "ex": "Die Verbindung ist sehr schlecht.", "exRu": "Связь очень плохая."},
+    {"de": "auflegen", "ru": "класть трубку", "ex": "Er hat einfach aufgelegt!", "exRu": "Он просто бросил трубку!"},
+    {"de": "sich verwählen", "ru": "ошибиться номером", "ex": "Entschuldigung, ich habe mich verwählt.", "exRu": "Извините, я ошибся номером."},
+    {"de": "buchstabieren", "ru": "произносить по буквам", "ex": "Können Sie Ihren Namen buchstabieren?", "exRu": "Можете продиктовать фамилию по буквам?"},
+    {"de": "der Brief", "ru": "письмо", "ex": "Ich habe einen Brief von der Bank bekommen.", "exRu": "Я получил письмо из банка."},
+    {"de": "der Briefkasten", "ru": "почтовый ящик", "ex": "Ist etwas im Briefkasten?", "exRu": "В ящике что-нибудь есть?"},
+    {"de": "die Briefmarke", "ru": "почтовая марка", "ex": "Eine Briefmarke nach Russland, bitte.", "exRu": "Марку до России, пожалуйста."},
+    {"de": "der Absender", "ru": "отправитель", "ex": "Auf dem Brief steht kein Absender.", "exRu": "На письме нет отправителя."},
+    {"de": "der Empfänger", "ru": "получатель", "ex": "Der Empfänger war nicht zu Hause.", "exRu": "Получателя не было дома."},
+    {"de": "bekommen", "ru": "получать", "ex": "Hast du meine Mail bekommen?", "exRu": "Ты получил моё письмо?"},
+    {"de": "Sehr geehrte Damen und Herren", "ru": "Уважаемые дамы и господа", "ex": "Sehr geehrte Damen und Herren, ich schreibe Ihnen, weil …", "exRu": "Уважаемые дамы и господа, пишу Вам, потому что…"},
+    {"de": "Liebe Grüße", "ru": "С приветом (в конце письма)", "ex": "Liebe Grüße, deine Anna", "exRu": "С приветом, твоя Анна"},
+    {"de": "Mit freundlichen Grüßen", "ru": "С уважением", "ex": "Mit freundlichen Grüßen, Max Weber", "exRu": "С уважением, Макс Вебер"},
+    {"de": "der Betreff", "ru": "тема (письма)", "ex": "Was schreibe ich in den Betreff?", "exRu": "Что написать в теме?"},
+    {"de": "die Anlage", "ru": "вложение (к письму)", "ex": "In der Anlage finden Sie meinen Lebenslauf.", "exRu": "Во вложении моё резюме."},
+    {"de": "antworten auf", "ru": "отвечать на", "ex": "Bitte antworte schnell auf meine Mail.", "exRu": "Пожалуйста, ответь поскорее на моё письмо."},
+    {"de": "hoffen", "ru": "надеяться", "ex": "Ich hoffe, dass es dir gut geht.", "exRu": "Надеюсь, у тебя всё хорошо."},
+    {"de": "dass", "ru": "что (союз)", "ex": "Ich weiß, dass du müde bist.", "exRu": "Я знаю, что ты устал."},
+    {"de": "Bis dann!", "ru": "До связи! Пока!", "ex": "Ich melde mich. Bis dann!", "exRu": "Я дам знать. Пока!"}
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "a2/38-umzug",
+  "title": "Переезд",
+  "titleDe": "Der Umzug",
+  "emoji": "📦",
+  "talk": {"role": "Ханна, подруга, которая помогает тебе с переездом", "scene": "Вы расставляете мебель и вещи в твоей новой квартире.", "tasks": ["говори, куда что поставить или положить (Stell den Schrank an die Wand!)", "спроси, где лежит потерянная вещь (Wo ist …? — Auf dem / im …)", "расскажи, почему ты переехал и что нравится в новой квартире"]},
+  "grammar": {
+    "title": "Куда? Akkusativ — где? Dativ: in, an, auf, unter…",
+    "text": [
+      "Предлоги in, an, auf, über, unter, vor, hinter, neben, zwischen бывают с двумя падежами. Где? (покой) — Dativ: Das Buch liegt auf dem Tisch. Куда? (движение) — Akkusativ: Ich lege das Buch auf den Tisch.",
+      "Пары глаголов: stellen (ставить, куда?) — stehen (стоять, где?), legen (класть) — liegen (лежать), hängen (вешать — висеть), setzen (сажать) — sitzen (сидеть).",
+      "Слияния: in dem → im, an dem → am, in das → ins, an das → ans. Ich stelle die Lampe ins Zimmer. Die Lampe steht im Zimmer."
+    ],
+    "table": {
+      "head": ["Где? (Dativ)", "Куда? (Akkusativ)", "Перевод"],
+      "rows": [
+        ["Der Schrank steht an der Wand.", "Ich stelle den Schrank an die Wand.", "у стены / к стене"],
+        ["Das Bild hängt über dem Sofa.", "Ich hänge das Bild über das Sofa.", "над диваном"],
+        ["Der Teppich liegt im Flur.", "Ich lege den Teppich in den Flur.", "в коридоре / в коридор"],
+        ["Die Kiste steht unter dem Bett.", "Ich stelle die Kiste unter das Bett.", "под кроватью / под кровать"]
+      ]
+    },
+    "drills": [
+      {"q": "Stell die Lampe auf ___ Tisch!", "a": "den", "opts": ["den", "dem", "der", "das"], "ru": "Поставь лампу на стол!", "hint": "куда? → Akkusativ"},
+      {"q": "Die Lampe steht auf ___ Tisch.", "a": "dem", "opts": ["dem", "den", "der", "das"], "ru": "Лампа стоит на столе.", "hint": "где? → Dativ"},
+      {"q": "Ich hänge das Bild an ___ Wand.", "a": "die", "opts": ["die", "der", "dem", "den"], "ru": "Я вешаю картину на стену."},
+      {"q": "Das Buch ___ auf dem Regal.", "a": "liegt", "opts": ["liegt", "legt", "gelegt", "liegen"], "ru": "Книга лежит на полке."},
+      {"q": "Wohin ___ ich die Kisten?", "a": "stelle", "opts": ["stelle", "stehe", "steht", "stellst"], "ru": "Куда мне поставить коробки?"},
+      {"q": "Die Katze schläft ___ Bett.", "a": "im", "opts": ["im", "ins", "in", "in den"], "ru": "Кошка спит в кровати.", "hint": "in dem → im"}
+    ]
+  },
+  "words": [
+    {"de": "der Umzug", "ru": "переезд", "ex": "Der Umzug war sehr anstrengend.", "exRu": "Переезд был очень утомительным."},
+    {"de": "umziehen", "ru": "переезжать", "ex": "Wir sind letzten Monat umgezogen.", "exRu": "Мы переехали в прошлом месяце."},
+    {"de": "einziehen", "ru": "въезжать", "ex": "Am Montag ziehen die neuen Mieter ein.", "exRu": "В понедельник въезжают новые жильцы."},
+    {"de": "ausziehen", "ru": "выезжать", "ex": "Er ist bei seinen Eltern ausgezogen.", "exRu": "Он съехал от родителей."},
+    {"de": "der Mieter", "ru": "квартиросъёмщик", "ex": "Der Mieter zahlt pünktlich.", "exRu": "Жилец платит вовремя."},
+    {"de": "der Vermieter", "ru": "арендодатель", "ex": "Der Vermieter wohnt im ersten Stock.", "exRu": "Хозяин квартиры живёт на втором этаже."},
+    {"de": "der Mietvertrag", "ru": "договор аренды", "ex": "Wir haben den Mietvertrag unterschrieben.", "exRu": "Мы подписали договор аренды."},
+    {"de": "die Kaution", "ru": "залог", "ex": "Die Kaution beträgt drei Monatsmieten.", "exRu": "Залог — три месячные платы."},
+    {"de": "die Kiste", "ru": "ящик, коробка", "ex": "Die Kisten sind schwer.", "exRu": "Коробки тяжёлые."},
+    {"de": "die Möbel", "ru": "мебель (мн. ч.)", "ex": "Die Möbel kommen morgen.", "exRu": "Мебель привезут завтра."},
+    {"de": "der Teppich", "ru": "ковёр", "ex": "Der Teppich liegt im Wohnzimmer.", "exRu": "Ковёр лежит в гостиной."},
+    {"de": "der Flur", "ru": "коридор, прихожая", "ex": "Die Schuhe stehen im Flur.", "exRu": "Обувь стоит в прихожей."},
+    {"de": "die Wand", "ru": "стена", "ex": "Das Bild hängt an der Wand.", "exRu": "Картина висит на стене."},
+    {"de": "der Boden", "ru": "пол; земля", "ex": "Die Kinder sitzen auf dem Boden.", "exRu": "Дети сидят на полу."},
+    {"de": "die Decke", "ru": "потолок; одеяло", "ex": "Die Lampe hängt an der Decke.", "exRu": "Лампа висит на потолке."},
+    {"de": "der Keller", "ru": "подвал", "ex": "Die Fahrräder sind im Keller.", "exRu": "Велосипеды в подвале."},
+    {"de": "stellen", "ru": "ставить", "ex": "Wohin stellen wir das Sofa?", "exRu": "Куда поставим диван?"},
+    {"de": "stehen", "ru": "стоять", "ex": "Der Tisch steht am Fenster.", "exRu": "Стол стоит у окна."},
+    {"de": "legen", "ru": "класть", "ex": "Leg die Schlüssel auf den Tisch.", "exRu": "Положи ключи на стол."},
+    {"de": "liegen", "ru": "лежать", "ex": "Die Zeitung liegt auf dem Sofa.", "exRu": "Газета лежит на диване."},
+    {"de": "hängen", "ru": "вешать; висеть", "ex": "Ich hänge den Spiegel ins Bad.", "exRu": "Я повешу зеркало в ванной."},
+    {"de": "der Spiegel", "ru": "зеркало", "ex": "Der Spiegel hängt neben der Tür.", "exRu": "Зеркало висит рядом с дверью."},
+    {"de": "über", "ru": "над; о, про", "ex": "Über dem Bett hängt ein Bild.", "exRu": "Над кроватью висит картина."},
+    {"de": "unter", "ru": "под", "ex": "Die Katze liegt unter dem Tisch.", "exRu": "Кошка лежит под столом."},
+    {"de": "auf", "ru": "на (сверху)", "ex": "Das Handy liegt auf dem Stuhl.", "exRu": "Телефон лежит на стуле."},
+    {"de": "an", "ru": "у, на (вертикально)", "ex": "Wir sitzen am Fenster.", "exRu": "Мы сидим у окна."},
+    {"de": "die Nebenkosten", "ru": "коммунальные платежи (мн. ч.)", "ex": "Die Miete ist 700 Euro plus Nebenkosten.", "exRu": "Аренда 700 евро плюс коммуналка."}
+  ]
+}

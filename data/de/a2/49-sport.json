@@ -1,0 +1,61 @@
+{
+  "id": "a2/49-sport",
+  "title": "Спорт",
+  "titleDe": "Sport",
+  "emoji": "⚽",
+  "talk": {"role": "Тим, тренер в фитнес-клубе", "scene": "Ты пришёл записаться в спортзал, и тренер спрашивает о твоих целях.", "tasks": ["скажи, чем интересуешься и чем занимался раньше (Ich interessiere mich für …)", "спроси о тренировках, ценах и расписании", "расскажи, о чём мечтаешь в спорте и на что надеешься"]},
+  "grammar": {
+    "title": "Глаголы с предлогами: warten auf, sich interessieren für",
+    "text": [
+      "Многие глаголы идут с определённым предлогом, и его надо учить вместе с глаголом: warten auf + Akk. (ждать), sich interessieren für + Akk. (интересоваться), denken an + Akk. (думать о), sprechen über + Akk. (говорить о), träumen von + Dat. (мечтать о).",
+      "Вопрос о вещи: wo(r) + предлог: Worauf wartest du? Wofür interessierst du dich? Wovon träumst du? (r вставляется перед гласной).",
+      "Ответ без повтора: da(r) + предлог: Ich warte darauf. Ich interessiere mich dafür. О людях — предлог + местоимение: Auf wen wartest du? — Auf ihn."
+    ],
+    "table": {
+      "head": ["Глагол", "Вопрос", "Ответ"],
+      "rows": [
+        ["warten auf", "Worauf wartest du?", "Auf den Bus. / Darauf."],
+        ["sich interessieren für", "Wofür interessierst du dich?", "Für Fußball. / Dafür."],
+        ["träumen von", "Wovon träumst du?", "Von einem Sieg. / Davon."],
+        ["sprechen über", "Worüber sprecht ihr?", "Über das Spiel. / Darüber."]
+      ]
+    },
+    "drills": [
+      {"q": "Ich interessiere mich ___ Fußball.", "a": "für", "opts": ["für", "an", "auf", "über"], "ru": "Я интересуюсь футболом."},
+      {"q": "Wir warten ___ den Trainer.", "a": "auf", "opts": ["auf", "für", "an", "von"], "ru": "Мы ждём тренера."},
+      {"q": "Er träumt ___ einem Marathon.", "a": "von", "opts": ["von", "über", "an", "für"], "ru": "Он мечтает о марафоне."},
+      {"q": "___ interessierst du dich? — Für Tennis.", "a": "Wofür", "opts": ["Wofür", "Was für", "Für was", "Wovon"], "ru": "Чем ты интересуешься? — Теннисом."},
+      {"q": "Denkst du an das Training? — Ja, ich denke ___.", "a": "daran", "opts": ["daran", "darauf", "dafür", "an es"], "ru": "Ты помнишь о тренировке? — Да, помню."},
+      {"q": "Nach dem Spiel sprechen alle ___ das Tor.", "a": "über", "opts": ["über", "von", "an", "auf"], "ru": "После игры все говорят о голе."}
+    ]
+  },
+  "words": [
+    {"de": "die Mannschaft", "ru": "команда (спортивная)", "ex": "Unsere Mannschaft hat gewonnen.", "exRu": "Наша команда выиграла."},
+    {"de": "das Training", "ru": "тренировка", "ex": "Das Training ist zweimal pro Woche.", "exRu": "Тренировки дважды в неделю."},
+    {"de": "trainieren", "ru": "тренироваться", "ex": "Ich trainiere jeden Morgen.", "exRu": "Я тренируюсь каждое утро."},
+    {"de": "der Trainer", "ru": "тренер", "ex": "Der Trainer ist sehr streng.", "exRu": "Тренер очень строгий."},
+    {"de": "das Fitnessstudio", "ru": "фитнес-клуб, спортзал", "ex": "Ich gehe dreimal pro Woche ins Fitnessstudio.", "exRu": "Я хожу в спортзал три раза в неделю."},
+    {"de": "das Schwimmbad", "ru": "бассейн", "ex": "Das Schwimmbad hat bis 22 Uhr geöffnet.", "exRu": "Бассейн работает до 22 часов."},
+    {"de": "das Stadion", "ru": "стадион", "ex": "Im Stadion waren 50.000 Leute.", "exRu": "На стадионе было 50 000 человек."},
+    {"de": "das Tor", "ru": "ворота; гол", "ex": "Er hat zwei Tore geschossen.", "exRu": "Он забил два гола."},
+    {"de": "der Sieg", "ru": "победа", "ex": "Das war ein wichtiger Sieg.", "exRu": "Это была важная победа."},
+    {"de": "der Gegner", "ru": "соперник", "ex": "Der Gegner war sehr stark.", "exRu": "Соперник был очень сильным."},
+    {"de": "unentschieden", "ru": "вничью", "ex": "Das Spiel endete unentschieden.", "exRu": "Игра закончилась вничью."},
+    {"de": "der Fan", "ru": "фанат, болельщик", "ex": "Er ist ein großer Fan von Bayern München.", "exRu": "Он большой фанат «Баварии»."},
+    {"de": "die Meisterschaft", "ru": "чемпионат", "ex": "Die Meisterschaft beginnt im August.", "exRu": "Чемпионат начинается в августе."},
+    {"de": "der Lauf", "ru": "забег", "ex": "Am Sonntag mache ich beim Lauf mit.", "exRu": "В воскресенье я участвую в забеге."},
+    {"de": "Ski fahren", "ru": "кататься на лыжах", "ex": "Im Winter fahren wir in den Alpen Ski.", "exRu": "Зимой мы катаемся на лыжах в Альпах."},
+    {"de": "Yoga", "ru": "йога", "ex": "Yoga hilft mir gegen Stress.", "exRu": "Йога помогает мне от стресса."},
+    {"de": "fit", "ru": "в форме, бодрый", "ex": "Ich möchte wieder fit werden.", "exRu": "Я хочу снова прийти в форму."},
+    {"de": "sportlich", "ru": "спортивный", "ex": "Meine Schwester ist sehr sportlich.", "exRu": "Моя сестра очень спортивная."},
+    {"de": "sich bewegen", "ru": "двигаться", "ex": "Du musst dich mehr bewegen.", "exRu": "Тебе нужно больше двигаться."},
+    {"de": "die Bewegung", "ru": "движение", "ex": "Bewegung ist gesund.", "exRu": "Движение полезно для здоровья."},
+    {"de": "sich interessieren für", "ru": "интересоваться", "ex": "Interessierst du dich für Sport?", "exRu": "Ты интересуешься спортом?"},
+    {"de": "warten auf", "ru": "ждать", "ex": "Ich warte auf dich vor dem Stadion.", "exRu": "Жду тебя перед стадионом."},
+    {"de": "denken an", "ru": "думать о; помнить о", "ex": "Denk an deine Sportschuhe!", "exRu": "Не забудь кроссовки!"},
+    {"de": "träumen von", "ru": "мечтать о", "ex": "Er träumt von einer Medaille.", "exRu": "Он мечтает о медали."},
+    {"de": "die Medaille", "ru": "медаль", "ex": "Sie hat eine Goldmedaille gewonnen.", "exRu": "Она выиграла золотую медаль."},
+    {"de": "schießen", "ru": "стрелять; бить (по мячу)", "ex": "Schieß den Ball ins Tor!", "exRu": "Бей по воротам!"},
+    {"de": "der Ball", "ru": "мяч", "ex": "Der Ball ist im Netz!", "exRu": "Мяч в сетке!"}
+  ]
+}

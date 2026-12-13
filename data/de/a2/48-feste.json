@@ -1,0 +1,61 @@
+{
+  "id": "a2/48-feste",
+  "title": "Праздники",
+  "titleDe": "Feste",
+  "emoji": "🎄",
+  "talk": {"role": "Бабушка Герда из Нюрнберга", "scene": "Ты в гостях на Рождество, и бабушка рассказывает о немецких традициях, а ты — о русских.", "tasks": ["расскажи, как в России празднуют Новый год", "используй deshalb и trotzdem (Es war kalt, trotzdem …)", "поблагодари за приглашение и поздравь с праздником"]},
+  "grammar": {
+    "title": "deshalb и trotzdem: поэтому и всё равно",
+    "text": [
+      "deshalb — «поэтому», trotzdem — «всё равно, несмотря на это». Это наречия, а не союзы: после них глагол сразу на 2-м месте, а подлежащее — за ним.",
+      "Es ist Weihnachten, deshalb fahren wir zu Oma. — Рождество, поэтому мы едем к бабушке. Ich war krank, trotzdem bin ich zur Party gegangen. — Я болел, но всё равно пошёл на вечеринку.",
+      "Сравни с denn — «потому что, ведь»: после denn порядок обычный (Wir feiern, denn heute ist Silvester). А после weil глагол в конце."
+    ],
+    "table": {
+      "head": ["Связка", "Значение", "Пример"],
+      "rows": [
+        ["deshalb", "поэтому", "Deshalb feiern wir."],
+        ["trotzdem", "всё равно", "Trotzdem war es schön."],
+        ["denn", "ведь, потому что", "…, denn heute ist ein Fest."],
+        ["weil", "потому что", "…, weil heute ein Fest ist."]
+      ]
+    },
+    "drills": [
+      {"q": "Heute ist Silvester, deshalb ___ wir eine Party.", "a": "machen", "opts": ["machen", "wir machen", "macht", "gemacht"], "ru": "Сегодня Новый год, поэтому мы устраиваем вечеринку.", "hint": "глагол сразу после deshalb"},
+      {"q": "Es hat geregnet, ___ war das Fest schön.", "a": "trotzdem", "opts": ["trotzdem", "deshalb", "weil", "denn"], "ru": "Шёл дождь, но праздник всё равно был классный."},
+      {"q": "Ich war müde, trotzdem ___ ich lange getanzt.", "a": "habe", "opts": ["habe", "ich habe", "bin", "hat"], "ru": "Я устал, но всё равно долго танцевал."},
+      {"q": "Wir feiern, ___ heute ist Ostern.", "a": "denn", "opts": ["denn", "deshalb", "trotzdem", "dann"], "ru": "Мы празднуем, ведь сегодня Пасха.", "hint": "denn не меняет порядок"},
+      {"q": "Ich mag Weihnachten, ___ es so gemütlich ist.", "a": "weil", "opts": ["weil", "denn", "deshalb", "trotzdem"], "ru": "Я люблю Рождество, потому что так уютно.", "hint": "глагол в конце"},
+      {"q": "Morgen ist ein Feiertag, deshalb ___ die Geschäfte zu.", "a": "sind", "opts": ["sind", "ist", "haben", "seid"], "ru": "Завтра праздник, поэтому магазины закрыты."}
+    ]
+  },
+  "words": [
+    {"de": "das Fest", "ru": "праздник", "ex": "Das war ein schönes Fest.", "exRu": "Это был прекрасный праздник."},
+    {"de": "der Feiertag", "ru": "праздничный (выходной) день", "ex": "Am Feiertag haben die Geschäfte zu.", "exRu": "В праздник магазины закрыты."},
+    {"de": "Weihnachten", "ru": "Рождество", "ex": "Weihnachten feiern wir bei Oma.", "exRu": "Рождество мы празднуем у бабушки."},
+    {"de": "der Heiligabend", "ru": "Сочельник (24 декабря)", "ex": "Am Heiligabend gibt es die Geschenke.", "exRu": "В Сочельник дарят подарки."},
+    {"de": "der Weihnachtsbaum", "ru": "ёлка", "ex": "Wir schmücken den Weihnachtsbaum.", "exRu": "Мы украшаем ёлку."},
+    {"de": "der Weihnachtsmarkt", "ru": "рождественская ярмарка", "ex": "Auf dem Weihnachtsmarkt trinken wir Glühwein.", "exRu": "На ярмарке мы пьём глинтвейн."},
+    {"de": "der Glühwein", "ru": "глинтвейн", "ex": "Der Glühwein ist sehr heiß.", "exRu": "Глинтвейн очень горячий."},
+    {"de": "der Advent", "ru": "Адвент (4 недели до Рождества)", "ex": "Im Advent zünden wir Kerzen an.", "exRu": "В Адвент мы зажигаем свечи."},
+    {"de": "Frohe Weihnachten!", "ru": "Счастливого Рождества!", "ex": "Frohe Weihnachten und alles Gute!", "exRu": "Счастливого Рождества и всего хорошего!"},
+    {"de": "Silvester", "ru": "канун Нового года", "ex": "An Silvester gibt es ein Feuerwerk.", "exRu": "В новогоднюю ночь бывает салют."},
+    {"de": "Neujahr", "ru": "Новый год (1 января)", "ex": "An Neujahr schlafen alle lange.", "exRu": "Первого января все долго спят."},
+    {"de": "Frohes neues Jahr!", "ru": "С Новым годом!", "ex": "Frohes neues Jahr! Alles Gute für 2027!", "exRu": "С Новым годом! Всего хорошего в 2027-м!"},
+    {"de": "das Feuerwerk", "ru": "фейерверк, салют", "ex": "Um Mitternacht beginnt das Feuerwerk.", "exRu": "В полночь начинается салют."},
+    {"de": "anstoßen", "ru": "чокаться", "ex": "Lass uns auf das neue Jahr anstoßen!", "exRu": "Давай выпьем за Новый год!"},
+    {"de": "Prost!", "ru": "Будем здоровы! За нас!", "ex": "Prost! Auf dich!", "exRu": "За тебя!"},
+    {"de": "Ostern", "ru": "Пасха", "ex": "An Ostern suchen die Kinder Eier.", "exRu": "На Пасху дети ищут яйца."},
+    {"de": "der Karneval", "ru": "карнавал", "ex": "In Köln feiert man Karneval.", "exRu": "В Кёльне празднуют карнавал."},
+    {"de": "sich verkleiden", "ru": "наряжаться (в костюм)", "ex": "Zum Karneval verkleide ich mich als Pirat.", "exRu": "На карнавал я наряжусь пиратом."},
+    {"de": "die Hochzeit", "ru": "свадьба", "ex": "Die Hochzeit war im Mai.", "exRu": "Свадьба была в мае."},
+    {"de": "heiraten", "ru": "жениться, выходить замуж", "ex": "Sie haben letztes Jahr geheiratet.", "exRu": "Они поженились в прошлом году."},
+    {"de": "der Gast", "ru": "гость", "ex": "Wir haben dreißig Gäste eingeladen.", "exRu": "Мы пригласили тридцать гостей."},
+    {"de": "schmücken", "ru": "украшать", "ex": "Die Kinder schmücken den Raum.", "exRu": "Дети украшают комнату."},
+    {"de": "die Tradition", "ru": "традиция", "ex": "Das ist bei uns eine alte Tradition.", "exRu": "Это наша старая традиция."},
+    {"de": "deshalb", "ru": "поэтому", "ex": "Ich bin krank, deshalb bleibe ich zu Hause.", "exRu": "Я болею, поэтому остаюсь дома."},
+    {"de": "trotzdem", "ru": "всё равно, тем не менее", "ex": "Es war kalt, trotzdem sind wir rausgegangen.", "exRu": "Было холодно, но мы всё равно вышли."},
+    {"de": "denn", "ru": "ведь, потому что", "ex": "Ich gehe, denn es ist spät.", "exRu": "Я пойду, ведь уже поздно."},
+    {"de": "das Oktoberfest", "ru": "Октоберфест", "ex": "Das Oktoberfest beginnt im September.", "exRu": "Октоберфест начинается в сентябре."}
+  ]
+}

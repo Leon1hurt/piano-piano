@@ -1,0 +1,61 @@
+{
+  "id": "a2/29-nachrichten",
+  "title": "Новости",
+  "titleDe": "Nachrichten",
+  "emoji": "📰",
+  "talk": {"role": "Феликс, сосед, который не смотрел новости", "scene": "Утром вы встретились в подъезде и обсуждаете новости.", "tasks": ["расскажи новость, которую ты прочитал или видел (Ich habe gelesen, …)", "спроси его мнение (Was denkst du?)", "скажи своё мнение (Ich finde …)"]},
+  "grammar": {
+    "title": "Partizip II неправильных глаголов",
+    "text": [
+      "У неправильных (сильных) глаголов Partizip II кончается на -en, а гласная часто меняется: lesen → gelesen, schreiben → geschrieben, finden → gefunden, trinken → getrunken.",
+      "Их запоминают вместе с Partizip: sehen — gesehen, nehmen — genommen, sprechen — gesprochen. Ich habe die Nachricht gelesen. Hast du den Film gesehen?",
+      "Смешанные глаголы: окончание -t, но гласная меняется: bringen → gebracht, denken → gedacht, wissen → gewusst, kennen → gekannt."
+    ],
+    "table": {
+      "head": ["Инфинитив", "Partizip II", "Пример"],
+      "rows": [
+        ["lesen", "gelesen", "Ich habe es gelesen."],
+        ["schreiben", "geschrieben", "Sie hat geschrieben."],
+        ["finden", "gefunden", "Wir haben ihn gefunden."],
+        ["bringen", "gebracht", "Er hat Blumen gebracht."]
+      ]
+    },
+    "drills": [
+      {"q": "Hast du die Nachricht ___?", "a": "gelesen", "opts": ["gelesen", "gelest", "geliest", "lesen"], "ru": "Ты прочитал сообщение?"},
+      {"q": "Ich habe dir eine Mail ___.", "a": "geschrieben", "opts": ["geschrieben", "geschreibt", "geschriebt", "schreibt"], "ru": "Я написал тебе письмо."},
+      {"q": "Wir haben den Schlüssel nicht ___.", "a": "gefunden", "opts": ["gefunden", "gefindet", "gefanden", "finden"], "ru": "Мы не нашли ключ."},
+      {"q": "Das habe ich nicht ___.", "a": "gewusst", "opts": ["gewusst", "gewisst", "gewissen", "wusste"], "ru": "Этого я не знал."},
+      {"q": "Hast du den Film schon ___?", "a": "gesehen", "opts": ["gesehen", "gesieht", "gesahen", "sehen"], "ru": "Ты уже видел фильм?"},
+      {"q": "Sie hat einen Kuchen ___.", "a": "mitgebracht", "opts": ["mitgebracht", "mitgebringt", "gemitbracht", "mitgebrungen"], "ru": "Она принесла пирог.", "hint": "mit|ge|bracht"}
+    ]
+  },
+  "words": [
+    {"de": "die Nachricht", "ru": "сообщение; новость", "ex": "Ich habe deine Nachricht bekommen.", "exRu": "Я получил твоё сообщение."},
+    {"de": "die Sendung", "ru": "передача", "ex": "Die Sendung beginnt um acht.", "exRu": "Передача начинается в восемь."},
+    {"de": "das Fernsehen", "ru": "телевидение", "ex": "Im Fernsehen kommt heute ein Krimi.", "exRu": "Сегодня по телевизору детектив."},
+    {"de": "das Radio", "ru": "радио", "ex": "Morgens höre ich Radio.", "exRu": "По утрам я слушаю радио."},
+    {"de": "der Artikel", "ru": "статья", "ex": "Hast du den Artikel gelesen?", "exRu": "Ты читал эту статью?"},
+    {"de": "die Schlagzeile", "ru": "заголовок", "ex": "Die Schlagzeile ist sehr laut.", "exRu": "Заголовок очень громкий."},
+    {"de": "der Bericht", "ru": "репортаж, отчёт", "ex": "Der Bericht war interessant.", "exRu": "Репортаж был интересный."},
+    {"de": "berichten", "ru": "сообщать, рассказывать", "ex": "Die Zeitung berichtet über den Unfall.", "exRu": "Газета сообщает об аварии."},
+    {"de": "die Politik", "ru": "политика", "ex": "Ich interessiere mich nicht für Politik.", "exRu": "Я не интересуюсь политикой."},
+    {"de": "die Wirtschaft", "ru": "экономика", "ex": "Die Wirtschaft wächst langsam.", "exRu": "Экономика растёт медленно."},
+    {"de": "die Welt", "ru": "мир (планета)", "ex": "Was ist in der Welt passiert?", "exRu": "Что случилось в мире?"},
+    {"de": "die Regierung", "ru": "правительство", "ex": "Die Regierung plant neue Gesetze.", "exRu": "Правительство планирует новые законы."},
+    {"de": "der Unfall", "ru": "авария, несчастный случай", "ex": "Auf der Autobahn gab es einen Unfall.", "exRu": "На автобане произошла авария."},
+    {"de": "die Polizei", "ru": "полиция", "ex": "Die Polizei ist schnell gekommen.", "exRu": "Полиция приехала быстро."},
+    {"de": "der Polizist", "ru": "полицейский", "ex": "Der Polizist hat uns geholfen.", "exRu": "Полицейский нам помог."},
+    {"de": "wichtig", "ru": "важный", "ex": "Das ist eine wichtige Nachricht.", "exRu": "Это важная новость."},
+    {"de": "aktuell", "ru": "актуальный, текущий", "ex": "Hier sind die aktuellen Nachrichten.", "exRu": "Вот последние новости."},
+    {"de": "die Umfrage", "ru": "опрос", "ex": "Laut Umfrage lesen viele keine Zeitung.", "exRu": "По опросу, многие не читают газет."},
+    {"de": "das Ergebnis", "ru": "результат", "ex": "Das Ergebnis war eine Überraschung.", "exRu": "Результат стал сюрпризом."},
+    {"de": "die Wahl", "ru": "выборы; выбор", "ex": "Die Wahl ist im September.", "exRu": "Выборы в сентябре."},
+    {"de": "die Mail", "ru": "электронное письмо", "ex": "Ich schreibe dir später eine Mail.", "exRu": "Я напишу тебе письмо позже."},
+    {"de": "die SMS", "ru": "SMS, эсэмэска", "ex": "Schick mir eine SMS!", "exRu": "Пришли мне эсэмэску!"},
+    {"de": "posten", "ru": "публиковать (в соцсетях)", "ex": "Sie hat ein Foto gepostet.", "exRu": "Она выложила фото."},
+    {"de": "das Video", "ru": "видео", "ex": "Das Video hat viele Klicks.", "exRu": "У видео много просмотров."},
+    {"de": "die Information", "ru": "информация", "ex": "Danke für die Information!", "exRu": "Спасибо за информацию!"},
+    {"de": "denken", "ru": "думать", "ex": "Was denkst du darüber?", "exRu": "Что ты об этом думаешь?"},
+    {"de": "die Meinung", "ru": "мнение", "ex": "Meiner Meinung nach ist das falsch.", "exRu": "По-моему, это неправильно."}
+  ]
+}

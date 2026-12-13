@@ -1,0 +1,61 @@
+{
+  "id": "a2/35-restaurant",
+  "title": "В ресторане",
+  "titleDe": "Im Restaurant",
+  "emoji": "🍽️",
+  "talk": {"role": "официант в ресторане в Мюнхене", "scene": "Вы вдвоём пришли поужинать.", "tasks": ["спроси, свободен ли столик, и попроси меню", "закажи закуску, основное блюдо и десерт; спроси, острое ли блюдо", "скажи, как тебе на вкус (Es schmeckt mir …), и попроси счёт"]},
+  "grammar": {
+    "title": "Глаголы с Dativ: schmecken, gehören, helfen, danken",
+    "text": [
+      "Некоторые глаголы требуют Dativ, хотя по-русски так не скажешь: Das Essen schmeckt mir. — Мне нравится еда (на вкус). Der Film gefällt mir. — Мне нравится фильм.",
+      "Самые частые: helfen (помогать), danken (благодарить: Ich danke dir), gefallen, schmecken, gehören (принадлежать), passen (подходить), gratulieren, antworten.",
+      "Так говорят официанты и продавцы: Wie schmeckt es Ihnen? — Как Вам на вкус? Kann ich Ihnen helfen? — Чем могу помочь? Gehört der Mantel Ihnen?"
+    ],
+    "table": {
+      "head": ["Глагол", "Перевод", "Пример"],
+      "rows": [
+        ["schmecken", "нравиться на вкус", "Die Suppe schmeckt mir."],
+        ["gehören", "принадлежать", "Das Handy gehört ihm."],
+        ["helfen", "помогать", "Kann ich Ihnen helfen?"],
+        ["danken", "благодарить", "Ich danke Ihnen!"]
+      ]
+    },
+    "drills": [
+      {"q": "Das Essen schmeckt ___ sehr gut.", "a": "mir", "opts": ["mir", "mich", "ich", "meine"], "ru": "Мне очень нравится еда."},
+      {"q": "Kann ich ___ helfen?", "a": "Ihnen", "opts": ["Ihnen", "Sie", "Ihr", "Ihre"], "ru": "Чем могу Вам помочь?"},
+      {"q": "Wem gehört die Jacke? — Sie gehört ___.", "a": "ihr", "opts": ["ihr", "sie", "ihre", "ihn"], "ru": "Чья это куртка? — Её."},
+      {"q": "Wie ___ Ihnen der Wein?", "a": "schmeckt", "opts": ["schmeckt", "schmecken", "schmeckst", "geschmeckt"], "ru": "Как Вам вино?"},
+      {"q": "Ich danke ___ für die Einladung.", "a": "dir", "opts": ["dir", "dich", "du", "deine"], "ru": "Спасибо тебе за приглашение."},
+      {"q": "Der Tisch am Fenster gefällt ___.", "a": "uns", "opts": ["uns", "wir", "unser", "euer"], "ru": "Нам нравится столик у окна.", "hint": "wir → Dativ"}
+    ]
+  },
+  "words": [
+    {"de": "die Vorspeise", "ru": "закуска", "ex": "Als Vorspeise nehme ich eine Suppe.", "exRu": "На закуску я возьму суп."},
+    {"de": "das Hauptgericht", "ru": "основное блюдо", "ex": "Das Hauptgericht war sehr lecker.", "exRu": "Основное блюдо было очень вкусным."},
+    {"de": "der Nachtisch", "ru": "десерт", "ex": "Zum Nachtisch gibt es Eis.", "exRu": "На десерт мороженое."},
+    {"de": "das Gericht", "ru": "блюдо", "ex": "Was ist das Gericht des Tages?", "exRu": "Какое сегодня блюдо дня?"},
+    {"de": "die Getränkekarte", "ru": "карта напитков", "ex": "Bringen Sie uns bitte die Getränkekarte.", "exRu": "Принесите нам, пожалуйста, карту напитков."},
+    {"de": "Ist hier frei?", "ru": "Здесь свободно?", "ex": "Entschuldigung, ist hier frei?", "exRu": "Извините, здесь свободно?"},
+    {"de": "besetzt", "ru": "занято", "ex": "Nein, der Platz ist besetzt.", "exRu": "Нет, это место занято."},
+    {"de": "das Menü", "ru": "комплексный обед, меню из нескольких блюд", "ex": "Das Menü kostet 15 Euro.", "exRu": "Комплексный обед стоит 15 евро."},
+    {"de": "vegetarisch", "ru": "вегетарианский", "ex": "Haben Sie auch etwas Vegetarisches?", "exRu": "У вас есть что-нибудь вегетарианское?"},
+    {"de": "scharf", "ru": "острый", "ex": "Ist das Gericht scharf?", "exRu": "Это блюдо острое?"},
+    {"de": "salzig", "ru": "солёный", "ex": "Die Suppe ist zu salzig.", "exRu": "Суп слишком солёный."},
+    {"de": "süß", "ru": "сладкий", "ex": "Der Kuchen ist mir zu süß.", "exRu": "Пирог для меня слишком сладкий."},
+    {"de": "sauer", "ru": "кислый", "ex": "Die Zitrone ist sauer.", "exRu": "Лимон кислый."},
+    {"de": "bitter", "ru": "горький", "ex": "Der Kaffee ist sehr bitter.", "exRu": "Кофе очень горький."},
+    {"de": "das Schnitzel", "ru": "шницель", "ex": "Ein Schnitzel mit Pommes, bitte.", "exRu": "Шницель с картошкой фри, пожалуйста."},
+    {"de": "die Soße", "ru": "соус", "ex": "Die Soße ist hausgemacht.", "exRu": "Соус домашний."},
+    {"de": "die Beilage", "ru": "гарнир", "ex": "Als Beilage gibt es Reis oder Kartoffeln.", "exRu": "На гарнир рис или картофель."},
+    {"de": "die Pommes", "ru": "картошка фри (мн. ч.)", "ex": "Die Kinder essen gern Pommes.", "exRu": "Дети любят картошку фри."},
+    {"de": "der Löffel", "ru": "ложка", "ex": "Ich brauche noch einen Löffel.", "exRu": "Мне нужна ещё ложка."},
+    {"de": "die Gabel", "ru": "вилка", "ex": "Die Gabel ist nicht sauber.", "exRu": "Вилка грязная."},
+    {"de": "das Messer", "ru": "нож", "ex": "Das Messer schneidet nicht gut.", "exRu": "Нож плохо режет."},
+    {"de": "der Teller", "ru": "тарелка", "ex": "Der Teller ist sehr heiß.", "exRu": "Тарелка очень горячая."},
+    {"de": "die Serviette", "ru": "салфетка", "ex": "Könnte ich eine Serviette haben?", "exRu": "Можно мне салфетку?"},
+    {"de": "schmecken", "ru": "нравиться на вкус", "ex": "Hat es Ihnen geschmeckt?", "exRu": "Вам понравилось?"},
+    {"de": "Guten Appetit!", "ru": "Приятного аппетита!", "ex": "Das Essen ist da. Guten Appetit!", "exRu": "Еда готова. Приятного аппетита!"},
+    {"de": "satt", "ru": "сытый", "ex": "Danke, ich bin satt.", "exRu": "Спасибо, я наелся."},
+    {"de": "gehören", "ru": "принадлежать", "ex": "Gehört die Tasche Ihnen?", "exRu": "Это Ваша сумка?"}
+  ]
+}

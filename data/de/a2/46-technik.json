@@ -1,0 +1,61 @@
+{
+  "id": "a2/46-technik",
+  "title": "Техника",
+  "titleDe": "Technik",
+  "emoji": "💻",
+  "talk": {"role": "Ян, консультант в магазине электроники", "scene": "Твой старый ноутбук сломался, ты выбираешь новый.", "tasks": ["опиши, что случилось со старым (Der alte Laptop …)", "спроси о двух моделях: der neue / das leichte … (склонение прилагательных!)", "выбери и объясни почему"]},
+  "grammar": {
+    "title": "Прилагательные после der/die/das",
+    "text": [
+      "Перед существительным прилагательное получает окончание. После определённого артикля (der, die, das) всё просто: в именительном падеже ед. ч. — -e: der neue Laptop, die neue App, das neue Handy.",
+      "Во всех остальных случаях — -en: den neuen Laptop (Akk. м. р.), mit dem neuen Handy (Dativ), die neuen Kopfhörer (мн. ч.).",
+      "То есть -e только 5 раз: der/die/das в Nominativ и die/das в Akkusativ. Ich kaufe die neue App, das neue Handy, но den neuen Laptop."
+    ],
+    "table": {
+      "head": ["Падеж", "м. р.", "ж. р.", "ср. р."],
+      "rows": [
+        ["Nominativ", "der neue Laptop", "die neue App", "das neue Handy"],
+        ["Akkusativ", "den neuen Laptop", "die neue App", "das neue Handy"],
+        ["Dativ", "dem neuen Laptop", "der neuen App", "dem neuen Handy"],
+        ["мн. ч. (все роды)", "die neuen Geräte", "mit den neuen Geräten", "die neuen Geräte (Akk.)"]
+      ]
+    },
+    "drills": [
+      {"q": "Der ___ Laptop ist kaputt.", "a": "alte", "opts": ["alte", "alten", "alter", "altes"], "ru": "Старый ноутбук сломался."},
+      {"q": "Ich kaufe den ___ Laptop.", "a": "neuen", "opts": ["neuen", "neue", "neuer", "neues"], "ru": "Я покупаю новый ноутбук.", "hint": "Akkusativ м. р. → -en"},
+      {"q": "Wie findest du das ___ Handy?", "a": "neue", "opts": ["neue", "neuen", "neues", "neuer"], "ru": "Как тебе новый телефон?"},
+      {"q": "Mit dem ___ Programm geht es schneller.", "a": "neuen", "opts": ["neuen", "neue", "neues", "neuem"], "ru": "С новой программой быстрее.", "hint": "Dativ → -en"},
+      {"q": "Die ___ Kopfhörer sind super.", "a": "kleinen", "opts": ["kleinen", "kleine", "kleiner", "kleines"], "ru": "Маленькие наушники — супер.", "hint": "мн. ч. → -en"},
+      {"q": "Die ___ App ist kostenlos.", "a": "deutsche", "opts": ["deutsche", "deutschen", "deutscher", "deutsches"], "ru": "Немецкое приложение бесплатное."}
+    ]
+  },
+  "words": [
+    {"de": "die Technik", "ru": "техника", "ex": "Mit Technik kenne ich mich nicht aus.", "exRu": "Я не разбираюсь в технике."},
+    {"de": "das Gerät", "ru": "прибор, устройство", "ex": "Das Gerät ist ganz neu.", "exRu": "Прибор совсем новый."},
+    {"de": "der Laptop", "ru": "ноутбук", "ex": "Mein Laptop ist zu langsam.", "exRu": "Мой ноутбук слишком медленный."},
+    {"de": "der Bildschirm", "ru": "экран", "ex": "Der Bildschirm ist kaputt.", "exRu": "Экран разбит."},
+    {"de": "die Tastatur", "ru": "клавиатура", "ex": "Die Tastatur hat kein ß.", "exRu": "На клавиатуре нет ß."},
+    {"de": "die Maus", "ru": "мышь", "ex": "Die Maus funktioniert nicht.", "exRu": "Мышка не работает."},
+    {"de": "der Drucker", "ru": "принтер", "ex": "Der Drucker hat kein Papier.", "exRu": "В принтере нет бумаги."},
+    {"de": "die Kopfhörer", "ru": "наушники (мн. ч.)", "ex": "Ohne Kopfhörer gehe ich nicht aus dem Haus.", "exRu": "Без наушников я не выхожу из дома."},
+    {"de": "das Ladegerät", "ru": "зарядка", "ex": "Hast du ein Ladegerät für mich?", "exRu": "У тебя есть зарядка для меня?"},
+    {"de": "der Akku", "ru": "аккумулятор", "ex": "Mein Akku ist leer.", "exRu": "У меня сел аккумулятор."},
+    {"de": "aufladen", "ru": "заряжать", "ex": "Ich muss mein Handy aufladen.", "exRu": "Мне нужно зарядить телефон."},
+    {"de": "die App", "ru": "приложение", "ex": "Ich lerne mit einer App Deutsch.", "exRu": "Я учу немецкий с приложением."},
+    {"de": "herunterladen", "ru": "скачивать", "ex": "Lade die App kostenlos herunter.", "exRu": "Скачай приложение бесплатно."},
+    {"de": "das Passwort", "ru": "пароль", "ex": "Ich habe mein Passwort vergessen.", "exRu": "Я забыл пароль."},
+    {"de": "das WLAN", "ru": "Wi-Fi", "ex": "Wie ist das WLAN-Passwort?", "exRu": "Какой пароль от Wi-Fi?"},
+    {"de": "speichern", "ru": "сохранять", "ex": "Hast du die Datei gespeichert?", "exRu": "Ты сохранил файл?"},
+    {"de": "die Datei", "ru": "файл", "ex": "Die Datei ist zu groß.", "exRu": "Файл слишком большой."},
+    {"de": "löschen", "ru": "удалять", "ex": "Ich habe die Fotos aus Versehen gelöscht.", "exRu": "Я случайно удалил фотографии."},
+    {"de": "drücken", "ru": "нажимать", "ex": "Drück auf den grünen Knopf.", "exRu": "Нажми на зелёную кнопку."},
+    {"de": "der Knopf", "ru": "кнопка; пуговица", "ex": "Welchen Knopf muss ich drücken?", "exRu": "Какую кнопку мне нажать?"},
+    {"de": "einschalten", "ru": "включать", "ex": "Schalte bitte den Computer ein.", "exRu": "Включи, пожалуйста, компьютер."},
+    {"de": "ausschalten", "ru": "выключать", "ex": "Vergiss nicht, das Licht auszuschalten.", "exRu": "Не забудь выключить свет."},
+    {"de": "funktionieren", "ru": "работать, функционировать", "ex": "Das Internet funktioniert wieder.", "exRu": "Интернет снова работает."},
+    {"de": "kaputt", "ru": "сломанный", "ex": "Die Waschmaschine ist kaputt.", "exRu": "Стиральная машина сломалась."},
+    {"de": "reparieren", "ru": "чинить", "ex": "Kann man das reparieren?", "exRu": "Это можно починить?"},
+    {"de": "die Bedienungsanleitung", "ru": "инструкция по эксплуатации", "ex": "Lies zuerst die Bedienungsanleitung.", "exRu": "Сначала прочитай инструкцию."},
+    {"de": "kostenlos", "ru": "бесплатный", "ex": "Die App ist kostenlos.", "exRu": "Приложение бесплатное."}
+  ]
+}

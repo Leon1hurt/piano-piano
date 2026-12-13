@@ -4,7 +4,7 @@
 // 2) показывает напоминания (push-уведомления), даже когда приложение закрыто.
 
 // ВАЖНО: при каждом изменении файлов увеличивай версию — иначе iPhone покажет старую.
-const VERSION = 'v31';
+const VERSION = 'v32';
 const CACHE = `piano-piano-${VERSION}`;
 
 const FILES = [
@@ -145,6 +145,30 @@ const FILES = [
   'data/de/a1/24-reisen.json',
   'data/de/a1/25-freizeit.json',
   'data/de/a1/26-modalverben.json',
+  'data/de/a2/27-wochenende.json',
+  'data/de/a2/28-ausflug.json',
+  'data/de/a2/29-nachrichten.json',
+  'data/de/a2/30-urlaub.json',
+  'data/de/a2/31-kindheit.json',
+  'data/de/a2/32-geschichten.json',
+  'data/de/a2/33-einkaufen.json',
+  'data/de/a2/34-geschenke.json',
+  'data/de/a2/35-restaurant.json',
+  'data/de/a2/36-rezepte.json',
+  'data/de/a2/37-beim-arzt.json',
+  'data/de/a2/38-umzug.json',
+  'data/de/a2/39-plaene.json',
+  'data/de/a2/40-wuensche.json',
+  'data/de/a2/41-vergleiche.json',
+  'data/de/a2/42-superlative.json',
+  'data/de/a2/43-gefuehle.json',
+  'data/de/a2/44-telefon.json',
+  'data/de/a2/45-bewerbung.json',
+  'data/de/a2/46-technik.json',
+  'data/de/a2/47-natur.json',
+  'data/de/a2/48-feste.json',
+  'data/de/a2/49-sport.json',
+  'data/de/a2/50-dach.json',
 ];
 
 // Установка: скачиваем все файлы в кэш

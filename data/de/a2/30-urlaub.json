@@ -1,0 +1,61 @@
+{
+  "id": "a2/30-urlaub",
+  "title": "В отпуске",
+  "titleDe": "Im Urlaub",
+  "emoji": "🏖️",
+  "talk": {"role": "сотрудник турагентства в Мюнхене", "scene": "Ты планируешь отпуск и рассказываешь, где отдыхал раньше.", "tasks": ["расскажи, где ты был в прошлом отпуске (Letzten Sommer war ich …, vor einem Jahr …)", "скажи, какое жильё и какой отдых ты хочешь", "спроси о цене и датах"]},
+  "grammar": {
+    "title": "Когда это было: vor, seit, letzten…, im August",
+    "text": [
+      "vor + Dativ — «назад»: vor zwei Tagen (два дня назад), vor einer Woche, vor einem Jahr. В Dativ мн. ч. к существительному добавляется -n: vor drei Tagen.",
+      "seit + Dativ — «уже (с какого-то времени)», и глагол в настоящем времени: Ich lerne seit einem Jahr Deutsch. — Я учу немецкий уже год.",
+      "letzte / letzten / letztes — «прошлый»: letzte Woche, letzten Sommer, letztes Jahr. Месяцы и времена года — с im (im August, im Winter), дни — с am (am Montag)."
+    ],
+    "table": {
+      "head": ["По-немецки", "Перевод", "Пример"],
+      "rows": [
+        ["vor zwei Wochen", "две недели назад", "Vor zwei Wochen war ich in Wien."],
+        ["seit einem Monat", "уже месяц", "Ich bin seit einem Monat hier."],
+        ["letzten Sommer", "прошлым летом", "Letzten Sommer sind wir geflogen."],
+        ["im August", "в августе", "Im August habe ich Urlaub."]
+      ]
+    },
+    "drills": [
+      {"q": "Ich war ___ einer Woche in Rom.", "a": "vor", "opts": ["vor", "seit", "in", "am"], "ru": "Неделю назад я был в Риме."},
+      {"q": "Wir wohnen ___ drei Jahren in Berlin.", "a": "seit", "opts": ["seit", "vor", "für", "ab"], "ru": "Мы живём в Берлине уже три года."},
+      {"q": "Vor zwei ___ bin ich angekommen.", "a": "Tagen", "opts": ["Tagen", "Tage", "Tag", "Tages"], "ru": "Я приехал два дня назад.", "hint": "Dativ мн. ч. + -n"},
+      {"q": "___ Sommer sind wir ans Meer gefahren.", "a": "Letzten", "opts": ["Letzten", "Letzte", "Letztes", "Letzter"], "ru": "Прошлым летом мы ездили на море.", "hint": "der Sommer"},
+      {"q": "___ Juli habe ich Urlaub.", "a": "Im", "opts": ["Im", "Am", "Um", "Seit"], "ru": "В июле у меня отпуск."},
+      {"q": "Ich ___ seit einem Jahr Deutsch.", "a": "lerne", "opts": ["lerne", "habe gelernt", "gelernt", "lernen"], "ru": "Я учу немецкий уже год.", "hint": "seit + настоящее время"}
+    ]
+  },
+  "words": [
+    {"de": "die Ferien", "ru": "каникулы (мн. ч.)", "ex": "In den Ferien fahren wir nach Italien.", "exRu": "На каникулах мы едем в Италию."},
+    {"de": "der Campingplatz", "ru": "кемпинг", "ex": "Der Campingplatz liegt direkt am See.", "exRu": "Кемпинг прямо у озера."},
+    {"de": "das Zelt", "ru": "палатка", "ex": "Wir haben im Zelt geschlafen.", "exRu": "Мы спали в палатке."},
+    {"de": "die Unterkunft", "ru": "жильё (на время поездки)", "ex": "Die Unterkunft war sauber und billig.", "exRu": "Жильё было чистым и дешёвым."},
+    {"de": "die Ferienwohnung", "ru": "квартира для отдыха", "ex": "Wir mieten eine Ferienwohnung am Meer.", "exRu": "Мы снимаем квартиру у моря."},
+    {"de": "die Pension", "ru": "гостевой дом, пансион", "ex": "Die Pension hat nur zehn Zimmer.", "exRu": "В пансионе всего десять номеров."},
+    {"de": "die Halbpension", "ru": "полупансион", "ex": "Das Zimmer ist mit Halbpension.", "exRu": "Номер с полупансионом."},
+    {"de": "der Blick", "ru": "вид (из окна); взгляд", "ex": "Wir hatten ein Zimmer mit Blick aufs Meer.", "exRu": "У нас был номер с видом на море."},
+    {"de": "die Sonnencreme", "ru": "солнцезащитный крем", "ex": "Vergiss die Sonnencreme nicht!", "exRu": "Не забудь солнцезащитный крем!"},
+    {"de": "baden", "ru": "купаться", "ex": "Wir sind jeden Tag im Meer baden gegangen.", "exRu": "Мы каждый день ходили купаться в море."},
+    {"de": "tauchen", "ru": "нырять", "ex": "Im Urlaub habe ich tauchen gelernt.", "exRu": "В отпуске я научился нырять."},
+    {"de": "segeln", "ru": "ходить под парусом", "ex": "Mein Bruder segelt sehr gern.", "exRu": "Мой брат очень любит ходить под парусом."},
+    {"de": "die Welle", "ru": "волна", "ex": "Die Wellen waren sehr hoch.", "exRu": "Волны были очень высокие."},
+    {"de": "der Sand", "ru": "песок", "ex": "Der Sand am Strand ist ganz weiß.", "exRu": "Песок на пляже совсем белый."},
+    {"de": "die Küste", "ru": "побережье", "ex": "Wir sind an der Küste entlang gefahren.", "exRu": "Мы ехали вдоль побережья."},
+    {"de": "die Hitze", "ru": "жара", "ex": "Bei der Hitze bleibe ich lieber im Schatten.", "exRu": "В такую жару я лучше посижу в тени."},
+    {"de": "der Sonnenbrand", "ru": "солнечный ожог", "ex": "Am ersten Tag hatte ich einen Sonnenbrand.", "exRu": "В первый день я обгорел."},
+    {"de": "der Reiseführer", "ru": "путеводитель; гид", "ex": "Im Reiseführer steht, das Museum ist montags zu.", "exRu": "В путеводителе написано, что по понедельникам музей закрыт."},
+    {"de": "die Postkarte", "ru": "открытка", "ex": "Ich schreibe dir eine Postkarte aus Wien.", "exRu": "Я напишу тебе открытку из Вены."},
+    {"de": "das Souvenir", "ru": "сувенир", "ex": "Ich habe Souvenirs für alle gekauft.", "exRu": "Я купил всем сувениры."},
+    {"de": "die Grenze", "ru": "граница", "ex": "An der Grenze mussten wir warten.", "exRu": "На границе нам пришлось ждать."},
+    {"de": "der Zoll", "ru": "таможня; пошлина", "ex": "Am Zoll haben sie unsere Koffer kontrolliert.", "exRu": "На таможне проверили наши чемоданы."},
+    {"de": "erholsam", "ru": "дающий хорошо отдохнуть", "ex": "Der Urlaub war sehr erholsam.", "exRu": "Отпуск был очень спокойным, я отдохнул."},
+    {"de": "die Erholung", "ru": "отдых, восстановление", "ex": "Ich brauche dringend Erholung.", "exRu": "Мне срочно нужен отдых."},
+    {"de": "vor einer Woche", "ru": "неделю назад", "ex": "Vor einer Woche war ich noch am Strand.", "exRu": "Неделю назад я ещё был на пляже."},
+    {"de": "seit", "ru": "с (какого-то времени); уже", "ex": "Ich bin seit Montag zurück.", "exRu": "Я вернулся ещё в понедельник."},
+    {"de": "die Saison", "ru": "сезон", "ex": "In der Saison ist alles teurer.", "exRu": "В сезон всё дороже."}
+  ]
+}

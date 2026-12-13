@@ -1,0 +1,61 @@
+{
+  "id": "a2/27-wochenende",
+  "title": "Выходные",
+  "titleDe": "Das Wochenende",
+  "emoji": "🛋️",
+  "talk": {"role": "Мия, коллега, в понедельник утром у кофемашины", "scene": "Вы рассказываете друг другу, как прошли выходные.", "tasks": ["расскажи 3 вещи, которые ты делал в выходные (Ich habe … gemacht)", "спроси, что делала она", "отреагируй на её рассказ: Toll! / Echt? / Schade!"]},
+  "grammar": {
+    "title": "Perfekt с haben: ich habe … gemacht",
+    "text": [
+      "О прошлом в разговоре немцы говорят в Perfekt: haben в нужной форме на 2-м месте + Partizip II в самом конце: Ich habe am Samstag Fußball gespielt.",
+      "Partizip II правильных глаголов: ge- + основа + -t: machen → gemacht, kaufen → gekauft, spielen → gespielt. Если основа на -t или -d, добавляется -e-: arbeiten → gearbeitet.",
+      "Без ge-: глаголы на -ieren (telefoniert, studiert) и с неотделяемыми приставками be-, er-, ver- (besucht, erzählt, verdient). С отделяемой приставкой ge- встаёт в середину: einkaufen → eingekauft, aufräumen → aufgeräumt."
+    ],
+    "table": {
+      "head": ["Инфинитив", "Partizip II", "Пример"],
+      "rows": [
+        ["machen", "gemacht", "Was hast du gemacht?"],
+        ["arbeiten", "gearbeitet", "Ich habe viel gearbeitet."],
+        ["telefonieren", "telefoniert", "Wir haben lange telefoniert."],
+        ["einkaufen", "eingekauft", "Sie hat eingekauft."]
+      ]
+    },
+    "drills": [
+      {"q": "Was hast du am Wochenende ___?", "a": "gemacht", "opts": ["gemacht", "machen", "gemachen", "macht"], "ru": "Что ты делал на выходных?"},
+      {"q": "Wir haben im Garten ___.", "a": "gegrillt", "opts": ["gegrillt", "gegrillen", "grillt", "gegrillte"], "ru": "Мы жарили на гриле в саду."},
+      {"q": "Sie ___ den ganzen Tag gearbeitet.", "a": "hat", "opts": ["hat", "ist", "habt", "haben"], "ru": "Она весь день работала."},
+      {"q": "Ich habe meine Oma ___.", "a": "besucht", "opts": ["besucht", "gebesucht", "besuchen", "besuchtet"], "ru": "Я навестил бабушку.", "hint": "be- → без ge-"},
+      {"q": "Er hat die Wohnung ___.", "a": "aufgeräumt", "opts": ["aufgeräumt", "geaufräumt", "aufgeräumen", "aufräumt"], "ru": "Он убрал квартиру.", "hint": "auf|ge|räumt"},
+      {"q": "Wir ___ lange telefoniert.", "a": "haben", "opts": ["haben", "sind", "hat", "habt"], "ru": "Мы долго говорили по телефону."}
+    ]
+  },
+  "words": [
+    {"de": "ausschlafen", "ru": "высыпаться", "ex": "Am Samstag habe ich ausgeschlafen.", "exRu": "В субботу я выспался."},
+    {"de": "faulenzen", "ru": "бездельничать", "ex": "Am Sonntag habe ich nur gefaulenzt.", "exRu": "В воскресенье я только бездельничал."},
+    {"de": "putzen", "ru": "убирать, чистить", "ex": "Ich habe das Bad geputzt.", "exRu": "Я помыл ванную."},
+    {"de": "die Wäsche", "ru": "бельё; стирка", "ex": "Ich habe die Wäsche gewaschen.", "exRu": "Я постирал бельё."},
+    {"de": "bügeln", "ru": "гладить (утюгом)", "ex": "Er hat seine Hemden gebügelt.", "exRu": "Он погладил рубашки."},
+    {"de": "der Flohmarkt", "ru": "блошиный рынок", "ex": "Auf dem Flohmarkt habe ich eine Lampe gekauft.", "exRu": "На блошином рынке я купил лампу."},
+    {"de": "der Markt", "ru": "рынок", "ex": "Am Samstag ist hier Markt.", "exRu": "По субботам здесь рынок."},
+    {"de": "grillen", "ru": "жарить на гриле", "ex": "Wir haben am See gegrillt.", "exRu": "Мы жарили на гриле у озера."},
+    {"de": "der Besuch", "ru": "гости; визит", "ex": "Am Sonntag hatten wir Besuch.", "exRu": "В воскресенье у нас были гости."},
+    {"de": "der Nachbar", "ru": "сосед", "ex": "Unser Nachbar ist sehr nett.", "exRu": "Наш сосед очень милый."},
+    {"de": "die Nachbarin", "ru": "соседка", "ex": "Die Nachbarin hat uns Kuchen gebracht.", "exRu": "Соседка принесла нам пирог."},
+    {"de": "backen", "ru": "печь", "ex": "Ich habe einen Apfelkuchen gebacken.", "exRu": "Я испёк яблочный пирог."},
+    {"de": "feiern", "ru": "праздновать", "ex": "Wir haben bis Mitternacht gefeiert.", "exRu": "Мы праздновали до полуночи."},
+    {"de": "die Mitternacht", "ru": "полночь", "ex": "Um Mitternacht war die Party zu Ende.", "exRu": "В полночь вечеринка закончилась."},
+    {"de": "erzählen", "ru": "рассказывать", "ex": "Erzähl mal, wie war dein Wochenende?", "exRu": "Расскажи, как прошли выходные?"},
+    {"de": "erleben", "ru": "переживать, испытывать", "ex": "Was hast du am Wochenende erlebt?", "exRu": "Что интересного было у тебя на выходных?"},
+    {"de": "entspannt", "ru": "расслабленный, спокойный", "ex": "Das Wochenende war sehr entspannt.", "exRu": "Выходные были очень спокойными."},
+    {"de": "chatten", "ru": "переписываться в чате", "ex": "Ich habe lange mit Freunden gechattet.", "exRu": "Я долго переписывался с друзьями."},
+    {"de": "surfen", "ru": "сидеть в интернете; заниматься сёрфингом", "ex": "Am Abend habe ich im Internet gesurft.", "exRu": "Вечером я сидел в интернете."},
+    {"de": "das Internet", "ru": "интернет", "ex": "Das Internet ist heute sehr langsam.", "exRu": "Интернет сегодня очень медленный."},
+    {"de": "die Serie", "ru": "сериал", "ex": "Wir haben eine neue Serie angefangen.", "exRu": "Мы начали новый сериал."},
+    {"de": "das Picknick", "ru": "пикник", "ex": "Wir haben im Park ein Picknick gemacht.", "exRu": "Мы устроили пикник в парке."},
+    {"de": "vorgestern", "ru": "позавчера", "ex": "Vorgestern habe ich lange gearbeitet.", "exRu": "Позавчера я долго работал."},
+    {"de": "letzten Samstag", "ru": "в прошлую субботу", "ex": "Letzten Samstag hat es geregnet.", "exRu": "В прошлую субботу шёл дождь."},
+    {"de": "das Brettspiel", "ru": "настольная игра", "ex": "Am Abend haben wir ein Brettspiel gespielt.", "exRu": "Вечером мы играли в настольную игру."},
+    {"de": "das Gespräch", "ru": "разговор", "ex": "Wir hatten ein langes Gespräch.", "exRu": "У нас был долгий разговор."},
+    {"de": "endlich", "ru": "наконец", "ex": "Endlich Wochenende!", "exRu": "Наконец-то выходные!"}
+  ]
+}

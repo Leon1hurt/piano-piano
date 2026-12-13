@@ -1,0 +1,61 @@
+{
+  "id": "a2/42-superlative",
+  "title": "Самый-самый",
+  "titleDe": "Superlative",
+  "emoji": "🏆",
+  "talk": {"role": "Ведущая викторины по радио", "scene": "Ты участвуешь в викторине о Германии и мире и отвечаешь на вопросы «что самое…?».", "tasks": ["ответь на 3 вопроса ведущей полными фразами (… ist am höchsten / der längste …)", "расскажи о самом красивом месте, где ты был", "задай ведущей свой вопрос «самый-самый»"]},
+  "grammar": {
+    "title": "Превосходная степень: am schnellsten, der beste",
+    "text": [
+      "Превосходная степень (Superlativ) после глагола: am + прилагательное + -sten: schnell → am schnellsten, billig → am billigsten. Der ICE fährt am schnellsten.",
+      "После -t, -d, -s, -z, -ß вставляется -e-: alt → am ältesten, heiß → am heißesten. Неправильные: gut → am besten, viel → am meisten, gern → am liebsten, groß → am größten, hoch → am höchsten.",
+      "Перед существительным: der / die / das + -ste: der längste Fluss, die höchste Zugspitze, das beste Restaurant."
+    ],
+    "table": {
+      "head": ["Прилагательное", "Komparativ", "Superlativ"],
+      "rows": [
+        ["schnell", "schneller", "am schnellsten"],
+        ["alt", "älter", "am ältesten"],
+        ["gut", "besser", "am besten"],
+        ["hoch", "höher", "am höchsten"]
+      ]
+    },
+    "drills": [
+      {"q": "Der Zug fährt am ___.", "a": "schnellsten", "opts": ["schnellsten", "schnellste", "schneller", "schnellen"], "ru": "Поезд едет быстрее всех."},
+      {"q": "Welcher Fluss ist am ___?", "a": "längsten", "opts": ["längsten", "langsten", "längste", "länger"], "ru": "Какая река самая длинная?"},
+      {"q": "Pizza schmeckt mir am ___.", "a": "besten", "opts": ["besten", "gutesten", "bessersten", "beste"], "ru": "Пицца мне нравится больше всего."},
+      {"q": "Das ist ___ beste Restaurant in der Stadt.", "a": "das", "opts": ["das", "der", "die", "am"], "ru": "Это лучший ресторан в городе.", "hint": "das Restaurant"},
+      {"q": "Die Zugspitze ist der ___ Berg Deutschlands.", "a": "höchste", "opts": ["höchste", "hochste", "höchsten", "höher"], "ru": "Цугшпитце — самая высокая гора Германии."},
+      {"q": "Wer hat am ___ gearbeitet?", "a": "meisten", "opts": ["meisten", "vielsten", "mehrsten", "meiste"], "ru": "Кто работал больше всех?"}
+    ]
+  },
+  "words": [
+    {"de": "am besten", "ru": "лучше всего", "ex": "Am besten fragst du den Lehrer.", "exRu": "Лучше всего спроси учителя."},
+    {"de": "am meisten", "ru": "больше всего", "ex": "Was magst du am meisten?", "exRu": "Что ты любишь больше всего?"},
+    {"de": "der beste", "ru": "лучший", "ex": "Du bist der beste Freund!", "exRu": "Ты лучший друг!"},
+    {"de": "der höchste", "ru": "самый высокий", "ex": "Das ist der höchste Turm der Stadt.", "exRu": "Это самая высокая башня в городе."},
+    {"de": "der längste", "ru": "самый длинный", "ex": "Der längste Tag ist im Juni.", "exRu": "Самый длинный день — в июне."},
+    {"de": "berühmt", "ru": "знаменитый", "ex": "Der Kölner Dom ist sehr berühmt.", "exRu": "Кёльнский собор очень знаменит."},
+    {"de": "bekannt", "ru": "известный", "ex": "Das Lied ist sehr bekannt.", "exRu": "Эта песня очень известна."},
+    {"de": "beliebt", "ru": "популярный, любимый", "ex": "Fußball ist in Deutschland sehr beliebt.", "exRu": "Футбол очень популярен в Германии."},
+    {"de": "der Rekord", "ru": "рекорд", "ex": "Das ist ein neuer Rekord!", "exRu": "Это новый рекорд!"},
+    {"de": "das Quiz", "ru": "викторина", "ex": "Wir machen ein Quiz über Deutschland.", "exRu": "Мы проводим викторину о Германии."},
+    {"de": "der Turm", "ru": "башня", "ex": "Der Fernsehturm ist 368 Meter hoch.", "exRu": "Телебашня высотой 368 метров."},
+    {"de": "der Meter", "ru": "метр", "ex": "Der Fluss ist hier 100 Meter breit.", "exRu": "Река здесь шириной 100 метров."},
+    {"de": "der Kilometer", "ru": "километр", "ex": "Bis Berlin sind es 200 Kilometer.", "exRu": "До Берлина 200 километров."},
+    {"de": "die Million", "ru": "миллион", "ex": "Berlin hat fast vier Millionen Einwohner.", "exRu": "В Берлине почти четыре миллиона жителей."},
+    {"de": "der Einwohner", "ru": "житель", "ex": "Wie viele Einwohner hat die Stadt?", "exRu": "Сколько жителей в городе?"},
+    {"de": "die Hauptstadt", "ru": "столица", "ex": "Bern ist die Hauptstadt der Schweiz.", "exRu": "Берн — столица Швейцарии."},
+    {"de": "das Tier", "ru": "животное", "ex": "Der Elefant ist das größte Tier an Land.", "exRu": "Слон — самое большое животное на суше."},
+    {"de": "schwächer", "ru": "слабее", "ex": "Das Signal ist hier schwächer.", "exRu": "Сигнал здесь слабее."},
+    {"de": "stark", "ru": "сильный", "ex": "Der Kaffee ist sehr stark.", "exRu": "Кофе очень крепкий."},
+    {"de": "am wenigsten", "ru": "меньше всего", "ex": "Am wenigsten mag ich Montage.", "exRu": "Меньше всего я люблю понедельники."},
+    {"de": "teuerste", "ru": "самый дорогой", "ex": "Das ist das teuerste Hotel in Wien.", "exRu": "Это самый дорогой отель в Вене."},
+    {"de": "nächste", "ru": "ближайший; следующий", "ex": "Wo ist die nächste Apotheke?", "exRu": "Где ближайшая аптека?"},
+    {"de": "letzte", "ru": "последний", "ex": "Das ist der letzte Zug heute.", "exRu": "Это последний поезд сегодня."},
+    {"de": "einzig", "ru": "единственный", "ex": "Er ist mein einziger Bruder.", "exRu": "Он мой единственный брат."},
+    {"de": "besonders", "ru": "особенно", "ex": "Der Sommer war besonders heiß.", "exRu": "Лето было особенно жарким."},
+    {"de": "extrem", "ru": "крайне, экстремально", "ex": "Das ist extrem teuer.", "exRu": "Это крайне дорого."},
+    {"de": "die Fläche", "ru": "площадь", "ex": "Russland hat die größte Fläche der Welt.", "exRu": "У России самая большая площадь в мире."}
+  ]
+}

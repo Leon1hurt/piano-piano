@@ -5,6 +5,7 @@ import { esc, genderHTML, genderLegend } from './util.js';
 import { sayButtons } from '../speech.js';
 import { talkScene, talkPrompt } from '../talk.js';
 import { copyText } from './writing.js';
+import { plural } from '../session.js';
 
 export function renderTopic(el, topicId, { back, startLesson }) {
   const t = findTopic(topicId);
@@ -34,7 +35,7 @@ export function renderTopic(el, topicId, { back, startLesson }) {
             const state = i < done ? 'done' : i === done ? 'current' : 'locked';
             return `<button class="lesson-chip ${state}" data-i="${i}" ${state === 'locked' ? 'disabled' : ''}>
                       ${state === 'done' ? '✓' : state === 'locked' ? '🔒' : '▶'} ${i + 1}
-                      <small>${words.length} слов</small>
+                      <small>${words.length} ${plural(words.length, 'слово', 'слова', 'слов')}</small>
                     </button>`;
           })
           .join('')}

@@ -1,0 +1,61 @@
+{
+  "id": "a2/45-bewerbung",
+  "title": "Собеседование",
+  "titleDe": "Das Vorstellungsgespräch",
+  "emoji": "💼",
+  "talk": {"role": "Фрау Беккер, менеджер по персоналу", "scene": "Ты пришёл на собеседование на работу в офис в Кёльне.", "tasks": ["расскажи о себе, опыте и сильных сторонах", "скажи, что тебе нравится делать, с zu (Ich habe Lust, … zu …; Es macht mir Spaß, … zu …)", "задай 2 вопроса о работе: зарплата, график, отпуск"]},
+  "grammar": {
+    "title": "zu + инфинитив: Ich habe Lust, Deutsch zu lernen",
+    "text": [
+      "После некоторых выражений второй глагол идёт в конце с zu: Ich habe keine Zeit, zu kochen. Es ist wichtig, pünktlich zu sein.",
+      "Частые: Lust haben, Zeit haben, versuchen, vergessen, anfangen, aufhören, Es ist schwer / leicht / wichtig, Es macht Spaß. Перед этой частью ставят запятую.",
+      "У отделяемых глаголов zu встаёт внутрь: anrufen → anzurufen, aufstehen → aufzustehen. Ich habe vergessen, dich anzurufen. После модальных глаголов zu не нужно: Ich kann gut arbeiten."
+    ],
+    "table": {
+      "head": ["Начало", "zu + инфинитив", "Перевод"],
+      "rows": [
+        ["Ich habe Lust,", "hier zu arbeiten.", "Мне хочется здесь работать."],
+        ["Es ist wichtig,", "pünktlich zu sein.", "Важно быть пунктуальным."],
+        ["Ich versuche,", "jeden Tag Deutsch zu sprechen.", "Стараюсь каждый день говорить по-немецки."],
+        ["Ich habe vergessen,", "Sie anzurufen.", "Я забыл Вам позвонить."]
+      ]
+    },
+    "drills": [
+      {"q": "Ich habe Lust, in Ihrer Firma zu ___.", "a": "arbeiten", "opts": ["arbeiten", "arbeite", "gearbeitet", "arbeitet"], "ru": "Мне хочется работать в Вашей фирме."},
+      {"q": "Es ist wichtig, pünktlich ___ sein.", "a": "zu", "opts": ["zu", "um", "für", "an"], "ru": "Важно быть пунктуальным."},
+      {"q": "Ich habe vergessen, dich ___.", "a": "anzurufen", "opts": ["anzurufen", "zu anrufen", "anrufen zu", "angerufen"], "ru": "Я забыл тебе позвонить.", "hint": "an|zu|rufen"},
+      {"q": "Es macht mir Spaß, mit Menschen zu ___.", "a": "sprechen", "opts": ["sprechen", "spreche", "gesprochen", "spricht"], "ru": "Мне нравится общаться с людьми."},
+      {"q": "Ich kann gut im Team ___.", "a": "arbeiten", "opts": ["arbeiten", "zu arbeiten", "arbeite", "arbeitet"], "ru": "Я хорошо работаю в команде.", "hint": "после können без zu"},
+      {"q": "Ich versuche, früh ___.", "a": "aufzustehen", "opts": ["aufzustehen", "zu aufstehen", "aufstehen zu", "aufgestanden"], "ru": "Я стараюсь рано вставать."}
+    ]
+  },
+  "words": [
+    {"de": "die Bewerbung", "ru": "заявка на работу, резюме с письмом", "ex": "Ich habe meine Bewerbung abgeschickt.", "exRu": "Я отправил заявку на работу."},
+    {"de": "sich bewerben", "ru": "подавать заявку (на работу)", "ex": "Ich bewerbe mich als Programmierer.", "exRu": "Я подаю заявку на программиста."},
+    {"de": "das Vorstellungsgespräch", "ru": "собеседование", "ex": "Morgen habe ich ein Vorstellungsgespräch.", "exRu": "Завтра у меня собеседование."},
+    {"de": "der Lebenslauf", "ru": "резюме, автобиография", "ex": "Bitte schicken Sie uns Ihren Lebenslauf.", "exRu": "Пришлите нам, пожалуйста, своё резюме."},
+    {"de": "die Stelle", "ru": "место, вакансия", "ex": "Die Stelle ist noch frei.", "exRu": "Вакансия ещё свободна."},
+    {"de": "die Stellenanzeige", "ru": "объявление о вакансии", "ex": "Ich habe die Stellenanzeige im Internet gesehen.", "exRu": "Я видел объявление в интернете."},
+    {"de": "die Erfahrung", "ru": "опыт", "ex": "Ich habe fünf Jahre Erfahrung.", "exRu": "У меня пять лет опыта."},
+    {"de": "die Ausbildung", "ru": "профессиональное обучение", "ex": "Er macht eine Ausbildung als Koch.", "exRu": "Он учится на повара."},
+    {"de": "das Studium", "ru": "учёба в вузе", "ex": "Nach dem Studium habe ich in Moskau gearbeitet.", "exRu": "После университета я работал в Москве."},
+    {"de": "die Stärke", "ru": "сильная сторона", "ex": "Was sind Ihre Stärken?", "exRu": "Каковы Ваши сильные стороны?"},
+    {"de": "die Schwäche", "ru": "слабость, слабая сторона", "ex": "Meine Schwäche ist Ungeduld.", "exRu": "Моя слабость — нетерпеливость."},
+    {"de": "zuverlässig", "ru": "надёжный", "ex": "Ich bin zuverlässig und pünktlich.", "exRu": "Я надёжный и пунктуальный."},
+    {"de": "flexibel", "ru": "гибкий", "ex": "Bei den Arbeitszeiten bin ich flexibel.", "exRu": "По графику я гибкий."},
+    {"de": "das Team", "ru": "команда", "ex": "Wir sind ein junges Team.", "exRu": "Мы молодая команда."},
+    {"de": "die Arbeitszeit", "ru": "рабочее время", "ex": "Wie sind die Arbeitszeiten?", "exRu": "Какой график работы?"},
+    {"de": "Vollzeit", "ru": "полный рабочий день", "ex": "Die Stelle ist in Vollzeit.", "exRu": "Это работа на полный день."},
+    {"de": "Teilzeit", "ru": "неполный рабочий день", "ex": "Ich möchte in Teilzeit arbeiten.", "exRu": "Я хочу работать неполный день."},
+    {"de": "das Gehalt", "ru": "зарплата (оклад)", "ex": "Wie hoch ist das Gehalt?", "exRu": "Какая зарплата?"},
+    {"de": "der Vertrag", "ru": "договор", "ex": "Der Vertrag ist für ein Jahr.", "exRu": "Договор на год."},
+    {"de": "die Probezeit", "ru": "испытательный срок", "ex": "Die Probezeit dauert sechs Monate.", "exRu": "Испытательный срок — шесть месяцев."},
+    {"de": "kennenlernen", "ru": "знакомиться", "ex": "Wir möchten Sie gern kennenlernen.", "exRu": "Мы бы хотели с Вами познакомиться."},
+    {"de": "die Aufgabe", "ru": "задача, задание", "ex": "Was sind meine Aufgaben?", "exRu": "Какие у меня будут задачи?"},
+    {"de": "versuchen", "ru": "пытаться, стараться", "ex": "Ich versuche, mein Bestes zu geben.", "exRu": "Стараюсь выкладываться по полной."},
+    {"de": "aufhören", "ru": "переставать, прекращать", "ex": "Hör auf zu rauchen!", "exRu": "Брось курить!"},
+    {"de": "die Kenntnisse", "ru": "знания, навыки (мн. ч.)", "ex": "Ich habe gute Computerkenntnisse.", "exRu": "У меня хорошие навыки работы с компьютером."},
+    {"de": "fließend", "ru": "свободно (о языке)", "ex": "Ich spreche fließend Englisch.", "exRu": "Я свободно говорю по-английски."},
+    {"de": "selbstständig", "ru": "самостоятельный", "ex": "Ich arbeite gern selbstständig.", "exRu": "Я люблю работать самостоятельно."}
+  ]
+}

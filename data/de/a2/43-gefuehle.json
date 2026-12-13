@@ -1,0 +1,61 @@
+{
+  "id": "a2/43-gefuehle",
+  "title": "Чувства",
+  "titleDe": "Gefühle",
+  "emoji": "💛",
+  "talk": {"role": "Клара, близкая подруга", "scene": "У тебя была тяжёлая неделя, и Клара спрашивает, как ты.", "tasks": ["расскажи, как ты себя чувствуешь и почему (Ich ärgere mich über …, Ich freue mich auf …)", "спроси, как её дела, и отреагируй (Das tut mir leid! / Das freut mich!)", "договоритесь, как вместе развеяться"]},
+  "grammar": {
+    "title": "Возвратные глаголы: sich freuen, sich ärgern",
+    "text": [
+      "Возвратные глаголы идут с sich (себя, -ся): sich freuen (радоваться), sich ärgern (злиться), sich fühlen (чувствовать себя). Местоимение меняется по лицам.",
+      "Формы: ich freue mich, du freust dich, er/sie freut sich, wir freuen uns, ihr freut euch, sie/Sie freuen sich. В Perfekt — с haben: Ich habe mich gefreut.",
+      "Часто с предлогом: sich freuen auf (будущее: Ich freue mich auf den Urlaub), sich freuen über (то, что уже есть: Ich freue mich über das Geschenk), sich ärgern über, Angst haben vor + Dativ."
+    ],
+    "table": {
+      "head": ["Лицо", "sich", "Пример"],
+      "rows": [
+        ["ich", "mich", "Ich freue mich."],
+        ["du", "dich", "Ärgerst du dich?"],
+        ["er / sie", "sich", "Sie fühlt sich gut."],
+        ["wir", "uns", "Wir freuen uns auf dich."]
+      ]
+    },
+    "drills": [
+      {"q": "Ich freue ___ auf das Wochenende.", "a": "mich", "opts": ["mich", "mir", "sich", "dich"], "ru": "Я жду выходных с радостью."},
+      {"q": "Warum ärgerst du ___?", "a": "dich", "opts": ["dich", "dir", "sich", "mich"], "ru": "Почему ты злишься?"},
+      {"q": "Sie fühlt ___ heute nicht gut.", "a": "sich", "opts": ["sich", "ihr", "sie", "mich"], "ru": "Сегодня она плохо себя чувствует."},
+      {"q": "Wir freuen uns ___ deinen Besuch.", "a": "auf", "opts": ["auf", "an", "für", "mit"], "ru": "Мы ждём твоего приезда.", "hint": "будущее → auf"},
+      {"q": "Er ärgert sich ___ den Chef.", "a": "über", "opts": ["über", "auf", "von", "mit"], "ru": "Он злится на начальника."},
+      {"q": "Hast du Angst ___ Hunden?", "a": "vor", "opts": ["vor", "von", "für", "über"], "ru": "Ты боишься собак?"}
+    ]
+  },
+  "words": [
+    {"de": "das Gefühl", "ru": "чувство", "ex": "Ich habe ein gutes Gefühl.", "exRu": "У меня хорошее предчувствие."},
+    {"de": "sich freuen", "ru": "радоваться", "ex": "Ich freue mich sehr!", "exRu": "Я очень рад!"},
+    {"de": "sich ärgern", "ru": "злиться, сердиться", "ex": "Ärger dich nicht!", "exRu": "Не злись!"},
+    {"de": "sich langweilen", "ru": "скучать (от безделья)", "ex": "Im Unterricht langweile ich mich.", "exRu": "На уроке мне скучно."},
+    {"de": "sich aufregen", "ru": "волноваться, нервничать", "ex": "Reg dich nicht auf!", "exRu": "Не нервничай!"},
+    {"de": "sich verlieben", "ru": "влюбиться", "ex": "Er hat sich in Anna verliebt.", "exRu": "Он влюбился в Анну."},
+    {"de": "verliebt", "ru": "влюблённый", "ex": "Die beiden sind sehr verliebt.", "exRu": "Они очень влюблены."},
+    {"de": "glücklich", "ru": "счастливый", "ex": "Ich bin so glücklich!", "exRu": "Я так счастлив!"},
+    {"de": "traurig", "ru": "грустный", "ex": "Warum bist du traurig?", "exRu": "Почему ты грустишь?"},
+    {"de": "wütend", "ru": "злой, в ярости", "ex": "Mein Vater war richtig wütend.", "exRu": "Папа был в настоящей ярости."},
+    {"de": "nervös", "ru": "нервный, взволнованный", "ex": "Vor der Prüfung bin ich nervös.", "exRu": "Перед экзаменом я нервничаю."},
+    {"de": "die Angst", "ru": "страх", "ex": "Ich habe Angst vor Spinnen.", "exRu": "Я боюсь пауков."},
+    {"de": "zufrieden", "ru": "довольный", "ex": "Bist du mit dem Ergebnis zufrieden?", "exRu": "Ты доволен результатом?"},
+    {"de": "enttäuscht", "ru": "разочарованный", "ex": "Ich bin ein bisschen enttäuscht.", "exRu": "Я немного разочарован."},
+    {"de": "einsam", "ru": "одинокий", "ex": "In der neuen Stadt war ich oft einsam.", "exRu": "В новом городе мне часто было одиноко."},
+    {"de": "stolz", "ru": "гордый", "ex": "Ich bin stolz auf dich!", "exRu": "Я тобой горжусь!"},
+    {"de": "die Liebe", "ru": "любовь", "ex": "Liebe ist das Wichtigste.", "exRu": "Любовь — самое важное."},
+    {"de": "die Laune", "ru": "настроение", "ex": "Heute habe ich gute Laune.", "exRu": "Сегодня у меня хорошее настроение."},
+    {"de": "der Stress", "ru": "стресс", "ex": "Ich habe zurzeit viel Stress.", "exRu": "Сейчас у меня много стресса."},
+    {"de": "Das tut mir leid.", "ru": "Мне жаль. Сочувствую.", "ex": "Das tut mir leid für dich.", "exRu": "Мне очень жаль."},
+    {"de": "Schade!", "ru": "Жаль!", "ex": "Du kannst nicht kommen? Schade!", "exRu": "Ты не придёшь? Жаль!"},
+    {"de": "Keine Sorge!", "ru": "Не волнуйся!", "ex": "Keine Sorge, das schaffst du!", "exRu": "Не волнуйся, ты справишься!"},
+    {"de": "sich Sorgen machen", "ru": "беспокоиться", "ex": "Ich mache mir Sorgen um dich.", "exRu": "Я беспокоюсь за тебя."},
+    {"de": "trösten", "ru": "утешать", "ex": "Sie hat ihre Freundin getröstet.", "exRu": "Она утешила подругу."},
+    {"de": "umarmen", "ru": "обнимать", "ex": "Komm, lass dich umarmen!", "exRu": "Иди сюда, обниму!"},
+    {"de": "sich beruhigen", "ru": "успокоиться", "ex": "Beruhig dich erst mal.", "exRu": "Сначала успокойся."},
+    {"de": "peinlich", "ru": "неловкий, стыдный", "ex": "Das war mir so peinlich!", "exRu": "Мне было так неловко!"}
+  ]
+}

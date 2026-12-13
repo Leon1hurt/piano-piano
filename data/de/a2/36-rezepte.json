@@ -1,0 +1,61 @@
+{
+  "id": "a2/36-rezepte",
+  "title": "Рецепты",
+  "titleDe": "Rezepte",
+  "emoji": "🥘",
+  "talk": {"role": "Оливер, друг-повар, который учит тебя готовить по видеосвязи", "scene": "Ты готовишь на ужин блюдо по его рецепту и задаёшь вопросы.", "tasks": ["скажи, для скольких человек готовишь и чего у тебя нет (für vier Personen, ohne …)", "спроси, что делать дальше и сколько времени (Wie lange muss das kochen?)", "расскажи, что получилось и как на вкус"]},
+  "grammar": {
+    "title": "Предлоги с Akkusativ: für, ohne, durch, um, gegen",
+    "text": [
+      "После für (для), ohne (без), durch (через, сквозь), um (вокруг; в — о времени), gegen (против; около) всегда Akkusativ.",
+      "Меняется только мужской род: der → den, ein → einen. Ein Kuchen für den Vater. Kaffee ohne einen Löffel Zucker? Остальные как в Nominativ: für die Mutter, ohne das Ei, für die Kinder.",
+      "В рецептах это повсюду: für vier Personen, ohne Salz, durch ein Sieb, um 18 Uhr, gegen 20 Uhr (примерно в 20 часов)."
+    ],
+    "table": {
+      "head": ["Предлог", "Перевод", "Пример"],
+      "rows": [
+        ["für", "для", "für den Salat"],
+        ["ohne", "без", "ohne den Zucker"],
+        ["durch", "через", "durch das Sieb"],
+        ["gegen", "около; против", "gegen acht Uhr"]
+      ]
+    },
+    "drills": [
+      {"q": "Das Rezept ist für ___ Personen.", "a": "vier", "opts": ["vier", "viere", "vieren", "vierten"], "ru": "Рецепт на четыре человека."},
+      {"q": "Ich mache den Kuchen für ___ Vater.", "a": "meinen", "opts": ["meinen", "meinem", "mein", "meiner"], "ru": "Я пеку пирог для папы.", "hint": "der Vater → Akkusativ"},
+      {"q": "Den Tee trinke ich ohne ___ Zucker.", "a": "den", "opts": ["den", "dem", "der", "des"], "ru": "Чай я пью без сахара."},
+      {"q": "Gieß die Soße durch ___ Sieb.", "a": "das", "opts": ["das", "dem", "den", "der"], "ru": "Процеди соус через сито.", "hint": "das Sieb"},
+      {"q": "Wir essen ___ acht Uhr.", "a": "gegen", "opts": ["gegen", "für", "durch", "ohne"], "ru": "Мы ужинаем около восьми."},
+      {"q": "Die Kinder sitzen um ___ Tisch.", "a": "den", "opts": ["den", "dem", "der", "die"], "ru": "Дети сидят вокруг стола.", "hint": "der Tisch"}
+    ]
+  },
+  "words": [
+    {"de": "das Rezept", "ru": "рецепт", "ex": "Kannst du mir das Rezept geben?", "exRu": "Можешь дать мне рецепт?"},
+    {"de": "die Zutat", "ru": "ингредиент", "ex": "Welche Zutaten brauchen wir?", "exRu": "Какие ингредиенты нам нужны?"},
+    {"de": "das Mehl", "ru": "мука", "ex": "Man braucht 500 Gramm Mehl.", "exRu": "Нужно 500 граммов муки."},
+    {"de": "das Öl", "ru": "масло (растительное)", "ex": "Gib etwas Öl in die Pfanne.", "exRu": "Налей немного масла на сковороду."},
+    {"de": "der Pfeffer", "ru": "перец (специя)", "ex": "Salz und Pfeffer nach Geschmack.", "exRu": "Соль и перец по вкусу."},
+    {"de": "die Zwiebel", "ru": "лук (луковица)", "ex": "Schneide die Zwiebel in kleine Stücke.", "exRu": "Нарежь лук мелкими кусочками."},
+    {"de": "der Knoblauch", "ru": "чеснок", "ex": "Ich mag keinen Knoblauch.", "exRu": "Я не люблю чеснок."},
+    {"de": "die Sahne", "ru": "сливки", "ex": "Die Soße wird mit Sahne gemacht.", "exRu": "Соус делают со сливками."},
+    {"de": "der Topf", "ru": "кастрюля", "ex": "Das Wasser kocht im Topf.", "exRu": "Вода кипит в кастрюле."},
+    {"de": "die Pfanne", "ru": "сковорода", "ex": "Die Pfanne ist sehr heiß.", "exRu": "Сковорода очень горячая."},
+    {"de": "der Herd", "ru": "плита", "ex": "Stell den Topf auf den Herd.", "exRu": "Поставь кастрюлю на плиту."},
+    {"de": "der Ofen", "ru": "духовка; печь", "ex": "Der Kuchen ist im Ofen.", "exRu": "Пирог в духовке."},
+    {"de": "schneiden", "ru": "резать", "ex": "Schneiden Sie das Gemüse klein.", "exRu": "Мелко нарежьте овощи."},
+    {"de": "schälen", "ru": "чистить (от кожуры)", "ex": "Zuerst die Kartoffeln schälen.", "exRu": "Сначала почистить картошку."},
+    {"de": "braten", "ru": "жарить", "ex": "Das Fleisch fünf Minuten braten.", "exRu": "Жарить мясо пять минут."},
+    {"de": "mischen", "ru": "смешивать", "ex": "Mehl und Eier gut mischen.", "exRu": "Хорошо смешать муку и яйца."},
+    {"de": "rühren", "ru": "мешать, помешивать", "ex": "Immer gut rühren!", "exRu": "Всё время хорошо помешивай!"},
+    {"de": "dazugeben", "ru": "добавлять", "ex": "Dann die Milch dazugeben.", "exRu": "Потом добавить молоко."},
+    {"de": "probieren", "ru": "пробовать", "ex": "Probier mal die Suppe!", "exRu": "Попробуй-ка суп!"},
+    {"de": "die Prise", "ru": "щепотка", "ex": "eine Prise Salz", "exRu": "щепотка соли"},
+    {"de": "der Esslöffel", "ru": "столовая ложка", "ex": "zwei Esslöffel Zucker", "exRu": "две столовые ложки сахара"},
+    {"de": "die Hälfte", "ru": "половина", "ex": "Die Hälfte der Sahne dazugeben.", "exRu": "Добавить половину сливок."},
+    {"de": "roh", "ru": "сырой", "ex": "Das Fleisch ist noch roh.", "exRu": "Мясо ещё сырое."},
+    {"de": "fertig", "ru": "готовый", "ex": "Das Essen ist gleich fertig.", "exRu": "Еда сейчас будет готова."},
+    {"de": "durch", "ru": "через, сквозь", "ex": "Wir sind durch den Park gegangen.", "exRu": "Мы прошли через парк."},
+    {"de": "gegen", "ru": "против; около (о времени)", "ex": "Ich komme gegen sieben.", "exRu": "Я приду около семи."},
+    {"de": "für", "ru": "для; за", "ex": "Das ist für dich.", "exRu": "Это для тебя."}
+  ]
+}

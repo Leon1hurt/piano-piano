@@ -17,7 +17,17 @@
         "a1/25-freizeit", "a1/26-modalverben"
       ]
     },
-    { "id": "A2", "title": "Элементарный", "topics": [] },
+    {
+      "id": "A2",
+      "title": "Элементарный",
+      "topics": [
+        "a2/27-wochenende", "a2/28-ausflug", "a2/29-nachrichten", "a2/30-urlaub", "a2/31-kindheit",
+        "a2/32-geschichten", "a2/33-einkaufen", "a2/34-geschenke", "a2/35-restaurant", "a2/36-rezepte",
+        "a2/37-beim-arzt", "a2/38-umzug", "a2/39-plaene", "a2/40-wuensche", "a2/41-vergleiche",
+        "a2/42-superlative", "a2/43-gefuehle", "a2/44-telefon", "a2/45-bewerbung", "a2/46-technik",
+        "a2/47-natur", "a2/48-feste", "a2/49-sport", "a2/50-dach"
+      ]
+    },
     { "id": "B1", "title": "Средний", "topics": [] },
     { "id": "B2", "title": "Выше среднего", "topics": [] },
     { "id": "C1", "title": "Продвинутый", "topics": [] }
