@@ -15,7 +15,7 @@
 //   api.lose()                     — ошибка внутри упражнения (только в парах)
 import { LANG, getData } from './lang.js';
 import { checkAnswer, checkDictation, checkTranslation, normalize } from './check.js';
-import { esc } from './ui/util.js';
+import { esc, genderHTML } from './ui/util.js';
 import { sayButtons } from './speech.js';
 import { canRecognize, canRecord, listen, scoreSpeech, startRecording, ERRORS, FATAL } from './voice.js';
 
@@ -87,7 +87,7 @@ function choice(el, ex, pool, api) {
 
   el.innerHTML = `
     <p class="ex-task">${toRu ? 'Выбери перевод' : `Как это ${LANG.adv}?`}</p>
-    <div class="ex-prompt">${esc(toRu ? w.it : w.ru)} ${toRu ? sayButtons(w.it) : ''}</div>
+    <div class="ex-prompt">${toRu ? genderHTML(w.it, w.ru) : esc(w.ru)} ${toRu ? sayButtons(w.it) : ''}</div>
     <div class="options">
       ${options.map((o, i) => `<button class="option" data-i="${i}">${esc(o[field])}</button>`).join('')}
     </div>`;

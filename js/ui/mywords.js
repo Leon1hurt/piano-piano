@@ -2,7 +2,7 @@
 import { LANG, getData } from '../lang.js';
 import { myWords, addMyWord, updateMyWord, removeMyWord } from '../mywords.js';
 import { sayButtons } from '../speech.js';
-import { esc } from './util.js';
+import { esc, genderHTML } from './util.js';
 
 const ACCENTS = LANG.accents.filter((c) => c !== "'");
 
@@ -55,7 +55,7 @@ export function renderMyWords(el, { back }) {
             ? `<ul class="my-list">${shown.map((x) => `
                 <li>
                   <div class="my-main">
-                    <b>${esc(x.it)}</b> ${sayButtons(x.it, { small: true })}
+                    <b>${genderHTML(x.it, x.ru)}</b> ${sayButtons(x.it, { small: true })}
                     <span>${esc(x.ru)}</span>
                     ${x.ex ? `<i>${esc(x.ex)}${x.exRu ? ` — ${esc(x.exRu)}` : ''}</i>` : ''}
                   </div>

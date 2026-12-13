@@ -37,7 +37,7 @@
     {"de": "der Pass", "ru": "паспорт", "ex": "Vergiss deinen Pass nicht!", "exRu": "Не забудь паспорт!"},
     {"de": "das Meer", "ru": "море", "ex": "Das Meer war warm.", "exRu": "Море было тёплым."},
     {"de": "der Strand", "ru": "пляж", "ex": "Wir waren jeden Tag am Strand.", "exRu": "Мы каждый день были на пляже."},
-    {"de": "die Berge", "ru": "горы", "ex": "Im Winter fahren wir in die Berge.", "exRu": "Зимой мы едем в горы."},
+    {"de": "die Berge", "ru": "горы (мн. ч.)", "ex": "Im Winter fahren wir in die Berge.", "exRu": "Зимой мы едем в горы."},
     {"de": "das Land", "ru": "страна; деревня (сельская местность)", "ex": "Österreich ist ein schönes Land.", "exRu": "Австрия — красивая страна."},
     {"de": "die Sehenswürdigkeit", "ru": "достопримечательность", "ex": "Berlin hat viele Sehenswürdigkeiten.", "exRu": "В Берлине много достопримечательностей."},
     {"de": "das Foto", "ru": "фотография", "ex": "Schau mal, ein Foto vom Meer!", "exRu": "Смотри, фото моря!"},

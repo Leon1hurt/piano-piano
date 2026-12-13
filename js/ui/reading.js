@@ -13,7 +13,7 @@ import { shuffle } from '../exercises.js';
 import { playCorrect, playWrong, playFinish } from '../sound.js';
 import { sayButtons } from '../speech.js';
 import { showFeedback } from './feedback.js';
-import { esc } from './util.js';
+import { esc, genderOf } from './util.js';
 
 const FILES = LANG.packs; // data/texts/<имя>.json (немецкий — data/de/texts/) — новые уровни добавляются в lang.js
 
@@ -87,7 +87,10 @@ export function wordsHTML(sentence, known) {
   for (const m of s.matchAll(WORD)) {
     html += esc(s.slice(last, m.index));
     const key = m[0].toLowerCase();
-    html += known(key) ? `<span class="w" data-w="${esc(key)}">${esc(m[0])}</span>` : esc(m[0]);
+    const entry = known(key);
+    // немецкое существительное (с большой буквы) — цветом рода начальной формы: Gäste → der Gast → синий
+    const g = entry && m[0] !== key ? genderOf(entry.l, entry.ru) : '';
+    html += entry ? `<span class="w${g ? ` ${g}` : ''}" data-w="${esc(key)}">${esc(m[0])}</span>` : esc(m[0]);
     last = m.index + m[0].length;
   }
   return html + esc(s.slice(last));

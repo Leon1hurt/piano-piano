@@ -1,7 +1,7 @@
 // ============ Экран темы: уроки, выученные слова, грамматика ============
 import { findTopic } from '../content.js';
 import { lessonsDone } from '../storage.js';
-import { esc } from './util.js';
+import { esc, genderHTML, genderLegend } from './util.js';
 import { sayButtons } from '../speech.js';
 
 export function renderTopic(el, topicId, { back, startLesson }) {
@@ -45,8 +45,8 @@ export function renderTopic(el, topicId, { back, startLesson }) {
       <h2>Мои слова в теме <small class="muted">${learned.length}/${t.words.length}</small></h2>
       ${
         learned.length
-          ? `<ul class="word-list">${learned
-              .map((w) => `<li><b>${esc(w.it)} ${sayButtons(w.it, { small: true })}</b><span>${esc(w.ru)}</span></li>`)
+          ? `${genderLegend()}<ul class="word-list">${learned
+              .map((w) => `<li><b>${genderHTML(w.it, w.ru)} ${sayButtons(w.it, { small: true })}</b><span>${esc(w.ru)}</span></li>`)
               .join('')}</ul>`
           : '<p>Пройди первый урок — и слова появятся здесь.</p>'
       }

@@ -4,7 +4,7 @@
 // 2) показывает напоминания (push-уведомления), даже когда приложение закрыто.
 
 // ВАЖНО: при каждом изменении файлов увеличивай версию — иначе iPhone покажет старую.
-const VERSION = 'v27';
+const VERSION = 'v28';
 const CACHE = `piano-piano-${VERSION}`;
 
 const FILES = [
@@ -146,7 +146,8 @@ const FILES = [
 
 // Установка: скачиваем все файлы в кэш
 self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)));
+  // cache: 'reload' — берём файлы с сервера, а не из кэша браузера: иначе новая версия могла смешаться со старыми файлами
+  event.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))));
   self.skipWaiting();
 });
 

@@ -46,7 +46,7 @@
     {"de": "das Bein", "ru": "нога", "ex": "Sie hat lange Beine.", "exRu": "У неё длинные ноги."},
     {"de": "der Fuß", "ru": "ступня, нога", "ex": "Mein Fuß tut weh.", "exRu": "У меня болит нога."},
     {"de": "wehtun", "ru": "болеть (о части тела)", "ex": "Was tut dir weh?", "exRu": "Что у тебя болит?"},
-    {"de": "die Schmerzen", "ru": "боли", "ex": "Haben Sie Schmerzen?", "exRu": "У Вас есть боли?"},
+    {"de": "die Schmerzen", "ru": "боли (мн. ч.)", "ex": "Haben Sie Schmerzen?", "exRu": "У Вас есть боли?"},
     {"de": "krank", "ru": "больной", "ex": "Ich bin krank.", "exRu": "Я болен."},
     {"de": "gesund", "ru": "здоровый; полезный", "ex": "Obst ist gesund.", "exRu": "Фрукты полезны."},
     {"de": "das Fieber", "ru": "температура, жар", "ex": "Das Kind hat Fieber.", "exRu": "У ребёнка температура."},

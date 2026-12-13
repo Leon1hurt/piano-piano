@@ -167,7 +167,7 @@
         "fehlt": { "l": "fehlen", "ru": "не хватать", "f": "Was fehlt Ihnen? — Что Вас беспокоит?" },
         "ihnen": { "l": "Sie", "ru": "Вам" },
         "doktor": { "l": "der Doktor", "ru": "доктор" },
-        "kopfschmerzen": { "l": "die Kopfschmerzen", "ru": "головная боль" },
+        "kopfschmerzen": { "l": "die Kopfschmerzen", "ru": "головная боль (мн. ч.)" },
         "seit": { "ru": "с (какого-то времени)" },
         "achtunddreißig": { "ru": "тридцать восемь" },
         "hm": { "ru": "хм" },

@@ -46,7 +46,7 @@
     {"de": "die Kartoffel", "ru": "картофелина", "ex": "Die Kartoffeln sind heiß.", "exRu": "Картошка горячая."},
     {"de": "die Tomate", "ru": "помидор", "ex": "Ich kaufe Tomaten.", "exRu": "Я покупаю помидоры."},
     {"de": "der Reis", "ru": "рис", "ex": "Der Reis ist fertig.", "exRu": "Рис готов."},
-    {"de": "die Nudeln", "ru": "макароны, лапша", "ex": "Die Kinder essen gern Nudeln.", "exRu": "Дети любят макароны."},
+    {"de": "die Nudeln", "ru": "макароны, лапша (мн. ч.)", "ex": "Die Kinder essen gern Nudeln.", "exRu": "Дети любят макароны."},
     {"de": "der Salat", "ru": "салат", "ex": "Ein Salat ohne Zwiebeln, bitte.", "exRu": "Салат без лука, пожалуйста."},
     {"de": "die Suppe", "ru": "суп", "ex": "Die Suppe ist kalt.", "exRu": "Суп холодный."},
     {"de": "das Wasser", "ru": "вода", "ex": "Ein Glas Wasser, bitte.", "exRu": "Стакан воды, пожалуйста."},

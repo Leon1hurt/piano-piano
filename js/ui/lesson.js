@@ -10,7 +10,7 @@ import { makeExercises, renderExercise } from '../exercises.js';
 import { addNewWords, logToday } from '../srs.js';
 import { playCorrect, playWrong, playFinish } from '../sound.js';
 import { showFeedback } from './feedback.js';
-import { esc } from './util.js';
+import { esc, genderHTML, genderLegend } from './util.js';
 import { grammarCard } from './topic.js';
 import { sayButtons } from '../speech.js';
 
@@ -36,7 +36,7 @@ export function renderLesson(el, topicId, lessonIndex, { close, finished = close
       ${header(card / (words.length * 3), null)}
       <p class="lesson-hint">Новое слово · ${card + 1} из ${words.length}</p>
       <section class="card flashcard ${revealed ? 'revealed' : ''}" id="card">
-        <div class="fc-it">${esc(w.it)}</div>
+        <div class="fc-it">${genderHTML(w.it, w.ru)}</div>
         ${sayButtons(w.it)}
         ${
           revealed
@@ -45,6 +45,7 @@ export function renderLesson(el, topicId, lessonIndex, { close, finished = close
             : `<div class="fc-tap">Нажми, чтобы увидеть перевод</div>`
         }
       </section>
+      ${card === 0 ? genderLegend() : ''}
       <button class="btn" id="next">${revealed ? (card === words.length - 1 ? 'К упражнениям 💪' : 'Дальше') : 'Показать перевод'}</button>`;
 
     el.querySelector('#close').onclick = close;
@@ -133,7 +134,8 @@ export function renderLesson(el, topicId, lessonIndex, { close, finished = close
         <h2>${LANG.cheer.bravo}!</h2>
         <p>Урок пройден: +${words.length} слов.<br>
            ${mistakes === 0 ? `Без единой ошибки — ${LANG.cheer.perfect}! ⭐` : `Жизней осталось: ${'❤️'.repeat(lives)}`}</p>
-        <ul class="word-list">${words.map((w) => `<li><b>${esc(w.it)} ${sayButtons(w.it, { small: true })}</b><span>${esc(w.ru)}</span></li>`).join('')}</ul>
+        ${genderLegend()}
+        <ul class="word-list">${words.map((w) => `<li><b>${genderHTML(w.it, w.ru)} ${sayButtons(w.it, { small: true })}</b><span>${esc(w.ru)}</span></li>`).join('')}</ul>
         <p class="muted">Эти слова появятся в повторении завтра 🔁</p>
         <button class="btn" id="done">Продолжить</button>
       </section>
