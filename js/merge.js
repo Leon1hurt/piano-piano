@@ -24,6 +24,8 @@ export function merge(a = {}, b = {}) {
     myWords: mergeWords(a.myWords, b.myWords, deleted),
     deleted,
     log: mergeLog(a.log, b.log),
+    // Слабые места: по каждому дню и виду ошибки — большее
+    weak: mergeWeak(a.weak, b.weak),
     // Письмо: у каждого задания — более свежая правка
     writing: mergeNewest(a.writing, b.writing),
     // Итоговые работы: запись с лучшим результатом; «устный сдан» — если сдан хоть где-то
@@ -119,6 +121,19 @@ function mergeLog(a = {}, b = {}) {
       articles: Math.max(x.articles || 0, y.articles || 0),
       session: Boolean(x.session || y.session),
     };
+  }
+  return out;
+}
+
+function mergeWeak(a = {}, b = {}) {
+  const out = {};
+  for (const day of new Set([...Object.keys(a), ...Object.keys(b)])) {
+    const x = a[day] || {};
+    const y = b[day] || {};
+    const { g: gx, ...kx } = x;
+    const { g: gy, ...ky } = y;
+    out[day] = mergeMax(kx, ky);
+    if (gx || gy) out[day].g = mergeMax(gx, gy);
   }
   return out;
 }

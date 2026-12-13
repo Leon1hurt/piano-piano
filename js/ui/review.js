@@ -6,7 +6,7 @@
 // Жизней в повторении нет: это тренировка, а не экзамен.
 import { findWord, poolFor } from '../content.js';
 import { renderExercise, shuffle } from '../exercises.js';
-import { review, gradeOf, logToday } from '../srs.js';
+import { review, gradeOf, logToday, today } from '../srs.js';
 import { playCorrect, playWrong, playFinish } from '../sound.js';
 import { showFeedback } from './feedback.js';
 import { header } from './lesson.js';
@@ -47,7 +47,9 @@ export function renderReview(el, cards, { close, finished = close }) {
         queue.shift();
         if (!graded.has(item)) {
           graded.add(item);
-          review(item.card, gradeOf(ok, info.note)); // сохраняем сразу — выход посередине ничего не потеряет
+          // Сохраняем сразу — выход посередине ничего не потеряет.
+          // Слово, которому ещё рано на повторение (тренировка трудных слов), график не меняет.
+          if (item.card.due <= today()) review(item.card, gradeOf(ok, info.note));
           logToday('reviewed');
           if (ok) right++;
         }

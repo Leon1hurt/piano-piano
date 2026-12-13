@@ -1,5 +1,5 @@
 // ============ Вкладка «Прогресс» ============
-import { loadCourse, topicStatus } from '../content.js';
+import { loadCourse, topicStatus, findTopic } from '../content.js';
 import { data, getSetting } from '../storage.js';
 import { stats, today } from '../srs.js';
 import {
@@ -8,10 +8,13 @@ import {
 } from '../progress.js';
 import { plural } from '../session.js';
 import { examsSummaryHTML } from './exam.js';
+import { weakSummary, hardCards } from '../weak.js';
+import { phraseCount } from './practice.js';
+import { esc } from './util.js';
 
 const DAY_NAMES = ['пн', 'вт', 'ср', 'чт', 'пт', 'сб', 'вс'];
 
-export async function renderProgress(el) {
+export async function renderProgress(el, nav = {}) {
   const course = await loadCourse();
   const streak = currentStreak();
   const words = wordsKnown();
@@ -59,7 +62,10 @@ export async function renderProgress(el) {
       </div>
     </section>
 
+    ${await weakCardHTML()}
+
     ${await examsSummaryHTML()}`;
+  wireWeak(el, nav);
 }
 
 // Полоса A1 → A2 → B1 → B2 → C1 по числу слов
@@ -142,4 +148,59 @@ function phaseChart(ph) {
 
 function fmtDate(d, short = false) {
   return new Date(`${d}T12:00`).toLocaleDateString('ru-RU', short ? { day: 'numeric', month: 'short' } : { day: 'numeric', month: 'long', year: 'numeric' });
+}
+
+// ---------- Мои слабые места (weak.js) ----------
+// Что тренировать по каждому виду ошибок: kind для nav.train (практика, артикли) или null — только совет
+const TRAIN = { article: 'article', listening: 'listening', translation: 'translation' };
+
+async function weakCardHTML() {
+  const w = weakSummary(30);
+  const hard = hardCards(15);
+  const phrases = await phraseCount();
+  if (!w.total && !hard.length) {
+    return `
+    <section class="card">
+      <h2>🎯 Мои слабые места</h2>
+      <p class="muted">Пока ошибок почти нет. Здесь появится, на чём ты чаще всего спотыкаешься, — и тренировка как раз на это.</p>
+    </section>`;
+  }
+  const max = Math.max(1, ...w.kinds.map((k) => k.n));
+  const canTrain = (kind) => TRAIN[kind] && (kind === 'article' || phrases >= 3);
+  return `
+    <section class="card weak">
+      <h2>🎯 Мои слабые места</h2>
+      <p class="muted">Ошибки за последние 30 дней — сверху то, где их больше всего.</p>
+      ${hard.length ? `
+        <div class="weak-hard">
+          <div><b>🧠 Трудные слова: ${hard.length}</b><small>${hard.slice(0, 4).map((c) => esc(c.it)).join(', ')}${hard.length > 4 ? '…' : ''}</small></div>
+          <button class="btn small" data-train="hard">Тренировать</button>
+        </div>` : ''}
+      <ul class="weak-list">
+        ${w.kinds.map((k) => `
+          <li>
+            <div class="weak-row">
+              <span class="weak-name">${k.icon} ${esc(k.title)}</span>
+              <span class="weak-n">${k.n}</span>
+            </div>
+            <div class="weak-bar"><div style="width:${(k.n / max) * 100}%"></div></div>
+            <p class="weak-tip">${esc(k.tip)}</p>
+            ${k.kind === 'grammar' && w.grammar.length ? `
+              <div class="weak-topics">${w.grammar.slice(0, 3).map((g) => {
+                const t = findTopic(g.topicId);
+                return t ? `<button class="link-btn" data-grammar="${esc(t.id)}">${t.emoji} ${esc(t.grammar?.title || t.title)} · ${g.n}</button>` : '';
+              }).join('')}</div>` : ''}
+            ${canTrain(k.kind) ? `<button class="btn small" data-train="${TRAIN[k.kind]}">Тренировать</button>` : ''}
+          </li>`).join('')}
+      </ul>
+    </section>`;
+}
+
+function wireWeak(el, nav) {
+  el.querySelectorAll('[data-train]').forEach((b) => {
+    b.onclick = () => nav.train?.(b.dataset.train, b.dataset.train === 'hard' ? hardCards(15) : null);
+  });
+  el.querySelectorAll('[data-grammar]').forEach((b) => {
+    b.onclick = () => nav.grammar?.(b.dataset.grammar);
+  });
 }

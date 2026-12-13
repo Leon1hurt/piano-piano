@@ -1125,3 +1125,17 @@ button { font: inherit; color: inherit; }
 .joke { text-align: left; margin: 14px 0; padding: 12px 14px; border-radius: 16px; border: 2px dashed var(--line); }
 .joke-head { margin: 0 0 6px; font-weight: 800; color: var(--muted); }
 .joke-text { margin: 0 0 6px; white-space: pre-line; font-weight: 600; }
+
+/* ---------- Мои слабые места (Прогресс) ---------- */
+.weak-hard { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 2px solid var(--line); }
+.weak-hard b, .weak-hard small { display: block; }
+.weak-hard small { color: var(--muted); margin-top: 2px; }
+.weak-list { list-style: none; margin: 4px 0 0; padding: 0; }
+.weak-list li { padding: 12px 0; border-bottom: 2px solid var(--line); }
+.weak-list li:last-child { border-bottom: 0; padding-bottom: 0; }
+.weak-row { display: flex; justify-content: space-between; align-items: baseline; font-weight: 700; }
+.weak-n { color: var(--muted); }
+.weak-bar { height: 8px; margin: 6px 0 4px; border-radius: 4px; background: var(--line); overflow: hidden; }
+.weak-bar > div { height: 100%; border-radius: 4px; background: var(--tomato); }
+.weak-tip { margin: 4px 0 8px; color: var(--muted); font-size: 15px; }
+.weak-topics .link-btn { margin: 0 0 6px; text-align: left; font-size: 15px; }

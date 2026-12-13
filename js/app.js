@@ -41,7 +41,19 @@ const isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent);
 const tabs = {
   path: showPath,
   review: showReviewTab,
-  progress: () => renderProgress(screenEl),
+  progress: () => renderProgress(screenEl, {
+    // Кнопки из «Моих слабых мест»: тренировка и возврат на «Прогресс»
+    train(kind, cards) {
+      const back = () => showTab('progress');
+      app.classList.add('in-lesson');
+      animate();
+      if (kind === 'hard') renderReview(screenEl, cards, { close: back, finished: back });
+      else if (kind === 'article') renderArticles(screenEl, { count: 15, close: back });
+      else renderPractice(screenEl, { mode: kind, count: 10, close: back });
+      window.scrollTo(0, 0);
+    },
+    grammar: (topicId) => showGrammar(topicId, () => showTab('progress')),
+  }),
   settings: showSettings,
 };
 
@@ -380,15 +392,18 @@ async function showReviewTab() {
         : '<p>Здесь появится теория тем, которые ты начал проходить.</p>'}
     </section>`);
   screenEl.querySelectorAll('.grammar-index button').forEach((b) => {
-    b.onclick = () => {
-      showTopic(b.dataset.topic, () => showTab('review'));
-      const g = screenEl.querySelector('details.grammar');
-      if (g) { g.open = true; g.scrollIntoView({ block: 'start' }); window.scrollBy(0, -70); }
-    };
+    b.onclick = () => showGrammar(b.dataset.topic, () => showTab('review'));
   });
 
   const btn = screenEl.querySelector('#review-now');
   if (btn) btn.onclick = () => startReview(due);
+}
+
+/** Экран темы сразу с открытой теорией */
+function showGrammar(topicId, back) {
+  showTopic(topicId, back);
+  const g = screenEl.querySelector('details.grammar');
+  if (g) { g.open = true; g.scrollIntoView({ block: 'start' }); window.scrollBy(0, -70); }
 }
 
 function startReview(cards) {

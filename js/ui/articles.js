@@ -8,6 +8,7 @@
 // Жизней нет. Ошибся — слово вернётся в конце. Оценка — по первой попытке.
 import { sayButtons } from '../speech.js';
 import { logToday } from '../srs.js';
+import { noteAnswer } from '../weak.js';
 import { playCorrect, playWrong, playFinish } from '../sound.js';
 import { shuffle } from '../exercises.js';
 import { learnedWords } from './practice.js';
@@ -136,6 +137,7 @@ export async function renderArticles(el, { count = 15, close, finished = close }
 
   function answer(item, btn) {
     const ok = btn.dataset.a === item.art;
+    noteAnswer('article', ok, '');
     el.querySelectorAll('.art-btn').forEach((b) => {
       b.disabled = true;
       if (b.dataset.a === item.art) b.classList.add('right');

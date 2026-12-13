@@ -62,6 +62,7 @@ export function renderLesson(el, topicId, lessonIndex, { close, finished = close
 
   function startExercises() {
     queue = makeExercises(words, topic.grammar?.drills || []);
+    queue.forEach((ex) => (ex.topic = topicId)); // для «слабых мест»: в какой теме ошибка в грамматике
     lives = LIVES;
     done = 0;
     mistakes = 0;

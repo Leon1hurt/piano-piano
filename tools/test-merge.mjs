@@ -24,6 +24,7 @@ const iphone = {
   writing: { 'write/a1-01': { text: 'Mi chiamo Ivan, ho 30 anni.', t: 500 } }, // дописал на iPhone позже
   exams: { A1: { best: 0.82, last: { date: '2026-12-01', score: 0.6 }, t: 700 } }, // лучший результат — на iPhone
   log: { '2026-11-27': { learned: 6, reviewed: 0, session: true }, '2026-11-28': { learned: 0, reviewed: 20, session: false } },
+  weak: { '2026-11-28': { article: 2, g: { 'a1/09': 1 } } },
   settings: { sounds: false, plan: '2y' },
   settingsAt: 300,
   startDate: '2026-11-27',
@@ -46,6 +47,7 @@ const mac = {
   writing: { 'write/a1-01': { text: 'Mi chiamo Ivan.', t: 400 }, 'write/a1-02': { text: 'Abito a Mosca.', t: 300 } },
   exams: { A1: { best: 0.75, last: { date: '2026-12-02', score: 0.75 }, oral: '2026-12-02', t: 800 } }, // устный сдан на Mac
   log: { '2026-11-28': { learned: 4, reviewed: 10, listened: 3, translated: 2, read: 1, dialogs: 1, written: 1, spoken: 2, session: true } },
+  weak: { '2026-11-28': { article: 1, accents: 3, g: { 'a1/09': 2, 'a1/13': 1 } }, '2026-11-29': { spelling: 1 } },
   settings: { sounds: true, plan: '1y' },
   settingsAt: 100,
   startDate: '2026-11-28',
@@ -60,8 +62,9 @@ assert.ok(m.srs['a0/01|grazie'] && m.srs['a0/03|io'], 'карточки с об�
 assert.ok(!m.srs['my|la spiaggia'], 'удалённое слово не воскресает (карточка)');
 assert.deepEqual(m.myWords.map((w) => w.it), ['il gelato'], 'удалённое слово не воскресает (список)');
 assert.ok(m.srs['my|il gelato'], 'новое слово с Mac на месте');
-assert.deepEqual(m.log['2026-11-28'], { learned: 4, reviewed: 20, listened: 3, translated: 2, read: 1, dialogs: 1, written: 1, spoken: 2, session: true }, 'дневник — максимум');
+assert.deepEqual(m.log['2026-11-28'], { learned: 4, reviewed: 20, listened: 3, translated: 2, read: 1, dialogs: 1, written: 1, spoken: 2, articles: 0, session: true }, 'дневник — максимум');
 assert.ok(m.log['2026-11-27'], 'день с iPhone не потерялся');
+assert.deepEqual(m.weak, { '2026-11-28': { article: 2, accents: 3, g: { 'a1/09': 2, 'a1/13': 1 } }, '2026-11-29': { spelling: 1 } }, 'слабые места — максимум по дню и виду');
 assert.deepEqual(m.settings, { sounds: false, plan: '2y' }, 'настройки — более свежие (iPhone)');
 assert.equal(m.writing['write/a1-01'].text, 'Mi chiamo Ivan, ho 30 anni.', 'письмо — более свежий черновик');
 assert.ok(m.writing['write/a1-02'], 'письмо с Mac не потерялось');
