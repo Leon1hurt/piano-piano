@@ -42,7 +42,6 @@ export async function renderPairs(el, { count = 12, close, finished = close }) {
   const all = groups.flatMap((g) => g.pairs.map(([a, aRu, b, bRu]) => ({ g, a: { w: a, ru: aRu }, b: { w: b, ru: bRu } })));
   const queue = shuffle(all).slice(0, count).map((p) => ({ ...p, said: Math.random() < 0.5 ? 'a' : 'b' }));
   const total = queue.length;
-  const tried = new Set();
   const missed = [];
   let done = 0;
   let firstTry = 0;
@@ -86,8 +85,7 @@ export async function renderPairs(el, { count = 12, close, finished = close }) {
     });
     if (!ok) btn.classList.add('wrong');
     queue.shift();
-    const first = !tried.has(item);
-    tried.add(item);
+    const first = !item.retry; // повтор в конце — копия пары с пометкой retry
     if (ok) {
       done++;
       if (first) firstTry++;
@@ -96,7 +94,7 @@ export async function renderPairs(el, { count = 12, close, finished = close }) {
     } else {
       if (first) missed.push(item);
       playWrong();
-      queue.push({ ...item, said: Math.random() < 0.5 ? 'a' : 'b' }); // ещё раз в конце, слово — любое из двух
+      queue.push({ ...item, said: Math.random() < 0.5 ? 'a' : 'b', retry: true }); // ещё раз в конце, слово — любое из двух
     }
     el.querySelector('.bar > div').style.width = `${(done / total) * 100}%`;
     const both = `${item.a.w} — ${item.b.w}`;

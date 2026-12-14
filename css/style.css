@@ -1210,3 +1210,14 @@ button { font: inherit; color: inherit; }
 /* ---------- «Почему? Спросить Claude» ---------- */
 .why-btn { display: block; margin: 2px auto 10px; font-size: 15px; }
 .why-msg { text-align: center; margin: -4px 0 10px; font-size: 14px; }
+
+/* ---------- Мосты итальянский ↔ немецкий ---------- */
+.bridge-sec summary { cursor: pointer; list-style: none; }
+.bridge-sec summary::-webkit-details-marker { display: none; }
+.bridge-sec summary h2::after { content: ' ▾'; color: var(--muted); font-size: .8em; }
+.bridge-sec[open] summary h2::after { content: ' ▴'; }
+.bridge-list li div { line-height: 1.45; }
+.bridge-list small { display: block; color: var(--muted); margin-top: 4px; }
+.bridge-rule { border-top: 1px solid var(--line); padding: 10px 0 2px; }
+.bridge-rule p { margin: 4px 0; }
+.options.two { grid-template-columns: 1fr 1fr; }

@@ -24,6 +24,7 @@ import { renderWordOrderMenu, renderWordOrder } from './ui/wordorder.js';
 import { renderVerbs } from './ui/verbs.js';
 import { renderSearch } from './ui/search.js';
 import { renderPairs } from './ui/pairs.js';
+import { renderBridgesMenu, renderBridges } from './ui/bridges.js';
 import { isSilent, setSilent } from './silent.js';
 import './timer.js'; // считает минуты занятий
 import { wordsFileText, wordsFileName, importWords } from './wordfile.js';
@@ -371,8 +372,13 @@ async function showReviewTab() {
     <section class="card my-entry">
       <div><h2>🎙️ Shadowing</h2><p>Повторяй вслух сразу за диктором — для произношения и беглости</p></div>
       <button class="btn small" id="shadowing">Открыть</button>
+    </section>
+    <section class="card my-entry">
+      <div><h2>🌉 Мосты 🇮🇹 ↔ 🇩🇪</h2><p>Ложные друзья (caldo — горячий, kalt — холодный), разный род, похожие слова</p></div>
+      <button class="btn small" id="bridges">Открыть</button>
     </section>`);
   screenEl.querySelector('#shadowing').onclick = showShadowing;
+  screenEl.querySelector('#bridges').onclick = showBridges;
   screenEl.querySelector('#pairs').onclick = () => {
     app.classList.add('in-lesson');
     animate();
@@ -541,6 +547,21 @@ function showGrammar(topicId, back) {
 }
 
 /** Shadowing: список материалов → плеер */
+function showBridges() {
+  app.classList.remove('in-lesson');
+  animate();
+  renderBridgesMenu(screenEl, {
+    back: () => showTab('review'),
+    start: () => {
+      app.classList.add('in-lesson');
+      animate();
+      renderBridges(screenEl, { close: showBridges });
+      window.scrollTo(0, 0);
+    },
+  });
+  window.scrollTo(0, 0);
+}
+
 function showShadowing() {
   app.classList.remove('in-lesson');
   animate();
