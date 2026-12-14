@@ -48,9 +48,15 @@ function pickVoice() {
   );
 }
 
-/** Произнести текст на изучаемом языке. slow = true — медленно (🐢) */
-export function speak(text, slow = false) {
+let speakId = 0;
+
+/**
+ * Произнести текст на изучаемом языке. slow = true — медленно (🐢).
+ * onEnd — вызовется, когда фраза договорена (не вызовется, если её прервали другой фразой).
+ */
+export function speak(text, slow = false, onEnd = null) {
   if (!isSupported()) return false;
+  const id = ++speakId;
   synth.cancel(); // если что-то ещё звучит — останавливаем
   const clean = String(text).replace(/[—«»…]/g, ' ').replace(/\s+/g, ' ').trim();
   const u = new SpeechSynthesisUtterance(clean);
@@ -58,8 +64,15 @@ export function speak(text, slow = false) {
   const voice = pickVoice();
   if (voice) u.voice = voice;
   u.rate = slow ? RATE.slow : RATE.normal;
+  if (onEnd) u.onend = () => { if (id === speakId) onEnd(); };
   synth.speak(u);
   return true;
+}
+
+/** Остановить озвучку */
+export function stopSpeaking() {
+  speakId++;
+  if (isSupported()) synth.cancel();
 }
 
 export function setVoice(name) {

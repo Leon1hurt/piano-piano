@@ -1176,3 +1176,23 @@ button { font: inherit; color: inherit; }
 .pair-opt b, .pair-opt small { display: block; }
 .pair-opt b { font-size: 22px; }
 .pair-opt small { color: var(--muted); font-weight: 400; margin-top: 2px; }
+
+/* ---------- Shadowing ---------- */
+.shadow-list { list-style: none; margin: 8px 0 0; padding: 0; }
+.shadow-list button { display: grid; grid-template-columns: 34px 1fr; width: 100%; padding: 10px 0; border: 0; border-bottom: 2px solid var(--line); background: none; font: inherit; color: var(--text); text-align: left; cursor: pointer; }
+.shadow-list li:last-child button { border-bottom: 0; }
+.shadow-list span { grid-row: span 2; font-size: 24px; }
+.shadow-list small { color: var(--muted); }
+.shadow-card { text-align: center; min-height: 220px; display: flex; flex-direction: column; justify-content: center; }
+.shadow-pos { color: var(--muted); font-size: 14px; margin: 0; }
+.shadow-who { font-weight: 700; color: var(--muted); margin: 6px 0 0; min-height: 1em; }
+.shadow-line { font-size: 26px; font-weight: 800; margin: 10px 0 6px; line-height: 1.3; }
+.shadow-ru { color: var(--muted); margin: 0 0 12px; }
+.shadow-state { font-weight: 700; color: var(--sky); margin: 0; }
+.shadow-state.you { color: var(--tomato); }
+.shadow-controls { display: flex; justify-content: center; align-items: center; gap: 18px; margin: 18px 0 12px; }
+.shadow-controls .say-big { width: 64px; height: 64px; font-size: 26px; }
+.shadow-controls .say-big.main { width: 86px; height: 86px; font-size: 34px; }
+.shadow-toggles { display: flex; justify-content: center; gap: 10px; }
+.pill-btn { padding: 8px 14px; border-radius: 999px; border: 2px solid var(--line); background: var(--card); color: var(--text); font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; }
+.pill-btn.on { border-color: var(--sky); color: var(--sky); }

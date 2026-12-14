@@ -24,6 +24,7 @@ import { renderWordOrderMenu, renderWordOrder } from './ui/wordorder.js';
 import { renderVerbs } from './ui/verbs.js';
 import { renderSearch } from './ui/search.js';
 import { renderPairs } from './ui/pairs.js';
+import { renderShadowingMenu, renderShadowing } from './ui/shadowing.js';
 import { renderTopic } from './ui/topic.js';
 import { renderLesson } from './ui/lesson.js';
 import { renderReview } from './ui/review.js';
@@ -317,7 +318,12 @@ async function showReviewTab() {
     <section class="card my-entry">
       <div><h2>👂 Минимальные пары</h2><p>${LANG.code === 'de' ? 'Stadt или Staat? schon или schön?' : 'pala или palla? caro или carro?'} Тренировка слуха</p></div>
       <button class="btn small" id="pairs">12 пар</button>
+    </section>
+    <section class="card my-entry">
+      <div><h2>🎙️ Shadowing</h2><p>Повторяй вслух сразу за диктором — для произношения и беглости</p></div>
+      <button class="btn small" id="shadowing">Открыть</button>
     </section>`);
+  screenEl.querySelector('#shadowing').onclick = showShadowing;
   screenEl.querySelector('#pairs').onclick = () => {
     app.classList.add('in-lesson');
     animate();
@@ -483,6 +489,22 @@ function showGrammar(topicId, back) {
   showTopic(topicId, back);
   const g = screenEl.querySelector('details.grammar');
   if (g) { g.open = true; g.scrollIntoView({ block: 'start' }); window.scrollBy(0, -70); }
+}
+
+/** Shadowing: список материалов → плеер */
+function showShadowing() {
+  app.classList.remove('in-lesson');
+  animate();
+  renderShadowingMenu(screenEl, {
+    back: () => showTab('review'),
+    start: (set) => {
+      app.classList.add('in-lesson');
+      animate();
+      renderShadowing(screenEl, set, { close: showShadowing });
+      window.scrollTo(0, 0);
+    },
+  });
+  window.scrollTo(0, 0);
 }
 
 /** Поиск по словам */
