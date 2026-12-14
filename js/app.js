@@ -24,6 +24,7 @@ import { renderWordOrderMenu, renderWordOrder } from './ui/wordorder.js';
 import { renderVerbs } from './ui/verbs.js';
 import { renderSearch } from './ui/search.js';
 import { renderPairs } from './ui/pairs.js';
+import { isSilent, setSilent } from './silent.js';
 import { renderShadowingMenu, renderShadowing } from './ui/shadowing.js';
 import { renderTopic } from './ui/topic.js';
 import { renderLesson } from './ui/lesson.js';
@@ -85,6 +86,10 @@ function showSettings() {
         <span>Звуки за ответы<small>«динь» за правильный, низкий звук за ошибку</small></span>
         <input type="checkbox" class="switch" id="sounds" ${getSetting('sounds') ? 'checked' : ''}>
       </label>
+      <label class="setting">
+        <span>🔇 Без звука — сегодня<small>Без наушников: аудирование и говорение заменяются переводом. Завтра выключится сам</small></span>
+        <input type="checkbox" class="switch" id="silent" ${isSilent() ? 'checked' : ''}>
+      </label>
     </section>
     <section class="card">
       <h2>🎯 План к C1</h2>
@@ -108,6 +113,10 @@ function showSettings() {
       ${hasBackupBeforeImport() ? '<button class="link-btn" id="undo-import">↩︎ Вернуть прогресс, который был до загрузки</button>' : ''}
     </section>`;
   screenEl.querySelectorAll('#lang button').forEach((b) => (b.onclick = () => setLang(b.dataset.lang)));
+  screenEl.querySelector('#silent').onchange = (e) => {
+    setSilent(e.target.checked);
+    updateStreak();
+  };
   screenEl.querySelector('#sounds').onchange = (e) => {
     setSetting('sounds', e.target.checked);
     if (e.target.checked) playCorrect(); // сразу дать послушать
@@ -250,6 +259,7 @@ async function showPath() {
   on('#extra-lesson', () => showLesson(plan.lessons[0].topic.id, plan.lessons[0].index, () => showTab('path')));
   on('#extra-review', () => startReview(dueCards(80)));
   on('#quick-session', startQuick);
+  on('#silent-toggle', () => { setSilent(!isSilent()); updateStreak(); showPath(); });
 
   await renderPath(screenEl.querySelector('#map'), { openTopic: showTopic, openPhonetics: showPhonetics, openExam: showExam });
 }
@@ -669,6 +679,7 @@ function animate() {
 const streakBox = document.querySelector('.streak');
 
 function updateStreak() {
+  document.getElementById('silent-badge').hidden = !isSilent();
   const n = currentStreak();
   document.getElementById('streak-count').textContent = n;
   // Сегодня ещё не занимался — огонёк бледный, чтобы напомнить
@@ -710,6 +721,14 @@ langBtn.onclick = () => {
   const other = Object.values(LANGS).find((l) => l.code !== LANG.code);
   if (app.classList.contains('in-lesson')) return; // не посреди урока
   if (confirm(`Переключиться на язык «${other.name}» ${other.flag}?\nПрогресс каждого языка сохраняется отдельно.`)) setLang(other.code);
+};
+
+// Значок 🔇 в шапке: режим без звука включён — нажатие выключает
+document.getElementById('silent-badge').onclick = () => {
+  if (!confirm('Включить звук обратно? Аудирование и говорение снова будут в заданиях.')) return;
+  setSilent(false);
+  updateStreak();
+  if (!app.classList.contains('in-lesson')) showTab(currentTab);
 };
 
 // ---------- Старт ----------

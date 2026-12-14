@@ -2,6 +2,9 @@
 // Звуки не из файлов, а синтезируются прямо в браузере (Web Audio) — бесплатно и без загрузки.
 // Выключаются в настройках.
 import { getSetting } from './storage.js';
+import { isSilent } from './silent.js';
+
+const on = () => getSetting('sounds') && !isSilent();
 
 let ctx = null;
 
@@ -22,17 +25,17 @@ function tone(freq, start, duration, type = 'sine', volume = 0.15) {
 }
 
 export function playCorrect() {
-  if (!getSetting('sounds')) return;
+  if (!on()) return;
   tone(660, 0, 0.12);       // ми
   tone(880, 0.1, 0.22);     // ля — «динь-дон» вверх
 }
 
 export function playWrong() {
-  if (!getSetting('sounds')) return;
+  if (!on()) return;
   tone(196, 0, 0.25, 'triangle', 0.18); // низкий короткий звук
 }
 
 export function playFinish() {
-  if (!getSetting('sounds')) return;
+  if (!on()) return;
   [523, 659, 784, 1047].forEach((f, i) => tone(f, i * 0.11, 0.25)); // до-ми-соль-до
 }

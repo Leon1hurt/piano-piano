@@ -18,6 +18,7 @@ import { renderDialogue, nextDialogue } from './ui/dialogues.js';
 import { renderWriting, nextWriting } from './ui/writing.js';
 import { esc } from './ui/util.js';
 import { hardCards } from './weak.js';
+import { isSilent } from './silent.js';
 
 const PLANS = {
   weekday: { name: 'Будний день', reviews: 40, lessons: 1, listening: 5, translation: 3, speaking: 3, reading: false },
@@ -41,7 +42,14 @@ export async function planToday() {
   const dialogue = p.reading ? await nextDialogue() : null;
   const writing = p.reading ? await nextWriting() : null;
   const minutes = Math.round(reviews.length * 0.25 + lessons.length * 6 + listening * 0.7 + translation * 1 + speaking * 0.7 + (text ? 8 : 0) + (dialogue ? 8 : 0) + (writing ? 15 : 0));
-  return { kind, name: p.name, reviews, lessons, listening, translation, speaking, text, dialogue, writing, minutes, done: todayLog().session };
+  const plan = { kind, name: p.name, reviews, lessons, listening, translation, speaking, text, dialogue, writing, minutes, done: todayLog().session };
+  // 🔇 Без звука: аудирование и говорение не планируем — вместо них больше перевода
+  return isSilent() ? withoutSound(plan) : plan;
+}
+
+function withoutSound(plan) {
+  const translation = plan.translation + plan.listening + plan.speaking;
+  return { ...plan, listening: 0, speaking: 0, translation, silent: true };
 }
 
 /**
@@ -53,9 +61,10 @@ export async function planQuick() {
   let reviews = dueCards(12);
   if (!reviews.length) reviews = hardCards(8);
   const available = await phraseCount();
-  const listening = available >= 3 ? 2 : 0;
-  const translation = available >= 3 ? 1 : 0;
+  let listening = available >= 3 ? 2 : 0;
+  let translation = available >= 3 ? 1 : 0;
   const lessons = reviews.length ? [] : nextLessons(course, 1);
+  if (isSilent()) { translation += listening; listening = 0; } // 🔇 без звука — только перевод
   const minutes = Math.max(3, Math.round(reviews.length * 0.25 + lessons.length * 6 + listening * 0.7 + translation));
   return { quick: true, kind: 'quick', name: '5 минут', reviews, lessons, listening, translation, speaking: 0, text: null, dialogue: null, writing: null, minutes };
 }
@@ -208,9 +217,11 @@ export function sessionCardHTML(plan) {
         ${plan.minutes ? `<span class="muted">~${plan.minutes} мин</span>` : ''}
       </div>
       <h2>Занятие дня</h2>
+      ${plan.silent ? '<p class="muted">🔇 Без звука: аудирование и говорение сегодня заменены переводом.</p>' : ''}
       <ul class="session-parts">${parts.map((p) => `<li>${p}</li>`).join('')}</ul>
       ${plan.reviews.length || plan.lessons.length || plan.listening || plan.translation || plan.speaking || plan.text || plan.dialogue || plan.writing ? `<button class="btn" id="start-session">Начать занятие</button>
         <button class="link-btn" id="quick-session">⚡ Нет времени? Только 5 минут</button>` : ''}
+      <button class="link-btn small-link" id="silent-toggle">${plan.silent ? '🔈 Вернуть звук' : '🔇 Я без наушников'}</button>
     </section>`;
 }
 

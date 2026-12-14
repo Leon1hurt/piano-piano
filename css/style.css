@@ -1196,3 +1196,8 @@ button { font: inherit; color: inherit; }
 .shadow-toggles { display: flex; justify-content: center; gap: 10px; }
 .pill-btn { padding: 8px 14px; border-radius: 999px; border: 2px solid var(--line); background: var(--card); color: var(--text); font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; }
 .pill-btn.on { border-color: var(--sky); color: var(--sky); }
+
+/* ---------- Режим без звука ---------- */
+.silent-badge { border: 2px solid var(--line); background: var(--card); border-radius: 999px; padding: 4px 10px; font-size: 18px; cursor: pointer; }
+.silent-badge[hidden] { display: none; }
+.link-btn.small-link { font-size: 15px; margin-top: 8px; color: var(--muted); }

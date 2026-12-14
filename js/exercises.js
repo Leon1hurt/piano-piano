@@ -16,6 +16,7 @@
 import { LANG, getData } from './lang.js';
 import { checkAnswer, checkDictation, checkTranslation, normalize } from './check.js';
 import { noteAnswer } from './weak.js';
+import { silentSwap } from './silent.js';
 import { esc, genderHTML } from './ui/util.js';
 import { sayButtons } from './speech.js';
 import { canRecognize, canRecord, listen, scoreSpeech, startRecording, ERRORS, FATAL } from './voice.js';
@@ -76,6 +77,7 @@ export function shuffle(arr) {
 
 // ---------- Рисуем упражнение ----------
 export function renderExercise(el, ex, pool, api) {
+  ex = silentSwap(ex); // 🔇 без звука: диктант и говорение → перевод (silent.js)
   // Каждый ответ — ещё и в «Мои слабые места» (weak.js): там считаются ошибки по видам
   const done = (ok, info = {}) => {
     noteAnswer(ex.type, ok, info.note, ex.topic);
