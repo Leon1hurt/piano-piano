@@ -1146,3 +1146,9 @@ button { font: inherit; color: inherit; }
 .case-table th, .case-table td { padding: 6px; text-align: left; border-bottom: 1px solid var(--line); }
 .case-table th { color: var(--muted); font-size: 13px; }
 .case-table td { font-weight: 700; }
+
+/* ---------- Порядок слов ---------- */
+.wo-rule p { margin: 6px 0; }
+.wo-example { font-weight: 700; color: var(--sky); }
+.wo-rule .btn.small { margin-top: 6px; }
+.tile.fixed { display: inline-block; opacity: 0.6; cursor: default; }

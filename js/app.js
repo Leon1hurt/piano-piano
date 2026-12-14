@@ -20,6 +20,7 @@ import { renderPractice, phraseCount } from './ui/practice.js';
 import { renderArticles, articleCount } from './ui/articles.js';
 import { renderCases, caseCount } from './ui/cases.js';
 import { renderPlurals, pluralCount } from './ui/plurals.js';
+import { renderWordOrderMenu, renderWordOrder } from './ui/wordorder.js';
 import { renderTopic } from './ui/topic.js';
 import { renderLesson } from './ui/lesson.js';
 import { renderReview } from './ui/review.js';
@@ -53,6 +54,7 @@ const tabs = {
       else if (kind === 'article') renderArticles(screenEl, { count: 15, close: back });
       else if (kind === 'cases') renderCases(screenEl, { count: 15, close: back });
       else if (kind === 'plural') renderPlurals(screenEl, { count: 15, close: back });
+      else if (kind === 'order') renderWordOrder(screenEl, { close: back });
       else renderPractice(screenEl, { mode: kind, count: 10, close: back });
       window.scrollTo(0, 0);
     },
@@ -354,6 +356,14 @@ async function showReviewTab() {
       renderPlurals(screenEl, { count: 15, close: () => showTab('review') });
       window.scrollTo(0, 0);
     };
+
+    // Тренажёр порядка слов: собрать фразу из кусочков по 9 правилам
+    screenEl.insertAdjacentHTML('beforeend', `
+      <section class="card my-entry">
+        <div><h2>🔀 Порядок слов</h2><p>Глагол на 2-м месте, рамка, weil … в конце — 9 правил</p></div>
+        <button class="btn small" id="wordorder">Открыть</button>
+      </section>`);
+    screenEl.querySelector('#wordorder').onclick = showWordOrder;
   }
 
   // Чтение
@@ -440,6 +450,22 @@ function showGrammar(topicId, back) {
   showTopic(topicId, back);
   const g = screenEl.querySelector('details.grammar');
   if (g) { g.open = true; g.scrollIntoView({ block: 'start' }); window.scrollBy(0, -70); }
+}
+
+/** Порядок слов: список правил → тренировка по одному правилу или вперемешку */
+function showWordOrder() {
+  app.classList.remove('in-lesson');
+  animate();
+  renderWordOrderMenu(screenEl, {
+    back: () => showTab('review'),
+    start: (ruleId) => {
+      app.classList.add('in-lesson');
+      animate();
+      renderWordOrder(screenEl, { ruleId, close: showWordOrder });
+      window.scrollTo(0, 0);
+    },
+  });
+  window.scrollTo(0, 0);
 }
 
 function startReview(cards) {

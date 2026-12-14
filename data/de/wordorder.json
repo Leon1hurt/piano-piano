@@ -1,0 +1,390 @@
+{
+ "about": "Тренажёр порядка слов: части фразы через « | » в правильном порядке; alt — другие верные порядки; start — сколько первых частей уже стоят на месте; q — вопрос.",
+ "rules": [
+  {
+   "id": "v2",
+   "level": "A1",
+   "icon": "2️⃣",
+   "title": "Глагол — на 2-м месте",
+   "text": "В немецком спрягаемый глагол всегда стоит на втором месте. На первом — подлежащее или что-то другое (время, место, дополнение), но только что-то одно.",
+   "example": "Ich trinke jeden Morgen Kaffee. = Jeden Morgen trinke ich Kaffee.",
+   "sentences": [
+    {
+     "de": "ich | trinke | jeden Morgen | einen Kaffee",
+     "ru": "Я каждое утро пью кофе.",
+     "alt": [
+      "jeden Morgen | trinke | ich | einen Kaffee"
+     ]
+    },
+    {
+     "de": "meine Schwester | arbeitet | in einer Bank",
+     "ru": "Моя сестра работает в банке.",
+     "alt": [
+      "in einer Bank | arbeitet | meine Schwester"
+     ]
+    },
+    {
+     "de": "wir | lernen | seit Oktober | Deutsch",
+     "ru": "Мы учим немецкий с октября.",
+     "alt": [
+      "seit Oktober | lernen | wir | Deutsch",
+      "Deutsch | lernen | wir | seit Oktober"
+     ]
+    },
+    {
+     "de": "das Kind | spielt | im Garten",
+     "ru": "Ребёнок играет в саду.",
+     "alt": [
+      "im Garten | spielt | das Kind"
+     ]
+    },
+    {
+     "de": "Anna | kocht | heute | Spaghetti",
+     "ru": "Анна сегодня готовит спагетти.",
+     "alt": [
+      "heute | kocht | Anna | Spaghetti"
+     ]
+    },
+    {
+     "de": "mein Bruder | wohnt | jetzt | in Berlin",
+     "ru": "Мой брат сейчас живёт в Берлине.",
+     "alt": [
+      "jetzt | wohnt | mein Bruder | in Berlin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv",
+   "level": "A1",
+   "icon": "🔄",
+   "title": "Время впереди — глагол всё равно второй",
+   "text": "Если предложение начинается со времени или места, глагол остаётся на 2-м месте, а подлежащее встаёт после него. По-русски «Завтра я еду», по-немецки «Завтра еду я».",
+   "example": "Morgen fahre ich nach Hamburg.",
+   "sentences": [
+    {
+     "de": "morgen | fahre | ich | nach Hamburg",
+     "ru": "Завтра я еду в Гамбург.",
+     "start": 1
+    },
+    {
+     "de": "am Wochenende | schlafen | wir | lange",
+     "ru": "В выходные мы долго спим.",
+     "start": 1
+    },
+    {
+     "de": "im Sommer | ist | es | sehr heiß",
+     "ru": "Летом очень жарко.",
+     "start": 1
+    },
+    {
+     "de": "dann | gehen | wir | ins Kino",
+     "ru": "Потом мы идём в кино.",
+     "start": 1
+    },
+    {
+     "de": "heute Abend | kocht | mein Mann",
+     "ru": "Сегодня вечером готовит мой муж.",
+     "start": 1
+    },
+    {
+     "de": "in Italien | isst | man | viel Pasta",
+     "ru": "В Италии едят много пасты.",
+     "start": 1
+    }
+   ]
+  },
+  {
+   "id": "wq",
+   "level": "A1",
+   "icon": "❓",
+   "title": "Вопрос с вопросительным словом",
+   "text": "Вопросительное слово — первое, глагол — второй, потом подлежащее.",
+   "example": "Wo wohnst du?",
+   "sentences": [
+    {
+     "de": "wo | wohnst | du",
+     "ru": "Где ты живёшь?",
+     "q": true
+    },
+    {
+     "de": "was | machst | du | am Wochenende",
+     "ru": "Что ты делаешь в выходные?",
+     "q": true
+    },
+    {
+     "de": "wann | beginnt | der Film",
+     "ru": "Когда начинается фильм?",
+     "q": true
+    },
+    {
+     "de": "woher | kommt | Ihr Kollege",
+     "ru": "Откуда ваш коллега?",
+     "q": true
+    },
+    {
+     "de": "wie viel | kostet | das Ticket",
+     "ru": "Сколько стоит билет?",
+     "q": true
+    },
+    {
+     "de": "warum | lernst | du | Deutsch",
+     "ru": "Почему ты учишь немецкий?",
+     "q": true
+    }
+   ]
+  },
+  {
+   "id": "yn",
+   "level": "A1",
+   "icon": "🙋",
+   "title": "Вопрос «да или нет»",
+   "text": "Если вопросительного слова нет, глагол встаёт на первое место. Интонации, как в русском, мало — порядок слов показывает, что это вопрос.",
+   "example": "Hast du Zeit?",
+   "sentences": [
+    {
+     "de": "hast | du | Zeit",
+     "ru": "У тебя есть время?",
+     "q": true
+    },
+    {
+     "de": "kommst | du | heute | zur Party",
+     "ru": "Ты придёшь сегодня на вечеринку?",
+     "q": true
+    },
+    {
+     "de": "sprechen | Sie | Englisch",
+     "ru": "Вы говорите по-английски?",
+     "q": true
+    },
+    {
+     "de": "ist | das | dein Auto",
+     "ru": "Это твоя машина?",
+     "q": true
+    },
+    {
+     "de": "wohnt | Maria | noch | in Wien",
+     "ru": "Мария всё ещё живёт в Вене?",
+     "q": true
+    },
+    {
+     "de": "trinkst | du | lieber | Tee",
+     "ru": "Ты больше любишь чай?",
+     "q": true
+    }
+   ]
+  },
+  {
+   "id": "modal",
+   "level": "A1",
+   "icon": "💪",
+   "title": "Модальный глагол + инфинитив в конце",
+   "text": "Модальный глагол (können, müssen, wollen, möchten, dürfen, sollen) — на 2-м месте, а второй глагол в неопределённой форме уходит в самый конец. Получается «рамка».",
+   "example": "Ich muss heute arbeiten.",
+   "sentences": [
+    {
+     "de": "ich | muss | heute | arbeiten",
+     "ru": "Мне сегодня нужно работать.",
+     "alt": [
+      "heute | muss | ich | arbeiten"
+     ]
+    },
+    {
+     "de": "kannst | du | mir | helfen",
+     "ru": "Ты можешь мне помочь?",
+     "q": true
+    },
+    {
+     "de": "wir | wollen | im Sommer | nach Italien | fahren",
+     "ru": "Летом мы хотим поехать в Италию.",
+     "alt": [
+      "im Sommer | wollen | wir | nach Italien | fahren"
+     ]
+    },
+    {
+     "de": "hier | darf | man | nicht | rauchen",
+     "ru": "Здесь нельзя курить.",
+     "start": 1
+    },
+    {
+     "de": "ich | möchte | einen Kaffee | bestellen",
+     "ru": "Я хотел бы заказать кофе."
+    },
+    {
+     "de": "du | sollst | mehr Wasser | trinken",
+     "ru": "Тебе надо пить больше воды."
+    }
+   ]
+  },
+  {
+   "id": "perf",
+   "level": "A2",
+   "icon": "⏪",
+   "title": "Perfekt: причастие в конце",
+   "text": "В прошедшем времени haben или sein стоит на 2-м месте, а причастие (gemacht, gefahren) — в самом конце.",
+   "example": "Ich habe gestern einen Film gesehen.",
+   "sentences": [
+    {
+     "de": "ich | habe | gestern | einen Film | gesehen",
+     "ru": "Вчера я посмотрел фильм.",
+     "alt": [
+      "gestern | habe | ich | einen Film | gesehen"
+     ]
+    },
+    {
+     "de": "wir | sind | nach Wien | gefahren",
+     "ru": "Мы поехали в Вену."
+    },
+    {
+     "de": "hast | du | schon | gegessen",
+     "ru": "Ты уже поел?",
+     "q": true
+    },
+    {
+     "de": "sie | ist | um sieben Uhr | aufgestanden",
+     "ru": "Она встала в семь часов.",
+     "alt": [
+      "um sieben Uhr | ist | sie | aufgestanden"
+     ]
+    },
+    {
+     "de": "was | hast | du | am Wochenende | gemacht",
+     "ru": "Что ты делал в выходные?",
+     "q": true
+    },
+    {
+     "de": "mein Opa | hat | viele Bücher | gelesen",
+     "ru": "Мой дедушка прочитал много книг."
+    }
+   ]
+  },
+  {
+   "id": "sep",
+   "level": "A1",
+   "icon": "✂️",
+   "title": "Отделяемая приставка — в конец",
+   "text": "У глаголов вроде anrufen, aufstehen, einkaufen приставка отрывается и уходит в конец предложения: ich rufe dich an.",
+   "example": "Der Zug kommt um acht Uhr an.",
+   "sentences": [
+    {
+     "de": "der Zug | kommt | um acht Uhr | an",
+     "ru": "Поезд прибывает в восемь часов.",
+     "alt": [
+      "um acht Uhr | kommt | der Zug | an"
+     ]
+    },
+    {
+     "de": "ich | stehe | jeden Tag | um sechs | auf",
+     "ru": "Я встаю каждый день в шесть.",
+     "alt": [
+      "jeden Tag | stehe | ich | um sechs | auf"
+     ]
+    },
+    {
+     "de": "rufst | du | mich | morgen | an",
+     "ru": "Ты позвонишь мне завтра?",
+     "q": true
+    },
+    {
+     "de": "wir | kaufen | im Supermarkt | ein",
+     "ru": "Мы делаем покупки в супермаркете.",
+     "alt": [
+      "im Supermarkt | kaufen | wir | ein"
+     ]
+    },
+    {
+     "de": "der Film | fängt | um 20 Uhr | an",
+     "ru": "Фильм начинается в 20 часов.",
+     "alt": [
+      "um 20 Uhr | fängt | der Film | an"
+     ]
+    },
+    {
+     "de": "kommst | du | heute Abend | mit",
+     "ru": "Пойдёшь сегодня вечером с нами?",
+     "q": true
+    }
+   ]
+  },
+  {
+   "id": "sub",
+   "level": "A2",
+   "icon": "🔚",
+   "title": "weil, dass, wenn — глагол в самый конец",
+   "text": "После weil (потому что), dass (что), wenn (если, когда) глагол уходит в конец придаточного. Если глаголов два, спрягаемый — самый последний: …, weil er lange gearbeitet hat.",
+   "example": "Ich bleibe zu Hause, weil ich krank bin.",
+   "sentences": [
+    {
+     "de": "ich bleibe zu Hause, | weil | ich | krank | bin",
+     "ru": "Я остаюсь дома, потому что я болен.",
+     "start": 2
+    },
+    {
+     "de": "ich glaube, | dass | er | morgen | kommt",
+     "ru": "Я думаю, что он придёт завтра.",
+     "start": 2
+    },
+    {
+     "de": "ich gehe ins Kino, | wenn | ich | Zeit | habe",
+     "ru": "Я пойду в кино, если у меня будет время.",
+     "start": 2
+    },
+    {
+     "de": "sie lernt Deutsch, | weil | sie | in Wien | arbeiten | möchte",
+     "ru": "Она учит немецкий, потому что хочет работать в Вене.",
+     "start": 2
+    },
+    {
+     "de": "ich weiß, | dass | du | recht | hast",
+     "ru": "Я знаю, что ты прав.",
+     "start": 2
+    },
+    {
+     "de": "er ist müde, | weil | er | lange | gearbeitet | hat",
+     "ru": "Он устал, потому что долго работал.",
+     "start": 2
+    }
+   ]
+  },
+  {
+   "id": "tkml",
+   "level": "A2",
+   "icon": "🧭",
+   "title": "Когда → почему → как → где (TeKaMoLo)",
+   "text": "Если в предложении несколько обстоятельств, обычный порядок такой: время (temporal) → причина (kausal) → способ (modal) → место (lokal). Запомни: Te-Ka-Mo-Lo.",
+   "example": "Ich fahre morgen mit dem Zug nach München.",
+   "sentences": [
+    {
+     "de": "ich | fahre | morgen | mit dem Zug | nach München",
+     "ru": "Завтра я еду на поезде в Мюнхен.",
+     "start": 2
+    },
+    {
+     "de": "wir | gehen | heute | zu Fuß | zur Arbeit",
+     "ru": "Сегодня мы идём на работу пешком.",
+     "start": 2
+    },
+    {
+     "de": "sie | fliegt | im Mai | mit ihrer Familie | nach Spanien",
+     "ru": "В мае она летит с семьёй в Испанию.",
+     "start": 2
+    },
+    {
+     "de": "er | bleibt | heute | wegen der Erkältung | zu Hause",
+     "ru": "Сегодня он из-за простуды остаётся дома.",
+     "start": 2
+    },
+    {
+     "de": "ich | fahre | jeden Tag | mit dem Fahrrad | ins Büro",
+     "ru": "Я каждый день езжу в офис на велосипеде.",
+     "start": 2
+    },
+    {
+     "de": "wir | essen | am Sonntag | gemütlich | im Garten",
+     "ru": "В воскресенье мы спокойно обедаем в саду.",
+     "start": 2
+    }
+   ]
+  }
+ ]
+}

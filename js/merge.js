@@ -121,6 +121,7 @@ function mergeLog(a = {}, b = {}) {
       articles: Math.max(x.articles || 0, y.articles || 0),
       cases: Math.max(x.cases || 0, y.cases || 0),
       plurals: Math.max(x.plurals || 0, y.plurals || 0),
+      wordorder: Math.max(x.wordorder || 0, y.wordorder || 0),
       session: Boolean(x.session || y.session),
     };
   }

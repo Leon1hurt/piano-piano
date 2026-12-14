@@ -17,6 +17,7 @@ export const KINDS = {
   article: { icon: '🎨', title: 'Артикли', tip: DE ? 'Учи слово сразу с артиклем и смотри на цвет: der синий, die красный, das зелёный.' : 'Учи слово сразу с артиклем: il pane, la casa, lo zaino.' },
   cases: { icon: '🧩', title: 'Падежи', tip: 'Akkusativ: der → den. Dativ: der/das → dem, die → der. После mit и von — всегда Dativ.' },
   plural: { icon: '📚', title: 'Множественное число', tip: 'die → -(e)n, der → чаще -e, короткие das → -er с умлаутом. Учи мн. ч. вместе со словом: der Tisch, die Tische.' },
+  order: { icon: '🔀', title: 'Порядок слов', tip: 'Глагол — на 2-м месте. Второй глагол, причастие и приставка — в конец. После weil, dass, wenn — глагол в самый конец.' },
   grammar: { icon: '📘', title: 'Грамматика', tip: 'Перечитай теорию темы и сделай упражнения ещё раз.' },
   listening: { icon: '🎧', title: 'На слух', tip: 'Слушай фразы медленно (🐢), а потом обычной скоростью.' },
   translation: { icon: '✍️', title: 'Перевод с русского', tip: 'Сначала вспомни глагол и поставь его на место, потом остальное.' },
@@ -59,6 +60,7 @@ export function noteAnswer(type, ok, note, topicId) {
   if (!ok && type === 'article') kinds.add('article');
   if (!ok && type === 'case') kinds.add('cases');
   if (!ok && type === 'plural') kinds.add('plural');
+  if (!ok && type === 'order') kinds.add('order');
   if (!kinds.size) return;
   for (const k of kinds) bump(k, topicId);
   trim();
@@ -87,7 +89,7 @@ export function weakSummary(days = 30) {
     }
   }
   const kinds = Object.keys(KINDS)
-    .filter((k) => sums[k] && (DE || !['caps', 'cases', 'plural'].includes(k)))
+    .filter((k) => sums[k] && (DE || !['caps', 'cases', 'plural', 'order'].includes(k)))
     .map((k) => ({ kind: k, n: sums[k], ...KINDS[k] }))
     .sort((a, b) => b.n - a.n);
   const grammar = Object.entries(g).map(([topicId, n]) => ({ topicId, n })).sort((a, b) => b.n - a.n);
