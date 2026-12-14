@@ -1206,3 +1206,7 @@ button { font: inherit; color: inherit; }
 .minutes-chart .fc-col .fc-bar { background: var(--sky); }
 .minutes-chart .fc-col .fc-bar.today { background: var(--basil); }
 .day-minutes { margin: 6px 0; }
+
+/* ---------- «Почему? Спросить Claude» ---------- */
+.why-btn { display: block; margin: 2px auto 10px; font-size: 15px; }
+.why-msg { text-align: center; margin: -4px 0 10px; font-size: 14px; }
