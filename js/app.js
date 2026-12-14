@@ -19,6 +19,7 @@ import { renderExamIntro, runExam, renderOral } from './ui/exam.js';
 import { renderPractice, phraseCount } from './ui/practice.js';
 import { renderArticles, articleCount } from './ui/articles.js';
 import { renderCases, caseCount } from './ui/cases.js';
+import { renderPlurals, pluralCount } from './ui/plurals.js';
 import { renderTopic } from './ui/topic.js';
 import { renderLesson } from './ui/lesson.js';
 import { renderReview } from './ui/review.js';
@@ -51,6 +52,7 @@ const tabs = {
       if (kind === 'hard') renderReview(screenEl, cards, { close: back, finished: back });
       else if (kind === 'article') renderArticles(screenEl, { count: 15, close: back });
       else if (kind === 'cases') renderCases(screenEl, { count: 15, close: back });
+      else if (kind === 'plural') renderPlurals(screenEl, { count: 15, close: back });
       else renderPractice(screenEl, { mode: kind, count: 10, close: back });
       window.scrollTo(0, 0);
     },
@@ -334,6 +336,22 @@ async function showReviewTab() {
       app.classList.add('in-lesson');
       animate();
       renderCases(screenEl, { count: 15, close: () => showTab('review') });
+      window.scrollTo(0, 0);
+    };
+
+    // Тренажёр множественного числа: der Tisch → die Tische
+    const plNouns = await pluralCount();
+    const plReady = plNouns >= 5;
+    screenEl.insertAdjacentHTML('beforeend', `
+      <section class="card my-entry">
+        <div><h2>📚 Множественное число</h2><p>${plReady ? `der Tisch → die Tische · слов: ${plNouns}` : 'Появится после первых уроков с существительными'}</p></div>
+        ${plReady ? '<button class="btn small" id="plurals">15 слов</button>' : ''}
+      </section>`);
+    const plBtn = screenEl.querySelector('#plurals');
+    if (plBtn) plBtn.onclick = () => {
+      app.classList.add('in-lesson');
+      animate();
+      renderPlurals(screenEl, { count: 15, close: () => showTab('review') });
       window.scrollTo(0, 0);
     };
   }
