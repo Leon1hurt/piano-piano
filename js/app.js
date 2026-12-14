@@ -26,6 +26,7 @@ import { renderSearch } from './ui/search.js';
 import { renderPairs } from './ui/pairs.js';
 import { isSilent, setSilent } from './silent.js';
 import './timer.js'; // считает минуты занятий
+import { wordsFileText, wordsFileName, importWords } from './wordfile.js';
 import { renderShadowingMenu, renderShadowing } from './ui/shadowing.js';
 import { renderTopic } from './ui/topic.js';
 import { renderLesson } from './ui/lesson.js';
@@ -112,6 +113,14 @@ function showSettings() {
       <button class="btn secondary" id="import">Загрузить из файла</button>
       <input type="file" id="import-file" accept="application/json,.json" hidden>
       ${hasBackupBeforeImport() ? '<button class="link-btn" id="undo-import">↩︎ Вернуть прогресс, который был до загрузки</button>' : ''}
+    </section>
+    <section class="card">
+      <h2>📤 Слова: Anki и таблицы</h2>
+      <p>Выгрузи все слова из повторения в файл — его открывают Anki (Файл → Импорт), Numbers и Excel.</p>
+      <button class="btn" id="words-export">Выгрузить слова</button>
+      <p style="margin-top:14px">Или загрузи свою таблицу: в каждой строке <b>слово</b>, <b>перевод</b> и, если есть, пример и его перевод — через табуляцию, «;» или «,». Слова попадут в «Мои слова» и в повторение.</p>
+      <button class="btn secondary" id="words-import">Загрузить слова из файла</button>
+      <input type="file" id="words-file" accept=".txt,.csv,.tsv,text/plain,text/csv" hidden>
     </section>`;
   screenEl.querySelectorAll('#lang button').forEach((b) => (b.onclick = () => setLang(b.dataset.lang)));
   screenEl.querySelector('#silent').onchange = (e) => {
@@ -132,6 +141,18 @@ function showSettings() {
   renderSyncCard(screenEl.querySelector('#sync-card'), { toast });
   renderPushCard(screenEl.querySelector('#push-card'), { toast });
   screenEl.querySelector('#export').onclick = saveBackup;
+  screenEl.querySelector('#words-export').onclick = exportWords;
+  const wordsFile = screenEl.querySelector('#words-file');
+  screenEl.querySelector('#words-import').onclick = () => wordsFile.click();
+  wordsFile.onchange = async () => {
+    const f = wordsFile.files[0];
+    if (!f) return;
+    const r = importWords(await f.text());
+    alert(r.added
+      ? `✅ Добавлено слов: ${r.added}${r.dup ? `\nУже были: ${r.dup}` : ''}${r.skipped ? `\nПропущено строк без перевода: ${r.skipped}` : ''}\n\nОни в «Повтор» → «Мои слова».`
+      : `Ничего не добавлено.${r.dup ? ` Все ${r.dup} уже есть в твоих словах.` : ' Проверь, что в каждой строке есть слово и перевод.'}`);
+    wordsFile.value = '';
+  };
   const fileInput = screenEl.querySelector('#import-file');
   screenEl.querySelector('#import').onclick = () => fileInput.click();
   fileInput.onchange = () => loadBackup(fileInput.files[0]);
@@ -139,6 +160,23 @@ function showSettings() {
   if (undo) undo.onclick = () => {
     if (confirm('Вернуть прогресс, который был до загрузки файла?')) { undoImport(); location.reload(); }
   };
+}
+
+// Выгрузить слова для Anki / таблиц: на iPhone — через «Поделиться», на Mac — в «Загрузки»
+async function exportWords() {
+  const { text, count } = await wordsFileText();
+  if (!count) return toast('Пока нет слов в повторении');
+  const file = new File([text], wordsFileName(), { type: 'text/plain' });
+  if (navigator.canShare?.({ files: [file] }) && isIOS) {
+    try {
+      await navigator.share({ files: [file], title: `Aeterna ${LANG.flag} — ${count} слов` });
+    } catch (err) {
+      if (err.name !== 'AbortError') downloadFile(file);
+    }
+  } else {
+    downloadFile(file);
+    toast(`📤 ${count} слов — файл в «Загрузках»`);
+  }
 }
 
 // Сохранить копию: на iPhone — через «Поделиться» (там есть «Сохранить в Файлы»), на Mac — обычная загрузка файла
