@@ -3,6 +3,8 @@
 //   будни    (35–40 мин): повторение до 40 слов + 1 новый урок + аудирование 5 фраз + перевод 3 фразы + говорение 3 фразы
 //   выходные (1,5–2 ч):   повторение до 80 слов + 3 новых урока + аудирование 10 фраз + перевод 6 фраз + говорение 5 фраз + 1 текст + 1 диалог + 1 письмо
 // Сначала всегда повторение (пока свежая голова), потом новое, в конце — аудирование, перевод и чтение того, что уже знакомо.
+// «⚡ 5 минут» (planQuick) — когда времени нет совсем: немного повторения и пара фраз. «Занятие дня» оно не закрывает,
+// но серию дней продлевает (как любое занятие).
 import { LANG } from './lang.js';
 import { loadCourse } from './content.js';
 import { lessonsDone } from './storage.js';
@@ -15,6 +17,7 @@ import { renderText, nextText } from './ui/reading.js';
 import { renderDialogue, nextDialogue } from './ui/dialogues.js';
 import { renderWriting, nextWriting } from './ui/writing.js';
 import { esc } from './ui/util.js';
+import { hardCards } from './weak.js';
 
 const PLANS = {
   weekday: { name: 'Будний день', reviews: 40, lessons: 1, listening: 5, translation: 3, speaking: 3, reading: false },
@@ -39,6 +42,22 @@ export async function planToday() {
   const writing = p.reading ? await nextWriting() : null;
   const minutes = Math.round(reviews.length * 0.25 + lessons.length * 6 + listening * 0.7 + translation * 1 + speaking * 0.7 + (text ? 8 : 0) + (dialogue ? 8 : 0) + (writing ? 15 : 0));
   return { kind, name: p.name, reviews, lessons, listening, translation, speaking, text, dialogue, writing, minutes, done: todayLog().session };
+}
+
+/**
+ * План «5 минут»: до 12 слов на повторение (если повторять нечего — трудные слова),
+ * 2 фразы на слух и 1 перевод. Если нет ни того, ни другого — один новый урок.
+ */
+export async function planQuick() {
+  const course = await loadCourse();
+  let reviews = dueCards(12);
+  if (!reviews.length) reviews = hardCards(8);
+  const available = await phraseCount();
+  const listening = available >= 3 ? 2 : 0;
+  const translation = available >= 3 ? 1 : 0;
+  const lessons = reviews.length ? [] : nextLessons(course, 1);
+  const minutes = Math.max(3, Math.round(reviews.length * 0.25 + lessons.length * 6 + listening * 0.7 + translation));
+  return { quick: true, kind: 'quick', name: '5 минут', reviews, lessons, listening, translation, speaking: 0, text: null, dialogue: null, writing: null, minutes };
 }
 
 /** Следующие n уроков по порядку курса (могут перейти в следующую тему) */
@@ -85,6 +104,7 @@ export function runSession(el, plan, { exit, onStep }) {
   }
 
   function summary() {
+    if (plan.quick) return quickSummary();
     logToday('session', true);
     const log = todayLog();
     el.innerHTML = `
@@ -106,6 +126,19 @@ export function runSession(el, plan, { exit, onStep }) {
       <div class="confetti" aria-hidden="true">${'<i></i>'.repeat(24)}</div>`;
     el.querySelector('#home').onclick = exit;
     showJoke(el);
+  }
+
+  function quickSummary() {
+    el.innerHTML = `
+      <section class="card hero finish">
+        <div class="big">⚡</div>
+        <h2>5 минут — готово!</h2>
+        ${streakHTML()}
+        <p>Маленький шаг — тоже шаг. Серия продолжается.</p>
+        <p class="muted" style="margin-top:10px">Будет время — загляни в «Занятие дня».</p>
+        <button class="btn" id="home">На главную</button>
+      </section>`;
+    el.querySelector('#home').onclick = exit;
   }
 
   run(0);
@@ -152,6 +185,7 @@ export function sessionCardHTML(plan) {
         <p>Можно отдохнуть, а можно ещё немного:</p>
         ${plan.lessons.length ? `<button class="btn" id="extra-lesson">Ещё один урок</button>` : ''}
         ${plan.reviews.length ? `<button class="btn secondary" id="extra-review">Повторить ${plan.reviews.length} слов</button>` : ''}
+        <button class="link-btn" id="quick-session">⚡ Ещё 5 минут</button>
       </section>`;
   }
   const parts = [];
@@ -175,7 +209,8 @@ export function sessionCardHTML(plan) {
       </div>
       <h2>Занятие дня</h2>
       <ul class="session-parts">${parts.map((p) => `<li>${p}</li>`).join('')}</ul>
-      ${plan.reviews.length || plan.lessons.length || plan.listening || plan.translation || plan.speaking || plan.text || plan.dialogue || plan.writing ? `<button class="btn" id="start-session">Начать занятие</button>` : ''}
+      ${plan.reviews.length || plan.lessons.length || plan.listening || plan.translation || plan.speaking || plan.text || plan.dialogue || plan.writing ? `<button class="btn" id="start-session">Начать занятие</button>
+        <button class="link-btn" id="quick-session">⚡ Нет времени? Только 5 минут</button>` : ''}
     </section>`;
 }
 

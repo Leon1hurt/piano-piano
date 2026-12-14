@@ -8,7 +8,7 @@ import { esc } from './ui/util.js';
 import { currentStreak, studiedToday, streakAtRisk, PLANS, planId } from './progress.js';
 import { renderProgress } from './ui/progress.js';
 import { dueCards, forecast, stats, addDays, today } from './srs.js';
-import { planToday, runSession, sessionCardHTML, plural } from './session.js';
+import { planToday, planQuick, runSession, sessionCardHTML, plural } from './session.js';
 import { renderPath } from './ui/path.js';
 import { renderPhonetics, renderPhonLesson } from './ui/phonetics.js';
 import { renderTexts, renderText, textsList } from './ui/reading.js';
@@ -225,7 +225,7 @@ function showTab(name) {
   animate();
   window.scrollTo(0, 0);
   updateStreak();
-  tabs[name]();
+  return tabs[name](); // промис: дождаться, пока вкладка нарисуется (нужно для ссылок #quick и #repeat)
 }
 
 document.querySelectorAll('.tab').forEach((t) => (t.onclick = () => showTab(t.dataset.tab)));
@@ -246,6 +246,7 @@ async function showPath() {
   });
   on('#extra-lesson', () => showLesson(plan.lessons[0].topic.id, plan.lessons[0].index, () => showTab('path')));
   on('#extra-review', () => startReview(dueCards(80)));
+  on('#quick-session', startQuick);
 
   await renderPath(screenEl.querySelector('#map'), { openTopic: showTopic, openPhonetics: showPhonetics, openExam: showExam });
 }
@@ -469,6 +470,13 @@ function showGrammar(topicId, back) {
   if (g) { g.open = true; g.scrollIntoView({ block: 'start' }); window.scrollBy(0, -70); }
 }
 
+/** «⚡ 5 минут»: короткое занятие, когда нет времени */
+async function startQuick() {
+  const plan = await planQuick();
+  app.classList.add('in-lesson');
+  runSession(screenEl, plan, { exit: () => showTab('path'), onStep: animate });
+}
+
 /** Порядок слов: список правил → тренировка по одному правилу или вперемешку */
 function showWordOrder() {
   app.classList.remove('in-lesson');
@@ -663,7 +671,17 @@ langBtn.onclick = () => {
 // ---------- Старт ----------
 history.scrollRestoration = 'manual'; // при открытии всегда начинаем сверху
 updateStreak();
-showTab(location.hash.slice(1));
+// Ссылки-ярлыки (например, для «Команд» на iPhone):
+//   #quick  — сразу «⚡ 5 минут»,  #repeat — сразу повторение слов, которые пора повторить
+const start = location.hash.slice(1);
+if (start === 'quick') {
+  showTab('path').then(startQuick);
+} else if (start === 'repeat') {
+  showTab('review').then(() => {
+    const due = dueCards(80);
+    if (due.length) startReview(due);
+  });
+} else showTab(start);
 // Если приложение открыто долго (например, с вечера до утра) — обновляем при возвращении
 document.addEventListener('visibilitychange', () => { if (!document.hidden) updateStreak(); });
 
