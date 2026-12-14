@@ -69,6 +69,8 @@ python3 -m http.server 8000
 | `tools/make-icons.swift` | пересоздать PNG-иконки: `swift tools/make-icons.swift` |
 | `tools/check-content.py` | проверить контент обоих языков: `python3 tools/check-content.py` (только немецкий: `… de`) |
 | `tools/check-texts.py` | проверить тексты, диалоги, письмо и итоговые работы: каждое слово есть в словаре — `python3 tools/check-texts.py` |
+| `tools/check-sw.py` | проверить офлайн-кэш: все файлы из `FILES` в `sw.js` есть, и все js, css и данные в него попали — `python3 tools/check-sw.py` |
+| `.github/workflows/check.yml` | автопроверка на GitHub при каждой выкладке: все проверки выше и склейка прогресса. Если что-то сломалось, GitHub пришлёт письмо |
 
 ## Как устроен файл темы
 
