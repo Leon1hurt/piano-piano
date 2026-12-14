@@ -23,6 +23,7 @@ import { renderPlurals, pluralCount } from './ui/plurals.js';
 import { renderWordOrderMenu, renderWordOrder } from './ui/wordorder.js';
 import { renderVerbs } from './ui/verbs.js';
 import { renderSearch } from './ui/search.js';
+import { renderPairs } from './ui/pairs.js';
 import { renderTopic } from './ui/topic.js';
 import { renderLesson } from './ui/lesson.js';
 import { renderReview } from './ui/review.js';
@@ -312,7 +313,17 @@ async function showReviewTab() {
       <div><h2>🗣️ Говорение</h2><p>${ready ? 'Скажи фразу вслух' : 'Появится после первых уроков'}<br><button class="link-btn inline" id="mic-check">Проверить микрофон</button></p></div>
       ${ready ? '<button class="btn small" data-practice="speaking">10 фраз</button>' : ''}
     </section>
-    ${ready ? `<p class="muted center">Фразы — из пройденных уроков: сейчас их ${phrases}</p>` : ''}`);
+    ${ready ? `<p class="muted center">Фразы — из пройденных уроков: сейчас их ${phrases}</p>` : ''}
+    <section class="card my-entry">
+      <div><h2>👂 Минимальные пары</h2><p>${LANG.code === 'de' ? 'Stadt или Staat? schon или schön?' : 'pala или palla? caro или carro?'} Тренировка слуха</p></div>
+      <button class="btn small" id="pairs">12 пар</button>
+    </section>`);
+  screenEl.querySelector('#pairs').onclick = () => {
+    app.classList.add('in-lesson');
+    animate();
+    renderPairs(screenEl, { close: () => showTab('review') });
+    window.scrollTo(0, 0);
+  };
 
   // Тренажёр артиклей der / die / das — только для немецкого
   if (LANG.code === 'de') {

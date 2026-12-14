@@ -1167,3 +1167,12 @@ button { font: inherit; color: inherit; }
 .hit-status { font-size: 14px; font-weight: 700; color: var(--muted); }
 .hit-status.in { color: var(--basil); }
 .search-hit .btn.small { margin-top: 6px; }
+
+/* ---------- Минимальные пары ---------- */
+.pair-play { display: flex; justify-content: center; gap: 16px; margin: 10px 0 18px; }
+.say-big { width: 86px; height: 86px; border-radius: 50%; border: 2px solid var(--line); background: var(--card); font-size: 38px; cursor: pointer; box-shadow: var(--shadow); }
+.say-big.slow { width: 64px; height: 64px; font-size: 28px; align-self: center; }
+.say-big:active { transform: translateY(2px); }
+.pair-opt b, .pair-opt small { display: block; }
+.pair-opt b { font-size: 22px; }
+.pair-opt small { color: var(--muted); font-weight: 400; margin-top: 2px; }
