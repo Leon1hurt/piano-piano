@@ -22,6 +22,7 @@ import { renderCases, caseCount } from './ui/cases.js';
 import { renderPlurals, pluralCount } from './ui/plurals.js';
 import { renderWordOrderMenu, renderWordOrder } from './ui/wordorder.js';
 import { renderVerbs } from './ui/verbs.js';
+import { renderSearch } from './ui/search.js';
 import { renderTopic } from './ui/topic.js';
 import { renderLesson } from './ui/lesson.js';
 import { renderReview } from './ui/review.js';
@@ -271,6 +272,8 @@ async function showReviewTab() {
       ${due.length ? '<button class="btn" id="review-now">Повторить сейчас</button>' : ''}
     </section>
 
+    <button class="card search-entry" id="search">🔍 <span>Найти слово…</span></button>
+
     <section class="card">
       <h2>Мои слова</h2>
       <div class="stat-row">
@@ -461,6 +464,7 @@ async function showReviewTab() {
 
   const btn = screenEl.querySelector('#review-now');
   if (btn) btn.onclick = () => startReview(due);
+  screenEl.querySelector('#search').onclick = showSearch;
 }
 
 /** Экран темы сразу с открытой теорией */
@@ -468,6 +472,13 @@ function showGrammar(topicId, back) {
   showTopic(topicId, back);
   const g = screenEl.querySelector('details.grammar');
   if (g) { g.open = true; g.scrollIntoView({ block: 'start' }); window.scrollBy(0, -70); }
+}
+
+/** Поиск по словам */
+function showSearch() {
+  animate();
+  renderSearch(screenEl, { back: () => showTab('review'), openTopic: (id) => showTopic(id, showSearch) });
+  window.scrollTo(0, 0);
 }
 
 /** «⚡ 5 минут»: короткое занятие, когда нет времени */
