@@ -15,6 +15,7 @@ const KEEP_DAYS = 90; // старше — удаляем, чтобы прогр�
 /** Виды ошибок: значок, название и совет. Порядок — порядок на экране. */
 export const KINDS = {
   article: { icon: '🎨', title: 'Артикли', tip: DE ? 'Учи слово сразу с артиклем и смотри на цвет: der синий, die красный, das зелёный.' : 'Учи слово сразу с артиклем: il pane, la casa, lo zaino.' },
+  cases: { icon: '🧩', title: 'Падежи', tip: 'Akkusativ: der → den. Dativ: der/das → dem, die → der. После mit и von — всегда Dativ.' },
   grammar: { icon: '📘', title: 'Грамматика', tip: 'Перечитай теорию темы и сделай упражнения ещё раз.' },
   listening: { icon: '🎧', title: 'На слух', tip: 'Слушай фразы медленно (🐢), а потом обычной скоростью.' },
   translation: { icon: '✍️', title: 'Перевод с русского', tip: 'Сначала вспомни глагол и поставь его на место, потом остальное.' },
@@ -55,6 +56,7 @@ export function noteAnswer(type, ok, note, topicId) {
   const kinds = new Set(kindsFromNote(note));
   if (!ok && BY_TYPE[type]) kinds.add(BY_TYPE[type]);
   if (!ok && type === 'article') kinds.add('article');
+  if (!ok && type === 'case') kinds.add('cases');
   if (!kinds.size) return;
   for (const k of kinds) bump(k, topicId);
   trim();
@@ -83,7 +85,7 @@ export function weakSummary(days = 30) {
     }
   }
   const kinds = Object.keys(KINDS)
-    .filter((k) => sums[k] && (DE || k !== 'caps'))
+    .filter((k) => sums[k] && (DE || (k !== 'caps' && k !== 'cases')))
     .map((k) => ({ kind: k, n: sums[k], ...KINDS[k] }))
     .sort((a, b) => b.n - a.n);
   const grammar = Object.entries(g).map(([topicId, n]) => ({ topicId, n })).sort((a, b) => b.n - a.n);

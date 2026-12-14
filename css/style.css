@@ -1139,3 +1139,10 @@ button { font: inherit; color: inherit; }
 .weak-bar > div { height: 100%; border-radius: 4px; background: var(--tomato); }
 .weak-tip { margin: 4px 0 8px; color: var(--muted); font-size: 15px; }
 .weak-topics .link-btn { margin: 0 0 6px; text-align: left; font-size: 15px; }
+
+/* ---------- Тренажёр падежей ---------- */
+.case-options { grid-template-columns: repeat(3, 1fr); }
+.case-table { border-collapse: collapse; width: 100%; font-size: 15px; margin-top: 8px; }
+.case-table th, .case-table td { padding: 6px; text-align: left; border-bottom: 1px solid var(--line); }
+.case-table th { color: var(--muted); font-size: 13px; }
+.case-table td { font-weight: 700; }

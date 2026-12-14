@@ -18,6 +18,7 @@ import { renderMicCheck } from './ui/miccheck.js';
 import { renderExamIntro, runExam, renderOral } from './ui/exam.js';
 import { renderPractice, phraseCount } from './ui/practice.js';
 import { renderArticles, articleCount } from './ui/articles.js';
+import { renderCases, caseCount } from './ui/cases.js';
 import { renderTopic } from './ui/topic.js';
 import { renderLesson } from './ui/lesson.js';
 import { renderReview } from './ui/review.js';
@@ -49,6 +50,7 @@ const tabs = {
       animate();
       if (kind === 'hard') renderReview(screenEl, cards, { close: back, finished: back });
       else if (kind === 'article') renderArticles(screenEl, { count: 15, close: back });
+      else if (kind === 'cases') renderCases(screenEl, { count: 15, close: back });
       else renderPractice(screenEl, { mode: kind, count: 10, close: back });
       window.scrollTo(0, 0);
     },
@@ -316,6 +318,22 @@ async function showReviewTab() {
       app.classList.add('in-lesson');
       animate();
       renderArticles(screenEl, { count: 15, close: () => showTab('review') });
+      window.scrollTo(0, 0);
+    };
+
+    // Тренажёр падежей: der → den / dem
+    const caseNouns = await caseCount();
+    const caseReady = caseNouns >= 5;
+    screenEl.insertAdjacentHTML('beforeend', `
+      <section class="card my-entry">
+        <div><h2>🧩 Падежи</h2><p>${caseReady ? 'Ich sehe <b>den</b> Hund · mit <b>dem</b> Auto — артикль в нужном падеже' : 'Появится после первых уроков с существительными'}</p></div>
+        ${caseReady ? '<button class="btn small" id="cases">15 фраз</button>' : ''}
+      </section>`);
+    const caseBtn = screenEl.querySelector('#cases');
+    if (caseBtn) caseBtn.onclick = () => {
+      app.classList.add('in-lesson');
+      animate();
+      renderCases(screenEl, { count: 15, close: () => showTab('review') });
       window.scrollTo(0, 0);
     };
   }
