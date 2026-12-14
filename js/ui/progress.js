@@ -9,6 +9,7 @@ import {
 import { plural } from '../session.js';
 import { examsSummaryHTML } from './exam.js';
 import { weakSummary, hardCards } from '../weak.js';
+import { lastDays, totalMinutes, minutesOn } from '../timer.js';
 import { phraseCount } from './practice.js';
 import { esc } from './util.js';
 
@@ -61,6 +62,8 @@ export async function renderProgress(el, nav = {}) {
         <div><b>${daysStudied}</b><small>${plural(daysStudied, 'день', 'дня', 'дней')} занятий</small></div>
       </div>
     </section>
+
+    ${minutesCardHTML()}
 
     ${await weakCardHTML()}
 
@@ -203,4 +206,28 @@ function wireWeak(el, nav) {
   el.querySelectorAll('[data-grammar]').forEach((b) => {
     b.onclick = () => nav.grammar?.(b.dataset.grammar);
   });
+}
+
+// ---------- Минуты занятий (timer.js) ----------
+function minutesCardHTML() {
+  const days = lastDays(7);
+  const week = days.reduce((s, d) => s + d.min, 0);
+  const max = Math.max(15, ...days.map((d) => d.min));
+  const total = totalMinutes();
+  const hours = Math.floor(total / 60);
+  const name = (date) => new Date(`${date}T12:00`).toLocaleDateString('ru-RU', { weekday: 'short' });
+  return `
+    <section class="card">
+      <div class="row-between"><h2>⏱ Время занятий</h2><span class="pill">сегодня ${minutesOn()} мин</span></div>
+      <div class="forecast minutes-chart">
+        ${days.map((d, i) => `
+          <div class="fc-col">
+            <span class="fc-n">${d.min || ''}</span>
+            <div class="fc-bar ${i === days.length - 1 ? 'today' : ''}" style="height:${(d.min / max) * 80}px"></div>
+            <small>${i === days.length - 1 ? 'сег' : name(d.date)}</small>
+          </div>`).join('')}
+      </div>
+      <p class="muted">За 7 дней: <b>${week}</b> мин · в среднем ${Math.round(week / 7)} мин в день${total ? ` · всего ${hours ? `${hours} ч ` : ''}${total % 60} мин` : ''}</p>
+      <p class="muted">Считается время в уроках и тренировках. Минута без нажатий — пауза.</p>
+    </section>`;
 }

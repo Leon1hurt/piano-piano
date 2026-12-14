@@ -25,6 +25,7 @@ import { renderVerbs } from './ui/verbs.js';
 import { renderSearch } from './ui/search.js';
 import { renderPairs } from './ui/pairs.js';
 import { isSilent, setSilent } from './silent.js';
+import './timer.js'; // считает минуты занятий
 import { renderShadowingMenu, renderShadowing } from './ui/shadowing.js';
 import { renderTopic } from './ui/topic.js';
 import { renderLesson } from './ui/lesson.js';

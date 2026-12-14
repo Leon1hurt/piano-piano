@@ -62,7 +62,7 @@ assert.ok(m.srs['a0/01|grazie'] && m.srs['a0/03|io'], 'карточки с об�
 assert.ok(!m.srs['my|la spiaggia'], 'удалённое слово не воскресает (карточка)');
 assert.deepEqual(m.myWords.map((w) => w.it), ['il gelato'], 'удалённое слово не воскресает (список)');
 assert.ok(m.srs['my|il gelato'], 'новое слово с Mac на месте');
-assert.deepEqual(m.log['2026-11-28'], { learned: 4, reviewed: 20, listened: 3, translated: 2, read: 1, dialogs: 1, written: 1, spoken: 2, articles: 0, cases: 0, plurals: 0, wordorder: 0, verbs: 0, session: true }, 'дневник — максимум');
+assert.deepEqual(m.log['2026-11-28'], { learned: 4, reviewed: 20, listened: 3, translated: 2, read: 1, dialogs: 1, written: 1, spoken: 2, articles: 0, cases: 0, plurals: 0, wordorder: 0, verbs: 0, sec: 0, session: true }, 'дневник — максимум');
 assert.ok(m.log['2026-11-27'], 'день с iPhone не потерялся');
 assert.deepEqual(m.weak, { '2026-11-28': { article: 2, accents: 3, g: { 'a1/09': 2, 'a1/13': 1 } }, '2026-11-29': { spelling: 1 } }, 'слабые места — максимум по дню и виду');
 assert.deepEqual(m.settings, { sounds: false, plan: '2y' }, 'настройки — более свежие (iPhone)');

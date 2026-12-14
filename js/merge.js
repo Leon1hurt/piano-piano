@@ -123,6 +123,7 @@ function mergeLog(a = {}, b = {}) {
       plurals: Math.max(x.plurals || 0, y.plurals || 0),
       wordorder: Math.max(x.wordorder || 0, y.wordorder || 0),
       verbs: Math.max(x.verbs || 0, y.verbs || 0),
+      sec: Math.max(x.sec || 0, y.sec || 0),
       session: Boolean(x.session || y.session),
     };
   }

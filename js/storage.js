@@ -18,7 +18,7 @@ const EMPTY = {
   exams: {},       // итоговые работы: { A1: { best, last: { date, score, parts }, oral, oralAnswers, t } }
   writing: {},     // письмо: { 'write/a1-01-presentati': { text, fixed, t } } — черновик и исправленный вариант
   weak: {},        // слабые места: { '2026-12-14': { article: 2, accents: 1, g: { 'a2/33-einkaufen': 1 } } } — см. weak.js
-  log: {},         // дневник занятий: { '2026-11-28': { learned: 6, reviewed: 20, listened: 5, translated: 3, read: 1, dialogs: 1, written: 1, spoken: 3, articles: 15, cases: 10, plurals: 10, wordorder: 6, verbs: 15, session: true } }
+  log: {},         // дневник занятий: { '2026-11-28': { learned: 6, reviewed: 20, listened: 5, translated: 3, read: 1, dialogs: 1, written: 1, spoken: 3, articles: 15, cases: 10, plurals: 10, wordorder: 6, verbs: 15, sec: 1260, session: true } — sec: секунд занятий (timer.js) }
   settings: {
     sounds: true, // звуки за правильный/неправильный ответ
     plan: 'c1',   // план к C1: 'c1' — 3 года (основной), 'fast' — 2 года (интенсив); см. PLANS в progress.js
