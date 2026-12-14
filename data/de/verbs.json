@@ -1,0 +1,684 @@
+{
+ "about": "Три формы сильных и неправильных глаголов: инфинитив, Präteritum (он/она), Perfekt (er ist/hat + Partizip II). g — группа чередования гласных.",
+ "groups": {
+  "irr": "неправильный — просто запомнить",
+  "ei-ie": "ei → ie → ie (bleiben – blieb – geblieben)",
+  "ei-i": "ei → i → i (schneiden – schnitt – geschnitten)",
+  "i-a-u": "i → a → u (trinken – trank – getrunken)",
+  "i-a-o": "i → a → o (schwimmen – schwamm – geschwommen)",
+  "e-a-o": "e → a → o (sprechen – sprach – gesprochen)",
+  "e-a-e": "e → a → e (lesen – las – gelesen)",
+  "a-u-a": "a → u → a (fahren – fuhr – gefahren)",
+  "a-ie-a": "гласная → ie/i → как в начале (schlafen – schlief – geschlafen)",
+  "ie-o-o": "ie → o → o (fliegen – flog – geflogen)",
+  "mix": "смешанный: окончание -te / -t, как у слабых, но корень меняется (denken – dachte – gedacht)"
+ },
+ "verbs": [
+  {
+   "inf": "sein",
+   "ru": "быть",
+   "prat": "war",
+   "aux": "ist",
+   "part": "gewesen",
+   "level": "A1",
+   "g": "irr"
+  },
+  {
+   "inf": "haben",
+   "ru": "иметь",
+   "prat": "hatte",
+   "aux": "hat",
+   "part": "gehabt",
+   "level": "A1",
+   "g": "irr"
+  },
+  {
+   "inf": "werden",
+   "ru": "становиться",
+   "prat": "wurde",
+   "aux": "ist",
+   "part": "geworden",
+   "level": "A1",
+   "g": "irr"
+  },
+  {
+   "inf": "gehen",
+   "ru": "идти",
+   "prat": "ging",
+   "aux": "ist",
+   "part": "gegangen",
+   "level": "A1",
+   "g": "irr"
+  },
+  {
+   "inf": "kommen",
+   "ru": "приходить",
+   "prat": "kam",
+   "aux": "ist",
+   "part": "gekommen",
+   "level": "A1",
+   "g": "irr"
+  },
+  {
+   "inf": "fahren",
+   "ru": "ехать",
+   "prat": "fuhr",
+   "aux": "ist",
+   "part": "gefahren",
+   "level": "A1",
+   "g": "a-u-a"
+  },
+  {
+   "inf": "fliegen",
+   "ru": "лететь",
+   "prat": "flog",
+   "aux": "ist",
+   "part": "geflogen",
+   "level": "A1",
+   "g": "ie-o-o"
+  },
+  {
+   "inf": "laufen",
+   "ru": "бежать, идти пешком",
+   "prat": "lief",
+   "aux": "ist",
+   "part": "gelaufen",
+   "level": "A1",
+   "g": "a-ie-a"
+  },
+  {
+   "inf": "schwimmen",
+   "ru": "плавать",
+   "prat": "schwamm",
+   "aux": "ist",
+   "part": "geschwommen",
+   "level": "A1",
+   "g": "i-a-o"
+  },
+  {
+   "inf": "bleiben",
+   "ru": "оставаться",
+   "prat": "blieb",
+   "aux": "ist",
+   "part": "geblieben",
+   "level": "A1",
+   "g": "ei-ie"
+  },
+  {
+   "inf": "essen",
+   "ru": "есть",
+   "prat": "aß",
+   "aux": "hat",
+   "part": "gegessen",
+   "level": "A1",
+   "g": "e-a-e"
+  },
+  {
+   "inf": "trinken",
+   "ru": "пить",
+   "prat": "trank",
+   "aux": "hat",
+   "part": "getrunken",
+   "level": "A1",
+   "g": "i-a-u"
+  },
+  {
+   "inf": "sehen",
+   "ru": "видеть",
+   "prat": "sah",
+   "aux": "hat",
+   "part": "gesehen",
+   "level": "A1",
+   "g": "e-a-e"
+  },
+  {
+   "inf": "lesen",
+   "ru": "читать",
+   "prat": "las",
+   "aux": "hat",
+   "part": "gelesen",
+   "level": "A1",
+   "g": "e-a-e"
+  },
+  {
+   "inf": "sprechen",
+   "ru": "говорить",
+   "prat": "sprach",
+   "aux": "hat",
+   "part": "gesprochen",
+   "level": "A1",
+   "g": "e-a-o"
+  },
+  {
+   "inf": "schreiben",
+   "ru": "писать",
+   "prat": "schrieb",
+   "aux": "hat",
+   "part": "geschrieben",
+   "level": "A1",
+   "g": "ei-ie"
+  },
+  {
+   "inf": "nehmen",
+   "ru": "брать",
+   "prat": "nahm",
+   "aux": "hat",
+   "part": "genommen",
+   "level": "A1",
+   "g": "e-a-o"
+  },
+  {
+   "inf": "geben",
+   "ru": "давать",
+   "prat": "gab",
+   "aux": "hat",
+   "part": "gegeben",
+   "level": "A1",
+   "g": "e-a-e"
+  },
+  {
+   "inf": "finden",
+   "ru": "находить",
+   "prat": "fand",
+   "aux": "hat",
+   "part": "gefunden",
+   "level": "A1",
+   "g": "i-a-u"
+  },
+  {
+   "inf": "schlafen",
+   "ru": "спать",
+   "prat": "schlief",
+   "aux": "hat",
+   "part": "geschlafen",
+   "level": "A1",
+   "g": "a-ie-a"
+  },
+  {
+   "inf": "treffen",
+   "ru": "встречать",
+   "prat": "traf",
+   "aux": "hat",
+   "part": "getroffen",
+   "level": "A1",
+   "g": "e-a-o"
+  },
+  {
+   "inf": "helfen",
+   "ru": "помогать",
+   "prat": "half",
+   "aux": "hat",
+   "part": "geholfen",
+   "level": "A1",
+   "g": "e-a-o"
+  },
+  {
+   "inf": "tun",
+   "ru": "делать",
+   "prat": "tat",
+   "aux": "hat",
+   "part": "getan",
+   "level": "A1",
+   "g": "irr"
+  },
+  {
+   "inf": "wissen",
+   "ru": "знать",
+   "prat": "wusste",
+   "aux": "hat",
+   "part": "gewusst",
+   "level": "A1",
+   "g": "mix"
+  },
+  {
+   "inf": "denken",
+   "ru": "думать",
+   "prat": "dachte",
+   "aux": "hat",
+   "part": "gedacht",
+   "level": "A1",
+   "g": "mix"
+  },
+  {
+   "inf": "bringen",
+   "ru": "приносить",
+   "prat": "brachte",
+   "aux": "hat",
+   "part": "gebracht",
+   "level": "A1",
+   "g": "mix"
+  },
+  {
+   "inf": "kennen",
+   "ru": "знать (быть знакомым)",
+   "prat": "kannte",
+   "aux": "hat",
+   "part": "gekannt",
+   "level": "A1",
+   "g": "mix"
+  },
+  {
+   "inf": "stehen",
+   "ru": "стоять",
+   "prat": "stand",
+   "aux": "hat",
+   "part": "gestanden",
+   "level": "A1",
+   "g": "irr"
+  },
+  {
+   "inf": "liegen",
+   "ru": "лежать",
+   "prat": "lag",
+   "aux": "hat",
+   "part": "gelegen",
+   "level": "A1",
+   "g": "irr"
+  },
+  {
+   "inf": "sitzen",
+   "ru": "сидеть",
+   "prat": "saß",
+   "aux": "hat",
+   "part": "gesessen",
+   "level": "A1",
+   "g": "irr"
+  },
+  {
+   "inf": "heißen",
+   "ru": "называться",
+   "prat": "hieß",
+   "aux": "hat",
+   "part": "geheißen",
+   "level": "A1",
+   "g": "a-ie-a"
+  },
+  {
+   "inf": "fallen",
+   "ru": "падать",
+   "prat": "fiel",
+   "aux": "ist",
+   "part": "gefallen",
+   "level": "A2",
+   "g": "a-ie-a"
+  },
+  {
+   "inf": "steigen",
+   "ru": "подниматься",
+   "prat": "stieg",
+   "aux": "ist",
+   "part": "gestiegen",
+   "level": "A2",
+   "g": "ei-ie"
+  },
+  {
+   "inf": "sterben",
+   "ru": "умирать",
+   "prat": "starb",
+   "aux": "ist",
+   "part": "gestorben",
+   "level": "A2",
+   "g": "e-a-o"
+  },
+  {
+   "inf": "wachsen",
+   "ru": "расти",
+   "prat": "wuchs",
+   "aux": "ist",
+   "part": "gewachsen",
+   "level": "A2",
+   "g": "a-u-a"
+  },
+  {
+   "inf": "springen",
+   "ru": "прыгать",
+   "prat": "sprang",
+   "aux": "ist",
+   "part": "gesprungen",
+   "level": "A2",
+   "g": "i-a-u"
+  },
+  {
+   "inf": "rennen",
+   "ru": "мчаться",
+   "prat": "rannte",
+   "aux": "ist",
+   "part": "gerannt",
+   "level": "A2",
+   "g": "mix"
+  },
+  {
+   "inf": "singen",
+   "ru": "петь",
+   "prat": "sang",
+   "aux": "hat",
+   "part": "gesungen",
+   "level": "A2",
+   "g": "i-a-u"
+  },
+  {
+   "inf": "tragen",
+   "ru": "нести, носить",
+   "prat": "trug",
+   "aux": "hat",
+   "part": "getragen",
+   "level": "A2",
+   "g": "a-u-a"
+  },
+  {
+   "inf": "waschen",
+   "ru": "мыть, стирать",
+   "prat": "wusch",
+   "aux": "hat",
+   "part": "gewaschen",
+   "level": "A2",
+   "g": "a-u-a"
+  },
+  {
+   "inf": "rufen",
+   "ru": "звать",
+   "prat": "rief",
+   "aux": "hat",
+   "part": "gerufen",
+   "level": "A2",
+   "g": "a-ie-a"
+  },
+  {
+   "inf": "halten",
+   "ru": "держать",
+   "prat": "hielt",
+   "aux": "hat",
+   "part": "gehalten",
+   "level": "A2",
+   "g": "a-ie-a"
+  },
+  {
+   "inf": "lassen",
+   "ru": "оставлять, позволять",
+   "prat": "ließ",
+   "aux": "hat",
+   "part": "gelassen",
+   "level": "A2",
+   "g": "a-ie-a"
+  },
+  {
+   "inf": "vergessen",
+   "ru": "забывать",
+   "prat": "vergaß",
+   "aux": "hat",
+   "part": "vergessen",
+   "level": "A2",
+   "g": "e-a-e"
+  },
+  {
+   "inf": "verstehen",
+   "ru": "понимать",
+   "prat": "verstand",
+   "aux": "hat",
+   "part": "verstanden",
+   "level": "A2",
+   "g": "irr"
+  },
+  {
+   "inf": "beginnen",
+   "ru": "начинать",
+   "prat": "begann",
+   "aux": "hat",
+   "part": "begonnen",
+   "level": "A2",
+   "g": "i-a-o"
+  },
+  {
+   "inf": "bekommen",
+   "ru": "получать",
+   "prat": "bekam",
+   "aux": "hat",
+   "part": "bekommen",
+   "level": "A2",
+   "g": "irr"
+  },
+  {
+   "inf": "verlieren",
+   "ru": "терять",
+   "prat": "verlor",
+   "aux": "hat",
+   "part": "verloren",
+   "level": "A2",
+   "g": "ie-o-o"
+  },
+  {
+   "inf": "gewinnen",
+   "ru": "выигрывать",
+   "prat": "gewann",
+   "aux": "hat",
+   "part": "gewonnen",
+   "level": "A2",
+   "g": "i-a-o"
+  },
+  {
+   "inf": "bitten",
+   "ru": "просить",
+   "prat": "bat",
+   "aux": "hat",
+   "part": "gebeten",
+   "level": "A2",
+   "g": "irr"
+  },
+  {
+   "inf": "nennen",
+   "ru": "называть",
+   "prat": "nannte",
+   "aux": "hat",
+   "part": "genannt",
+   "level": "A2",
+   "g": "mix"
+  },
+  {
+   "inf": "ziehen",
+   "ru": "тянуть; переезжать",
+   "prat": "zog",
+   "aux": "hat",
+   "part": "gezogen",
+   "level": "A2",
+   "g": "ie-o-o"
+  },
+  {
+   "inf": "schließen",
+   "ru": "закрывать",
+   "prat": "schloss",
+   "aux": "hat",
+   "part": "geschlossen",
+   "level": "A2",
+   "g": "ie-o-o"
+  },
+  {
+   "inf": "schneiden",
+   "ru": "резать",
+   "prat": "schnitt",
+   "aux": "hat",
+   "part": "geschnitten",
+   "level": "A2",
+   "g": "ei-i"
+  },
+  {
+   "inf": "werfen",
+   "ru": "бросать",
+   "prat": "warf",
+   "aux": "hat",
+   "part": "geworfen",
+   "level": "A2",
+   "g": "e-a-o"
+  },
+  {
+   "inf": "empfehlen",
+   "ru": "рекомендовать",
+   "prat": "empfahl",
+   "aux": "hat",
+   "part": "empfohlen",
+   "level": "A2",
+   "g": "e-a-o"
+  },
+  {
+   "inf": "scheinen",
+   "ru": "светить; казаться",
+   "prat": "schien",
+   "aux": "hat",
+   "part": "geschienen",
+   "level": "A2",
+   "g": "ei-ie"
+  },
+  {
+   "inf": "entscheiden",
+   "ru": "решать",
+   "prat": "entschied",
+   "aux": "hat",
+   "part": "entschieden",
+   "level": "A2",
+   "g": "ei-ie"
+  },
+  {
+   "inf": "vergleichen",
+   "ru": "сравнивать",
+   "prat": "verglich",
+   "aux": "hat",
+   "part": "verglichen",
+   "level": "A2",
+   "g": "ei-i"
+  },
+  {
+   "inf": "streiten",
+   "ru": "ссориться",
+   "prat": "stritt",
+   "aux": "hat",
+   "part": "gestritten",
+   "level": "B1",
+   "g": "ei-i"
+  },
+  {
+   "inf": "leiden",
+   "ru": "страдать",
+   "prat": "litt",
+   "aux": "hat",
+   "part": "gelitten",
+   "level": "B1",
+   "g": "ei-i"
+  },
+  {
+   "inf": "greifen",
+   "ru": "хватать",
+   "prat": "griff",
+   "aux": "hat",
+   "part": "gegriffen",
+   "level": "B1",
+   "g": "ei-i"
+  },
+  {
+   "inf": "reiten",
+   "ru": "ездить верхом",
+   "prat": "ritt",
+   "aux": "ist",
+   "part": "geritten",
+   "level": "B1",
+   "g": "ei-i"
+  },
+  {
+   "inf": "schweigen",
+   "ru": "молчать",
+   "prat": "schwieg",
+   "aux": "hat",
+   "part": "geschwiegen",
+   "level": "B1",
+   "g": "ei-ie"
+  },
+  {
+   "inf": "brechen",
+   "ru": "ломать",
+   "prat": "brach",
+   "aux": "hat",
+   "part": "gebrochen",
+   "level": "B1",
+   "g": "e-a-o"
+  },
+  {
+   "inf": "stehlen",
+   "ru": "красть",
+   "prat": "stahl",
+   "aux": "hat",
+   "part": "gestohlen",
+   "level": "B1",
+   "g": "e-a-o"
+  },
+  {
+   "inf": "fliehen",
+   "ru": "убегать, спасаться",
+   "prat": "floh",
+   "aux": "ist",
+   "part": "geflohen",
+   "level": "B1",
+   "g": "ie-o-o"
+  },
+  {
+   "inf": "riechen",
+   "ru": "пахнуть, нюхать",
+   "prat": "roch",
+   "aux": "hat",
+   "part": "gerochen",
+   "level": "B1",
+   "g": "ie-o-o"
+  },
+  {
+   "inf": "frieren",
+   "ru": "мёрзнуть",
+   "prat": "fror",
+   "aux": "hat",
+   "part": "gefroren",
+   "level": "B1",
+   "g": "ie-o-o"
+  },
+  {
+   "inf": "lügen",
+   "ru": "лгать",
+   "prat": "log",
+   "aux": "hat",
+   "part": "gelogen",
+   "level": "B1",
+   "g": "ie-o-o"
+  },
+  {
+   "inf": "erscheinen",
+   "ru": "появляться",
+   "prat": "erschien",
+   "aux": "ist",
+   "part": "erschienen",
+   "level": "B1",
+   "g": "ei-ie"
+  },
+  {
+   "inf": "beschreiben",
+   "ru": "описывать",
+   "prat": "beschrieb",
+   "aux": "hat",
+   "part": "beschrieben",
+   "level": "B1",
+   "g": "ei-ie"
+  },
+  {
+   "inf": "anbieten",
+   "ru": "предлагать",
+   "prat": "bot an",
+   "aux": "hat",
+   "part": "angeboten",
+   "level": "B1",
+   "g": "ie-o-o"
+  },
+  {
+   "inf": "aufstehen",
+   "ru": "вставать",
+   "prat": "stand auf",
+   "aux": "ist",
+   "part": "aufgestanden",
+   "level": "A1",
+   "g": "irr"
+  }
+ ]
+}

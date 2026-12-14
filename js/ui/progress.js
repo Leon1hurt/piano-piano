@@ -152,7 +152,7 @@ function fmtDate(d, short = false) {
 
 // ---------- Мои слабые места (weak.js) ----------
 // Что тренировать по каждому виду ошибок: kind для nav.train (практика, артикли) или null — только совет
-const TRAIN = { article: 'article', cases: 'cases', plural: 'plural', order: 'order', listening: 'listening', translation: 'translation' };
+const TRAIN = { article: 'article', cases: 'cases', plural: 'plural', order: 'order', verbs: 'verbs', listening: 'listening', translation: 'translation' };
 
 async function weakCardHTML() {
   const w = weakSummary(30);
@@ -166,7 +166,7 @@ async function weakCardHTML() {
     </section>`;
   }
   const max = Math.max(1, ...w.kinds.map((k) => k.n));
-  const canTrain = (kind) => TRAIN[kind] && (['article', 'cases', 'plural', 'order'].includes(kind) || phrases >= 3);
+  const canTrain = (kind) => TRAIN[kind] && (['article', 'cases', 'plural', 'order', 'verbs'].includes(kind) || phrases >= 3);
   return `
     <section class="card weak">
       <h2>🎯 Мои слабые места</h2>

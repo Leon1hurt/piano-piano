@@ -1152,3 +1152,4 @@ button { font: inherit; color: inherit; }
 .wo-example { font-weight: 700; color: var(--sky); }
 .wo-rule .btn.small { margin-top: 6px; }
 .tile.fixed { display: inline-block; opacity: 0.6; cursor: default; }
+.verb-table td small { display: block; color: var(--muted); font-weight: 400; font-size: 12px; }

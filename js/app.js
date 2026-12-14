@@ -21,6 +21,7 @@ import { renderArticles, articleCount } from './ui/articles.js';
 import { renderCases, caseCount } from './ui/cases.js';
 import { renderPlurals, pluralCount } from './ui/plurals.js';
 import { renderWordOrderMenu, renderWordOrder } from './ui/wordorder.js';
+import { renderVerbs } from './ui/verbs.js';
 import { renderTopic } from './ui/topic.js';
 import { renderLesson } from './ui/lesson.js';
 import { renderReview } from './ui/review.js';
@@ -55,6 +56,7 @@ const tabs = {
       else if (kind === 'cases') renderCases(screenEl, { count: 15, close: back });
       else if (kind === 'plural') renderPlurals(screenEl, { count: 15, close: back });
       else if (kind === 'order') renderWordOrder(screenEl, { close: back });
+      else if (kind === 'verbs') renderVerbs(screenEl, { close: back });
       else renderPractice(screenEl, { mode: kind, count: 10, close: back });
       window.scrollTo(0, 0);
     },
@@ -364,6 +366,21 @@ async function showReviewTab() {
         <button class="btn small" id="wordorder">Открыть</button>
       </section>`);
     screenEl.querySelector('#wordorder').onclick = showWordOrder;
+
+    // Три формы сильных глаголов: fahren – fuhr – ist gefahren
+    screenEl.insertAdjacentHTML('beforeend', `
+      <section class="card my-entry">
+        <div><h2>🔤 Сильные глаголы</h2><p>fahren – fuhr – ist gefahren · 74 глагола<br><button class="link-btn inline" data-verbs="B1">Вместе с B1</button></p></div>
+        <button class="btn small" data-verbs="A2">15 глаголов</button>
+      </section>`);
+    screenEl.querySelectorAll('[data-verbs]').forEach((b) => {
+      b.onclick = () => {
+        app.classList.add('in-lesson');
+        animate();
+        renderVerbs(screenEl, { upTo: b.dataset.verbs, close: () => showTab('review') });
+        window.scrollTo(0, 0);
+      };
+    });
   }
 
   // Чтение
