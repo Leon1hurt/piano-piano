@@ -97,6 +97,6 @@ export function weakSummary(days = 30) {
 export function hardCards(limit = 15) {
   return Object.values(data().srs)
     .filter((c) => (c.lapses || 0) > 0)
-    .sort((a, b) => (b.lapses || 0) - (a.lapses || 0) || (a.ef || 2.5) - (b.ef || 2.5))
+    .sort((a, b) => (b.lapses || 0) - (a.lapses || 0) || (b.d ?? 5) - (a.d ?? 5))
     .slice(0, limit);
 }
