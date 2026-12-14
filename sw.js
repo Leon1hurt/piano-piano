@@ -1,10 +1,10 @@
 // ============ Service worker ============
 // Работает «в фоне» отдельно от страницы:
-// 1) сохраняет файлы приложения в кэш, чтобы Piano piano открывался без интернета;
+// 1) сохраняет файлы приложения в кэш, чтобы Aeterna открывалась без интернета;
 // 2) показывает напоминания (push-уведомления), даже когда приложение закрыто.
 
 // ВАЖНО: при каждом изменении файлов увеличивай версию — иначе iPhone покажет старую.
-const VERSION = 'v38';
+const VERSION = 'v39';
 const CACHE = `piano-piano-${VERSION}`;
 
 const FILES = [
@@ -214,7 +214,7 @@ self.addEventListener('push', (event) => {
   let msg = {};
   try { msg = event.data ? event.data.json() : {}; } catch { msg = { body: event.data?.text() }; }
   event.waitUntil(
-    self.registration.showNotification(msg.title || 'Piano piano', {
+    self.registration.showNotification(msg.title || 'Aeterna', {
       body: msg.body || 'Пора позаниматься!',
       icon: 'icons/icon-192.png',
       badge: 'icons/icon-192.png',

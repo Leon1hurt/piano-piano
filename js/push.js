@@ -85,7 +85,7 @@ export async function enablePush(hour = 19, minute = 0) {
   const perm = await Notification.requestPermission(); // первым делом — пока «нажатие» ещё действует
   if (perm !== 'granted') {
     throw new Error(perm === 'denied'
-      ? 'Уведомления запрещены. Разреши их: Настройки iPhone → Уведомления → Piano piano'
+      ? 'Уведомления запрещены. Разреши их: Настройки iPhone → Уведомления → Aeterna'
       : 'Нужно нажать «Разрешить»');
   }
   const reg = await navigator.serviceWorker.ready;

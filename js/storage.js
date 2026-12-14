@@ -114,7 +114,7 @@ export function importData(file) {
   if (!file || file.app !== APP_ID || typeof file.data !== 'object' || !file.data.lessonsDone) {
     throw new Error(file?.app?.startsWith?.('piano-piano')
       ? `Это копия другого языка. Сначала переключи язык в ⚙️ Настройках`
-      : 'Это не файл Piano piano');
+      : 'Это не файл Aeterna');
   }
   localStorage.setItem(BACKUP_KEY, JSON.stringify(state));
   localStorage.setItem(KEY, JSON.stringify(file.data));

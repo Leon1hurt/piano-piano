@@ -1,4 +1,4 @@
-// ============ Piano piano: запуск и переключение экранов ============
+// ============ Aeterna: запуск и переключение экранов ============
 import { getSetting, setSetting, lessonsDone, theorySeen } from './storage.js';
 import { loadCourse } from './content.js';
 import { playCorrect } from './sound.js';
@@ -131,7 +131,7 @@ async function saveBackup() {
   const file = new File([json], name, { type: 'application/json' });
   if (navigator.canShare?.({ files: [file] }) && isIOS) {
     try {
-      await navigator.share({ files: [file], title: `Piano piano ${LANG.flag} — резервная копия` });
+      await navigator.share({ files: [file], title: `Aeterna ${LANG.flag} — резервная копия` });
       toast('💾 Копия готова');
     } catch (err) {
       if (err.name !== 'AbortError') downloadFile(file);
@@ -178,11 +178,11 @@ async function renderVoiceSettings(card) {
          выбери голос (например, ${LANG.voiceNames}) и скачай версию «Улучшенный».</p>
       <p><b>Mac:</b> Системные настройки → Универсальный доступ → Устный контент → Системный голос →
          Управлять голосами… → ${LANG.name} → отметь голос.</p>
-      <p>После скачивания перезапусти Piano piano.</p>
+      <p>После скачивания перезапусти Aeterna.</p>
     </details>`;
 
   if (!isSupported()) {
-    card.innerHTML = `<h2>🔊 Озвучка</h2><p>Этот браузер не умеет озвучивать текст. Открой Piano piano в Safari.</p>`;
+    card.innerHTML = `<h2>🔊 Озвучка</h2><p>Этот браузер не умеет озвучивать текст. Открой Aeterna в Safari.</p>`;
     return;
   }
   if (!voices.length) {
@@ -554,7 +554,7 @@ function installHint() {
   return `
     <section class="card install">
       <h2>📲 Установи на iPhone</h2>
-      <p>Так Piano piano будет открываться как обычное приложение и сможет присылать напоминания.</p>
+      <p>Так Aeterna будет открываться как обычное приложение и сможет присылать напоминания.</p>
       <ol>
         <li>Нажми кнопку «Поделиться» <b>⬆︎</b> внизу Safari.</li>
         <li>Выбери «На экран „Домой“».</li>

@@ -1,4 +1,4 @@
-// ============ Piano piano: отправка напоминаний ============
+// ============ Aeterna: отправка напоминаний ============
 // Supabase Edge Function «remind». Настройка: Verify JWT — выключено (функцию вызывают
 // расписание и приложение; ничего секретного она наружу не отдаёт).
 //
@@ -161,7 +161,7 @@ function levelLine({ lang, data }: Progress) {
  * null — если сегодня уже занимался хоть одним языком (кроме force: пробное уведомление).
  */
 function reminderFor(all: Progress[], today: string, force = false) {
-  if (!all.length) return { title: 'Piano piano 🍅', body: 'Пора позаниматься! Piano piano — потихоньку, но каждый день.', url: './' };
+  if (!all.length) return { title: 'Aeterna 🏛️', body: 'Пора позаниматься! Потихоньку, но каждый день.', url: './' };
   if (!force && all.some((p) => studied((p.data.log || {})[today]))) return null;
   // Серия — самая длинная из языков; слова к повторению — сумма
   let streak = { n: 0, frozen: false };
@@ -177,7 +177,7 @@ function reminderFor(all: Progress[], today: string, force = false) {
     ? `❄️ Серия ${days} заморожена — сегодня последний шанс!`
     : streak.n > 0
       ? `🔥 Серия ${days} — не прерывай!`
-      : 'Piano piano 🍅 Начнём новую серию?';
+      : 'Aeterna 🏛️ Начнём новую серию?';
   return { title, body: lines.join('\n'), url: './' };
 }
 

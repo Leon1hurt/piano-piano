@@ -15,7 +15,7 @@ export function renderPushCard(card, { toast }) {
     const state = pushState();
     let body;
     if (support === 'install') {
-      body = `<p>Напоминания работают, только когда Piano piano открыт <b>с иконки на экране «Домой»</b>, а не в Safari.</p>`;
+      body = `<p>Напоминания работают, только когда Aeterna открыта <b>с иконки на экране «Домой»</b>, а не в Safari.</p>`;
     } else if (support === 'unsupported') {
       body = '<p>Этот браузер не умеет присылать уведомления. На iPhone нужен iOS 16.4 или новее.</p>';
     } else if (!state) {
