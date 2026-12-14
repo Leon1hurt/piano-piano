@@ -15,6 +15,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 
+def placeholders(x, path=""):
+    """Где в теме остались «…» из заготовки (строка, которая целиком — многоточие)"""
+    if isinstance(x, dict):
+        return [p for k, v in x.items() for p in placeholders(v, f"{path}.{k}" if path else k)]
+    if isinstance(x, list):
+        return [p for i, v in enumerate(x) for p in placeholders(v, f"{path}[{i}]")]
+    return [path] if isinstance(x, str) and x.strip() in ("…", "...") else []
+
+
 def check(lang):
     """Проверить контент одного языка. Возвращает True, если всё в порядке."""
     DATA = ROOT / "data" if lang == "it" else ROOT / "data" / lang
@@ -46,6 +55,11 @@ def check(lang):
             for key in ("title", T, "emoji", "words"):
                 if key not in topic:
                     errors.append(f"{topic_path}: нет поля {key}")
+
+            # Незаполненная заготовка из tools/new-topic.py: где-то остались «…»
+            blanks = placeholders(topic)
+            if blanks:
+                errors.append(f"{topic_path}: не заполнено «…» в {len(blanks)} местах, например: {', '.join(blanks[:3])}")
 
             # Сценка для «Поговорить с Claude» (необязательна: без неё — общий разговор на тему)
             talk = topic.get("talk")

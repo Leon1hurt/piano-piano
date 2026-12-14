@@ -69,6 +69,7 @@ python3 -m http.server 8000
 | `tools/make-icons.swift` | пересоздать PNG-иконки: `swift tools/make-icons.swift` |
 | `tools/check-content.py` | проверить контент обоих языков: `python3 tools/check-content.py` (только немецкий: `… de`) |
 | `tools/check-texts.py` | проверить тексты, диалоги, письмо и итоговые работы: каждое слово есть в словаре — `python3 tools/check-texts.py` |
+| `tools/new-topic.py` | заготовка новой темы: файл, `levels.json` и `sw.js` одной командой — см. «Добавить тему» ниже |
 | `tools/check-sw.py` | проверить офлайн-кэш: все файлы из `FILES` в `sw.js` есть, и все js, css и данные в него попали — `python3 tools/check-sw.py` |
 | `.github/workflows/check.yml` | автопроверка на GitHub при каждой выкладке: все проверки выше и склейка прогресса. Если что-то сломалось, GitHub пришлёт письмо |
 
@@ -95,8 +96,14 @@ python3 -m http.server 8000
 Слова автоматически делятся на уроки по 6 штук (`lessonSize` в `levels.json`).
 `drills` — упражнения «вставь пропущенное»: в `opts` первый вариант всегда правильный (в приложении варианты перемешиваются).
 
-**Добавить тему:** создать файл в `data/…` (немецкую — в `data/de/…`), вписать его в `levels.json` своего языка и в список `FILES` в `sw.js`,
-затем запустить `python3 tools/check-content.py`.
+**Добавить тему** — одной командой (язык, уровень, слаг, название по-русски, название на языке, эмодзи):
+
+```bash
+python3 tools/new-topic.py de b1 beruf "Профессии" "Berufe" 💼
+```
+
+Скрипт создаст заготовку `data/de/b1/51-beruf.json` с «…», впишет тему в `levels.json` своего языка и в `FILES` в `sw.js`, поднимет `VERSION`.
+Замени все «…» на настоящий текст и запусти `python3 tools/check-content.py`: пока остались «…», проверка не пройдёт.
 
 ## Как выложить изменения
 
