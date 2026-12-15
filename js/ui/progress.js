@@ -1,7 +1,7 @@
 // ============ Вкладка «Прогресс» ============
 import { loadCourse, topicStatus, findTopic } from '../content.js';
 import { data, getSetting } from '../storage.js';
-import { stats, today } from '../srs.js';
+import { stats, today, addDays } from '../srs.js';
 import {
   currentStreak, bestStreak, studiedToday, streakAtRisk, thisWeek,
   wordsKnown, milestones, scheduleStatus, currentPhase, learnedSeries, LEVELS, GOAL_WORDS, PLANS, planId,
@@ -66,12 +66,22 @@ export async function renderProgress(el, nav = {}) {
 
     ${minutesCardHTML()}
 
+    ${yearCardHTML()}
+
     ${achievementsCardHTML()}
 
     ${await weakCardHTML()}
 
     ${await examsSummaryHTML()}`;
   wireWeak(el, nav);
+  const heat = el.querySelector('#heat');
+  if (heat) {
+    heat.scrollLeft = heat.scrollWidth;
+    heat.onclick = (e) => {
+      const day = e.target.dataset?.day;
+      if (day) el.querySelector('#heat-day').textContent = `📅 ${day}`;
+    };
+  }
 }
 
 // Полоса A1 → A2 → B1 → B2 → C1 по числу слов
@@ -262,5 +272,50 @@ function achievementsCardHTML() {
           </div>`).join('')}
       </div>
       <p class="muted" id="badge-desc">Нажми на значок, чтобы узнать, за что он.</p>
+    </section>`;
+}
+
+// ---------- Год занятий: квадратик на каждый день, как на GitHub ----------
+// Яркость — по минутам (timer.js), а для дней до таймера — по числу ответов.
+function dayScore(d) {
+  if (!d) return 0;
+  if (d.sec) return d.sec / 60;
+  const answers = Object.entries(d).reduce((s, [k, v]) => s + (typeof v === 'number' && k !== 'sec' ? v : 0), 0);
+  return answers / 3; // примерно 3 ответа в минуту
+}
+const heatLevel = (min) => (min <= 0 ? 0 : min < 5 ? 1 : min < 15 ? 2 : min < 30 ? 3 : 4);
+
+function yearCardHTML() {
+  const log = data().log;
+  const end = today();
+  const t = new Date(`${end}T12:00`);
+  // 53 недели, колонка — неделя с понедельника; последняя колонка — текущая неделя
+  const lastMonday = addDays(end, -((t.getDay() + 6) % 7));
+  const firstMonday = addDays(lastMonday, -52 * 7);
+  const weeks = [];
+  let active = 0;
+  for (let w = 0; w < 53; w++) {
+    const days = [];
+    for (let i = 0; i < 7; i++) {
+      const date = addDays(firstMonday, w * 7 + i);
+      const score = date > end ? -1 : dayScore(log[date]);
+      if (score > 0) active++;
+      days.push({ date, score });
+    }
+    weeks.push(days);
+  }
+  const month = (date) => new Date(`${date}T12:00`).toLocaleDateString('ru-RU', { month: 'short' }).replace('.', '');
+  const label = (d) => `${new Date(`${d.date}T12:00`).toLocaleDateString('ru-RU', { day: 'numeric', month: 'long' })}: ${d.score > 0 ? `~${Math.max(1, Math.round(d.score))} мин` : 'не занимался'}`;
+  return `
+    <section class="card">
+      <div class="row-between"><h2>📅 Год занятий</h2><span class="pill">${active} ${plural(active, 'день', 'дня', 'дней')}</span></div>
+      <div class="heat-scroll" id="heat">
+        <div class="heat-months">${weeks.map((w, i) => `<span>${i === 0 || w[0].date.slice(5, 7) !== weeks[i - 1][0].date.slice(5, 7) ? month(w[0].date) : ''}</span>`).join('')}</div>
+        <div class="heat">
+          ${weeks.map((w) => `<div class="heat-week">${w.map((d) => (d.score < 0 ? '<i class="future"></i>' : `<i class="h${heatLevel(d.score)}${d.date === end ? ' today' : ''}" data-day="${label(d)}"></i>`)).join('')}</div>`).join('')}
+        </div>
+      </div>
+      <p class="muted heat-day" id="heat-day">Нажми на квадратик — покажу день.</p>
+      <div class="heat-legend"><small>меньше</small><i class="h0"></i><i class="h1"></i><i class="h2"></i><i class="h3"></i><i class="h4"></i><small>больше</small></div>
     </section>`;
 }
