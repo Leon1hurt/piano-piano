@@ -1272,3 +1272,12 @@ button { font: inherit; color: inherit; }
 .week-ring .ring-n { font: 900 20px var(--font); fill: var(--text); }
 .week-ring .ring-of { font: 700 11px var(--font); fill: var(--muted); }
 .hf-note { font-size: 13px; margin-top: 14px; }
+
+/* ---------- Экран загрузки с фактом ---------- */
+.loader { text-align: center; margin: 18vh auto 0; max-width: 420px; padding: 0 12px; animation: loader-in .3s ease-out both .1s; }
+.loader-icon { font-size: 52px; animation: loader-pulse 1.4s ease-in-out infinite; }
+.loader-fact { background: var(--card); border: 2px solid var(--line); border-radius: 18px; padding: 16px 18px; line-height: 1.5; margin: 18px 0 10px; }
+.loader-fact b { color: var(--tomato); }
+.loader-wait { color: var(--muted); font-weight: 700; font-size: 14px; }
+@keyframes loader-pulse { 50% { transform: scale(1.08); opacity: .75; } }
+@keyframes loader-in { from { opacity: 0; transform: translateY(8px); } }

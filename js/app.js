@@ -26,6 +26,7 @@ import { renderSearch } from './ui/search.js';
 import { renderPairs } from './ui/pairs.js';
 import { renderBridgesMenu, renderBridges } from './ui/bridges.js';
 import { renderHandsFree } from './ui/handsfree.js';
+import { loaderHTML } from './facts.js';
 import { isSilent, setSilent } from './silent.js';
 import { WEEK_GOALS, weekGoalJustDone } from './timer.js'; // timer.js ещё и считает минуты занятий
 import { wordsFileText, wordsFileName, importWords } from './wordfile.js';
@@ -293,14 +294,22 @@ function showTab(name) {
   animate();
   window.scrollTo(0, 0);
   updateStreak();
-  return tabs[name](); // промис: дождаться, пока вкладка нарисуется (нужно для ссылок #quick и #repeat)
+  // Вкладка рисуется дольше четверти секунды — показываем экран загрузки с фактом.
+  // Только если вкладка ещё ничего не нарисовала (иначе сломали бы её наполовину готовый экран).
+  const before = screenEl.firstChild;
+  const loading = setTimeout(() => {
+    if (currentTab === name && screenEl.firstChild === before && !screenEl.querySelector('.loader')) screenEl.innerHTML = loaderHTML();
+  }, 250);
+  const done = tabs[name](); // промис: дождаться, пока вкладка нарисуется (нужно для ссылок #quick и #repeat)
+  Promise.resolve(done).finally(() => clearTimeout(loading));
+  return done;
 }
 
 document.querySelectorAll('.tab').forEach((t) => (t.onclick = () => showTab(t.dataset.tab)));
 
 // ---------- Экраны ----------
 async function showPath() {
-  if (!screenEl.innerHTML.trim()) screenEl.innerHTML = '<p class="loading">🐌 Загружаю уроки…</p>';
+  if (!screenEl.innerHTML.trim()) screenEl.innerHTML = loaderHTML();
   const plan = await planToday();
   screenEl.innerHTML = `
     ${!isInstalled && isIOS ? installHint() : ''}
@@ -875,4 +884,16 @@ if ('serviceWorker' in navigator) {
   const registerSW = () => navigator.serviceWorker.register(`sw.js?lang=${LANG.code}`).catch((err) => console.warn('SW не зарегистрирован:', err));
   if (document.readyState === 'complete') registerSW();
   else window.addEventListener('load', registerSW);
+
+  // Новая версия приложения скачалась и включилась — перезагружаемся, чтобы сразу показать её.
+  // Посреди урока не мешаем: обновление покажется при следующем открытии.
+  // При самой первой установке (раньше service worker не было) ничего не делаем.
+  const hadController = Boolean(navigator.serviceWorker.controller);
+  let reloading = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!hadController || reloading) return;
+    if (app.classList.contains('in-lesson')) return toast('✨ Aeterna обновилась — новое будет при следующем открытии');
+    reloading = true;
+    location.reload();
+  });
 }

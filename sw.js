@@ -4,7 +4,7 @@
 // 2) показывает напоминания (push-уведомления), даже когда приложение закрыто.
 
 // ВАЖНО: при каждом изменении файлов увеличивай версию — иначе iPhone покажет старую.
-const VERSION = 'v58';
+const VERSION = 'v59';
 const CACHE = `piano-piano-${VERSION}`;
 
 const FILES = [
@@ -51,6 +51,8 @@ const FILES = [
   'js/ui/bridges.js',
   'js/ui/mistake.js',
   'js/ui/handsfree.js',
+  'js/facts.js',
+  'js/boot.js',
   'js/ui/shadowing.js',
   'js/talk.js',
   'js/weak.js',
@@ -220,19 +222,24 @@ self.addEventListener('activate', (event) => {
   self.clients.claim();
 });
 
-// Запросы: сначала пробуем сеть (чтобы получать свежую версию),
-// если интернета нет — берём из кэша.
+// Запросы: сначала берём из кэша (мгновенно, даже при плохой связи), если файла там нет — из сети
+// и запоминаем. Свежесть не страдает: при каждой новой VERSION установка заново скачивает
+// все файлы с сервера (cache: 'reload'), а браузер сам проверяет sw.js при каждом открытии.
 self.addEventListener('fetch', (event) => {
   // Кэшируем только свои файлы (запросы к базе данных и т.п. не трогаем)
   if (event.request.method !== 'GET' || new URL(event.request.url).origin !== location.origin) return;
   event.respondWith(
-    fetch(event.request)
-      .then((res) => {
-        const copy = res.clone();
-        caches.open(CACHE).then((c) => c.put(event.request, copy));
-        return res;
-      })
-      .catch(() => caches.match(event.request, { ignoreSearch: true }))
+    caches.match(event.request, { ignoreSearch: true }).then(
+      (hit) =>
+        hit ||
+        fetch(event.request).then((res) => {
+          if (res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE).then((c) => c.put(event.request, copy));
+          }
+          return res;
+        })
+    )
   );
 });
 
