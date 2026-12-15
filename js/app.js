@@ -27,6 +27,7 @@ import { renderPairs } from './ui/pairs.js';
 import { renderBridgesMenu, renderBridges } from './ui/bridges.js';
 import { renderHandsFree } from './ui/handsfree.js';
 import { loaderHTML } from './facts.js';
+import { groupCards } from './ui/groups.js';
 import { isSilent, setSilent } from './silent.js';
 import { WEEK_GOALS, weekGoalJustDone } from './timer.js'; // timer.js ещё и считает минуты занятий
 import { wordsFileText, wordsFileName, importWords } from './wordfile.js';
@@ -360,7 +361,7 @@ async function showReviewTab() {
 
     <button class="card search-entry" id="search">🔍 <span>Найти слово…</span></button>
 
-    <section class="card">
+    <section class="card" data-group="words">
       <h2>Мои слова</h2>
       <div class="stat-row">
         <div><b>${st.total}</b><small>всего</small></div>
@@ -370,7 +371,7 @@ async function showReviewTab() {
       <p class="muted" style="margin-top:8px">«Знаю твёрдо» — следующий повтор не раньше чем через 3 недели.</p>
     </section>
 
-    <section class="card">
+    <section class="card" data-group="words">
       <h2>Прогноз на неделю</h2>
       <div class="forecast">
         ${fc.map((n, i) => `
@@ -386,32 +387,32 @@ async function showReviewTab() {
   const phrases = await phraseCount();
   const ready = phrases >= 3;
   screenEl.insertAdjacentHTML('beforeend', `
-    <section class="card my-entry">
+    <section class="card my-entry" data-group="ear">
       <div><h2>🎧 Аудирование</h2><p>${ready ? 'Диктант и понимание на слух' : 'Появится после первых уроков'}</p></div>
       ${ready ? '<button class="btn small" data-practice="listening">10 фраз</button>' : ''}
     </section>
-    <section class="card my-entry">
+    <section class="card my-entry" data-group="read">
       <div><h2>✍️ Перевод</h2><p>${ready ? `С русского ${LANG.to}` : 'Появится после первых уроков'}</p></div>
       ${ready ? '<button class="btn small" data-practice="translation">10 фраз</button>' : ''}
     </section>
-    <section class="card my-entry">
+    <section class="card my-entry" data-group="ear">
       <div><h2>🗣️ Говорение</h2><p>${ready ? 'Скажи фразу вслух' : 'Появится после первых уроков'}<br><button class="link-btn inline" id="mic-check">Проверить микрофон</button></p></div>
       ${ready ? '<button class="btn small" data-practice="speaking">10 фраз</button>' : ''}
     </section>
-    ${ready ? `<p class="muted center">Фразы — из пройденных уроков: сейчас их ${phrases}</p>` : ''}
-    <section class="card my-entry">
+    ${ready ? `<p class="muted center" data-group="ear">Фразы — из пройденных уроков: сейчас их ${phrases}</p>` : ''}
+    <section class="card my-entry" data-group="ear">
       <div><h2>👂 Минимальные пары</h2><p>${LANG.code === 'de' ? 'Stadt или Staat? schon или schön?' : 'pala или palla? caro или carro?'} Тренировка слуха</p></div>
       <button class="btn small" id="pairs">12 пар</button>
     </section>
-    <section class="card my-entry">
+    <section class="card my-entry" data-group="ear">
       <div><h2>🎙️ Shadowing</h2><p>Повторяй вслух сразу за диктором — для произношения и беглости</p></div>
       <button class="btn small" id="shadowing">Открыть</button>
     </section>
-    <section class="card my-entry">
+    <section class="card my-entry" data-group="words">
       <div><h2>🎧 Без рук</h2><p>Слово по-русски → пауза → ответ и пример. Для прогулки: смотреть в телефон не нужно</p></div>
       <button class="btn small" id="handsfree">Слушать</button>
     </section>
-    <section class="card my-entry">
+    <section class="card my-entry" data-group="grammar">
       <div><h2>🌉 Мосты 🇮🇹 ↔ 🇩🇪</h2><p>Ложные друзья (caldo — горячий, kalt — холодный), разный род, похожие слова</p></div>
       <button class="btn small" id="bridges">Открыть</button>
     </section>`);
@@ -435,7 +436,7 @@ async function showReviewTab() {
     const nouns = await articleCount();
     const enough = nouns >= 5;
     screenEl.insertAdjacentHTML('beforeend', `
-      <section class="card my-entry">
+      <section class="card my-entry" data-group="grammar">
         <div><h2>🎨 Артикли</h2><p>${enough ? `<span class="g-m">der</span>, <span class="g-f">die</span> или <span class="g-n">das</span>? · слов: ${nouns}` : 'Появится после первых уроков с существительными'}</p></div>
         ${enough ? '<button class="btn small" id="articles">15 слов</button>' : ''}
       </section>`);
@@ -451,7 +452,7 @@ async function showReviewTab() {
     const caseNouns = await caseCount();
     const caseReady = caseNouns >= 5;
     screenEl.insertAdjacentHTML('beforeend', `
-      <section class="card my-entry">
+      <section class="card my-entry" data-group="grammar">
         <div><h2>🧩 Падежи</h2><p>${caseReady ? 'Ich sehe <b>den</b> Hund · mit <b>dem</b> Auto — артикль в нужном падеже' : 'Появится после первых уроков с существительными'}</p></div>
         ${caseReady ? '<button class="btn small" id="cases">15 фраз</button>' : ''}
       </section>`);
@@ -467,7 +468,7 @@ async function showReviewTab() {
     const plNouns = await pluralCount();
     const plReady = plNouns >= 5;
     screenEl.insertAdjacentHTML('beforeend', `
-      <section class="card my-entry">
+      <section class="card my-entry" data-group="grammar">
         <div><h2>📚 Множественное число</h2><p>${plReady ? `der Tisch → die Tische · слов: ${plNouns}` : 'Появится после первых уроков с существительными'}</p></div>
         ${plReady ? '<button class="btn small" id="plurals">15 слов</button>' : ''}
       </section>`);
@@ -481,7 +482,7 @@ async function showReviewTab() {
 
     // Тренажёр порядка слов: собрать фразу из кусочков по 9 правилам
     screenEl.insertAdjacentHTML('beforeend', `
-      <section class="card my-entry">
+      <section class="card my-entry" data-group="grammar">
         <div><h2>🔀 Порядок слов</h2><p>Глагол на 2-м месте, рамка, weil … в конце — 9 правил</p></div>
         <button class="btn small" id="wordorder">Открыть</button>
       </section>`);
@@ -489,7 +490,7 @@ async function showReviewTab() {
 
     // Три формы сильных глаголов: fahren – fuhr – ist gefahren
     screenEl.insertAdjacentHTML('beforeend', `
-      <section class="card my-entry">
+      <section class="card my-entry" data-group="grammar">
         <div><h2>🔤 Сильные глаголы</h2><p>fahren – fuhr – ist gefahren · 74 глагола<br><button class="link-btn inline" data-verbs="B1">Вместе с B1</button></p></div>
         <button class="btn small" data-verbs="A2">15 глаголов</button>
       </section>`);
@@ -508,7 +509,7 @@ async function showReviewTab() {
   const open = texts.filter((x) => x.open).length;
   const read = texts.filter((x) => x.read).length;
   screenEl.insertAdjacentHTML('beforeend', `
-    <section class="card my-entry">
+    <section class="card my-entry" data-group="read">
       <div><h2>📖 Чтение</h2><p>${open ? `Тексты с переводом слов · прочитано ${read} из ${texts.length}` : `Первый текст — после темы «${firstTopic(texts)}»`}</p></div>
       <button class="btn small" id="open-texts">${open ? 'Читать' : 'Открыть'}</button>
     </section>`);
@@ -519,7 +520,7 @@ async function showReviewTab() {
   const dOpen = dlgs.filter((x) => x.open).length;
   const dDone = dlgs.filter((x) => x.done).length;
   screenEl.insertAdjacentHTML('beforeend', `
-    <section class="card my-entry">
+    <section class="card my-entry" data-group="ear">
       <div><h2>💬 Диалоги</h2><p>${dOpen ? `Сценки из жизни · пройдено ${dDone} из ${dlgs.length}` : `Первый диалог — после темы «${firstTopic(dlgs)}»`}</p></div>
       <button class="btn small" id="open-dialogues">${dOpen ? 'Слушать' : 'Открыть'}</button>
     </section>`);
@@ -530,7 +531,7 @@ async function showReviewTab() {
   const wOpen = tasks.filter((x) => x.open).length;
   const wDone = tasks.filter((x) => x.done).length;
   screenEl.insertAdjacentHTML('beforeend', `
-    <section class="card my-entry">
+    <section class="card my-entry" data-group="read">
       <div><h2>📝 Письмо</h2><p>${wOpen ? `Тексты по плану + проверка ИИ · сдано ${wDone} из ${tasks.length}` : `Первое задание — после темы «${firstTopic(tasks)}»`}</p></div>
       <button class="btn small" id="open-writing">${wOpen ? 'Писать' : 'Открыть'}</button>
     </section>`);
@@ -553,7 +554,7 @@ async function showReviewTab() {
   // Мои слова
   const mine = myWords().length;
   screenEl.insertAdjacentHTML('beforeend', `
-    <section class="card my-entry">
+    <section class="card my-entry" data-group="words">
       <div><h2>✍️ Мои слова</h2><p>${mine ? `${mine} ${plural(mine, 'слово', 'слова', 'слов')} — тоже в повторении` : 'Добавляй свои слова и фразы — они попадут в повторение'}</p></div>
       <button class="btn small" id="my-words">${mine ? 'Открыть' : '+ Добавить'}</button>
     </section>`);
@@ -566,7 +567,7 @@ async function showReviewTab() {
   // Справочник: грамматика тем, которые уже начаты
   const started = course.topics.filter((t) => t.grammar && (lessonsDone(t.id) > 0 || theorySeen(t.id)));
   screenEl.insertAdjacentHTML('beforeend', `
-    <section class="card">
+    <section class="card" data-group="grammar">
       <h2>📘 Справочник грамматики</h2>
       ${started.length
         ? `<ul class="grammar-index">${started.map((t) => `
@@ -581,6 +582,7 @@ async function showReviewTab() {
   const btn = screenEl.querySelector('#review-now');
   if (btn) btn.onclick = () => startReview(due);
   screenEl.querySelector('#search').onclick = showSearch;
+  groupCards(screenEl); // разложить карточки по сворачиваемым разделам
 }
 
 /** Экран темы сразу с открытой теорией */
