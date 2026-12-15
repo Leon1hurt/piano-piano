@@ -1,0 +1,64 @@
+{
+  "id": "b1/57-beziehungen",
+  "title": "Отношения",
+  "titleDe": "Beziehungen",
+  "emoji": "💞",
+  "talk": {"role": "Sarah, твоя подруга, которая просит совета", "scene": "Сара поссорилась с парнем и звонит тебе за советом.", "tasks": ["расспроси, что случилось: Worüber habt ihr euch gestritten?", "дай совет: Du solltest mit ihm darüber sprechen.", "расскажи похожую историю из своей жизни"]},
+  "grammar": {
+    "title": "Глаголы с предлогами: worauf? — darauf",
+    "text": [
+      "Многие глаголы требуют свой предлог — его учат вместе с глаголом: warten auf + Akk (ждать), sich freuen über + Akk (радоваться), sich freuen auf + Akk (ждать с радостью), denken an + Akk (думать о), sich kümmern um (заботиться о), Angst haben vor + Dat (бояться).",
+      "Если речь о вещи или событии, «предлог + это» превращается в da(r)- + предлог: Ich warte darauf. Ich denke daran. Вопрос — wo(r)-: Worauf wartest du? Worüber freust du dich? Перед гласной вставляется r: darüber, worauf.",
+      "Если речь о человеке — предлог + местоимение: Ich warte auf ihn. An wen denkst du? Mit wem sprichst du?"
+    ],
+    "table": {
+      "head": ["Глагол", "Предлог", "Вопрос — ответ"],
+      "rows": [
+        ["warten", "auf + Akk", "Worauf? — Darauf."],
+        ["sich freuen", "über + Akk", "Worüber? — Darüber."],
+        ["denken", "an + Akk", "Woran? — Daran."],
+        ["sich kümmern", "um + Akk", "Worum? — Darum."],
+        ["Angst haben", "vor + Dat", "Wovor? — Davor."],
+        ["sprechen", "mit + Dat", "Mit wem? — Mit ihr."]
+      ]
+    },
+    "drills": [
+      {"q": "Ich warte schon seit einer Stunde ___ dich.", "a": "auf", "opts": ["auf", "für", "an", "über"], "ru": "Я жду тебя уже целый час.", "hint": "warten + …"},
+      {"q": "Wir freuen uns sehr ___ das Geschenk.", "a": "über", "opts": ["über", "auf", "an", "für"], "ru": "Мы очень рады подарку.", "hint": "радость о том, что уже есть"},
+      {"q": "___ denkst du gerade?", "a": "Woran", "opts": ["Woran", "Wovon", "Worauf", "Wofür"], "ru": "О чём ты сейчас думаешь?", "hint": "denken an"},
+      {"q": "Hast du Angst vor der Prüfung? — Ja, ich habe Angst ___.", "a": "davor", "opts": ["davor", "darüber", "daran", "dafür"], "ru": "Боишься экзамена? — Да, боюсь.", "hint": "Angst haben vor"},
+      {"q": "Wer kümmert sich ___ die Kinder?", "a": "um", "opts": ["um", "für", "auf", "an"], "ru": "Кто заботится о детях?", "hint": "sich kümmern + …"},
+      {"q": "Ich ärgere mich ___ meinen Bruder.", "a": "über", "opts": ["über", "an", "mit", "vor"], "ru": "Я злюсь на брата.", "hint": "sich ärgern + …"}
+    ]
+  },
+  "words": [
+    {"de": "das Verhältnis", "ru": "отношения", "ex": "Ich habe ein gutes Verhältnis zu meiner Schwester.", "exRu": "У меня хорошие отношения с сестрой."},
+    {"de": "zusammenleben", "ru": "жить вместе", "ex": "Sie leben seit einem Jahr zusammen.", "exRu": "Они живут вместе год."},
+    {"de": "sich verloben", "ru": "обручиться", "ex": "Sie haben sich an Weihnachten verlobt.", "exRu": "Они обручились на Рождество."},
+    {"de": "sich trennen", "ru": "расстаться", "ex": "Sie haben sich nach fünf Jahren getrennt.", "exRu": "Они расстались через пять лет."},
+    {"de": "sich versöhnen", "ru": "помириться", "ex": "Wir haben uns wieder versöhnt.", "exRu": "Мы снова помирились."},
+    {"de": "verzeihen", "ru": "прощать", "ex": "Kannst du mir verzeihen?", "exRu": "Ты можешь меня простить?"},
+    {"de": "die Eifersucht", "ru": "ревность", "ex": "Eifersucht macht alles kaputt.", "exRu": "Ревность всё разрушает."},
+    {"de": "betrügen", "ru": "изменять; обманывать", "ex": "Er hat sie betrogen.", "exRu": "Он ей изменил."},
+    {"de": "treu", "ru": "верный", "ex": "Mein Hund ist sehr treu.", "exRu": "Моя собака очень верная."},
+    {"de": "die Treue", "ru": "верность", "ex": "Treue ist mir wichtig.", "exRu": "Для меня важна верность."},
+    {"de": "die Ehrlichkeit", "ru": "честность", "ex": "Ehrlichkeit ist die Basis jeder Beziehung.", "exRu": "Честность — основа любых отношений."},
+    {"de": "ertragen", "ru": "терпеть", "ex": "Ich kann Lügen nicht ertragen.", "exRu": "Терпеть не могу ложь."},
+    {"de": "Liebe auf den ersten Blick", "ru": "любовь с первого взгляда", "ex": "Es war Liebe auf den ersten Blick.", "exRu": "Это была любовь с первого взгляда."},
+    {"de": "die Unterstützung", "ru": "поддержка", "ex": "Danke für deine Unterstützung!", "exRu": "Спасибо за поддержку!"},
+    {"de": "sich kümmern um", "ru": "заботиться о", "ex": "Sie kümmert sich um ihre Mutter.", "exRu": "Она заботится о своей маме."},
+    {"de": "sich verlassen auf", "ru": "полагаться на", "ex": "Auf ihn kann man sich verlassen.", "exRu": "На него можно положиться."},
+    {"de": "der Kompromiss", "ru": "компромисс", "ex": "Wir haben einen Kompromiss gefunden.", "exRu": "Мы нашли компромисс."},
+    {"de": "das Vertrauen", "ru": "доверие", "ex": "Vertrauen ist wichtiger als Liebe.", "exRu": "Доверие важнее любви."},
+    {"de": "sich ärgern über", "ru": "злиться на", "ex": "Ärgere dich nicht über Kleinigkeiten!", "exRu": "Не злись из-за мелочей!"},
+    {"de": "sich freuen auf", "ru": "ждать с радостью", "ex": "Ich freue mich auf das Wochenende.", "exRu": "Я жду не дождусь выходных."},
+    {"de": "sich beschweren über", "ru": "жаловаться на", "ex": "Er beschwert sich über alles.", "exRu": "Он на всё жалуется."},
+    {"de": "das Missverständnis", "ru": "недоразумение", "ex": "Das war nur ein Missverständnis.", "exRu": "Это было просто недоразумение."},
+    {"de": "die Krise", "ru": "кризис", "ex": "Sie stecken in einer Krise.", "exRu": "У них кризис."},
+    {"de": "Schluss machen", "ru": "порвать (отношения)", "ex": "Sie hat mit ihrem Freund Schluss gemacht.", "exRu": "Она порвала со своим парнем."},
+    {"de": "der Seelenverwandte", "ru": "родственная душа", "ex": "Er ist mein Seelenverwandter.", "exRu": "Он моя родственная душа."},
+    {"de": "flirten", "ru": "флиртовать", "ex": "Er flirtet mit allen.", "exRu": "Он флиртует со всеми."},
+    {"de": "die Fernbeziehung", "ru": "отношения на расстоянии", "ex": "Eine Fernbeziehung ist nicht leicht.", "exRu": "Отношения на расстоянии — это непросто."},
+    {"de": "respektvoll", "ru": "уважительный", "ex": "Sie gehen respektvoll miteinander um.", "exRu": "Они уважительно относятся друг к другу."}
+  ]
+}

@@ -31,7 +31,7 @@
     {
       "id": "B1",
       "title": "Средний",
-      "topics": ["b1/51-opinioni", "b1/52-ricordi", "b1/53-usanze", "b1/54-se"]
+      "topics": ["b1/51-opinioni", "b1/52-ricordi", "b1/53-usanze", "b1/54-se", "b1/55-lavoro", "b1/56-ambiente", "b1/57-relazioni", "b1/58-media"]
     },
     { "id": "B2", "title": "Выше среднего", "topics": [] },
     { "id": "C1", "title": "Продвинутый", "topics": [] }

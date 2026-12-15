@@ -1,0 +1,62 @@
+{
+  "id": "b1/55-beruf",
+  "title": "Работа и карьера",
+  "titleDe": "Arbeit und Beruf",
+  "emoji": "💼",
+  "talk": {"role": "Frau Krüger, HR-менеджер компании в Мюнхене", "scene": "Ты пришёл на второе собеседование: вы обсуждаете твой опыт и условия работы.", "tasks": ["расскажи об опыте: Ich habe bei einer Firma gearbeitet, die …", "спроси об условиях: Vertrag, Arbeitszeit, Urlaub, Homeoffice", "опиши идеального коллегу: ein Kollege, mit dem … / auf den …"]},
+  "grammar": {
+    "title": "Относительные придаточные: der, die, das",
+    "text": [
+      "Relativsatz — «который»: Der Kollege, der neben mir sitzt, ist nett. Род и число местоимение берёт от слова, к которому относится, а падеж — от своей роли в придаточном. Глагол — в конце.",
+      "Формы как у определённого артикля, кроме Dativ мн. ч. (denen) и Genitiv (dessen, deren): Das ist die Firma, in der ich arbeite. Die Kollegen, mit denen ich esse, sind nett.",
+      "Akkusativ мужского рода — den: Der Job, den ich suche, … С предлогом: der Chef, mit dem ich spreche. Вместо «in der» о месте можно сказать wo: die Stadt, wo ich wohne."
+    ],
+    "table": {
+      "head": ["Падеж", "м. р.", "ж. р.", "ср. р.", "мн. ч."],
+      "rows": [
+        ["Nom.", "der", "die", "das", "die"],
+        ["Akk.", "den", "die", "das", "die"],
+        ["Dat.", "dem", "der", "dem", "denen"],
+        ["Gen.", "dessen", "deren", "dessen", "deren"]
+      ]
+    },
+    "drills": [
+      {"q": "Der Kollege, ___ neben mir sitzt, ist sehr nett.", "a": "der", "opts": ["der", "den", "dem", "die"], "ru": "Коллега, который сидит рядом со мной, очень милый.", "hint": "м. р., Nominativ"},
+      {"q": "Das ist die Firma, in ___ ich arbeite.", "a": "der", "opts": ["der", "die", "dem", "den"], "ru": "Это фирма, в которой я работаю.", "hint": "ж. р., in + Dativ"},
+      {"q": "Der Job, ___ ich suche, ist nicht leicht zu finden.", "a": "den", "opts": ["den", "der", "dem", "das"], "ru": "Работу, которую я ищу, найти нелегко.", "hint": "м. р., Akkusativ"},
+      {"q": "Die Kollegen, mit ___ ich zu Mittag esse, kommen aus Spanien.", "a": "denen", "opts": ["denen", "die", "den", "dem"], "ru": "Коллеги, с которыми я обедаю, из Испании.", "hint": "мн. ч., mit + Dativ"},
+      {"q": "Das Projekt, ___ ich leite, ist sehr wichtig.", "a": "das", "opts": ["das", "der", "den", "dem"], "ru": "Проект, которым я руковожу, очень важный.", "hint": "ср. р., Akkusativ"},
+      {"q": "Die Chefin, ___ Büro im dritten Stock ist, heißt Frau Weber.", "a": "deren", "opts": ["deren", "dessen", "die", "der"], "ru": "Начальница, чей кабинет на третьем этаже, — госпожа Вебер.", "hint": "«чей» — ж. р."}
+    ]
+  },
+  "words": [
+    {"de": "die Anstellung", "ru": "работа, место", "ex": "Ich suche eine feste Anstellung.", "exRu": "Я ищу постоянную работу."},
+    {"de": "der Arbeitnehmer", "ru": "работник", "ex": "Die Firma hat hundert Arbeitnehmer.", "exRu": "В фирме сто работников."},
+    {"de": "der Arbeitgeber", "ru": "работодатель", "ex": "Mein Arbeitgeber zahlt pünktlich.", "exRu": "Мой работодатель платит вовремя."},
+    {"de": "einstellen", "ru": "нанимать", "ex": "Die Firma stellt neue Mitarbeiter ein.", "exRu": "Фирма нанимает новых сотрудников."},
+    {"de": "entlassen", "ru": "увольнять", "ex": "Die Firma hat zwanzig Leute entlassen.", "exRu": "Фирма уволила двадцать человек."},
+    {"de": "die Kündigung", "ru": "увольнение", "ex": "Er hat die Kündigung bekommen.", "exRu": "Его уволили."},
+    {"de": "unbefristet", "ru": "бессрочный", "ex": "Ich habe einen unbefristeten Vertrag.", "exRu": "У меня бессрочный договор."},
+    {"de": "befristet", "ru": "срочный, ограниченный", "ex": "Der Vertrag ist auf ein Jahr befristet.", "exRu": "Договор заключён на год."},
+    {"de": "die Teilzeit", "ru": "неполный рабочий день", "ex": "Sie arbeitet in Teilzeit.", "exRu": "Она работает неполный день."},
+    {"de": "die Gehaltsabrechnung", "ru": "расчётный листок", "ex": "Prüf deine Gehaltsabrechnung!", "exRu": "Проверь свой расчётный листок!"},
+    {"de": "die Überstunde", "ru": "сверхурочный час", "ex": "Ich habe diese Woche zehn Überstunden gemacht.", "exRu": "На этой неделе я отработал десять часов сверхурочно."},
+    {"de": "die Beförderung", "ru": "повышение", "ex": "Sie hat eine Beförderung bekommen.", "exRu": "Она получила повышение."},
+    {"de": "die Frist", "ru": "срок", "ex": "Die Frist endet am Freitag.", "exRu": "Срок истекает в пятницу."},
+    {"de": "der Sitz", "ru": "головной офис", "ex": "Die Firma hat ihren Sitz in Hamburg.", "exRu": "Головной офис фирмы в Гамбурге."},
+    {"de": "die Gewerkschaft", "ru": "профсоюз", "ex": "Die Gewerkschaft fordert mehr Lohn.", "exRu": "Профсоюз требует повышения зарплаты."},
+    {"de": "die Arbeitslosigkeit", "ru": "безработица", "ex": "Die Arbeitslosigkeit ist gesunken.", "exRu": "Безработица снизилась."},
+    {"de": "anspruchsvoll", "ru": "требовательный; сложный", "ex": "Die Arbeit ist sehr anspruchsvoll.", "exRu": "Работа очень сложная."},
+    {"de": "die Verantwortung", "ru": "ответственность", "ex": "Ich trage viel Verantwortung.", "exRu": "На мне большая ответственность."},
+    {"de": "leiten", "ru": "руководить", "ex": "Sie leitet ein Team von zehn Leuten.", "exRu": "Она руководит командой из десяти человек."},
+    {"de": "die Branche", "ru": "отрасль", "ex": "Ich arbeite in der Tourismusbranche.", "exRu": "Я работаю в туристической отрасли."},
+    {"de": "das Homeoffice", "ru": "работа из дома", "ex": "Zweimal pro Woche bin ich im Homeoffice.", "exRu": "Два раза в неделю я работаю из дома."},
+    {"de": "die Schicht", "ru": "смена", "ex": "Diese Woche arbeite ich in der Nachtschicht.", "exRu": "На этой неделе я работаю в ночную смену."},
+    {"de": "die Weiterbildung", "ru": "повышение квалификации", "ex": "Die Firma bezahlt die Weiterbildung.", "exRu": "Фирма оплачивает повышение квалификации."},
+    {"de": "die Besprechung", "ru": "совещание", "ex": "Ich habe um drei eine Besprechung.", "exRu": "У меня совещание в три."},
+    {"de": "der Lohn", "ru": "заработная плата", "ex": "Der Lohn wird am Monatsende überwiesen.", "exRu": "Зарплату переводят в конце месяца."},
+    {"de": "das Einkommen", "ru": "доход", "ex": "Das durchschnittliche Einkommen ist gestiegen.", "exRu": "Средний доход вырос."},
+    {"de": "die Rente", "ru": "пенсия", "ex": "Mein Vater geht nächstes Jahr in Rente.", "exRu": "Мой папа выходит на пенсию в следующем году."},
+    {"de": "das Praktikum", "ru": "стажировка", "ex": "Ich habe ein Praktikum von sechs Monaten gemacht.", "exRu": "Я прошёл шестимесячную стажировку."}
+  ]
+}

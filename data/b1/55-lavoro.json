@@ -1,0 +1,64 @@
+{
+  "id": "b1/55-lavoro",
+  "title": "Работа и карьера",
+  "titleIt": "Il mondo del lavoro",
+  "emoji": "💼",
+  "talk": {"role": "Франческа, HR-менеджер миланской компании", "scene": "Ты пришёл на второе собеседование: вы обсуждаете твой опыт и условия работы.", "tasks": ["расскажи об опыте: Ho lavorato in un'azienda che … / in cui …", "спроси об условиях: contratto, orario, ferie, smart working", "опиши идеального коллегу: un collega con cui … / di cui …"]},
+  "grammar": {
+    "title": "Относительные слова: che, cui, il quale",
+    "text": [
+      "che — «который» без предлога, для людей и вещей, в любом роде и числе: Il collega che lavora con me è simpatico. Il progetto che ho finito è importante.",
+      "cui — «который» после предлога: l'azienda in cui lavoro, la persona con cui parlo, il motivo per cui sono qui. di cui — «о котором»: il libro di cui ti ho parlato.",
+      "il quale / la quale / i quali / le quali — то же, что che и cui, но в официальной речи; с предлогом артикль сливается: al quale, della quale. chi — «тот, кто»: Chi cerca trova."
+    ],
+    "table": {
+      "head": ["Слово", "Когда", "Пример"],
+      "rows": [
+        ["che", "без предлога", "Il lavoro che faccio mi piace."],
+        ["in cui", "«в котором»", "L'ufficio in cui lavoro è grande."],
+        ["con cui", "«с которым»", "Il collega con cui pranzo è Luca."],
+        ["di cui", "«о котором»", "Il libro di cui parlo è nuovo."],
+        ["il quale / la quale", "официально", "La ditta, la quale ha sede a Roma, …"],
+        ["chi", "«тот, кто»", "Chi lavora bene, fa carriera."]
+      ]
+    },
+    "drills": [
+      {"q": "Il collega ___ lavora con me è molto simpatico.", "a": "che", "opts": ["che", "cui", "chi", "quale"], "ru": "Коллега, который работает со мной, очень симпатичный.", "hint": "без предлога"},
+      {"q": "L'azienda in ___ lavoro è a Milano.", "a": "cui", "opts": ["cui", "che", "quale", "chi"], "ru": "Компания, в которой я работаю, находится в Милане.", "hint": "после предлога"},
+      {"q": "Questo è il progetto di ___ ti ho parlato.", "a": "cui", "opts": ["cui", "che", "quale", "chi"], "ru": "Это проект, о котором я тебе говорил.", "hint": "di + …"},
+      {"q": "___ arriva tardi deve aspettare.", "a": "Chi", "opts": ["Chi", "Che", "Cui", "Quale"], "ru": "Кто опаздывает, должен ждать.", "hint": "«тот, кто»"},
+      {"q": "La ragione per ___ ti chiamo è importante.", "a": "cui", "opts": ["cui", "che", "chi", "quale"], "ru": "Причина, по которой я тебе звоню, важная.", "hint": "per + …"},
+      {"q": "Il direttore, ___ quale ha firmato il contratto, è partito.", "a": "il", "opts": ["il", "la", "i", "le"], "ru": "Директор, который подписал контракт, уехал.", "hint": "il direttore — м. р., ед. ч."}
+    ]
+  },
+  "words": [
+    {"it": "l'impiego", "ru": "работа, место", "ex": "Cerco un impiego stabile.", "exRu": "Я ищу постоянную работу."},
+    {"it": "l'organico", "ru": "штат сотрудников", "ex": "L'azienda ha ampliato l'organico.", "exRu": "Компания расширила штат."},
+    {"it": "il datore di lavoro", "ru": "работодатель", "ex": "Il mio datore di lavoro paga puntualmente.", "exRu": "Мой работодатель платит вовремя."},
+    {"it": "la mansione", "ru": "обязанность, функция", "ex": "Quali sono le tue mansioni?", "exRu": "Какие у тебя обязанности?"},
+    {"it": "il licenziamento", "ru": "увольнение", "ex": "Il licenziamento è stato ingiusto.", "exRu": "Увольнение было несправедливым."},
+    {"it": "licenziarsi", "ru": "уволиться (самому)", "ex": "Mi sono licenziato per cambiare città.", "exRu": "Я уволился, чтобы переехать в другой город."},
+    {"it": "a tempo indeterminato", "ru": "бессрочно (о договоре)", "ex": "Ho un contratto a tempo indeterminato.", "exRu": "У меня бессрочный договор."},
+    {"it": "a tempo determinato", "ru": "на определённый срок", "ex": "Il contratto è a tempo determinato.", "exRu": "Договор срочный."},
+    {"it": "il part-time", "ru": "неполный рабочий день", "ex": "Lavora part-time in un negozio.", "exRu": "Она работает неполный день в магазине."},
+    {"it": "la busta paga", "ru": "расчётный листок", "ex": "Controlla sempre la busta paga.", "exRu": "Всегда проверяй расчётный листок."},
+    {"it": "la tredicesima", "ru": "13-я зарплата", "ex": "A dicembre arriva la tredicesima.", "exRu": "В декабре приходит тринадцатая зарплата."},
+    {"it": "la promozione", "ru": "повышение", "ex": "Ha ottenuto una promozione.", "exRu": "Он получил повышение."},
+    {"it": "la scadenza", "ru": "срок, дедлайн", "ex": "La scadenza è venerdì.", "exRu": "Срок — в пятницу."},
+    {"it": "la sede", "ru": "головной офис", "ex": "La sede dell'azienda è a Torino.", "exRu": "Головной офис компании в Турине."},
+    {"it": "il sindacato", "ru": "профсоюз", "ex": "Il sindacato difende i lavoratori.", "exRu": "Профсоюз защищает работников."},
+    {"it": "la disoccupazione", "ru": "безработица", "ex": "La disoccupazione giovanile è alta.", "exRu": "Безработица среди молодёжи высокая."},
+    {"it": "esigente", "ru": "требовательный", "ex": "Il mio capo è molto esigente.", "exRu": "Мой начальник очень требовательный."},
+    {"it": "la responsabilità", "ru": "ответственность", "ex": "È un lavoro di grande responsabilità.", "exRu": "Это работа с большой ответственностью."},
+    {"it": "gestire", "ru": "управлять, вести", "ex": "Gestisco un gruppo di dieci persone.", "exRu": "Я руковожу группой из десяти человек."},
+    {"it": "il settore", "ru": "сфера, отрасль", "ex": "Lavoro nel settore turistico.", "exRu": "Я работаю в туристической сфере."},
+    {"it": "lo smart working", "ru": "удалённая работа", "ex": "Due giorni a settimana faccio smart working.", "exRu": "Два дня в неделю я работаю из дома."},
+    {"it": "il pensionamento", "ru": "выход на пенсию", "ex": "Il pensionamento è a 67 anni.", "exRu": "На пенсию выходят в 67 лет."},
+    {"it": "la formazione", "ru": "обучение, подготовка", "ex": "L'azienda offre corsi di formazione.", "exRu": "Компания предлагает обучающие курсы."},
+    {"it": "il tirocinio", "ru": "стажировка", "ex": "Ho fatto un tirocinio di sei mesi.", "exRu": "Я прошёл шестимесячную стажировку."},
+    {"it": "il lavoratore", "ru": "работник, трудящийся", "ex": "I lavoratori chiedono più sicurezza.", "exRu": "Работники требуют большей безопасности."},
+    {"it": "il reddito", "ru": "доход", "ex": "Il reddito medio è aumentato.", "exRu": "Средний доход вырос."},
+    {"it": "il compenso", "ru": "вознаграждение, оплата", "ex": "Il compenso è di mille euro.", "exRu": "Оплата — тысяча евро."},
+    {"it": "dimettersi", "ru": "уйти в отставку (dimesso)", "ex": "Il direttore si è dimesso.", "exRu": "Директор ушёл в отставку."}
+  ]
+}

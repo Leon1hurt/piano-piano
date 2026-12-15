@@ -1,0 +1,64 @@
+{
+  "id": "b1/56-ambiente",
+  "title": "Экология",
+  "titleIt": "L'ambiente",
+  "emoji": "🌍",
+  "talk": {"role": "Марко, активист экологической организации из Турина", "scene": "Вы обсуждаете, каким будет мир через 30 лет и что можно сделать уже сейчас.", "tasks": ["расскажи, что делаешь для природы: Faccio la raccolta differenziata, …", "сделай прогноз: Fra trent'anni … / Quando avremo …, … (futuro anteriore)", "предложи, что может сделать твой город"]},
+  "grammar": {
+    "title": "Futuro anteriore — «когда сделаю…»",
+    "text": [
+      "Futuro anteriore — действие, которое закончится раньше другого будущего: Quando avrò finito, ti chiamerò. — Когда закончу, позвоню тебе. По-русски обычно просто «закончу».",
+      "Строится как passato prossimo, но avere и essere — в будущем: avrò fatto, sarai arrivato, sarà partita. Часто после quando, appena, dopo che: Appena sarò arrivato, ti scriverò.",
+      "Второе значение — предположение о прошлом: Sarà stato stanco. — Наверное, он устал. Avrà perso il treno. — Наверное, опоздал на поезд."
+    ],
+    "table": {
+      "head": ["Кто", "finire", "arrivare"],
+      "rows": [
+        ["io", "avrò finito", "sarò arrivato / -a"],
+        ["tu", "avrai finito", "sarai arrivato / -a"],
+        ["lui / lei", "avrà finito", "sarà arrivato / -a"],
+        ["noi", "avremo finito", "saremo arrivati / -e"],
+        ["voi", "avrete finito", "sarete arrivati / -e"],
+        ["loro", "avranno finito", "saranno arrivati / -e"]
+      ]
+    },
+    "drills": [
+      {"q": "Quando ___ finito, ti chiamerò.", "a": "avrò", "opts": ["avrò", "sarò", "ho", "avevo"], "ru": "Когда закончу, позвоню тебе.", "hint": "finire — с avere, в будущем"},
+      {"q": "Appena saremo ___, vi scriveremo.", "a": "arrivati", "opts": ["arrivati", "arrivare", "arriviamo", "arriveremo"], "ru": "Как только приедем, напишем вам.", "hint": "причастие, noi"},
+      {"q": "Non risponde: ___ perso il telefono.", "a": "avrà", "opts": ["avrà", "sarà", "avranno", "avremo"], "ru": "Не отвечает: наверное, потерял телефон.", "hint": "предположение о прошлом, lui"},
+      {"q": "Fra dieci anni le città ___ diventate più verdi.", "a": "saranno", "opts": ["saranno", "avranno", "sono", "erano"], "ru": "Через десять лет города станут зеленее.", "hint": "diventare — с essere"},
+      {"q": "Dopo che ___ riciclato la plastica, porterò fuori il vetro.", "a": "avrò", "opts": ["avrò", "sarò", "avrei", "ho"], "ru": "После того как отнесу пластик, вынесу стекло.", "hint": "riciclare — с avere"},
+      {"q": "Marta non è venuta: ___ stata male.", "a": "sarà", "opts": ["sarà", "avrà", "avrebbe", "saranno"], "ru": "Марта не пришла: наверное, ей было плохо.", "hint": "предположение, essere"}
+    ]
+  },
+  "words": [
+    {"it": "il riscaldamento globale", "ru": "глобальное потепление", "ex": "Il riscaldamento globale è un problema serio.", "exRu": "Глобальное потепление — серьёзная проблема."},
+    {"it": "il cambiamento climatico", "ru": "изменение климата", "ex": "Il cambiamento climatico ci riguarda tutti.", "exRu": "Изменение климата касается всех нас."},
+    {"it": "il compost", "ru": "компост", "ex": "Facciamo il compost in giardino.", "exRu": "Мы делаем компост в саду."},
+    {"it": "lo spreco", "ru": "расточительство", "ex": "Basta con lo spreco di cibo!", "exRu": "Хватит выбрасывать еду!"},
+    {"it": "sprecare", "ru": "тратить впустую", "ex": "Non sprecare l'acqua!", "exRu": "Не трать воду зря!"},
+    {"it": "l'energia rinnovabile", "ru": "возобновляемая энергия", "ex": "Investiamo nell'energia rinnovabile.", "exRu": "Мы вкладываемся в возобновляемую энергию."},
+    {"it": "il pannello solare", "ru": "солнечная панель", "ex": "Abbiamo messo i pannelli solari sul tetto.", "exRu": "Мы поставили солнечные панели на крышу."},
+    {"it": "l'emissione", "ru": "выброс", "ex": "Bisogna ridurre le emissioni.", "exRu": "Нужно сократить выбросы."},
+    {"it": "ridurre", "ru": "сокращать (ridotto)", "ex": "Riduciamo l'uso della plastica.", "exRu": "Давайте меньше использовать пластик."},
+    {"it": "la siccità", "ru": "засуха", "ex": "Quest'estate c'è stata una grave siccità.", "exRu": "Этим летом была сильная засуха."},
+    {"it": "l'alluvione", "ru": "наводнение", "ex": "L'alluvione ha distrutto molte case.", "exRu": "Наводнение разрушило много домов."},
+    {"it": "l'effetto serra", "ru": "парниковый эффект", "ex": "L'effetto serra riscalda il pianeta.", "exRu": "Парниковый эффект нагревает планету."},
+    {"it": "sostenibile", "ru": "устойчивый, экологичный", "ex": "Il turismo sostenibile è il futuro.", "exRu": "Экологичный туризм — это будущее."},
+    {"it": "la borraccia", "ru": "многоразовая бутылка", "ex": "Porto sempre la borraccia.", "exRu": "Я всегда ношу с собой бутылку для воды."},
+    {"it": "usa e getta", "ru": "одноразовый", "ex": "Evito i piatti usa e getta.", "exRu": "Я избегаю одноразовой посуды."},
+    {"it": "il consumo", "ru": "потребление", "ex": "Il consumo di carne è in calo.", "exRu": "Потребление мяса снижается."},
+    {"it": "la specie", "ru": "вид (животных, растений)", "ex": "Molte specie sono in pericolo.", "exRu": "Многие виды под угрозой."},
+    {"it": "in via d'estinzione", "ru": "под угрозой исчезновения", "ex": "Il panda è in via d'estinzione.", "exRu": "Панда под угрозой исчезновения."},
+    {"it": "il volontario", "ru": "волонтёр", "ex": "Faccio il volontario in un parco.", "exRu": "Я волонтёр в парке."},
+    {"it": "la mobilità", "ru": "транспорт, передвижение", "ex": "La mobilità elettrica è in crescita.", "exRu": "Электротранспорт растёт."},
+    {"it": "l'impronta ecologica", "ru": "экологический след", "ex": "Voglio ridurre la mia impronta ecologica.", "exRu": "Я хочу уменьшить свой экологический след."},
+    {"it": "lo smog", "ru": "смог", "ex": "In inverno a Milano c'è molto smog.", "exRu": "Зимой в Милане много смога."},
+    {"it": "la discarica", "ru": "свалка", "ex": "La discarica è piena.", "exRu": "Свалка переполнена."},
+    {"it": "il ghiacciaio", "ru": "ледник", "ex": "I ghiacciai delle Alpi si stanno sciogliendo.", "exRu": "Ледники в Альпах тают."},
+    {"it": "sciogliersi", "ru": "таять (sciolto)", "ex": "La neve si è sciolta.", "exRu": "Снег растаял."},
+    {"it": "la deforestazione", "ru": "вырубка лесов", "ex": "La deforestazione minaccia l'Amazzonia.", "exRu": "Вырубка лесов угрожает Амазонии."},
+    {"it": "l'incendio", "ru": "пожар", "ex": "L'incendio ha bruciato il bosco.", "exRu": "Пожар сжёг лес."},
+    {"it": "a km zero", "ru": "местный (о продуктах)", "ex": "Compro solo verdura a km zero.", "exRu": "Я покупаю только местные овощи."}
+  ]
+}

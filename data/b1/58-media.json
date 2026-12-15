@@ -1,0 +1,64 @@
+{
+  "id": "b1/58-media",
+  "title": "СМИ и новости",
+  "titleIt": "I media",
+  "emoji": "📰",
+  "talk": {"role": "Паола, журналистка с радио", "scene": "Паола берёт у тебя интервью о том, как ты узнаёшь новости.", "tasks": ["расскажи, откуда узнаёшь новости и каким источникам доверяешь", "скажи, что сделал бы иначе: Avrei voluto … / Sarei andato …", "перескажи слух в стиле новостей: Secondo alcune fonti, il sindaco avrebbe …"]},
+  "grammar": {
+    "title": "Condizionale passato — «сделал бы (но не сделал)»",
+    "text": [
+      "Condizionale passato — несбывшееся в прошлом: Sarei venuto, ma ero malato. — Я бы пришёл, но болел. Avrei voluto chiamarti. — Я хотел тебе позвонить (но не смог).",
+      "Строится так: avere или essere в condizionale + причастие: avrei fatto, saresti andato, avrebbe detto. С essere причастие согласуется: Lei sarebbe venuta.",
+      "Два особых случая. Будущее с точки зрения прошлого: Ha detto che sarebbe arrivato alle otto. — Он сказал, что приедет в восемь. И язык новостей — непроверенные сведения: Il ministro avrebbe firmato l'accordo. — Министр, по имеющимся данным, подписал соглашение."
+    ],
+    "table": {
+      "head": ["Кто", "fare", "andare"],
+      "rows": [
+        ["io", "avrei fatto", "sarei andato / -a"],
+        ["tu", "avresti fatto", "saresti andato / -a"],
+        ["lui / lei", "avrebbe fatto", "sarebbe andato / -a"],
+        ["noi", "avremmo fatto", "saremmo andati / -e"],
+        ["voi", "avreste fatto", "sareste andati / -e"],
+        ["loro", "avrebbero fatto", "sarebbero andati / -e"]
+      ]
+    },
+    "drills": [
+      {"q": "___ venuto alla festa, ma ero malato.", "a": "Sarei", "opts": ["Sarei", "Avrei", "Sono", "Ero"], "ru": "Я бы пришёл на праздник, но болел.", "hint": "venire — с essere"},
+      {"q": "Ha detto che ___ alle otto.", "a": "sarebbe arrivato", "opts": ["sarebbe arrivato", "è arrivato", "sarebbe arrivata", "avrebbe arrivato"], "ru": "Он сказал, что приедет в восемь.", "hint": "будущее с точки зрения прошлого, lui"},
+      {"q": "Al tuo posto non l'___ fatto.", "a": "avrei", "opts": ["avrei", "sarei", "avevo", "ho"], "ru": "На твоём месте я бы этого не сделал.", "hint": "fare — с avere"},
+      {"q": "Secondo i giornali, il ministro ___ dato le dimissioni.", "a": "avrebbe", "opts": ["avrebbe", "sarebbe", "avrebbero", "sarebbero"], "ru": "По сообщениям газет, министр подал в отставку.", "hint": "непроверенные сведения"},
+      {"q": "Noi ___ partiti prima, ma c'era lo sciopero.", "a": "saremmo", "opts": ["saremmo", "avremmo", "saremo", "siamo"], "ru": "Мы бы уехали раньше, но была забастовка.", "hint": "partire — с essere, noi"},
+      {"q": "Lei ___ voluto studiare medicina.", "a": "avrebbe", "opts": ["avrebbe", "sarebbe", "avrebbero", "avrei"], "ru": "Она хотела изучать медицину (но не стала).", "hint": "volere — с avere, lei"}
+    ]
+  },
+  "words": [
+    {"it": "i mezzi di comunicazione", "ru": "средства массовой информации", "ex": "I mezzi di comunicazione influenzano le persone.", "exRu": "СМИ влияют на людей."},
+    {"it": "informarsi", "ru": "узнавать, осведомляться", "ex": "Mi informo soprattutto online.", "exRu": "Я узнаю новости в основном в интернете."},
+    {"it": "la fonte", "ru": "источник", "ex": "Qual è la fonte di questa notizia?", "exRu": "Какой источник у этой новости?"},
+    {"it": "attendibile", "ru": "достоверный", "ex": "Non è una fonte attendibile.", "exRu": "Это недостоверный источник."},
+    {"it": "la bufala", "ru": "фейк, утка", "ex": "Quella notizia è una bufala.", "exRu": "Эта новость — фейк."},
+    {"it": "la prima pagina", "ru": "первая полоса", "ex": "La notizia è in prima pagina.", "exRu": "Новость на первой полосе."},
+    {"it": "la cronaca", "ru": "хроника, происшествия", "ex": "Leggo la cronaca locale.", "exRu": "Я читаю местную хронику."},
+    {"it": "il quotidiano", "ru": "ежедневная газета", "ex": "Compro il quotidiano ogni mattina.", "exRu": "Я покупаю газету каждое утро."},
+    {"it": "il settimanale", "ru": "еженедельник", "ex": "È un settimanale di viaggi.", "exRu": "Это еженедельный журнал о путешествиях."},
+    {"it": "la redazione", "ru": "редакция", "ex": "Lavora nella redazione di un giornale.", "exRu": "Она работает в редакции газеты."},
+    {"it": "intervistare", "ru": "брать интервью", "ex": "Hanno intervistato il sindaco.", "exRu": "Они взяли интервью у мэра."},
+    {"it": "il conduttore", "ru": "ведущий", "ex": "Il conduttore saluta il pubblico.", "exRu": "Ведущий приветствует зрителей."},
+    {"it": "la diretta", "ru": "прямой эфир", "ex": "La partita è in diretta.", "exRu": "Матч идёт в прямом эфире."},
+    {"it": "andare in onda", "ru": "выходить в эфир", "ex": "Il programma va in onda alle nove.", "exRu": "Передача выходит в эфир в девять."},
+    {"it": "il commento", "ru": "комментарий", "ex": "Ha scritto un commento offensivo.", "exRu": "Он написал оскорбительный комментарий."},
+    {"it": "la censura", "ru": "цензура", "ex": "La censura limita la libertà.", "exRu": "Цензура ограничивает свободу."},
+    {"it": "la libertà di stampa", "ru": "свобода прессы", "ex": "La libertà di stampa è un diritto.", "exRu": "Свобода прессы — это право."},
+    {"it": "il sondaggio", "ru": "опрос", "ex": "Secondo un sondaggio, il 60% è d'accordo.", "exRu": "Согласно опросу, 60 % согласны."},
+    {"it": "le dimissioni", "ru": "отставка", "ex": "Il ministro ha dato le dimissioni.", "exRu": "Министр подал в отставку."},
+    {"it": "l'opinione pubblica", "ru": "общественное мнение", "ex": "L'opinione pubblica è divisa.", "exRu": "Общественное мнение разделилось."},
+    {"it": "influenzare", "ru": "влиять", "ex": "La pubblicità influenza i bambini.", "exRu": "Реклама влияет на детей."},
+    {"it": "lo scandalo", "ru": "скандал", "ex": "È scoppiato uno scandalo.", "exRu": "Разразился скандал."},
+    {"it": "smentire", "ru": "опровергать", "ex": "Il portavoce ha smentito la notizia.", "exRu": "Пресс-секретарь опроверг новость."},
+    {"it": "il portavoce", "ru": "пресс-секретарь", "ex": "Il portavoce del governo ha parlato.", "exRu": "Выступил пресс-секретарь правительства."},
+    {"it": "pubblicare", "ru": "публиковать", "ex": "Il giornale ha pubblicato l'intervista.", "exRu": "Газета опубликовала интервью."},
+    {"it": "lo spettatore", "ru": "зритель", "ex": "Milioni di spettatori hanno visto la finale.", "exRu": "Миллионы зрителей смотрели финал."},
+    {"it": "il discorso", "ru": "речь, выступление", "ex": "Il discorso del presidente è stato lungo.", "exRu": "Речь президента была длинной."},
+    {"it": "l'ascoltatore", "ru": "слушатель", "ex": "Gli ascoltatori possono chiamare in diretta.", "exRu": "Слушатели могут позвонить в прямой эфир."}
+  ]
+}

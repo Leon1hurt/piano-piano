@@ -1,0 +1,64 @@
+{
+  "id": "b1/57-relazioni",
+  "title": "Отношения",
+  "titleIt": "Le relazioni",
+  "emoji": "💞",
+  "talk": {"role": "Сара, твоя подруга, которая просит совета", "scene": "Сара поссорилась с парнем и звонит тебе за советом.", "tasks": ["расспроси, что случилось: Che cosa è successo? Gliel'hai detto?", "дай совет с двумя местоимениями: Diglielo! / Se fossi in te, glielo chiederei.", "расскажи похожую историю из своей жизни"]},
+  "grammar": {
+    "title": "Сдвоенные местоимения: me lo, glielo, ce ne",
+    "text": [
+      "Когда в фразе два местоимения — «кому» и «что», — они встают рядом: сначала «кому», потом «что». mi, ti, ci, vi перед lo, la, li, le, ne превращаются в me, te, ce, ve: Me lo dai? — Дашь мне это? Te la presto. — Одолжу тебе её.",
+      "gli и le («ему», «ей», «Вам») вместе с lo, la, li, le, ne сливаются в одно слово: glielo, gliela, glieli, gliele, gliene. Glielo dico domani. — Скажу ему (ей) это завтра.",
+      "В passato prossimo причастие согласуется с lo, la, li, le: Le chiavi? Te le ho date. С инфинитивом и повелительным наклонением пишутся слитно: Devo dirglielo. Dammelo! Diglielo!"
+    ],
+    "table": {
+      "head": ["Кому", "+ lo", "+ la", "+ li", "+ ne"],
+      "rows": [
+        ["mi", "me lo", "me la", "me li", "me ne"],
+        ["ti", "te lo", "te la", "te li", "te ne"],
+        ["gli / le", "glielo", "gliela", "glieli", "gliene"],
+        ["ci", "ce lo", "ce la", "ce li", "ce ne"],
+        ["vi", "ve lo", "ve la", "ve li", "ve ne"],
+        ["si", "se lo", "se la", "se li", "se ne"]
+      ]
+    },
+    "drills": [
+      {"q": "Il libro? ___ presto volentieri.", "a": "Te lo", "opts": ["Te lo", "Ti lo", "Te la", "Glielo"], "ru": "Книгу? Охотно тебе её одолжу.", "hint": "ti + lo"},
+      {"q": "Marco vuole sapere la verità: ___ dico stasera.", "a": "gliela", "opts": ["gliela", "glielo", "gli la", "le la"], "ru": "Марко хочет знать правду: скажу ему её сегодня вечером.", "hint": "gli + la (la verità)"},
+      {"q": "Le chiavi? ___ ho già date.", "a": "Te le", "opts": ["Te le", "Ti le", "Te li", "Me le"], "ru": "Ключи? Я тебе их уже отдал.", "hint": "ti + le (le chiavi)"},
+      {"q": "Hai dei soldi? Puoi prestar___ un po'?", "a": "mene", "opts": ["mene", "mi ne", "melo", "mine"], "ru": "Есть деньги? Можешь одолжить мне немного?", "hint": "mi + ne, слитно с инфинитивом"},
+      {"q": "Il regalo per Giulia? ___ portiamo domani.", "a": "Glielo", "opts": ["Glielo", "Le lo", "Gli lo", "Gliela"], "ru": "Подарок для Джулии? Принесём ей его завтра.", "hint": "le + lo"},
+      {"q": "Non ho ancora detto niente a Luca. Devo ___ subito!", "a": "dirglielo", "opts": ["dirglielo", "dirgli lo", "glielo dire", "dirlogli"], "ru": "Я ещё ничего не сказал Луке. Нужно сказать ему сразу!", "hint": "инфинитив + gli + lo"}
+    ]
+  },
+  "words": [
+    {"it": "la relazione", "ru": "отношения (пары)", "ex": "Hanno una relazione da due anni.", "exRu": "Они встречаются два года."},
+    {"it": "il rapporto", "ru": "отношения, связь", "ex": "Ho un ottimo rapporto con mia sorella.", "exRu": "У меня прекрасные отношения с сестрой."},
+    {"it": "il partner", "ru": "партнёр", "ex": "Vivo con il mio partner.", "exRu": "Я живу со своим партнёром."},
+    {"it": "convivere", "ru": "жить вместе", "ex": "Convivono da un anno.", "exRu": "Они живут вместе год."},
+    {"it": "la convivenza", "ru": "совместная жизнь", "ex": "La convivenza non è sempre facile.", "exRu": "Жить вместе не всегда легко."},
+    {"it": "fidanzarsi", "ru": "обручиться", "ex": "Si sono fidanzati a Natale.", "exRu": "Они обручились на Рождество."},
+    {"it": "lasciarsi", "ru": "расстаться", "ex": "Si sono lasciati dopo cinque anni.", "exRu": "Они расстались через пять лет."},
+    {"it": "il litigio", "ru": "ссора", "ex": "È stato solo un piccolo litigio.", "exRu": "Это была всего лишь небольшая ссора."},
+    {"it": "fare pace", "ru": "помириться", "ex": "Abbiamo fatto pace.", "exRu": "Мы помирились."},
+    {"it": "perdonare", "ru": "прощать", "ex": "Ti perdono.", "exRu": "Я тебя прощаю."},
+    {"it": "il tradimento", "ru": "измена, предательство", "ex": "Il tradimento è difficile da perdonare.", "exRu": "Измену трудно простить."},
+    {"it": "tradire", "ru": "изменять, предавать", "ex": "Non tradirei mai un amico.", "exRu": "Я бы никогда не предал друга."},
+    {"it": "la gelosia", "ru": "ревность", "ex": "La gelosia rovina le relazioni.", "exRu": "Ревность разрушает отношения."},
+    {"it": "fidarsi di", "ru": "доверять", "ex": "Mi fido di lui.", "exRu": "Я ему доверяю."},
+    {"it": "la sincerità", "ru": "искренность", "ex": "Apprezzo la sincerità.", "exRu": "Я ценю искренность."},
+    {"it": "andare d'accordo", "ru": "ладить", "ex": "Vado d'accordo con tutti.", "exRu": "Я со всеми лажу."},
+    {"it": "sopportare", "ru": "терпеть", "ex": "Non sopporto le bugie.", "exRu": "Терпеть не могу ложь."},
+    {"it": "mentire", "ru": "лгать", "ex": "Non mentirmi!", "exRu": "Не ври мне!"},
+    {"it": "il colpo di fulmine", "ru": "любовь с первого взгляда", "ex": "È stato un colpo di fulmine.", "exRu": "Это была любовь с первого взгляда."},
+    {"it": "corteggiare", "ru": "ухаживать", "ex": "La corteggia da mesi.", "exRu": "Он ухаживает за ней уже несколько месяцев."},
+    {"it": "il sostegno", "ru": "поддержка", "ex": "Grazie per il tuo sostegno.", "exRu": "Спасибо за поддержку."},
+    {"it": "essere single", "ru": "быть одиноким (без пары)", "ex": "È single da un anno.", "exRu": "Он уже год без пары."},
+    {"it": "l'anima gemella", "ru": "родственная душа", "ex": "Ho trovato la mia anima gemella.", "exRu": "Я нашёл свою родственную душу."},
+    {"it": "la fedeltà", "ru": "верность", "ex": "Per me la fedeltà è importante.", "exRu": "Для меня важна верность."},
+    {"it": "la complicità", "ru": "взаимопонимание, близость", "ex": "Tra loro c'è molta complicità.", "exRu": "Между ними большое взаимопонимание."},
+    {"it": "la crisi", "ru": "кризис", "ex": "Sono in crisi da qualche mese.", "exRu": "У них кризис уже несколько месяцев."},
+    {"it": "chiarire", "ru": "прояснить, выяснить", "ex": "Dobbiamo chiarire la situazione.", "exRu": "Нам нужно прояснить ситуацию."},
+    {"it": "il malinteso", "ru": "недоразумение", "ex": "È stato solo un malinteso.", "exRu": "Это было просто недоразумение."}
+  ]
+}

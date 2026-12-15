@@ -1,0 +1,64 @@
+{
+  "id": "b1/56-umwelt",
+  "title": "Экология",
+  "titleDe": "Umwelt und Klima",
+  "emoji": "🌍",
+  "talk": {"role": "Lena, активистка экологической организации из Фрайбурга", "scene": "Вы обсуждаете, каким будет мир через 30 лет и что можно сделать уже сейчас.", "tasks": ["расскажи, что делаешь для природы: Ich trenne den Müll, …", "сделай прогноз: In 30 Jahren wird es … geben (Futur I)", "пообещай что-то изменить: Ich werde ab morgen …"]},
+  "grammar": {
+    "title": "Futur I: Es wird heißer werden",
+    "text": [
+      "Futur I — werden + инфинитив в конце: Ich werde morgen anrufen. О будущем немцы часто говорят просто в Präsens: Morgen rufe ich an. Futur нужен для прогнозов, обещаний и планов.",
+      "Прогноз: In 30 Jahren wird es mehr Hitze geben. Обещание: Ich werde mehr Fahrrad fahren. В придаточном werden уходит в самый конец: Ich glaube, dass es bald regnen wird.",
+      "Второе значение — предположение о настоящем: Er wird wohl krank sein. — Наверное, он болен. Не путай с пассивом: wird + Partizip II (wird gebaut) — пассив, wird + инфинитив (wird bauen) — будущее."
+    ],
+    "table": {
+      "head": ["Лицо", "werden", "Пример"],
+      "rows": [
+        ["ich", "werde", "Ich werde mehr Rad fahren."],
+        ["du", "wirst", "Du wirst sehen."],
+        ["er / sie / es", "wird", "Es wird heißer werden."],
+        ["wir", "werden", "Wir werden Energie sparen."],
+        ["ihr", "werdet", "Ihr werdet es schaffen."],
+        ["sie / Sie", "werden", "Sie werden weniger fliegen."]
+      ]
+    },
+    "drills": [
+      {"q": "In 30 Jahren ___ es viel heißer sein.", "a": "wird", "opts": ["wird", "werden", "ist", "würde"], "ru": "Через 30 лет будет намного жарче.", "hint": "прогноз, es"},
+      {"q": "Ich werde ab morgen mit dem Fahrrad ___.", "a": "fahren", "opts": ["fahren", "gefahren", "fahre", "fährt"], "ru": "С завтрашнего дня я буду ездить на велосипеде.", "hint": "инфинитив в конце"},
+      {"q": "Wir ___ weniger Plastik benutzen.", "a": "werden", "opts": ["werden", "wird", "werdet", "wirst"], "ru": "Мы будем использовать меньше пластика.", "hint": "werden, wir"},
+      {"q": "Ich glaube, dass es morgen regnen ___.", "a": "wird", "opts": ["wird", "werden", "hat", "ist"], "ru": "Думаю, что завтра будет дождь.", "hint": "в придаточном werden в конце"},
+      {"q": "Er antwortet nicht. Er ___ wohl schlafen.", "a": "wird", "opts": ["wird", "ist", "hat", "werden"], "ru": "Он не отвечает. Наверное, спит.", "hint": "предположение"},
+      {"q": "Ihr ___ es bestimmt schaffen!", "a": "werdet", "opts": ["werdet", "werden", "wird", "wirst"], "ru": "Вы обязательно справитесь!", "hint": "werden, ihr"}
+    ]
+  },
+  "words": [
+    {"de": "die Umweltverschmutzung", "ru": "загрязнение окружающей среды", "ex": "Die Umweltverschmutzung nimmt zu.", "exRu": "Загрязнение окружающей среды растёт."},
+    {"de": "der Klimawandel", "ru": "изменение климата", "ex": "Der Klimawandel betrifft uns alle.", "exRu": "Изменение климата касается всех нас."},
+    {"de": "die Erderwärmung", "ru": "глобальное потепление", "ex": "Die Erderwärmung ist ein ernstes Problem.", "exRu": "Глобальное потепление — серьёзная проблема."},
+    {"de": "recyceln", "ru": "перерабатывать", "ex": "Wir recyceln Glas und Papier.", "exRu": "Мы сдаём в переработку стекло и бумагу."},
+    {"de": "der Abfall", "ru": "отходы", "ex": "Wohin mit dem Abfall?", "exRu": "Куда девать отходы?"},
+    {"de": "die Verschwendung", "ru": "расточительство", "ex": "Das ist reine Verschwendung!", "exRu": "Это чистое расточительство!"},
+    {"de": "verschwenden", "ru": "тратить впустую", "ex": "Verschwende kein Wasser!", "exRu": "Не трать воду зря!"},
+    {"de": "die erneuerbare Energie", "ru": "возобновляемая энергия", "ex": "Wir setzen auf erneuerbare Energie.", "exRu": "Мы делаем ставку на возобновляемую энергию."},
+    {"de": "die Solaranlage", "ru": "солнечная установка", "ex": "Wir haben eine Solaranlage auf dem Dach.", "exRu": "У нас на крыше солнечные панели."},
+    {"de": "das Windrad", "ru": "ветряк", "ex": "Auf dem Hügel stehen drei Windräder.", "exRu": "На холме стоят три ветряка."},
+    {"de": "der Ausstoß", "ru": "выброс", "ex": "Der CO2-Ausstoß muss sinken.", "exRu": "Выбросы CO2 должны снизиться."},
+    {"de": "reduzieren", "ru": "сокращать", "ex": "Wir reduzieren den Plastikverbrauch.", "exRu": "Мы сокращаем потребление пластика."},
+    {"de": "die Dürre", "ru": "засуха", "ex": "Im Sommer gab es eine lange Dürre.", "exRu": "Летом была долгая засуха."},
+    {"de": "die Überschwemmung", "ru": "наводнение", "ex": "Die Überschwemmung hat viele Häuser zerstört.", "exRu": "Наводнение разрушило много домов."},
+    {"de": "der Treibhauseffekt", "ru": "парниковый эффект", "ex": "Der Treibhauseffekt erwärmt die Erde.", "exRu": "Парниковый эффект нагревает Землю."},
+    {"de": "nachhaltig", "ru": "устойчивый, экологичный", "ex": "Nachhaltiger Tourismus ist die Zukunft.", "exRu": "Экологичный туризм — это будущее."},
+    {"de": "die Trinkflasche", "ru": "бутылка для воды", "ex": "Ich habe immer meine Trinkflasche dabei.", "exRu": "У меня всегда с собой бутылка для воды."},
+    {"de": "die Einwegflasche", "ru": "одноразовая бутылка", "ex": "Einwegflaschen sind schlecht für die Umwelt.", "exRu": "Одноразовые бутылки вредны для природы."},
+    {"de": "der Verbrauch", "ru": "потребление", "ex": "Der Stromverbrauch ist gestiegen.", "exRu": "Потребление электричества выросло."},
+    {"de": "die Tierart", "ru": "вид животных", "ex": "Viele Tierarten sind bedroht.", "exRu": "Многим видам животных грозит опасность."},
+    {"de": "vom Aussterben bedroht", "ru": "под угрозой исчезновения", "ex": "Der Eisbär ist vom Aussterben bedroht.", "exRu": "Белый медведь под угрозой исчезновения."},
+    {"de": "der Freiwillige", "ru": "волонтёр", "ex": "Er arbeitet als Freiwilliger im Park.", "exRu": "Он работает волонтёром в парке."},
+    {"de": "der ökologische Fußabdruck", "ru": "экологический след", "ex": "Ich will meinen ökologischen Fußabdruck verkleinern.", "exRu": "Я хочу уменьшить свой экологический след."},
+    {"de": "die Plastiktüte", "ru": "пластиковый пакет", "ex": "Ich nehme keine Plastiktüten mehr.", "exRu": "Я больше не беру пластиковые пакеты."},
+    {"de": "der Gletscher", "ru": "ледник", "ex": "Die Gletscher in den Alpen schmelzen.", "exRu": "Ледники в Альпах тают."},
+    {"de": "schmelzen", "ru": "таять", "ex": "Der Schnee ist schon geschmolzen.", "exRu": "Снег уже растаял."},
+    {"de": "der Waldbrand", "ru": "лесной пожар", "ex": "Der Waldbrand war nicht zu stoppen.", "exRu": "Лесной пожар было не остановить."},
+    {"de": "regional", "ru": "местный, региональный", "ex": "Ich kaufe regionales Gemüse.", "exRu": "Я покупаю местные овощи."}
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "b1/58-medien",
+  "title": "СМИ и новости",
+  "titleDe": "Medien",
+  "emoji": "📰",
+  "talk": {"role": "Paula, журналистка с радио", "scene": "Паула берёт у тебя интервью о том, как ты узнаёшь новости.", "tasks": ["расскажи, откуда узнаёшь новости и каким источникам доверяешь", "перескажи вчерашнюю новость в Präteritum: Gestern sagte der Minister …", "скажи, что думаешь о соцсетях как источнике новостей"]},
+  "grammar": {
+    "title": "Präteritum — так рассказывают новости",
+    "text": [
+      "Präteritum — простое прошедшее время. В разговоре немцы обычно говорят в Perfekt, а в газетах, новостях и рассказах пишут в Präteritum: Der Minister sagte… Die Polizei fand…",
+      "Слабые глаголы: основа + -te: sagen → sagte, machen → machte, arbeiten → arbeitete. Окончания: ich sagte, du sagtest, er sagte, wir sagten, ihr sagtet, sie sagten.",
+      "Сильные глаголы меняют корень, у ich и er окончания нет: kommen → kam, gehen → ging, finden → fand, sprechen → sprach, geben → gab, halten → hielt. sein, haben и модальные почти всегда в Präteritum и в речи: war, hatte, konnte, musste."
+    ],
+    "table": {
+      "head": ["Лицо", "sagen", "kommen", "sein"],
+      "rows": [
+        ["ich", "sagte", "kam", "war"],
+        ["du", "sagtest", "kamst", "warst"],
+        ["er / sie / es", "sagte", "kam", "war"],
+        ["wir", "sagten", "kamen", "waren"],
+        ["ihr", "sagtet", "kamt", "wart"],
+        ["sie / Sie", "sagten", "kamen", "waren"]
+      ]
+    },
+    "drills": [
+      {"q": "Gestern ___ der Minister eine lange Rede.", "a": "hielt", "opts": ["hielt", "haltete", "hält", "gehalten"], "ru": "Вчера министр произнёс длинную речь.", "hint": "halten — сильный глагол"},
+      {"q": "Die Polizei ___ den Dieb nach zwei Tagen.", "a": "fand", "opts": ["fand", "findete", "gefunden", "fanden"], "ru": "Полиция нашла вора через два дня.", "hint": "finden — сильный, 3-е лицо ед. ч."},
+      {"q": "Der Präsident ___, dass er zurücktritt.", "a": "sagte", "opts": ["sagte", "sagten", "gesagt", "sagtet"], "ru": "Президент сказал, что уходит в отставку.", "hint": "слабый глагол, er"},
+      {"q": "Tausende Menschen ___ zur Demonstration.", "a": "kamen", "opts": ["kamen", "kam", "kommten", "gekommen"], "ru": "Тысячи людей пришли на демонстрацию.", "hint": "kommen, мн. ч."},
+      {"q": "Das Spiel ___ sehr spannend.", "a": "war", "opts": ["war", "waren", "warst", "gewesen"], "ru": "Игра была очень захватывающей.", "hint": "sein, es"},
+      {"q": "Wegen des Sturms ___ viele Züge nicht fahren.", "a": "konnten", "opts": ["konnten", "könnten", "konnte", "gekonnt"], "ru": "Из-за бури многие поезда не могли ехать.", "hint": "können, мн. ч."}
+    ]
+  },
+  "words": [
+    {"de": "die Medien", "ru": "СМИ", "ex": "Die Medien berichten täglich darüber.", "exRu": "СМИ сообщают об этом каждый день."},
+    {"de": "sich informieren", "ru": "узнавать, осведомляться", "ex": "Ich informiere mich meistens online.", "exRu": "Я узнаю новости в основном в интернете."},
+    {"de": "die Quelle", "ru": "источник", "ex": "Was ist die Quelle dieser Nachricht?", "exRu": "Какой источник у этой новости?"},
+    {"de": "die Falschmeldung", "ru": "ложное сообщение, фейк", "ex": "Das war eine Falschmeldung.", "exRu": "Это было ложное сообщение."},
+    {"de": "die Nachrichtenagentur", "ru": "информационное агентство", "ex": "Die Nachrichtenagentur meldet ein Erdbeben.", "exRu": "Информагентство сообщает о землетрясении."},
+    {"de": "die Titelseite", "ru": "первая полоса", "ex": "Das Foto ist auf der Titelseite.", "exRu": "Фото на первой полосе."},
+    {"de": "die Tageszeitung", "ru": "ежедневная газета", "ex": "Ich lese jeden Morgen die Tageszeitung.", "exRu": "Я каждое утро читаю газету."},
+    {"de": "die Redaktion", "ru": "редакция", "ex": "Sie arbeitet in der Redaktion einer Zeitung.", "exRu": "Она работает в редакции газеты."},
+    {"de": "der Moderator", "ru": "ведущий", "ex": "Der Moderator begrüßt die Zuschauer.", "exRu": "Ведущий приветствует зрителей."},
+    {"de": "übertragen", "ru": "транслировать", "ex": "Das Konzert wird live übertragen.", "exRu": "Концерт транслируют в прямом эфире."},
+    {"de": "der Kommentar", "ru": "комментарий", "ex": "Er hat einen bösen Kommentar geschrieben.", "exRu": "Он написал злой комментарий."},
+    {"de": "die Zensur", "ru": "цензура", "ex": "Zensur schränkt die Freiheit ein.", "exRu": "Цензура ограничивает свободу."},
+    {"de": "die Pressefreiheit", "ru": "свобода прессы", "ex": "Pressefreiheit ist ein Grundrecht.", "exRu": "Свобода прессы — основное право."},
+    {"de": "die Einschaltquote", "ru": "рейтинг (передачи)", "ex": "Die Sendung hatte eine hohe Einschaltquote.", "exRu": "У передачи был высокий рейтинг."},
+    {"de": "der Augenzeuge", "ru": "очевидец", "ex": "Ein Augenzeuge hat den Unfall gefilmt.", "exRu": "Очевидец снял аварию на видео."},
+    {"de": "zurücktreten", "ru": "уйти в отставку", "ex": "Der Minister ist zurückgetreten.", "exRu": "Министр ушёл в отставку."},
+    {"de": "die öffentliche Meinung", "ru": "общественное мнение", "ex": "Die öffentliche Meinung ist gespalten.", "exRu": "Общественное мнение разделилось."},
+    {"de": "beeinflussen", "ru": "влиять", "ex": "Werbung beeinflusst Kinder.", "exRu": "Реклама влияет на детей."},
+    {"de": "der Skandal", "ru": "скандал", "ex": "Es gab einen großen Skandal.", "exRu": "Был большой скандал."},
+    {"de": "dementieren", "ru": "опровергать", "ex": "Der Sprecher dementierte die Meldung.", "exRu": "Пресс-секретарь опроверг сообщение."},
+    {"de": "die Meldung", "ru": "сообщение", "ex": "Gerade kam eine neue Meldung.", "exRu": "Только что пришло новое сообщение."},
+    {"de": "die Rede", "ru": "речь", "ex": "Die Rede war sehr lang.", "exRu": "Речь была очень длинной."},
+    {"de": "der Sprecher", "ru": "пресс-секретарь; диктор", "ex": "Der Sprecher der Regierung hat sich geäußert.", "exRu": "Высказался пресс-секретарь правительства."},
+    {"de": "veröffentlichen", "ru": "публиковать", "ex": "Die Zeitung hat das Interview veröffentlicht.", "exRu": "Газета опубликовала интервью."},
+    {"de": "der Zuhörer", "ru": "слушатель", "ex": "Die Zuhörer können live anrufen.", "exRu": "Слушатели могут позвонить в прямой эфир."},
+    {"de": "die Auflage", "ru": "тираж", "ex": "Die Zeitung hat eine hohe Auflage.", "exRu": "У газеты большой тираж."},
+    {"de": "seriös", "ru": "серьёзный, солидный", "ex": "Das ist eine seriöse Zeitung.", "exRu": "Это серьёзная газета."},
+    {"de": "die Reportage", "ru": "репортаж", "ex": "Hast du die Reportage über die Wahlen gesehen?", "exRu": "Ты видел репортаж о выборах?"}
+  ]
+}
