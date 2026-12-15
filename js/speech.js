@@ -69,6 +69,22 @@ export function speak(text, slow = false, onEnd = null) {
   return true;
 }
 
+/** Произнести по-русски (для режима «без рук»): любой русский голос устройства */
+export function speakRu(text, onEnd = null) {
+  if (!isSupported()) return false;
+  const id = ++speakId;
+  synth.cancel();
+  const u = new SpeechSynthesisUtterance(String(text).replace(/[—«»…]/g, ' ').replace(/\s+/g, ' ').trim());
+  u.lang = 'ru-RU';
+  const ru = synth.getVoices().filter((v) => v.lang.replace('_', '-').toLowerCase().startsWith('ru'));
+  const voice = ru.find((v) => /milena|милена|yuri|юрий/i.test(v.name)) || ru[0];
+  if (voice) u.voice = voice;
+  u.rate = 1;
+  if (onEnd) u.onend = () => { if (id === speakId) onEnd(); };
+  synth.speak(u);
+  return true;
+}
+
 /** Остановить озвучку */
 export function stopSpeaking() {
   speakId++;

@@ -1271,3 +1271,4 @@ button { font: inherit; color: inherit; }
 .week-ring.full .ring-fg { stroke: var(--lemon); }
 .week-ring .ring-n { font: 900 20px var(--font); fill: var(--text); }
 .week-ring .ring-of { font: 700 11px var(--font); fill: var(--muted); }
+.hf-note { font-size: 13px; margin-top: 14px; }

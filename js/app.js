@@ -25,6 +25,7 @@ import { renderVerbs } from './ui/verbs.js';
 import { renderSearch } from './ui/search.js';
 import { renderPairs } from './ui/pairs.js';
 import { renderBridgesMenu, renderBridges } from './ui/bridges.js';
+import { renderHandsFree } from './ui/handsfree.js';
 import { isSilent, setSilent } from './silent.js';
 import { WEEK_GOALS, weekGoalJustDone } from './timer.js'; // timer.js ещё и считает минуты занятий
 import { wordsFileText, wordsFileName, importWords } from './wordfile.js';
@@ -398,11 +399,21 @@ async function showReviewTab() {
       <button class="btn small" id="shadowing">Открыть</button>
     </section>
     <section class="card my-entry">
+      <div><h2>🎧 Без рук</h2><p>Слово по-русски → пауза → ответ и пример. Для прогулки: смотреть в телефон не нужно</p></div>
+      <button class="btn small" id="handsfree">Слушать</button>
+    </section>
+    <section class="card my-entry">
       <div><h2>🌉 Мосты 🇮🇹 ↔ 🇩🇪</h2><p>Ложные друзья (caldo — горячий, kalt — холодный), разный род, похожие слова</p></div>
       <button class="btn small" id="bridges">Открыть</button>
     </section>`);
   screenEl.querySelector('#shadowing').onclick = showShadowing;
   screenEl.querySelector('#bridges').onclick = showBridges;
+  screenEl.querySelector('#handsfree').onclick = () => {
+    app.classList.add('in-lesson');
+    animate();
+    renderHandsFree(screenEl, { close: () => showTab('review') });
+    window.scrollTo(0, 0);
+  };
   screenEl.querySelector('#pairs').onclick = () => {
     app.classList.add('in-lesson');
     animate();
