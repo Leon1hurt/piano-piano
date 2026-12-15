@@ -80,7 +80,7 @@ export function randomFact() {
 export function loaderHTML() {
   return `
     <div class="loader">
-      <div class="loader-icon">🏛️</div>
+      <img class="loader-icon" src="icons/icon-192.png" alt="">
       <p class="loader-fact"><b>💡 А ты знал?</b><br>${randomFact()}</p>
       <p class="loader-wait">Загружаю…</p>
     </div>`;

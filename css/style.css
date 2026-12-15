@@ -1286,7 +1286,7 @@ button { font: inherit; color: inherit; }
 
 /* ---------- Экран загрузки с фактом ---------- */
 .loader { text-align: center; margin: 18vh auto 0; max-width: 420px; padding: 0 12px; animation: loader-in .3s ease-out both .1s; }
-.loader-icon { font-size: 52px; animation: loader-pulse 1.4s ease-in-out infinite; }
+.loader-icon { width: 84px; height: 84px; border-radius: 20px; box-shadow: 0 6px 18px rgb(0 0 0 / .15); animation: loader-pulse 1.4s ease-in-out infinite; }
 .loader-fact { background: var(--card); border: 2px solid var(--line); border-radius: 18px; padding: 16px 18px; line-height: 1.5; margin: 18px 0 10px; }
 .loader-fact b { color: var(--tomato); }
 .loader-wait { color: var(--muted); font-weight: 700; font-size: 14px; }

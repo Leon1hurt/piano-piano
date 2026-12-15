@@ -1,37 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-  <!-- Иконка Piano piano: Колизей ночью (рисунок свой, в чёрно-белом стиле) -->
+  <!-- Иконка Aeterna: Колизей на закате (рисунок свой). Пересобрать PNG: swift tools/make-icons.swift -->
   <defs>
-    <radialGradient id="sky" cx="0.5" cy="0.55" r="0.75">
-      <stop offset="0" stop-color="#2a2a2a"/><stop offset="1" stop-color="#050505"/>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF8A5B"/><stop offset="0.55" stop-color="#FF6B5B"/><stop offset="1" stop-color="#C93A3A"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFE7A0"/><stop offset="0.7" stop-color="#FFC93C"/><stop offset="1" stop-color="#FFC93C" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="stone" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#d8d8d8"/><stop offset="0.45" stop-color="#b4b4b4"/><stop offset="1" stop-color="#6e6e6e"/>
-    </linearGradient>
-    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#3a3a3a"/><stop offset="1" stop-color="#0e0e0e"/>
+      <stop offset="0" stop-color="#FFF6E8"/><stop offset="0.5" stop-color="#F6E2C4"/><stop offset="1" stop-color="#D9B98F"/>
     </linearGradient>
   </defs>
   <rect width="512" height="512" fill="url(#sky)"/>
-  <!-- силуэт: высокая левая часть с аттиком, обрушенная правая -->
+  <circle cx="380" cy="150" r="92" fill="url(#sun)"/>
   <path fill="url(#stone)" d="
     M40 430 V128 Q40 108 70 104 L280 96 Q300 96 300 116 V176
     L336 176 L340 200 L352 206 L360 252 L392 252 L400 264 L430 262 L444 258 L470 262 L472 430 Z"/>
-  <!-- карнизы между ярусами -->
-  <g fill="#e8e8e8" opacity="0.9">
+  <g fill="#FFFDF8">
     <rect x="36" y="334" width="440" height="7"/>
     <rect x="36" y="252" width="438" height="7"/>
     <rect x="36" y="170" width="268" height="7"/>
   </g>
-  <!-- аттик: маленькие окна -->
-  <g fill="#2a2a2a"><rect x="60" y="128" width="14" height="22" rx="2"/><rect x="104" y="128" width="14" height="22" rx="2"/><rect x="148" y="128" width="14" height="22" rx="2"/><rect x="192" y="128" width="14" height="22" rx="2"/><rect x="236" y="128" width="14" height="22" rx="2"/><rect x="280" y="128" width="14" height="22" rx="2"/></g>
-  <!-- арки -->
-  <g fill="url(#glow)">
-    <path d="M64.0 424 V366.0 A12.0 12.0 0 0 1 88.0 366.0 V424 Z"/><path d="M104.0 424 V366.0 A12.0 12.0 0 0 1 128.0 366.0 V424 Z"/><path d="M144.0 424 V366.0 A12.0 12.0 0 0 1 168.0 366.0 V424 Z"/><path d="M184.0 424 V366.0 A12.0 12.0 0 0 1 208.0 366.0 V424 Z"/><path d="M224.0 424 V366.0 A12.0 12.0 0 0 1 248.0 366.0 V424 Z"/><path d="M264.0 424 V366.0 A12.0 12.0 0 0 1 288.0 366.0 V424 Z"/><path d="M304.0 424 V366.0 A12.0 12.0 0 0 1 328.0 366.0 V424 Z"/><path d="M344.0 424 V366.0 A12.0 12.0 0 0 1 368.0 366.0 V424 Z"/><path d="M384.0 424 V366.0 A12.0 12.0 0 0 1 408.0 366.0 V424 Z"/><path d="M424.0 424 V366.0 A12.0 12.0 0 0 1 448.0 366.0 V424 Z"/>
-    <path d="M64.0 328 V284.0 A12.0 12.0 0 0 1 88.0 284.0 V328 Z"/><path d="M104.0 328 V284.0 A12.0 12.0 0 0 1 128.0 284.0 V328 Z"/><path d="M144.0 328 V284.0 A12.0 12.0 0 0 1 168.0 284.0 V328 Z"/><path d="M184.0 328 V284.0 A12.0 12.0 0 0 1 208.0 284.0 V328 Z"/><path d="M224.0 328 V284.0 A12.0 12.0 0 0 1 248.0 284.0 V328 Z"/><path d="M264.0 328 V284.0 A12.0 12.0 0 0 1 288.0 284.0 V328 Z"/><path d="M304.0 328 V284.0 A12.0 12.0 0 0 1 328.0 284.0 V328 Z"/><path d="M344.0 328 V284.0 A12.0 12.0 0 0 1 368.0 284.0 V328 Z"/><path d="M384.0 328 V284.0 A12.0 12.0 0 0 1 408.0 284.0 V328 Z"/><path d="M424.0 328 V284.0 A12.0 12.0 0 0 1 448.0 284.0 V328 Z"/>
-    <path d="M62.0 246 V202.0 A12.0 12.0 0 0 1 86.0 202.0 V246 Z"/><path d="M102.0 246 V202.0 A12.0 12.0 0 0 1 126.0 202.0 V246 Z"/><path d="M142.0 246 V202.0 A12.0 12.0 0 0 1 166.0 202.0 V246 Z"/><path d="M182.0 246 V202.0 A12.0 12.0 0 0 1 206.0 202.0 V246 Z"/><path d="M222.0 246 V202.0 A12.0 12.0 0 0 1 246.0 202.0 V246 Z"/><path d="M262.0 246 V202.0 A12.0 12.0 0 0 1 286.0 202.0 V246 Z"/>
-    <path d="M308.0 246 V202.0 A12.0 12.0 0 0 1 332.0 202.0 V246 Z"/>
-  </g>
-  <!-- земля -->
-  <rect x="0" y="430" width="512" height="82" fill="#151515"/>
-  <rect x="0" y="430" width="512" height="3" fill="#3c3c3c"/>
+  <g fill="#8A4A3A"><rect x="60" y="128" width="14" height="22" rx="2"/><rect x="104" y="128" width="14" height="22" rx="2"/><rect x="148" y="128" width="14" height="22" rx="2"/><rect x="192" y="128" width="14" height="22" rx="2"/><rect x="236" y="128" width="14" height="22" rx="2"/><rect x="280" y="128" width="14" height="22" rx="2"/></g>
+  <g fill="#7A3B2E"><path d="M64 424 V366 A12 12 0 0 1 88 366 V424 Z"/><path d="M104 424 V366 A12 12 0 0 1 128 366 V424 Z"/><path d="M144 424 V366 A12 12 0 0 1 168 366 V424 Z"/><path d="M184 424 V366 A12 12 0 0 1 208 366 V424 Z"/><path d="M224 424 V366 A12 12 0 0 1 248 366 V424 Z"/><path d="M264 424 V366 A12 12 0 0 1 288 366 V424 Z"/><path d="M304 424 V366 A12 12 0 0 1 328 366 V424 Z"/><path d="M344 424 V366 A12 12 0 0 1 368 366 V424 Z"/><path d="M384 424 V366 A12 12 0 0 1 408 366 V424 Z"/><path d="M424 424 V366 A12 12 0 0 1 448 366 V424 Z"/><path d="M304 246 V202 A12 12 0 0 1 328 202 V246 Z"/><path d="M64 328 V284 A12 12 0 0 1 88 284 V328 Z"/><path d="M104 328 V284 A12 12 0 0 1 128 284 V328 Z"/><path d="M144 328 V284 A12 12 0 0 1 168 284 V328 Z"/><path d="M184 328 V284 A12 12 0 0 1 208 284 V328 Z"/><path d="M224 328 V284 A12 12 0 0 1 248 284 V328 Z"/><path d="M264 328 V284 A12 12 0 0 1 288 284 V328 Z"/><path d="M304 328 V284 A12 12 0 0 1 328 284 V328 Z"/><path d="M344 328 V284 A12 12 0 0 1 368 284 V328 Z"/><path d="M384 328 V284 A12 12 0 0 1 408 284 V328 Z"/><path d="M424 328 V284 A12 12 0 0 1 448 284 V328 Z"/><path d="M64 246 V202 A12 12 0 0 1 88 202 V246 Z"/><path d="M104 246 V202 A12 12 0 0 1 128 202 V246 Z"/><path d="M144 246 V202 A12 12 0 0 1 168 202 V246 Z"/><path d="M184 246 V202 A12 12 0 0 1 208 202 V246 Z"/><path d="M224 246 V202 A12 12 0 0 1 248 202 V246 Z"/><path d="M264 246 V202 A12 12 0 0 1 288 202 V246 Z"/></g>
+  <rect y="430" width="512" height="82" fill="#7A2E2A"/>
+  <rect y="430" width="512" height="5" fill="#FFC93C" opacity="0.5"/>
 </svg>
