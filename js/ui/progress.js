@@ -13,6 +13,7 @@ import { lastDays, totalMinutes, minutesOn, weekProgress, weekRingSVG } from '..
 import { achievements } from '../achievements.js';
 import { phraseCount } from './practice.js';
 import { esc } from './util.js';
+import { monthCardHTML, wireMonth } from './month.js';
 
 const DAY_NAMES = ['пн', 'вт', 'ср', 'чт', 'пт', 'сб', 'вс'];
 
@@ -66,6 +67,8 @@ export async function renderProgress(el, nav = {}) {
 
     ${minutesCardHTML()}
 
+    ${monthCardHTML()}
+
     ${yearCardHTML()}
 
     ${achievementsCardHTML()}
@@ -74,6 +77,7 @@ export async function renderProgress(el, nav = {}) {
 
     ${await examsSummaryHTML()}`;
   wireWeak(el, nav);
+  wireMonth(el);
   const heat = el.querySelector('#heat');
   if (heat) {
     heat.scrollLeft = heat.scrollWidth;

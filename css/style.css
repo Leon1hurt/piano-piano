@@ -1364,3 +1364,16 @@ body > .confetti { z-index: 100; }
 .onehand .app.in-lesson #next { position: sticky; bottom: calc(env(safe-area-inset-bottom) + 12px); z-index: 4; }
 .btn.swiped { scale: .96; }
 .onehand .app.in-lesson .screen > #next { margin-top: auto; margin-bottom: 8px; }
+
+/* ---------- Итоги месяца ---------- */
+.month-head h2 { text-transform: capitalize; margin: 0; text-align: center; flex: 1; }
+.month-nav { width: 40px; height: 40px; border-radius: 50%; border: 2px solid var(--line); background: var(--card); color: var(--text); font-size: 24px; font-weight: 800; line-height: 1; cursor: pointer; }
+.month-nav:disabled { opacity: .3; cursor: default; }
+.month-big { margin: 12px 0 4px; }
+.month-big > div { display: flex; flex-direction: column; align-items: center; }
+.m-diff { font-size: 12px; font-weight: 800; margin-top: 2px; color: var(--muted); }
+.m-diff.up { color: var(--basil); }
+.m-diff.down { color: var(--tomato); }
+.month-list { list-style: none; padding: 0; margin: 10px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; }
+.month-advice { background: color-mix(in srgb, var(--lemon) 18%, var(--card)); border-radius: 14px; padding: 12px 14px; line-height: 1.45; }
+.month-card .btn { margin-top: 12px; }
