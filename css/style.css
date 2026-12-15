@@ -1312,3 +1312,34 @@ button { font: inherit; color: inherit; }
 .accent-dot.on { box-shadow: 0 0 0 3px var(--text); }
 #theme { grid-template-columns: repeat(3, 1fr); }
 #theme button { font-size: 14px; padding-left: 4px; padding-right: 4px; }
+
+/* ---------- Анимации: «пружинка», появление карточек, рост полосок ---------- */
+.btn, .option, .tile, .pair, .node, .search-entry, .review-group > summary, .accent-dot, .segmented button {
+  transition: transform .18s cubic-bezier(.34, 1.56, .64, 1), box-shadow .12s, border-color .2s, background .2s;
+}
+.btn:active, .segmented button:active, .review-group > summary:active, .search-entry:active { scale: .97; }
+.accent-dot:active { scale: .88; }
+
+/* Карточки на вкладках выезжают по очереди (в уроке — нет, чтобы не мешать) */
+.app:not(.in-lesson) .screen > .card,
+.app:not(.in-lesson) .screen > .review-group { animation: card-in .35s cubic-bezier(.2, .8, .3, 1) both; }
+.app:not(.in-lesson) .screen > :nth-child(2) { animation-delay: .04s; }
+.app:not(.in-lesson) .screen > :nth-child(3) { animation-delay: .08s; }
+.app:not(.in-lesson) .screen > :nth-child(4) { animation-delay: .12s; }
+.app:not(.in-lesson) .screen > :nth-child(5) { animation-delay: .16s; }
+.app:not(.in-lesson) .screen > :nth-child(n+6) { animation-delay: .2s; }
+@keyframes card-in { from { opacity: 0; transform: translateY(14px) scale(.985); } }
+
+/* Раскрытый раздел — содержимое мягко появляется */
+.review-group[open] > .review-group-body { animation: card-in .3s ease-out both; }
+
+/* Иконка вкладки подпрыгивает при выборе */
+.tab.active .tab-icon { animation: tab-bounce .4s cubic-bezier(.34, 1.56, .64, 1); }
+@keyframes tab-bounce { 0% { transform: scale(.8); } 60% { transform: scale(1.3); } 100% { transform: scale(1.15); } }
+
+/* Полоски прогресса «нарастают» при появлении */
+.app:not(.in-lesson) .bar > div { animation: bar-grow .8s cubic-bezier(.2, .8, .3, 1) both; transform-origin: left; }
+@keyframes bar-grow { from { transform: scaleX(0); } }
+
+/* Конфетти поверх всего (достижения, цель недели) */
+body > .confetti { z-index: 100; }

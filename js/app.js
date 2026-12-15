@@ -796,6 +796,17 @@ function installHint() {
 }
 
 // Перезапуск анимации появления экрана
+/** Конфетти поверх всего экрана на пару секунд — за достижения и цель недели */
+function celebrate() {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || document.querySelector('body > .confetti')) return;
+  const c = document.createElement('div');
+  c.className = 'confetti';
+  c.setAttribute('aria-hidden', 'true');
+  c.innerHTML = '<i></i>'.repeat(24);
+  document.body.append(c);
+  setTimeout(() => c.remove(), 3500);
+}
+
 function animate() {
   screenEl.style.animation = 'none';
   void screenEl.offsetWidth;
@@ -864,10 +875,12 @@ let badgeTimer = null;
 window.addEventListener('progress-saved', () => {
   clearTimeout(badgeTimer);
   badgeTimer = setTimeout(() => {
-    if (weekGoalJustDone()) toast(`🎯 Цель недели выполнена! ${LANG.cheer.bravo}!`);
+    const goal = weekGoalJustDone();
+    if (goal) toast(`🎯 Цель недели выполнена! ${LANG.cheer.bravo}!`);
     const fresh = newAchievements();
     if (fresh.length === 1) toast(`🏅 Достижение: ${fresh[0].icon} ${fresh[0].name}!`);
     else if (fresh.length) toast(`🏅 Новые достижения: ${fresh.map((b) => b.icon).join(' ')} — смотри в «Прогрессе»`);
+    if (goal || fresh.length) celebrate();
   }, 1000);
 });
 newAchievements(); // при первом запуске — запомнить уже полученные без поздравлений
