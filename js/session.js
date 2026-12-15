@@ -1,7 +1,7 @@
 // ============ Занятие дня ============
 // Приложение само собирает занятие:
-//   будни    (35–40 мин): повторение до 40 слов + 1 новый урок + аудирование 5 фраз + перевод 3 фразы + говорение 3 фразы
-//   выходные (1,5–2 ч):   повторение до 80 слов + 3 новых урока + аудирование 10 фраз + перевод 6 фраз + говорение 5 фраз + 1 текст + 1 диалог + 1 письмо
+//   будни    (35–40 мин): повторение до 40 слов + 1 новый урок + до 6 трудных слов + аудирование 5 фраз + перевод 3 фразы + говорение 3 фразы
+//   выходные (1,5–2 ч):   повторение до 80 слов + 3 новых урока + до 10 трудных слов + аудирование 10 фраз + перевод 6 фраз + говорение 5 фраз + 1 текст + 1 диалог + 1 письмо
 // Сначала всегда повторение (пока свежая голова), потом новое, в конце — аудирование, перевод и чтение того, что уже знакомо.
 // «⚡ 5 минут» (planQuick) — когда времени нет совсем: немного повторения и пара фраз. «Занятие дня» оно не закрывает,
 // но серию дней продлевает (как любое занятие).
@@ -22,8 +22,8 @@ import { isSilent } from './silent.js';
 import { minutesOn } from './timer.js';
 
 const PLANS = {
-  weekday: { name: 'Будний день', reviews: 40, lessons: 1, listening: 5, translation: 3, speaking: 3, reading: false },
-  weekend: { name: 'Выходной', reviews: 80, lessons: 3, listening: 10, translation: 6, speaking: 5, reading: true },
+  weekday: { name: 'Будний день', reviews: 40, lessons: 1, weak: 6, listening: 5, translation: 3, speaking: 3, reading: false },
+  weekend: { name: 'Выходной', reviews: 80, lessons: 3, weak: 10, listening: 10, translation: 6, speaking: 5, reading: true },
 };
 
 /** Составляет план на сегодня */
@@ -33,6 +33,8 @@ export async function planToday() {
   const p = PLANS[kind];
   const reviews = dueCards(p.reviews);
   const lessons = nextLessons(course, p.lessons);
+  // Слабое место: слова, в которых чаще всего ошибался (кроме тех, что уже есть в повторении)
+  const weak = hardCards(p.weak).filter((c) => !reviews.includes(c));
   // Аудирование и перевод — только когда уже есть пройденные фразы (минимум 3)
   const available = await phraseCount();
   const listening = available >= 3 ? Math.min(p.listening, available) : 0;
@@ -42,8 +44,8 @@ export async function planToday() {
   const text = p.reading ? await nextText() : null;
   const dialogue = p.reading ? await nextDialogue() : null;
   const writing = p.reading ? await nextWriting() : null;
-  const minutes = Math.round(reviews.length * 0.25 + lessons.length * 6 + listening * 0.7 + translation * 1 + speaking * 0.7 + (text ? 8 : 0) + (dialogue ? 8 : 0) + (writing ? 15 : 0));
-  const plan = { kind, name: p.name, reviews, lessons, listening, translation, speaking, text, dialogue, writing, minutes, done: todayLog().session };
+  const minutes = Math.round(reviews.length * 0.25 + weak.length * 0.3 + lessons.length * 6 + listening * 0.7 + translation * 1 + speaking * 0.7 + (text ? 8 : 0) + (dialogue ? 8 : 0) + (writing ? 15 : 0));
+  const plan = { kind, name: p.name, reviews, lessons, weak, listening, translation, speaking, text, dialogue, writing, minutes, done: todayLog().session };
   // 🔇 Без звука: аудирование и говорение не планируем — вместо них больше перевода
   return isSilent() ? withoutSound(plan) : plan;
 }
@@ -67,7 +69,7 @@ export async function planQuick() {
   const lessons = reviews.length ? [] : nextLessons(course, 1);
   if (isSilent()) { translation += listening; listening = 0; } // 🔇 без звука — только перевод
   const minutes = Math.max(3, Math.round(reviews.length * 0.25 + lessons.length * 6 + listening * 0.7 + translation));
-  return { quick: true, kind: 'quick', name: '5 минут', reviews, lessons, listening, translation, speaking: 0, text: null, dialogue: null, writing: null, minutes };
+  return { quick: true, kind: 'quick', name: '5 минут', reviews, lessons, weak: [], listening, translation, speaking: 0, text: null, dialogue: null, writing: null, minutes };
 }
 
 /** Следующие n уроков по порядку курса (могут перейти в следующую тему) */
@@ -86,10 +88,16 @@ export function nextLessons(course, n) {
  * Проводит занятие по плану: шаг за шагом.
  * exit — вернуться на главный экран.
  */
-export function runSession(el, plan, { exit, onStep }) {
+const STEP_NAMES = {
+  review: '🔁 Повторение', lesson: '✨ Новый урок', weak: '🎯 Слабое место', listening: '🎧 На слух',
+  translation: '✍️ Перевод', speaking: '🗣️ Говорение', reading: '📖 Чтение', dialogue: '💬 Диалог', writing: '📝 Письмо',
+};
+
+export function runSession(el, plan, { exit: leave, onStep }) {
   const steps = [];
   if (plan.reviews.length) steps.push({ kind: 'review' });
   plan.lessons.forEach((l) => steps.push({ kind: 'lesson', ...l }));
+  if (plan.weak?.length) steps.push({ kind: 'weak' });
   if (plan.listening) steps.push({ kind: 'listening' });
   if (plan.translation) steps.push({ kind: 'translation' });
   if (plan.speaking) steps.push({ kind: 'speaking' });
@@ -97,13 +105,32 @@ export function runSession(el, plan, { exit, onStep }) {
   if (plan.dialogue) steps.push({ kind: 'dialogue' });
   if (plan.writing) steps.push({ kind: 'writing' });
 
+  // Полоска шагов над занятием: где я и сколько осталось
+  const track = document.createElement('div');
+  track.className = 'session-track';
+  if (steps.length > 1) el.before(track);
+  const exit = () => {
+    track.remove();
+    leave();
+  };
+  function showTrack(i) {
+    track.innerHTML = `
+      <div class="st-dots">${steps.map((s, j) => `<i class="${j < i ? 'done' : j === i ? 'now' : ''}"></i>`).join('')}</div>
+      <span>Шаг ${i + 1} из ${steps.length} · ${STEP_NAMES[steps[i].kind]}</span>`;
+  }
+
   function run(i) {
     onStep?.();
     window.scrollTo(0, 0);
-    if (i >= steps.length) return summary();
+    if (i >= steps.length) {
+      track.remove();
+      return summary();
+    }
+    showTrack(i);
     const s = steps[i];
     const next = () => run(i + 1);
     if (s.kind === 'review') renderReview(el, plan.reviews, { close: exit, finished: next });
+    else if (s.kind === 'weak') renderReview(el, plan.weak, { close: exit, finished: next });
     else if (s.kind === 'listening' || s.kind === 'translation' || s.kind === 'speaking') {
       renderPractice(el, { mode: s.kind, count: plan[s.kind], close: exit, finished: next });
     }
@@ -135,7 +162,7 @@ export function runSession(el, plan, { exit, onStep }) {
         <button class="btn" id="home">На главную</button>
       </section>
       <div class="confetti" aria-hidden="true">${'<i></i>'.repeat(24)}</div>`;
-    el.querySelector('#home').onclick = exit;
+    el.querySelector('#home').onclick = leave;
     showJoke(el);
   }
 
@@ -149,7 +176,7 @@ export function runSession(el, plan, { exit, onStep }) {
         <p class="muted" style="margin-top:10px">Будет время — загляни в «Занятие дня».</p>
         <button class="btn" id="home">На главную</button>
       </section>`;
-    el.querySelector('#home').onclick = exit;
+    el.querySelector('#home').onclick = leave;
   }
 
   run(0);
@@ -205,6 +232,7 @@ export function sessionCardHTML(plan) {
     const first = plan.lessons[0].topic;
     parts.push(`✨ Новое: <b>${plan.lessons.length}</b> ${plural(plan.lessons.length, 'урок', 'урока', 'уроков')} · ${first.emoji} ${esc(first.title)}`);
   }
+  if (plan.weak?.length) parts.push(`🎯 Слабое место: <b>${plan.weak.length}</b> ${plural(plan.weak.length, 'трудное слово', 'трудных слова', 'трудных слов')}`);
   if (plan.listening) parts.push(`🎧 Аудирование: <b>${plan.listening}</b> ${plural(plan.listening, 'фраза', 'фразы', 'фраз')}`);
   if (plan.translation) parts.push(`✍️ Перевод: <b>${plan.translation}</b> ${plural(plan.translation, 'фраза', 'фразы', 'фраз')}`);
   if (plan.speaking) parts.push(`🗣️ Говорение: <b>${plan.speaking}</b> ${plural(plan.speaking, 'фраза', 'фразы', 'фраз')}`);
@@ -220,8 +248,8 @@ export function sessionCardHTML(plan) {
       </div>
       <h2>Занятие дня</h2>
       ${plan.silent ? '<p class="muted">🔇 Без звука: аудирование и говорение сегодня заменены переводом.</p>' : ''}
-      <ul class="session-parts">${parts.map((p) => `<li>${p}</li>`).join('')}</ul>
-      ${plan.reviews.length || plan.lessons.length || plan.listening || plan.translation || plan.speaking || plan.text || plan.dialogue || plan.writing ? `<button class="btn" id="start-session">Начать занятие</button>
+      <ol class="session-parts">${parts.map((p) => `<li>${p}</li>`).join('')}</ol>
+      ${plan.reviews.length || plan.lessons.length || plan.weak?.length || plan.listening || plan.translation || plan.speaking || plan.text || plan.dialogue || plan.writing ? `<button class="btn" id="start-session">Начать занятие</button>
         <button class="link-btn" id="quick-session">⚡ Нет времени? Только 5 минут</button>` : ''}
       <button class="link-btn small-link" id="silent-toggle">${plan.silent ? '🔈 Вернуть звук' : '🔇 Я без наушников'}</button>
     </section>`;
