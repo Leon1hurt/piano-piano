@@ -108,6 +108,15 @@ function showSettings() {
       <p class="muted" style="margin-top:10px">${LANG.flag} План для языка «${LANG.name}». От плана зависит, иду ли я по графику, на вкладке «Прогресс».</p>
     </section>
     <section class="card">
+      <h2>🎨 Оформление</h2>
+      <div class="segmented" id="theme">
+        ${[['auto', '📱 Как на iPhone'], ['light', '☀️ Светлая'], ['dark', '🌙 Тёмная']].map(([v, t]) => `<button data-theme-opt="${v}" class="${window.aeternaTheme?.get().theme === v ? 'on' : ''}">${t}</button>`).join('')}
+      </div>
+      <div class="accent-row" id="accent">
+        ${[['tomato', 'Томатный'], ['gold', 'Золотой'], ['sea', 'Морской'], ['violet', 'Фиалковый']].map(([v, t]) => `<button class="accent-dot ${window.aeternaTheme?.get().accent === v ? 'on' : ''}" data-accent="${v}" aria-label="${t}" title="${t}" style="background:${window.aeternaTheme?.ACCENTS[v][0]}"></button>`).join('')}
+      </div>
+    </section>
+    <section class="card">
       <h2>⏱ Цель на неделю</h2>
       <div class="segmented" id="week-goal">
         ${WEEK_GOALS.map((m) => `<button data-goal="${m}" class="${(getSetting('weekGoal') || 120) === m ? 'on' : ''}">${m < 120 ? `${m} мин` : `${m / 60} ч`}<small>~${Math.round(m / 7)} мин в день</small></button>`).join('')}
@@ -144,6 +153,18 @@ function showSettings() {
     setSetting('sounds', e.target.checked);
     if (e.target.checked) playCorrect(); // сразу дать послушать
   };
+  screenEl.querySelectorAll('#theme button').forEach((b) => {
+    b.onclick = () => {
+      window.aeternaTheme.set('theme', b.dataset.themeOpt);
+      screenEl.querySelectorAll('#theme button').forEach((x) => x.classList.toggle('on', x === b));
+    };
+  });
+  screenEl.querySelectorAll('#accent button').forEach((b) => {
+    b.onclick = () => {
+      window.aeternaTheme.set('accent', b.dataset.accent);
+      screenEl.querySelectorAll('#accent button').forEach((x) => x.classList.toggle('on', x === b));
+    };
+  });
   screenEl.querySelectorAll('#week-goal button').forEach((b) => {
     b.onclick = () => {
       setSetting('weekGoal', +b.dataset.goal);

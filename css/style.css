@@ -23,7 +23,7 @@
 
 /* Тёмная тема iPhone/Mac включается сама */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --bg: #1F1A1A;
     --card: #2B2424;
     --text: #FBEFE6;
@@ -31,6 +31,16 @@
     --line: #3C3232;
   }
 }
+/* Тема, выбранная вручную в настройках (js/theme.js ставит data-theme на <html>) */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #1F1A1A;
+  --card: #2B2424;
+  --text: #FBEFE6;
+  --muted: #B3A39A;
+  --line: #3C3232;
+}
+:root[data-theme="light"] { color-scheme: light; }
 
 * { box-sizing: border-box; }
 
@@ -1090,8 +1100,9 @@ button { font: inherit; color: inherit; }
    (.word-list span — чтобы серый цвет перевода в списках не перебивал цвет рода) */
 :root { --g-m: #1F63D6; --g-f: #D6333A; --g-n: #158A45; --g-pl: #C46A00; }
 @media (prefers-color-scheme: dark) {
-  :root { --g-m: #6FA8FF; --g-f: #FF7A7F; --g-n: #4FD08A; --g-pl: #FFAE4D; }
+  :root:not([data-theme="light"]) { --g-m: #6FA8FF; --g-f: #FF7A7F; --g-n: #4FD08A; --g-pl: #FFAE4D; }
 }
+:root[data-theme="dark"] { --g-m: #6FA8FF; --g-f: #FF7A7F; --g-n: #4FD08A; --g-pl: #FFAE4D; }
 .g-m, .word-list span.g-m { color: var(--g-m); }
 .g-f, .word-list span.g-f { color: var(--g-f); }
 .g-n, .word-list span.g-n { color: var(--g-n); }
@@ -1294,3 +1305,10 @@ button { font: inherit; color: inherit; }
 .review-group[open] > summary i { transform: rotate(90deg); }
 .review-group[open] > summary { border-color: var(--tomato); }
 .review-group-body { padding-left: 8px; border-left: 3px solid var(--line); margin-left: 10px; }
+
+/* ---------- Выбор темы и цвета ---------- */
+.accent-row { display: flex; gap: 14px; justify-content: center; margin-top: 14px; }
+.accent-dot { width: 46px; height: 46px; border-radius: 50%; border: 3px solid var(--card); box-shadow: 0 0 0 2px var(--line); cursor: pointer; padding: 0; }
+.accent-dot.on { box-shadow: 0 0 0 3px var(--text); }
+#theme { grid-template-columns: repeat(3, 1fr); }
+#theme button { font-size: 14px; padding-left: 4px; padding-right: 4px; }
