@@ -29,6 +29,7 @@ import { isSilent, setSilent } from './silent.js';
 import './timer.js'; // считает минуты занятий
 import { wordsFileText, wordsFileName, importWords } from './wordfile.js';
 import { newAchievements } from './achievements.js';
+import { mistakeCardHTML, wireMistake } from './ui/mistake.js';
 import { renderShadowingMenu, renderShadowing } from './ui/shadowing.js';
 import { renderTopic } from './ui/topic.js';
 import { renderLesson } from './ui/lesson.js';
@@ -290,7 +291,16 @@ async function showPath() {
   screenEl.innerHTML = `
     ${!isInstalled && isIOS ? installHint() : ''}
     ${sessionCardHTML(plan)}
+    ${mistakeCardHTML()}
     <div id="map"></div>`;
+  wireMistake(screenEl, {
+    train: (cards) => {
+      app.classList.add('in-lesson');
+      animate();
+      renderReview(screenEl, cards, { close: () => showTab('path'), finished: () => showTab('path') });
+      window.scrollTo(0, 0);
+    },
+  });
 
   const on = (id, fn) => { const b = screenEl.querySelector(id); if (b) b.onclick = fn; };
   on('#start-session', () => {

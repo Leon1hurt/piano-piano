@@ -1253,3 +1253,11 @@ button { font: inherit; color: inherit; }
 .heat i[data-day] { cursor: pointer; }
 .heat-legend { display: flex; align-items: center; justify-content: flex-end; gap: 3px; }
 .heat-legend small { color: var(--muted); font-size: 11px; margin: 0 4px; }
+
+/* ---------- Ошибка дня ---------- */
+.mistake { border-color: var(--lemon); }
+.mistake-word { font-size: 26px; margin: 8px 0 0; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.mistake-ru { color: var(--muted); font-weight: 700; margin: 2px 0 8px; }
+.mistake-ex { margin: 6px 0; }
+.mistake-ex small { color: var(--muted); }
+.icon-btn.small { font-size: 16px; padding: 4px 8px; }
