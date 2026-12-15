@@ -10,6 +10,7 @@ import { plural } from '../session.js';
 import { examsSummaryHTML } from './exam.js';
 import { weakSummary, hardCards } from '../weak.js';
 import { lastDays, totalMinutes, minutesOn } from '../timer.js';
+import { achievements } from '../achievements.js';
 import { phraseCount } from './practice.js';
 import { esc } from './util.js';
 
@@ -64,6 +65,8 @@ export async function renderProgress(el, nav = {}) {
     </section>
 
     ${minutesCardHTML()}
+
+    ${achievementsCardHTML()}
 
     ${await weakCardHTML()}
 
@@ -206,6 +209,15 @@ function wireWeak(el, nav) {
   el.querySelectorAll('[data-grammar]').forEach((b) => {
     b.onclick = () => nav.grammar?.(b.dataset.grammar);
   });
+  // Значок достижения: по нажатию — за что он (на iPhone нет наведения)
+  const desc = el.querySelector('#badge-desc');
+  el.querySelectorAll('.badge').forEach((b) => {
+    b.onclick = () => {
+      el.querySelectorAll('.badge.picked').forEach((x) => x.classList.remove('picked'));
+      b.classList.add('picked');
+      desc.textContent = `${b.querySelector('.badge-icon').textContent} ${b.dataset.desc}`;
+    };
+  });
 }
 
 // ---------- Минуты занятий (timer.js) ----------
@@ -229,5 +241,26 @@ function minutesCardHTML() {
       </div>
       <p class="muted">За 7 дней: <b>${week}</b> мин · в среднем ${Math.round(week / 7)} мин в день${total ? ` · всего ${hours ? `${hours} ч ` : ''}${total % 60} мин` : ''}</p>
       <p class="muted">Считается время в уроках и тренировках. Минута без нажатий — пауза.</p>
+    </section>`;
+}
+
+// ---------- Достижения (achievements.js) ----------
+function achievementsCardHTML() {
+  // Сначала полученные, потом — самые близкие к цели
+  const all = achievements().sort((a, b) => b.done - a.done || b.have / b.goal - a.have / a.goal);
+  const got = all.filter((b) => b.done).length;
+  return `
+    <section class="card">
+      <div class="row-between"><h2>🏅 Достижения</h2><span class="pill">${got} из ${all.length}</span></div>
+      <div class="badges">
+        ${all.map((b) => `
+          <div class="badge ${b.done ? 'done' : ''}" data-desc="${esc(b.desc)}${b.done ? ' — получено ✓' : ''}">
+            <span class="badge-icon">${b.icon}</span>
+            <b>${esc(b.name)}</b>
+            <small>${b.done ? '✓' : `${b.have} / ${b.goal}`}</small>
+            ${b.done ? '' : `<i style="width:${(b.have / b.goal) * 100}%"></i>`}
+          </div>`).join('')}
+      </div>
+      <p class="muted" id="badge-desc">Нажми на значок, чтобы узнать, за что он.</p>
     </section>`;
 }

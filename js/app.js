@@ -28,6 +28,7 @@ import { renderBridgesMenu, renderBridges } from './ui/bridges.js';
 import { isSilent, setSilent } from './silent.js';
 import './timer.js'; // считает минуты занятий
 import { wordsFileText, wordsFileName, importWords } from './wordfile.js';
+import { newAchievements } from './achievements.js';
 import { renderShadowingMenu, renderShadowing } from './ui/shadowing.js';
 import { renderTopic } from './ui/topic.js';
 import { renderLesson } from './ui/lesson.js';
@@ -790,6 +791,18 @@ document.getElementById('silent-badge').onclick = () => {
   updateStreak();
   if (!app.classList.contains('in-lesson')) showTab(currentTab);
 };
+
+// Новое достижение — поздравляем (проверяем после сохранения прогресса, не чаще раза в секунду)
+let badgeTimer = null;
+window.addEventListener('progress-saved', () => {
+  clearTimeout(badgeTimer);
+  badgeTimer = setTimeout(() => {
+    const fresh = newAchievements();
+    if (fresh.length === 1) toast(`🏅 Достижение: ${fresh[0].icon} ${fresh[0].name}!`);
+    else if (fresh.length) toast(`🏅 Новые достижения: ${fresh.map((b) => b.icon).join(' ')} — смотри в «Прогрессе»`);
+  }, 1000);
+});
+newAchievements(); // при первом запуске — запомнить уже полученные без поздравлений
 
 // ---------- Старт ----------
 history.scrollRestoration = 'manual'; // при открытии всегда начинаем сверху

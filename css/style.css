@@ -1223,3 +1223,16 @@ button { font: inherit; color: inherit; }
 .bridge-rule { border-top: 1px solid var(--line); padding: 10px 0 2px; }
 .bridge-rule p { margin: 4px 0; }
 .options.two { grid-template-columns: 1fr 1fr; }
+
+/* ---------- Достижения ---------- */
+.badges { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 12px 0 8px; }
+.badge { position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center;
+  padding: 10px 4px 12px; border: 2px solid var(--line); border-radius: 14px; cursor: pointer; }
+.badge .badge-icon { font-size: 28px; filter: grayscale(1); opacity: .45; }
+.badge b { font-size: 13px; line-height: 1.2; color: var(--muted); }
+.badge small { font-size: 12px; color: var(--muted); }
+.badge i { position: absolute; left: 0; bottom: 0; height: 4px; background: var(--lemon); }
+.badge.done { border-color: var(--lemon); background: color-mix(in srgb, var(--lemon) 12%, transparent); }
+.badge.done .badge-icon { filter: none; opacity: 1; }
+.badge.done b { color: var(--text); }
+.badge.picked { outline: 3px solid var(--sky); outline-offset: 1px; }
