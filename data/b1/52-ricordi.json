@@ -1,0 +1,64 @@
+{
+  "id": "b1/52-ricordi",
+  "title": "Воспоминания",
+  "titleIt": "I ricordi",
+  "emoji": "📷",
+  "talk": {"role": "бабушка Анна из Неаполя, которая показывает тебе старые фотографии", "scene": "Вы листаете семейный альбом, и бабушка спрашивает о твоём прошлом.", "tasks": ["расскажи, где ты вырос и что помнишь из детства (imperfetto)", "расскажи о важном событии: Quando …, avevo già … (trapassato prossimo)", "спроси бабушку, какой была жизнь «a quei tempi»"]},
+  "grammar": {
+    "title": "Trapassato prossimo — «прошлое в прошлом»",
+    "text": [
+      "Trapassato prossimo показывает, что одно действие случилось раньше другого прошлого: Quando sono arrivato, il treno era già partito. — Когда я приехал, поезд уже ушёл.",
+      "Строится как passato prossimo, только avere и essere стоят в imperfetto: avevo mangiato, eri uscito, era stata. С essere причастие согласуется: Maria era già andata via.",
+      "Часто идёт со словами già, appena, mai, prima: Non avevo mai visto il mare prima. — Я никогда раньше не видел моря."
+    ],
+    "table": {
+      "head": ["Кто", "mangiare", "partire"],
+      "rows": [
+        ["io", "avevo mangiato", "ero partito / -a"],
+        ["tu", "avevi mangiato", "eri partito / -a"],
+        ["lui / lei", "aveva mangiato", "era partito / -a"],
+        ["noi", "avevamo mangiato", "eravamo partiti / -e"],
+        ["voi", "avevate mangiato", "eravate partiti / -e"],
+        ["loro", "avevano mangiato", "erano partiti / -e"]
+      ]
+    },
+    "drills": [
+      {"q": "Quando sono arrivato, il treno ___ già partito.", "a": "era", "opts": ["era", "aveva", "è", "ha"], "ru": "Когда я приехал, поезд уже ушёл.", "hint": "partire — с essere, в прошлом прошлого"},
+      {"q": "Non ___ mai visto il mare prima di quel giorno.", "a": "avevo", "opts": ["avevo", "ero", "ho", "sono"], "ru": "До того дня я никогда не видел моря.", "hint": "vedere — с avere"},
+      {"q": "Lei era stanca perché ___ lavorato tutto il giorno.", "a": "aveva", "opts": ["aveva", "era", "avevano", "erano"], "ru": "Она устала, потому что весь день работала.", "hint": "lavorare — с avere, lei"},
+      {"q": "Siamo arrivati tardi: gli altri erano già ___.", "a": "usciti", "opts": ["usciti", "uscito", "uscite", "uscita"], "ru": "Мы пришли поздно: остальные уже ушли.", "hint": "согласуй с gli altri"},
+      {"q": "Mi ha restituito il libro che gli ___ prestato.", "a": "avevo", "opts": ["avevo", "ero", "sono", "avessi"], "ru": "Он вернул мне книгу, которую я ему одолжил.", "hint": "prestare — с avere, io"},
+      {"q": "Quando ci siamo conosciuti, lui ___ appena finito l'università.", "a": "aveva", "opts": ["aveva", "era", "ha", "è"], "ru": "Когда мы познакомились, он только что окончил университет.", "hint": "finire (что-то) — с avere"}
+    ]
+  },
+  "words": [
+    {"it": "rievocare", "ru": "воскрешать в памяти", "ex": "Queste foto rievocano bei momenti.", "exRu": "Эти фотографии напоминают о хороших моментах."},
+    {"it": "la memoria", "ru": "память", "ex": "Ho una buona memoria.", "exRu": "У меня хорошая память."},
+    {"it": "la malinconia", "ru": "грусть, меланхолия", "ex": "Questa canzone mi mette malinconia.", "exRu": "Эта песня наводит на меня грусть."},
+    {"it": "la gioventù", "ru": "молодость", "ex": "In gioventù viaggiavo molto.", "exRu": "В молодости я много путешествовал."},
+    {"it": "l'adolescenza", "ru": "подростковые годы", "ex": "Ho passato l'adolescenza a Napoli.", "exRu": "Я провёл подростковые годы в Неаполе."},
+    {"it": "il compagno di scuola", "ru": "одноклассник", "ex": "Ho rivisto un vecchio compagno di scuola.", "exRu": "Я снова увидел старого одноклассника."},
+    {"it": "la nascita", "ru": "рождение", "ex": "La nascita di mia figlia ha cambiato tutto.", "exRu": "Рождение дочери всё изменило."},
+    {"it": "diplomarsi", "ru": "окончить школу", "ex": "Mi sono diplomato nel 2005.", "exRu": "Я окончил школу в 2005 году."},
+    {"it": "la maturità", "ru": "выпускные экзамены (в школе)", "ex": "Ho fatto la maturità a diciannove anni.", "exRu": "Я сдал выпускные экзамены в девятнадцать лет."},
+    {"it": "il servizio militare", "ru": "военная служба", "ex": "Mio nonno ha fatto il servizio militare a Torino.", "exRu": "Мой дедушка служил в армии в Турине."},
+    {"it": "la svolta", "ru": "поворот, перелом", "ex": "Quel viaggio è stato una svolta.", "exRu": "Та поездка стала поворотным моментом."},
+    {"it": "l'avvenimento", "ru": "событие", "ex": "È stato un avvenimento storico.", "exRu": "Это было историческое событие."},
+    {"it": "inaspettato", "ru": "неожиданный", "ex": "È stato un incontro inaspettato.", "exRu": "Это была неожиданная встреча."},
+    {"it": "all'epoca", "ru": "в то время", "ex": "All'epoca non c'erano i cellulari.", "exRu": "В то время не было мобильных телефонов."},
+    {"it": "a quei tempi", "ru": "в те времена", "ex": "A quei tempi la vita era più semplice.", "exRu": "В те времена жизнь была проще."},
+    {"it": "ormai", "ru": "уже (теперь)", "ex": "Ormai è troppo tardi.", "exRu": "Теперь уже слишком поздно."},
+    {"it": "prima di allora", "ru": "до того", "ex": "Prima di allora non ero mai stato all'estero.", "exRu": "До того я никогда не был за границей."},
+    {"it": "da allora", "ru": "с тех пор", "ex": "Da allora siamo amici.", "exRu": "С тех пор мы друзья."},
+    {"it": "improvvisamente", "ru": "вдруг", "ex": "Improvvisamente è andata via la luce.", "exRu": "Вдруг погас свет."},
+    {"it": "l'album di famiglia", "ru": "семейный альбом", "ex": "Guardiamo l'album di famiglia.", "exRu": "Давай посмотрим семейный альбом."},
+    {"it": "cambiare vita", "ru": "изменить жизнь", "ex": "A quarant'anni ha deciso di cambiare vita.", "exRu": "В сорок лет он решил изменить жизнь."},
+    {"it": "il rimpianto", "ru": "сожаление", "ex": "Non ho rimpianti.", "exRu": "Я ни о чём не жалею."},
+    {"it": "rimpiangere", "ru": "сожалеть (rimpianto)", "ex": "Rimpiango di non aver studiato di più.", "exRu": "Жалею, что не учился больше."},
+    {"it": "commuoversi", "ru": "растрогаться (commosso)", "ex": "Mi sono commosso vedendo le foto.", "exRu": "Я растрогался, глядя на фотографии."},
+    {"it": "la generazione", "ru": "поколение", "ex": "La mia generazione è cresciuta con la TV.", "exRu": "Моё поколение выросло с телевизором."},
+    {"it": "l'anziano", "ru": "пожилой человек", "ex": "Gli anziani raccontano storie bellissime.", "exRu": "Пожилые люди рассказывают прекрасные истории."},
+    {"it": "il passato", "ru": "прошлое", "ex": "Non pensare troppo al passato.", "exRu": "Не думай слишком много о прошлом."},
+    {"it": "il periodo", "ru": "период", "ex": "Era un periodo difficile.", "exRu": "Это был трудный период."}
+  ]
+}

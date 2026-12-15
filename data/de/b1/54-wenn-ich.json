@@ -1,0 +1,64 @@
+{
+  "id": "b1/54-wenn-ich",
+  "title": "Если бы…",
+  "titleDe": "Wenn ich …",
+  "emoji": "✨",
+  "talk": {"role": "ведущий шуточного радио-шоу «Was wäre, wenn…?»", "scene": "Тебе звонят на радио и задают вопросы: что бы ты сделал, если бы…", "tasks": ["ответь: Wenn ich reich wäre, … / Wenn ich ein Jahr frei hätte, … (Konjunktiv II)", "скажи, что сделаешь в реальном случае: Wenn es morgen regnet, …", "дай совет слушателю: Wenn ich du wäre, …"]},
+  "grammar": {
+    "title": "Нереальное условие: Wenn ich Zeit hätte, …",
+    "text": [
+      "Реальное условие: wenn + Präsens. Wenn es regnet, bleibe ich zu Hause. — Если будет дождь, я останусь дома.",
+      "Нереальное, мечта: wenn + Konjunktiv II, и во второй части тоже Konjunktiv II: Wenn ich Zeit hätte, würde ich mehr reisen. — Если бы у меня было время, я бы больше путешествовал. В части с wenn глагол в конце.",
+      "Чаще всего: hätte, wäre, könnte, müsste и würde + инфинитив. У некоторых сильных глаголов своя форма: käme (kommen), ginge (gehen), wüsste (wissen). Wenn ich du wäre, … — На твоём месте…"
+    ],
+    "table": {
+      "head": ["Лицо", "sein", "haben", "können"],
+      "rows": [
+        ["ich", "wäre", "hätte", "könnte"],
+        ["du", "wärst", "hättest", "könntest"],
+        ["er / sie / es", "wäre", "hätte", "könnte"],
+        ["wir", "wären", "hätten", "könnten"],
+        ["ihr", "wärt", "hättet", "könntet"],
+        ["sie / Sie", "wären", "hätten", "könnten"]
+      ]
+    },
+    "drills": [
+      {"q": "Wenn ich reich ___, würde ich ein Haus am Meer kaufen.", "a": "wäre", "opts": ["wäre", "bin", "war", "würde"], "ru": "Если бы я был богат, я бы купил дом у моря.", "hint": "sein — Konjunktiv II"},
+      {"q": "Wenn es morgen regnet, ___ ich zu Hause.", "a": "bleibe", "opts": ["bleibe", "bliebe", "blieb", "geblieben"], "ru": "Если завтра будет дождь, я останусь дома.", "hint": "реальное условие — Präsens"},
+      {"q": "Wenn ich mehr Zeit hätte, ___ ich Klavier lernen.", "a": "würde", "opts": ["würde", "werde", "wäre", "hätte"], "ru": "Если бы у меня было больше времени, я бы учился играть на пианино.", "hint": "würde + инфинитив"},
+      {"q": "Wenn ich das ___, würde ich es dir sagen.", "a": "wüsste", "opts": ["wüsste", "weiß", "wusste", "würde"], "ru": "Если бы я это знал, я бы тебе сказал.", "hint": "wissen — Konjunktiv II"},
+      {"q": "Wenn wir ein Auto ___, könnten wir ans Meer fahren.", "a": "hätten", "opts": ["hätten", "haben", "hatten", "hättet"], "ru": "Если бы у нас была машина, мы могли бы поехать на море.", "hint": "haben, wir — Konjunktiv II"},
+      {"q": "Wenn sie hier ___, wären sie glücklich.", "a": "wären", "opts": ["wären", "sind", "waren", "wärt"], "ru": "Если бы они были здесь, они были бы счастливы.", "hint": "sein, sie (они)"}
+    ]
+  },
+  "words": [
+    {"de": "die Vermutung", "ru": "предположение", "ex": "Das ist nur eine Vermutung.", "exRu": "Это только предположение."},
+    {"de": "vermuten", "ru": "предполагать", "ex": "Ich vermute, dass er krank ist.", "exRu": "Я предполагаю, что он болен."},
+    {"de": "sich etwas vorstellen", "ru": "представлять себе", "ex": "Stell dir vor, du wohnst auf einer Insel.", "exRu": "Представь, что ты живёшь на острове."},
+    {"de": "verwirklichen", "ru": "осуществлять", "ex": "Er hat seinen Traum verwirklicht.", "exRu": "Он осуществил свою мечту."},
+    {"de": "die Chance", "ru": "шанс", "ex": "Das ist eine einmalige Chance.", "exRu": "Это уникальный шанс."},
+    {"de": "das Risiko", "ru": "риск", "ex": "Ich gehe kein Risiko ein.", "exRu": "Я не рискую."},
+    {"de": "riskieren", "ru": "рисковать", "ex": "Du riskierst zu viel.", "exRu": "Ты слишком рискуешь."},
+    {"de": "falls", "ru": "если, в случае если", "ex": "Falls du Zeit hast, ruf mich an.", "exRu": "Если будет время, позвони мне."},
+    {"de": "unter der Bedingung, dass", "ru": "при условии, что", "ex": "Ich komme mit, unter der Bedingung, dass du fährst.", "exRu": "Я поеду, при условии что поведёшь ты."},
+    {"de": "das Schicksal", "ru": "судьба", "ex": "Das war Schicksal.", "exRu": "Это была судьба."},
+    {"de": "es sich anders überlegen", "ru": "передумать", "ex": "Ich habe es mir anders überlegt.", "exRu": "Я передумал."},
+    {"de": "die Folge", "ru": "последствие", "ex": "Denk an die Folgen!", "exRu": "Подумай о последствиях!"},
+    {"de": "theoretisch", "ru": "теоретически", "ex": "Theoretisch ist das möglich.", "exRu": "Теоретически это возможно."},
+    {"de": "wenn ich du wäre", "ru": "на твоём месте", "ex": "Wenn ich du wäre, würde ich das nicht machen.", "exRu": "На твоём месте я бы этого не делал."},
+    {"de": "die einsame Insel", "ru": "необитаемый остров", "ex": "Was würdest du auf eine einsame Insel mitnehmen?", "exRu": "Что бы ты взял на необитаемый остров?"},
+    {"de": "der Millionär", "ru": "миллионер", "ex": "Wenn ich Millionär wäre, würde ich anderen helfen.", "exRu": "Будь я миллионером, я бы помогал другим."},
+    {"de": "die Macht", "ru": "власть, сила", "ex": "Wenn ich die Macht hätte, würde ich vieles ändern.", "exRu": "Если бы у меня была власть, я бы многое изменил."},
+    {"de": "unsichtbar", "ru": "невидимый", "ex": "Was würdest du machen, wenn du unsichtbar wärst?", "exRu": "Что бы ты делал, если бы был невидимым?"},
+    {"de": "zurückgehen", "ru": "вернуться назад", "ex": "Wenn ich zurückgehen könnte, würde ich Medizin studieren.", "exRu": "Если бы можно было вернуться назад, я бы изучал медицину."},
+    {"de": "die Zeitmaschine", "ru": "машина времени", "ex": "Mit einer Zeitmaschine würde ich ins alte Rom reisen.", "exRu": "На машине времени я бы отправился в Древний Рим."},
+    {"de": "ehrlich gesagt", "ru": "честно говоря", "ex": "Ehrlich gesagt, weiß ich es nicht.", "exRu": "Честно говоря, я не знаю."},
+    {"de": "auf keinen Fall", "ru": "ни в коем случае", "ex": "Das mache ich auf keinen Fall.", "exRu": "Этого я ни в коем случае не сделаю."},
+    {"de": "auf jeden Fall", "ru": "в любом случае, обязательно", "ex": "Ich rufe dich auf jeden Fall an.", "exRu": "Я тебе обязательно позвоню."},
+    {"de": "die Wahrscheinlichkeit", "ru": "вероятность", "ex": "Die Wahrscheinlichkeit ist gering.", "exRu": "Вероятность мала."},
+    {"de": "zufällig", "ru": "случайно", "ex": "Ich habe ihn zufällig getroffen.", "exRu": "Я встретил его случайно."},
+    {"de": "gegebenenfalls", "ru": "при необходимости", "ex": "Gegebenenfalls rufe ich dich morgen an.", "exRu": "При необходимости позвоню тебе завтра."},
+    {"de": "absurd", "ru": "абсурдный", "ex": "Das ist eine absurde Idee!", "exRu": "Это абсурдная идея!"},
+    {"de": "die Fantasie", "ru": "фантазия", "ex": "Du hast aber viel Fantasie!", "exRu": "Ну и фантазия у тебя!"}
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "b1/54-se",
+  "title": "Если бы…",
+  "titleIt": "Se fossi…",
+  "emoji": "✨",
+  "talk": {"role": "ведущий шуточного радио-шоу «Se fossi…»", "scene": "Тебе звонят на радио и задают вопросы: что бы ты сделал, если бы…", "tasks": ["ответь: Se fossi ricco, … / Se avessi un anno libero, … (congiuntivo + condizionale)", "скажи, что сделаешь в реальном случае: Se domani piove, …", "дай совет слушателю: Se fossi in te, …"]},
+  "grammar": {
+    "title": "Periodo ipotetico — «если бы…»",
+    "text": [
+      "Реальное условие: se + presente → presente, futuro или imperativo. Se piove, resto a casa. Se hai tempo, chiamami.",
+      "Возможное, мечта: se + congiuntivo imperfetto → condizionale. Se avessi tempo, viaggerei di più. — Если бы у меня было время, я бы больше путешествовал. Как русское «если бы…, …бы».",
+      "Congiuntivo imperfetto: -are → -assi, -ere → -essi, -ire → -issi (parlassi, prendessi, partissi). Особые: essere — fossi, fare — facessi, dire — dicessi, dare — dessi, stare — stessi. Se fossi in te… — На твоём месте…"
+    ],
+    "table": {
+      "head": ["Кто (se…)", "essere", "avere", "parlare"],
+      "rows": [
+        ["io", "fossi", "avessi", "parlassi"],
+        ["tu", "fossi", "avessi", "parlassi"],
+        ["lui / lei", "fosse", "avesse", "parlasse"],
+        ["noi", "fossimo", "avessimo", "parlassimo"],
+        ["voi", "foste", "aveste", "parlaste"],
+        ["loro", "fossero", "avessero", "parlassero"]
+      ]
+    },
+    "drills": [
+      {"q": "Se ___ ricco, comprerei una casa al mare.", "a": "fossi", "opts": ["fossi", "sono", "sarei", "ero"], "ru": "Если бы я был богат, я бы купил дом у моря.", "hint": "essere — congiuntivo imperfetto"},
+      {"q": "Se domani piove, ___ a casa.", "a": "resto", "opts": ["resto", "restassi", "resterei", "restato"], "ru": "Если завтра будет дождь, я останусь дома.", "hint": "реальное условие"},
+      {"q": "Se avessi più tempo, ___ il pianoforte.", "a": "studierei", "opts": ["studierei", "studiassi", "studio", "studiavo"], "ru": "Если бы у меня было больше времени, я бы учился играть на пианино.", "hint": "вторая часть — condizionale"},
+      {"q": "Se tu ___ più attenzione, non sbaglieresti.", "a": "facessi", "opts": ["facessi", "fai", "faresti", "facevi"], "ru": "Если бы ты был внимательнее, ты бы не ошибался.", "hint": "fare — congiuntivo imperfetto"},
+      {"q": "Che cosa faresti se ___ alla lotteria?", "a": "vincessi", "opts": ["vincessi", "vinci", "vinceresti", "vincevi"], "ru": "Что бы ты сделал, если бы выиграл в лотерею?", "hint": "vincere — congiuntivo imperfetto"},
+      {"q": "Se loro ___ qui, sarebbero contenti.", "a": "fossero", "opts": ["fossero", "sono", "sarebbero", "erano"], "ru": "Если бы они были здесь, они были бы довольны.", "hint": "essere, loro"}
+    ]
+  },
+  "words": [
+    {"it": "l'ipotesi", "ru": "предположение", "ex": "È solo un'ipotesi.", "exRu": "Это только предположение."},
+    {"it": "supporre", "ru": "предполагать (supposto)", "ex": "Supponiamo che tu abbia ragione.", "exRu": "Предположим, что ты прав."},
+    {"it": "realizzare", "ru": "осуществлять", "ex": "Ha realizzato il suo sogno.", "exRu": "Он осуществил свою мечту."},
+    {"it": "l'occasione", "ru": "шанс, удобный случай", "ex": "È un'occasione da non perdere.", "exRu": "Такой шанс нельзя упускать."},
+    {"it": "il rischio", "ru": "риск", "ex": "Non voglio correre rischi.", "exRu": "Я не хочу рисковать."},
+    {"it": "rischiare", "ru": "рисковать", "ex": "Hai rischiato molto.", "exRu": "Ты сильно рисковал."},
+    {"it": "in caso di", "ru": "в случае", "ex": "In caso di pioggia, la festa è annullata.", "exRu": "В случае дождя праздник отменяется."},
+    {"it": "altrimenti", "ru": "иначе", "ex": "Sbrigati, altrimenti perdiamo il treno.", "exRu": "Поторопись, иначе опоздаем на поезд."},
+    {"it": "a condizione che", "ru": "при условии, что", "ex": "Vengo, a condizione che tu guidi.", "exRu": "Я поеду, при условии что ты поведёшь."},
+    {"it": "purché", "ru": "лишь бы, при условии", "ex": "Puoi uscire, purché torni presto.", "exRu": "Можешь пойти гулять, лишь бы вернулся пораньше."},
+    {"it": "la sfortuna", "ru": "неудача, невезение", "ex": "Che sfortuna!", "exRu": "Какое невезение!"},
+    {"it": "il destino", "ru": "судьба", "ex": "È stato il destino.", "exRu": "Это была судьба."},
+    {"it": "cambiare idea", "ru": "передумать", "ex": "Se cambi idea, chiamami.", "exRu": "Если передумаешь, позвони мне."},
+    {"it": "pentirsi", "ru": "раскаиваться, жалеть", "ex": "Te ne pentirai!", "exRu": "Ты об этом пожалеешь!"},
+    {"it": "la conseguenza", "ru": "последствие", "ex": "Pensa alle conseguenze.", "exRu": "Подумай о последствиях."},
+    {"it": "se fossi in te", "ru": "на твоём месте", "ex": "Se fossi in te, non lo farei.", "exRu": "На твоём месте я бы этого не делал."},
+    {"it": "in teoria", "ru": "теоретически", "ex": "In teoria è possibile.", "exRu": "Теоретически это возможно."},
+    {"it": "in pratica", "ru": "на практике", "ex": "In pratica è molto difficile.", "exRu": "На практике это очень трудно."},
+    {"it": "l'isola deserta", "ru": "необитаемый остров", "ex": "Che cosa porteresti su un'isola deserta?", "exRu": "Что бы ты взял на необитаемый остров?"},
+    {"it": "il miliardario", "ru": "миллиардер", "ex": "Se fossi miliardario, aiuterei gli altri.", "exRu": "Будь я миллиардером, я бы помогал другим."},
+    {"it": "il potere", "ru": "власть; сила", "ex": "Se avessi il potere, cambierei molte cose.", "exRu": "Если бы у меня была власть, я бы многое изменил."},
+    {"it": "invisibile", "ru": "невидимый", "ex": "Che cosa faresti se fossi invisibile?", "exRu": "Что бы ты делал, если бы был невидимым?"},
+    {"it": "tornare indietro", "ru": "вернуться назад", "ex": "Se potessi tornare indietro, studierei medicina.", "exRu": "Если бы можно было вернуться назад, я бы изучал медицину."},
+    {"it": "la macchina del tempo", "ru": "машина времени", "ex": "Con una macchina del tempo andrei nell'antica Roma.", "exRu": "На машине времени я бы отправился в Древний Рим."},
+    {"it": "immaginario", "ru": "воображаемый", "ex": "È un mondo immaginario.", "exRu": "Это воображаемый мир."},
+    {"it": "il caso", "ru": "случай; случайность", "ex": "L'ho incontrato per caso.", "exRu": "Я встретил его случайно."},
+    {"it": "eventualmente", "ru": "при необходимости, возможно", "ex": "Eventualmente ti chiamo domani.", "exRu": "Если что, позвоню тебе завтра."},
+    {"it": "assurdo", "ru": "абсурдный", "ex": "È un'idea assurda!", "exRu": "Это абсурдная идея!"}
+  ]
+}

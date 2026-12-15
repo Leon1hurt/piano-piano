@@ -1,0 +1,64 @@
+{
+  "id": "b1/53-sitten",
+  "title": "Как принято",
+  "titleDe": "Sitten und Regeln",
+  "emoji": "🧭",
+  "talk": {"role": "Julia, немка, которая помогает тебе освоиться в Германии", "scene": "Ты недавно переехал во Франкфурт и спрашиваешь Юлию, как здесь принято себя вести.", "tasks": ["спроси, как принято здороваться и обращаться: Duzt man sich hier oder siezt man sich?", "спроси о правилах в доме: Wann ist Ruhezeit? Wie wird der Müll getrennt? (пассив)", "расскажи о неловкой ситуации: Mir war es peinlich, als …"]},
+  "grammar": {
+    "title": "Пассив: Hier wird nicht geraucht",
+    "text": [
+      "Пассив — когда важно действие, а не тот, кто его делает: werden + Partizip II в конце. Hier wird nicht geraucht. — Здесь не курят. In Deutschland wird viel Brot gegessen.",
+      "werden спрягается: ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie werden. Die Briefe werden morgen geschickt. — Письма отправят завтра.",
+      "Кто делает — von + Dativ: Das Essen wird von meiner Oma gekocht. С модальными: Das muss gemacht werden. — Это нужно сделать. В прошлом — wurde: Das Haus wurde 1900 gebaut."
+    ],
+    "table": {
+      "head": ["Лицо", "werden", "Пример"],
+      "rows": [
+        ["ich", "werde", "Ich werde abgeholt."],
+        ["du", "wirst", "Du wirst gefragt."],
+        ["er / sie / es", "wird", "Hier wird gearbeitet."],
+        ["wir", "werden", "Wir werden eingeladen."],
+        ["ihr", "werdet", "Ihr werdet erwartet."],
+        ["sie / Sie", "werden", "Die Fenster werden geputzt."]
+      ]
+    },
+    "drills": [
+      {"q": "Hier ___ nicht geraucht.", "a": "wird", "opts": ["wird", "werden", "ist", "hat"], "ru": "Здесь не курят.", "hint": "пассив: werden, 3-е лицо"},
+      {"q": "In Deutschland werden viele Kartoffeln ___.", "a": "gegessen", "opts": ["gegessen", "essen", "gegesst", "isst"], "ru": "В Германии едят много картофеля.", "hint": "Partizip II от essen"},
+      {"q": "Die Kinder ___ um vier Uhr abgeholt.", "a": "werden", "opts": ["werden", "wird", "sind", "haben"], "ru": "Детей забирают в четыре часа.", "hint": "die Kinder — множественное число"},
+      {"q": "Das Haus ___ 1910 gebaut.", "a": "wurde", "opts": ["wurde", "wird", "hatte", "hat"], "ru": "Дом был построен в 1910 году.", "hint": "прошлое — wurde"},
+      {"q": "Das Essen wird ___ meiner Oma gekocht.", "a": "von", "opts": ["von", "mit", "bei", "aus"], "ru": "Еду готовит моя бабушка.", "hint": "кто делает — von + Dativ"},
+      {"q": "Die Rechnung muss heute bezahlt ___.", "a": "werden", "opts": ["werden", "wird", "wurde", "sein"], "ru": "Счёт нужно оплатить сегодня.", "hint": "модальный + Partizip II + werden"}
+    ]
+  },
+  "words": [
+    {"de": "die Sitte", "ru": "обычай", "ex": "Andere Länder, andere Sitten.", "exRu": "Что ни страна, то обычай."},
+    {"de": "der Brauch", "ru": "обычай, традиция", "ex": "Das ist ein alter Brauch.", "exRu": "Это старый обычай."},
+    {"de": "das Verhalten", "ru": "поведение", "ex": "Sein Verhalten war unmöglich.", "exRu": "Его поведение было недопустимым."},
+    {"de": "sich verhalten", "ru": "вести себя", "ex": "Wie verhält man sich hier?", "exRu": "Как здесь принято себя вести?"},
+    {"de": "unhöflich", "ru": "невежливый", "ex": "Das gilt als unhöflich.", "exRu": "Это считается невежливым."},
+    {"de": "beachten", "ru": "соблюдать, обращать внимание", "ex": "Bitte beachten Sie die Hausordnung.", "exRu": "Пожалуйста, соблюдайте правила дома."},
+    {"de": "der Respekt", "ru": "уважение", "ex": "Respekt ist sehr wichtig.", "exRu": "Уважение очень важно."},
+    {"de": "respektieren", "ru": "уважать", "ex": "Man muss die Regeln respektieren.", "exRu": "Нужно уважать правила."},
+    {"de": "untersagt", "ru": "запрещено (офиц.)", "ex": "Das Rauchen ist hier untersagt.", "exRu": "Курение здесь запрещено."},
+    {"de": "die Pflicht", "ru": "обязанность", "ex": "Das ist deine Pflicht.", "exRu": "Это твоя обязанность."},
+    {"de": "die Pünktlichkeit", "ru": "пунктуальность", "ex": "Pünktlichkeit ist in Deutschland wichtig.", "exRu": "В Германии пунктуальность важна."},
+    {"de": "duzen", "ru": "обращаться на «ты»", "ex": "Wollen wir uns duzen?", "exRu": "Давай перейдём на «ты»?"},
+    {"de": "siezen", "ru": "обращаться на «Вы»", "ex": "Den Chef siezt man.", "exRu": "К начальнику обращаются на «Вы»."},
+    {"de": "die Hand geben", "ru": "подать руку", "ex": "Zur Begrüßung gibt man sich die Hand.", "exRu": "При встрече подают руку."},
+    {"de": "die Ruhezeit", "ru": "время тишины", "ex": "Am Sonntag ist den ganzen Tag Ruhezeit.", "exRu": "В воскресенье весь день время тишины."},
+    {"de": "die Mülltrennung", "ru": "сортировка мусора", "ex": "Mülltrennung ist hier Pflicht.", "exRu": "Сортировать мусор здесь обязательно."},
+    {"de": "die Hausordnung", "ru": "правила дома", "ex": "Die Hausordnung hängt im Flur.", "exRu": "Правила дома висят в коридоре."},
+    {"de": "sich gewöhnen an", "ru": "привыкать к", "ex": "Ich habe mich an das Wetter gewöhnt.", "exRu": "Я привык к погоде."},
+    {"de": "die Höflichkeit", "ru": "вежливость", "ex": "Höflichkeit kostet nichts.", "exRu": "Вежливость ничего не стоит."},
+    {"de": "beleidigen", "ru": "обижать, оскорблять", "ex": "Ich wollte dich nicht beleidigen.", "exRu": "Я не хотел тебя обидеть."},
+    {"de": "beleidigt", "ru": "обиженный", "ex": "Sie ist beleidigt.", "exRu": "Она обиделась."},
+    {"de": "die Geste", "ru": "жест", "ex": "Diese Geste ist unhöflich.", "exRu": "Этот жест невежливый."},
+    {"de": "üblich", "ru": "принято, обычно", "ex": "Das ist hier so üblich.", "exRu": "Здесь так принято."},
+    {"de": "gelten als", "ru": "считаться", "ex": "Das gilt als unhöflich.", "exRu": "Это считается невежливым."},
+    {"de": "der Fremde", "ru": "незнакомец; чужой", "ex": "Mit Fremden spricht man nicht.", "exRu": "С незнакомцами не разговаривают."},
+    {"de": "die Schlange", "ru": "очередь", "ex": "Man muss sich in die Schlange stellen.", "exRu": "Нужно встать в очередь."},
+    {"de": "das Pfand", "ru": "залог (за бутылки)", "ex": "Auf diese Flasche gibt es Pfand.", "exRu": "За эту бутылку берут залог."},
+    {"de": "die Aufenthaltserlaubnis", "ru": "вид на жительство", "ex": "Ich habe meine Aufenthaltserlaubnis verlängert.", "exRu": "Я продлил вид на жительство."}
+  ]
+}

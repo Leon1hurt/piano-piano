@@ -28,7 +28,11 @@
         "a2/47-natura", "a2/48-feste", "a2/49-sport", "a2/50-italia"
       ]
     },
-    { "id": "B1", "title": "Средний", "topics": [] },
+    {
+      "id": "B1",
+      "title": "Средний",
+      "topics": ["b1/51-opinioni", "b1/52-ricordi", "b1/53-usanze", "b1/54-se"]
+    },
     { "id": "B2", "title": "Выше среднего", "topics": [] },
     { "id": "C1", "title": "Продвинутый", "topics": [] }
   ]

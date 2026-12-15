@@ -1,0 +1,64 @@
+{
+  "id": "b1/52-erinnerungen",
+  "title": "Воспоминания",
+  "titleDe": "Erinnerungen",
+  "emoji": "📷",
+  "talk": {"role": "Oma Gertrud из Гамбурга, которая показывает тебе старые фотографии", "scene": "Вы листаете семейный альбом, и бабушка спрашивает о твоём прошлом.", "tasks": ["расскажи, где ты вырос и что помнишь из детства (Präteritum: ich war, ich hatte, ich ging)", "расскажи о важном событии: Als …, hatte ich schon … (Plusquamperfekt)", "спроси бабушку, какой была жизнь damals"]},
+  "grammar": {
+    "title": "Plusquamperfekt — «прошлое в прошлом»",
+    "text": [
+      "Plusquamperfekt показывает, что одно действие было раньше другого прошлого: Als ich ankam, war der Zug schon abgefahren. — Когда я приехал, поезд уже ушёл.",
+      "Строится как Perfekt, только haben и sein стоят в Präteritum: ich hatte gemacht, ich war gegangen. Ich hatte schon gegessen. Sie war schon nach Hause gegangen.",
+      "Часто идёт с nachdem — «после того как»: Nachdem ich gefrühstückt hatte, ging ich zur Arbeit. В рассказе о прошлом немцы обычно говорят в Präteritum: ich ging, ich kam, es war."
+    ],
+    "table": {
+      "head": ["Лицо", "machen", "fahren"],
+      "rows": [
+        ["ich", "hatte gemacht", "war gefahren"],
+        ["du", "hattest gemacht", "warst gefahren"],
+        ["er / sie / es", "hatte gemacht", "war gefahren"],
+        ["wir", "hatten gemacht", "waren gefahren"],
+        ["ihr", "hattet gemacht", "wart gefahren"],
+        ["sie / Sie", "hatten gemacht", "waren gefahren"]
+      ]
+    },
+    "drills": [
+      {"q": "Als ich ankam, ___ der Zug schon abgefahren.", "a": "war", "opts": ["war", "hatte", "ist", "hat"], "ru": "Когда я приехал, поезд уже ушёл.", "hint": "abfahren — с sein"},
+      {"q": "Ich ___ das Meer nie gesehen, bevor ich nach Italien fuhr.", "a": "hatte", "opts": ["hatte", "war", "habe", "bin"], "ru": "Я никогда не видел моря, пока не поехал в Италию.", "hint": "sehen — с haben"},
+      {"q": "Nachdem wir gegessen ___, gingen wir spazieren.", "a": "hatten", "opts": ["hatten", "waren", "haben", "hattet"], "ru": "После того как мы поели, мы пошли гулять.", "hint": "essen — с haben, wir"},
+      {"q": "Sie war müde, weil sie den ganzen Tag gearbeitet ___.", "a": "hatte", "opts": ["hatte", "war", "hat", "wurde"], "ru": "Она устала, потому что весь день работала.", "hint": "arbeiten — с haben, sie (она)"},
+      {"q": "Er gab mir das Buch zurück, das ich ihm geliehen ___.", "a": "hatte", "opts": ["hatte", "war", "habe", "wurde"], "ru": "Он вернул мне книгу, которую я ему одолжил.", "hint": "leihen — с haben, ich"},
+      {"q": "Als wir uns kennenlernten, ___ er gerade sein Studium beendet.", "a": "hatte", "opts": ["hatte", "war", "hat", "ist"], "ru": "Когда мы познакомились, он только что окончил учёбу.", "hint": "beenden — с haben"}
+    ]
+  },
+  "words": [
+    {"de": "das Andenken", "ru": "память, сувенир", "ex": "Das Foto ist ein Andenken an meine Oma.", "exRu": "Эта фотография — память о бабушке."},
+    {"de": "das Gedächtnis", "ru": "память", "ex": "Ich habe ein gutes Gedächtnis.", "exRu": "У меня хорошая память."},
+    {"de": "die Sehnsucht", "ru": "тоска", "ex": "Ich habe Sehnsucht nach zu Hause.", "exRu": "Я скучаю по дому."},
+    {"de": "die Jugend", "ru": "молодость", "ex": "In meiner Jugend war ich viel unterwegs.", "exRu": "В молодости я много путешествовал."},
+    {"de": "der Klassenkamerad", "ru": "одноклассник", "ex": "Ich habe einen alten Klassenkameraden getroffen.", "exRu": "Я встретил старого одноклассника."},
+    {"de": "die Geburt", "ru": "рождение", "ex": "Die Geburt meiner Tochter hat alles verändert.", "exRu": "Рождение дочери всё изменило."},
+    {"de": "der Abschluss", "ru": "окончание (учёбы), диплом", "ex": "Nach dem Abschluss habe ich eine Stelle gefunden.", "exRu": "После окончания учёбы я нашёл работу."},
+    {"de": "die Karriere", "ru": "карьера", "ex": "Er hat bei einer Bank Karriere gemacht.", "exRu": "Он сделал карьеру в банке."},
+    {"de": "der Lebensabschnitt", "ru": "этап жизни", "ex": "Jetzt beginnt ein neuer Lebensabschnitt.", "exRu": "Теперь начинается новый этап жизни."},
+    {"de": "das Ereignis", "ru": "событие", "ex": "Das war ein wichtiges Ereignis.", "exRu": "Это было важное событие."},
+    {"de": "unvergesslich", "ru": "незабываемый", "ex": "Die Reise war unvergesslich.", "exRu": "Поездка была незабываемой."},
+    {"de": "seitdem", "ru": "с тех пор", "ex": "Seitdem sind wir Freunde.", "exRu": "С тех пор мы друзья."},
+    {"de": "vorher", "ru": "до того, раньше", "ex": "Vorher hatte ich nie im Ausland gelebt.", "exRu": "До того я никогда не жил за границей."},
+    {"de": "nachdem", "ru": "после того как", "ex": "Nachdem ich angekommen war, rief ich dich an.", "exRu": "После того как я приехал, я тебе позвонил."},
+    {"de": "das Fotoalbum", "ru": "фотоальбом", "ex": "Wir schauen uns das Fotoalbum an.", "exRu": "Мы смотрим фотоальбом."},
+    {"de": "verändern", "ru": "изменять", "ex": "Diese Reise hat mein Leben verändert.", "exRu": "Эта поездка изменила мою жизнь."},
+    {"de": "bereuen", "ru": "сожалеть", "ex": "Ich bereue nichts.", "exRu": "Я ни о чём не жалею."},
+    {"de": "die Vergangenheit", "ru": "прошлое", "ex": "Die Vergangenheit kann man nicht ändern.", "exRu": "Прошлое не изменишь."},
+    {"de": "die Generation", "ru": "поколение", "ex": "Meine Generation ist mit dem Fernsehen aufgewachsen.", "exRu": "Моё поколение выросло с телевизором."},
+    {"de": "der Rentner", "ru": "пенсионер", "ex": "Mein Opa ist seit zehn Jahren Rentner.", "exRu": "Мой дедушка уже десять лет на пенсии."},
+    {"de": "gerührt", "ru": "растроганный", "ex": "Ich war ganz gerührt.", "exRu": "Я был очень растроган."},
+    {"de": "die Zeit verging", "ru": "время шло", "ex": "Die Zeit verging sehr schnell.", "exRu": "Время шло очень быстро."},
+    {"de": "die Schulzeit", "ru": "школьные годы", "ex": "In der Schulzeit war ich sehr schüchtern.", "exRu": "В школьные годы я был очень застенчивым."},
+    {"de": "die Kindheitserinnerung", "ru": "воспоминание детства", "ex": "Das ist meine schönste Kindheitserinnerung.", "exRu": "Это моё самое красивое воспоминание детства."},
+    {"de": "auswandern", "ru": "эмигрировать", "ex": "Meine Großeltern sind nach Kanada ausgewandert.", "exRu": "Мои бабушка с дедушкой эмигрировали в Канаду."},
+    {"de": "die Heimat", "ru": "родина", "ex": "Ich vermisse meine Heimat.", "exRu": "Я скучаю по родине."},
+    {"de": "die Zeitzeugin", "ru": "свидетельница эпохи", "ex": "Meine Oma ist eine echte Zeitzeugin.", "exRu": "Моя бабушка — настоящая свидетельница эпохи."},
+    {"de": "einst", "ru": "когда-то", "ex": "Hier stand einst eine Burg.", "exRu": "Когда-то здесь стоял замок."}
+  ]
+}

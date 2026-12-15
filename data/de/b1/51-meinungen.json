@@ -1,0 +1,63 @@
+{
+  "id": "b1/51-meinungen",
+  "title": "Мнения",
+  "titleDe": "Meiner Meinung nach…",
+  "emoji": "🤔",
+  "talk": {"role": "Lukas, твой немецкий друг, который любит поспорить", "scene": "Вы сидите в кафе и спорите, где лучше жить — в большом городе или на природе.", "tasks": ["выскажи мнение: Ich finde, dass … / Meiner Meinung nach …", "согласись или возрази: Da stimme ich dir zu / Ich bin dagegen, weil …", "назови плюсы и минусы: Der Vorteil ist, dass … / Der Nachteil ist, dass …"]},
+  "grammar": {
+    "title": "Мнение в придаточном: dass, ob, obwohl",
+    "text": [
+      "Мнение часто выражают придаточным с dass: Ich finde, dass das Buch langweilig ist. Ich glaube, dass er recht hat. Глагол уходит в самый конец.",
+      "ob — «ли»: Ich weiß nicht, ob er kommt. — Не знаю, придёт ли он. obwohl — «хотя»: Ich gehe spazieren, obwohl es regnet. Глагол тоже в конце.",
+      "Без dass — обычный порядок слов: Ich finde, das Buch ist langweilig. После Meiner Meinung nach глагол сразу на 2-м месте: Meiner Meinung nach ist das falsch."
+    ],
+    "table": {
+      "head": ["Союз", "Значение", "Пример"],
+      "rows": [
+        ["dass", "что", "Ich glaube, dass er recht hat."],
+        ["ob", "ли", "Ich frage, ob du Zeit hast."],
+        ["obwohl", "хотя", "Obwohl es teuer ist, kaufe ich es."],
+        ["weil", "потому что", "Ich bleibe, weil ich müde bin."],
+        ["meiner Meinung nach", "по-моему", "Meiner Meinung nach ist das gut."]
+      ]
+    },
+    "drills": [
+      {"q": "Ich finde, ___ du recht hast.", "a": "dass", "opts": ["dass", "ob", "obwohl", "weil"], "ru": "Я считаю, что ты прав.", "hint": "«что» — глагол в конце"},
+      {"q": "Ich weiß nicht, ___ er heute kommt.", "a": "ob", "opts": ["ob", "dass", "wenn", "weil"], "ru": "Не знаю, придёт ли он сегодня.", "hint": "«ли»"},
+      {"q": "Er arbeitet weiter, ___ er müde ist.", "a": "obwohl", "opts": ["obwohl", "weil", "dass", "ob"], "ru": "Он продолжает работать, хотя устал.", "hint": "«хотя»"},
+      {"q": "Ich glaube, dass das Museum heute geschlossen ___.", "a": "ist", "opts": ["ist", "sind", "bist", "hat"], "ru": "Думаю, что музей сегодня закрыт.", "hint": "глагол в конце, das Museum — 3-е лицо"},
+      {"q": "Meiner Meinung nach ___ das eine gute Idee.", "a": "ist", "opts": ["ist", "sei", "sind", "bist"], "ru": "По-моему, это хорошая идея.", "hint": "глагол на 2-м месте"},
+      {"q": "Ich bin sicher, dass er die Wahrheit ___.", "a": "sagt", "opts": ["sagt", "sagen", "sagst", "gesagt"], "ru": "Я уверен, что он говорит правду.", "hint": "er — 3-е лицо, в конце"}
+    ]
+  },
+  "words": [
+    {"de": "die Auffassung", "ru": "мнение, точка зрения", "ex": "Ich bin der Auffassung, dass wir warten sollten.", "exRu": "Я считаю, что нам стоит подождать."},
+    {"de": "meiner Meinung nach", "ru": "по-моему", "ex": "Meiner Meinung nach ist das zu teuer.", "exRu": "По-моему, это слишком дорого."},
+    {"de": "der Standpunkt", "ru": "точка зрения", "ex": "Ich verstehe deinen Standpunkt.", "exRu": "Я понимаю твою точку зрения."},
+    {"de": "die Ansicht", "ru": "взгляд, мнение", "ex": "Da bin ich anderer Ansicht.", "exRu": "Тут я другого мнения."},
+    {"de": "unrecht haben", "ru": "быть неправым", "ex": "Ich gebe zu, dass ich unrecht hatte.", "exRu": "Признаю, что я был неправ."},
+    {"de": "zustimmen", "ru": "соглашаться (+ Dat)", "ex": "Da stimme ich dir zu.", "exRu": "Тут я с тобой согласен."},
+    {"de": "widersprechen", "ru": "возражать (+ Dat)", "ex": "Darf ich Ihnen widersprechen?", "exRu": "Можно Вам возразить?"},
+    {"de": "der Zweifel", "ru": "сомнение", "ex": "Ich habe da meine Zweifel.", "exRu": "У меня тут есть сомнения."},
+    {"de": "zweifeln an", "ru": "сомневаться в", "ex": "Ich zweifle nicht daran.", "exRu": "Я в этом не сомневаюсь."},
+    {"de": "überzeugt", "ru": "убеждённый", "ex": "Ich bin davon überzeugt.", "exRu": "Я в этом убеждён."},
+    {"de": "überzeugen", "ru": "убеждать", "ex": "Du hast mich überzeugt!", "exRu": "Ты меня убедил!"},
+    {"de": "die Diskussion", "ru": "дискуссия, спор", "ex": "Die Diskussion war spannend.", "exRu": "Дискуссия была интересной."},
+    {"de": "das Argument", "ru": "аргумент, довод", "ex": "Das ist ein gutes Argument.", "exRu": "Это хороший аргумент."},
+    {"de": "behaupten", "ru": "утверждать", "ex": "Er behauptet, dass er nichts weiß.", "exRu": "Он утверждает, что ничего не знает."},
+    {"de": "der Vorteil", "ru": "преимущество", "ex": "Das Leben in der Stadt hat viele Vorteile.", "exRu": "У жизни в городе много преимуществ."},
+    {"de": "der Nachteil", "ru": "недостаток", "ex": "Was ist der Nachteil?", "exRu": "В чём недостаток?"},
+    {"de": "das Pro und Kontra", "ru": "за и против", "ex": "Wir sprechen über das Pro und Kontra.", "exRu": "Мы говорим о плюсах и минусах."},
+    {"de": "offensichtlich", "ru": "очевидно", "ex": "Das ist offensichtlich falsch.", "exRu": "Это очевидно неверно."},
+    {"de": "vermutlich", "ru": "вероятно", "ex": "Er kommt vermutlich später.", "exRu": "Он, вероятно, придёт позже."},
+    {"de": "jedenfalls", "ru": "во всяком случае", "ex": "Jedenfalls danke ich dir.", "exRu": "Во всяком случае, спасибо тебе."},
+    {"de": "zugeben", "ru": "признавать", "ex": "Ich muss zugeben, dass er gut ist.", "exRu": "Должен признать, что он хорош."},
+    {"de": "ungerecht", "ru": "несправедливый", "ex": "Das ist ungerecht!", "exRu": "Это несправедливо!"},
+    {"de": "grundsätzlich", "ru": "в принципе", "ex": "Grundsätzlich bin ich dafür.", "exRu": "В принципе я за."},
+    {"de": "dagegen sein", "ru": "быть против", "ex": "Die meisten sind dagegen.", "exRu": "Большинство против."},
+    {"de": "kritisieren", "ru": "критиковать", "ex": "Kritisier nicht immer alles!", "exRu": "Не критикуй всё подряд!"},
+    {"de": "die Kritik", "ru": "критика", "ex": "Ich nehme die Kritik gern an.", "exRu": "Я охотно принимаю критику."},
+    {"de": "abwägen", "ru": "взвешивать", "ex": "Wir müssen die Vor- und Nachteile abwägen.", "exRu": "Мы должны взвесить плюсы и минусы."},
+    {"de": "einerseits … andererseits", "ru": "с одной стороны … с другой стороны", "ex": "Einerseits ist es praktisch, andererseits teuer.", "exRu": "С одной стороны, это практично, с другой — дорого."}
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "b1/53-usanze",
+  "title": "Как принято",
+  "titleIt": "Si fa così",
+  "emoji": "🧭",
+  "talk": {"role": "Джулия, итальянка, которая помогает тебе освоиться в Италии", "scene": "Ты недавно переехал в Болонью и спрашиваешь Джулию, как здесь принято себя вести.", "tasks": ["спроси, как принято здороваться и обращаться: Si dà del tu o del Lei?", "расскажи, как принято у тебя дома: Da noi si mangia … / si dice …", "расскажи о неловкой ситуации: Ho fatto una figuraccia quando …"]},
+  "grammar": {
+    "title": "Si impersonale — «здесь так делают»",
+    "text": [
+      "Si + глагол в 3-м лице — когда говорим о людях вообще, как в русском «здесь не курят», «у нас едят поздно»: In Italia si mangia tardi. Qui non si fuma.",
+      "Если после глагола существительное во множественном числе, глагол тоже во множественном: Si vende una casa — Si vendono case. Qui si parlano tre lingue.",
+      "С прилагательным — множественное число: Quando si è stanchi, si dorme bene. С возвратными глаголами — ci si: Ci si alza presto. Si dice che… — говорят, что…"
+    ],
+    "table": {
+      "head": ["Как сказать", "Пример", "Перевод"],
+      "rows": [
+        ["si + глагол", "Qui si mangia bene.", "Здесь хорошо кормят."],
+        ["si + глагол (мн. ч.)", "Si vendono biglietti.", "Продаются билеты."],
+        ["si è + прил. (мн. ч.)", "Da giovani si è più liberi.", "В молодости человек свободнее."],
+        ["ci si + возвратный", "Qui ci si diverte.", "Здесь весело."],
+        ["si dice che", "Si dice che sia ricco.", "Говорят, он богат."]
+      ]
+    },
+    "drills": [
+      {"q": "In Italia ___ cena verso le otto.", "a": "si", "opts": ["si", "ci", "se", "lo"], "ru": "В Италии ужинают около восьми.", "hint": "«люди вообще»"},
+      {"q": "In questo negozio si ___ libri usati.", "a": "vendono", "opts": ["vendono", "vende", "vendiamo", "venduti"], "ru": "В этом магазине продают подержанные книги.", "hint": "libri — множественное число"},
+      {"q": "Quando si è ___, si lavora male.", "a": "stanchi", "opts": ["stanchi", "stanco", "stanca", "stanche"], "ru": "Когда устаёшь, плохо работаешь.", "hint": "после si è — мн. ч."},
+      {"q": "In vacanza ___ si rilassa.", "a": "ci", "opts": ["ci", "si", "ne", "lo"], "ru": "В отпуске расслабляешься.", "hint": "rilassarsi — возвратный"},
+      {"q": "Come si ___ «grazie» in tedesco?", "a": "dice", "opts": ["dice", "dicono", "dici", "detto"], "ru": "Как сказать «спасибо» по-немецки?", "hint": "si + 3-е лицо"},
+      {"q": "Qui non si ___ fumare.", "a": "può", "opts": ["può", "possono", "puoi", "posso"], "ru": "Здесь нельзя курить.", "hint": "potere, si + 3-е лицо"}
+    ]
+  },
+  "words": [
+    {"it": "l'usanza", "ru": "обычай", "ex": "È un'usanza del Sud.", "exRu": "Это южный обычай."},
+    {"it": "il comportamento", "ru": "поведение", "ex": "Il suo comportamento è strano.", "exRu": "Его поведение странное."},
+    {"it": "comportarsi", "ru": "вести себя", "ex": "Comportati bene!", "exRu": "Веди себя хорошо!"},
+    {"it": "l'educazione", "ru": "воспитанность; воспитание", "ex": "È una questione di educazione.", "exRu": "Это вопрос воспитания."},
+    {"it": "educato", "ru": "вежливый, воспитанный", "ex": "È un ragazzo molto educato.", "exRu": "Он очень воспитанный парень."},
+    {"it": "maleducato", "ru": "невоспитанный", "ex": "Non essere maleducato!", "exRu": "Не будь невоспитанным!"},
+    {"it": "rispettare", "ru": "уважать; соблюдать", "ex": "Bisogna rispettare le regole.", "exRu": "Нужно соблюдать правила."},
+    {"it": "il rispetto", "ru": "уважение", "ex": "Ci vuole rispetto per tutti.", "exRu": "Нужно уважение ко всем."},
+    {"it": "obbligatorio", "ru": "обязательный", "ex": "La cintura è obbligatoria.", "exRu": "Ремень безопасности обязателен."},
+    {"it": "il galateo", "ru": "правила этикета", "ex": "Il galateo dice di non parlare con la bocca piena.", "exRu": "Этикет велит не говорить с набитым ртом."},
+    {"it": "dare del tu", "ru": "обращаться на «ты»", "ex": "Possiamo darci del tu?", "exRu": "Можем перейти на «ты»?"},
+    {"it": "dare del Lei", "ru": "обращаться на «Вы»", "ex": "Al capo si dà del Lei.", "exRu": "К начальнику обращаются на «Вы»."},
+    {"it": "stringere la mano", "ru": "пожать руку", "ex": "In Italia ci si stringe la mano.", "exRu": "В Италии пожимают руку."},
+    {"it": "il bacio sulla guancia", "ru": "поцелуй в щёку", "ex": "Tra amici ci si saluta con due baci sulla guancia.", "exRu": "Друзья здороваются двумя поцелуями в щёку."},
+    {"it": "la puntualità", "ru": "пунктуальность", "ex": "La puntualità non è il suo forte.", "exRu": "Пунктуальность — не его сильная сторона."},
+    {"it": "il gesto", "ru": "жест", "ex": "Gli italiani parlano anche con i gesti.", "exRu": "Итальянцы говорят ещё и жестами."},
+    {"it": "offendere", "ru": "обижать (offeso)", "ex": "Non volevo offenderti.", "exRu": "Я не хотел тебя обидеть."},
+    {"it": "offeso", "ru": "обиженный", "ex": "È offeso con me.", "exRu": "Он на меня обиделся."},
+    {"it": "la figuraccia", "ru": "позор, неловкая ситуация", "ex": "Ho fatto una figuraccia!", "exRu": "Я так опозорился!"},
+    {"it": "fare bella figura", "ru": "произвести хорошее впечатление", "ex": "Vuole fare bella figura con i suoceri.", "exRu": "Он хочет произвести хорошее впечатление на родителей жены."},
+    {"it": "diffuso", "ru": "распространённый", "ex": "È un'abitudine molto diffusa.", "exRu": "Это очень распространённая привычка."},
+    {"it": "abituarsi a", "ru": "привыкать к", "ex": "Mi sono abituato al caffè italiano.", "exRu": "Я привык к итальянскому кофе."},
+    {"it": "lo sconosciuto", "ru": "незнакомец", "ex": "Non parlare con gli sconosciuti.", "exRu": "Не разговаривай с незнакомцами."},
+    {"it": "il silenzio", "ru": "тишина", "ex": "In biblioteca si chiede silenzio.", "exRu": "В библиотеке просят тишины."},
+    {"it": "la fila", "ru": "очередь", "ex": "Bisogna fare la fila.", "exRu": "Нужно стоять в очереди."},
+    {"it": "il brindisi", "ru": "тост", "ex": "Facciamo un brindisi agli sposi!", "exRu": "Поднимем тост за молодых!"},
+    {"it": "accomodarsi", "ru": "проходить, располагаться", "ex": "Prego, si accomodi!", "exRu": "Проходите, располагайтесь!"},
+    {"it": "il permesso di soggiorno", "ru": "вид на жительство", "ex": "Ho rinnovato il permesso di soggiorno.", "exRu": "Я продлил вид на жительство."}
+  ]
+}

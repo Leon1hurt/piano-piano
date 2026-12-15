@@ -1,0 +1,64 @@
+{
+  "id": "b1/51-opinioni",
+  "title": "Мнения",
+  "titleIt": "Secondo me…",
+  "emoji": "🤔",
+  "talk": {"role": "Лука, твой итальянский друг, который любит поспорить", "scene": "Вы сидите в баре и спорите, где лучше жить — в большом городе или в деревне.", "tasks": ["выскажи мнение: Secondo me … / Penso che … (+ congiuntivo)", "согласись или возрази: Sono d'accordo / Non sono d'accordo, perché …", "назови плюсы и минусы: Il vantaggio è che … / Lo svantaggio è che …"]},
+  "grammar": {
+    "title": "Congiuntivo presente — «думаю, что…»",
+    "text": [
+      "Congiuntivo — наклонение для мнения, сомнения, желания и чувств. Оно стоит после che, когда главный глагол значит «думаю», «кажется», «хочу», «надеюсь», «боюсь»: Penso che sia vero. Credo che abbia ragione.",
+      "Окончания: у глаголов на -are — -i (parli), на -ere и -ire — -a (prenda, parta). Для io, tu, lui/lei форма одна, поэтому часто добавляют местоимение: Penso che tu abbia ragione. noi — как в presente (-iamo), voi — -iate, loro — -ino / -ano.",
+      "Неправильные: essere — sia, avere — abbia, fare — faccia, andare — vada, potere — possa, volere — voglia, dovere — debba, sapere — sappia, venire — venga, dire — dica. А после secondo me и per me congiuntivo не нужен: Secondo me è vero."
+    ],
+    "table": {
+      "head": ["Кто (che…)", "parlare", "prendere", "essere", "avere"],
+      "rows": [
+        ["io", "parli", "prenda", "sia", "abbia"],
+        ["tu", "parli", "prenda", "sia", "abbia"],
+        ["lui / lei", "parli", "prenda", "sia", "abbia"],
+        ["noi", "parliamo", "prendiamo", "siamo", "abbiamo"],
+        ["voi", "parliate", "prendiate", "siate", "abbiate"],
+        ["loro", "parlino", "prendano", "siano", "abbiano"]
+      ]
+    },
+    "drills": [
+      {"q": "Penso che Marco ___ ragione.", "a": "abbia", "opts": ["abbia", "abbiamo", "abbiano", "avete"], "ru": "Думаю, что Марко прав.", "hint": "avere, lui — congiuntivo"},
+      {"q": "Credo che il museo ___ chiuso il lunedì.", "a": "sia", "opts": ["sia", "siano", "siamo", "siete"], "ru": "Думаю, музей по понедельникам закрыт.", "hint": "essere, lui — congiuntivo"},
+      {"q": "Voglio che tu ___ con noi.", "a": "venga", "opts": ["venga", "vengano", "veniamo", "venite"], "ru": "Я хочу, чтобы ты пошёл с нами.", "hint": "venire, tu — congiuntivo"},
+      {"q": "Secondo me, questo film ___ bellissimo.", "a": "è", "opts": ["è", "sia", "siano", "sono"], "ru": "По-моему, этот фильм прекрасный.", "hint": "после secondo me — обычный presente"},
+      {"q": "Speriamo che ___ bel tempo.", "a": "faccia", "opts": ["faccia", "fa", "fanno", "facciano"], "ru": "Будем надеяться, что будет хорошая погода.", "hint": "fare — congiuntivo"},
+      {"q": "Non sono sicuro che loro ___ l'indirizzo.", "a": "sappiano", "opts": ["sappiano", "sappia", "sappiamo", "sapete"], "ru": "Не уверен, что они знают адрес.", "hint": "sapere, loro — congiuntivo"}
+    ]
+  },
+  "words": [
+    {"it": "l'opinione", "ru": "мнение", "ex": "Qual è la tua opinione?", "exRu": "Какое у тебя мнение?"},
+    {"it": "il parere", "ru": "мнение, точка зрения", "ex": "A mio parere, hai torto.", "exRu": "По моему мнению, ты неправ."},
+    {"it": "il punto di vista", "ru": "точка зрения", "ex": "Dal mio punto di vista è un errore.", "exRu": "С моей точки зрения, это ошибка."},
+    {"it": "avere torto", "ru": "быть неправым", "ex": "Ammetto di avere torto.", "exRu": "Признаю, что я неправ."},
+    {"it": "sembrare", "ru": "казаться", "ex": "Mi sembra che sia stanco.", "exRu": "Мне кажется, он устал."},
+    {"it": "dubitare", "ru": "сомневаться", "ex": "Dubito che venga stasera.", "exRu": "Сомневаюсь, что он придёт сегодня вечером."},
+    {"it": "il dubbio", "ru": "сомнение", "ex": "Ho qualche dubbio.", "exRu": "У меня есть некоторые сомнения."},
+    {"it": "convinto", "ru": "убеждённый", "ex": "Sono convinto che sia la scelta giusta.", "exRu": "Я убеждён, что это правильный выбор."},
+    {"it": "convincere", "ru": "убеждать (convinto)", "ex": "Mi hai convinto!", "exRu": "Ты меня убедил!"},
+    {"it": "discutere", "ru": "обсуждать; спорить (discusso)", "ex": "Ne discutiamo domani.", "exRu": "Обсудим это завтра."},
+    {"it": "la discussione", "ru": "обсуждение, спор", "ex": "È stata una discussione interessante.", "exRu": "Это был интересный спор."},
+    {"it": "l'argomento", "ru": "тема; довод", "ex": "Cambiamo argomento.", "exRu": "Сменим тему."},
+    {"it": "sostenere", "ru": "утверждать; поддерживать", "ex": "Sostiene di avere ragione.", "exRu": "Он утверждает, что прав."},
+    {"it": "il vantaggio", "ru": "преимущество", "ex": "Vivere in città ha molti vantaggi.", "exRu": "У жизни в городе много преимуществ."},
+    {"it": "lo svantaggio", "ru": "недостаток", "ex": "Qual è lo svantaggio?", "exRu": "В чём недостаток?"},
+    {"it": "i pro e i contro", "ru": "за и против", "ex": "Pensiamo ai pro e ai contro.", "exRu": "Подумаем о плюсах и минусах."},
+    {"it": "ingiusto", "ru": "несправедливый", "ex": "È una legge ingiusta.", "exRu": "Это несправедливый закон."},
+    {"it": "fondamentale", "ru": "основной, крайне важный", "ex": "La fiducia è fondamentale.", "exRu": "Доверие — это основа."},
+    {"it": "evidente", "ru": "очевидный", "ex": "È evidente che ha mentito.", "exRu": "Очевидно, что он солгал."},
+    {"it": "probabile", "ru": "вероятный", "ex": "È probabile che arrivi tardi.", "exRu": "Вероятно, он приедет поздно."},
+    {"it": "è ora che", "ru": "пора (+ congiuntivo)", "ex": "È ora che tu vada a letto.", "exRu": "Тебе пора спать."},
+    {"it": "nonostante", "ru": "несмотря на", "ex": "Nonostante la pioggia, siamo usciti.", "exRu": "Несмотря на дождь, мы вышли."},
+    {"it": "tuttavia", "ru": "однако", "ex": "È caro, tuttavia lo compro.", "exRu": "Это дорого, однако я это куплю."},
+    {"it": "insomma", "ru": "короче, в общем", "ex": "Insomma, che cosa vuoi?", "exRu": "Короче, чего ты хочешь?"},
+    {"it": "ammettere", "ru": "признавать (ammesso)", "ex": "Devo ammettere che è bravo.", "exRu": "Должен признать, что он молодец."},
+    {"it": "il confronto", "ru": "сравнение; спор", "ex": "Il confronto tra le due città è difficile.", "exRu": "Сравнивать эти два города трудно."},
+    {"it": "criticare", "ru": "критиковать", "ex": "Non criticare sempre tutto!", "exRu": "Не критикуй всё подряд!"},
+    {"it": "la critica", "ru": "критика", "ex": "Accetto volentieri la critica.", "exRu": "Я охотно принимаю критику."}
+  ]
+}
