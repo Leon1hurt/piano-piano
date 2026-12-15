@@ -820,9 +820,10 @@ window.addEventListener('synced-changes', () => {
   }
 });
 
-// Service worker: кэш для работы без интернета
+// Service worker: кэш для работы без интернета. ?lang — чтобы он скачал заранее данные только этого языка
+// Регистрируем после загрузки страницы; если она уже загрузилась (приложение стартует не мгновенно) — сразу.
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => {
-    navigator.serviceWorker.register('sw.js').catch((err) => console.warn('SW не зарегистрирован:', err));
-  });
+  const registerSW = () => navigator.serviceWorker.register(`sw.js?lang=${LANG.code}`).catch((err) => console.warn('SW не зарегистрирован:', err));
+  if (document.readyState === 'complete') registerSW();
+  else window.addEventListener('load', registerSW);
 }

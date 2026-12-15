@@ -4,7 +4,7 @@
 // 2) показывает напоминания (push-уведомления), даже когда приложение закрыто.
 
 // ВАЖНО: при каждом изменении файлов увеличивай версию — иначе iPhone покажет старую.
-const VERSION = 'v51';
+const VERSION = 'v52';
 const CACHE = `piano-piano-${VERSION}`;
 
 const FILES = [
@@ -192,10 +192,20 @@ const FILES = [
   'data/de/a2/50-dach.json',
 ];
 
-// Установка: скачиваем все файлы в кэш
+// Какой язык учим — из адреса sw.js?lang=de (его передаёт app.js).
+// Заранее скачиваем код, общие файлы и данные только этого языка: так установка и каждое обновление
+// легче на ~650 КБ. Сменил язык — app.js регистрирует sw.js?lang=it, браузер обновляет service worker,
+// и он докачивает второй язык в тот же кэш. Без ?lang (старая регистрация) — скачиваем всё, как раньше.
+const LANG = new URL(location).searchParams.get('lang');
+const SHARED = new Set(['data/bridges.json', 'data/jokes.json']); // общие для обоих языков
+const isGerman = (f) => f.startsWith('data/de/');
+const isItalian = (f) => f.startsWith('data/') && !isGerman(f) && !SHARED.has(f);
+const PRECACHE = FILES.filter((f) => !(LANG === 'de' && isItalian(f)) && !(LANG === 'it' && isGerman(f)));
+
+// Установка: скачиваем файлы в кэш
 self.addEventListener('install', (event) => {
   // cache: 'reload' — берём файлы с сервера, а не из кэша браузера: иначе новая версия могла смешаться со старыми файлами
-  event.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))));
+  event.waitUntil(caches.open(CACHE).then((c) => c.addAll(PRECACHE.map((f) => new Request(f, { cache: 'reload' })))));
   self.skipWaiting();
 });
 
