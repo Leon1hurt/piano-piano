@@ -40,7 +40,8 @@ import { renderReview } from './ui/review.js';
 import { renderMyWords } from './ui/mywords.js';
 import { myWords } from './mywords.js';
 import { exportData, importData, lastExport, hasBackupBeforeImport, undoImport } from './storage.js';
-import { startAutoSync } from './sync.js';
+import { startAutoSync, syncCode } from './sync.js';
+import { renderReactions } from './ui/reactions.js';
 import { renderSyncCard } from './ui/sync.js';
 import { renderPushCard } from './ui/push.js';
 import { startPushRefresh } from './push.js';
@@ -225,6 +226,40 @@ async function exportWords() {
 }
 
 // Сохранить копию: на iPhone — через «Поделиться» (там есть «Сохранить в Файлы»), на Mac — обычная загрузка файла
+// ---------- Напоминание о резервной копии ----------
+// Раз в неделю, если копии не было 7+ дней и есть что терять (10+ слов).
+// Если включена синхронизация — не напоминаем: прогресс и так хранится в облаке.
+// «Не сейчас» — спрятать на неделю (на этом устройстве).
+const BACKUP_SNOOZE = 'aeterna-backup-snooze';
+function backupReminderHTML() {
+  if (syncCode() || stats().total < 10) return '';
+  const last = lastExport();
+  const daysSince = last ? Math.floor((Date.now() - new Date(last)) / 86400000) : Infinity;
+  if (daysSince < 7) return '';
+  const snooze = localStorage.getItem(BACKUP_SNOOZE);
+  if (snooze && snooze > today()) return '';
+  return `
+    <section class="card backup-reminder" id="backup-reminder">
+      <h2>💾 Сохрани копию прогресса</h2>
+      <p>${last ? `Последняя копия — ${daysSince} ${plural(daysSince, 'день', 'дня', 'дней')} назад.` : 'Копии ещё не было.'}
+         Если удалить иконку Aeterna с экрана «Домой», iPhone сотрёт и прогресс. Копия в «Файлах» его спасёт.</p>
+      <button class="btn" id="backup-now">Сохранить копию ${LANG.flag}</button>
+      <button class="link-btn" id="backup-later">Не сейчас</button>
+    </section>`;
+}
+function wireBackupReminder(root) {
+  const box = root.querySelector('#backup-reminder');
+  if (!box) return;
+  box.querySelector('#backup-now').onclick = async () => {
+    await saveBackup();
+    box.remove();
+  };
+  box.querySelector('#backup-later').onclick = () => {
+    localStorage.setItem(BACKUP_SNOOZE, addDays(today(), 7));
+    box.remove();
+  };
+}
+
 async function saveBackup() {
   const json = JSON.stringify(exportData(), null, 1);
   const name = `${LANG.appId}-${new Date().toISOString().slice(0, 10)}.json`;
@@ -341,8 +376,10 @@ async function showPath() {
   screenEl.innerHTML = `
     ${!isInstalled && isIOS ? installHint() : ''}
     ${sessionCardHTML(plan)}
+    ${backupReminderHTML()}
     ${mistakeCardHTML()}
     <div id="map"></div>`;
+  wireBackupReminder(screenEl);
   wireMistake(screenEl, {
     train: (cards) => {
       app.classList.add('in-lesson');
@@ -431,6 +468,10 @@ async function showReviewTab() {
       <button class="btn small" id="pairs">12 пар</button>
     </section>
     <section class="card my-entry" data-group="ear">
+      <div><h2>💬 Фразы-реакции</h2><p>${LANG.code === 'de' ? 'Echt? Schade! Na klar!' : 'Davvero? Che peccato! Magari!'} Живые ответы для разговора</p></div>
+      <button class="btn small" id="reactions">Открыть</button>
+    </section>
+    <section class="card my-entry" data-group="ear">
       <div><h2>🎙️ Shadowing</h2><p>Повторяй вслух сразу за диктором — для произношения и беглости</p></div>
       <button class="btn small" id="shadowing">Открыть</button>
     </section>
@@ -448,6 +489,12 @@ async function showReviewTab() {
     app.classList.add('in-lesson');
     animate();
     renderHandsFree(screenEl, { close: () => showTab('review') });
+    window.scrollTo(0, 0);
+  };
+  screenEl.querySelector('#reactions').onclick = () => {
+    app.classList.add('in-lesson');
+    animate();
+    renderReactions(screenEl, { close: () => showTab('review') });
     window.scrollTo(0, 0);
   };
   screenEl.querySelector('#pairs').onclick = () => {

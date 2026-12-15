@@ -1377,3 +1377,13 @@ body > .confetti { z-index: 100; }
 .month-list { list-style: none; padding: 0; margin: 10px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; }
 .month-advice { background: color-mix(in srgb, var(--lemon) 18%, var(--card)); border-radius: 14px; padding: 12px 14px; line-height: 1.45; }
 .month-card .btn { margin-top: 12px; }
+
+/* ---------- Фразы-реакции ---------- */
+.reaction-when { font-size: 20px; font-weight: 800; line-height: 1.4; margin: 8px 0 18px; }
+.reactions-list li { display: flex; flex-direction: column; gap: 2px; }
+.reactions-list small { font-size: 13px; }
+.options .option small { display: block; color: var(--muted); font-weight: 600; font-size: 14px; margin-top: 2px; }
+
+/* ---------- Напоминание о копии ---------- */
+.backup-reminder { border: 2px solid color-mix(in srgb, var(--sky) 50%, var(--line)); }
+.backup-reminder .btn { margin-top: 12px; }
