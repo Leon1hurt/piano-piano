@@ -5,7 +5,7 @@ import { playCorrect } from './sound.js';
 import { isSupported, langVoices, voicesReady, sayButtons, speak, setVoice } from './speech.js';
 import { LANG, LANGS, setLang } from './lang.js';
 import { esc } from './ui/util.js';
-import { currentStreak, studiedToday, streakAtRisk, PLANS, planId } from './progress.js';
+import { currentStreak, studiedToday, streakAtRisk, PLANS, planId, otherLang } from './progress.js';
 import { renderProgress } from './ui/progress.js';
 import { dueCards, forecast, stats, addDays, today } from './srs.js';
 import { planToday, planQuick, runSession, sessionCardHTML, plural } from './session.js';
@@ -768,6 +768,7 @@ function updateStreak() {
 // Первое занятие за день: огонёк «вспыхивает» и всплывает поздравление
 window.addEventListener('streak-extended', () => {
   updateStreak();
+  if (otherLang().today) return; // серия общая: сегодня её уже продлил второй язык
   streakBox.classList.remove('flash');
   void streakBox.offsetWidth;
   streakBox.classList.add('flash');

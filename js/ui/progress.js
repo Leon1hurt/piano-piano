@@ -4,7 +4,7 @@ import { data, getSetting } from '../storage.js';
 import { stats, today, addDays } from '../srs.js';
 import {
   currentStreak, bestStreak, studiedToday, streakAtRisk, thisWeek,
-  wordsKnown, milestones, scheduleStatus, currentPhase, learnedSeries, LEVELS, GOAL_WORDS, PLANS, planId,
+  wordsKnown, milestones, scheduleStatus, currentPhase, learnedSeries, LEVELS, GOAL_WORDS, PLANS, planId, otherLang,
 } from '../progress.js';
 import { plural } from '../session.js';
 import { examsSummaryHTML } from './exam.js';
@@ -38,7 +38,7 @@ export async function renderProgress(el, nav = {}) {
             <span>${d.active ? '🔥' : d.frozen ? '❄️' : ''}</span><small>${DAY_NAMES[i]}</small>
           </div>`).join('')}
       </div>
-      <p class="muted">Лучшая серия: ${bestStreak()} ${plural(bestStreak(), 'день', 'дня', 'дней')}<br>❄️ Один пропущенный день серию не обрывает — он замерзает. Два подряд — серия сгорает.</p>
+      <p class="muted">Лучшая серия: ${bestStreak()} ${plural(bestStreak(), 'день', 'дня', 'дней')}<br>❄️ Один пропущенный день серию не обрывает — он замерзает. Два подряд — серия сгорает.${otherLang().days ? `<br>🇮🇹🇩🇪 Серия общая: засчитывается день, когда занимался любым из двух языков.` : ''}</p>
     </section>
 
     <section class="card">

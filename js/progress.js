@@ -1,15 +1,35 @@
 // ============ Прогресс: серия дней и график к C1 ============
 import { data, getSetting } from './storage.js';
 import { today, addDays } from './srs.js';
-import { LANG } from './lang.js';
+import { LANG, LANGS } from './lang.js';
 
 // ---------- Серия дней ----------
 // День засчитан, если в нём было хоть какое-то занятие (урок, повторение, тренировка).
 // Заморозка ❄️: один пропущенный день подряд серию не обрывает — он «замерзает» (в серию не считается).
 // Два пропущенных дня подряд — серия сгорает. Считается по дневнику, поэтому одинаково на всех устройствах.
+// Серия общая для двух языков: день засчитан, если занимался любым из них
+// (дневник второго языка берём из его прогресса на этом же устройстве).
+
+const OTHER = Object.values(LANGS).find((l) => l.code !== LANG.code);
+let otherDays = null;
+function otherLogDays() {
+  if (!otherDays) {
+    try {
+      otherDays = new Set(Object.keys(JSON.parse(localStorage.getItem(OTHER.storageKey))?.log || {}));
+    } catch {
+      otherDays = new Set();
+    }
+  }
+  return otherDays;
+}
 
 function activeDays() {
-  return new Set(Object.keys(data().log));
+  return new Set([...Object.keys(data().log), ...otherLogDays()]);
+}
+
+/** Второй язык: сегодня уже занимался им (серия уже продлена), и сколько вообще дней с ним */
+export function otherLang() {
+  return { ...OTHER, today: otherLogDays().has(today()), days: otherLogDays().size };
 }
 
 /** Серия и замороженные дни в ней: { n, frozen: Set<дата> } */
