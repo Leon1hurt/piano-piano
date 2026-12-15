@@ -98,6 +98,10 @@ function showSettings() {
         <span>🔇 Без звука — сегодня<small>Без наушников: аудирование и говорение заменяются переводом. Завтра выключится сам</small></span>
         <input type="checkbox" class="switch" id="silent" ${isSilent() ? 'checked' : ''}>
       </label>
+      <label class="setting">
+        <span>👍 Одной рукой<small>В уроках ответы крупнее и ниже, под большим пальцем. Свайп влево — «Дальше»</small></span>
+        <input type="checkbox" class="switch" id="onehand" ${localStorage.getItem('aeterna-onehand') !== '0' ? 'checked' : ''}>
+      </label>
     </section>
     <section class="card">
       <h2>🎯 План к C1</h2>
@@ -153,6 +157,7 @@ function showSettings() {
     setSetting('sounds', e.target.checked);
     if (e.target.checked) playCorrect(); // сразу дать послушать
   };
+  screenEl.querySelector('#onehand').onchange = (e) => window.aeternaTheme.set('onehand', e.target.checked ? '1' : '0');
   screenEl.querySelectorAll('#theme button').forEach((b) => {
     b.onclick = () => {
       window.aeternaTheme.set('theme', b.dataset.themeOpt);
@@ -796,6 +801,31 @@ function installHint() {
 }
 
 // Перезапуск анимации появления экрана
+// ---------- Одной рукой: свайп влево в уроке нажимает «Дальше» ----------
+// Работает, только когда видна кнопка следующего шага: «Дальше» на панели ответа,
+// «Показать перевод / Дальше» на карточке нового слова или «Продолжить» в конце.
+let swipe = null;
+document.addEventListener('touchstart', (e) => {
+  swipe = null;
+  if (!document.documentElement.classList.contains('onehand') || !app.classList.contains('in-lesson') || e.touches.length !== 1) return;
+  if (e.target.closest('input, textarea, [contenteditable], .no-swipe')) return;
+  swipe = { x: e.touches[0].clientX, y: e.touches[0].clientY, t: Date.now() };
+}, { passive: true });
+document.addEventListener('touchend', (e) => {
+  if (!swipe) return;
+  const t = e.changedTouches[0];
+  const dx = t.clientX - swipe.x;
+  const dy = t.clientY - swipe.y;
+  const fast = Date.now() - swipe.t < 600;
+  swipe = null;
+  if (!fast || dx > -70 || Math.abs(dy) > Math.abs(dx) * 0.6) return;
+  const next = [...document.querySelectorAll('#feedback:not([hidden]) #go, #screen #next, #screen #done')]
+    .find((b) => b.offsetParent && !b.disabled);
+  if (!next) return;
+  next.classList.add('swiped');
+  next.click();
+}, { passive: true });
+
 /** Конфетти поверх всего экрана на пару секунд — за достижения и цель недели */
 function celebrate() {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches || document.querySelector('body > .confetti')) return;

@@ -1352,3 +1352,15 @@ body > .confetti { z-index: 100; }
 .st-dots i.done { background: var(--basil); }
 .st-dots i.now { background: var(--tomato); animation: pulse 1.6s ease-in-out infinite; }
 .app.in-lesson .session-track + .screen { padding-top: 6px; }
+
+/* ---------- Одной рукой (html.onehand) ---------- */
+.onehand .app.in-lesson .option { padding: 19px 16px; font-size: 19px; }
+.onehand .app.in-lesson .options { gap: 12px; }
+/* Ответы опускаются вниз экрана, ближе к большому пальцу */
+.onehand .app.in-lesson .screen { display: flex; flex-direction: column; padding-bottom: calc(env(safe-area-inset-bottom) + 16px); }
+.onehand .app.in-lesson .screen > .exercise { flex: 1; display: flex; flex-direction: column; padding-bottom: 110px; }
+.onehand .app.in-lesson .exercise > .options { margin-top: auto; padding-top: 24px; }
+/* Кнопка «Показать перевод / Дальше» на карточке слова прилипает к низу */
+.onehand .app.in-lesson #next { position: sticky; bottom: calc(env(safe-area-inset-bottom) + 12px); z-index: 4; }
+.btn.swiped { scale: .96; }
+.onehand .app.in-lesson .screen > #next { margin-top: auto; margin-bottom: 8px; }

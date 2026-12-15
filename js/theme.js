@@ -16,6 +16,8 @@
     var accent = localStorage.getItem('aeterna-accent') || 'tomato';
     var c = ACCENTS[accent] || ACCENTS.tomato;
     var root = document.documentElement;
+    // «Одной рукой» (по умолчанию включено): крупные ответы ближе к большому пальцу, свайп влево — «Дальше»
+    root.classList.toggle('onehand', localStorage.getItem('aeterna-onehand') !== '0');
     if (theme === 'auto') root.removeAttribute('data-theme');
     else root.setAttribute('data-theme', theme);
     root.style.setProperty('--tomato', c[0]);
