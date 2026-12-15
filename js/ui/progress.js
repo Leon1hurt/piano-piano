@@ -9,7 +9,7 @@ import {
 import { plural } from '../session.js';
 import { examsSummaryHTML } from './exam.js';
 import { weakSummary, hardCards } from '../weak.js';
-import { lastDays, totalMinutes, minutesOn } from '../timer.js';
+import { lastDays, totalMinutes, minutesOn, weekProgress, weekRingSVG } from '../timer.js';
 import { achievements } from '../achievements.js';
 import { phraseCount } from './practice.js';
 import { esc } from './util.js';
@@ -241,6 +241,13 @@ function minutesCardHTML() {
   return `
     <section class="card">
       <div class="row-between"><h2>⏱ Время занятий</h2><span class="pill">сегодня ${minutesOn()} мин</span></div>
+      <div class="week-goal">
+        ${weekRingSVG(weekProgress())}
+        <div>
+          <b>Цель недели: ${weekProgress().goal} мин</b>
+          <p class="muted">${weekProgress().pct >= 1 ? '🎯 Выполнена! Отличная неделя.' : `Осталось ${weekProgress().goal - weekProgress().min} мин до воскресенья. Цель меняется в настройках.`}</p>
+        </div>
+      </div>
       <div class="forecast minutes-chart">
         ${days.map((d, i) => `
           <div class="fc-col">

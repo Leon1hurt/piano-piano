@@ -26,7 +26,7 @@ import { renderSearch } from './ui/search.js';
 import { renderPairs } from './ui/pairs.js';
 import { renderBridgesMenu, renderBridges } from './ui/bridges.js';
 import { isSilent, setSilent } from './silent.js';
-import './timer.js'; // считает минуты занятий
+import { WEEK_GOALS, weekGoalJustDone } from './timer.js'; // timer.js ещё и считает минуты занятий
 import { wordsFileText, wordsFileName, importWords } from './wordfile.js';
 import { newAchievements } from './achievements.js';
 import { mistakeCardHTML, wireMistake } from './ui/mistake.js';
@@ -104,6 +104,13 @@ function showSettings() {
       </div>
       <p class="muted" style="margin-top:10px">${LANG.flag} План для языка «${LANG.name}». От плана зависит, иду ли я по графику, на вкладке «Прогресс».</p>
     </section>
+    <section class="card">
+      <h2>⏱ Цель на неделю</h2>
+      <div class="segmented" id="week-goal">
+        ${WEEK_GOALS.map((m) => `<button data-goal="${m}" class="${(getSetting('weekGoal') || 120) === m ? 'on' : ''}">${m < 120 ? `${m} мин` : `${m / 60} ч`}<small>~${Math.round(m / 7)} мин в день</small></button>`).join('')}
+      </div>
+      <p class="muted" style="margin-top:10px">Кольцо в «Прогрессе» заполняется минутами занятий с понедельника.</p>
+    </section>
     <section class="card" id="sync-card"></section>
     <section class="card" id="push-card"></section>
     <section class="card" id="voice-card"><h2>🔊 Озвучка</h2><p>Ищу голос для ${LANG.gen}…</p></section>
@@ -134,6 +141,12 @@ function showSettings() {
     setSetting('sounds', e.target.checked);
     if (e.target.checked) playCorrect(); // сразу дать послушать
   };
+  screenEl.querySelectorAll('#week-goal button').forEach((b) => {
+    b.onclick = () => {
+      setSetting('weekGoal', +b.dataset.goal);
+      screenEl.querySelectorAll('#week-goal button').forEach((x) => x.classList.toggle('on', x === b));
+    };
+  });
   screenEl.querySelectorAll('#plan button').forEach((b) => {
     b.onclick = () => {
       setSetting('plan', b.dataset.plan);
@@ -808,6 +821,7 @@ let badgeTimer = null;
 window.addEventListener('progress-saved', () => {
   clearTimeout(badgeTimer);
   badgeTimer = setTimeout(() => {
+    if (weekGoalJustDone()) toast(`🎯 Цель недели выполнена! ${LANG.cheer.bravo}!`);
     const fresh = newAchievements();
     if (fresh.length === 1) toast(`🏅 Достижение: ${fresh[0].icon} ${fresh[0].name}!`);
     else if (fresh.length) toast(`🏅 Новые достижения: ${fresh.map((b) => b.icon).join(' ')} — смотри в «Прогрессе»`);

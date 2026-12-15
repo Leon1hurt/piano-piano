@@ -1261,3 +1261,13 @@ button { font: inherit; color: inherit; }
 .mistake-ex { margin: 6px 0; }
 .mistake-ex small { color: var(--muted); }
 .icon-btn.small { font-size: 16px; padding: 4px 8px; }
+
+/* ---------- Недельная цель ---------- */
+.week-goal { display: flex; align-items: center; gap: 14px; margin: 10px 0 6px; }
+.week-goal p { margin: 4px 0 0; }
+.week-ring { flex: none; }
+.week-ring .ring-bg { fill: none; stroke: var(--line); stroke-width: 9; }
+.week-ring .ring-fg { fill: none; stroke: var(--basil); stroke-width: 9; stroke-linecap: round; transition: stroke-dashoffset .6s; }
+.week-ring.full .ring-fg { stroke: var(--lemon); }
+.week-ring .ring-n { font: 900 20px var(--font); fill: var(--text); }
+.week-ring .ring-of { font: 700 11px var(--font); fill: var(--muted); }
