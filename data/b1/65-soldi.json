@@ -1,0 +1,64 @@
+{
+  "id": "b1/65-soldi",
+  "title": "Деньги и банк",
+  "titleIt": "Soldi e banca",
+  "emoji": "💶",
+  "talk": {"role": "синьор Ферри, консультант банка в Болонье", "scene": "Ты хочешь открыть счёт и узнать про кредит на машину.", "tasks": ["объясни, что тебе нужно: Vorrei aprire un conto / chiedere un prestito", "расскажи, как справляешься с деньгами: Ce la faccio / Me la cavo con …", "спроси, сколько времени и денег нужно: Quanto ci vuole? Quanto ci mette …?"]},
+  "grammar": {
+    "title": "Ce la faccio! — глаголы с ci, ne, la",
+    "text": [
+      "Некоторые глаголы с ci, ne, la получают новый смысл: farcela — справиться, cavarsela — выкрутиться, prendersela — обидеться, andarsene — уйти, metterci — тратить время, volerci — требоваться.",
+      "Спряжение: ce la faccio, ce la fai, ce la fa…; me la cavo, te la cavi…; me ne vado, te ne vai… В passato prossimo: Ce l'ho fatta! (с avere), но Me ne sono andato, Me la sono cavata (с essere).",
+      "metterci — «у меня уходит»: Ci metto un'ora. volerci — «нужно», безлично: Ci vuole un'ora. Ci vogliono mille euro."
+    ],
+    "table": {
+      "head": ["Глагол", "Значение", "Пример"],
+      "rows": [
+        ["farcela", "справиться", "Ce la faccio da solo."],
+        ["cavarsela", "выкрутиться", "Me la cavo con poco."],
+        ["prendersela", "обидеться", "Non te la prendere!"],
+        ["andarsene", "уйти", "Me ne vado."],
+        ["metterci", "тратить (время)", "Ci metto mezz'ora."],
+        ["volerci", "требоваться", "Ci vogliono soldi."]
+      ]
+    },
+    "drills": [
+      {"q": "Non preoccuparti, ce la ___ da solo.", "a": "faccio", "opts": ["faccio", "fai", "fa", "fanno"], "ru": "Не волнуйся, я справлюсь сам.", "hint": "farcela, io"},
+      {"q": "Con mille euro al mese me la ___.", "a": "cavo", "opts": ["cavo", "cavi", "cava", "caviamo"], "ru": "С тысячей евро в месяц я как-то справляюсь.", "hint": "cavarsela, io"},
+      {"q": "Non te la ___! Scherzavo.", "a": "prendere", "opts": ["prendere", "prendo", "presa", "prendiamo"], "ru": "Не обижайся! Я шутил.", "hint": "non + инфинитив"},
+      {"q": "Per comprare casa ___ vogliono molti soldi.", "a": "ci", "opts": ["ci", "ne", "si", "la"], "ru": "Чтобы купить дом, нужно много денег.", "hint": "volerci"},
+      {"q": "Di solito io ci ___ venti minuti per arrivare in banca.", "a": "metto", "opts": ["metto", "vuole", "mette", "metti"], "ru": "Обычно у меня уходит двадцать минут, чтобы доехать до банка.", "hint": "metterci, io"},
+      {"q": "Alla fine noi ce l'___ fatta!", "a": "abbiamo", "opts": ["abbiamo", "siamo", "avete", "hanno"], "ru": "В конце концов мы справились!", "hint": "farcela — с avere, noi"}
+    ]
+  },
+  "words": [
+    {"it": "il conto corrente", "ru": "текущий счёт", "ex": "Vorrei aprire un conto corrente.", "exRu": "Я хотел бы открыть текущий счёт."},
+    {"it": "il bonifico", "ru": "банковский перевод", "ex": "Ti faccio un bonifico domani.", "exRu": "Завтра сделаю тебе перевод."},
+    {"it": "prelevare", "ru": "снимать (деньги)", "ex": "Devo prelevare cento euro.", "exRu": "Мне нужно снять сто евро."},
+    {"it": "il prestito", "ru": "кредит, заём", "ex": "Ha chiesto un prestito alla banca.", "exRu": "Он попросил кредит в банке."},
+    {"it": "il mutuo", "ru": "ипотека", "ex": "Pagheremo il mutuo per vent'anni.", "exRu": "Мы будем платить ипотеку двадцать лет."},
+    {"it": "il tasso di interesse", "ru": "процентная ставка", "ex": "Il tasso di interesse è basso.", "exRu": "Процентная ставка низкая."},
+    {"it": "gli interessi", "ru": "проценты", "ex": "Gli interessi sono alti.", "exRu": "Проценты высокие."},
+    {"it": "il risparmio", "ru": "сбережения", "ex": "Ho messo da parte qualche risparmio.", "exRu": "Я отложил кое-какие сбережения."},
+    {"it": "investire", "ru": "вкладывать, инвестировать", "ex": "Ha investito in una casa.", "exRu": "Он вложился в дом."},
+    {"it": "l'investimento", "ru": "вложение", "ex": "È un buon investimento.", "exRu": "Это хорошее вложение."},
+    {"it": "il debito", "ru": "долг", "ex": "Ho finalmente pagato tutti i debiti.", "exRu": "Я наконец выплатил все долги."},
+    {"it": "indebitarsi", "ru": "влезть в долги", "ex": "Non voglio indebitarmi.", "exRu": "Не хочу влезать в долги."},
+    {"it": "il bilancio", "ru": "бюджет, баланс", "ex": "Facciamo il bilancio del mese.", "exRu": "Подведём итоги месяца."},
+    {"it": "arrivare a fine mese", "ru": "дотянуть до конца месяца", "ex": "Con questo stipendio non arrivo a fine mese.", "exRu": "С такой зарплатой я не дотягиваю до конца месяца."},
+    {"it": "le tasse", "ru": "налоги", "ex": "In Italia le tasse sono alte.", "exRu": "В Италии высокие налоги."},
+    {"it": "pagare a rate", "ru": "платить в рассрочку", "ex": "Pago la macchina a rate.", "exRu": "Я плачу за машину в рассрочку."},
+    {"it": "la rata", "ru": "взнос, платёж", "ex": "La rata mensile è di trecento euro.", "exRu": "Ежемесячный платёж — триста евро."},
+    {"it": "il preventivo", "ru": "смета, расчёт стоимости", "ex": "Chiedo un preventivo all'idraulico.", "exRu": "Попрошу у сантехника расчёт стоимости."},
+    {"it": "il saldo", "ru": "остаток на счёте", "ex": "Controllo il saldo sull'app.", "exRu": "Проверяю остаток в приложении."},
+    {"it": "tirchio", "ru": "скупой", "ex": "Non essere tirchio!", "exRu": "Не будь скупым!"},
+    {"it": "spendaccione", "ru": "транжира", "ex": "Mio fratello è uno spendaccione.", "exRu": "Мой брат — транжира."},
+    {"it": "la commissione", "ru": "комиссия (банковская)", "ex": "Il bonifico è senza commissioni.", "exRu": "Перевод без комиссии."},
+    {"it": "il consulente", "ru": "консультант", "ex": "Parlo con il consulente della banca.", "exRu": "Я поговорю с консультантом банка."},
+    {"it": "l'estratto conto", "ru": "выписка по счёту", "ex": "Ricevo l'estratto conto ogni mese.", "exRu": "Я получаю выписку каждый месяц."},
+    {"it": "il patrimonio netto", "ru": "чистые активы", "ex": "Il suo patrimonio netto è enorme.", "exRu": "У него огромное состояние."},
+    {"it": "mettere da parte", "ru": "откладывать (деньги)", "ex": "Metto da parte cento euro al mese.", "exRu": "Откладываю по сто евро в месяц."},
+    {"it": "la truffa", "ru": "мошенничество", "ex": "Attenzione alle truffe online!", "exRu": "Осторожно, мошенники в интернете!"},
+    {"it": "il costo della vita", "ru": "стоимость жизни", "ex": "Il costo della vita è aumentato.", "exRu": "Стоимость жизни выросла."}
+  ]
+}

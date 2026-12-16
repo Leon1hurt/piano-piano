@@ -1,0 +1,64 @@
+{
+  "id": "b1/63-imprevisti",
+  "title": "Неожиданности в поездке",
+  "titleIt": "Imprevisti in viaggio",
+  "emoji": "🧳",
+  "talk": {"role": "Лоренцо, сотрудник стойки авиакомпании в аэропорту Рима", "scene": "Твой рейс отменили, а чемодан потерялся. Ты подходишь к стойке.", "tasks": ["объясни, что случилось: Il mio volo è stato cancellato e …", "вырази надежду и опасения: Spero che … abbia … / Temo che … sia …", "договорись о решении: новый рейс, гостиница, компенсация"]},
+  "grammar": {
+    "title": "Congiuntivo passato: Spero che sia arrivato",
+    "text": [
+      "Congiuntivo passato — для того, что уже случилось, после «думаю, надеюсь, боюсь, жаль, рад»: Spero che tu abbia trovato l'albergo. Penso che il volo sia partito in ritardo.",
+      "Строится как passato prossimo, только avere и essere в congiuntivo presente: abbia fatto, sia partito. С essere причастие согласуется: Spero che siano arrivati.",
+      "Сравни: Penso che arrivi tardi (сейчас или потом) — Penso che sia arrivato tardi (уже). Главный глагол при этом в presente."
+    ],
+    "table": {
+      "head": ["Кто (che…)", "fare", "partire"],
+      "rows": [
+        ["io", "abbia fatto", "sia partito / -a"],
+        ["tu", "abbia fatto", "sia partito / -a"],
+        ["lui / lei", "abbia fatto", "sia partito / -a"],
+        ["noi", "abbiamo fatto", "siamo partiti / -e"],
+        ["voi", "abbiate fatto", "siate partiti / -e"],
+        ["loro", "abbiano fatto", "siano partiti / -e"]
+      ]
+    },
+    "drills": [
+      {"q": "Spero che tu ___ trovato un albergo.", "a": "abbia", "opts": ["abbia", "sia", "hai", "avessi"], "ru": "Надеюсь, ты нашёл гостиницу.", "hint": "trovare — с avere"},
+      {"q": "Penso che il volo ___ partito in ritardo.", "a": "sia", "opts": ["sia", "abbia", "siano", "sei"], "ru": "Думаю, рейс вылетел с опозданием.", "hint": "partire — с essere"},
+      {"q": "Mi dispiace che abbiate ___ il treno.", "a": "perso", "opts": ["perso", "perdere", "perdendo", "perde"], "ru": "Жаль, что вы опоздали на поезд.", "hint": "причастие от perdere"},
+      {"q": "Temo che i bagagli non ___ arrivati.", "a": "siano", "opts": ["siano", "sia", "abbiano", "sono"], "ru": "Боюсь, что багаж не прибыл.", "hint": "i bagagli — мн. ч., с essere"},
+      {"q": "È strano che nessuno ci ___ avvisato.", "a": "abbia", "opts": ["abbia", "sia", "abbiano", "avrebbe"], "ru": "Странно, что нас никто не предупредил.", "hint": "nessuno — ед. ч., с avere"},
+      {"q": "Sono contento che siate ___ a venire.", "a": "riusciti", "opts": ["riusciti", "riuscito", "riuscita", "riuscire"], "ru": "Я рад, что вам удалось приехать.", "hint": "voi — мн. ч."}
+    ]
+  },
+  "words": [
+    {"it": "l'imprevisto", "ru": "непредвиденная ситуация", "ex": "Abbiamo avuto un imprevisto.", "exRu": "У нас случилось непредвиденное."},
+    {"it": "la coincidenza", "ru": "пересадка, стыковка", "ex": "Ho perso la coincidenza a Monaco.", "exRu": "Я опоздал на стыковку в Мюнхене."},
+    {"it": "cancellato", "ru": "отменённый", "ex": "Il volo è stato cancellato.", "exRu": "Рейс отменили."},
+    {"it": "l'ufficio oggetti smarriti", "ru": "бюро находок", "ex": "Vado all'ufficio oggetti smarriti.", "exRu": "Я иду в бюро находок."},
+    {"it": "il borseggiatore", "ru": "карманник", "ex": "Attenzione ai borseggiatori in metro!", "exRu": "Осторожно, в метро карманники!"},
+    {"it": "derubare", "ru": "обокрасть", "ex": "Mi hanno derubato sul tram.", "exRu": "Меня обокрали в трамвае."},
+    {"it": "il furto", "ru": "кража", "ex": "Ho denunciato il furto alla polizia.", "exRu": "Я заявил о краже в полицию."},
+    {"it": "sporgere denuncia", "ru": "подать заявление (в полицию)", "ex": "Devo sporgere denuncia.", "exRu": "Мне нужно подать заявление."},
+    {"it": "l'ambasciata", "ru": "посольство", "ex": "L'ambasciata è chiusa il sabato.", "exRu": "По субботам посольство закрыто."},
+    {"it": "il consolato", "ru": "консульство", "ex": "Ho chiamato il consolato russo.", "exRu": "Я позвонил в российское консульство."},
+    {"it": "scadere", "ru": "истекать (о сроке)", "ex": "Il visto scade a marzo.", "exRu": "Виза истекает в марте."},
+    {"it": "rinnovare", "ru": "продлевать, обновлять", "ex": "Devo rinnovare la carta d'identità.", "exRu": "Мне нужно обновить удостоверение личности."},
+    {"it": "la deviazione", "ru": "объезд", "ex": "C'è una deviazione per lavori.", "exRu": "Объезд из-за ремонта."},
+    {"it": "bloccato", "ru": "застрявший", "ex": "Siamo rimasti bloccati in aeroporto.", "exRu": "Мы застряли в аэропорту."},
+    {"it": "rimanere a piedi", "ru": "остаться без транспорта", "ex": "La macchina si è rotta e siamo rimasti a piedi.", "exRu": "Машина сломалась, и мы остались без транспорта."},
+    {"it": "la gomma bucata", "ru": "проколотая шина", "ex": "Abbiamo una gomma bucata.", "exRu": "У нас проколото колесо."},
+    {"it": "il carro attrezzi", "ru": "эвакуатор", "ex": "Abbiamo chiamato il carro attrezzi.", "exRu": "Мы вызвали эвакуатор."},
+    {"it": "l'assicurazione di viaggio", "ru": "туристическая страховка", "ex": "Hai fatto l'assicurazione di viaggio?", "exRu": "Ты оформил туристическую страховку?"},
+    {"it": "al completo", "ru": "все места заняты", "ex": "L'albergo è al completo.", "exRu": "В гостинице нет мест."},
+    {"it": "il pernottamento", "ru": "ночёвка", "ex": "Il pernottamento costa ottanta euro.", "exRu": "Ночёвка стоит восемьдесят евро."},
+    {"it": "arrangiarsi", "ru": "обходиться, как-то устраиваться", "ex": "Senza soldi ci siamo arrangiati.", "exRu": "Без денег мы как-то обошлись."},
+    {"it": "la disavventura", "ru": "злоключение", "ex": "Ti racconto la mia disavventura.", "exRu": "Расскажу тебе о своём злоключении."},
+    {"it": "la sfortuna nera", "ru": "сплошное невезение", "ex": "Che sfortuna nera!", "exRu": "Какое ужасное невезение!"},
+    {"it": "il volo di ritorno", "ru": "обратный рейс", "ex": "Il volo di ritorno è domenica.", "exRu": "Обратный рейс в воскресенье."},
+    {"it": "lo sportello", "ru": "окошко, стойка", "ex": "Si rivolga allo sportello numero tre.", "exRu": "Обратитесь к окну номер три."},
+    {"it": "il buono", "ru": "ваучер, талон", "ex": "Ci hanno dato un buono per la cena.", "exRu": "Нам дали талон на ужин."},
+    {"it": "sistemare", "ru": "устроить, уладить", "ex": "Sistemiamo tutto domani.", "exRu": "Всё уладим завтра."},
+    {"it": "l'overbooking", "ru": "продажа билетов сверх мест", "ex": "Il volo era in overbooking.", "exRu": "На рейс продали больше билетов, чем мест."}
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "b1/66-vicini",
+  "title": "Соседи",
+  "titleIt": "Vicini di casa",
+  "emoji": "🏢",
+  "talk": {"role": "синьора Пина, пожилая соседка с третьего этажа", "scene": "Соседка жалуется на шум, а ты хочешь договориться по-хорошему.", "tasks": ["извинись и объясни: Prima di …, / Dopo aver …", "предложи правила: orario di silenzio, cortile, bici sul pianerottolo", "попроси о помощи: забрать посылку, полить цветы, пока тебя нет"]},
+  "grammar": {
+    "title": "Prima di, dopo aver, senza + инфинитив",
+    "text": [
+      "prima di + инфинитив — «прежде чем»: Prima di uscire, chiudo il gas. senza + инфинитив — «не делая»: È uscito senza salutare. invece di — «вместо того чтобы».",
+      "dopo + infinito passato — «после того как»: avere или essere + причастие. Dopo aver mangiato, ho lavato i piatti. Dopo essere arrivati, abbiamo suonato al vicino. У avere часто отпадает -e: dopo aver.",
+      "С essere причастие согласуется: Dopo essere tornata, Anna ha chiamato. Местоимения пишутся слитно: dopo averlo visto, prima di dirglielo."
+    ],
+    "table": {
+      "head": ["Конструкция", "Значение", "Пример"],
+      "rows": [
+        ["prima di + инф.", "прежде чем", "Prima di uscire, spegni la luce."],
+        ["dopo aver + прич.", "после того как", "Dopo aver cenato, guardo la TV."],
+        ["dopo essere + прич.", "после того как", "Dopo essere tornato, ho dormito."],
+        ["senza + инф.", "не делая", "È entrato senza bussare."],
+        ["invece di + инф.", "вместо того чтобы", "Invece di lamentarti, aiutami!"]
+      ]
+    },
+    "drills": [
+      {"q": "___ uscire, chiudi la porta a chiave.", "a": "Prima di", "opts": ["Prima di", "Dopo", "Senza", "Invece"], "ru": "Прежде чем выйти, закрой дверь на ключ.", "hint": "«прежде чем»"},
+      {"q": "Dopo aver ___, abbiamo lavato i piatti.", "a": "mangiato", "opts": ["mangiato", "mangiare", "mangiando", "mangiati"], "ru": "Поев, мы помыли посуду.", "hint": "dopo aver + причастие"},
+      {"q": "Dopo ___ tornata, Anna ha chiamato il vicino.", "a": "essere", "opts": ["essere", "avere", "aver", "stato"], "ru": "Вернувшись, Анна позвонила соседу.", "hint": "tornare — с essere"},
+      {"q": "È entrato ___ bussare.", "a": "senza", "opts": ["senza", "prima", "dopo", "invece"], "ru": "Он вошёл, не постучав.", "hint": "«не делая»"},
+      {"q": "___ lamentarti, parla con l'amministratore!", "a": "Invece di", "opts": ["Invece di", "Prima", "Dopo", "Senza"], "ru": "Вместо того чтобы жаловаться, поговори с управляющим!", "hint": "«вместо того чтобы»"},
+      {"q": "Dopo ___ visto, l'ho subito riconosciuto.", "a": "averlo", "opts": ["averlo", "lo avere", "avere lo", "lo aver"], "ru": "Увидев его, я сразу его узнал.", "hint": "местоимение слитно"}
+    ]
+  },
+  "words": [
+    {"it": "l'amministratore", "ru": "управляющий домом", "ex": "Chiama l'amministratore per il guasto.", "exRu": "Позвони управляющему насчёт поломки."},
+    {"it": "la riunione di condominio", "ru": "собрание жильцов", "ex": "Stasera c'è la riunione di condominio.", "exRu": "Сегодня вечером собрание жильцов."},
+    {"it": "le spese condominiali", "ru": "плата за содержание дома", "ex": "Le spese condominiali sono aumentate.", "exRu": "Плата за дом выросла."},
+    {"it": "il pianerottolo", "ru": "лестничная площадка", "ex": "Non lasciare la bici sul pianerottolo.", "exRu": "Не оставляй велосипед на площадке."},
+    {"it": "la portineria", "ru": "консьержка (место)", "ex": "Il pacco è in portineria.", "exRu": "Посылка у консьержа."},
+    {"it": "il portiere", "ru": "консьерж, привратник", "ex": "Il portiere ritira la posta.", "exRu": "Консьерж забирает почту."},
+    {"it": "suonare il campanello", "ru": "звонить в дверь", "ex": "Ha suonato il campanello alle sette.", "exRu": "Он позвонил в дверь в семь."},
+    {"it": "bussare", "ru": "стучать", "ex": "Bussa prima di entrare!", "exRu": "Стучи, прежде чем войти!"},
+    {"it": "la lite", "ru": "ссора", "ex": "C'è stata una lite tra vicini.", "exRu": "Между соседями была ссора."},
+    {"it": "il regolamento", "ru": "правила, устав", "ex": "Il regolamento vieta gli animali.", "exRu": "Правила запрещают животных."},
+    {"it": "l'orario di silenzio", "ru": "время тишины", "ex": "L'orario di silenzio è dalle due alle quattro.", "exRu": "Время тишины с двух до четырёх."},
+    {"it": "stendere i panni", "ru": "развешивать бельё", "ex": "Stendo i panni sul balcone.", "exRu": "Я развешиваю бельё на балконе."},
+    {"it": "annaffiare", "ru": "поливать", "ex": "Mi annaffi le piante quando parto?", "exRu": "Польёшь мои растения, когда я уеду?"},
+    {"it": "la perdita d'acqua", "ru": "протечка", "ex": "C'è una perdita d'acqua in bagno.", "exRu": "В ванной протечка."},
+    {"it": "l'infiltrazione", "ru": "протечка (сквозь стену)", "ex": "L'infiltrazione viene dal piano di sopra.", "exRu": "Вода протекает с верхнего этажа."},
+    {"it": "la manutenzione", "ru": "техобслуживание, ремонт", "ex": "L'ascensore è in manutenzione.", "exRu": "Лифт на техобслуживании."},
+    {"it": "ristrutturare", "ru": "делать ремонт", "ex": "Stiamo ristrutturando la cucina.", "exRu": "Мы ремонтируем кухню."},
+    {"it": "la ristrutturazione", "ru": "ремонт, реконструкция", "ex": "La ristrutturazione dura tre mesi.", "exRu": "Ремонт длится три месяца."},
+    {"it": "il trapano", "ru": "дрель", "ex": "Il vicino usa il trapano la domenica!", "exRu": "Сосед сверлит по воскресеньям!"},
+    {"it": "la lamentela", "ru": "жалоба", "ex": "Abbiamo ricevuto una lamentela.", "exRu": "Мы получили жалобу."},
+    {"it": "il buon vicinato", "ru": "добрососедство", "ex": "Il buon vicinato è importante.", "exRu": "Добрососедство важно."},
+    {"it": "ritirare un pacco", "ru": "забрать посылку", "ex": "Puoi ritirare il mio pacco?", "exRu": "Можешь забрать мою посылку?"},
+    {"it": "la cassetta della posta", "ru": "почтовый ящик", "ex": "Controllo la cassetta della posta.", "exRu": "Проверяю почтовый ящик."},
+    {"it": "il seminterrato", "ru": "цокольный этаж", "ex": "In seminterrato ci sono le cantine.", "exRu": "В цокольном этаже — подвалы."},
+    {"it": "la bacheca", "ru": "доска объявлений", "ex": "L'avviso è sulla bacheca.", "exRu": "Объявление на доске."},
+    {"it": "il sottotetto", "ru": "мансарда", "ex": "Abita nel sottotetto.", "exRu": "Он живёт в мансарде."},
+    {"it": "il contatore", "ru": "счётчик", "ex": "Il tecnico legge il contatore.", "exRu": "Мастер снимает показания счётчика."},
+    {"it": "lo stendino", "ru": "сушилка для белья", "ex": "Lo stendino è in terrazza.", "exRu": "Сушилка на террасе."}
+  ]
+}

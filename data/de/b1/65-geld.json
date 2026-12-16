@@ -1,0 +1,62 @@
+{
+  "id": "b1/65-geld",
+  "title": "Деньги и банк",
+  "titleDe": "Geld und Bank",
+  "emoji": "💶",
+  "talk": {"role": "Herr Neumann, консультант банка в Кёльне", "scene": "Ты хочешь открыть счёт и узнать про кредит на машину.", "tasks": ["объясни, что тебе нужно: Ich möchte ein Konto eröffnen / einen Kredit beantragen", "расскажи, как справляешься с деньгами: Ich komme gut / kaum über die Runden", "спроси о комиссиях и процентах: Wie hoch sind die Gebühren / Zinsen?"]},
+  "grammar": {
+    "title": "n-склонение: der Kunde — den Kunden",
+    "text": [
+      "Некоторые существительные мужского рода получают -(e)n во всех падежах, кроме Nominativ: der Kunde → den Kunden, dem Kunden, des Kunden.",
+      "Это в основном слова о людях и животных на -e (der Kunde, der Kollege, der Junge, der Experte, der Löwe), на -ist, -ent, -ant (der Student, der Praktikant, der Polizist) и несколько других: der Mensch, der Herr, der Nachbar, der Bauer.",
+      "der Herr: den Herrn, dem Herrn (ед. ч.), но die Herren (мн. ч.). Die Bank berät den Kunden. Ich schreibe Herrn Müller."
+    ],
+    "table": {
+      "head": ["Падеж", "der Kunde", "der Student", "der Herr"],
+      "rows": [
+        ["Nom.", "der Kunde", "der Student", "der Herr"],
+        ["Akk.", "den Kunden", "den Studenten", "den Herrn"],
+        ["Dat.", "dem Kunden", "dem Studenten", "dem Herrn"],
+        ["Gen.", "des Kunden", "des Studenten", "des Herrn"]
+      ]
+    },
+    "drills": [
+      {"q": "Die Bankangestellte berät den ___.", "a": "Kunden", "opts": ["Kunden", "Kunde", "Kundes", "Kunds"], "ru": "Сотрудница банка консультирует клиента.", "hint": "Akkusativ → -n"},
+      {"q": "Ich habe dem ___ zwanzig Euro geliehen.", "a": "Kollegen", "opts": ["Kollegen", "Kollege", "Kolleges", "Kollegs"], "ru": "Я одолжил коллеге двадцать евро.", "hint": "Dativ → -n"},
+      {"q": "Die Bank gibt dem ___ einen Kredit.", "a": "Studenten", "opts": ["Studenten", "Student", "Studentes", "Studente"], "ru": "Банк даёт студенту кредит.", "hint": "-ent → -en"},
+      {"q": "Kennst du den neuen ___? Er ist Bankberater.", "a": "Nachbarn", "opts": ["Nachbarn", "Nachbar", "Nachbars", "Nachbare"], "ru": "Ты знаешь нового соседа? Он банковский консультант.", "hint": "Akkusativ → -n"},
+      {"q": "Sehr geehrter ___ Müller, …", "a": "Herr", "opts": ["Herr", "Herrn", "Herren", "Herre"], "ru": "Уважаемый господин Мюллер, …", "hint": "обращение — Nominativ"},
+      {"q": "Ich schreibe ___ Müller eine E-Mail.", "a": "Herrn", "opts": ["Herrn", "Herr", "Herren", "Herrs"], "ru": "Я пишу господину Мюллеру письмо.", "hint": "Dativ"}
+    ]
+  },
+  "words": [
+    {"de": "das Girokonto", "ru": "текущий счёт", "ex": "Ich möchte ein Girokonto eröffnen.", "exRu": "Я хотел бы открыть текущий счёт."},
+    {"de": "die Überweisung", "ru": "банковский перевод", "ex": "Ich mache dir morgen eine Überweisung.", "exRu": "Завтра сделаю тебе перевод."},
+    {"de": "abheben", "ru": "снимать (деньги)", "ex": "Ich muss hundert Euro abheben.", "exRu": "Мне нужно снять сто евро."},
+    {"de": "der Kredit", "ru": "кредит", "ex": "Er hat einen Kredit aufgenommen.", "exRu": "Он взял кредит."},
+    {"de": "der Zinssatz", "ru": "процентная ставка", "ex": "Der Zinssatz ist niedrig.", "exRu": "Процентная ставка низкая."},
+    {"de": "die Zinsen", "ru": "проценты", "ex": "Die Zinsen sind hoch.", "exRu": "Проценты высокие."},
+    {"de": "die Ersparnisse", "ru": "сбережения", "ex": "Ich habe ein paar Ersparnisse.", "exRu": "У меня есть кое-какие сбережения."},
+    {"de": "investieren", "ru": "вкладывать, инвестировать", "ex": "Er hat in Immobilien investiert.", "exRu": "Он вложился в недвижимость."},
+    {"de": "die Investition", "ru": "вложение", "ex": "Das ist eine gute Investition.", "exRu": "Это хорошее вложение."},
+    {"de": "die Schulden", "ru": "долги", "ex": "Endlich habe ich keine Schulden mehr.", "exRu": "Наконец у меня больше нет долгов."},
+    {"de": "sich verschulden", "ru": "влезть в долги", "ex": "Ich will mich nicht verschulden.", "exRu": "Не хочу влезать в долги."},
+    {"de": "die Ausgaben", "ru": "расходы", "ex": "Wir schreiben alle Ausgaben auf.", "exRu": "Мы записываем все расходы."},
+    {"de": "das Budget", "ru": "бюджет", "ex": "Unser Budget ist knapp.", "exRu": "Наш бюджет ограничен."},
+    {"de": "über die Runden kommen", "ru": "сводить концы с концами", "ex": "Mit diesem Gehalt komme ich kaum über die Runden.", "exRu": "С такой зарплатой я едва свожу концы с концами."},
+    {"de": "die Steuern", "ru": "налоги", "ex": "In Deutschland sind die Steuern hoch.", "exRu": "В Германии высокие налоги."},
+    {"de": "in Raten zahlen", "ru": "платить в рассрочку", "ex": "Ich zahle das Auto in Raten.", "exRu": "Я плачу за машину в рассрочку."},
+    {"de": "die Rate", "ru": "взнос, платёж", "ex": "Die monatliche Rate beträgt 300 Euro.", "exRu": "Ежемесячный платёж — 300 евро."},
+    {"de": "der Kostenvoranschlag", "ru": "смета, расчёт стоимости", "ex": "Der Handwerker schickt mir einen Kostenvoranschlag.", "exRu": "Мастер пришлёт мне расчёт стоимости."},
+    {"de": "der Kontostand", "ru": "остаток на счёте", "ex": "Ich prüfe den Kontostand in der App.", "exRu": "Проверяю остаток в приложении."},
+    {"de": "geizig", "ru": "скупой", "ex": "Sei nicht so geizig!", "exRu": "Не будь таким скупым!"},
+    {"de": "die Gebühr", "ru": "комиссия, сбор", "ex": "Die Überweisung ist ohne Gebühr.", "exRu": "Перевод без комиссии."},
+    {"de": "der Bankberater", "ru": "банковский консультант", "ex": "Ich spreche mit meinem Bankberater.", "exRu": "Я поговорю со своим банковским консультантом."},
+    {"de": "der Kontoauszug", "ru": "выписка по счёту", "ex": "Ich bekomme jeden Monat einen Kontoauszug.", "exRu": "Я получаю выписку каждый месяц."},
+    {"de": "das Vermögen", "ru": "состояние, имущество", "ex": "Er hat ein großes Vermögen.", "exRu": "У него большое состояние."},
+    {"de": "zur Seite legen", "ru": "откладывать (деньги)", "ex": "Ich lege jeden Monat hundert Euro zur Seite.", "exRu": "Откладываю по сто евро в месяц."},
+    {"de": "der Betrug", "ru": "мошенничество", "ex": "Vorsicht vor Betrug im Internet!", "exRu": "Осторожно, мошенники в интернете!"},
+    {"de": "die Lebenshaltungskosten", "ru": "стоимость жизни", "ex": "Die Lebenshaltungskosten sind gestiegen.", "exRu": "Стоимость жизни выросла."},
+    {"de": "der Verschwender", "ru": "транжира", "ex": "Mein Bruder ist ein Verschwender.", "exRu": "Мой брат — транжира."}
+  ]
+}

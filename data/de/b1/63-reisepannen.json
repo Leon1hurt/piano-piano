@@ -1,0 +1,64 @@
+{
+  "id": "b1/63-reisepannen",
+  "title": "Неожиданности в поездке",
+  "titleDe": "Pannen auf Reisen",
+  "emoji": "🧳",
+  "talk": {"role": "Frau Schulz, сотрудница стойки авиакомпании во Франкфурте", "scene": "Твой рейс отменили, а чемодан потерялся. Ты подходишь к стойке.", "tasks": ["объясни, что случилось: Mein Flug wurde gestrichen und …", "пожалей о прошлом: Ich hätte … sollen / Wenn ich … wäre, …", "договорись о решении: новый рейс, гостиница, компенсация"]},
+  "grammar": {
+    "title": "Konjunktiv II прошлого: Ich hätte … sollen",
+    "text": [
+      "Сожаление о прошлом и нереальное условие в прошлом: hätte / wäre + Partizip II. Wenn ich früher losgefahren wäre, hätte ich den Zug nicht verpasst.",
+      "hätte — для глаголов, которые в Perfekt идут с haben, wäre — для глаголов с sein: Ich hätte das nicht gemacht. Wir wären gern geblieben.",
+      "С модальными — hätte + два инфинитива в конце: Ich hätte früher aufstehen sollen. — Мне надо было встать раньше. Du hättest anrufen können. — Ты мог бы позвонить."
+    ],
+    "table": {
+      "head": ["Perfekt", "Konjunktiv II прошлого"],
+      "rows": [
+        ["ich habe gemacht", "ich hätte gemacht"],
+        ["ich bin gefahren", "ich wäre gefahren"],
+        ["du hast vergessen", "du hättest vergessen"],
+        ["wir sind geblieben", "wir wären geblieben"],
+        ["ich musste aufstehen", "ich hätte aufstehen müssen"],
+        ["ich sollte anrufen", "ich hätte anrufen sollen"]
+      ]
+    },
+    "drills": [
+      {"q": "Wenn ich früher losgefahren ___, hätte ich den Zug nicht verpasst.", "a": "wäre", "opts": ["wäre", "hätte", "bin", "würde"], "ru": "Если бы я выехал раньше, я бы не опоздал на поезд.", "hint": "losfahren — с sein"},
+      {"q": "Ich ___ den Pass nicht vergessen sollen.", "a": "hätte", "opts": ["hätte", "wäre", "habe", "würde"], "ru": "Мне не надо было забывать паспорт.", "hint": "hätte + 2 инфинитива"},
+      {"q": "Wenn wir das gewusst ___, wären wir zu Hause geblieben.", "a": "hätten", "opts": ["hätten", "wären", "haben", "würden"], "ru": "Если бы мы это знали, мы бы остались дома.", "hint": "wissen — с haben, wir"},
+      {"q": "An deiner Stelle ___ ich eine Reiseversicherung abgeschlossen.", "a": "hätte", "opts": ["hätte", "wäre", "habe", "würde"], "ru": "На твоём месте я бы оформил туристическую страховку.", "hint": "abschließen — с haben"},
+      {"q": "Wir ___ gern länger geblieben, aber der Flug ging.", "a": "wären", "opts": ["wären", "hätten", "sind", "würden"], "ru": "Мы бы с удовольствием остались подольше, но был рейс.", "hint": "bleiben — с sein"},
+      {"q": "Du hättest mich anrufen ___!", "a": "sollen", "opts": ["sollen", "gesollt", "sollst", "sollte"], "ru": "Тебе надо было мне позвонить!", "hint": "модальный — инфинитив в конце"}
+    ]
+  },
+  "words": [
+    {"de": "die Reisepanne", "ru": "неприятность в поездке", "ex": "Wir hatten eine Reisepanne nach der anderen.", "exRu": "У нас была одна неприятность за другой."},
+    {"de": "der Anschluss", "ru": "пересадка, стыковка", "ex": "Ich habe den Anschluss in München verpasst.", "exRu": "Я опоздал на стыковку в Мюнхене."},
+    {"de": "gestrichen", "ru": "отменённый (о рейсе)", "ex": "Der Flug wurde gestrichen.", "exRu": "Рейс отменили."},
+    {"de": "überbucht", "ru": "перебронированный", "ex": "Der Flug war überbucht.", "exRu": "На рейс продали больше билетов, чем мест."},
+    {"de": "das Fundbüro", "ru": "бюро находок", "ex": "Ich gehe zum Fundbüro.", "exRu": "Я иду в бюро находок."},
+    {"de": "der Taschendieb", "ru": "карманник", "ex": "Vorsicht vor Taschendieben!", "exRu": "Осторожно, карманники!"},
+    {"de": "bestehlen", "ru": "обокрасть", "ex": "Man hat mich in der U-Bahn bestohlen.", "exRu": "Меня обокрали в метро."},
+    {"de": "der Diebstahl", "ru": "кража", "ex": "Ich möchte einen Diebstahl melden.", "exRu": "Я хочу заявить о краже."},
+    {"de": "Anzeige erstatten", "ru": "подать заявление (в полицию)", "ex": "Ich muss Anzeige erstatten.", "exRu": "Мне нужно подать заявление в полицию."},
+    {"de": "die Botschaft", "ru": "посольство", "ex": "Die Botschaft ist am Samstag geschlossen.", "exRu": "По субботам посольство закрыто."},
+    {"de": "das Konsulat", "ru": "консульство", "ex": "Ich habe das russische Konsulat angerufen.", "exRu": "Я позвонил в российское консульство."},
+    {"de": "abgelaufen", "ru": "просроченный", "ex": "Mein Pass ist abgelaufen.", "exRu": "У меня просрочен паспорт."},
+    {"de": "ablaufen", "ru": "истекать (о сроке)", "ex": "Das Visum läuft im März ab.", "exRu": "Виза истекает в марте."},
+    {"de": "verlängern", "ru": "продлевать", "ex": "Ich muss meinen Pass verlängern.", "exRu": "Мне нужно продлить паспорт."},
+    {"de": "die Umleitung", "ru": "объезд", "ex": "Wegen der Baustelle gibt es eine Umleitung.", "exRu": "Из-за стройки объезд."},
+    {"de": "festsitzen", "ru": "застрять", "ex": "Wir saßen zehn Stunden am Flughafen fest.", "exRu": "Мы десять часов просидели в аэропорту."},
+    {"de": "liegen bleiben", "ru": "сломаться в пути", "ex": "Das Auto ist auf der Autobahn liegen geblieben.", "exRu": "Машина сломалась на автобане."},
+    {"de": "die Reifenpanne", "ru": "прокол шины", "ex": "Wir hatten eine Reifenpanne.", "exRu": "У нас прокололось колесо."},
+    {"de": "der Abschleppdienst", "ru": "эвакуатор (служба)", "ex": "Wir haben den Abschleppdienst gerufen.", "exRu": "Мы вызвали эвакуатор."},
+    {"de": "die Reiseversicherung", "ru": "туристическая страховка", "ex": "Hast du eine Reiseversicherung?", "exRu": "У тебя есть туристическая страховка?"},
+    {"de": "ausgebucht", "ru": "всё занято", "ex": "Das Hotel ist ausgebucht.", "exRu": "В гостинице нет мест."},
+    {"de": "improvisieren", "ru": "импровизировать", "ex": "Ohne Geld mussten wir improvisieren.", "exRu": "Без денег пришлось импровизировать."},
+    {"de": "Pech haben", "ru": "не повезти", "ex": "Da hast du aber Pech gehabt!", "exRu": "Тебе не повезло!"},
+    {"de": "das Missgeschick", "ru": "злоключение", "ex": "Ich erzähle dir von meinem Missgeschick.", "exRu": "Расскажу тебе о своём злоключении."},
+    {"de": "der Rückflug", "ru": "обратный рейс", "ex": "Der Rückflug ist am Sonntag.", "exRu": "Обратный рейс в воскресенье."},
+    {"de": "der Schalter", "ru": "стойка, окошко", "ex": "Gehen Sie bitte zum Schalter drei.", "exRu": "Пройдите, пожалуйста, к стойке номер три."},
+    {"de": "verpassen", "ru": "пропустить, опоздать", "ex": "Wir haben den letzten Bus verpasst.", "exRu": "Мы опоздали на последний автобус."},
+    {"de": "die Durchsage", "ru": "объявление (по громкой связи)", "ex": "Hast du die Durchsage gehört?", "exRu": "Ты слышал объявление?"}
+  ]
+}

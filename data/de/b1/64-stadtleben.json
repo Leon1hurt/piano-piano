@@ -1,0 +1,62 @@
+{
+  "id": "b1/64-stadtleben",
+  "title": "Жизнь в городе",
+  "titleDe": "Leben in der Stadt",
+  "emoji": "🏙️",
+  "talk": {"role": "Elena, журналистка, которая делает опрос жителей для городской газеты", "scene": "Елена останавливает тебя на улице и спрашивает о жизни в городе.", "tasks": ["расскажи, что изменилось в районе: … ist gebaut / renoviert worden", "назови проблемы района: Verkehr, Lärm, Sicherheit …", "скажи, что нужно сделать: … muss gebaut / verbessert werden"]},
+  "grammar": {
+    "title": "Пассив в прошлом: ist gebaut worden",
+    "text": [
+      "Пассив в Perfekt: sein + Partizip II + worden (не geworden!): Die Brücke ist renoviert worden. — Мост отремонтировали.",
+      "Пассив в Präteritum: wurde + Partizip II: Die Brücke wurde 1990 gebaut. В письме и новостях чаще Präteritum, в разговоре — Perfekt.",
+      "С модальными: модальный + Partizip II + werden в конце: Der Müll muss getrennt werden. Hier darf nicht geparkt werden. В прошлом: Die Straße musste gesperrt werden."
+    ],
+    "table": {
+      "head": ["Время", "Пример", "Перевод"],
+      "rows": [
+        ["Präsens", "Die Straße wird gebaut.", "Улицу строят."],
+        ["Präteritum", "Die Straße wurde gebaut.", "Улицу построили."],
+        ["Perfekt", "Die Straße ist gebaut worden.", "Улицу построили."],
+        ["с модальным", "Die Straße muss gebaut werden.", "Улицу нужно построить."]
+      ]
+    },
+    "drills": [
+      {"q": "Der Bahnhof ist letztes Jahr renoviert ___.", "a": "worden", "opts": ["worden", "geworden", "werden", "wird"], "ru": "Вокзал отремонтировали в прошлом году.", "hint": "пассив Perfekt"},
+      {"q": "Die Brücke ___ 1990 gebaut.", "a": "wurde", "opts": ["wurde", "würde", "hat", "habe"], "ru": "Мост построили в 1990 году.", "hint": "пассив Präteritum"},
+      {"q": "Hier darf nicht geparkt ___.", "a": "werden", "opts": ["werden", "worden", "wird", "geworden"], "ru": "Здесь нельзя парковаться.", "hint": "модальный + Partizip II + …"},
+      {"q": "Die neuen Radwege ___ im Sommer eröffnet worden.", "a": "sind", "opts": ["sind", "haben", "ist", "werden"], "ru": "Новые велодорожки открыли летом.", "hint": "мн. ч., Perfekt — с sein"},
+      {"q": "Der Müll muss jeden Dienstag abgeholt ___.", "a": "werden", "opts": ["werden", "worden", "wurde", "wird"], "ru": "Мусор нужно вывозить каждый вторник.", "hint": "модальный + Partizip II + …"},
+      {"q": "Das alte Kino ist leider ___ worden.", "a": "abgerissen", "opts": ["abgerissen", "abreißen", "abgerissene", "abriss"], "ru": "Старый кинотеатр, к сожалению, снесли.", "hint": "Partizip II"}
+    ]
+  },
+  "words": [
+    {"de": "der Pendler", "ru": "человек, ездящий на работу издалека", "ex": "Jeden Tag kommen tausende Pendler nach Frankfurt.", "exRu": "Каждый день во Франкфурт приезжают тысячи людей из пригородов."},
+    {"de": "pendeln", "ru": "ездить (на работу) издалека", "ex": "Ich pendle jeden Tag eine Stunde.", "exRu": "Я каждый день еду на работу час."},
+    {"de": "der Stadtrand", "ru": "окраина", "ex": "Wir wohnen am Stadtrand.", "exRu": "Мы живём на окраине."},
+    {"de": "die Sicherheit", "ru": "безопасность", "ex": "Die Sicherheit im Viertel ist besser geworden.", "exRu": "Безопасность в районе улучшилась."},
+    {"de": "die Kriminalität", "ru": "преступность", "ex": "Die Kriminalität ist gesunken.", "exRu": "Преступность снизилась."},
+    {"de": "der Obdachlose", "ru": "бездомный", "ex": "Viele Obdachlose schlafen am Bahnhof.", "exRu": "Многие бездомные ночуют на вокзале."},
+    {"de": "der Radweg", "ru": "велодорожка", "ex": "Es gibt einen neuen Radweg.", "exRu": "Есть новая велодорожка."},
+    {"de": "der E-Roller", "ru": "электросамокат", "ex": "Ich fahre mit dem E-Roller zur Arbeit.", "exRu": "Я езжу на работу на электросамокате."},
+    {"de": "die Fußgängerzone", "ru": "пешеходная зона", "ex": "Die Innenstadt ist eine Fußgängerzone.", "exRu": "Центр — пешеходная зона."},
+    {"de": "die Umweltzone", "ru": "экологическая зона", "ex": "In die Umweltzone dürfen alte Autos nicht.", "exRu": "В экозону старым машинам нельзя."},
+    {"de": "die Stadtverwaltung", "ru": "городская администрация", "ex": "Die Stadtverwaltung hat die Straße gesperrt.", "exRu": "Администрация перекрыла улицу."},
+    {"de": "der Bürger", "ru": "житель, гражданин", "ex": "Die Bürger wollen mehr Grünflächen.", "exRu": "Жители хотят больше зелени."},
+    {"de": "der Wolkenkratzer", "ru": "небоскрёб", "ex": "Frankfurt hat viele Wolkenkratzer.", "exRu": "Во Франкфурте много небоскрёбов."},
+    {"de": "überfüllt", "ru": "переполненный", "ex": "Die U-Bahn ist morgens überfüllt.", "exRu": "Утром метро переполнено."},
+    {"de": "lebenswert", "ru": "удобный для жизни", "ex": "Wien ist eine sehr lebenswerte Stadt.", "exRu": "Вена — очень удобный для жизни город."},
+    {"de": "das Nachtleben", "ru": "ночная жизнь", "ex": "Berlin ist für sein Nachtleben bekannt.", "exRu": "Берлин известен своей ночной жизнью."},
+    {"de": "der Bürgersteig", "ru": "тротуар", "ex": "Die Autos parken auf dem Bürgersteig.", "exRu": "Машины паркуются на тротуаре."},
+    {"de": "die Infrastruktur", "ru": "инфраструктура", "ex": "Die Infrastruktur muss verbessert werden.", "exRu": "Инфраструктуру нужно улучшить."},
+    {"de": "die Stadtplanung", "ru": "градостроительство", "ex": "Sie arbeitet in der Stadtplanung.", "exRu": "Она работает в градостроительстве."},
+    {"de": "abreißen", "ru": "сносить", "ex": "Das alte Haus wird abgerissen.", "exRu": "Старый дом сносят."},
+    {"de": "sanieren", "ru": "ремонтировать, реконструировать", "ex": "Die Schule wurde saniert.", "exRu": "Школу отремонтировали."},
+    {"de": "der öffentliche Nahverkehr", "ru": "общественный транспорт", "ex": "Der öffentliche Nahverkehr ist hier gut.", "exRu": "Общественный транспорт здесь хороший."},
+    {"de": "die Grünfläche", "ru": "зелёная зона", "ex": "Im Viertel fehlen Grünflächen.", "exRu": "В районе не хватает зелёных зон."},
+    {"de": "der Stau", "ru": "пробка", "ex": "Wir standen eine Stunde im Stau.", "exRu": "Мы час простояли в пробке."},
+    {"de": "die Großstadt", "ru": "большой город", "ex": "Ich lebe gern in der Großstadt.", "exRu": "Мне нравится жить в большом городе."},
+    {"de": "sperren", "ru": "перекрывать", "ex": "Die Straße ist gesperrt.", "exRu": "Улица перекрыта."},
+    {"de": "anonym", "ru": "анонимный, безликий", "ex": "In der Großstadt lebt man oft anonym.", "exRu": "В большом городе люди часто живут незаметно друг для друга."},
+    {"de": "die Metropole", "ru": "мегаполис", "ex": "Berlin ist eine Metropole.", "exRu": "Берлин — мегаполис."}
+  ]
+}

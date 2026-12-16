@@ -1,0 +1,65 @@
+{
+  "id": "b1/66-nachbarn",
+  "title": "Соседи",
+  "titleDe": "Nachbarn",
+  "emoji": "🏢",
+  "talk": {"role": "Frau Krause, пожилая соседка с третьего этажа", "scene": "Соседка жалуется на шум, а ты хочешь договориться по-хорошему.", "tasks": ["извинись и объясни: Als … / Während … / Nachdem …", "предложи правила: Nachtruhe, Hof, Fahrräder im Treppenhaus", "попроси о помощи: забрать посылку, полить цветы, пока тебя нет"]},
+  "grammar": {
+    "title": "Когда? als, wenn, während, bevor, nachdem, bis",
+    "text": [
+      "als — «когда» для одного события в прошлом: Als ich einzog, war die Wohnung leer. wenn — для повторяющегося (immer wenn) или для настоящего и будущего: Wenn die Nachbarn feiern, kann ich nicht schlafen.",
+      "während — «пока, в то время как»; bevor — «прежде чем»; nachdem — «после того как» (обычно с Plusquamperfekt); seitdem — «с тех пор как»; bis — «пока не».",
+      "Во всех этих придаточных глагол в конце. Если придаточное стоит первым, главное начинается с глагола: Bevor ich gehe, rufe ich dich an."
+    ],
+    "table": {
+      "head": ["Союз", "Значение", "Пример"],
+      "rows": [
+        ["als", "когда (один раз в прошлом)", "Als ich klein war, …"],
+        ["wenn", "когда (всегда, в будущем)", "Wenn es laut ist, …"],
+        ["während", "пока", "Während ich koche, …"],
+        ["bevor", "прежде чем", "Bevor du gehst, …"],
+        ["nachdem", "после того как", "Nachdem er umgezogen war, …"],
+        ["seitdem", "с тех пор как", "Seitdem wir hier wohnen, …"],
+        ["bis", "пока не", "Warte, bis ich komme."]
+      ]
+    },
+    "drills": [
+      {"q": "___ ich hier einzog, war die Wohnung leer.", "a": "Als", "opts": ["Als", "Wenn", "Bis", "Seitdem"], "ru": "Когда я сюда въехал, квартира была пустой.", "hint": "один раз в прошлом"},
+      {"q": "Immer ___ die Nachbarn feiern, kann ich nicht schlafen.", "a": "wenn", "opts": ["wenn", "als", "bis", "bevor"], "ru": "Каждый раз, когда соседи празднуют, я не могу спать.", "hint": "повторяется"},
+      {"q": "___ du gehst, mach bitte das Licht aus.", "a": "Bevor", "opts": ["Bevor", "Nachdem", "Als", "Seitdem"], "ru": "Прежде чем уйти, выключи, пожалуйста, свет.", "hint": "«прежде чем»"},
+      {"q": "___ wir hier wohnen, haben wir keine Ruhe mehr.", "a": "Seitdem", "opts": ["Seitdem", "Bis", "Als", "Bevor"], "ru": "С тех пор как мы здесь живём, у нас нет покоя.", "hint": "«с тех пор как»"},
+      {"q": "Warte bitte, ___ der Hausmeister kommt.", "a": "bis", "opts": ["bis", "seitdem", "als", "nachdem"], "ru": "Подожди, пожалуйста, пока не придёт завхоз.", "hint": "«пока не»"},
+      {"q": "___ er den Schlüssel gefunden hatte, öffnete er die Tür.", "a": "Nachdem", "opts": ["Nachdem", "Bevor", "Bis", "Seitdem"], "ru": "Найдя ключ, он открыл дверь.", "hint": "«после того как» + Plusquamperfekt"}
+    ]
+  },
+  "words": [
+    {"de": "die Nachbarschaft", "ru": "соседи; соседство", "ex": "Wir haben eine nette Nachbarschaft.", "exRu": "У нас приятные соседи."},
+    {"de": "das Mehrfamilienhaus", "ru": "многоквартирный дом", "ex": "Wir wohnen in einem Mehrfamilienhaus.", "exRu": "Мы живём в многоквартирном доме."},
+    {"de": "die Hausverwaltung", "ru": "управляющая компания", "ex": "Ruf die Hausverwaltung an!", "exRu": "Позвони в управляющую компанию!"},
+    {"de": "die Eigentümerversammlung", "ru": "собрание собственников", "ex": "Heute Abend ist Eigentümerversammlung.", "exRu": "Сегодня вечером собрание собственников."},
+    {"de": "das Treppenhaus", "ru": "подъезд, лестница", "ex": "Keine Fahrräder im Treppenhaus!", "exRu": "Никаких велосипедов в подъезде!"},
+    {"de": "die Klingel", "ru": "звонок (дверной)", "ex": "Die Klingel funktioniert nicht.", "exRu": "Звонок не работает."},
+    {"de": "klopfen", "ru": "стучать", "ex": "Klopf bitte, bevor du reinkommst!", "exRu": "Стучи, пожалуйста, прежде чем войти!"},
+    {"de": "die Ruhestörung", "ru": "нарушение тишины", "ex": "Die Polizei kam wegen Ruhestörung.", "exRu": "Полиция приехала из-за шума."},
+    {"de": "die Nachtruhe", "ru": "ночная тишина", "ex": "Ab 22 Uhr ist Nachtruhe.", "exRu": "С 22 часов ночная тишина."},
+    {"de": "der Hof", "ru": "двор", "ex": "Die Kinder spielen im Hof.", "exRu": "Дети играют во дворе."},
+    {"de": "die Wäsche aufhängen", "ru": "развешивать бельё", "ex": "Ich hänge die Wäsche auf dem Balkon auf.", "exRu": "Я развешиваю бельё на балконе."},
+    {"de": "gießen", "ru": "поливать", "ex": "Kannst du meine Blumen gießen?", "exRu": "Можешь полить мои цветы?"},
+    {"de": "der Wasserschaden", "ru": "протечка, ущерб от воды", "ex": "Wir haben einen Wasserschaden im Bad.", "exRu": "У нас протечка в ванной."},
+    {"de": "der Klempner", "ru": "сантехник", "ex": "Der Klempner kommt morgen.", "exRu": "Сантехник придёт завтра."},
+    {"de": "die Renovierung", "ru": "ремонт", "ex": "Die Renovierung dauert drei Monate.", "exRu": "Ремонт длится три месяца."},
+    {"de": "die Bohrmaschine", "ru": "дрель", "ex": "Der Nachbar bohrt am Sonntag mit der Bohrmaschine!", "exRu": "Сосед сверлит дрелью в воскресенье!"},
+    {"de": "das Paket annehmen", "ru": "принять посылку", "ex": "Kannst du mein Paket annehmen?", "exRu": "Можешь принять мою посылку?"},
+    {"de": "das Namensschild", "ru": "табличка с фамилией", "ex": "Das Namensschild fehlt an der Tür.", "exRu": "На двери нет таблички с фамилией."},
+    {"de": "sich streiten", "ru": "ссориться", "ex": "Die Nachbarn streiten sich oft.", "exRu": "Соседи часто ссорятся."},
+    {"de": "der Streitpunkt", "ru": "предмет спора", "ex": "Der Müll ist ein ständiger Streitpunkt.", "exRu": "Мусор — постоянный предмет спора."},
+    {"de": "rücksichtsvoll", "ru": "внимательный к другим", "ex": "Bitte seien Sie rücksichtsvoll.", "exRu": "Пожалуйста, будьте внимательны к другим."},
+    {"de": "die Rücksicht", "ru": "внимание к другим", "ex": "Nimm bitte Rücksicht auf die Nachbarn!", "exRu": "Пожалуйста, считайся с соседями!"},
+    {"de": "der Zettel", "ru": "записка", "ex": "Der Nachbar hat mir einen Zettel geschrieben.", "exRu": "Сосед оставил мне записку."},
+    {"de": "das Erdgeschoss", "ru": "первый этаж", "ex": "Wir wohnen im Erdgeschoss.", "exRu": "Мы живём на первом этаже."},
+    {"de": "der Dachboden", "ru": "чердак", "ex": "Die alten Möbel stehen auf dem Dachboden.", "exRu": "Старая мебель стоит на чердаке."},
+    {"de": "das Nachbarschaftsfest", "ru": "праздник соседей", "ex": "Im Sommer gibt es ein Nachbarschaftsfest.", "exRu": "Летом бывает праздник соседей."},
+    {"de": "der Mitbewohner", "ru": "сосед по квартире", "ex": "Mein Mitbewohner kocht sehr gut.", "exRu": "Мой сосед по квартире очень хорошо готовит."},
+    {"de": "das schwarze Brett", "ru": "доска объявлений", "ex": "Der Zettel hängt am schwarzen Brett.", "exRu": "Записка висит на доске объявлений."}
+  ]
+}

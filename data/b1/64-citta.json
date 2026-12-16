@@ -1,0 +1,62 @@
+{
+  "id": "b1/64-citta",
+  "title": "Жизнь в городе",
+  "titleIt": "La vita in città",
+  "emoji": "🏙️",
+  "talk": {"role": "Элена, журналистка, которая делает опрос жителей для городской газеты", "scene": "Элена останавливает тебя на улице и спрашивает о жизни в городе.", "tasks": ["расскажи, что ты думал о городе до переезда: Pensavo che fosse …", "назови проблемы района: traffico, rumore, sicurezza …", "скажи, чего хочешь от мэрии: Vorrei che il comune …"]},
+  "grammar": {
+    "title": "Pensavo che fosse… — согласование времён",
+    "text": [
+      "Если главный глагол стоит в прошедшем (pensavo, credevo, speravo, volevo) или в condizionale (vorrei, preferirei), после che нужен congiuntivo imperfetto: Pensavo che fosse più facile. Vorrei che tu venissi.",
+      "Формы — как после se: parlassi, prendessi, partissi; особые: fossi, avessi, facessi, dessi, stessi, dicessi.",
+      "Если то действие было ещё раньше — congiuntivo trapassato: avessi / fossi + причастие. Pensavo che fosse già partito. — Я думал, он уже уехал."
+    ],
+    "table": {
+      "head": ["Главная часть", "После che", "Пример"],
+      "rows": [
+        ["Penso (сейчас)", "presente", "Penso che sia caro."],
+        ["Pensavo (раньше)", "imperfetto", "Pensavo che fosse caro."],
+        ["Vorrei", "imperfetto", "Vorrei che tu restassi."],
+        ["Pensavo (ещё раньше)", "trapassato", "Pensavo che fosse già partito."]
+      ]
+    },
+    "drills": [
+      {"q": "Pensavo che Milano ___ più cara.", "a": "fosse", "opts": ["fosse", "sia", "fossero", "fossi"], "ru": "Я думал, Милан дороже.", "hint": "pensavo → congiuntivo imperfetto"},
+      {"q": "Vorrei che il comune ___ più piste ciclabili.", "a": "costruisse", "opts": ["costruisse", "costruisca", "costruisce", "costruirà"], "ru": "Я бы хотел, чтобы мэрия построила больше велодорожек.", "hint": "vorrei → congiuntivo imperfetto"},
+      {"q": "Non sapevo che tu ___ in centro.", "a": "abitassi", "opts": ["abitassi", "abiti", "abitasse", "abitiamo"], "ru": "Я не знал, что ты живёшь в центре.", "hint": "tu, congiuntivo imperfetto"},
+      {"q": "Speravo che ci ___ meno traffico.", "a": "fosse", "opts": ["fosse", "sia", "fossero", "è"], "ru": "Я надеялся, что машин будет меньше.", "hint": "traffico — ед. ч."},
+      {"q": "Credevo che lui si ___ già trasferito.", "a": "fosse", "opts": ["fosse", "sia", "avesse", "fossi"], "ru": "Я думал, он уже переехал.", "hint": "ещё раньше → trapassato с essere"},
+      {"q": "Bisognava che tutti ___ i rifiuti.", "a": "separassero", "opts": ["separassero", "separino", "separano", "separasse"], "ru": "Нужно было, чтобы все сортировали мусор.", "hint": "tutti — мн. ч., прошедшее"}
+    ]
+  },
+  "words": [
+    {"it": "il pendolare", "ru": "человек, ездящий на работу издалека", "ex": "Ogni giorno migliaia di pendolari arrivano a Milano.", "exRu": "Каждый день в Милан приезжают тысячи людей из пригородов."},
+    {"it": "il degrado", "ru": "запустение", "ex": "Il degrado della periferia è un problema.", "exRu": "Запустение окраин — проблема."},
+    {"it": "la sicurezza", "ru": "безопасность", "ex": "La sicurezza nel quartiere è migliorata.", "exRu": "Безопасность в районе улучшилась."},
+    {"it": "la criminalità", "ru": "преступность", "ex": "La criminalità è in calo.", "exRu": "Преступность снижается."},
+    {"it": "il senzatetto", "ru": "бездомный", "ex": "Molti senzatetto dormono in stazione.", "exRu": "Многие бездомные ночуют на вокзале."},
+    {"it": "la pista ciclabile", "ru": "велодорожка", "ex": "Hanno fatto una nuova pista ciclabile.", "exRu": "Сделали новую велодорожку."},
+    {"it": "il monopattino", "ru": "самокат", "ex": "Vado al lavoro in monopattino.", "exRu": "Я езжу на работу на самокате."},
+    {"it": "la zona pedonale", "ru": "пешеходная зона", "ex": "Il centro è zona pedonale.", "exRu": "Центр — пешеходная зона."},
+    {"it": "la ZTL", "ru": "зона ограниченного движения", "ex": "Non entrare nella ZTL con la macchina!", "exRu": "Не въезжай на машине в зону ограниченного движения!"},
+    {"it": "l'inquinamento acustico", "ru": "шумовое загрязнение", "ex": "L'inquinamento acustico disturba il sonno.", "exRu": "Шум мешает спать."},
+    {"it": "il comune", "ru": "мэрия; муниципалитет", "ex": "Il comune ha chiuso la strada.", "exRu": "Мэрия закрыла улицу."},
+    {"it": "il cittadino", "ru": "житель, гражданин", "ex": "I cittadini chiedono più verde.", "exRu": "Жители просят больше зелени."},
+    {"it": "il servizio pubblico", "ru": "общественная услуга", "ex": "Il servizio pubblico funziona male.", "exRu": "Общественные службы работают плохо."},
+    {"it": "il cantiere", "ru": "стройка", "ex": "Sotto casa c'è un cantiere.", "exRu": "Под окнами стройка."},
+    {"it": "la riqualificazione", "ru": "реконструкция, благоустройство", "ex": "La riqualificazione del porto è finita.", "exRu": "Реконструкция порта закончена."},
+    {"it": "il grattacielo", "ru": "небоскрёб", "ex": "Milano ha sempre più grattacieli.", "exRu": "В Милане всё больше небоскрёбов."},
+    {"it": "sovraffollato", "ru": "переполненный", "ex": "La metro è sovraffollata.", "exRu": "Метро переполнено."},
+    {"it": "vivibile", "ru": "удобный для жизни", "ex": "È una città molto vivibile.", "exRu": "Это очень удобный для жизни город."},
+    {"it": "la movida", "ru": "ночная жизнь", "ex": "La movida è nel quartiere Navigli.", "exRu": "Ночная жизнь — в районе Навильи."},
+    {"it": "il marciapiede", "ru": "тротуар", "ex": "Le auto parcheggiano sul marciapiede.", "exRu": "Машины паркуются на тротуаре."},
+    {"it": "l'urbanistica", "ru": "градостроительство", "ex": "Studia urbanistica al Politecnico.", "exRu": "Она изучает градостроительство в Политехническом."},
+    {"it": "il verde pubblico", "ru": "городская зелень", "ex": "Mancano spazi di verde pubblico.", "exRu": "Не хватает зелёных зон."},
+    {"it": "la viabilità", "ru": "дорожное движение, проезд", "ex": "La viabilità è un disastro.", "exRu": "Движение на дорогах — катастрофа."},
+    {"it": "l'ingorgo", "ru": "пробка", "ex": "Siamo rimasti nell'ingorgo un'ora.", "exRu": "Мы простояли в пробке час."},
+    {"it": "abitabile", "ru": "пригодный для жизни", "ex": "La casa non è abitabile.", "exRu": "Дом непригоден для жизни."},
+    {"it": "i lavori in corso", "ru": "ведутся работы", "ex": "La strada è chiusa per lavori in corso.", "exRu": "Улица закрыта: ведутся работы."},
+    {"it": "la metropoli", "ru": "мегаполис", "ex": "Roma è una metropoli.", "exRu": "Рим — мегаполис."},
+    {"it": "lo spazio verde", "ru": "зелёная зона", "ex": "Il quartiere ha pochi spazi verdi.", "exRu": "В районе мало зелёных зон."}
+  ]
+}
