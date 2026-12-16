@@ -4,7 +4,7 @@
 // 2) показывает напоминания (push-уведомления), даже когда приложение закрыто.
 
 // ВАЖНО: при каждом изменении файлов увеличивай версию — иначе iPhone покажет старую.
-const VERSION = 'v78';
+const VERSION = 'v79';
 const CACHE = `piano-piano-${VERSION}`;
 
 const FILES = [
@@ -177,6 +177,10 @@ const FILES = [
   'data/b2/88-animali.json',
   'data/b2/89-sport-societa.json',
   'data/b2/90-lingue-dialetti.json',
+  'data/b2/91-energia-clima.json',
+  'data/b2/92-benessere-digitale.json',
+  'data/b2/93-musica.json',
+  'data/b2/94-europa.json',
   // Немецкий (data/de/)
   'data/de/levels.json',
   'data/de/plurals.json',
@@ -283,6 +287,10 @@ const FILES = [
   'data/de/b2/88-tierschutz.json',
   'data/de/b2/89-sport-gesellschaft.json',
   'data/de/b2/90-sprachen-dialekte.json',
+  'data/de/b2/91-energie-klima.json',
+  'data/de/b2/92-digital-detox.json',
+  'data/de/b2/93-musik.json',
+  'data/de/b2/94-europa.json',
 ];
 
 // Какой язык учим — из адреса sw.js?lang=de (его передаёт app.js).

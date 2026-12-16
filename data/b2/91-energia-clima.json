@@ -1,0 +1,63 @@
+{
+  "id": "b2/91-energia-clima",
+  "title": "Энергия и климат",
+  "titleIt": "Energia e clima",
+  "emoji": "⚡",
+  "talk": {"role": "Элена, инженер по возобновляемой энергетике из Бари", "scene": "Ты думаешь поставить солнечные панели и спрашиваешь её совета.", "tasks": ["удивись цифрам: Costa meno di quanto pensassi! / È più complicato di quanto sembri", "спроси о вариантах: fotovoltaico, pompa di calore, cappotto termico", "обсудите, кто должен платить за переход на чистую энергию"]},
+  "grammar": {
+    "title": "Più difficile di quanto pensassi — сравнение с congiuntivo",
+    "text": [
+      "Чтобы сравнить реальность с ожиданиями («чем я думал», «чем кажется»), итальянцы говорят più / meno … di quanto + congiuntivo: È più difficile di quanto pensassi (сложнее, чем я думал). Costa meno di quanto si creda.",
+      "После di quanto часто стоит «лишнее» non — оно ничего не отрицает, просто звучит изящнее: È più grave di quanto non dica il governo. Время — по согласованию: сейчас → presente (sembri, si creda), в прошлом → imperfetto или trapassato (pensassi, avessimo sperato).",
+      "Не путай с простым сравнением: più di + существительное или число (più del necessario, più di cento euro) и più che между двумя глаголами или прилагательными: È più facile parlarne che farlo."
+    ],
+    "table": {
+      "head": ["Конструкция", "Когда", "Пример"],
+      "rows": [
+        ["più / meno … di quanto + cong.", "сравнение с ожиданием", "È più caro di quanto pensassi."],
+        ["… di quanto non + cong.", "то же, изящнее", "Più grave di quanto non sembri."],
+        ["meglio / peggio di quanto", "лучше / хуже, чем", "È andata meglio di quanto sperassimo."],
+        ["più di + сущ. / число", "больше чего-то", "più del necessario"],
+        ["più … che + глагол / прил.", "два действия", "più facile dirlo che farlo"]
+      ]
+    },
+    "drills": [
+      {"q": "Il clima cambia più in fretta di quanto ___.", "a": "pensassimo", "opts": ["pensassimo", "pensare", "pensato", "penseremo"], "ru": "Климат меняется быстрее, чем мы думали.", "hint": "di quanto + cong. imperfetto"},
+      {"q": "L'energia solare costa meno di quanto si ___.", "a": "creda", "opts": ["creda", "credere", "creduto", "credendo"], "ru": "Солнечная энергия стоит дешевле, чем принято думать.", "hint": "di quanto + cong. presente"},
+      {"q": "La situazione è più grave di quanto non ___ il governo.", "a": "dica", "opts": ["dica", "dire", "detto", "dicendo"], "ru": "Ситуация серьёзнее, чем говорит правительство.", "hint": "di quanto non + congiuntivo"},
+      {"q": "Consumiamo più energia ___ necessario.", "a": "del", "opts": ["del", "che", "di quanto", "come"], "ru": "Мы потребляем больше энергии, чем нужно.", "hint": "più di + il necessario"},
+      {"q": "È più facile parlarne ___ farlo.", "a": "che", "opts": ["che", "di", "del", "quanto"], "ru": "Об этом проще говорить, чем делать.", "hint": "два глагола → che"},
+      {"q": "Il progetto è andato meglio di quanto ___ sperato.", "a": "avessimo", "opts": ["avessimo", "avere", "aver", "avendo"], "ru": "Проект прошёл лучше, чем мы надеялись.", "hint": "trapassato: avessimo + participio"}
+    ]
+  },
+  "words": [
+    {"it": "le fonti fossili", "ru": "ископаемые источники энергии", "ex": "Dobbiamo abbandonare le fonti fossili.", "exRu": "Нам нужно отказаться от ископаемого топлива."},
+    {"it": "il carbone", "ru": "уголь", "ex": "La centrale a carbone chiuderà.", "exRu": "Угольную электростанцию закроют."},
+    {"it": "il petrolio", "ru": "нефть", "ex": "Il prezzo del petrolio è salito.", "exRu": "Цена на нефть выросла."},
+    {"it": "il gas naturale", "ru": "природный газ", "ex": "L'Italia importa molto gas naturale.", "exRu": "Италия импортирует много природного газа."},
+    {"it": "l'energia eolica", "ru": "энергия ветра", "ex": "L'energia eolica cresce in Puglia.", "exRu": "Ветроэнергетика растёт в Апулии."},
+    {"it": "la pala eolica", "ru": "ветряк, лопасть ветрогенератора", "ex": "Sulle colline ci sono decine di pale eoliche.", "exRu": "На холмах десятки ветряков."},
+    {"it": "l'energia solare", "ru": "солнечная энергия", "ex": "L'energia solare è sempre più economica.", "exRu": "Солнечная энергия всё дешевле."},
+    {"it": "l'impianto fotovoltaico", "ru": "солнечная электростанция (на доме)", "ex": "Abbiamo installato un impianto fotovoltaico.", "exRu": "Мы поставили солнечные панели."},
+    {"it": "l'energia nucleare", "ru": "атомная энергия", "ex": "Sull'energia nucleare il paese è diviso.", "exRu": "По атомной энергетике страна расколота."},
+    {"it": "la centrale nucleare", "ru": "атомная станция", "ex": "In Italia non ci sono centrali nucleari attive.", "exRu": "В Италии нет действующих АЭС."},
+    {"it": "le scorie", "ru": "отходы (радиоактивные)", "ex": "Dove mettiamo le scorie?", "exRu": "Куда девать отходы?"},
+    {"it": "la diga", "ru": "плотина", "ex": "La diga produce energia idroelettrica.", "exRu": "Плотина производит гидроэнергию."},
+    {"it": "l'efficienza energetica", "ru": "энергоэффективность", "ex": "L'efficienza energetica fa risparmiare.", "exRu": "Энергоэффективность помогает экономить."},
+    {"it": "il risparmio energetico", "ru": "энергосбережение", "ex": "Le lampadine LED aiutano il risparmio energetico.", "exRu": "Светодиодные лампы помогают экономить энергию."},
+    {"it": "la bolletta della luce", "ru": "счёт за электричество", "ex": "La bolletta della luce è raddoppiata.", "exRu": "Счёт за свет удвоился."},
+    {"it": "il cappotto termico", "ru": "утепление фасада", "ex": "Con il cappotto termico la casa resta calda.", "exRu": "С утеплённым фасадом дом остаётся тёплым."},
+    {"it": "la pompa di calore", "ru": "тепловой насос", "ex": "Abbiamo sostituito la caldaia con una pompa di calore.", "exRu": "Мы заменили котёл тепловым насосом."},
+    {"it": "la transizione ecologica", "ru": "экологический переход", "ex": "La transizione ecologica costa, ma conviene.", "exRu": "Экологический переход стоит денег, но выгоден."},
+    {"it": "la decarbonizzazione", "ru": "декарбонизация", "ex": "La decarbonizzazione richiede decenni.", "exRu": "Декарбонизация займёт десятилетия."},
+    {"it": "l'anidride carbonica", "ru": "углекислый газ", "ex": "Le auto emettono anidride carbonica.", "exRu": "Машины выбрасывают углекислый газ."},
+    {"it": "l'evento estremo", "ru": "экстремальное погодное явление", "ex": "Gli eventi estremi sono sempre più frequenti.", "exRu": "Экстремальная погода случается всё чаще."},
+    {"it": "lo scioglimento dei ghiacciai", "ru": "таяние ледников", "ex": "Lo scioglimento dei ghiacciai è visibile sulle Alpi.", "exRu": "Таяние ледников видно в Альпах."},
+    {"it": "il livello del mare", "ru": "уровень моря", "ex": "Il livello del mare minaccia Venezia.", "exRu": "Уровень моря угрожает Венеции."},
+    {"it": "la neutralità climatica", "ru": "климатическая нейтральность", "ex": "L'obiettivo è la neutralità climatica nel 2050.", "exRu": "Цель — климатическая нейтральность к 2050 году."},
+    {"it": "la comunità energetica", "ru": "энергетическое сообщество", "ex": "Il paese ha creato una comunità energetica.", "exRu": "Деревня создала энергетическое сообщество."},
+    {"it": "la rete elettrica", "ru": "электросеть", "ex": "La rete elettrica deve essere modernizzata.", "exRu": "Электросеть нужно модернизировать."},
+    {"it": "il blackout", "ru": "отключение электричества", "ex": "Durante il blackout eravamo al buio.", "exRu": "Во время отключения мы сидели в темноте."},
+    {"it": "la crisi energetica", "ru": "энергетический кризис", "ex": "La crisi energetica ha colpito le imprese.", "exRu": "Энергетический кризис ударил по предприятиям."}
+  ]
+}

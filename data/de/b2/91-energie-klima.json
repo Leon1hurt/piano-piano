@@ -1,0 +1,63 @@
+{
+  "id": "b2/91-energie-klima",
+  "title": "Энергия и климат",
+  "titleDe": "Energie und Klima",
+  "emoji": "⚡",
+  "talk": {"role": "Frau Lange, энергоконсультант из Фрайбурга", "scene": "Ты думаешь поставить солнечные панели и спрашиваешь её совета.", "tasks": ["опиши свои ошибки: Ich heize, ohne nachzudenken / Statt zu sparen, …", "спроси о вариантах: Photovoltaik, Wärmepumpe, Wärmedämmung", "обсудите, кто должен платить за энергетический переход"]},
+  "grammar": {
+    "title": "Ohne zu fragen, statt zu sparen — ohne / statt … zu",
+    "text": [
+      "Ohne … zu + инфинитив значит «не делая чего-то»: Er heizt den ganzen Tag, ohne an die Rechnung zu denken (не думая о счёте). Statt (anstatt) … zu — «вместо того чтобы»: Statt Energie zu sparen, kaufen viele neue Geräte.",
+      "Эти обороты работают, только если подлежащее одно и то же. Если подлежащие разные, нужен союз ohne dass / (an)statt dass с глаголом в конце: Die Preise stiegen, ohne dass die Regierung etwas tat. Anstatt dass wir sparen, verbrauchen wir mehr.",
+      "У отделяемых глаголов zu встаёт внутрь: ohne das Licht auszuschalten. Сравни с um … zu (цель, «чтобы»), который мы уже знаем: Um Strom zu sparen, schalte ich das Licht aus."
+    ],
+    "table": {
+      "head": ["Конструкция", "Значение", "Пример"],
+      "rows": [
+        ["ohne … zu + Inf.", "не делая", "Er ging, ohne das Licht auszuschalten."],
+        ["(an)statt … zu + Inf.", "вместо того чтобы", "Statt zu sparen, kauft er mehr."],
+        ["ohne dass + глагол в конце", "без того чтобы (разные лица)", "…, ohne dass jemand es merkte."],
+        ["(an)statt dass", "вместо того чтобы (разные лица)", "Anstatt dass er hilft, schaut er zu."],
+        ["um … zu", "чтобы (цель)", "Um zu sparen, heize ich weniger."]
+      ]
+    },
+    "drills": [
+      {"q": "Er heizt den ganzen Tag, ohne an die Rechnung ___ denken.", "a": "zu", "opts": ["zu", "um", "zum", "an"], "ru": "Он топит весь день, не думая о счёте.", "hint": "ohne … zu"},
+      {"q": "___ Energie zu sparen, kaufen viele neue Geräte.", "a": "Statt", "opts": ["Statt", "Ohne", "Um", "Damit"], "ru": "Вместо того чтобы экономить энергию, многие покупают новые приборы.", "hint": "вместо того чтобы"},
+      {"q": "Die Preise stiegen, ohne ___ die Regierung etwas tat.", "a": "dass", "opts": ["dass", "zu", "um", "ob"], "ru": "Цены росли, а правительство ничего не делало.", "hint": "разные подлежащие"},
+      {"q": "Wir sollten Solaranlagen bauen, statt Kohle zu ___.", "a": "verbrennen", "opts": ["verbrennen", "verbrannt", "verbrennt", "verbrennend"], "ru": "Нам стоит строить солнечные станции, а не сжигать уголь.", "hint": "zu + инфинитив"},
+      {"q": "Anstatt ___ wir Strom sparen, verbrauchen wir immer mehr.", "a": "dass", "opts": ["dass", "zu", "um", "ob"], "ru": "Вместо того чтобы экономить электричество, мы потребляем всё больше.", "hint": "anstatt dass + глагол в конце"},
+      {"q": "Er hat das Licht angelassen, ohne es ___.", "a": "zu merken", "opts": ["zu merken", "merken", "gemerkt", "zu gemerkt"], "ru": "Он оставил свет включённым и не заметил этого.", "hint": "ohne … zu + инфинитив"}
+    ]
+  },
+  "words": [
+    {"de": "die fossilen Brennstoffe", "ru": "ископаемое топливо", "ex": "Wir müssen weg von fossilen Brennstoffen.", "exRu": "Нам нужно уйти от ископаемого топлива."},
+    {"de": "die Kohle", "ru": "уголь", "ex": "Das Kohlekraftwerk wird geschlossen.", "exRu": "Угольную электростанцию закроют."},
+    {"de": "das Erdöl", "ru": "нефть", "ex": "Der Preis für Erdöl ist gestiegen.", "exRu": "Цена на нефть выросла."},
+    {"de": "das Erdgas", "ru": "природный газ", "ex": "Deutschland importiert viel Erdgas.", "exRu": "Германия импортирует много газа."},
+    {"de": "die Windkraft", "ru": "энергия ветра", "ex": "Die Windkraft wächst im Norden.", "exRu": "Ветроэнергетика растёт на севере."},
+    {"de": "die Solarenergie", "ru": "солнечная энергия", "ex": "Solarenergie wird immer billiger.", "exRu": "Солнечная энергия всё дешевле."},
+    {"de": "die Photovoltaik", "ru": "фотовольтаика, солнечные панели", "ex": "Wir haben Photovoltaik auf dem Dach.", "exRu": "У нас на крыше солнечные панели."},
+    {"de": "die Atomkraft", "ru": "атомная энергия", "ex": "Deutschland ist aus der Atomkraft ausgestiegen.", "exRu": "Германия отказалась от атомной энергии."},
+    {"de": "das Atomkraftwerk", "ru": "атомная станция", "ex": "Das letzte Atomkraftwerk ging 2023 vom Netz.", "exRu": "Последняя АЭС отключилась в 2023 году."},
+    {"de": "der Atommüll", "ru": "ядерные отходы", "ex": "Wohin mit dem Atommüll?", "exRu": "Куда девать ядерные отходы?"},
+    {"de": "die Wasserkraft", "ru": "гидроэнергия", "ex": "Österreich nutzt viel Wasserkraft.", "exRu": "Австрия использует много гидроэнергии."},
+    {"de": "der Staudamm", "ru": "плотина", "ex": "Der Staudamm erzeugt Strom.", "exRu": "Плотина вырабатывает электричество."},
+    {"de": "die Energieeffizienz", "ru": "энергоэффективность", "ex": "Energieeffizienz spart Geld.", "exRu": "Энергоэффективность экономит деньги."},
+    {"de": "die Stromrechnung", "ru": "счёт за электричество", "ex": "Die Stromrechnung hat sich verdoppelt.", "exRu": "Счёт за свет удвоился."},
+    {"de": "die Wärmedämmung", "ru": "теплоизоляция", "ex": "Mit guter Wärmedämmung bleibt das Haus warm.", "exRu": "С хорошей теплоизоляцией дом остаётся тёплым."},
+    {"de": "die Wärmepumpe", "ru": "тепловой насос", "ex": "Wir haben die Ölheizung durch eine Wärmepumpe ersetzt.", "exRu": "Мы заменили масляное отопление тепловым насосом."},
+    {"de": "die Energiewende", "ru": "энергетический переход", "ex": "Die Energiewende kostet viel, lohnt sich aber.", "exRu": "Энергопереход стоит дорого, но окупается."},
+    {"de": "die Klimaneutralität", "ru": "климатическая нейтральность", "ex": "Ziel ist Klimaneutralität bis 2045.", "exRu": "Цель — климатическая нейтральность к 2045 году."},
+    {"de": "das Kohlendioxid", "ru": "углекислый газ", "ex": "Autos stoßen Kohlendioxid aus.", "exRu": "Машины выбрасывают углекислый газ."},
+    {"de": "das Hochwasser", "ru": "наводнение", "ex": "Das Hochwasser zerstörte ganze Dörfer.", "exRu": "Наводнение разрушило целые деревни."},
+    {"de": "das Extremwetter", "ru": "экстремальная погода", "ex": "Extremwetter wird häufiger.", "exRu": "Экстремальная погода случается чаще."},
+    {"de": "die Gletscherschmelze", "ru": "таяние ледников", "ex": "Die Gletscherschmelze ist in den Alpen sichtbar.", "exRu": "Таяние ледников видно в Альпах."},
+    {"de": "der Meeresspiegel", "ru": "уровень моря", "ex": "Der Meeresspiegel steigt.", "exRu": "Уровень моря поднимается."},
+    {"de": "das Stromnetz", "ru": "электросеть", "ex": "Das Stromnetz muss ausgebaut werden.", "exRu": "Электросеть нужно расширять."},
+    {"de": "der Stromausfall", "ru": "отключение электричества", "ex": "Beim Stromausfall saßen wir im Dunkeln.", "exRu": "При отключении света мы сидели в темноте."},
+    {"de": "die Energiekrise", "ru": "энергетический кризис", "ex": "Die Energiekrise traf viele Firmen.", "exRu": "Энергетический кризис ударил по многим фирмам."},
+    {"de": "der Klimaleugner", "ru": "отрицающий изменение климата", "ex": "Klimaleugner ignorieren die Daten.", "exRu": "Отрицатели изменения климата игнорируют данные."},
+    {"de": "das Pariser Abkommen", "ru": "Парижское соглашение", "ex": "Das Pariser Abkommen begrenzt die Erwärmung.", "exRu": "Парижское соглашение ограничивает потепление."}
+  ]
+}

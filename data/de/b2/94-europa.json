@@ -1,0 +1,63 @@
+{
+  "id": "b2/94-europa",
+  "title": "Европейский союз",
+  "titleDe": "Die Europäische Union",
+  "emoji": "🇪🇺",
+  "talk": {"role": "Lena, стажёр в Европарламенте в Брюсселе", "scene": "Она рассказывает о своей работе, а ты расспрашиваешь.", "tasks": ["перескажи, что сказали на заседании: Er fragte, ob… / Sie sagte, man solle…", "спроси, как принимаются решения: Richtlinien, Veto, Einstimmigkeit", "обсудите плюсы и минусы ЕС: Schengen, Euro, Erasmus"]},
+  "grammar": {
+    "title": "Sie fragte, ob… / Er sagte, ich solle… — косвенные вопросы и просьбы",
+    "text": [
+      "Вопрос «да / нет» в косвенной речи вводят через ob, вопрос со словом — через это слово (wo, wann, wer), глагол уходит в конец: «Kommst du mit?» → Sie fragte, ob ich mitkomme. «Wo ist das Parlament?» → Er wollte wissen, wo das Parlament ist. В новостях и официальной речи — Konjunktiv I: …, wann die Sitzung beginne.",
+      "Просьбу или приказ передают через sollen (в официальной речи — solle): «Unterschreiben Sie!» → Er sagte, ich solle unterschreiben. Вежливую просьбу — через möge. Другой путь — глагол + zu-инфинитив: Er bat mich, zu warten. Die Kommission forderte die Staaten auf, die Regeln einzuhalten.",
+      "Как и в русском, меняются лица и слова времени: «Ich wähle morgen» → Sie sagte, sie wähle am nächsten Tag. heute → an diesem Tag, hier → dort."
+    ],
+    "table": {
+      "head": ["Прямая речь", "Косвенная речь", "Правило"],
+      "rows": [
+        ["«Kommst du?»", "Sie fragte, ob ich komme.", "вопрос да/нет → ob"],
+        ["«Wann beginnt es?»", "Er fragte, wann es beginne.", "вопрос со словом"],
+        ["«Warten Sie!»", "Er sagte, ich solle warten.", "приказ → sollen"],
+        ["«Bitte warte!»", "Sie bat mich, zu warten.", "bitten + zu-Inf."],
+        ["morgen / hier", "am nächsten Tag / dort", "время и место"]
+      ]
+    },
+    "drills": [
+      {"q": "«Kommst du mit nach Brüssel?» → Sie fragte, ___ ich mit nach Brüssel komme.", "a": "ob", "opts": ["ob", "dass", "wenn", "was"], "ru": "Она спросила, поеду ли я с ней в Брюссель.", "hint": "вопрос да/нет"},
+      {"q": "«Unterschreiben Sie bitte!» → Er sagte, ich ___ unterschreiben.", "a": "solle", "opts": ["solle", "sollen", "sollst", "gesollt"], "ru": "Он сказал, чтобы я подписал.", "hint": "приказ → sollen (Konjunktiv I)"},
+      {"q": "«Wann beginnt die Sitzung?» → Der Journalist fragte, wann die Sitzung ___.", "a": "beginne", "opts": ["beginne", "beginnen", "begonnen", "zu beginnen"], "ru": "Журналист спросил, когда начнётся заседание.", "hint": "Konjunktiv I, 3-е лицо"},
+      {"q": "Die Kommission forderte die Staaten auf, die Regeln ___.", "a": "einzuhalten", "opts": ["einzuhalten", "zu einhalten", "einhalten", "eingehalten"], "ru": "Комиссия призвала государства соблюдать правила.", "hint": "zu внутри отделяемого глагола"},
+      {"q": "«Ich wähle morgen.» → Sie sagte, sie wähle ___.", "a": "am nächsten Tag", "opts": ["am nächsten Tag", "gestern", "heute", "jetzt"], "ru": "Она сказала, что будет голосовать на следующий день.", "hint": "morgen → …"},
+      {"q": "Der Tourist wollte wissen, ___ das Parlament ist.", "a": "wo", "opts": ["wo", "ob", "dass", "was"], "ru": "Турист хотел знать, где находится Парламент.", "hint": "вопрос со словом «где»"}
+    ]
+  },
+  "words": [
+    {"de": "die Europäische Union", "ru": "Европейский союз", "ex": "Die Europäische Union hat 27 Mitglieder.", "exRu": "В Евросоюзе 27 членов."},
+    {"de": "der Mitgliedstaat", "ru": "государство-член", "ex": "Jeder Mitgliedstaat stellt einen Kommissar.", "exRu": "Каждое государство-член назначает комиссара."},
+    {"de": "das Europäische Parlament", "ru": "Европарламент", "ex": "Das Europäische Parlament tagt in Straßburg.", "exRu": "Европарламент заседает в Страсбурге."},
+    {"de": "der Europaabgeordnete", "ru": "евродепутат", "ex": "Der Europaabgeordnete stellte einen Antrag.", "exRu": "Евродепутат внёс предложение."},
+    {"de": "die Europäische Kommission", "ru": "Еврокомиссия", "ex": "Die Europäische Kommission schlägt Gesetze vor.", "exRu": "Еврокомиссия предлагает законы."},
+    {"de": "die Erweiterung", "ru": "расширение", "ex": "Man diskutiert über die Erweiterung.", "exRu": "Обсуждают расширение."},
+    {"de": "der Beitritt", "ru": "вступление", "ex": "Der Beitritt dauert viele Jahre.", "exRu": "Вступление занимает много лет."},
+    {"de": "beitreten", "ru": "вступать", "ex": "Das Land will der EU beitreten.", "exRu": "Страна хочет вступить в ЕС."},
+    {"de": "der Beitrittskandidat", "ru": "страна-кандидат", "ex": "Der Beitrittskandidat muss Reformen machen.", "exRu": "Стране-кандидату нужно провести реформы."},
+    {"de": "die Eurozone", "ru": "еврозона", "ex": "Die Eurozone umfasst zwanzig Länder.", "exRu": "В еврозону входят двадцать стран."},
+    {"de": "die Europäische Zentralbank", "ru": "Европейский центробанк", "ex": "Die Europäische Zentralbank sitzt in Frankfurt.", "exRu": "ЕЦБ находится во Франкфурте."},
+    {"de": "der Schengen-Raum", "ru": "Шенгенская зона", "ex": "Im Schengen-Raum gibt es keine Grenzkontrollen.", "exRu": "В Шенгенской зоне нет пограничного контроля."},
+    {"de": "die Freizügigkeit", "ru": "свобода передвижения", "ex": "Freizügigkeit ist ein Grundrecht der EU.", "exRu": "Свобода передвижения — основное право в ЕС."},
+    {"de": "der Binnenmarkt", "ru": "единый внутренний рынок", "ex": "Der Binnenmarkt erleichtert den Handel.", "exRu": "Единый рынок облегчает торговлю."},
+    {"de": "die Fördermittel", "ru": "субсидии, средства поддержки", "ex": "Die Brücke wurde mit EU-Fördermitteln gebaut.", "exRu": "Мост построили на средства ЕС."},
+    {"de": "die Richtlinie", "ru": "директива", "ex": "Die Richtlinie muss in zwei Jahren umgesetzt werden.", "exRu": "Директиву нужно внедрить за два года."},
+    {"de": "die Verordnung", "ru": "регламент, постановление", "ex": "Die Verordnung gilt in allen Ländern.", "exRu": "Регламент действует во всех странах."},
+    {"de": "umsetzen", "ru": "внедрять, реализовать", "ex": "Deutschland hat die Richtlinie umgesetzt.", "exRu": "Германия внедрила директиву."},
+    {"de": "die Souveränität", "ru": "суверенитет", "ex": "Manche fürchten, Souveränität zu verlieren.", "exRu": "Некоторые боятся потерять суверенитет."},
+    {"de": "der Euroskeptiker", "ru": "евроскептик", "ex": "Die Euroskeptiker gewannen Stimmen.", "exRu": "Евроскептики набрали голоса."},
+    {"de": "proeuropäisch", "ru": "проевропейский", "ex": "Die Partei ist klar proeuropäisch.", "exRu": "Партия явно проевропейская."},
+    {"de": "der Brexit", "ru": "брексит", "ex": "Nach dem Brexit ist das Studium in London teurer.", "exRu": "После брексита учёба в Лондоне дороже."},
+    {"de": "das Erasmus-Programm", "ru": "программа Erasmus", "ex": "Dank des Erasmus-Programms studierte ich in Lissabon.", "exRu": "Благодаря Erasmus я учился в Лиссабоне."},
+    {"de": "die Unionsbürgerschaft", "ru": "гражданство ЕС", "ex": "Die Unionsbürgerschaft gibt viele Rechte.", "exRu": "Гражданство ЕС даёт много прав."},
+    {"de": "die Europawahl", "ru": "выборы в Европарламент", "ex": "Die Europawahl findet alle fünf Jahre statt.", "exRu": "Выборы в Европарламент проходят раз в пять лет."},
+    {"de": "die Ratspräsidentschaft", "ru": "председательство в Совете ЕС", "ex": "Deutschland hatte die Ratspräsidentschaft.", "exRu": "Германия председательствовала в Совете ЕС."},
+    {"de": "das Veto", "ru": "вето", "ex": "Ein Land hat sein Veto eingelegt.", "exRu": "Одна страна наложила вето."},
+    {"de": "die Einstimmigkeit", "ru": "единогласие", "ex": "In der Außenpolitik braucht man Einstimmigkeit.", "exRu": "Во внешней политике нужно единогласие."}
+  ]
+}

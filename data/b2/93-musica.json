@@ -1,0 +1,63 @@
+{
+  "id": "b2/93-musica",
+  "title": "Музыка",
+  "titleIt": "Musica e concerti",
+  "emoji": "🎵",
+  "talk": {"role": "Маттео, гитарист и автор песен из Генуи", "scene": "После его концерта в баре ты подходишь поговорить.", "tasks": ["расскажи, какую музыку слушаешь: cantautori, rap, lirica", "используй chiunque / qualunque / dovunque: Dovunque vada, ascolto…", "спроси, как он пишет песни и живёт ли музыкой"]},
+  "grammar": {
+    "title": "Chiunque tu sia, qualunque cosa succeda — «кто бы ни», «что бы ни»",
+    "text": [
+      "Чтобы сказать «кто бы ни», «что бы ни», «где бы ни», в итальянском есть особые слова, и после них идёт congiuntivo: Chiunque tu sia, sei il benvenuto (кто бы ты ни был). Qualunque cosa succeda, lo spettacolo continua (что бы ни случилось).",
+      "Dovunque (ovunque) — «где бы ни, куда бы ни»: Dovunque vada, porto la chitarra. Comunque — «как бы ни»: Comunque vada, sarà un successo. Qualunque / qualsiasi + существительное — «какой бы ни»: Qualsiasi genere tu ascolti…",
+      "Без глагола эти слова значат просто «любой»: Chiunque può cantare (любой может петь). Puoi chiamarmi a qualsiasi ora. Qualunque и qualsiasi не меняются и идут только с единственным числом."
+    ],
+    "table": {
+      "head": ["Слово", "Значение", "Пример"],
+      "rows": [
+        ["chiunque + cong.", "кто бы ни", "Chiunque tu sia, entra!"],
+        ["qualunque / qualsiasi cosa + cong.", "что бы ни", "Qualunque cosa succeda, suoniamo."],
+        ["qualsiasi + сущ. + cong.", "какой бы ни", "Qualsiasi musica tu ascolti…"],
+        ["dovunque / ovunque + cong.", "где бы ни", "Dovunque vada, canto."],
+        ["comunque + cong.", "как бы ни", "Comunque vada, ci divertiremo."]
+      ]
+    },
+    "drills": [
+      {"q": "___ tu sia, benvenuto al concerto!", "a": "Chiunque", "opts": ["Chiunque", "Qualunque", "Dovunque", "Comunque"], "ru": "Кто бы ты ни был, добро пожаловать на концерт!", "hint": "кто бы ни"},
+      {"q": "Qualunque cosa ___, lo spettacolo deve continuare.", "a": "succeda", "opts": ["succeda", "succede", "succederà", "successo"], "ru": "Что бы ни случилось, шоу должно продолжаться.", "hint": "+ congiuntivo"},
+      {"q": "___ vada, ascolto sempre musica.", "a": "Dovunque", "opts": ["Dovunque", "Chiunque", "Qualunque", "Comunque"], "ru": "Куда бы я ни шёл, всегда слушаю музыку.", "hint": "куда бы ни"},
+      {"q": "Comunque tu ___, è un grande artista.", "a": "la pensi", "opts": ["la pensi", "pensarla", "pensandola", "pensata"], "ru": "Что бы ты ни думал, он великий артист.", "hint": "comunque + congiuntivo"},
+      {"q": "___ genere tu ascolti, troverai qualcosa al festival.", "a": "Qualsiasi", "opts": ["Qualsiasi", "Chiunque", "Dovunque", "Comunque"], "ru": "Какой бы жанр ты ни слушал, на фестивале найдёшь что-то своё.", "hint": "+ существительное"},
+      {"q": "Il biglietto lo può comprare ___.", "a": "chiunque", "opts": ["chiunque", "qualunque", "dovunque", "comunque"], "ru": "Билет может купить любой.", "hint": "любой человек"}
+    ]
+  },
+  "words": [
+    {"it": "il cantautore", "ru": "автор-исполнитель", "ex": "De André è il mio cantautore preferito.", "exRu": "Де Андре — мой любимый автор-исполнитель."},
+    {"it": "il testo", "ru": "текст (песни)", "ex": "Il testo di questa canzone è poetico.", "exRu": "Текст этой песни поэтичный."},
+    {"it": "la strofa", "ru": "куплет", "ex": "Non ricordo la seconda strofa.", "exRu": "Не помню второй куплет."},
+    {"it": "il ritornello", "ru": "припев", "ex": "Tutti cantano il ritornello.", "exRu": "Все поют припев."},
+    {"it": "il ritmo", "ru": "ритм", "ex": "Questa canzone ha un ritmo travolgente.", "exRu": "У этой песни зажигательный ритм."},
+    {"it": "l'accordo", "ru": "аккорд", "ex": "Conosco solo tre accordi.", "exRu": "Я знаю только три аккорда."},
+    {"it": "l'orchestra", "ru": "оркестр", "ex": "L'orchestra ha suonato Verdi.", "exRu": "Оркестр исполнил Верди."},
+    {"it": "il direttore d'orchestra", "ru": "дирижёр", "ex": "Il direttore d'orchestra è giovanissimo.", "exRu": "Дирижёр совсем молодой."},
+    {"it": "il coro", "ru": "хор", "ex": "Canta nel coro della chiesa.", "exRu": "Она поёт в церковном хоре."},
+    {"it": "la lirica", "ru": "опера (как жанр)", "ex": "Mia nonna adora la lirica.", "exRu": "Моя бабушка обожает оперу."},
+    {"it": "il tenore", "ru": "тенор", "ex": "Il tenore ha preso un do di petto.", "exRu": "Тенор взял верхнее «до»."},
+    {"it": "il palco", "ru": "сцена", "ex": "È salito sul palco a sorpresa.", "exRu": "Он неожиданно вышел на сцену."},
+    {"it": "la tournée", "ru": "гастроли", "ex": "La band è in tournée in Europa.", "exRu": "Группа на гастролях по Европе."},
+    {"it": "la band", "ru": "группа", "ex": "Suona la batteria in una band.", "exRu": "Он барабанщик в группе."},
+    {"it": "il chitarrista", "ru": "гитарист", "ex": "Il chitarrista ha fatto un assolo.", "exRu": "Гитарист сыграл соло."},
+    {"it": "il batterista", "ru": "барабанщик", "ex": "Il batterista tiene il tempo.", "exRu": "Барабанщик держит ритм."},
+    {"it": "l'album", "ru": "альбом", "ex": "Il nuovo album esce a marzo.", "exRu": "Новый альбом выйдет в марте."},
+    {"it": "il singolo", "ru": "сингл", "ex": "Il singolo è primo in classifica.", "exRu": "Сингл на первом месте в чарте."},
+    {"it": "la classifica", "ru": "хит-парад, рейтинг", "ex": "La canzone è in classifica da mesi.", "exRu": "Песня в чарте уже несколько месяцев."},
+    {"it": "lo streaming", "ru": "стриминг", "ex": "Ascolto tutto in streaming.", "exRu": "Я всё слушаю онлайн."},
+    {"it": "il diritto d'autore", "ru": "авторское право", "ex": "Il diritto d'autore protegge i musicisti.", "exRu": "Авторское право защищает музыкантов."},
+    {"it": "l'etichetta discografica", "ru": "звукозаписывающий лейбл", "ex": "Ha firmato con un'etichetta discografica.", "exRu": "Он подписал контракт с лейблом."},
+    {"it": "il produttore", "ru": "продюсер", "ex": "Il produttore ha scelto il singolo.", "exRu": "Продюсер выбрал сингл."},
+    {"it": "registrare", "ru": "записывать", "ex": "Hanno registrato l'album in una settimana.", "exRu": "Альбом записали за неделю."},
+    {"it": "lo studio di registrazione", "ru": "студия звукозаписи", "ex": "Passa le notti in studio di registrazione.", "exRu": "Он проводит ночи в студии."},
+    {"it": "stonato", "ru": "фальшивящий", "ex": "Canto, ma sono stonato.", "exRu": "Я пою, но фальшивлю."},
+    {"it": "intonato", "ru": "попадающий в ноты", "ex": "Ha una voce molto intonata.", "exRu": "У неё очень чистый голос."},
+    {"it": "l'applauso", "ru": "аплодисменты", "ex": "Alla fine c'è stato un lungo applauso.", "exRu": "В конце были долгие аплодисменты."}
+  ]
+}

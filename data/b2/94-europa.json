@@ -1,0 +1,63 @@
+{
+  "id": "b2/94-europa",
+  "title": "Европейский союз",
+  "titleIt": "L'Unione europea",
+  "emoji": "🇪🇺",
+  "talk": {"role": "Кьяра, стажёр в Европарламенте в Брюсселе", "scene": "Она рассказывает о своей работе, а ты расспрашиваешь.", "tasks": ["перескажи, что сказали на заседании: Il presidente ha chiesto di… / ha chiesto se…", "спроси, как принимаются решения: direttive, veto, unanimità", "обсудите плюсы и минусы ЕС: Schengen, euro, Erasmus"]},
+  "grammar": {
+    "title": "Mi ha chiesto di firmare / se venivo — косвенные просьбы и вопросы",
+    "text": [
+      "Приказ или просьбу в косвенной речи передают через di + инфинитив: «Firmate!» → Ha detto ai ministri di firmare. «Aspettami!» → Mi ha chiesto di aspettarlo. Если подлежащие разные и стиль официальный — che + congiuntivo: La Commissione ha chiesto che gli Stati rispettassero le regole.",
+      "Вопрос «да / нет» передают через se, а вопрос со словом — через это слово (dove, chi, quando): «Vieni?» → Mi ha chiesto se venivo (или se venissi). «Dove si trova?» → Mi ha chiesto dove si trovasse.",
+      "Если главный глагол в прошедшем, времена сдвигаются: presente → imperfetto, passato prossimo → trapassato, futuro → condizionale passato. Меняются и слова времени и места: domani → il giorno dopo, oggi → quel giorno, qui → lì."
+    ],
+    "table": {
+      "head": ["Прямая речь", "Косвенная речь", "Правило"],
+      "rows": [
+        ["«Firma!»", "Mi ha detto di firmare.", "приказ → di + inf."],
+        ["«Vieni?»", "Mi ha chiesto se venivo.", "вопрос → se"],
+        ["«Ho letto.»", "Ha detto che aveva letto.", "passato → trapassato"],
+        ["«Voterò.»", "Ha detto che avrebbe votato.", "futuro → cond. passato"],
+        ["domani / qui", "il giorno dopo / lì", "время и место"]
+      ]
+    },
+    "drills": [
+      {"q": "«Firmate il trattato!» → Il presidente ha detto ai ministri ___ il trattato.", "a": "di firmare", "opts": ["di firmare", "firmare", "che firmano", "a firmare"], "ru": "Президент велел министрам подписать договор.", "hint": "приказ → di + инфинитив"},
+      {"q": "«Vieni a Bruxelles?» → Mi ha chiesto se ___ a Bruxelles.", "a": "venivo", "opts": ["venivo", "vieni", "verrò", "venire"], "ru": "Он спросил, поеду ли я в Брюссель.", "hint": "presente → imperfetto"},
+      {"q": "«Voterò domani.» → Ha detto che avrebbe votato ___.", "a": "il giorno dopo", "opts": ["il giorno dopo", "ieri", "oggi", "adesso"], "ru": "Он сказал, что будет голосовать на следующий день.", "hint": "domani → …"},
+      {"q": "«Ho letto la proposta.» → Ha detto che ___ la proposta.", "a": "aveva letto", "opts": ["aveva letto", "leggerà", "legga", "leggendo"], "ru": "Он сказал, что прочитал предложение.", "hint": "passato prossimo → trapassato"},
+      {"q": "La Commissione ha chiesto che gli Stati ___ le regole.", "a": "rispettassero", "opts": ["rispettassero", "rispettano", "rispetteranno", "rispettare"], "ru": "Комиссия потребовала, чтобы государства соблюдали правила.", "hint": "che + cong. imperfetto"},
+      {"q": "«Dove si trova il Parlamento?» → Mi ha chiesto dove ___ il Parlamento.", "a": "si trovasse", "opts": ["si trovasse", "trovarsi", "si trovato", "trovandosi"], "ru": "Он спросил меня, где находится Парламент.", "hint": "вопрос → congiuntivo imperfetto"}
+    ]
+  },
+  "words": [
+    {"it": "l'Unione europea", "ru": "Европейский союз", "ex": "L'Unione europea ha 27 membri.", "exRu": "В Евросоюзе 27 членов."},
+    {"it": "lo Stato membro", "ru": "государство-член", "ex": "Ogni Stato membro ha un commissario.", "exRu": "У каждого государства-члена есть комиссар."},
+    {"it": "il Parlamento europeo", "ru": "Европарламент", "ex": "Il Parlamento europeo si riunisce a Strasburgo.", "exRu": "Европарламент заседает в Страсбурге."},
+    {"it": "l'eurodeputato", "ru": "евродепутат", "ex": "L'eurodeputato ha presentato una proposta.", "exRu": "Евродепутат внёс предложение."},
+    {"it": "la Commissione europea", "ru": "Еврокомиссия", "ex": "La Commissione europea propone le leggi.", "exRu": "Еврокомиссия предлагает законы."},
+    {"it": "il trattato", "ru": "договор", "ex": "Il trattato di Roma è del 1957.", "exRu": "Римский договор — 1957 года."},
+    {"it": "l'allargamento", "ru": "расширение", "ex": "Si discute dell'allargamento ai Balcani.", "exRu": "Обсуждают расширение на Балканы."},
+    {"it": "l'adesione", "ru": "вступление", "ex": "L'adesione richiede molti anni.", "exRu": "Вступление занимает много лет."},
+    {"it": "aderire", "ru": "вступать, присоединяться", "ex": "Il paese vuole aderire all'Unione.", "exRu": "Страна хочет вступить в Союз."},
+    {"it": "l'eurozona", "ru": "еврозона", "ex": "L'eurozona conta venti paesi.", "exRu": "В еврозоне двадцать стран."},
+    {"it": "la Banca centrale europea", "ru": "Европейский центробанк", "ex": "La Banca centrale europea ha alzato i tassi.", "exRu": "ЕЦБ поднял ставки."},
+    {"it": "lo spazio Schengen", "ru": "Шенгенская зона", "ex": "Nello spazio Schengen non ci sono controlli.", "exRu": "В Шенгенской зоне нет проверок."},
+    {"it": "la libera circolazione", "ru": "свобода передвижения", "ex": "La libera circolazione è un diritto.", "exRu": "Свобода передвижения — это право."},
+    {"it": "il mercato unico", "ru": "единый рынок", "ex": "Il mercato unico facilita il commercio.", "exRu": "Единый рынок облегчает торговлю."},
+    {"it": "i fondi europei", "ru": "европейские фонды", "ex": "Il ponte è stato costruito con fondi europei.", "exRu": "Мост построен на европейские средства."},
+    {"it": "la direttiva", "ru": "директива", "ex": "La direttiva va recepita entro due anni.", "exRu": "Директиву нужно ввести в закон за два года."},
+    {"it": "recepire", "ru": "вводить в национальное право", "ex": "L'Italia ha recepito la direttiva.", "exRu": "Италия ввела директиву в своё право."},
+    {"it": "la sovranità", "ru": "суверенитет", "ex": "Alcuni temono di perdere sovranità.", "exRu": "Некоторые боятся потерять суверенитет."},
+    {"it": "euroscettico", "ru": "евроскептик, евроскептический", "ex": "Il partito è euroscettico.", "exRu": "Партия евроскептическая."},
+    {"it": "l'europeista", "ru": "сторонник евроинтеграции", "ex": "È un europeista convinto.", "exRu": "Он убеждённый сторонник ЕС."},
+    {"it": "la Brexit", "ru": "брексит", "ex": "Dopo la Brexit studiare a Londra costa di più.", "exRu": "После брексита учиться в Лондоне дороже."},
+    {"it": "il programma Erasmus", "ru": "программа Erasmus", "ex": "Ho fatto l'Erasmus a Lisbona.", "exRu": "Я учился по Erasmus в Лиссабоне."},
+    {"it": "la cittadinanza europea", "ru": "гражданство ЕС", "ex": "La cittadinanza europea dà molti diritti.", "exRu": "Гражданство ЕС даёт много прав."},
+    {"it": "le elezioni europee", "ru": "выборы в Европарламент", "ex": "Le elezioni europee si tengono ogni cinque anni.", "exRu": "Выборы в Европарламент проходят раз в пять лет."},
+    {"it": "la presidenza di turno", "ru": "председательство (по очереди)", "ex": "L'Italia ha la presidenza di turno.", "exRu": "Италия председательствует в этом полугодии."},
+    {"it": "il vertice", "ru": "саммит", "ex": "Il vertice si terrà a Bruxelles.", "exRu": "Саммит пройдёт в Брюсселе."},
+    {"it": "il veto", "ru": "вето", "ex": "Un paese ha messo il veto.", "exRu": "Одна страна наложила вето."},
+    {"it": "l'unanimità", "ru": "единогласие", "ex": "In politica estera serve l'unanimità.", "exRu": "Во внешней политике нужно единогласие."}
+  ]
+}

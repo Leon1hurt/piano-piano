@@ -1,0 +1,63 @@
+{
+  "id": "b2/92-benessere-digitale",
+  "title": "Цифровая гигиена",
+  "titleIt": "Benessere digitale",
+  "emoji": "📵",
+  "talk": {"role": "Доктор Маркетти, психолог, работающий с подростками", "scene": "Ты признаёшься, что слишком много сидишь в телефоне, и просишь совета.", "tasks": ["опиши свои привычки: lo scroll infinito, le notifiche, l'insonnia", "попроси совет и используй безличные глаголы: Basta…? Bisogna…? Conviene…?", "договоритесь о плане: modalità aereo, sveglia analogica, ore offline"]},
+  "grammar": {
+    "title": "Basta, bisogna, occorre, conviene, serve — безличные глаголы",
+    "text": [
+      "Эти глаголы говорят, что нужно или достаточно сделать, и не требуют подлежащего. После них идёт инфинитив: Bisogna dormire di più (нужно больше спать). Basta spegnere il telefono (достаточно выключить телефон). Conviene disattivare le notifiche (стоит / выгодно отключить уведомления).",
+      "Если хочешь назвать, кому нужно, — che + congiuntivo: Bisogna che tu dorma di più. Occorre che i genitori diano l'esempio. Или местоимение: Ti conviene uscire. Mi basta un'ora.",
+      "Serve и occorre с существительным согласуются с ним, как piacere: Serve pazienza — Servono due settimane. Occorre tempo — Occorrono regole chiare. А bisogna всегда стоит в единственном числе и не используется с существительным."
+    ],
+    "table": {
+      "head": ["Глагол", "Значение", "Пример"],
+      "rows": [
+        ["bisogna + inf. / che", "нужно", "Bisogna staccare ogni tanto."],
+        ["basta + inf.", "достаточно", "Basta spegnere le notifiche."],
+        ["conviene (a qcn)", "стоит, выгодно", "Ti conviene dormire."],
+        ["occorre / occorrono", "требуется", "Occorrono regole chiare."],
+        ["serve / servono", "нужен / нужны", "Servono due settimane."]
+      ]
+    },
+    "drills": [
+      {"q": "Per staccare, ___ spegnere il telefono un'ora prima di dormire.", "a": "basta", "opts": ["basta", "servono", "bisognano", "occorrono"], "ru": "Чтобы отключиться, достаточно выключить телефон за час до сна.", "hint": "достаточно + инфинитив"},
+      {"q": "___ che i genitori diano il buon esempio.", "a": "Bisogna", "opts": ["Bisogna", "Bisognano", "Occorrono", "Servono"], "ru": "Нужно, чтобы родители подавали хороший пример.", "hint": "нужно, чтобы…"},
+      {"q": "Per disintossicarsi ___ almeno due settimane.", "a": "servono", "opts": ["servono", "serve", "basta", "bisogna"], "ru": "Чтобы «очиститься», нужно минимум две недели.", "hint": "согласуется с «due settimane»"},
+      {"q": "Ti ___ disattivare le notifiche: vivrai meglio.", "a": "conviene", "opts": ["conviene", "convengono", "bisogna", "occorrono"], "ru": "Тебе стоит отключить уведомления — будешь жить лучше.", "hint": "тебе стоит"},
+      {"q": "___ molta forza di volontà per non controllare il telefono.", "a": "Occorre", "opts": ["Occorre", "Occorrono", "Bisogna", "Bastano"], "ru": "Нужно много силы воли, чтобы не проверять телефон.", "hint": "ед. ч.: forza"},
+      {"q": "Non ___ essere connessi 24 ore su 24.", "a": "serve", "opts": ["serve", "servono", "bisognano", "occorrono"], "ru": "Не нужно быть на связи круглые сутки.", "hint": "+ инфинитив → ед. ч."}
+    ]
+  },
+  "words": [
+    {"it": "il benessere digitale", "ru": "цифровое благополучие", "ex": "Il benessere digitale si impara.", "exRu": "Цифровой гигиене можно научиться."},
+    {"it": "la dipendenza da smartphone", "ru": "зависимость от смартфона", "ex": "La dipendenza da smartphone colpisce anche gli adulti.", "exRu": "Зависимость от смартфона бывает и у взрослых."},
+    {"it": "dipendente", "ru": "зависимый", "ex": "Mi sento dipendente dai social.", "exRu": "Я чувствую зависимость от соцсетей."},
+    {"it": "lo scroll infinito", "ru": "бесконечная лента", "ex": "Lo scroll infinito ruba ore.", "exRu": "Бесконечная лента крадёт часы."},
+    {"it": "scorrere", "ru": "листать, прокручивать", "ex": "Scorro il telefono senza pensare.", "exRu": "Я листаю телефон не думая."},
+    {"it": "disattivare", "ru": "отключать", "ex": "Ho disattivato le notifiche.", "exRu": "Я отключил уведомления."},
+    {"it": "la disintossicazione digitale", "ru": "цифровой детокс", "ex": "Ho fatto una settimana di disintossicazione digitale.", "exRu": "Я устроил себе неделю цифрового детокса."},
+    {"it": "staccare la spina", "ru": "отключиться, отдохнуть", "ex": "In vacanza voglio staccare la spina.", "exRu": "В отпуске хочу полностью отключиться."},
+    {"it": "sconnettersi", "ru": "отключаться от сети", "ex": "La sera mi sconnetto alle nove.", "exRu": "Вечером я отключаюсь от сети в девять."},
+    {"it": "il tempo di utilizzo", "ru": "экранное время", "ex": "Il mio tempo di utilizzo è di sei ore.", "exRu": "Моё экранное время — шесть часов."},
+    {"it": "la luce blu", "ru": "синий свет (экрана)", "ex": "La luce blu disturba il sonno.", "exRu": "Синий свет мешает сну."},
+    {"it": "la paura di perdersi qualcosa", "ru": "страх что-то пропустить", "ex": "La paura di perdersi qualcosa mi tiene sveglio.", "exRu": "Страх что-то пропустить не даёт мне спать."},
+    {"it": "il confronto sociale", "ru": "сравнение себя с другими", "ex": "Il confronto sociale sui social fa male.", "exRu": "Сравнение себя с другими в соцсетях вредит."},
+    {"it": "il cyberbullismo", "ru": "кибербуллинг", "ex": "La scuola lotta contro il cyberbullismo.", "exRu": "Школа борется с кибербуллингом."},
+    {"it": "il like", "ru": "лайк", "ex": "Vive per i like.", "exRu": "Он живёт ради лайков."},
+    {"it": "la gratificazione immediata", "ru": "мгновенное удовольствие", "ex": "Le app offrono una gratificazione immediata.", "exRu": "Приложения дают мгновенное удовольствие."},
+    {"it": "la soglia di attenzione", "ru": "концентрация внимания (порог)", "ex": "La soglia di attenzione si è abbassata.", "exRu": "Способность концентрироваться снизилась."},
+    {"it": "il multitasking", "ru": "многозадачность", "ex": "Il multitasking è un mito.", "exRu": "Многозадачность — миф."},
+    {"it": "il controllo parentale", "ru": "родительский контроль", "ex": "Ho attivato il controllo parentale.", "exRu": "Я включил родительский контроль."},
+    {"it": "la modalità aereo", "ru": "авиарежим", "ex": "Di notte metto il telefono in modalità aereo.", "exRu": "Ночью я включаю авиарежим."},
+    {"it": "la modalità non disturbare", "ru": "режим «не беспокоить»", "ex": "Durante il lavoro uso la modalità non disturbare.", "exRu": "На работе я включаю «не беспокоить»."},
+    {"it": "la sveglia analogica", "ru": "обычный будильник", "ex": "Ho comprato una sveglia analogica.", "exRu": "Я купил обычный будильник."},
+    {"it": "il diritto alla disconnessione", "ru": "право не быть на связи", "ex": "In Francia esiste il diritto alla disconnessione.", "exRu": "Во Франции есть право не отвечать после работы."},
+    {"it": "compulsivo", "ru": "навязчивый, компульсивный", "ex": "Controllo il telefono in modo compulsivo.", "exRu": "Я навязчиво проверяю телефон."},
+    {"it": "iperconnesso", "ru": "постоянно в сети", "ex": "Viviamo in un mondo iperconnesso.", "exRu": "Мы живём в мире постоянной связи."},
+    {"it": "la distrazione", "ru": "отвлечение", "ex": "Il telefono è una fonte di distrazione.", "exRu": "Телефон отвлекает."},
+    {"it": "distrarsi", "ru": "отвлекаться", "ex": "Mi distraggo ogni due minuti.", "exRu": "Я отвлекаюсь каждые две минуты."},
+    {"it": "il sovraccarico di informazioni", "ru": "информационная перегрузка", "ex": "Soffro di sovraccarico di informazioni.", "exRu": "Я страдаю от информационной перегрузки."}
+  ]
+}

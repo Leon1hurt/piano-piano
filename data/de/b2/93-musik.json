@@ -1,0 +1,63 @@
+{
+  "id": "b2/93-musik",
+  "title": "Музыка",
+  "titleDe": "Musik und Konzerte",
+  "emoji": "🎵",
+  "talk": {"role": "Jonas, гитарист и автор песен из Кёльна", "scene": "После его концерта в баре ты подходишь поговорить.", "tasks": ["расскажи, какую музыку слушаешь: Liedermacher, Rap, Oper", "используй wer / was / wo auch immer: Wo auch immer ich bin, höre ich…", "спроси, как он пишет песни и живёт ли музыкой"]},
+  "grammar": {
+    "title": "Wer auch immer, was auch immer — «кто бы ни», «что бы ни»",
+    "text": [
+      "Чтобы сказать «кто бы ни», «что бы ни», «где бы ни», к вопросительному слову добавляют auch immer: Wer auch immer du bist, willkommen! Was auch immer passiert, die Show geht weiter. Wo auch immer ich bin, höre ich Musik.",
+      "Обрати внимание: после такой части главное предложение часто начинается сразу с подлежащего — порядок слов не меняется: Was auch immer passiert, die Show geht weiter. Можно и с инверсией: …, geht die Show weiter.",
+      "«Как бы ни» — wie + прилагательное + auch: Wie gut er auch spielt, er übt jeden Tag. В разговоре часто говорят проще: egal wer / egal was / egal welche + глагол в конце: Egal welche Musik du magst, … А «любой» — jeder: Das kann jeder."
+    ],
+    "table": {
+      "head": ["Слово", "Значение", "Пример"],
+      "rows": [
+        ["wer auch immer", "кто бы ни", "Wer auch immer kommt, ist willkommen."],
+        ["was auch immer", "что бы ни", "Was auch immer passiert, wir spielen."],
+        ["wo auch immer", "где бы ни", "Wo auch immer ich bin, singe ich."],
+        ["wie … auch", "как бы ни", "Wie müde ich auch bin, ich übe."],
+        ["egal wer / was / welche", "неважно, кто / что / какой", "Egal was du hörst, …"]
+      ]
+    },
+    "drills": [
+      {"q": "___ auch immer du bist, willkommen beim Konzert!", "a": "Wer", "opts": ["Wer", "Was", "Wo", "Wie"], "ru": "Кто бы ты ни был, добро пожаловать на концерт!", "hint": "кто бы ни"},
+      {"q": "Was auch immer ___, die Show geht weiter.", "a": "passiert", "opts": ["passiert", "passieren", "passierend", "zu passieren"], "ru": "Что бы ни случилось, шоу продолжается.", "hint": "глагол в конце, 3-е лицо"},
+      {"q": "Wo auch immer ich ___, ich höre Musik.", "a": "bin", "opts": ["bin", "sein", "bist", "ist"], "ru": "Где бы я ни был, я слушаю музыку.", "hint": "ich …"},
+      {"q": "Wie gut er auch ___, er übt jeden Tag.", "a": "spielt", "opts": ["spielt", "spielen", "gespielt", "zu spielen"], "ru": "Как бы хорошо он ни играл, он занимается каждый день.", "hint": "wie … auch + глагол в конце"},
+      {"q": "___ welche Musik du magst, auf dem Festival findest du etwas.", "a": "Egal", "opts": ["Egal", "Wer", "Wo", "Wenn"], "ru": "Какую бы музыку ты ни любил, на фестивале что-то найдёшь.", "hint": "неважно, какая"},
+      {"q": "Die Karten kann ___ kaufen.", "a": "jeder", "opts": ["jeder", "wer", "was", "welcher"], "ru": "Билеты может купить любой.", "hint": "любой человек"}
+    ]
+  },
+  "words": [
+    {"de": "der Liedermacher", "ru": "автор-исполнитель", "ex": "Reinhard Mey ist ein bekannter Liedermacher.", "exRu": "Райнхард Май — известный автор-исполнитель."},
+    {"de": "der Songtext", "ru": "текст песни", "ex": "Der Songtext ist sehr poetisch.", "exRu": "Текст песни очень поэтичный."},
+    {"de": "die Strophe", "ru": "куплет", "ex": "Ich kenne die zweite Strophe nicht.", "exRu": "Я не знаю второй куплет."},
+    {"de": "der Refrain", "ru": "припев", "ex": "Alle singen den Refrain mit.", "exRu": "Все подпевают припев."},
+    {"de": "der Rhythmus", "ru": "ритм", "ex": "Der Rhythmus geht ins Blut.", "exRu": "Ритм заводит."},
+    {"de": "der Akkord", "ru": "аккорд", "ex": "Ich kann nur drei Akkorde.", "exRu": "Я знаю только три аккорда."},
+    {"de": "das Orchester", "ru": "оркестр", "ex": "Das Orchester spielte Beethoven.", "exRu": "Оркестр исполнил Бетховена."},
+    {"de": "der Dirigent", "ru": "дирижёр", "ex": "Der Dirigent ist sehr jung.", "exRu": "Дирижёр совсем молодой."},
+    {"de": "der Chor", "ru": "хор", "ex": "Sie singt im Kirchenchor.", "exRu": "Она поёт в церковном хоре."},
+    {"de": "der Tenor", "ru": "тенор", "ex": "Der Tenor bekam stehende Ovationen.", "exRu": "Тенору аплодировали стоя."},
+    {"de": "die Tournee", "ru": "гастроли", "ex": "Die Band ist auf Europatournee.", "exRu": "Группа на гастролях по Европе."},
+    {"de": "die Band", "ru": "группа", "ex": "Er spielt Schlagzeug in einer Band.", "exRu": "Он барабанщик в группе."},
+    {"de": "der Gitarrist", "ru": "гитарист", "ex": "Der Gitarrist spielte ein Solo.", "exRu": "Гитарист сыграл соло."},
+    {"de": "der Schlagzeuger", "ru": "барабанщик", "ex": "Der Schlagzeuger hält den Takt.", "exRu": "Барабанщик держит ритм."},
+    {"de": "das Album", "ru": "альбом", "ex": "Das neue Album erscheint im März.", "exRu": "Новый альбом выйдет в марте."},
+    {"de": "die Single", "ru": "сингл", "ex": "Die Single ist auf Platz eins.", "exRu": "Сингл на первом месте."},
+    {"de": "die Charts", "ru": "хит-парад", "ex": "Das Lied ist seit Monaten in den Charts.", "exRu": "Песня уже месяцы в хит-параде."},
+    {"de": "das Streaming", "ru": "стриминг", "ex": "Ich höre alles über Streaming.", "exRu": "Я всё слушаю онлайн."},
+    {"de": "das Urheberrecht", "ru": "авторское право", "ex": "Das Urheberrecht schützt Musiker.", "exRu": "Авторское право защищает музыкантов."},
+    {"de": "das Plattenlabel", "ru": "звукозаписывающий лейбл", "ex": "Sie hat bei einem Plattenlabel unterschrieben.", "exRu": "Она подписала контракт с лейблом."},
+    {"de": "der Produzent", "ru": "продюсер", "ex": "Der Produzent wählte die Single aus.", "exRu": "Продюсер выбрал сингл."},
+    {"de": "aufnehmen", "ru": "записывать", "ex": "Sie haben das Album in einer Woche aufgenommen.", "exRu": "Альбом записали за неделю."},
+    {"de": "das Tonstudio", "ru": "студия звукозаписи", "ex": "Er verbringt die Nächte im Tonstudio.", "exRu": "Он проводит ночи в студии."},
+    {"de": "schief singen", "ru": "фальшивить", "ex": "Ich singe gern, aber schief.", "exRu": "Я люблю петь, но фальшивлю."},
+    {"de": "der Beifall", "ru": "аплодисменты", "ex": "Am Ende gab es langen Beifall.", "exRu": "В конце долго аплодировали."},
+    {"de": "die Zugabe", "ru": "выход на бис", "ex": "Das Publikum rief nach einer Zugabe.", "exRu": "Публика требовала на бис."},
+    {"de": "die Castingshow", "ru": "шоу талантов", "ex": "Sie wurde durch eine Castingshow berühmt.", "exRu": "Она прославилась благодаря шоу талантов."},
+    {"de": "die Schallplatte", "ru": "грампластинка", "ex": "Ich sammle Schallplatten aus den Siebzigern.", "exRu": "Я собираю пластинки семидесятых."}
+  ]
+}

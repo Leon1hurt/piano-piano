@@ -1,0 +1,63 @@
+{
+  "id": "b2/92-digital-detox",
+  "title": "Цифровая гигиена",
+  "titleDe": "Digitales Wohlbefinden",
+  "emoji": "📵",
+  "talk": {"role": "Frau Dr. Roth, психолог, работающая с подростками", "scene": "Ты признаёшься, что слишком много сидишь в телефоне, и просишь совета.", "tasks": ["опиши свои привычки: endloses Scrollen, Benachrichtigungen, Schlafstörungen", "выслушай советы с brauchen zu: Sie brauchen nur… / Sie brauchen nicht…", "договоритесь о плане: Flugmodus, analoger Wecker, Offline-Zeiten"]},
+  "grammar": {
+    "title": "Du brauchst nur abzuschalten — brauchen + zu",
+    "text": [
+      "Nicht brauchen + zu + инфинитив значит «не нужно, не обязательно» — это вежливая замена nicht müssen: Du brauchst nicht sofort zu antworten (= Du musst nicht sofort antworten). Am Wochenende brauche ich keine Mails zu lesen.",
+      "Nur brauchen + zu значит «нужно лишь, достаточно»: Du brauchst nur die Benachrichtigungen auszuschalten. Sie brauchen nur Bescheid zu sagen. Без nicht, kein или nur так не говорят.",
+      "Похожие обороты с zu: es genügt, … zu (достаточно), es lohnt sich, … zu (стоит, имеет смысл): Es lohnt sich, das Handy abends wegzulegen. В разговоре zu после brauchen иногда пропускают, но в письме его лучше ставить."
+    ],
+    "table": {
+      "head": ["Конструкция", "Значение", "Пример"],
+      "rows": [
+        ["nicht brauchen zu", "не нужно", "Du brauchst nicht zu antworten."],
+        ["kein … brauchen zu", "не нужно", "Ich brauche keine Mails zu lesen."],
+        ["nur brauchen zu", "нужно лишь", "Du brauchst nur abzuschalten."],
+        ["es genügt, … zu", "достаточно", "Es genügt, offline zu sein."],
+        ["es lohnt sich, … zu", "стоит, имеет смысл", "Es lohnt sich, Pausen zu machen."]
+      ]
+    },
+    "drills": [
+      {"q": "Du brauchst nicht sofort ___ antworten.", "a": "zu", "opts": ["zu", "um", "dass", "zum"], "ru": "Тебе не нужно отвечать сразу.", "hint": "brauchen + zu"},
+      {"q": "Du brauchst nur die Benachrichtigungen ___.", "a": "auszuschalten", "opts": ["auszuschalten", "zu ausschalten", "ausgeschaltet", "ausschaltest"], "ru": "Тебе нужно всего лишь отключить уведомления.", "hint": "zu внутри отделяемого глагола"},
+      {"q": "Am Wochenende ___ ich keine Mails zu lesen.", "a": "brauche", "opts": ["brauche", "muss", "soll", "darf"], "ru": "На выходных мне не нужно читать почту.", "hint": "какой глагол идёт с zu?"},
+      {"q": "Es lohnt sich, das Handy abends ___.", "a": "wegzulegen", "opts": ["wegzulegen", "zu weglegen", "weglegen", "weggelegt"], "ru": "Стоит откладывать телефон вечером.", "hint": "es lohnt sich, … zu"},
+      {"q": "Es genügt, eine Stunde am Tag offline ___ sein.", "a": "zu", "opts": ["zu", "um", "für", "am"], "ru": "Достаточно быть офлайн один час в день.", "hint": "es genügt, … zu"},
+      {"q": "Du ___ nur Bescheid zu sagen, wenn du Hilfe brauchst.", "a": "brauchst", "opts": ["brauchst", "musst", "sollst", "kannst"], "ru": "Тебе нужно лишь сказать, если понадобится помощь.", "hint": "nur … zu"}
+    ]
+  },
+  "words": [
+    {"de": "das digitale Wohlbefinden", "ru": "цифровое благополучие", "ex": "Digitales Wohlbefinden kann man lernen.", "exRu": "Цифровой гигиене можно научиться."},
+    {"de": "die Handysucht", "ru": "зависимость от телефона", "ex": "Handysucht betrifft auch Erwachsene.", "exRu": "Зависимость от телефона бывает и у взрослых."},
+    {"de": "süchtig", "ru": "зависимый", "ex": "Ich bin süchtig nach sozialen Medien.", "exRu": "Я зависим от соцсетей."},
+    {"de": "das endlose Scrollen", "ru": "бесконечное листание ленты", "ex": "Endloses Scrollen stiehlt Stunden.", "exRu": "Бесконечное листание крадёт часы."},
+    {"de": "scrollen", "ru": "листать ленту", "ex": "Ich scrolle, ohne nachzudenken.", "exRu": "Я листаю, не думая."},
+    {"de": "die Benachrichtigung", "ru": "уведомление", "ex": "Ich habe alle Benachrichtigungen ausgeschaltet.", "exRu": "Я отключил все уведомления."},
+    {"de": "stummschalten", "ru": "отключать звук", "ex": "Schalte den Gruppenchat stumm.", "exRu": "Отключи звук в групповом чате."},
+    {"de": "der Digital Detox", "ru": "цифровой детокс", "ex": "Ich habe eine Woche Digital Detox gemacht.", "exRu": "Я устроил неделю цифрового детокса."},
+    {"de": "abschalten", "ru": "отключиться, расслабиться", "ex": "Im Urlaub will ich richtig abschalten.", "exRu": "В отпуске хочу по-настоящему отключиться."},
+    {"de": "die Bildschirmzeit", "ru": "экранное время", "ex": "Meine Bildschirmzeit beträgt sechs Stunden.", "exRu": "Моё экранное время — шесть часов."},
+    {"de": "das Blaulicht", "ru": "синий свет (экрана)", "ex": "Blaulicht stört den Schlaf.", "exRu": "Синий свет мешает сну."},
+    {"de": "die Schlafstörung", "ru": "нарушение сна", "ex": "Viele Jugendliche haben Schlafstörungen.", "exRu": "У многих подростков проблемы со сном."},
+    {"de": "die Angst, etwas zu verpassen", "ru": "страх что-то пропустить", "ex": "Die Angst, etwas zu verpassen, hält mich wach.", "exRu": "Страх что-то пропустить не даёт мне спать."},
+    {"de": "der soziale Vergleich", "ru": "сравнение себя с другими", "ex": "Der soziale Vergleich im Netz macht unglücklich.", "exRu": "Сравнение себя с другими в сети делает несчастным."},
+    {"de": "das Cybermobbing", "ru": "кибербуллинг", "ex": "Die Schule kämpft gegen Cybermobbing.", "exRu": "Школа борется с кибербуллингом."},
+    {"de": "die Belohnung", "ru": "награда", "ex": "Das Gehirn sucht die schnelle Belohnung.", "exRu": "Мозг ищет быструю награду."},
+    {"de": "die Aufmerksamkeitsspanne", "ru": "концентрация внимания", "ex": "Unsere Aufmerksamkeitsspanne wird kürzer.", "exRu": "Мы всё хуже концентрируемся."},
+    {"de": "das Multitasking", "ru": "многозадачность", "ex": "Multitasking ist ein Mythos.", "exRu": "Многозадачность — миф."},
+    {"de": "die Kindersicherung", "ru": "родительский контроль", "ex": "Ich habe die Kindersicherung aktiviert.", "exRu": "Я включил родительский контроль."},
+    {"de": "der Flugmodus", "ru": "авиарежим", "ex": "Nachts ist mein Handy im Flugmodus.", "exRu": "Ночью мой телефон в авиарежиме."},
+    {"de": "der analoge Wecker", "ru": "обычный будильник", "ex": "Ich habe mir einen analogen Wecker gekauft.", "exRu": "Я купил обычный будильник."},
+    {"de": "die Erreichbarkeit", "ru": "доступность (по связи)", "ex": "Der Chef erwartet ständige Erreichbarkeit.", "exRu": "Начальник ждёт, что я всегда на связи."},
+    {"de": "erreichbar", "ru": "доступный (на связи)", "ex": "Am Wochenende bin ich nicht erreichbar.", "exRu": "На выходных я не на связи."},
+    {"de": "zwanghaft", "ru": "навязчивый", "ex": "Ich checke zwanghaft mein Handy.", "exRu": "Я навязчиво проверяю телефон."},
+    {"de": "die Reizüberflutung", "ru": "перегрузка впечатлениями", "ex": "Die Reizüberflutung macht mich müde.", "exRu": "Перегрузка впечатлениями меня утомляет."},
+    {"de": "die Ablenkung", "ru": "отвлечение", "ex": "Das Handy ist eine ständige Ablenkung.", "exRu": "Телефон постоянно отвлекает."},
+    {"de": "sich ablenken lassen", "ru": "отвлекаться", "ex": "Ich lasse mich alle zwei Minuten ablenken.", "exRu": "Я отвлекаюсь каждые две минуты."},
+    {"de": "ständig", "ru": "постоянно", "ex": "Er ist ständig online.", "exRu": "Он постоянно в сети."}
+  ]
+}
