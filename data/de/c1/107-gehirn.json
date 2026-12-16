@@ -1,0 +1,63 @@
+{
+  "id": "c1/107-gehirn",
+  "title": "Мозг и память",
+  "titleDe": "Gehirn und Gedächtnis",
+  "emoji": "🧠",
+  "talk": {"role": "Dr. Hoffmann, невролог из Гамбурга", "scene": "Ты пришёл на приём: в последнее время тебе трудно сосредоточиться.", "tasks": ["расскажи, что можно было сделать раньше: Das hätte früher erkannt werden können", "спроси, как тренировать память и мозг", "обсудите сон, стресс и экраны"]},
+  "grammar": {
+    "title": "Das hätte verhindert werden können — пассив в Konjunktiv II",
+    "text": [
+      "Чтобы сказать «это можно было бы сделать (но не сделали)» без указания, кто действует, используют пассив в Konjunktiv II прошедшего: hätte + Partizip II + werden + können / müssen / sollen. Die Krankheit hätte früher erkannt werden können (болезнь можно было распознать раньше).",
+      "Порядок в конце: Partizip II + werden + модальный глагол — всегда в такой последовательности: verhindert werden können, gemacht werden müssen, informiert werden sollen. В придаточном hätte уходит в самое начало этой группы: …, dass das hätte verhindert werden können.",
+      "Без модального глагола: wäre + Partizip II + worden: Der Patient wäre gerettet worden, wenn… (пациента спасли бы, если бы…). Это типичный язык отчётов, новостей и разборов ошибок."
+    ],
+    "table": {
+      "head": ["Значение", "Форма", "Пример"],
+      "rows": [
+        ["можно было бы", "hätte … werden können", "Das hätte verhindert werden können."],
+        ["нужно было бы", "hätte … werden müssen", "Er hätte operiert werden müssen."],
+        ["следовало бы", "hätte … werden sollen", "Wir hätten informiert werden sollen."],
+        ["было бы сделано", "wäre … worden", "Er wäre gerettet worden."],
+        ["в придаточном", "…, dass es hätte … werden können", "…, dass es hätte erkannt werden können."]
+      ]
+    },
+    "drills": [
+      {"q": "Die Krankheit hätte früher erkannt ___ können.", "a": "werden", "opts": ["werden", "worden", "wird", "geworden"], "ru": "Болезнь можно было распознать раньше.", "hint": "Partizip II + … + können"},
+      {"q": "Der Patient ___ sofort operiert werden müssen.", "a": "hätte", "opts": ["hätte", "wäre", "würde", "hat"], "ru": "Пациента нужно было сразу оперировать.", "hint": "с модальным глаголом — haben"},
+      {"q": "Wir hätten über das Risiko informiert werden ___.", "a": "sollen", "opts": ["sollen", "gesollt", "sollten", "soll"], "ru": "Нас следовало бы проинформировать о риске.", "hint": "инфинитив, не Partizip"},
+      {"q": "Er ___ gerettet worden, wenn der Arzt früher gekommen wäre.", "a": "wäre", "opts": ["wäre", "hätte", "würde", "ist"], "ru": "Его бы спасли, если бы врач пришёл раньше.", "hint": "без модального — sein"},
+      {"q": "Ich glaube, dass der Unfall hätte verhindert werden ___.", "a": "können", "opts": ["können", "gekonnt", "konnte", "kann"], "ru": "Думаю, что аварию можно было предотвратить.", "hint": "в конце — модальный инфинитив"},
+      {"q": "Das hätte ___ werden müssen.", "a": "gemacht", "opts": ["gemacht", "machen", "macht", "zu machen"], "ru": "Это нужно было сделать.", "hint": "Partizip II"}
+    ]
+  },
+  "words": [
+    {"de": "das Gehirn", "ru": "мозг", "ex": "Das Gehirn verbraucht viel Energie.", "exRu": "Мозг потребляет много энергии."},
+    {"de": "der Verstand", "ru": "рассудок, ум", "ex": "Hast du den Verstand verloren?", "exRu": "Ты что, с ума сошёл?"},
+    {"de": "die Nervenzelle", "ru": "нервная клетка", "ex": "Wir haben Milliarden Nervenzellen.", "exRu": "У нас миллиарды нервных клеток."},
+    {"de": "das Kurzzeitgedächtnis", "ru": "кратковременная память", "ex": "Das Kurzzeitgedächtnis hält nur Sekunden.", "exRu": "Кратковременная память держится лишь секунды."},
+    {"de": "das Langzeitgedächtnis", "ru": "долговременная память", "ex": "Schlaf stärkt das Langzeitgedächtnis.", "exRu": "Сон укрепляет долговременную память."},
+    {"de": "sich einprägen", "ru": "запоминать, запечатлеть", "ex": "Ich präge mir Wörter mit Bildern ein.", "exRu": "Я запоминаю слова с помощью картинок."},
+    {"de": "die Vergesslichkeit", "ru": "забывчивость", "ex": "Vergesslichkeit ist im Alter normal.", "exRu": "Забывчивость в старости — норма."},
+    {"de": "vergesslich", "ru": "забывчивый", "ex": "Ich bin so vergesslich!", "exRu": "Я такой забывчивый!"},
+    {"de": "der Neurologe", "ru": "невролог", "ex": "Der Neurologe hat Untersuchungen angeordnet.", "exRu": "Невролог назначил обследования."},
+    {"de": "die Demenz", "ru": "деменция", "ex": "Demenz betrifft viele ältere Menschen.", "exRu": "Деменция поражает многих пожилых людей."},
+    {"de": "die Alzheimer-Krankheit", "ru": "болезнь Альцгеймера", "ex": "Meine Oma hat Alzheimer.", "exRu": "У моей бабушки болезнь Альцгеймера."},
+    {"de": "die Hirnforschung", "ru": "исследование мозга", "ex": "Die Hirnforschung macht große Fortschritte.", "exRu": "Исследование мозга делает большие успехи."},
+    {"de": "das Unterbewusstsein", "ru": "подсознание", "ex": "Das Unterbewusstsein beeinflusst unsere Entscheidungen.", "exRu": "Подсознание влияет на наши решения."},
+    {"de": "das Unbewusste", "ru": "бессознательное", "ex": "Freud erforschte das Unbewusste.", "exRu": "Фрейд исследовал бессознательное."},
+    {"de": "die Intuition", "ru": "интуиция", "ex": "Ich habe meiner Intuition vertraut.", "exRu": "Я доверился интуиции."},
+    {"de": "die Schlussfolgerung ziehen", "ru": "делать вывод", "ex": "Daraus ziehe ich eine klare Schlussfolgerung.", "exRu": "Из этого я делаю ясный вывод."},
+    {"de": "die Angststörung", "ru": "тревожное расстройство", "ex": "Sie wird wegen einer Angststörung behandelt.", "exRu": "Её лечат от тревожного расстройства."},
+    {"de": "das Gedächtnistraining", "ru": "тренировка памяти", "ex": "Sudoku ist gutes Gedächtnistraining.", "exRu": "Судоку — хорошая тренировка памяти."},
+    {"de": "die Eselsbrücke", "ru": "мнемоническая подсказка", "ex": "Ich merke mir das mit einer Eselsbrücke.", "exRu": "Я запоминаю это с помощью подсказки."},
+    {"de": "einen Blackout haben", "ru": "растеряться, всё забыть", "ex": "In der Prüfung hatte ich einen Blackout.", "exRu": "На экзамене у меня всё вылетело из головы."},
+    {"de": "es liegt mir auf der Zunge", "ru": "вертится на языке", "ex": "Wie heißt er? Es liegt mir auf der Zunge!", "exRu": "Как его зовут? Вертится на языке!"},
+    {"de": "geistig fit", "ru": "в ясном уме", "ex": "Mit neunzig ist er noch geistig fit.", "exRu": "В девяносто он ещё в ясном уме."},
+    {"de": "die Konzentrationsschwäche", "ru": "трудности с концентрацией", "ex": "Konzentrationsschwäche kann viele Ursachen haben.", "exRu": "У трудностей с концентрацией может быть много причин."},
+    {"de": "die Wahrnehmung", "ru": "восприятие", "ex": "Die Wahrnehmung der Zeit ändert sich im Alter.", "exRu": "Восприятие времени меняется с возрастом."},
+    {"de": "der Reiz", "ru": "раздражитель, стимул", "ex": "Das Gehirn verarbeitet unzählige Reize.", "exRu": "Мозг обрабатывает бесчисленные стимулы."},
+    {"de": "das Nervensystem", "ru": "нервная система", "ex": "Stress belastet das Nervensystem.", "exRu": "Стресс нагружает нервную систему."},
+    {"de": "verhindern", "ru": "предотвращать", "ex": "Das hätte verhindert werden können.", "exRu": "Это можно было предотвратить."},
+    {"de": "erkennen", "ru": "распознавать", "ex": "Die Krankheit wurde zu spät erkannt.", "exRu": "Болезнь распознали слишком поздно."}
+  ]
+}

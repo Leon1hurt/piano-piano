@@ -1,0 +1,63 @@
+{
+  "id": "c1/109-design",
+  "title": "Архитектура и дизайн",
+  "titleIt": "Architettura e design",
+  "emoji": "🛋️",
+  "talk": {"role": "Кьяра, дизайнер интерьеров из Милана", "scene": "Ты пришёл в её студию на Неделе дизайна и обсуждаешь ремонт квартиры.", "tasks": ["оцени проекты особыми формами: ottimo, pessimo, il minimo indispensabile", "опиши, какой стиль тебе нравится: minimalista, industriale, vintage", "обсудите, что важнее — красота или удобство"]},
+  "grammar": {
+    "title": "Ottimo, pessimo, massimo — особые степени сравнения",
+    "text": [
+      "У четырёх прилагательных есть, кроме обычных, «латинские» формы. Buono → migliore (лучший, лучше) → ottimo (отличный). Cattivo → peggiore → pessimo (ужасный). Grande → maggiore → massimo. Piccolo → minore → minimo.",
+      "Обычные формы тоже правильны: più buono, buonissimo. Но особые чаще значат «качество» или «степень»: un ottimo progetto, il minimo indispensabile, la massima attenzione, di minore importanza, la sorella maggiore (старшая сестра).",
+      "У наречий: bene → meglio → benissimo / ottimamente; male → peggio → malissimo / pessimamente. Не путай: migliore — прилагательное (un risultato migliore), meglio — наречие (lavora meglio)."
+    ],
+    "table": {
+      "head": ["Прилагательное", "Сравнительная", "Превосходная"],
+      "rows": [
+        ["buono", "migliore", "ottimo"],
+        ["cattivo", "peggiore", "pessimo"],
+        ["grande", "maggiore", "massimo"],
+        ["piccolo", "minore", "minimo"],
+        ["наречия bene / male", "meglio / peggio", "benissimo / malissimo"]
+      ]
+    },
+    "drills": [
+      {"q": "È un progetto eccellente, davvero ___.", "a": "ottimo", "opts": ["ottimo", "migliore", "massimo", "meglio"], "ru": "Это отличный проект, правда превосходный.", "hint": "очень хороший"},
+      {"q": "Il servizio era terribile, ___!", "a": "pessimo", "opts": ["pessimo", "peggiore", "minimo", "peggio"], "ru": "Обслуживание было ужасным, кошмар!", "hint": "очень плохой"},
+      {"q": "Questa soluzione è ___ di quella di ieri.", "a": "migliore", "opts": ["migliore", "meglio", "ottima", "maggiore"], "ru": "Это решение лучше вчерашнего.", "hint": "прилагательное: лучше"},
+      {"q": "Il nuovo architetto lavora ___ del precedente.", "a": "meglio", "opts": ["meglio", "migliore", "ottimo", "più buono"], "ru": "Новый архитектор работает лучше прежнего.", "hint": "наречие"},
+      {"q": "Mettiamo solo il ___ indispensabile: niente di superfluo.", "a": "minimo", "opts": ["minimo", "minore", "piccolissimo", "meno"], "ru": "Поставим только самое необходимое, ничего лишнего.", "hint": "самое малое"},
+      {"q": "Mia sorella ___ fa la designer.", "a": "maggiore", "opts": ["maggiore", "massima", "più grande di", "grandissima"], "ru": "Моя старшая сестра — дизайнер.", "hint": "старшая"}
+    ]
+  },
+  "words": [
+    {"it": "l'architetto", "ru": "архитектор", "ex": "Renzo Piano è un architetto famoso.", "exRu": "Ренцо Пьяно — знаменитый архитектор."},
+    {"it": "il design", "ru": "дизайн", "ex": "Il design italiano è famoso nel mondo.", "exRu": "Итальянский дизайн известен во всём мире."},
+    {"it": "il designer", "ru": "дизайнер", "ex": "Il designer ha disegnato questa lampada.", "exRu": "Дизайнер придумал эту лампу."},
+    {"it": "l'arredamento", "ru": "обстановка, мебель", "ex": "L'arredamento è minimalista.", "exRu": "Обстановка в стиле минимализма."},
+    {"it": "arredare", "ru": "обставлять", "ex": "Abbiamo arredato la casa con mobili usati.", "exRu": "Мы обставили дом подержанной мебелью."},
+    {"it": "il soppalco", "ru": "антресоль, второй ярус", "ex": "Abbiamo costruito un soppalco.", "exRu": "Мы построили второй ярус."},
+    {"it": "l'open space", "ru": "открытая планировка", "ex": "La cucina è in open space.", "exRu": "Кухня в открытой планировке."},
+    {"it": "le piastrelle", "ru": "плитка", "ex": "Le piastrelle del bagno sono blu.", "exRu": "Плитка в ванной синяя."},
+    {"it": "il parquet", "ru": "паркет", "ex": "Abbiamo messo il parquet.", "exRu": "Мы положили паркет."},
+    {"it": "l'illuminazione", "ru": "освещение", "ex": "L'illuminazione cambia l'atmosfera.", "exRu": "Освещение меняет атмосферу."},
+    {"it": "minimalista", "ru": "минималистский", "ex": "Preferisco uno stile minimalista.", "exRu": "Я предпочитаю минимализм."},
+    {"it": "industriale", "ru": "индустриальный, лофт", "ex": "Il loft ha uno stile industriale.", "exRu": "Лофт в индустриальном стиле."},
+    {"it": "funzionale", "ru": "функциональный", "ex": "Il mobile è bello e funzionale.", "exRu": "Мебель красивая и функциональная."},
+    {"it": "l'estetica", "ru": "эстетика", "ex": "Per lui conta solo l'estetica.", "exRu": "Для него важна только эстетика."},
+    {"it": "la forma", "ru": "форма", "ex": "La forma segue la funzione.", "exRu": "Форма следует за функцией."},
+    {"it": "il materiale", "ru": "материал", "ex": "Usiamo materiali riciclati.", "exRu": "Мы используем переработанные материалы."},
+    {"it": "il Bosco Verticale", "ru": "«Вертикальный лес» (дома с деревьями)", "ex": "Il Bosco Verticale è pieno di alberi.", "exRu": "«Вертикальный лес» полон деревьев."},
+    {"it": "massimo", "ru": "максимальный", "ex": "Lavoriamo con la massima attenzione.", "exRu": "Мы работаем с максимальным вниманием."},
+    {"it": "minimo", "ru": "минимальный", "ex": "Non ho la minima idea.", "exRu": "Понятия не имею."},
+    {"it": "il Salone del Mobile", "ru": "Миланский мебельный салон", "ex": "Ad aprile vado al Salone del Mobile.", "exRu": "В апреле я иду на Мебельный салон."},
+    {"it": "il geometra", "ru": "техник-строитель, прораб", "ex": "Il geometra ha controllato i lavori.", "exRu": "Прораб проверил работы."},
+    {"it": "la poltrona", "ru": "кресло", "ex": "Questa poltrona è un'icona del design.", "exRu": "Это кресло — икона дизайна."},
+    {"it": "il divano letto", "ru": "диван-кровать", "ex": "Il divano letto è comodissimo.", "exRu": "Диван-кровать очень удобный."},
+    {"it": "la mensola", "ru": "полка", "ex": "Ho montato una mensola in cucina.", "exRu": "Я повесил полку на кухне."},
+    {"it": "la carta da parati", "ru": "обои", "ex": "Abbiamo scelto una carta da parati a fiori.", "exRu": "Мы выбрали обои в цветочек."},
+    {"it": "l'arredatore", "ru": "декоратор интерьеров", "ex": "L'arredatore ha scelto i colori.", "exRu": "Декоратор выбрал цвета."},
+    {"it": "il complemento d'arredo", "ru": "предмет декора", "ex": "Il tappeto è un complemento d'arredo.", "exRu": "Ковёр — предмет декора."},
+    {"it": "l'ergonomia", "ru": "эргономика", "ex": "La sedia è studiata per l'ergonomia.", "exRu": "Стул продуман с точки зрения эргономики."}
+  ]
+}

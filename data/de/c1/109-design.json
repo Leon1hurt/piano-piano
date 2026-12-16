@@ -1,0 +1,63 @@
+{
+  "id": "c1/109-design",
+  "title": "Архитектура и дизайн",
+  "titleDe": "Architektur und Design",
+  "emoji": "🛋️",
+  "talk": {"role": "Lea, дизайнер интерьеров из Берлина", "scene": "Ты пришёл в её студию и обсуждаешь ремонт квартиры.", "tasks": ["оцени проекты усилителями: äußerst gelungen, ziemlich teuer, durchaus möglich", "опиши, какой стиль тебе нравится: minimalistisch, im Industriestil, Bauhaus", "обсудите, что важнее — красота или удобство"]},
+  "grammar": {
+    "title": "Äußerst, höchst, ziemlich, durchaus — насколько?",
+    "text": [
+      "Чтобы точно передать степень, обычного sehr мало. Усилители: äußerst (крайне), höchst (в высшей степени, книжно), überaus (чрезвычайно), ausgesprochen (подчёркнуто, исключительно), besonders. Das Projekt ist äußerst gelungen. Das ist höchst interessant.",
+      "Смягчители: ziemlich (довольно), recht (вполне, довольно), einigermaßen (более-менее), relativ, etwas: Die Wohnung ist ziemlich klein. Das Ergebnis ist einigermaßen zufriedenstellend.",
+      "Durchaus — «вполне, безусловно» (подтверждает возможность): Das ist durchaus möglich. Keineswegs / keinesfalls — «ни в коем случае, вовсе не»: Das ist keineswegs billig. Ganz перед прилагательным разговорно значит «вполне» (ganz gut — неплохо), а не «совсем»!"
+    ],
+    "table": {
+      "head": ["Слово", "Сила", "Пример"],
+      "rows": [
+        ["äußerst, höchst, überaus", "крайне, в высшей степени", "äußerst gelungen"],
+        ["ausgesprochen", "исключительно", "ausgesprochen schön"],
+        ["ziemlich, recht", "довольно", "ziemlich teuer"],
+        ["einigermaßen", "более-менее", "einigermaßen zufrieden"],
+        ["durchaus / keineswegs", "вполне / вовсе не", "durchaus möglich / keineswegs billig"]
+      ]
+    },
+    "drills": [
+      {"q": "Das Projekt ist ___ gelungen — ein Meisterwerk!", "a": "äußerst", "opts": ["äußerst", "ziemlich", "einigermaßen", "etwas"], "ru": "Проект крайне удачен — шедевр!", "hint": "очень сильно"},
+      {"q": "Die Wohnung ist schön, aber ___ klein.", "a": "ziemlich", "opts": ["ziemlich", "keineswegs", "höchst", "überaus"], "ru": "Квартира красивая, но довольно маленькая.", "hint": "довольно"},
+      {"q": "Ein Umbau ist ___ möglich, wenn das Budget reicht.", "a": "durchaus", "opts": ["durchaus", "keineswegs", "kaum", "äußerst"], "ru": "Перестройка вполне возможна, если хватит бюджета.", "hint": "вполне"},
+      {"q": "Designermöbel sind ___ billig.", "a": "keineswegs", "opts": ["keineswegs", "durchaus", "ziemlich", "recht"], "ru": "Дизайнерская мебель вовсе не дешёвая.", "hint": "вовсе не"},
+      {"q": "Mit dem Ergebnis bin ich ___ zufrieden — es geht so.", "a": "einigermaßen", "opts": ["einigermaßen", "äußerst", "überaus", "höchst"], "ru": "Результатом я более-менее доволен — так себе.", "hint": "более-менее"},
+      {"q": "Diese Frage ist ___ interessant, Herr Professor.", "a": "höchst", "opts": ["höchst", "ziemlich", "keineswegs", "kaum"], "ru": "Этот вопрос в высшей степени интересен, господин профессор.", "hint": "книжно, в высшей степени"}
+    ]
+  },
+  "words": [
+    {"de": "der Architekt", "ru": "архитектор", "ex": "Der Architekt hat das Museum entworfen.", "exRu": "Архитектор спроектировал музей."},
+    {"de": "das Design", "ru": "дизайн", "ex": "Skandinavisches Design ist schlicht.", "exRu": "Скандинавский дизайн прост."},
+    {"de": "der Designer", "ru": "дизайнер", "ex": "Die Designerin hat diese Lampe entworfen.", "exRu": "Дизайнер придумала эту лампу."},
+    {"de": "die Einrichtung", "ru": "обстановка, интерьер", "ex": "Die Einrichtung ist minimalistisch.", "exRu": "Обстановка минималистская."},
+    {"de": "einrichten", "ru": "обставлять", "ex": "Wir haben die Wohnung mit gebrauchten Möbeln eingerichtet.", "exRu": "Мы обставили квартиру подержанной мебелью."},
+    {"de": "der Entwurf", "ru": "проект, эскиз", "ex": "Der Entwurf hat einen Preis gewonnen.", "exRu": "Проект получил премию."},
+    {"de": "entwerfen", "ru": "проектировать, разрабатывать", "ex": "Sie entwirft nachhaltige Häuser.", "exRu": "Она проектирует экологичные дома."},
+    {"de": "der Grundriss", "ru": "план (этажа)", "ex": "Schauen wir uns den Grundriss an.", "exRu": "Посмотрим план квартиры."},
+    {"de": "der Umbau", "ru": "перестройка", "ex": "Der Umbau dauert drei Monate.", "exRu": "Перестройка займёт три месяца."},
+    {"de": "der Fußboden", "ru": "пол", "ex": "Der Fußboden ist aus Holz.", "exRu": "Пол деревянный."},
+    {"de": "die Fliesen", "ru": "плитка", "ex": "Die Fliesen im Bad sind blau.", "exRu": "Плитка в ванной синяя."},
+    {"de": "das Parkett", "ru": "паркет", "ex": "Wir haben Parkett verlegt.", "exRu": "Мы постелили паркет."},
+    {"de": "die Beleuchtung", "ru": "освещение", "ex": "Die Beleuchtung verändert die Atmosphäre.", "exRu": "Освещение меняет атмосферу."},
+    {"de": "minimalistisch", "ru": "минималистский", "ex": "Ich mag es minimalistisch.", "exRu": "Мне нравится минимализм."},
+    {"de": "der Industriestil", "ru": "индустриальный стиль", "ex": "Das Loft ist im Industriestil eingerichtet.", "exRu": "Лофт обставлен в индустриальном стиле."},
+    {"de": "das Bauhaus", "ru": "Баухаус", "ex": "Das Bauhaus hat das Design revolutioniert.", "exRu": "Баухаус совершил революцию в дизайне."},
+    {"de": "funktional", "ru": "функциональный", "ex": "Die Möbel sind schön und funktional.", "exRu": "Мебель красивая и функциональная."},
+    {"de": "die Ästhetik", "ru": "эстетика", "ex": "Für ihn zählt nur die Ästhetik.", "exRu": "Для него важна только эстетика."},
+    {"de": "die Form folgt der Funktion", "ru": "форма следует за функцией", "ex": "Das Motto lautet: Die Form folgt der Funktion.", "exRu": "Девиз: форма следует за функцией."},
+    {"de": "der Werkstoff", "ru": "материал", "ex": "Wir verwenden recycelte Werkstoffe.", "exRu": "Мы используем переработанные материалы."},
+    {"de": "der Raum", "ru": "пространство, комната", "ex": "Man muss den Raum besser nutzen.", "exRu": "Нужно лучше использовать пространство."},
+    {"de": "äußerst", "ru": "крайне", "ex": "Das Ergebnis ist äußerst gelungen.", "exRu": "Результат крайне удачный."},
+    {"de": "höchst", "ru": "в высшей степени", "ex": "Das ist höchst ungewöhnlich.", "exRu": "Это в высшей степени необычно."},
+    {"de": "ausgesprochen", "ru": "исключительно, подчёркнуто", "ex": "Die Wohnung ist ausgesprochen gemütlich.", "exRu": "Квартира исключительно уютная."},
+    {"de": "einigermaßen", "ru": "более-менее", "ex": "Ich bin einigermaßen zufrieden.", "exRu": "Я более-менее доволен."},
+    {"de": "durchaus", "ru": "вполне, безусловно", "ex": "Das ist durchaus möglich.", "exRu": "Это вполне возможно."},
+    {"de": "keineswegs", "ru": "вовсе не, ни в коем случае", "ex": "Das ist keineswegs billig.", "exRu": "Это вовсе не дёшево."},
+    {"de": "der Bauleiter", "ru": "прораб", "ex": "Der Bauleiter kontrolliert die Arbeiten.", "exRu": "Прораб контролирует работы."}
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "c1/107-mente",
+  "title": "Мозг и память",
+  "titleIt": "La mente e la memoria",
+  "emoji": "🧠",
+  "talk": {"role": "Доктор Ферри, невролог из Падуи", "scene": "Ты пришёл на приём: в последнее время тебе трудно сосредоточиться.", "tasks": ["опиши, как меняется ситуация: La concentrazione va peggiorando…", "спроси, как тренировать память и мозг", "обсудите сон, стресс и экраны"]},
+  "grammar": {
+    "title": "Va peggiorando — andare + gerundio",
+    "text": [
+      "Stare + gerundio — действие прямо сейчас: Sto leggendo. А andare + gerundio показывает постепенный процесс, который развивается со временем: La memoria va peggiorando (память постепенно ухудшается). La situazione va migliorando.",
+      "Andare спрягается в нужном времени, gerundio не меняется: La febbre andava calando. Le ricerche sono andate avanzando negli anni. Часто с глаголами изменения: crescere, aumentare, diminuire, peggiorare, migliorare, scomparire.",
+      "Venire + gerundio — похожий книжный вариант (постепенно, по мере): Come veniva dicendo il professore… Andare + participio — это другое: долженствование (va preso = нужно принять). Не путай: La medicina va presa vs La febbre va scendendo."
+    ],
+    "table": {
+      "head": ["Конструкция", "Значение", "Пример"],
+      "rows": [
+        ["stare + gerundio", "прямо сейчас", "Sto studiando."],
+        ["andare + gerundio", "постепенно, со временем", "La memoria va peggiorando."],
+        ["в прошедшем", "andava / è andato + gerundio", "La febbre andava calando."],
+        ["andare + participio", "нужно (пассив)", "La medicina va presa."],
+        ["venire + gerundio", "по мере (книжно)", "Come veniva spiegando…"]
+      ]
+    },
+    "drills": [
+      {"q": "Con l'età la memoria ___ peggiorando.", "a": "va", "opts": ["va", "sta", "è", "ha"], "ru": "С возрастом память постепенно ухудшается.", "hint": "постепенный процесс"},
+      {"q": "La febbre andava ___ lentamente.", "a": "calando", "opts": ["calando", "calata", "calare", "cala"], "ru": "Температура медленно спадала.", "hint": "gerundio"},
+      {"q": "In questo momento ___ leggendo un libro sul cervello.", "a": "sto", "opts": ["sto", "vado", "sono", "ho"], "ru": "Сейчас я читаю книгу о мозге.", "hint": "прямо сейчас"},
+      {"q": "Il numero dei pazienti ___ aumentando di anno in anno.", "a": "va", "opts": ["va", "sta", "viene", "è"], "ru": "Число пациентов растёт из года в год.", "hint": "di anno in anno — постепенно"},
+      {"q": "Questa medicina ___ presa due volte al giorno.", "a": "va", "opts": ["va", "sta", "viene", "è andata"], "ru": "Это лекарство нужно принимать два раза в день.", "hint": "долженствование + participio"},
+      {"q": "I sintomi sono andati ___ nel corso della settimana.", "a": "scomparendo", "opts": ["scomparendo", "scomparsi", "scomparire", "scompare"], "ru": "Симптомы постепенно исчезли за неделю.", "hint": "andare + gerundio"}
+    ]
+  },
+  "words": [
+    {"it": "la mente", "ru": "ум, разум", "ex": "La mente umana è un mistero.", "exRu": "Человеческий разум — загадка."},
+    {"it": "il cervello", "ru": "мозг", "ex": "Il cervello consuma molta energia.", "exRu": "Мозг потребляет много энергии."},
+    {"it": "il neurone", "ru": "нейрон", "ex": "Abbiamo miliardi di neuroni.", "exRu": "У нас миллиарды нейронов."},
+    {"it": "la memoria a breve termine", "ru": "кратковременная память", "ex": "La memoria a breve termine dura pochi secondi.", "exRu": "Кратковременная память длится несколько секунд."},
+    {"it": "la memoria a lungo termine", "ru": "долговременная память", "ex": "Il sonno rafforza la memoria a lungo termine.", "exRu": "Сон укрепляет долговременную память."},
+    {"it": "memorizzare", "ru": "запоминать", "ex": "Memorizzo meglio scrivendo a mano.", "exRu": "Я лучше запоминаю, когда пишу от руки."},
+    {"it": "la dimenticanza", "ru": "забывчивость, провал в памяти", "ex": "È solo una piccola dimenticanza.", "exRu": "Это просто маленькая забывчивость."},
+    {"it": "la concentrazione", "ru": "концентрация", "ex": "Ho problemi di concentrazione.", "exRu": "У меня проблемы с концентрацией."},
+    {"it": "l'attenzione", "ru": "внимание", "ex": "Mantenere l'attenzione è difficile.", "exRu": "Удерживать внимание трудно."},
+    {"it": "il neurologo", "ru": "невролог", "ex": "Il neurologo mi ha prescritto degli esami.", "exRu": "Невролог назначил мне обследования."},
+    {"it": "la demenza", "ru": "деменция", "ex": "La demenza colpisce molti anziani.", "exRu": "Деменция поражает многих пожилых."},
+    {"it": "l'Alzheimer", "ru": "болезнь Альцгеймера", "ex": "Mia nonna ha l'Alzheimer.", "exRu": "У моей бабушки болезнь Альцгеймера."},
+    {"it": "il declino cognitivo", "ru": "когнитивное снижение", "ex": "Lo sport rallenta il declino cognitivo.", "exRu": "Спорт замедляет когнитивное снижение."},
+    {"it": "la plasticità cerebrale", "ru": "пластичность мозга", "ex": "La plasticità cerebrale dura tutta la vita.", "exRu": "Пластичность мозга сохраняется всю жизнь."},
+    {"it": "l'inconscio", "ru": "бессознательное", "ex": "Freud studiò l'inconscio.", "exRu": "Фрейд изучал бессознательное."},
+    {"it": "il subconscio", "ru": "подсознание", "ex": "Il subconscio influenza le scelte.", "exRu": "Подсознание влияет на выбор."},
+    {"it": "l'intuizione", "ru": "интуиция", "ex": "Ho seguito la mia intuizione.", "exRu": "Я последовал интуиции."},
+    {"it": "il ragionamento", "ru": "рассуждение", "ex": "Il suo ragionamento non regge.", "exRu": "Его рассуждение не выдерживает критики."},
+    {"it": "la logica", "ru": "логика", "ex": "Manca di logica.", "exRu": "Тут нет логики."},
+    {"it": "rimuovere", "ru": "вытеснять (из памяти)", "ex": "Ha rimosso quel trauma.", "exRu": "Он вытеснил ту травму."},
+    {"it": "lo stress cronico", "ru": "хронический стресс", "ex": "Lo stress cronico danneggia il cervello.", "exRu": "Хронический стресс вредит мозгу."},
+    {"it": "l'allenamento mentale", "ru": "тренировка ума", "ex": "Il sudoku è un buon allenamento mentale.", "exRu": "Судоку — хорошая тренировка для ума."},
+    {"it": "la mnemotecnica", "ru": "мнемотехника", "ex": "Uso la mnemotecnica per le date.", "exRu": "Для дат я использую мнемотехнику."},
+    {"it": "lucido", "ru": "ясный (об уме)", "ex": "A novant'anni è ancora lucido.", "exRu": "В девяносто лет у него ясный ум."},
+    {"it": "smemorato", "ru": "забывчивый", "ex": "Sono così smemorato!", "exRu": "Я такой забывчивый!"},
+    {"it": "avere un vuoto di memoria", "ru": "провал в памяти", "ex": "All'esame ho avuto un vuoto di memoria.", "exRu": "На экзамене у меня случился провал в памяти."},
+    {"it": "ce l'ho sulla punta della lingua", "ru": "вертится на языке", "ex": "Come si chiama? Ce l'ho sulla punta della lingua!", "exRu": "Как его зовут? Вертится на языке!"},
+    {"it": "calare", "ru": "снижаться, спадать", "ex": "La febbre sta calando.", "exRu": "Температура спадает."}
+  ]
+}

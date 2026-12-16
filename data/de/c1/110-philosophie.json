@@ -1,0 +1,63 @@
+{
+  "id": "c1/110-philosophie",
+  "title": "Философия и смысл жизни",
+  "titleDe": "Philosophie und Sinn des Lebens",
+  "emoji": "🤔",
+  "talk": {"role": "Felix, студент-философ из Тюбингена", "scene": "Вы засиделись допоздна и спорите о смысле жизни.", "tasks": ["используй инфинитив как существительное: Beim Nachdenken merke ich…, Das Reisen öffnet den Geist", "спроси его мнение о свободе, счастье и смерти", "сформулируй свою жизненную философию"]},
+  "grammar": {
+    "title": "Das Reisen, beim Lesen, zum Nachdenken — инфинитив как существительное",
+    "text": [
+      "Любой инфинитив можно сделать существительным: пишется с большой буквы и всегда среднего рода (das). Das Reisen öffnet den Geist (путешествия открывают ум). Das ständige Klagen nervt mich (постоянные жалобы меня раздражают).",
+      "Очень частые сочетания с предлогами: beim + Infinitiv = «во время, когда»: Beim Lesen schlafe ich ein (за чтением я засыпаю). Zum + Infinitiv = «для»: Das Buch regt zum Nachdenken an (книга заставляет задуматься). Ins + Infinitiv: ins Grübeln kommen (задуматься).",
+      "С дополнением: das Fahrradfahren, das Zähneputzen — пишется слитно. Некоторые стали обычными существительными: das Wissen (знание), das Leben, das Vertrauen, das Gewissen (совесть), das Dasein (бытие)."
+    ],
+    "table": {
+      "head": ["Конструкция", "Перевод", "Пример"],
+      "rows": [
+        ["das + Infinitiv", "-ние, -ка (процесс)", "Das Reisen bildet."],
+        ["beim + Infinitiv", "во время, при", "Beim Kochen höre ich Musik."],
+        ["zum + Infinitiv", "для, чтобы", "Das ist zum Lachen."],
+        ["ins + Infinitiv", "начать что-то", "ins Grübeln kommen"],
+        ["слитно с дополнением", "", "das Fahrradfahren"]
+      ]
+    },
+    "drills": [
+      {"q": "___ Reisen öffnet den Geist.", "a": "Das", "opts": ["Das", "Der", "Die", "Dem"], "ru": "Путешествия открывают ум.", "hint": "всегда средний род"},
+      {"q": "___ Lesen schlafe ich oft ein.", "a": "Beim", "opts": ["Beim", "Zum", "Ins", "Vom"], "ru": "За чтением я часто засыпаю.", "hint": "во время"},
+      {"q": "Das Buch regt ___ Nachdenken an.", "a": "zum", "opts": ["zum", "beim", "ins", "am"], "ru": "Книга заставляет задуматься.", "hint": "anregen zu"},
+      {"q": "Nach dem Gespräch kam ich ins ___.", "a": "Grübeln", "opts": ["Grübeln", "Grübelei", "Grübler", "Grübelnd"], "ru": "После разговора я задумался.", "hint": "существительное с большой буквы"},
+      {"q": "Sein ständiges ___ geht mir auf die Nerven.", "a": "Klagen", "opts": ["Klagen", "Klage", "Kläger", "Klagend"], "ru": "Его постоянные жалобы действуют мне на нервы.", "hint": "инфинитив как существительное"},
+      {"q": "___ ist Macht, sagte Francis Bacon.", "a": "Wissen", "opts": ["Wissen", "Gewusst", "Wisser", "Wissend"], "ru": "Знание — сила, говорил Фрэнсис Бэкон.", "hint": "знание"}
+    ]
+  },
+  "words": [
+    {"de": "die Philosophie", "ru": "философия", "ex": "Ich studiere Philosophie in Tübingen.", "exRu": "Я изучаю философию в Тюбингене."},
+    {"de": "der Philosoph", "ru": "философ", "ex": "Kant ist der bekannteste deutsche Philosoph.", "exRu": "Кант — самый известный немецкий философ."},
+    {"de": "der Sinn des Lebens", "ru": "смысл жизни", "ex": "Was ist der Sinn des Lebens?", "exRu": "В чём смысл жизни?"},
+    {"de": "das Dasein", "ru": "бытие, существование", "ex": "Das Dasein ist ein Rätsel.", "exRu": "Бытие — загадка."},
+    {"de": "existenziell", "ru": "экзистенциальный", "ex": "Ich stecke in einer existenziellen Krise.", "exRu": "У меня экзистенциальный кризис."},
+    {"de": "die Seele", "ru": "душа", "ex": "Glaubst du an die Seele?", "exRu": "Ты веришь в душу?"},
+    {"de": "das Gewissen", "ru": "совесть", "ex": "Ich habe ein reines Gewissen.", "exRu": "У меня чистая совесть."},
+    {"de": "die Moral", "ru": "мораль", "ex": "Die Moral verändert sich mit der Zeit.", "exRu": "Мораль меняется со временем."},
+    {"de": "Gut und Böse", "ru": "добро и зло", "ex": "Gut und Böse zu unterscheiden ist nicht leicht.", "exRu": "Различать добро и зло нелегко."},
+    {"de": "die Tugend", "ru": "добродетель", "ex": "Geduld ist eine Tugend.", "exRu": "Терпение — добродетель."},
+    {"de": "die Weisheit", "ru": "мудрость", "ex": "Mit dem Alter kommt die Weisheit.", "exRu": "С возрастом приходит мудрость."},
+    {"de": "weise", "ru": "мудрый", "ex": "Mein Großvater ist ein weiser Mann.", "exRu": "Мой дедушка — мудрый человек."},
+    {"de": "der freie Wille", "ru": "свобода воли", "ex": "Haben wir wirklich einen freien Willen?", "exRu": "У нас правда есть свобода воли?"},
+    {"de": "die Vergänglichkeit", "ru": "бренность", "ex": "Die Vergänglichkeit macht das Leben kostbar.", "exRu": "Бренность делает жизнь драгоценной."},
+    {"de": "der Glaube", "ru": "вера", "ex": "Der Glaube gibt ihm Kraft.", "exRu": "Вера даёт ему силы."},
+    {"de": "der Atheist", "ru": "атеист", "ex": "Ich bin Atheist, aber respektiere Gläubige.", "exRu": "Я атеист, но уважаю верующих."},
+    {"de": "relativ", "ru": "относительный", "ex": "Alles ist relativ.", "exRu": "Всё относительно."},
+    {"de": "absolut", "ru": "абсолютный", "ex": "Es gibt keine absolute Wahrheit.", "exRu": "Абсолютной истины не существует."},
+    {"de": "nachdenken", "ru": "размышлять", "ex": "Ich muss erst darüber nachdenken.", "exRu": "Мне нужно сначала подумать."},
+    {"de": "das Nachdenken", "ru": "размышление", "ex": "Das Buch regt zum Nachdenken an.", "exRu": "Книга заставляет задуматься."},
+    {"de": "das Denken", "ru": "мышление", "ex": "Das griechische Denken prägt Europa.", "exRu": "Греческая мысль сформировала Европу."},
+    {"de": "die Aufklärung", "ru": "Просвещение", "ex": "Kant ist ein Philosoph der Aufklärung.", "exRu": "Кант — философ Просвещения."},
+    {"de": "die Vernunft", "ru": "разум", "ex": "Die Vernunft soll uns leiten.", "exRu": "Разум должен нами руководить."},
+    {"de": "der Nihilismus", "ru": "нигилизм", "ex": "Nietzsche schrieb über den Nihilismus.", "exRu": "Ницше писал о нигилизме."},
+    {"de": "die Stoa", "ru": "стоицизм", "ex": "Die Stoa lehrt Gelassenheit.", "exRu": "Стоицизм учит невозмутимости."},
+    {"de": "die Gelassenheit", "ru": "невозмутимость, спокойствие", "ex": "Mit dem Alter kommt Gelassenheit.", "exRu": "С возрастом приходит спокойствие."},
+    {"de": "das Wissen", "ru": "знание", "ex": "Wissen macht frei.", "exRu": "Знание делает свободным."},
+    {"de": "die Pflicht erfüllen", "ru": "исполнить долг", "ex": "Ich habe nur meine Pflicht erfüllt.", "exRu": "Я лишь исполнил свой долг."}
+  ]
+}

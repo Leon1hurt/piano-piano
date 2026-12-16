@@ -1,0 +1,63 @@
+{
+  "id": "c1/108-catastrofi",
+  "title": "Природные катастрофы",
+  "titleIt": "Catastrofi naturali",
+  "emoji": "🌋",
+  "talk": {"role": "Марко, волонтёр Гражданской защиты (Protezione Civile)", "scene": "Ты помогаешь после наводнения и расспрашиваешь, что произошло.", "tasks": ["спроси, когда всё началось и закончилось: Quando è cominciata la pioggia?", "используй глаголы с avere и essere: Il fiume è salito / Abbiamo salito le scale", "обсудите, как подготовиться к землетрясению или наводнению"]},
+  "grammar": {
+    "title": "È finito / ha finito — avere или essere?",
+    "text": [
+      "Некоторые глаголы берут то avere, то essere — в зависимости от того, есть ли прямое дополнение. С дополнением (что?) — avere: Ho finito il lavoro. Abbiamo cominciato la lezione. Без дополнения (что-то само началось/закончилось) — essere: Il film è finito. La lezione è cominciata.",
+      "Так же: salire / scendere (Sono salito sul tetto — Ho salito le scale), passare (Sono passato da te — Ho passato l'estate al mare), aumentare, diminuire, cambiare (I prezzi sono aumentati — Hanno aumentato i prezzi), correre (Ho corso molto — Sono corso a casa: куда-то).",
+      "Глаголы погоды разговорно идут с обоими: Ha piovuto / È piovuto tutta la notte. Durare, costare, bastare — всегда essere: Il terremoto è durato venti secondi."
+    ],
+    "table": {
+      "head": ["Глагол", "С avere (что?)", "С essere (само)"],
+      "rows": [
+        ["finire", "Ho finito il libro.", "Il film è finito."],
+        ["cominciare", "Hanno cominciato i lavori.", "La scuola è cominciata."],
+        ["salire", "Ho salito le scale.", "Il fiume è salito."],
+        ["passare", "Ho passato l'estate qui.", "Il temporale è passato."],
+        ["aumentare", "Hanno aumentato i prezzi.", "I prezzi sono aumentati."]
+      ]
+    },
+    "drills": [
+      {"q": "Il livello del fiume ___ salito di due metri.", "a": "è", "opts": ["è", "ha", "sono", "hanno"], "ru": "Уровень реки поднялся на два метра.", "hint": "само, без дополнения"},
+      {"q": "I soccorritori ___ finito il lavoro all'alba.", "a": "hanno", "opts": ["hanno", "sono", "è", "ha"], "ru": "Спасатели закончили работу на рассвете.", "hint": "что? — il lavoro"},
+      {"q": "La scossa ___ durata venti secondi.", "a": "è", "opts": ["è", "ha", "sono", "era stato"], "ru": "Толчок длился двадцать секунд.", "hint": "durare — всегда …"},
+      {"q": "Finalmente il temporale ___ passato.", "a": "è", "opts": ["è", "ha", "sta", "va"], "ru": "Наконец гроза прошла.", "hint": "само"},
+      {"q": "Abbiamo ___ l'estate ad aiutare gli sfollati.", "a": "passato", "opts": ["passato", "passata", "passati", "passare"], "ru": "Мы провели лето, помогая эвакуированным.", "hint": "avere — причастие не меняется"},
+      {"q": "Il comune ___ cominciato la ricostruzione.", "a": "ha", "opts": ["ha", "è", "sono", "si è"], "ru": "Мэрия начала восстановление.", "hint": "что? — la ricostruzione"}
+    ]
+  },
+  "words": [
+    {"it": "la catastrofe", "ru": "катастрофа", "ex": "È stata una catastrofe naturale.", "exRu": "Это была природная катастрофа."},
+    {"it": "la scossa", "ru": "толчок (подземный)", "ex": "Abbiamo sentito una forte scossa.", "exRu": "Мы почувствовали сильный толчок."},
+    {"it": "lo sciame sismico", "ru": "серия толчков", "ex": "Lo sciame sismico dura da giorni.", "exRu": "Серия толчков продолжается уже несколько дней."},
+    {"it": "l'epicentro", "ru": "эпицентр", "ex": "L'epicentro era vicino a Perugia.", "exRu": "Эпицентр был недалеко от Перуджи."},
+    {"it": "la magnitudo", "ru": "магнитуда", "ex": "Un terremoto di magnitudo sei.", "exRu": "Землетрясение магнитудой шесть."},
+    {"it": "antisismico", "ru": "сейсмостойкий", "ex": "La scuola è stata costruita con criteri antisismici.", "exRu": "Школу построили по сейсмостойким нормам."},
+    {"it": "l'eruzione", "ru": "извержение", "ex": "L'eruzione del Vesuvio distrusse Pompei.", "exRu": "Извержение Везувия разрушило Помпеи."},
+    {"it": "la lava", "ru": "лава", "ex": "La lava ha raggiunto il paese.", "exRu": "Лава дошла до деревни."},
+    {"it": "allagare", "ru": "затоплять", "ex": "L'acqua ha allagato le cantine.", "exRu": "Вода затопила подвалы."},
+    {"it": "esondare", "ru": "выходить из берегов", "ex": "Il fiume è esondato.", "exRu": "Река вышла из берегов."},
+    {"it": "la frana", "ru": "оползень", "ex": "Una frana ha bloccato la strada.", "exRu": "Оползень перекрыл дорогу."},
+    {"it": "la valanga", "ru": "лавина", "ex": "La valanga ha travolto due sciatori.", "exRu": "Лавина накрыла двух лыжников."},
+    {"it": "l'incendio boschivo", "ru": "лесной пожар", "ex": "L'incendio boschivo è sotto controllo.", "exRu": "Лесной пожар взят под контроль."},
+    {"it": "la tromba d'aria", "ru": "смерч", "ex": "Una tromba d'aria ha scoperchiato i tetti.", "exRu": "Смерч сорвал крыши."},
+    {"it": "la grandinata", "ru": "град (явление)", "ex": "La grandinata ha rovinato le macchine.", "exRu": "Град испортил машины."},
+    {"it": "lo tsunami", "ru": "цунами", "ex": "Dopo il terremoto è arrivato lo tsunami.", "exRu": "После землетрясения пришло цунами."},
+    {"it": "l'allerta", "ru": "предупреждение, тревога", "ex": "C'è l'allerta rossa per pioggia.", "exRu": "Объявлен красный уровень опасности из-за дождя."},
+    {"it": "evacuare", "ru": "эвакуировать", "ex": "Hanno evacuato tutto il quartiere.", "exRu": "Эвакуировали весь район."},
+    {"it": "lo sfollato", "ru": "эвакуированный, беженец (из-за бедствия)", "ex": "Gli sfollati dormono nelle tende.", "exRu": "Эвакуированные спят в палатках."},
+    {"it": "il soccorritore", "ru": "спасатель", "ex": "I soccorritori hanno lavorato tutta la notte.", "exRu": "Спасатели работали всю ночь."},
+    {"it": "i soccorsi", "ru": "помощь, спасательные работы", "ex": "I soccorsi sono arrivati subito.", "exRu": "Помощь прибыла сразу."},
+    {"it": "le macerie", "ru": "развалины, обломки", "ex": "Hanno estratto un uomo dalle macerie.", "exRu": "Из-под завалов достали мужчину."},
+    {"it": "il disperso", "ru": "пропавший без вести", "ex": "Ci sono ancora tre dispersi.", "exRu": "Трое всё ещё числятся пропавшими."},
+    {"it": "il superstite", "ru": "выживший", "ex": "I superstiti raccontano.", "exRu": "Выжившие рассказывают."},
+    {"it": "la tendopoli", "ru": "палаточный лагерь", "ex": "La tendopoli ospita cinquecento persone.", "exRu": "В палаточном лагере живут пятьсот человек."},
+    {"it": "la ricostruzione", "ru": "восстановление", "ex": "La ricostruzione durerà anni.", "exRu": "Восстановление займёт годы."},
+    {"it": "il danno", "ru": "ущерб", "ex": "I danni ammontano a milioni.", "exRu": "Ущерб исчисляется миллионами."},
+    {"it": "lo stato di emergenza", "ru": "чрезвычайное положение", "ex": "Il governo ha dichiarato lo stato di emergenza.", "exRu": "Правительство объявило чрезвычайное положение."}
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "c1/108-naturkatastrophen",
+  "title": "Природные катастрофы",
+  "titleDe": "Naturkatastrophen",
+  "emoji": "🌋",
+  "talk": {"role": "Jan, волонтёр Технической службы (THW)", "scene": "Ты помогаешь после наводнения и расспрашиваешь, что произошло.", "tasks": ["спроси, кто и что разрушено: Wurde die Brücke durch das Hochwasser zerstört?", "различай von и durch: von den Helfern gerettet / durch den Sturm beschädigt", "обсудите, как подготовиться к наводнению или буре"]},
+  "grammar": {
+    "title": "Von oder durch — кто или что в пассиве",
+    "text": [
+      "В пассиве того, кто действует, называют через von + Dativ: Die Menschen wurden von den Helfern gerettet (людей спасли спасатели). Von — для людей и для «действующего лица» вообще.",
+      "Durch + Akkusativ — средство, причина или посредник, особенно стихия и события: Das Dorf wurde durch das Hochwasser zerstört (деревня разрушена наводнением). Die Häuser wurden durch einen Sturm beschädigt. Durch eine Spende wurde der Wiederaufbau möglich.",
+      "Иногда возможны оба, но смысл чуть разный: von dem Sturm — буря как «действующее лицо», durch den Sturm — буря как причина. В новостях о катастрофах чаще durch. Не забывай падеж: von + Dativ (von dem = vom), durch + Akkusativ."
+    ],
+    "table": {
+      "head": ["Предлог", "Когда", "Пример"],
+      "rows": [
+        ["von + Dat.", "человек, организация", "von der Feuerwehr gelöscht"],
+        ["durch + Akk.", "стихия, причина", "durch das Erdbeben zerstört"],
+        ["durch + Akk.", "средство, посредник", "durch Spenden finanziert"],
+        ["vom", "von + dem", "vom Bürgermeister eröffnet"],
+        ["без агента", "просто пассив", "Die Straße wurde gesperrt."]
+      ]
+    },
+    "drills": [
+      {"q": "Die Menschen wurden ___ den Helfern gerettet.", "a": "von", "opts": ["von", "durch", "mit", "aus"], "ru": "Людей спасли спасатели.", "hint": "люди — кто?"},
+      {"q": "Das Dorf wurde ___ das Hochwasser zerstört.", "a": "durch", "opts": ["durch", "von", "mit", "bei"], "ru": "Деревню разрушило наводнение.", "hint": "стихия + Akkusativ"},
+      {"q": "Der Brand wurde ___ der Feuerwehr gelöscht.", "a": "von", "opts": ["von", "durch", "mit", "an"], "ru": "Пожар потушили пожарные.", "hint": "организация"},
+      {"q": "Der Wiederaufbau wurde ___ Spenden finanziert.", "a": "durch", "opts": ["durch", "von", "aus", "mit"], "ru": "Восстановление было профинансировано за счёт пожертвований.", "hint": "средство"},
+      {"q": "Die Häuser wurden durch ___ Sturm beschädigt.", "a": "den", "opts": ["den", "dem", "der", "des"], "ru": "Дома пострадали от бури.", "hint": "durch + Akkusativ"},
+      {"q": "Die Notunterkunft wurde ___ Bürgermeister eröffnet.", "a": "vom", "opts": ["vom", "durch", "von", "beim"], "ru": "Временный пункт размещения открыл бургомистр.", "hint": "von + dem"}
+    ]
+  },
+  "words": [
+    {"de": "die Naturkatastrophe", "ru": "природная катастрофа", "ex": "Das war eine schreckliche Naturkatastrophe.", "exRu": "Это была страшная природная катастрофа."},
+    {"de": "das Erdbeben", "ru": "землетрясение", "ex": "Das Erdbeben erschütterte die Region.", "exRu": "Землетрясение потрясло регион."},
+    {"de": "das Nachbeben", "ru": "повторный толчок", "ex": "Die Nachbeben dauern seit Tagen an.", "exRu": "Повторные толчки продолжаются уже несколько дней."},
+    {"de": "das Epizentrum", "ru": "эпицентр", "ex": "Das Epizentrum lag im Meer.", "exRu": "Эпицентр находился в море."},
+    {"de": "erdbebensicher", "ru": "сейсмостойкий", "ex": "Die Schule ist erdbebensicher gebaut.", "exRu": "Школа построена сейсмостойкой."},
+    {"de": "der Vulkan", "ru": "вулкан", "ex": "Der Vulkan ist wieder aktiv.", "exRu": "Вулкан снова активен."},
+    {"de": "der Vulkanausbruch", "ru": "извержение вулкана", "ex": "Der Vulkanausbruch legte den Flugverkehr lahm.", "exRu": "Извержение вулкана парализовало авиасообщение."},
+    {"de": "überfluten", "ru": "затоплять", "ex": "Die Keller wurden überflutet.", "exRu": "Подвалы затопило."},
+    {"de": "über die Ufer treten", "ru": "выйти из берегов", "ex": "Die Ahr ist über die Ufer getreten.", "exRu": "Ар вышла из берегов."},
+    {"de": "der Erdrutsch", "ru": "оползень", "ex": "Ein Erdrutsch hat die Straße blockiert.", "exRu": "Оползень перекрыл дорогу."},
+    {"de": "die Lawine", "ru": "лавина", "ex": "Die Lawine verschüttete zwei Skifahrer.", "exRu": "Лавина засыпала двух лыжников."},
+    {"de": "der Wirbelsturm", "ru": "ураган, смерч", "ex": "Der Wirbelsturm deckte Dächer ab.", "exRu": "Ураган сорвал крыши."},
+    {"de": "der Hagel", "ru": "град", "ex": "Der Hagel beschädigte die Autos.", "exRu": "Град повредил машины."},
+    {"de": "die Unwetterwarnung", "ru": "штормовое предупреждение", "ex": "Der Wetterdienst gab eine Unwetterwarnung heraus.", "exRu": "Метеослужба выпустила штормовое предупреждение."},
+    {"de": "der Katastrophenschutz", "ru": "защита от катастроф (служба)", "ex": "Der Katastrophenschutz ist im Einsatz.", "exRu": "Служба защиты от катастроф работает на месте."},
+    {"de": "das THW", "ru": "Техническая служба помощи", "ex": "Das THW hat Brücken gebaut.", "exRu": "Техническая служба построила мосты."},
+    {"de": "evakuieren", "ru": "эвакуировать", "ex": "Das ganze Viertel wurde evakuiert.", "exRu": "Весь квартал эвакуировали."},
+    {"de": "die Notunterkunft", "ru": "временный пункт размещения", "ex": "Hunderte schlafen in der Notunterkunft.", "exRu": "Сотни людей ночуют во временном пункте размещения."},
+    {"de": "der Rettungseinsatz", "ru": "спасательная операция", "ex": "Der Rettungseinsatz dauerte die ganze Nacht.", "exRu": "Спасательная операция длилась всю ночь."},
+    {"de": "die Trümmer", "ru": "обломки, руины", "ex": "Man hat einen Mann aus den Trümmern geborgen.", "exRu": "Из-под обломков достали мужчину."},
+    {"de": "bergen", "ru": "спасать, извлекать", "ex": "Die Opfer wurden geborgen.", "exRu": "Пострадавших извлекли."},
+    {"de": "vermisst", "ru": "пропавший без вести", "ex": "Drei Menschen werden noch vermisst.", "exRu": "Трое всё ещё числятся пропавшими."},
+    {"de": "der Überlebende", "ru": "выживший", "ex": "Die Überlebenden erzählen.", "exRu": "Выжившие рассказывают."},
+    {"de": "der Wiederaufbau", "ru": "восстановление", "ex": "Der Wiederaufbau wird Jahre dauern.", "exRu": "Восстановление займёт годы."},
+    {"de": "der Sachschaden", "ru": "материальный ущерб", "ex": "Der Sachschaden geht in die Millionen.", "exRu": "Материальный ущерб исчисляется миллионами."},
+    {"de": "der Katastrophenfall", "ru": "чрезвычайная ситуация", "ex": "Die Regierung hat den Katastrophenfall ausgerufen.", "exRu": "Правительство объявило чрезвычайную ситуацию."},
+    {"de": "der Deich", "ru": "дамба", "ex": "Der Deich hat gehalten.", "exRu": "Дамба выдержала."},
+    {"de": "der Sandsack", "ru": "мешок с песком", "ex": "Wir haben Sandsäcke gefüllt.", "exRu": "Мы наполняли мешки с песком."}
+  ]
+}

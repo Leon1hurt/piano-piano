@@ -1,0 +1,63 @@
+{
+  "id": "c1/110-filosofia",
+  "title": "Философия и смысл жизни",
+  "titleIt": "Filosofia e senso della vita",
+  "emoji": "🤔",
+  "talk": {"role": "Лоренцо, студент-философ из Пизы", "scene": "Вы засиделись допоздна и спорите о смысле жизни.", "tasks": ["используй инфинитив как существительное: Il vivere è più importante del sapere", "спроси его мнение о свободе, счастье и смерти", "сформулируй свою жизненную философию"]},
+  "grammar": {
+    "title": "Il sapere, il vivere — инфинитив как существительное",
+    "text": [
+      "Инфинитив может работать как существительное мужского рода — с артиклем или без: Il viaggiare apre la mente (путешествия открывают ум). Leggere fa bene. Il suo continuo lamentarsi mi stanca (его постоянные жалобы меня утомляют).",
+      "С артиклем инфинитив может иметь прилагательное и дополнение: il dolce far niente (сладкое безделье), il saper vivere (умение жить), il troppo lavorare. Некоторые стали настоящими существительными: il piacere, il dovere, il potere, il sapere (знание), l'essere (существо).",
+      "Предлог + артикль + инфинитив = «при, с»: col passare del tempo (с течением времени), al calare del sole (на закате), nel fare questo (делая это). Это красивый книжный оборот."
+    ],
+    "table": {
+      "head": ["Пример", "Перевод", "Заметка"],
+      "rows": [
+        ["Il viaggiare apre la mente.", "Путешествия открывают ум.", "как подлежащее"],
+        ["il dolce far niente", "сладкое безделье", "с прилагательным"],
+        ["il sapere, il potere, il dovere", "знание, власть, долг", "стали существительными"],
+        ["col passare del tempo", "с течением времени", "предлог + артикль"],
+        ["al sorgere del sole", "на восходе", "книжно"]
+      ]
+    },
+    "drills": [
+      {"q": "___ viaggiare apre la mente.", "a": "Il", "opts": ["Il", "La", "Lo", "Un'"], "ru": "Путешествия открывают ум.", "hint": "инфинитив — мужской род"},
+      {"q": "Col ___ del tempo ho capito molte cose.", "a": "passare", "opts": ["passare", "passato", "passaggio", "passando"], "ru": "С течением времени я многое понял.", "hint": "col + инфинитив"},
+      {"q": "Gli italiani amano il dolce far ___.", "a": "niente", "opts": ["niente", "nulla di", "nessuno", "poco"], "ru": "Итальянцы любят сладкое безделье.", "hint": "устойчивое выражение"},
+      {"q": "Il suo continuo ___ mi stanca.", "a": "lamentarsi", "opts": ["lamentarsi", "lamento", "lamentando", "lamentato"], "ru": "Его постоянные жалобы меня утомляют.", "hint": "инфинитив с прилагательным"},
+      {"q": "Il ___ è potere, diceva Bacone.", "a": "sapere", "opts": ["sapere", "saputo", "sapendo", "saggio"], "ru": "Знание — сила, говорил Бэкон.", "hint": "знание"},
+      {"q": "Al ___ del sole siamo tornati a casa.", "a": "calare", "opts": ["calare", "calo", "calando", "calato"], "ru": "На закате мы вернулись домой.", "hint": "al + инфинитив"}
+    ]
+  },
+  "words": [
+    {"it": "la filosofia", "ru": "философия", "ex": "Studio filosofia a Pisa.", "exRu": "Я изучаю философию в Пизе."},
+    {"it": "il filosofo", "ru": "философ", "ex": "Socrate è il filosofo più famoso.", "exRu": "Сократ — самый знаменитый философ."},
+    {"it": "il senso della vita", "ru": "смысл жизни", "ex": "Qual è il senso della vita?", "exRu": "В чём смысл жизни?"},
+    {"it": "l'esistenza", "ru": "существование", "ex": "L'esistenza è un mistero.", "exRu": "Существование — загадка."},
+    {"it": "esistenziale", "ru": "экзистенциальный", "ex": "Sto attraversando una crisi esistenziale.", "exRu": "У меня экзистенциальный кризис."},
+    {"it": "l'anima", "ru": "душа", "ex": "Credi nell'anima?", "exRu": "Ты веришь в душу?"},
+    {"it": "la morale", "ru": "мораль", "ex": "La morale cambia nel tempo.", "exRu": "Мораль меняется со временем."},
+    {"it": "il bene e il male", "ru": "добро и зло", "ex": "Distinguere il bene e il male non è facile.", "exRu": "Различать добро и зло нелегко."},
+    {"it": "la virtù", "ru": "добродетель", "ex": "La pazienza è una virtù.", "exRu": "Терпение — добродетель."},
+    {"it": "la saggezza", "ru": "мудрость", "ex": "Con l'età arriva la saggezza.", "exRu": "С возрастом приходит мудрость."},
+    {"it": "saggio", "ru": "мудрый", "ex": "Il nonno è un uomo saggio.", "exRu": "Дедушка мудрый человек."},
+    {"it": "la felicità", "ru": "счастье", "ex": "La felicità è nelle piccole cose.", "exRu": "Счастье в мелочах."},
+    {"it": "il libero arbitrio", "ru": "свобода воли", "ex": "Abbiamo davvero il libero arbitrio?", "exRu": "У нас правда есть свобода воли?"},
+    {"it": "la mortalità", "ru": "смертность, бренность", "ex": "Pensare alla mortalità ci rende umili.", "exRu": "Мысль о бренности делает нас скромнее."},
+    {"it": "la fede", "ru": "вера", "ex": "La fede lo aiuta.", "exRu": "Вера ему помогает."},
+    {"it": "ateo", "ru": "атеист", "ex": "Sono ateo, ma rispetto chi crede.", "exRu": "Я атеист, но уважаю верующих."},
+    {"it": "la verità", "ru": "истина, правда", "ex": "La verità sta nel mezzo.", "exRu": "Истина посередине."},
+    {"it": "relativo", "ru": "относительный", "ex": "Tutto è relativo.", "exRu": "Всё относительно."},
+    {"it": "assoluto", "ru": "абсолютный", "ex": "Non esiste una verità assoluta.", "exRu": "Абсолютной истины не существует."},
+    {"it": "riflettere", "ru": "размышлять", "ex": "Devo riflettere prima di rispondere.", "exRu": "Мне нужно подумать, прежде чем ответить."},
+    {"it": "la riflessione", "ru": "размышление", "ex": "Il libro invita alla riflessione.", "exRu": "Книга заставляет задуматься."},
+    {"it": "lo stoicismo", "ru": "стоицизм", "ex": "Lo stoicismo insegna la calma.", "exRu": "Стоицизм учит спокойствию."},
+    {"it": "il nichilismo", "ru": "нигилизм", "ex": "Il nichilismo nega ogni valore.", "exRu": "Нигилизм отрицает все ценности."},
+    {"it": "il sapere", "ru": "знание", "ex": "Il sapere rende liberi.", "exRu": "Знание делает свободным."},
+    {"it": "il dolce far niente", "ru": "сладкое безделье", "ex": "In vacanza pratico il dolce far niente.", "exRu": "В отпуске я предаюсь сладкому безделью."},
+    {"it": "il vivere", "ru": "жизнь, умение жить", "ex": "Il vivere bene è un'arte.", "exRu": "Жить хорошо — это искусство."},
+    {"it": "l'utopia", "ru": "утопия", "ex": "Un mondo senza guerre è un'utopia?", "exRu": "Мир без войн — утопия?"},
+    {"it": "il paradosso", "ru": "парадокс", "ex": "È un paradosso interessante.", "exRu": "Это интересный парадокс."}
+  ]
+}
