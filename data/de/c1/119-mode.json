@@ -1,0 +1,63 @@
+{
+  "id": "c1/119-mode",
+  "title": "Мода и потребление",
+  "titleDe": "Mode und Konsum",
+  "emoji": "👗",
+  "talk": {"role": "Franziska, стилистка из Гамбурга", "scene": "Ты помогаешь ей с опросом покупателей для статьи о быстрой моде.", "tasks": ["расскажи, как ты покупаешь одежду: Schlussverkauf, Secondhand, online", "используй сложные слова: der Kleiderschrank, die Sonnenbrille, der Zeitungsartikel", "обсудите, можно ли модно одеваться и не вредить планете"]},
+  "grammar": {
+    "title": "Kleiderschrank, Zeitungsartikel — сложные слова и соединительные буквы",
+    "text": [
+      "Немецкий легко склеивает слова: das Kleid + der Schrank → der Kleiderschrank. Род и главное значение даёт последнее слово, ударение — на первой части: die Mode + das Haus → das Modehaus.",
+      "Между частями часто вставляется соединительная буква. -s- — всегда после -ung, -heit, -keit, -schaft, -ion, -tät: der Zeitungsartikel, die Qualitätskontrolle, die Produktionskosten; а также в привычных словах: der Arbeitsplatz, der Liebesbrief, der Geburtstag.",
+      "-(e)n- — после многих слов женского рода на -e и слабых мужского: die Sonnenbrille, der Kundenservice. -er- — как во множественном числе: der Kleiderschrank, das Kinderzimmer. Иногда первое слово теряет -e: die Sprache → der Sprachkurs, die Schule → das Schulkind."
+    ],
+    "table": {
+      "head": ["Связка", "Когда", "Пример"],
+      "rows": [
+        ["-s-", "после -ung, -heit, -keit, -tät, -ion", "der Zeitungsartikel, die Qualitätskontrolle"],
+        ["-s- (привычно)", "Arbeit, Liebe, Geburt", "der Arbeitsplatz, der Liebesbrief"],
+        ["-(e)n-", "многие ж. р. на -e, слабые м. р.", "die Sonnenbrille, der Kundenservice"],
+        ["-er-", "мн. ч. на -er", "der Kleiderschrank, das Kinderzimmer"],
+        ["без связки", "очень часто", "das Modehaus, der Sprachkurs"]
+      ]
+    },
+    "drills": [
+      {"q": "Der Zeitung___artikel über Fast Fashion war spannend.", "a": "s", "opts": ["s", "n", "en", "er"], "ru": "Газетная статья о быстрой моде была интересной.", "hint": "после -ung"},
+      {"q": "Im Sommer trage ich eine Sonne___brille.", "a": "n", "opts": ["n", "s", "en", "er"], "ru": "Летом я ношу солнечные очки.", "hint": "ж. р. на -e"},
+      {"q": "Mein Kleid___schrank ist viel zu voll.", "a": "er", "opts": ["er", "s", "n", "es"], "ru": "Мой шкаф для одежды слишком забит.", "hint": "как мн. ч. die Kleider"},
+      {"q": "Die Qualität___kontrolle hat Fehler gefunden.", "a": "s", "opts": ["s", "en", "e", "er"], "ru": "Контроль качества нашёл брак.", "hint": "после -tät"},
+      {"q": "Bei Problemen ruf den Kunde___service an.", "a": "n", "opts": ["n", "s", "er", "e"], "ru": "При проблемах звони в службу поддержки.", "hint": "слабый м. р. der Kunde"},
+      {"q": "Ein Kleiderschrank ist vor allem ein ___.", "a": "Schrank", "opts": ["Schrank", "Kleid", "Kleider", "Kleidung"], "ru": "Шкаф для одежды — это прежде всего шкаф.", "hint": "главное — последнее слово"}
+    ]
+  },
+  "words": [
+    {"de": "die Mode", "ru": "мода", "ex": "Die Mode wechselt jede Saison.", "exRu": "Мода меняется каждый сезон."},
+    {"de": "die Wegwerfmode", "ru": "быстрая (одноразовая) мода", "ex": "Wegwerfmode landet schnell im Müll.", "exRu": "Одноразовая мода быстро оказывается на свалке."},
+    {"de": "angesagt", "ru": "модный, в тренде", "ex": "Breite Hosen sind gerade angesagt.", "exRu": "Широкие брюки сейчас в моде."},
+    {"de": "die Markenkleidung", "ru": "брендовая одежда", "ex": "Markenkleidung ist mir egal.", "exRu": "Брендовая одежда мне безразлична."},
+    {"de": "der Luxus", "ru": "роскошь", "ex": "Luxus macht nicht glücklich.", "exRu": "Роскошь не делает счастливым."},
+    {"de": "die Kunstfaser", "ru": "синтетическое волокно", "ex": "Ich vermeide Kunstfasern.", "exRu": "Я избегаю синтетики."},
+    {"de": "die Naturfaser", "ru": "натуральное волокно", "ex": "Leinen ist eine Naturfaser.", "exRu": "Лён — натуральное волокно."},
+    {"de": "die Näherin", "ru": "швея", "ex": "Die Näherinnen verdienen sehr wenig.", "exRu": "Швеи зарабатывают очень мало."},
+    {"de": "Secondhand", "ru": "секонд-хенд", "ex": "Ich kaufe fast alles Secondhand.", "exRu": "Я почти всё покупаю в секонд-хенде."},
+    {"de": "die Kleidertauschparty", "ru": "вечеринка по обмену одеждой", "ex": "Wir veranstalten eine Kleidertauschparty.", "exRu": "Мы устраиваем вечеринку по обмену одеждой."},
+    {"de": "der Kaufrausch", "ru": "шопинг-лихорадка", "ex": "Im Kaufrausch habe ich fünf Pullover gekauft.", "exRu": "В порыве шопинга я купила пять свитеров."},
+    {"de": "der Schlussverkauf", "ru": "сезонная распродажа", "ex": "Der Schlussverkauf beginnt im Januar.", "exRu": "Распродажа начинается в январе."},
+    {"de": "das Schnäppchen", "ru": "выгодная покупка", "ex": "Die Jacke war ein echtes Schnäppchen.", "exRu": "Куртка была настоящей удачей."},
+    {"de": "die Garderobe", "ru": "гардероб (вещи)", "ex": "Ich habe meine Garderobe erneuert.", "exRu": "Я обновила гардероб."},
+    {"de": "die Rücksendung", "ru": "возврат (по почте)", "ex": "Die Rücksendung ist kostenlos.", "exRu": "Возврат бесплатный."},
+    {"de": "zurückschicken", "ru": "отправить обратно", "ex": "Ich schicke die Schuhe zurück.", "exRu": "Я отправлю туфли обратно."},
+    {"de": "ein Vermögen ausgeben", "ru": "потратить целое состояние", "ex": "Für die Tasche hat sie ein Vermögen ausgegeben.", "exRu": "На сумку она потратила целое состояние."},
+    {"de": "sündhaft teuer", "ru": "безумно дорогой", "ex": "Der Mantel ist sündhaft teuer.", "exRu": "Пальто безумно дорогое."},
+    {"de": "modebewusst", "ru": "следящий за модой", "ex": "Meine Oma ist sehr modebewusst.", "exRu": "Моя бабушка очень следит за модой."},
+    {"de": "der letzte Schrei", "ru": "последний писк моды", "ex": "Diese Schuhe sind der letzte Schrei.", "exRu": "Эти туфли — последний писк моды."},
+    {"de": "das Etikett", "ru": "этикетка", "ex": "Lies das Etikett vor dem Waschen.", "exRu": "Прочитай этикетку перед стиркой."},
+    {"de": "das Preisschild", "ru": "ценник", "ex": "Ich habe das Preisschild abgeschnitten.", "exRu": "Я срезала ценник."},
+    {"de": "das Textilsiegel", "ru": "знак качества на текстиле", "ex": "Achte auf ein Textilsiegel.", "exRu": "Обращай внимание на знак качества."},
+    {"de": "der Altkleidercontainer", "ru": "контейнер для старой одежды", "ex": "Die alten Sachen kommen in den Altkleidercontainer.", "exRu": "Старые вещи идут в контейнер для одежды."},
+    {"de": "ausmisten", "ru": "разбирать и выбрасывать лишнее", "ex": "Am Wochenende miste ich den Schrank aus.", "exRu": "На выходных разберу шкаф."},
+    {"de": "die Sonnenbrille", "ru": "солнечные очки", "ex": "Wo ist meine Sonnenbrille?", "exRu": "Где мои солнечные очки?"},
+    {"de": "der Zeitungsartikel", "ru": "газетная статья", "ex": "Ich habe einen Zeitungsartikel über Mode gelesen.", "exRu": "Я прочитал газетную статью о моде."},
+    {"de": "flicken", "ru": "латать, чинить", "ex": "Ich flicke meine alte Jeans.", "exRu": "Я латаю старые джинсы."}
+  ]
+}

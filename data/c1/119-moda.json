@@ -1,0 +1,63 @@
+{
+  "id": "c1/119-moda",
+  "title": "Мода и потребление",
+  "titleIt": "Moda e consumismo",
+  "emoji": "👗",
+  "talk": {"role": "Франческа, стилистка из Милана", "scene": "Ты помогаешь ей с опросом покупателей для статьи о быстрой моде.", "tasks": ["расскажи, как ты покупаешь одежду: i saldi, l'usato, gli acquisti online", "используй суффиксы: un vestitino, un giaccone, un affarone", "обсудите, можно ли модно одеваться и не вредить планете"]},
+  "grammar": {
+    "title": "Vestitino, giaccone, affarone — уменьшительные и увеличительные суффиксы",
+    "text": [
+      "Суффиксы меняют размер и оттенок слова. -ino / -ina, -etto / -etta — маленький, милый: un vestitino (платьице), una borsetta (сумочка), un attimino. -one / -ona — большой: un giaccone (большая тёплая куртка), un affarone (очень выгодная покупка).",
+      "-accio / -accia — плохой, неприятный: un tempaccio (мерзкая погода), una parolaccia (ругательство). -uccio — жалкий или милый: una casuccia. С -one женское слово часто становится мужским: la porta → il portone, la borsa → il borsone.",
+      "Осторожно: многие слова только похожи на уменьшительные или увеличительные, а на самом деле самостоятельные: il bottone (пуговица), il bottino (добыча), il panino (бутерброд), il mattone (кирпич), il postino (почтальон)."
+    ],
+    "table": {
+      "head": ["Суффикс", "Оттенок", "Пример"],
+      "rows": [
+        ["-ino / -etto", "маленький, милый", "vestitino, borsetta"],
+        ["-one", "большой", "giaccone, borsone"],
+        ["-accio", "плохой", "tempaccio, parolaccia"],
+        ["-uccio", "жалкий, милый", "casuccia"],
+        ["ложные", "самостоятельные слова", "bottone, panino, mattone"]
+      ]
+    },
+    "drills": [
+      {"q": "Per la festa ho comprato un ___ nero, corto ed elegante.", "a": "vestitino", "opts": ["vestitino", "vestitone", "vestitaccio", "vestituccio"], "ru": "На праздник я купила чёрное платьице, короткое и элегантное.", "hint": "маленький, милый"},
+      {"q": "Fuori piove e tira vento: che ___!", "a": "tempaccio", "opts": ["tempaccio", "tempino", "tempone", "tempetto"], "ru": "На улице дождь и ветер: ну и погодка!", "hint": "плохой"},
+      {"q": "D'inverno porto un ___ lungo e pesante.", "a": "giaccone", "opts": ["giaccone", "giacchina", "giaccaccia", "giacchetto"], "ru": "Зимой я ношу длинную тяжёлую куртку.", "hint": "большой"},
+      {"q": "Non dire ___ davanti ai bambini!", "a": "parolacce", "opts": ["parolacce", "paroline", "paroloni", "parolette"], "ru": "Не ругайся при детях!", "hint": "плохие слова"},
+      {"q": "Un cappotto di cashmere a cinquanta euro? È un ___!", "a": "affarone", "opts": ["affarone", "affarino", "affaraccio", "affaretto"], "ru": "Кашемировое пальто за пятьдесят евро? Вот это удача!", "hint": "очень выгодно"},
+      {"q": "Mi si è staccato un ___ della camicia.", "a": "bottone", "opts": ["bottone", "bottino", "bottaccio", "botticella"], "ru": "У меня оторвалась пуговица на рубашке.", "hint": "пуговица"}
+    ]
+  },
+  "words": [
+    {"it": "la moda", "ru": "мода", "ex": "La moda cambia ogni stagione.", "exRu": "Мода меняется каждый сезон."},
+    {"it": "di tendenza", "ru": "модный, в тренде", "ex": "Questo locale è molto di tendenza.", "exRu": "Это заведение очень модное."},
+    {"it": "il capo d'abbigliamento", "ru": "предмет одежды", "ex": "Compro solo pochi capi d'abbigliamento.", "exRu": "Я покупаю совсем немного одежды."},
+    {"it": "il capo firmato", "ru": "брендовая вещь", "ex": "Non mi interessano i capi firmati.", "exRu": "Брендовые вещи меня не интересуют."},
+    {"it": "il lusso", "ru": "роскошь", "ex": "L'Italia è famosa per la moda di lusso.", "exRu": "Италия славится люксовой модой."},
+    {"it": "sintetico", "ru": "синтетический", "ex": "Evito i tessuti sintetici.", "exRu": "Я избегаю синтетики."},
+    {"it": "la fibra naturale", "ru": "натуральное волокно", "ex": "Il lino è una fibra naturale.", "exRu": "Лён — натуральное волокно."},
+    {"it": "il laboratorio tessile", "ru": "швейная мастерская", "ex": "Il laboratorio tessile pagava pochissimo.", "exRu": "Швейная мастерская платила гроши."},
+    {"it": "il vintage", "ru": "винтаж", "ex": "Questa giacca è vintage anni Settanta.", "exRu": "Это винтажный пиджак семидесятых."},
+    {"it": "il mercatino dell'usato", "ru": "барахолка", "ex": "Al mercatino dell'usato ho trovato una borsa bellissima.", "exRu": "На барахолке я нашла прекрасную сумку."},
+    {"it": "lo scambio di vestiti", "ru": "обмен одеждой", "ex": "Organizziamo uno scambio di vestiti tra amiche.", "exRu": "Устраиваем обмен одеждой с подругами."},
+    {"it": "l'acquisto compulsivo", "ru": "импульсивная покупка", "ex": "Gli acquisti compulsivi riempiono l'armadio.", "exRu": "Импульсивные покупки забивают шкаф."},
+    {"it": "il guardaroba", "ru": "гардероб (вещи)", "ex": "Ho rinnovato tutto il guardaroba.", "exRu": "Я обновила весь гардероб."},
+    {"it": "il reso", "ru": "возврат товара", "ex": "Il reso è gratuito entro trenta giorni.", "exRu": "Возврат бесплатный в течение тридцати дней."},
+    {"it": "vestirsi alla moda", "ru": "одеваться модно", "ex": "Mia nonna si veste ancora alla moda.", "exRu": "Моя бабушка до сих пор одевается модно."},
+    {"it": "all'ultimo grido", "ru": "по последней моде", "ex": "Ha un cappotto all'ultimo grido.", "exRu": "У неё пальто по последней моде."},
+    {"it": "la sartoria", "ru": "ателье", "ex": "La sartoria è aperta da cent'anni.", "exRu": "Ателье работает уже сто лет."},
+    {"it": "la tracciabilità", "ru": "прослеживаемость (происхождения)", "ex": "Chiediamo la tracciabilità della filiera.", "exRu": "Мы требуем прозрачности цепочки поставок."},
+    {"it": "l'etichetta", "ru": "этикетка", "ex": "Leggi l'etichetta prima di lavarlo.", "exRu": "Прочитай этикетку перед стиркой."},
+    {"it": "il cartellino del prezzo", "ru": "ценник", "ex": "Ho tolto il cartellino del prezzo.", "exRu": "Я сняла ценник."},
+    {"it": "la filiera", "ru": "цепочка производства", "ex": "La filiera della moda è lunghissima.", "exRu": "Цепочка производства одежды очень длинная."},
+    {"it": "il vestitino", "ru": "платьице", "ex": "Un vestitino estivo a fiori.", "exRu": "Летнее платьице в цветочек."},
+    {"it": "il giaccone", "ru": "тёплая куртка", "ex": "Prendi il giaccone, fa freddo!", "exRu": "Возьми тёплую куртку, холодно!"},
+    {"it": "l'affarone", "ru": "очень выгодная покупка", "ex": "Con i saldi ho fatto un affarone.", "exRu": "На распродаже я урвала отличную вещь."},
+    {"it": "la collezione autunno-inverno", "ru": "осенне-зимняя коллекция", "ex": "Hanno presentato la collezione autunno-inverno.", "exRu": "Представили осенне-зимнюю коллекцию."},
+    {"it": "la modella", "ru": "модель", "ex": "La modella ha sfilato per Prada.", "exRu": "Модель вышла на показ Prada."},
+    {"it": "il cambio di stagione", "ru": "смена гардероба по сезону", "ex": "Domenica faccio il cambio di stagione.", "exRu": "В воскресенье меняю летние вещи на зимние."},
+    {"it": "l'armadio a muro", "ru": "встроенный шкаф", "ex": "L'armadio a muro è pieno.", "exRu": "Встроенный шкаф забит."}
+  ]
+}

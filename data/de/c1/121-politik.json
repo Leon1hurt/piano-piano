@@ -1,0 +1,63 @@
+{
+  "id": "c1/121-politik",
+  "title": "Политика и выборы",
+  "titleDe": "Politik und Wahlen",
+  "emoji": "🗳️",
+  "talk": {"role": "Markus, политический журналист из Берлина", "scene": "Вечер выборов, вы смотрите прогнозы в редакции.", "tasks": ["спроси, кто побеждает и почему", "перескажи заявления политиков: Der Kanzler sagte, er sei zufrieden", "обсудите, стоит ли ходить на выборы"]},
+  "grammar": {
+    "title": "Er sagte, er sei bereit — Konjunktiv I в косвенной речи",
+    "text": [
+      "В новостях чужие слова передают через Konjunktiv I — так журналист показывает: «это сказал он, а не я». Форма для er/sie: основа инфинитива + -e: er habe, er werde, er könne, er müsse, er komme. Особая форма у sein: er sei. Die Kanzlerin sagte, sie sei zufrieden.",
+      "Прошлое: sei / habe + Partizip II: Der Minister erklärte, er habe nichts gewusst. Будущее: werde + инфинитив: Die Partei kündigte an, sie werde die Steuern senken.",
+      "Если Konjunktiv I совпадает с обычной формой (чаще всего во множественном числе: sie haben), берут Konjunktiv II: Die Wähler sagen, sie hätten genug. В разговоре проще: Er hat gesagt, dass er kommt."
+    ],
+    "table": {
+      "head": ["Инфинитив", "Konjunktiv I (er / sie)", "Пример"],
+      "rows": [
+        ["sein", "sei", "Er sagt, er sei bereit."],
+        ["haben", "habe", "Sie sagt, sie habe keine Zeit."],
+        ["werden", "werde", "Er sagt, er werde kandidieren."],
+        ["können", "könne", "…, man könne nichts tun."],
+        ["мн. ч. haben", "hätten (Konj. II)", "…, sie hätten genug."]
+      ]
+    },
+    "drills": [
+      {"q": "Der Kanzler sagte, er ___ mit dem Ergebnis zufrieden.", "a": "sei", "opts": ["sei", "ist", "seid", "wäre gewesen"], "ru": "Канцлер сказал, что доволен результатом.", "hint": "sein → Konjunktiv I"},
+      {"q": "Die Ministerin erklärte, sie ___ von nichts gewusst.", "a": "habe", "opts": ["habe", "hat", "sei", "hatte"], "ru": "Министр заявила, что ничего не знала.", "hint": "прошлое: habe + Partizip II"},
+      {"q": "Die Partei kündigte an, sie ___ die Steuern senken.", "a": "werde", "opts": ["werde", "wird", "würden", "wurde"], "ru": "Партия объявила, что снизит налоги.", "hint": "будущее"},
+      {"q": "Der Sprecher betonte, man ___ jetzt nichts mehr ändern.", "a": "könne", "opts": ["könne", "kann", "konnte", "können"], "ru": "Представитель подчеркнул, что теперь ничего изменить нельзя.", "hint": "können → …"},
+      {"q": "Die Bürger sagen, sie ___ genug von leeren Versprechen.", "a": "hätten", "opts": ["hätten", "haben", "habe", "hatten"], "ru": "Граждане говорят, что сыты пустыми обещаниями.", "hint": "мн. ч. — Konjunktiv II"},
+      {"q": "Der Abgeordnete behauptet, er ___ gestern krank gewesen.", "a": "sei", "opts": ["sei", "habe", "ist", "wäre gewesen"], "ru": "Депутат утверждает, что вчера был болен.", "hint": "gewesen → sei"}
+    ]
+  },
+  "words": [
+    {"de": "die Fraktion", "ru": "фракция", "ex": "Die Fraktion stimmt geschlossen ab.", "exRu": "Фракция голосует единогласно."},
+    {"de": "der Koalitionsvertrag", "ru": "коалиционное соглашение", "ex": "Der Koalitionsvertrag wurde unterschrieben.", "exRu": "Коалиционное соглашение подписано."},
+    {"de": "die Stimme abgeben", "ru": "отдать голос", "ex": "Ich habe meine Stimme per Brief abgegeben.", "exRu": "Я проголосовал по почте."},
+    {"de": "das Wahllokal", "ru": "избирательный участок", "ex": "Das Wahllokal schließt um 18 Uhr.", "exRu": "Участок закрывается в 18 часов."},
+    {"de": "die Briefwahl", "ru": "голосование по почте", "ex": "Immer mehr Menschen nutzen die Briefwahl.", "exRu": "Всё больше людей голосуют по почте."},
+    {"de": "die Hochrechnung", "ru": "предварительный прогноз", "ex": "Laut Hochrechnung liegt die Partei vorn.", "exRu": "По прогнозу партия лидирует."},
+    {"de": "der Nichtwähler", "ru": "тот, кто не голосует", "ex": "Die Nichtwähler sind die größte Gruppe.", "exRu": "Неголосующие — самая большая группа."},
+    {"de": "kandidieren", "ru": "баллотироваться", "ex": "Sie kandidiert für das Bürgermeisteramt.", "exRu": "Она баллотируется в мэры."},
+    {"de": "das Wahlplakat", "ru": "предвыборный плакат", "ex": "Überall hängen Wahlplakate.", "exRu": "Повсюду висят предвыборные плакаты."},
+    {"de": "der Haushalt", "ru": "бюджет", "ex": "Der Haushalt muss bis Dezember stehen.", "exRu": "Бюджет нужно утвердить до декабря."},
+    {"de": "die Regierungskrise", "ru": "правительственный кризис", "ex": "Es droht eine Regierungskrise.", "exRu": "Грозит правительственный кризис."},
+    {"de": "die Vertrauensfrage", "ru": "вопрос о доверии", "ex": "Der Kanzler stellt die Vertrauensfrage.", "exRu": "Канцлер ставит вопрос о доверии."},
+    {"de": "der Volksentscheid", "ru": "референдум", "ex": "Über das Projekt gibt es einen Volksentscheid.", "exRu": "По проекту пройдёт референдум."},
+    {"de": "die Mitte", "ru": "центр (политический)", "ex": "Die Partei will die Mitte gewinnen.", "exRu": "Партия хочет завоевать центр."},
+    {"de": "der Populismus", "ru": "популизм", "ex": "Populismus verspricht einfache Lösungen.", "exRu": "Популизм обещает простые решения."},
+    {"de": "das Wahlversprechen", "ru": "предвыборное обещание", "ex": "Wahlversprechen werden selten gehalten.", "exRu": "Предвыборные обещания редко выполняют."},
+    {"de": "die Stichwahl", "ru": "второй тур", "ex": "Es kommt zur Stichwahl.", "exRu": "Дело дойдёт до второго тура."},
+    {"de": "die Fünf-Prozent-Hürde", "ru": "пятипроцентный барьер", "ex": "Die Partei scheiterte an der Fünf-Prozent-Hürde.", "exRu": "Партия не преодолела пятипроцентный барьер."},
+    {"de": "die Erststimme", "ru": "первый голос (за кандидата)", "ex": "Mit der Erststimme wählt man eine Person.", "exRu": "Первым голосом выбирают человека."},
+    {"de": "die Zweitstimme", "ru": "второй голос (за партию)", "ex": "Die Zweitstimme ist entscheidend.", "exRu": "Второй голос решающий."},
+    {"de": "das Direktmandat", "ru": "прямой мандат", "ex": "Sie hat das Direktmandat gewonnen.", "exRu": "Она выиграла прямой мандат."},
+    {"de": "die Legislaturperiode", "ru": "срок полномочий парламента", "ex": "Die Legislaturperiode dauert vier Jahre.", "exRu": "Срок полномочий — четыре года."},
+    {"de": "die Neuwahl", "ru": "досрочные выборы", "ex": "Es wird Neuwahlen geben.", "exRu": "Будут досрочные выборы."},
+    {"de": "der Wechselwähler", "ru": "колеблющийся избиратель", "ex": "Die Wechselwähler entscheiden die Wahl.", "exRu": "Колеблющиеся избиратели решают исход."},
+    {"de": "die Protestwahl", "ru": "протестное голосование", "ex": "Viele sprechen von einer Protestwahl.", "exRu": "Многие говорят о протестном голосовании."},
+    {"de": "der Ministerpräsident", "ru": "премьер земли", "ex": "Der Ministerpräsident von Bayern sprach im Landtag.", "exRu": "Премьер Баварии выступил в ландтаге."},
+    {"de": "der Landtag", "ru": "ландтаг, парламент земли", "ex": "Der Landtag wird neu gewählt.", "exRu": "Ландтаг переизбирают."},
+    {"de": "das Kanzleramt", "ru": "ведомство федерального канцлера", "ex": "Die Sitzung fand im Kanzleramt statt.", "exRu": "Заседание прошло в ведомстве канцлера."}
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "c1/120-bioethik",
+  "title": "Медицина и биоэтика",
+  "titleDe": "Medizin und Bioethik",
+  "emoji": "🧬",
+  "talk": {"role": "Dr. Weber, врач и член комиссии по этике в Гейдельберге", "scene": "Вы участвуете в открытых дебатах в университете.", "tasks": ["спроси, что она думает о распоряжении на конец жизни и генной инженерии", "используй je … desto: Je früher man es erkennt, desto besser", "найдите вместе аргументы за и против"]},
+  "grammar": {
+    "title": "Je früher, desto besser — «чем …, тем …»",
+    "text": [
+      "Je + сравнительная степень …, desto (или umso) + сравнительная степень = «чем …, тем …». В части с je глагол уходит в конец, как в придаточном; в части с desto он стоит сразу после сравнения: Je älter man wird, desto wichtiger wird die Vorsorge.",
+      "Desto и umso взаимозаменяемы: Je mehr wir forschen, umso mehr Fragen entstehen. Существительное идёт сразу за сравнением: Je mehr Daten wir haben, desto genauer ist die Diagnose.",
+      "Коротко, без глаголов: Je früher, desto besser (чем раньше, тем лучше). Umso + сравнение … als = «тем …, что»: Das ist umso wichtiger, als es um Leben und Tod geht."
+    ],
+    "table": {
+      "head": ["Часть", "Порядок слов", "Пример"],
+      "rows": [
+        ["Je + Komparativ …", "глагол в конце", "Je früher man es erkennt,"],
+        ["desto / umso + Komparativ", "глагол сразу после", "desto besser sind die Chancen."],
+        ["с существительным", "je mehr + сущ.", "Je mehr Daten wir haben, …"],
+        ["коротко", "без глаголов", "Je früher, desto besser."],
+        ["umso …, als", "тем …, что", "umso wichtiger, als …"]
+      ]
+    },
+    "drills": [
+      {"q": "Je früher man die Krankheit erkennt, ___ besser sind die Chancen.", "a": "desto", "opts": ["desto", "je", "als", "so"], "ru": "Чем раньше распознают болезнь, тем лучше шансы.", "hint": "чем …, тем …"},
+      {"q": "Je älter man ___, desto wichtiger wird die Vorsorge.", "a": "wird", "opts": ["wird", "werden", "würde", "worden"], "ru": "Чем старше становишься, тем важнее профилактика.", "hint": "man → глагол в конце"},
+      {"q": "Je mehr wir forschen, ___ mehr Fragen entstehen.", "a": "umso", "opts": ["umso", "als", "wie", "so"], "ru": "Чем больше мы исследуем, тем больше возникает вопросов.", "hint": "= desto"},
+      {"q": "Je länger die Behandlung dauert, desto teurer ___ sie.", "a": "wird", "opts": ["wird", "sie wird", "werden", "würde"], "ru": "Чем дольше длится лечение, тем оно дороже.", "hint": "глагол сразу после сравнения"},
+      {"q": "Je ___, desto besser.", "a": "früher", "opts": ["früher", "früh", "am frühesten", "frühste"], "ru": "Чем раньше, тем лучше.", "hint": "сравнительная степень"},
+      {"q": "Das ist umso wichtiger, ___ es um Leben und Tod geht.", "a": "als", "opts": ["als", "wie", "dass", "ob"], "ru": "Это тем важнее, что речь идёт о жизни и смерти.", "hint": "umso …, …"}
+    ]
+  },
+  "words": [
+    {"de": "die Bioethik", "ru": "биоэтика", "ex": "Die Bioethik fragt nach den Grenzen der Medizin.", "exRu": "Биоэтика задаётся вопросом о границах медицины."},
+    {"de": "die Ethikkommission", "ru": "комиссия по этике", "ex": "Die Ethikkommission hat die Studie genehmigt.", "exRu": "Комиссия по этике одобрила исследование."},
+    {"de": "die Sterbehilfe", "ru": "эвтаназия", "ex": "Über Sterbehilfe wird heftig gestritten.", "exRu": "Об эвтаназии ведутся жаркие споры."},
+    {"de": "das Lebensende", "ru": "конец жизни", "ex": "Wer entscheidet am Lebensende?", "exRu": "Кто принимает решения в конце жизни?"},
+    {"de": "die Patientenverfügung", "ru": "распоряжение пациента о лечении", "ex": "Ich habe eine Patientenverfügung unterschrieben.", "exRu": "Я подписал распоряжение о лечении."},
+    {"de": "lebenserhaltende Maßnahmen", "ru": "меры поддержания жизни", "ex": "Sie lehnt lebenserhaltende Maßnahmen ab.", "exRu": "Она отказывается от мер поддержания жизни."},
+    {"de": "die Palliativmedizin", "ru": "паллиативная медицина", "ex": "Die Palliativmedizin lindert Schmerzen.", "exRu": "Паллиативная медицина облегчает боль."},
+    {"de": "die Einwilligung", "ru": "согласие", "ex": "Ohne Einwilligung darf nicht operiert werden.", "exRu": "Без согласия оперировать нельзя."},
+    {"de": "die Stammzellforschung", "ru": "исследования стволовых клеток", "ex": "Die Stammzellforschung macht Fortschritte.", "exRu": "Исследования стволовых клеток продвигаются."},
+    {"de": "genetisch verändert", "ru": "генетически изменённый", "ex": "Der Mais ist genetisch verändert.", "exRu": "Кукуруза генетически изменена."},
+    {"de": "das Klonen", "ru": "клонирование", "ex": "Das Klonen von Menschen ist verboten.", "exRu": "Клонирование людей запрещено."},
+    {"de": "die künstliche Befruchtung", "ru": "искусственное оплодотворение", "ex": "Dank künstlicher Befruchtung haben sie ein Kind.", "exRu": "Благодаря ЭКО у них есть ребёнок."},
+    {"de": "die Leihmutterschaft", "ru": "суррогатное материнство", "ex": "Leihmutterschaft ist in Deutschland verboten.", "exRu": "Суррогатное материнство в Германии запрещено."},
+    {"de": "die Organspende", "ru": "донорство органов", "ex": "Ich habe einen Organspendeausweis.", "exRu": "У меня есть карта донора органов."},
+    {"de": "der Organspender", "ru": "донор органов", "ex": "Es gibt zu wenige Organspender.", "exRu": "Доноров органов слишком мало."},
+    {"de": "die Transplantation", "ru": "трансплантация", "ex": "Die Transplantation war erfolgreich.", "exRu": "Трансплантация прошла успешно."},
+    {"de": "die klinische Studie", "ru": "клиническое исследование", "ex": "Das Medikament wird in einer klinischen Studie getestet.", "exRu": "Лекарство проходит клиническое исследование."},
+    {"de": "das Placebo", "ru": "плацебо", "ex": "Die Hälfte der Patienten bekam ein Placebo.", "exRu": "Половина пациентов получила плацебо."},
+    {"de": "die Selbstbestimmung", "ru": "самоопределение, право решать за себя", "ex": "Es geht um das Recht auf Selbstbestimmung.", "exRu": "Речь о праве решать за себя."},
+    {"de": "der Gewissenskonflikt", "ru": "конфликт совести", "ex": "Der Arzt steckt in einem Gewissenskonflikt.", "exRu": "Врач в конфликте с собственной совестью."},
+    {"de": "zulässig", "ru": "допустимый, разрешённый", "ex": "Dieser Eingriff ist rechtlich zulässig.", "exRu": "Это вмешательство юридически допустимо."},
+    {"de": "Gott spielen", "ru": "играть в Бога", "ex": "Man wirft den Forschern vor, Gott zu spielen.", "exRu": "Учёных упрекают в том, что они играют в Бога."},
+    {"de": "das Erbgut", "ru": "генетический материал", "ex": "Das Erbgut des Embryos wurde verändert.", "exRu": "Генетический материал эмбриона изменили."},
+    {"de": "die Erbkrankheit", "ru": "наследственная болезнь", "ex": "Es ist eine seltene Erbkrankheit.", "exRu": "Это редкая наследственная болезнь."},
+    {"de": "das Leben verlängern", "ru": "продлевать жизнь", "ex": "Die Medizin kann das Leben verlängern.", "exRu": "Медицина может продлить жизнь."},
+    {"de": "die Geräte abschalten", "ru": "отключить аппараты", "ex": "Die Familie hat entschieden, die Geräte abzuschalten.", "exRu": "Семья решила отключить аппараты."},
+    {"de": "die Gesundheitsdaten", "ru": "медицинские данные", "ex": "Gesundheitsdaten müssen geschützt werden.", "exRu": "Медицинские данные нужно защищать."},
+    {"de": "die personalisierte Medizin", "ru": "персонализированная медицина", "ex": "Die personalisierte Medizin ist die Zukunft.", "exRu": "Персонализированная медицина — будущее."}
+  ]
+}

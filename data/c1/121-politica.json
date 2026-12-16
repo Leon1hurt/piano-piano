@@ -1,0 +1,63 @@
+{
+  "id": "c1/121-politica",
+  "title": "Политика и выборы",
+  "titleIt": "Politica ed elezioni",
+  "emoji": "🗳️",
+  "talk": {"role": "Марко, журналист политического отдела газеты в Риме", "scene": "Вечер выборов, вы смотрите результаты в редакции.", "tasks": ["спроси, кто побеждает и почему", "используй сдвоенные местоимения: Glielo chiederò / Me ne hanno parlato / Ce l'hanno promesso", "обсудите, стоит ли ходить на выборы"]},
+  "grammar": {
+    "title": "Glielo, me ne, ce lo — сдвоенные местоимения",
+    "text": [
+      "Когда рядом два местоимения (кому + что), первое меняет i на e: mi → me, ti → te, ci → ce, vi → ve, si → se. Me lo ha detto il ministro. Te ne parlo domani. Ce li hanno promessi.",
+      "Gli и le (ему, ей, Вам) вместе с lo, la, li, le, ne сливаются в одно слово: glielo, gliela, glieli, gliele, gliene. Il deputato vuole il nostro voto: glielo daremo? Gliene ho parlato (я ему об этом говорил).",
+      "Место: перед спрягаемым глаголом, но слитно после инфинитива, герундия и императива: Glielo devo dire = Devo dirglielo. Dimmelo! В прошедшем причастие согласуется с lo, la, li, le: La verità? Gliel'ho detta."
+    ],
+    "table": {
+      "head": ["Кому", "+ lo / la / ne", "Пример"],
+      "rows": [
+        ["mi, ti", "me lo, te ne", "Me lo ha detto lui."],
+        ["ci, vi", "ce la, ve ne", "Ce ne hanno parlato."],
+        ["gli, le, Le", "glielo, gliela, gliene", "Glielo chiederò domani."],
+        ["si", "se lo, se ne", "Se ne è andato."],
+        ["после инфинитива", "слитно", "Devo dirglielo."]
+      ]
+    },
+    "drills": [
+      {"q": "Quando dai il volantino a Luca? ___ do domani.", "a": "Glielo", "opts": ["Glielo", "Gli lo", "Lo gli", "Gliela"], "ru": "Когда ты отдашь листовку Луке? Отдам ему её завтра.", "hint": "gli + lo"},
+      {"q": "Hai parlato del referendum ai tuoi? No, non ___ ho ancora parlato.", "a": "gliene", "opts": ["gliene", "gli ne", "ne gli", "glielo"], "ru": "Ты говорил своим о референдуме? Нет, ещё не говорил.", "hint": "gli + ne"},
+      {"q": "Vuoi i risultati? ___ mando subito via email.", "a": "Te li", "opts": ["Te li", "Ti li", "Li ti", "Te le"], "ru": "Хочешь результаты? Сейчас пришлю тебе их по почте.", "hint": "ti + li (i risultati)"},
+      {"q": "Devo spiegare il programma alla senatrice: devo ___ oggi.", "a": "spiegarglielo", "opts": ["spiegarglielo", "spiegarlogli", "gli lo spiegare", "spiegarle lo"], "ru": "Мне надо объяснить программу сенатору: сегодня же объясню ей.", "hint": "после инфинитива — слитно"},
+      {"q": "Vi hanno parlato dei candidati? Sì, ___ hanno parlato a lungo.", "a": "ce ne", "opts": ["ce ne", "ci ne", "ne ci", "ce li"], "ru": "Вам рассказали о кандидатах? Да, нам долго о них рассказывали.", "hint": "ci + ne"},
+      {"q": "Signora, la scheda elettorale ___ consegno subito.", "a": "gliela", "opts": ["gliela", "la le", "le la", "glielo"], "ru": "Синьора, бюллетень я вам сейчас выдам.", "hint": "Le + la (la scheda)"}
+    ]
+  },
+  "words": [
+    {"it": "la politica", "ru": "политика", "ex": "Mi interesso di politica.", "exRu": "Я интересуюсь политикой."},
+    {"it": "il senatore", "ru": "сенатор", "ex": "Il senatore è stato rieletto.", "exRu": "Сенатора переизбрали."},
+    {"it": "la scheda elettorale", "ru": "избирательный бюллетень", "ex": "Ho piegato la scheda elettorale.", "exRu": "Я сложил бюллетень."},
+    {"it": "il seggio", "ru": "избирательный участок", "ex": "Il seggio chiude alle undici.", "exRu": "Участок закрывается в одиннадцать."},
+    {"it": "lo spoglio", "ru": "подсчёт голосов", "ex": "Lo spoglio è durato tutta la notte.", "exRu": "Подсчёт голосов шёл всю ночь."},
+    {"it": "l'affluenza alle urne", "ru": "явка", "ex": "L'affluenza alle urne è stata bassa.", "exRu": "Явка была низкой."},
+    {"it": "l'astensionismo", "ru": "неучастие в выборах", "ex": "L'astensionismo cresce tra i giovani.", "exRu": "Всё больше молодых не ходят на выборы."},
+    {"it": "astenersi", "ru": "воздержаться", "ex": "Mi sono astenuto dal voto.", "exRu": "Я воздержался от голосования."},
+    {"it": "il comizio", "ru": "предвыборный митинг", "ex": "In piazza c'è un comizio.", "exRu": "На площади предвыборный митинг."},
+    {"it": "la legge di bilancio", "ru": "закон о бюджете", "ex": "La legge di bilancio va approvata entro dicembre.", "exRu": "Бюджет нужно принять до декабря."},
+    {"it": "il voto di fiducia", "ru": "вотум доверия", "ex": "Il governo ha ottenuto il voto di fiducia.", "exRu": "Правительство получило вотум доверия."},
+    {"it": "la sinistra", "ru": "левые", "ex": "La sinistra è divisa.", "exRu": "Левые расколоты."},
+    {"it": "il populismo", "ru": "популизм", "ex": "Il populismo promette soluzioni facili.", "exRu": "Популизм обещает лёгкие решения."},
+    {"it": "la promessa elettorale", "ru": "предвыборное обещание", "ex": "Le promesse elettorali raramente si realizzano.", "exRu": "Предвыборные обещания редко выполняются."},
+    {"it": "il ballottaggio", "ru": "второй тур", "ex": "Si va al ballottaggio tra due candidati.", "exRu": "Два кандидата выходят во второй тур."},
+    {"it": "la legge elettorale", "ru": "избирательный закон", "ex": "Cambiano di nuovo la legge elettorale.", "exRu": "Избирательный закон снова меняют."},
+    {"it": "il mandato", "ru": "срок полномочий", "ex": "Il suo mandato scade nel 2027.", "exRu": "Его срок истекает в 2027 году."},
+    {"it": "il sindaco", "ru": "мэр", "ex": "Il sindaco ha vinto al primo turno.", "exRu": "Мэр победил в первом туре."},
+    {"it": "lo schieramento", "ru": "политический лагерь", "ex": "I due schieramenti sono in parità.", "exRu": "Два лагеря идут вровень."},
+    {"it": "il voto di protesta", "ru": "протестное голосование", "ex": "Molti hanno dato un voto di protesta.", "exRu": "Многие голосовали в знак протеста."},
+    {"it": "la scheda bianca", "ru": "пустой бюллетень", "ex": "Ho votato scheda bianca.", "exRu": "Я сдал пустой бюллетень."},
+    {"it": "il Quirinale", "ru": "Квиринал (резиденция президента)", "ex": "Il premier è salito al Quirinale.", "exRu": "Премьер отправился в Квиринал."},
+    {"it": "Palazzo Chigi", "ru": "Палаццо Киджи (резиденция правительства)", "ex": "La riunione si è tenuta a Palazzo Chigi.", "exRu": "Совещание прошло в Палаццо Киджи."},
+    {"it": "il capo dello Stato", "ru": "глава государства", "ex": "Il capo dello Stato ha firmato la legge.", "exRu": "Глава государства подписал закон."},
+    {"it": "la legislatura", "ru": "созыв парламента", "ex": "La legislatura dura cinque anni.", "exRu": "Созыв длится пять лет."},
+    {"it": "le elezioni anticipate", "ru": "досрочные выборы", "ex": "Si parla di elezioni anticipate.", "exRu": "Говорят о досрочных выборах."},
+    {"it": "il rimpasto", "ru": "перестановки в правительстве", "ex": "Ci sarà un rimpasto di governo.", "exRu": "Будут перестановки в правительстве."},
+    {"it": "l'emendamento", "ru": "поправка", "ex": "L'opposizione ha presentato mille emendamenti.", "exRu": "Оппозиция внесла тысячу поправок."}
+  ]
+}

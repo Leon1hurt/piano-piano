@@ -1,0 +1,63 @@
+{
+  "id": "c1/120-bioetica",
+  "title": "Медицина и биоэтика",
+  "titleIt": "Medicina e bioetica",
+  "emoji": "🧬",
+  "talk": {"role": "Доктор Бьянки, врач и член комитета по этике в Болонье", "scene": "Вы участвуете в открытых дебатах в университете.", "tasks": ["спроси, что она думает о завещании на конец жизни и генной инженерии", "вырази желание: Vorrei che la legge cambiasse / Preferirei che decidesse il paziente", "найдите вместе аргументы за и против"]},
+  "grammar": {
+    "title": "Vorrei che cambiasse — желание с condizionale",
+    "text": [
+      "Если главный глагол в condizionale (vorrei, preferirei, mi piacerebbe, sarebbe meglio), в придаточном после che ставят congiuntivo imperfetto, а не presente: Vorrei che la legge cambiasse (я хотел бы, чтобы закон изменился). Sarebbe meglio che ne parlassimo.",
+      "Если желание касается того, что уже случилось, — congiuntivo trapassato: Vorrei che non fosse mai successo (лучше бы этого никогда не случилось). Сравни: Voglio che tu venga (настоящее) — Vorrei che tu venissi (condizionale).",
+      "Если подлежащее одно и то же, che не нужен, ставим инфинитив: Vorrei decidere io (я хотел бы решать сам), а не Vorrei che io decidessi."
+    ],
+    "table": {
+      "head": ["Главная часть", "Придаточное", "Пример"],
+      "rows": [
+        ["Voglio che", "congiuntivo presente", "Voglio che tu venga."],
+        ["Vorrei che", "congiuntivo imperfetto", "Vorrei che tu venissi."],
+        ["Sarebbe meglio che", "congiuntivo imperfetto", "Sarebbe meglio che ne parlassimo."],
+        ["о прошлом", "congiuntivo trapassato", "Vorrei che non fosse successo."],
+        ["одно подлежащее", "инфинитив", "Vorrei decidere io."]
+      ]
+    },
+    "drills": [
+      {"q": "Vorrei che la legge ___ più chiara.", "a": "fosse", "opts": ["fosse", "sia", "è", "sarebbe"], "ru": "Я бы хотел, чтобы закон был понятнее.", "hint": "vorrei → imperfetto"},
+      {"q": "Sarebbe meglio che i medici ne ___ con le famiglie.", "a": "parlassero", "opts": ["parlassero", "parlino", "parlano", "parlerebbero"], "ru": "Было бы лучше, если бы врачи поговорили об этом с семьями.", "hint": "sarebbe meglio → imperfetto"},
+      {"q": "Voglio che tu mi ___ la verità.", "a": "dica", "opts": ["dica", "dicessi", "dici", "diresti"], "ru": "Я хочу, чтобы ты сказал мне правду.", "hint": "voglio → presente"},
+      {"q": "Preferirei che ___ il paziente, non il giudice.", "a": "decidesse", "opts": ["decidesse", "decida", "decide", "deciderebbe"], "ru": "Я бы предпочёл, чтобы решал пациент, а не судья.", "hint": "preferirei → imperfetto"},
+      {"q": "Vorrei che quell'errore non ___ mai successo.", "a": "fosse", "opts": ["fosse", "sia", "era", "sarebbe"], "ru": "Лучше бы этой ошибки никогда не было.", "hint": "о прошлом: fosse + successo"},
+      {"q": "Sulla mia vita vorrei ___ io.", "a": "decidere", "opts": ["decidere", "che decida", "che decidessi", "decidessi"], "ru": "О своей жизни я хотел бы решать сам.", "hint": "одно подлежащее"}
+    ]
+  },
+  "words": [
+    {"it": "la bioetica", "ru": "биоэтика", "ex": "La bioetica studia i limiti della medicina.", "exRu": "Биоэтика изучает границы медицины."},
+    {"it": "il comitato etico", "ru": "этический комитет", "ex": "Il comitato etico ha approvato lo studio.", "exRu": "Этический комитет одобрил исследование."},
+    {"it": "l'eutanasia", "ru": "эвтаназия", "ex": "In Italia l'eutanasia non è legale.", "exRu": "В Италии эвтаназия незаконна."},
+    {"it": "il fine vita", "ru": "конец жизни (тема)", "ex": "Il dibattito sul fine vita è acceso.", "exRu": "Споры о конце жизни горячие."},
+    {"it": "il testamento biologico", "ru": "медицинское завещание", "ex": "Ho firmato il testamento biologico.", "exRu": "Я подписал медицинское завещание."},
+    {"it": "l'accanimento terapeutico", "ru": "бессмысленное продление лечения", "ex": "Il paziente rifiuta l'accanimento terapeutico.", "exRu": "Пациент отказывается от бессмысленного продления лечения."},
+    {"it": "le cure palliative", "ru": "паллиативная помощь", "ex": "Le cure palliative alleviano il dolore.", "exRu": "Паллиативная помощь облегчает боль."},
+    {"it": "il consenso informato", "ru": "информированное согласие", "ex": "Serve il consenso informato del paziente.", "exRu": "Нужно информированное согласие пациента."},
+    {"it": "le cellule staminali", "ru": "стволовые клетки", "ex": "La ricerca sulle cellule staminali fa progressi.", "exRu": "Исследования стволовых клеток идут вперёд."},
+    {"it": "l'ingegneria genetica", "ru": "генная инженерия", "ex": "L'ingegneria genetica solleva molte domande.", "exRu": "Генная инженерия вызывает много вопросов."},
+    {"it": "geneticamente modificato", "ru": "генетически модифицированный", "ex": "Questo mais è geneticamente modificato.", "exRu": "Эта кукуруза генетически модифицирована."},
+    {"it": "la clonazione", "ru": "клонирование", "ex": "La clonazione umana è vietata.", "exRu": "Клонирование человека запрещено."},
+    {"it": "la fecondazione assistita", "ru": "ЭКО", "ex": "Hanno avuto un figlio con la fecondazione assistita.", "exRu": "У них родился ребёнок благодаря ЭКО."},
+    {"it": "la maternità surrogata", "ru": "суррогатное материнство", "ex": "La maternità surrogata è vietata in Italia.", "exRu": "Суррогатное материнство в Италии запрещено."},
+    {"it": "la donazione di organi", "ru": "донорство органов", "ex": "Sono favorevole alla donazione di organi.", "exRu": "Я за донорство органов."},
+    {"it": "il trapianto", "ru": "пересадка, трансплантация", "ex": "Il trapianto di cuore è riuscito.", "exRu": "Пересадка сердца прошла успешно."},
+    {"it": "la sperimentazione clinica", "ru": "клиническое испытание", "ex": "Il farmaco è in sperimentazione clinica.", "exRu": "Лекарство проходит клинические испытания."},
+    {"it": "il placebo", "ru": "плацебо", "ex": "Metà dei pazienti ha ricevuto un placebo.", "exRu": "Половина пациентов получила плацебо."},
+    {"it": "l'autodeterminazione", "ru": "право решать за себя", "ex": "Difendo il diritto all'autodeterminazione.", "exRu": "Я защищаю право человека решать за себя."},
+    {"it": "l'obiezione di coscienza", "ru": "отказ по соображениям совести", "ex": "Molti medici fanno obiezione di coscienza.", "exRu": "Многие врачи отказываются по соображениям совести."},
+    {"it": "la questione morale", "ru": "моральный вопрос", "ex": "Non è solo una questione medica, ma morale.", "exRu": "Это не только медицинский, но и моральный вопрос."},
+    {"it": "eticamente discutibile", "ru": "этически спорный", "ex": "La pratica è eticamente discutibile.", "exRu": "Эта практика этически спорна."},
+    {"it": "lecito", "ru": "допустимый, законный", "ex": "È lecito modificare il DNA di un embrione?", "exRu": "Допустимо ли менять ДНК эмбриона?"},
+    {"it": "giocare a fare Dio", "ru": "играть в Бога", "ex": "Alcuni accusano gli scienziati di giocare a fare Dio.", "exRu": "Некоторые обвиняют учёных в том, что они играют в Бога."},
+    {"it": "il genoma", "ru": "геном", "ex": "Il genoma umano è stato sequenziato.", "exRu": "Геном человека расшифрован."},
+    {"it": "la malattia ereditaria", "ru": "наследственная болезнь", "ex": "È una malattia ereditaria rara.", "exRu": "Это редкая наследственная болезнь."},
+    {"it": "prolungare la vita", "ru": "продлевать жизнь", "ex": "La medicina può prolungare la vita, ma a che prezzo?", "exRu": "Медицина может продлить жизнь, но какой ценой?"},
+    {"it": "i dati sanitari", "ru": "медицинские данные", "ex": "I dati sanitari vanno protetti.", "exRu": "Медицинские данные нужно защищать."}
+  ]
+}

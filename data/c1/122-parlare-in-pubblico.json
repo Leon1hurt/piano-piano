@@ -1,0 +1,63 @@
+{
+  "id": "c1/122-parlare-in-pubblico",
+  "title": "Публичные выступления",
+  "titleIt": "Parlare in pubblico",
+  "emoji": "🎤",
+  "talk": {"role": "Лаура, тренер по ораторскому мастерству из Флоренции", "scene": "Ты готовишь выступление на конференции и репетируешь с ней.", "tasks": ["начни речь вежливыми формулами: Permettetemi di…, Lasciatemi dire…", "попроси её оценить твою речь: Dimmi sinceramente…", "ответь на трудный вопрос из зала"]},
+  "grammar": {
+    "title": "Permettetemi, dimmi, mi dica — императив с местоимениями",
+    "text": [
+      "С императивом на tu, noi, voi местоимения пишутся слитно в конце: Ascoltatemi! (послушайте меня), Lasciatemi finire, Parliamone (давайте поговорим об этом). Permettetemi di ringraziarvi (позвольте мне поблагодарить вас).",
+      "После коротких форм da', di', fa', sta', va' согласная удваивается: dammi, dimmi, fammi, stammi bene, vacci. Fammi sapere (дай мне знать), Dimmi tutto. Исключение — gli: dagli, digli.",
+      "С вежливым Lei местоимение стоит перед глаголом: Mi dica (слушаю вас), Si accomodi (присаживайтесь), Me lo faccia sapere. Отрицание на tu — non + инфинитив: Non dirmelo! = Non me lo dire!"
+    ],
+    "table": {
+      "head": ["Кому", "Как", "Пример"],
+      "rows": [
+        ["voi", "-temi, -teci", "Ascoltatemi! Permetteteci…"],
+        ["noi", "-amone, -amolo", "Parliamone!"],
+        ["tu: da', di', fa'", "двойная согласная", "Dimmi, fammi sapere"],
+        ["Lei", "перед глаголом", "Mi dica. Si accomodi."],
+        ["non + tu", "инфинитив", "Non dirmelo! / Non me lo dire!"]
+      ]
+    },
+    "drills": [
+      {"q": "Signore e signori, ___ di ringraziarvi.", "a": "permettetemi", "opts": ["permettetemi", "permettetimi", "permettemi", "permettetevi"], "ru": "Дамы и господа, позвольте мне поблагодарить вас.", "hint": "voi + mi"},
+      {"q": "Hai una domanda? ___ pure!", "a": "Dimmi", "opts": ["Dimmi", "Dimi", "Dici", "Dammi"], "ru": "У тебя вопрос? Спрашивай!", "hint": "di' + mi"},
+      {"q": "Il tema è delicato: ___ con calma.", "a": "parliamone", "opts": ["parliamone", "parlamone", "parliamonela", "ne parlami"], "ru": "Тема деликатная: давайте поговорим об этом спокойно.", "hint": "noi + ne"},
+      {"q": "Dottore, ___ pure: la ascolto.", "a": "mi dica", "opts": ["mi dica", "dicami", "mi dici", "mi diche"], "ru": "Доктор, говорите, я вас слушаю.", "hint": "Lei — местоимение впереди"},
+      {"q": "Quando finisci il discorso, ___ sapere come è andata.", "a": "fammi", "opts": ["fammi", "fami", "mi fa", "fanne"], "ru": "Когда закончишь речь, дай мне знать, как всё прошло.", "hint": "fa' + mi"},
+      {"q": "Non ___ subito la conclusione!", "a": "dirmi", "opts": ["dirmi", "dimmi", "mi dici", "dirmelo"], "ru": "Не говори мне сразу вывод!", "hint": "non + инфинитив"}
+    ]
+  },
+  "words": [
+    {"it": "parlare in pubblico", "ru": "выступать публично", "ex": "Parlare in pubblico mi terrorizza.", "exRu": "Выступать на публике для меня ужас."},
+    {"it": "l'oratore", "ru": "оратор", "ex": "Era un grande oratore.", "exRu": "Он был великим оратором."},
+    {"it": "l'eloquenza", "ru": "красноречие", "ex": "La sua eloquenza ha convinto tutti.", "exRu": "Его красноречие всех убедило."},
+    {"it": "la retorica", "ru": "риторика", "ex": "Basta con la retorica, servono fatti.", "exRu": "Хватит риторики, нужны дела."},
+    {"it": "la platea", "ru": "зрительный зал, публика", "ex": "La platea era piena.", "exRu": "Зал был полон."},
+    {"it": "il leggio", "ru": "кафедра, пюпитр", "ex": "Ha appoggiato i fogli sul leggio.", "exRu": "Он положил листы на кафедру."},
+    {"it": "la diapositiva", "ru": "слайд", "ex": "Passiamo alla prossima diapositiva.", "exRu": "Переходим к следующему слайду."},
+    {"it": "il convegno", "ru": "конференция", "ex": "Parlerò a un convegno a Firenze.", "exRu": "Я выступлю на конференции во Флоренции."},
+    {"it": "la scaletta", "ru": "план выступления", "ex": "Ho preparato una scaletta dei punti principali.", "exRu": "Я подготовил план основных пунктов."},
+    {"it": "improvvisare", "ru": "импровизировать", "ex": "Ho dovuto improvvisare.", "exRu": "Мне пришлось импровизировать."},
+    {"it": "l'ansia da palcoscenico", "ru": "страх сцены", "ex": "Soffro di ansia da palcoscenico.", "exRu": "Я боюсь сцены."},
+    {"it": "avere un nodo alla gola", "ru": "ком в горле", "ex": "Avevo un nodo alla gola.", "exRu": "У меня стоял ком в горле."},
+    {"it": "il tono di voce", "ru": "тон голоса", "ex": "Cambia il tono di voce per sottolineare.", "exRu": "Меняй тон, чтобы подчеркнуть главное."},
+    {"it": "la pausa ad effetto", "ru": "эффектная пауза", "ex": "Una pausa ad effetto prima della conclusione.", "exRu": "Эффектная пауза перед выводом."},
+    {"it": "il linguaggio del corpo", "ru": "язык тела", "ex": "Il linguaggio del corpo dice molto.", "exRu": "Язык тела говорит о многом."},
+    {"it": "il contatto visivo", "ru": "зрительный контакт", "ex": "Mantieni il contatto visivo con il pubblico.", "exRu": "Держи зрительный контакт с публикой."},
+    {"it": "coinvolgere il pubblico", "ru": "вовлечь публику", "ex": "Fai una domanda per coinvolgere il pubblico.", "exRu": "Задай вопрос, чтобы вовлечь публику."},
+    {"it": "catturare l'attenzione", "ru": "захватить внимание", "ex": "Comincia con una storia per catturare l'attenzione.", "exRu": "Начни с истории, чтобы захватить внимание."},
+    {"it": "l'aneddoto", "ru": "забавная история", "ex": "Ha raccontato un aneddoto divertente.", "exRu": "Он рассказал забавную историю."},
+    {"it": "le domande dal pubblico", "ru": "вопросы из зала", "ex": "Alla fine ci sono le domande dal pubblico.", "exRu": "В конце — вопросы из зала."},
+    {"it": "prendere la parola", "ru": "взять слово", "ex": "Ha preso la parola per primo.", "exRu": "Он первым взял слово."},
+    {"it": "dare la parola", "ru": "дать слово", "ex": "Do la parola al professor Rossi.", "exRu": "Даю слово профессору Росси."},
+    {"it": "in conclusione", "ru": "в заключение", "ex": "In conclusione, vorrei ringraziarvi.", "exRu": "В заключение я хотел бы вас поблагодарить."},
+    {"it": "in primo luogo", "ru": "во-первых", "ex": "In primo luogo, parliamo dei numeri.", "exRu": "Во-первых, поговорим о цифрах."},
+    {"it": "il gobbo", "ru": "телесуфлёр", "ex": "Il presentatore legge dal gobbo.", "exRu": "Ведущий читает с телесуфлёра."},
+    {"it": "a braccio", "ru": "без бумажки, экспромтом", "ex": "Ha parlato a braccio per un'ora.", "exRu": "Он целый час говорил без бумажки."},
+    {"it": "il filo del discorso", "ru": "нить разговора", "ex": "Ho perso il filo del discorso.", "exRu": "Я потерял нить."},
+    {"it": "la sala", "ru": "зал", "ex": "La sala ha applaudito.", "exRu": "Зал аплодировал."}
+  ]
+}

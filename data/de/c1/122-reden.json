@@ -1,0 +1,63 @@
+{
+  "id": "c1/122-reden",
+  "title": "Публичные выступления",
+  "titleDe": "Reden halten",
+  "emoji": "🎤",
+  "talk": {"role": "Laura, тренер по риторике из Мюнхена", "scene": "Ты готовишь выступление на конференции и репетируешь с ней.", "tasks": ["начни речь вежливыми формулами: Lassen Sie mich mit einer Frage beginnen…", "попроси её оценить твою речь", "ответь на трудный вопрос из зала: Lassen Sie mich das erklären"]},
+  "grammar": {
+    "title": "Lassen Sie mich… — все значения lassen",
+    "text": [
+      "Lassen — один из самых многозначных глаголов. 1) Позволить: Lassen Sie mich ausreden! (дайте мне договорить). Lass mich das erklären. 2) Поручить сделать: Ich lasse die Folien drucken (мне распечатают слайды). Sie lässt sich beraten.",
+      "3) Оставить: Ich habe mein Manuskript zu Hause gelassen. Lass das Handy in der Tasche. 4) Перестать: Lass das! (перестань!). 5) Lass uns / Lasst uns / Lassen Sie uns … = «давай(те) …»: Lasst uns anfangen!",
+      "В Perfekt с другим инфинитивом — двойной инфинитив, а не gelassen: Ich habe die Rede übersetzen lassen. Без второго инфинитива — gelassen: Ich habe den Schlüssel im Auto gelassen."
+    ],
+    "table": {
+      "head": ["Значение", "Конструкция", "Пример"],
+      "rows": [
+        ["позволить", "lassen + инфинитив", "Lassen Sie mich ausreden!"],
+        ["поручить", "etw. machen lassen", "Ich lasse die Folien drucken."],
+        ["оставить", "lassen + где", "Er ließ das Skript zu Hause."],
+        ["давай(те)", "Lass(t) uns …", "Lasst uns anfangen!"],
+        ["Perfekt", "habe … machen lassen", "Ich habe es übersetzen lassen."]
+      ]
+    },
+    "drills": [
+      {"q": "Bitte ___ Sie mich ausreden!", "a": "lassen", "opts": ["lassen", "lässt", "lasst", "ließen"], "ru": "Пожалуйста, дайте мне договорить!", "hint": "вежливо, Sie"},
+      {"q": "Ich ___ die Folien im Copyshop drucken.", "a": "lasse", "opts": ["lasse", "lässt", "lassen", "ließt"], "ru": "Я отдам слайды на печать в копицентр.", "hint": "ich, поручить"},
+      {"q": "Ich habe die Rede ins Englische übersetzen ___.", "a": "lassen", "opts": ["lassen", "gelassen", "gelasst", "lässt"], "ru": "Я отдал речь на перевод на английский.", "hint": "двойной инфинитив"},
+      {"q": "Oh nein, ich habe mein Manuskript zu Hause ___!", "a": "gelassen", "opts": ["gelassen", "lassen", "gelasst", "ließ"], "ru": "О нет, я оставил рукопись дома!", "hint": "без второго инфинитива"},
+      {"q": "___ uns mit der Fragerunde beginnen, Leute!", "a": "Lasst", "opts": ["Lasst", "Lassen", "Lässt", "Ließ"], "ru": "Давайте начнём с вопросов, ребята!", "hint": "ihr"},
+      {"q": "Hör auf, mich zu unterbrechen — ___ das!", "a": "lass", "opts": ["lass", "lässt", "lassen", "ließ"], "ru": "Перестань меня перебивать — хватит!", "hint": "du, императив"}
+    ]
+  },
+  "words": [
+    {"de": "eine Rede halten", "ru": "произносить речь", "ex": "Morgen halte ich eine Rede.", "exRu": "Завтра я произношу речь."},
+    {"de": "der Redner", "ru": "оратор, выступающий", "ex": "Der Redner sprach frei.", "exRu": "Оратор говорил без бумажки."},
+    {"de": "der Vortrag", "ru": "доклад", "ex": "Ihr Vortrag dauert zwanzig Minuten.", "exRu": "Её доклад длится двадцать минут."},
+    {"de": "der Referent", "ru": "докладчик", "ex": "Der Referent hat die Zeit überzogen.", "exRu": "Докладчик превысил время."},
+    {"de": "die Rhetorik", "ru": "риторика", "ex": "Ich mache einen Rhetorikkurs.", "exRu": "Я хожу на курс риторики."},
+    {"de": "die Redegewandtheit", "ru": "красноречие", "ex": "Ihre Redegewandtheit überzeugte alle.", "exRu": "Её красноречие убедило всех."},
+    {"de": "das Rednerpult", "ru": "трибуна, кафедра", "ex": "Er legte die Zettel aufs Rednerpult.", "exRu": "Он положил листки на трибуну."},
+    {"de": "die Folie", "ru": "слайд", "ex": "Kommen wir zur nächsten Folie.", "exRu": "Перейдём к следующему слайду."},
+    {"de": "die Tagung", "ru": "конференция", "ex": "Ich spreche auf einer Tagung in Wien.", "exRu": "Я выступаю на конференции в Вене."},
+    {"de": "die Gliederung", "ru": "план, структура", "ex": "Eine klare Gliederung hilft dem Publikum.", "exRu": "Чёткая структура помогает слушателям."},
+    {"de": "der Stichwortzettel", "ru": "шпаргалка с тезисами", "ex": "Ich spreche nur mit Stichwortzetteln.", "exRu": "Я выступаю только с тезисами."},
+    {"de": "frei sprechen", "ru": "говорить без бумажки", "ex": "Versuch, frei zu sprechen.", "exRu": "Попробуй говорить без бумажки."},
+    {"de": "das Lampenfieber", "ru": "волнение перед выступлением", "ex": "Vor jeder Rede habe ich Lampenfieber.", "exRu": "Перед каждой речью я волнуюсь."},
+    {"de": "einen Kloß im Hals haben", "ru": "ком в горле", "ex": "Ich hatte einen Kloß im Hals.", "exRu": "У меня стоял ком в горле."},
+    {"de": "die Kunstpause", "ru": "эффектная пауза", "ex": "Mach vor dem Schluss eine Kunstpause.", "exRu": "Сделай эффектную паузу перед концом."},
+    {"de": "die Körpersprache", "ru": "язык тела", "ex": "Die Körpersprache verrät viel.", "exRu": "Язык тела многое выдаёт."},
+    {"de": "der Blickkontakt", "ru": "зрительный контакт", "ex": "Halte Blickkontakt mit dem Publikum.", "exRu": "Держи зрительный контакт с публикой."},
+    {"de": "gestikulieren", "ru": "жестикулировать", "ex": "Er gestikuliert beim Reden.", "exRu": "Он жестикулирует, когда говорит."},
+    {"de": "mitreißen", "ru": "увлечь, зажечь", "ex": "Die Rede hat alle mitgerissen.", "exRu": "Речь всех зажгла."},
+    {"de": "die Aufmerksamkeit fesseln", "ru": "приковать внимание", "ex": "Eine Geschichte fesselt die Aufmerksamkeit.", "exRu": "История приковывает внимание."},
+    {"de": "die Anekdote", "ru": "забавная история", "ex": "Er erzählte eine Anekdote.", "exRu": "Он рассказал забавную историю."},
+    {"de": "die Pointe", "ru": "соль шутки", "ex": "Die Pointe kam gut an.", "exRu": "Шутка удалась."},
+    {"de": "die Fragerunde", "ru": "сессия вопросов", "ex": "Danach gibt es eine Fragerunde.", "exRu": "Потом будут вопросы."},
+    {"de": "das Wort ergreifen", "ru": "взять слово", "ex": "Sie ergriff als Erste das Wort.", "exRu": "Она первой взяла слово."},
+    {"de": "das Wort erteilen", "ru": "предоставить слово", "ex": "Ich erteile Professor Klein das Wort.", "exRu": "Предоставляю слово профессору Кляйну."},
+    {"de": "der Teleprompter", "ru": "телесуфлёр", "ex": "Er liest vom Teleprompter ab.", "exRu": "Он читает с телесуфлёра."},
+    {"de": "den Faden verlieren", "ru": "потерять нить", "ex": "Mitten in der Rede habe ich den Faden verloren.", "exRu": "Посреди речи я потерял нить."},
+    {"de": "der Zwischenruf", "ru": "выкрик с места", "ex": "Ein Zwischenruf unterbrach den Redner.", "exRu": "Выкрик из зала прервал оратора."}
+  ]
+}
