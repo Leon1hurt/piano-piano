@@ -1,0 +1,63 @@
+{
+  "id": "b2/77-sanita",
+  "title": "Здравоохранение",
+  "titleIt": "La sanità",
+  "emoji": "🏥",
+  "talk": {"role": "Доктор Ферри, семейный врач в Болонье", "scene": "Ты записываешься к врачу и расспрашиваешь, как работает итальянская система здравоохранения.", "tasks": ["опиши симптомы и как давно они у тебя", "используй безличное si: Come si prenota una visita? Ci si deve iscrivere…", "спроси о рецепте, анализах и очереди к специалисту"]},
+  "grammar": {
+    "title": "Si prenota, ci si iscrive — безличное и пассивное si",
+    "text": [
+      "Конструкция si + глагол — это «у нас так делают», без конкретного лица: In Italia si mangia tardi. Если после глагола стоит существительное во множественном числе, глагол тоже ставят во множественное: Si fanno le analisi, Si vendono medicine.",
+      "С возвратными глаголами нельзя сказать «si si», поэтому говорят ci si: Ci si iscrive al servizio sanitario (записываются), Ci si abitua (привыкают), Ci si sveglia presto.",
+      "В прошедшем времени si всегда идёт с essere: Si è parlato molto (много говорили). Прилагательные после si — во множественном числе: Quando si è stanchi, si lavora male (когда устают, работают плохо)."
+    ],
+    "table": {
+      "head": ["Случай", "Форма", "Пример"],
+      "rows": [
+        ["без объекта", "si + 3 л. ед. ч.", "Si aspetta molto dal medico."],
+        ["объект в ед. ч.", "si + 3 л. ед. ч.", "Si prenota la visita online."],
+        ["объект во мн. ч.", "si + 3 л. мн. ч.", "Si prenotano le visite online."],
+        ["возвратный глагол", "ci si + 3 л. ед. ч.", "Ci si iscrive all'ASL."],
+        ["прилагательное", "мн. ч.", "Quando si è malati, si sta a casa."]
+      ]
+    },
+    "drills": [
+      {"q": "In farmacia si ___ molti prodotti senza ricetta.", "a": "vendono", "opts": ["vendono", "vende", "venduti", "vendiamo"], "ru": "В аптеке продаётся много товаров без рецепта.", "hint": "prodotti — мн. ч."},
+      {"q": "Al servizio sanitario ___ iscrive con il codice fiscale.", "a": "ci si", "opts": ["ci si", "si si", "si", "ci"], "ru": "В систему здравоохранения записываются по налоговому номеру.", "hint": "возвратный глагол"},
+      {"q": "Come si ___ una visita dallo specialista?", "a": "prenota", "opts": ["prenota", "prenotano", "prenotato", "prenoti"], "ru": "Как записаться на приём к специалисту?", "hint": "una visita — ед. ч."},
+      {"q": "Quando si è ___, è meglio restare a letto.", "a": "malati", "opts": ["malati", "malato", "malata", "malate"], "ru": "Когда болеешь, лучше лежать в постели.", "hint": "прилагательное после si"},
+      {"q": "Ieri in ospedale si ___ parlato del nuovo reparto.", "a": "è", "opts": ["è", "ha", "sono", "hanno"], "ru": "Вчера в больнице говорили о новом отделении.", "hint": "si + essere"},
+      {"q": "Alla fine ci si ___ anche alle lunghe attese.", "a": "abitua", "opts": ["abitua", "abituano", "abituiamo", "abituato"], "ru": "В конце концов привыкаешь и к долгому ожиданию.", "hint": "ci si + 3 л. ед. ч."}
+    ]
+  },
+  "words": [
+    {"it": "la sanità", "ru": "здравоохранение", "ex": "La sanità pubblica è gratuita.", "exRu": "Государственное здравоохранение бесплатное."},
+    {"it": "il servizio sanitario", "ru": "система здравоохранения", "ex": "Mi sono iscritto al servizio sanitario.", "exRu": "Я записался в систему здравоохранения."},
+    {"it": "lo specialista", "ru": "узкий специалист", "ex": "Mi ha mandato da uno specialista.", "exRu": "Он направил меня к специалисту."},
+    {"it": "l'impegnativa", "ru": "направление (к врачу)", "ex": "Serve l'impegnativa del medico.", "exRu": "Нужно направление от врача."},
+    {"it": "il ticket", "ru": "доплата за медуслугу", "ex": "Ho pagato il ticket per le analisi.", "exRu": "Я заплатил доплату за анализы."},
+    {"it": "la lista d'attesa", "ru": "очередь (ожидания)", "ex": "La lista d'attesa è di tre mesi.", "exRu": "Очередь — три месяца."},
+    {"it": "dimettere", "ru": "выписать (из больницы)", "ex": "Lo dimettono domani.", "exRu": "Его выпишут завтра."},
+    {"it": "la diagnosi", "ru": "диагноз", "ex": "La diagnosi è chiara.", "exRu": "Диагноз ясен."},
+    {"it": "la cura", "ru": "лечение", "ex": "La cura dura un mese.", "exRu": "Лечение длится месяц."},
+    {"it": "il sintomo", "ru": "симптом", "ex": "Quali sintomi ha?", "exRu": "Какие у вас симптомы?"},
+    {"it": "cronico", "ru": "хронический", "ex": "Ha una malattia cronica.", "exRu": "У неё хроническая болезнь."},
+    {"it": "l'effetto collaterale", "ru": "побочный эффект", "ex": "Il farmaco ha pochi effetti collaterali.", "exRu": "У лекарства мало побочных эффектов."},
+    {"it": "l'assicurazione sanitaria", "ru": "медицинская страховка", "ex": "Ho un'assicurazione sanitaria privata.", "exRu": "У меня частная медстраховка."},
+    {"it": "peggiorare", "ru": "ухудшаться", "ex": "La tosse è peggiorata.", "exRu": "Кашель усилился."},
+    {"it": "abituarsi", "ru": "привыкать", "ex": "Ci si abitua a tutto.", "exRu": "Ко всему привыкаешь."},
+    {"it": "la radiografia", "ru": "рентген", "ex": "Devo fare una radiografia.", "exRu": "Мне нужно сделать рентген."},
+    {"it": "l'ambulatorio", "ru": "амбулатория, кабинет", "ex": "L'ambulatorio apre alle otto.", "exRu": "Кабинет открывается в восемь."},
+    {"it": "il medico di famiglia", "ru": "семейный врач", "ex": "Il medico di famiglia mi conosce da anni.", "exRu": "Семейный врач знает меня много лет."},
+    {"it": "la visita specialistica", "ru": "приём у специалиста", "ex": "Ho prenotato una visita specialistica.", "exRu": "Я записался к специалисту."},
+    {"it": "il ricovero", "ru": "госпитализация", "ex": "Il ricovero è durato tre giorni.", "exRu": "Госпитализация длилась три дня."},
+    {"it": "la dimissione", "ru": "выписка (из больницы)", "ex": "Dopo la dimissione deve riposare.", "exRu": "После выписки нужно отдыхать."},
+    {"it": "l'operazione", "ru": "операция", "ex": "L'operazione è riuscita.", "exRu": "Операция удалась."},
+    {"it": "l'infermiera", "ru": "медсестра", "ex": "L'infermiera è molto gentile.", "exRu": "Медсестра очень добрая."},
+    {"it": "la pressione sanguigna", "ru": "кровяное давление", "ex": "Controlla la pressione sanguigna.", "exRu": "Проверь давление."},
+    {"it": "guarito", "ru": "выздоровевший", "ex": "Ormai sono guarito.", "exRu": "Я уже выздоровел."},
+    {"it": "il medico curante", "ru": "лечащий врач", "ex": "Chieda al suo medico curante.", "exRu": "Спросите своего лечащего врача."},
+    {"it": "la guardia medica", "ru": "дежурный врач", "ex": "Di notte chiama la guardia medica.", "exRu": "Ночью звони дежурному врачу."},
+    {"it": "il certificato medico", "ru": "медицинская справка", "ex": "Mi serve un certificato medico.", "exRu": "Мне нужна медицинская справка."}
+  ]
+}

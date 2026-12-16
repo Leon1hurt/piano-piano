@@ -1,0 +1,64 @@
+{
+  "id": "b2/77-gesundheitssystem",
+  "title": "Здравоохранение",
+  "titleDe": "Das Gesundheitssystem",
+  "emoji": "🏥",
+  "talk": {"role": "Dr. Fischer, семейный врач в Кёльне", "scene": "Ты записываешься к врачу и расспрашиваешь, как работает немецкая система здравоохранения.", "tasks": ["опиши симптомы и как давно они у тебя", "используй предлоги с Genitiv: trotz der Tabletten, während der Behandlung, aufgrund der Wartezeit", "спроси о рецепте, анализах и очереди к специалисту"]},
+  "grammar": {
+    "title": "Trotz, während, aufgrund — предлоги с Genitiv",
+    "text": [
+      "Некоторые предлоги требуют родительного падежа (Genitiv): trotz (несмотря на), während (во время), wegen (из-за), aufgrund (на основании, из-за), innerhalb (в пределах, в течение), außerhalb (вне), statt (вместо).",
+      "Артикли в Genitiv: des (м. и ср. р.) + -s/-es у существительного, der (ж. р. и мн. ч.). Trotz des Fiebers, während der Behandlung, aufgrund der langen Wartezeit, innerhalb einer Woche.",
+      "В разговорной речи после trotz и wegen часто используют Dativ (wegen dem Wetter), но в письме и на экзамене нужен Genitiv: wegen des Wetters."
+    ],
+    "table": {
+      "head": ["Предлог", "Значение", "Пример"],
+      "rows": [
+        ["trotz", "несмотря на", "trotz des Fiebers"],
+        ["während", "во время", "während der Behandlung"],
+        ["wegen / aufgrund", "из-за", "aufgrund der Wartezeit"],
+        ["innerhalb", "в течение", "innerhalb einer Woche"],
+        ["außerhalb", "вне", "außerhalb der Sprechzeiten"],
+        ["statt", "вместо", "statt eines Termins"]
+      ]
+    },
+    "drills": [
+      {"q": "Trotz ___ Fiebers ist er zur Arbeit gegangen.", "a": "des", "opts": ["des", "dem", "den", "der"], "ru": "Несмотря на температуру, он пошёл на работу.", "hint": "das Fieber → Genitiv"},
+      {"q": "Während ___ Behandlung dürfen Sie keinen Alkohol trinken.", "a": "der", "opts": ["der", "die", "den", "des"], "ru": "Во время лечения нельзя пить алкоголь.", "hint": "die Behandlung → Genitiv"},
+      {"q": "Die Praxis ist ___ der Sprechzeiten geschlossen.", "a": "außerhalb", "opts": ["außerhalb", "trotz", "statt", "wegen"], "ru": "Вне приёмных часов кабинет закрыт.", "hint": "вне"},
+      {"q": "Sie bekommen das Ergebnis ___ einer Woche.", "a": "innerhalb", "opts": ["innerhalb", "trotz", "außerhalb", "statt"], "ru": "Результат вы получите в течение недели.", "hint": "в течение"},
+      {"q": "Aufgrund ___ langen Wartezeit gehe ich zu einem privaten Arzt.", "a": "der", "opts": ["der", "die", "den", "dem"], "ru": "Из-за долгого ожидания я иду к частному врачу.", "hint": "die Wartezeit → Genitiv"},
+      {"q": "Wegen des starken ___ blieb sie im Bett.", "a": "Hustens", "opts": ["Hustens", "Husten", "Hustes", "Hustenen"], "ru": "Из-за сильного кашля она осталась в постели.", "hint": "der Husten → des Hustens"}
+    ]
+  },
+  "words": [
+    {"de": "das Gesundheitssystem", "ru": "система здравоохранения", "ex": "Das deutsche Gesundheitssystem ist teuer.", "exRu": "Немецкая система здравоохранения дорогая."},
+    {"de": "die Krankenkasse", "ru": "больничная касса", "ex": "Bei welcher Krankenkasse sind Sie?", "exRu": "В какой вы больничной кассе?"},
+    {"de": "der Facharzt", "ru": "узкий специалист", "ex": "Ich brauche einen Termin beim Facharzt.", "exRu": "Мне нужна запись к специалисту."},
+    {"de": "die Überweisung zum Facharzt", "ru": "направление к специалисту", "ex": "Ohne Überweisung zum Facharzt geht es nicht.", "exRu": "Без направления к специалисту нельзя."},
+    {"de": "die Wartezeit", "ru": "время ожидания", "ex": "Die Wartezeit beträgt drei Monate.", "exRu": "Ожидание — три месяца."},
+    {"de": "die Station", "ru": "отделение (больницы)", "ex": "Er liegt auf der Station für Kardiologie.", "exRu": "Он лежит в кардиологии."},
+    {"de": "einweisen", "ru": "госпитализировать", "ex": "Sie wurde ins Krankenhaus eingewiesen.", "exRu": "Её положили в больницу."},
+    {"de": "entlassen werden", "ru": "быть выписанным", "ex": "Er wird morgen entlassen.", "exRu": "Его выпишут завтра."},
+    {"de": "die Operation", "ru": "операция", "ex": "Die Operation ist gut verlaufen.", "exRu": "Операция прошла хорошо."},
+    {"de": "die Diagnose", "ru": "диагноз", "ex": "Die Diagnose ist eindeutig.", "exRu": "Диагноз однозначный."},
+    {"de": "das Symptom", "ru": "симптом", "ex": "Welche Symptome haben Sie?", "exRu": "Какие у вас симптомы?"},
+    {"de": "chronisch", "ru": "хронический", "ex": "Sie hat eine chronische Krankheit.", "exRu": "У неё хроническая болезнь."},
+    {"de": "der Krankenpfleger", "ru": "медбрат", "ex": "Der Krankenpfleger misst den Blutdruck.", "exRu": "Медбрат измеряет давление."},
+    {"de": "die Nebenwirkung", "ru": "побочный эффект", "ex": "Das Medikament hat kaum Nebenwirkungen.", "exRu": "У лекарства почти нет побочных эффектов."},
+    {"de": "die Sprechzeiten", "ru": "часы приёма", "ex": "Die Sprechzeiten sind von 8 bis 12.", "exRu": "Приём с 8 до 12."},
+    {"de": "heilen", "ru": "лечить, излечивать", "ex": "Die Wunde heilt gut.", "exRu": "Рана хорошо заживает."},
+    {"de": "sich verschlechtern", "ru": "ухудшаться", "ex": "Der Husten hat sich verschlechtert.", "exRu": "Кашель усилился."},
+    {"de": "die Röntgenaufnahme", "ru": "рентгеновский снимок", "ex": "Wir machen eine Röntgenaufnahme.", "exRu": "Мы сделаем рентген."},
+    {"de": "die Praxis", "ru": "врачебный кабинет", "ex": "Die Praxis öffnet um acht.", "exRu": "Кабинет открывается в восемь."},
+    {"de": "die Therapie", "ru": "терапия", "ex": "Er hat eine neue Therapie begonnen.", "exRu": "Он начал новое лечение."},
+    {"de": "die gesetzliche Versicherung", "ru": "обязательная страховка", "ex": "Die meisten haben die gesetzliche Versicherung.", "exRu": "У большинства обязательная страховка."},
+    {"de": "der Allgemeinarzt", "ru": "врач общей практики", "ex": "Der Allgemeinarzt überweist dich weiter.", "exRu": "Терапевт направит тебя дальше."},
+    {"de": "die Laboruntersuchung", "ru": "лабораторный анализ", "ex": "Das Ergebnis der Laboruntersuchung kommt morgen.", "exRu": "Результат анализа будет завтра."},
+    {"de": "der Rettungsdienst", "ru": "служба скорой помощи", "ex": "Ruf sofort den Rettungsdienst!", "exRu": "Сразу вызывай скорую!"},
+    {"de": "die Heilung", "ru": "излечение", "ex": "Die Heilung dauert lange.", "exRu": "Выздоровление длится долго."},
+    {"de": "die Krankenschwester", "ru": "медсестра", "ex": "Die Krankenschwester ist sehr nett.", "exRu": "Медсестра очень милая."},
+    {"de": "die Arbeitsunfähigkeitsbescheinigung", "ru": "больничный лист (официально)", "ex": "Schicken Sie uns die Arbeitsunfähigkeitsbescheinigung.", "exRu": "Пришлите нам больничный лист."},
+    {"de": "der Bereitschaftsdienst", "ru": "дежурная служба врачей", "ex": "Am Wochenende hilft der Bereitschaftsdienst.", "exRu": "В выходные помогает дежурная служба."}
+  ]
+}

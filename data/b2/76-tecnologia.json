@@ -1,0 +1,62 @@
+{
+  "id": "b2/76-tecnologia",
+  "title": "Технологии и ИИ",
+  "titleIt": "Tecnologia e intelligenza artificiale",
+  "emoji": "🤖",
+  "talk": {"role": "Джулия, программистка из стартапа в Турине", "scene": "Вы спорите, как искусственный интеллект изменит жизнь.", "tasks": ["скажи, чем пользуешься каждый день: app, chatbot, cloud", "используй смешанный период: Se avessi studiato informatica, oggi farei… / Se fossi più bravo, avrei creato…", "назови риски: privacy, dati, dipendenza"]},
+  "grammar": {
+    "title": "Se avessi studiato, oggi sarei… — смешанный период",
+    "text": [
+      "Иногда условие и результат относятся к разному времени. Условие в прошлом, а результат сейчас: Se avessi studiato informatica (тогда), oggi lavorerei in Google (сейчас). Формула: se + congiuntivo trapassato → condizionale presente.",
+      "Бывает и наоборот: постоянное качество сейчас и результат в прошлом. Se fossi più coraggioso (вообще), avrei accettato quel lavoro (тогда). Формула: se + congiuntivo imperfetto → condizionale passato.",
+      "Подсказки во фразе: oggi, adesso, ora — condizionale presente; ieri, l'anno scorso, allora — condizionale passato. В разговорной речи можно услышать «Se lo sapevo, venivo» (imperfetto вместо обоих), но в письме так не пишут."
+    ],
+    "table": {
+      "head": ["Условие", "Результат", "Пример"],
+      "rows": [
+        ["прошлое: avessi fatto", "сейчас: farei", "Se avessi comprato quelle azioni, oggi sarei ricco."],
+        ["всегда: fossi, avessi", "прошлое: avrei fatto", "Se fossi più attento, non avrei perso i dati."],
+        ["прошлое", "прошлое", "Se avessi salvato il file, non l'avrei perso."],
+        ["сейчас", "сейчас", "Se avessi tempo, imparerei a programmare."]
+      ]
+    },
+    "drills": [
+      {"q": "Se avessi studiato informatica, oggi ___ un lavoro migliore.", "a": "avrei", "opts": ["avrei", "avrei avuto", "avessi", "ho"], "ru": "Если бы я изучал информатику, сейчас у меня была бы работа получше.", "hint": "oggi → condizionale presente"},
+      {"q": "Se fossi più prudente, non ___ la password a tutti.", "a": "avresti dato", "opts": ["avresti dato", "daresti", "avessi dato", "hai dato"], "ru": "Будь ты осторожнее, ты бы не дал пароль всем.", "hint": "результат в прошлом"},
+      {"q": "Se ___ il backup ieri, adesso avremmo ancora le foto.", "a": "avessimo fatto", "opts": ["avessimo fatto", "facessimo", "avremmo fatto", "abbiamo fatto"], "ru": "Если бы мы вчера сделали резервную копию, сейчас у нас были бы фото.", "hint": "условие в прошлом"},
+      {"q": "Se non ci fosse internet, come ___ ieri senza mappe?", "a": "saremmo arrivati", "opts": ["saremmo arrivati", "arriveremmo", "fossimo arrivati", "arriviamo"], "ru": "Не будь интернета, как бы мы вчера добрались без карт?", "hint": "ieri → condizionale passato"},
+      {"q": "Se avessi comprato quelle azioni, ora ___ ricco.", "a": "sarei", "opts": ["sarei", "sarei stato", "fossi", "sono"], "ru": "Если бы я купил те акции, сейчас был бы богат.", "hint": "ora"},
+      {"q": "Se Luca ___ più paziente, avrebbe capito il programma.", "a": "fosse", "opts": ["fosse", "sarebbe", "è", "sia"], "ru": "Будь Лука терпеливее, он бы понял программу.", "hint": "se + congiuntivo imperfetto"}
+    ]
+  },
+  "words": [
+    {"it": "l'algoritmo", "ru": "алгоритм", "ex": "L'algoritmo sceglie cosa vediamo.", "exRu": "Алгоритм выбирает, что мы видим."},
+    {"it": "la privacy", "ru": "конфиденциальность", "ex": "Tengo molto alla privacy.", "exRu": "Мне очень важна конфиденциальность."},
+    {"it": "l'utente", "ru": "пользователь", "ex": "L'app ha un milione di utenti.", "exRu": "У приложения миллион пользователей."},
+    {"it": "il dispositivo", "ru": "устройство", "ex": "Uso tre dispositivi diversi.", "exRu": "Я пользуюсь тремя разными устройствами."},
+    {"it": "il software", "ru": "программа, ПО", "ex": "Il software è gratuito.", "exRu": "Программа бесплатная."},
+    {"it": "programmare", "ru": "программировать", "ex": "Sto imparando a programmare.", "exRu": "Я учусь программировать."},
+    {"it": "lo sviluppatore", "ru": "разработчик", "ex": "Lavora come sviluppatore web.", "exRu": "Он работает веб-разработчиком."},
+    {"it": "il backup", "ru": "резервная копия", "ex": "Fai sempre il backup!", "exRu": "Всегда делай резервную копию!"},
+    {"it": "il cloud", "ru": "облако (хранилище)", "ex": "Le foto sono nel cloud.", "exRu": "Фото лежат в облаке."},
+    {"it": "l'automazione", "ru": "автоматизация", "ex": "L'automazione cambia il lavoro.", "exRu": "Автоматизация меняет работу."},
+    {"it": "hackerare", "ru": "взломать", "ex": "Mi hanno hackerato l'account.", "exRu": "Мне взломали аккаунт."},
+    {"it": "la truffa online", "ru": "мошенничество в сети", "ex": "Attenzione alle truffe online!", "exRu": "Осторожно, мошенники в сети!"},
+    {"it": "la realtà virtuale", "ru": "виртуальная реальность", "ex": "Ho provato la realtà virtuale.", "exRu": "Я попробовал виртуальную реальность."},
+    {"it": "connesso", "ru": "подключённый, онлайн", "ex": "Sono sempre connesso.", "exRu": "Я всегда на связи."},
+    {"it": "digitare", "ru": "набирать (на клавиатуре)", "ex": "Digita il codice di sicurezza.", "exRu": "Введи код безопасности."},
+    {"it": "il chatbot", "ru": "чат-бот", "ex": "Ho chiesto al chatbot di tradurre.", "exRu": "Я попросил чат-бота перевести."},
+    {"it": "tecnologico", "ru": "технологический", "ex": "Viviamo in un mondo tecnologico.", "exRu": "Мы живём в технологичном мире."},
+    {"it": "il codice", "ru": "код", "ex": "Il codice ha un errore.", "exRu": "В коде ошибка."},
+    {"it": "la sicurezza informatica", "ru": "кибербезопасность", "ex": "La sicurezza informatica è fondamentale.", "exRu": "Кибербезопасность крайне важна."},
+    {"it": "il virus", "ru": "вирус (компьютерный)", "ex": "Il computer ha preso un virus.", "exRu": "Компьютер подхватил вирус."},
+    {"it": "la piattaforma", "ru": "платформа", "ex": "Usiamo una piattaforma online.", "exRu": "Мы пользуемся онлайн-платформой."},
+    {"it": "il sensore", "ru": "датчик", "ex": "Il sensore misura la temperatura.", "exRu": "Датчик измеряет температуру."},
+    {"it": "digitale", "ru": "цифровой", "ex": "Viviamo nell'era digitale.", "exRu": "Мы живём в цифровую эпоху."},
+    {"it": "l'intelligenza", "ru": "ум, интеллект", "ex": "Serve intelligenza, non solo forza.", "exRu": "Нужен ум, а не только сила."},
+    {"it": "obsoleto", "ru": "устаревший", "ex": "Questo telefono è obsoleto.", "exRu": "Этот телефон устарел."},
+    {"it": "il dato sensibile", "ru": "конфиденциальные данные", "ex": "Non condividere dati sensibili!", "exRu": "Не делись конфиденциальными данными!"},
+    {"it": "l'apprendimento automatico", "ru": "машинное обучение", "ex": "L'apprendimento automatico usa molti dati.", "exRu": "Машинное обучение использует много данных."},
+    {"it": "il dispositivo indossabile", "ru": "носимое устройство", "ex": "Porto un dispositivo indossabile per lo sport.", "exRu": "Для спорта я ношу носимое устройство."}
+  ]
+}

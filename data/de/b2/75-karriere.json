@@ -1,0 +1,63 @@
+{
+  "id": "b2/75-karriere",
+  "title": "Карьера и переговоры",
+  "titleDe": "Karriere und Verhandlungen",
+  "emoji": "📈",
+  "talk": {"role": "Frau Lorenz, руководитель отдела кадров в мюнхенской фирме", "scene": "Ты пришёл обсудить повышение и новую зарплату.", "tasks": ["объясни, чего ты добился за год: Ich habe … erreicht / geleitet", "используй пассив с модальными глаголами: Das Projekt muss bis Mai abgeschlossen werden", "договорись о компромиссе: Gehaltserhöhung, Homeoffice, Weiterbildung"]},
+  "grammar": {
+    "title": "Das muss erledigt werden — пассив с модальными глаголами",
+    "text": [
+      "Пассив с модальным глаголом строится так: модальный глагол + Partizip II + werden (в конце). Die Aufgabe muss heute erledigt werden — задачу нужно выполнить сегодня. Das kann nicht geändert werden — это нельзя изменить.",
+      "В прошедшем времени модальный глагол ставят в Präteritum: Der Vertrag musste neu verhandelt werden (договор пришлось переобсудить). Die Stelle sollte schon im März besetzt werden.",
+      "В придаточном предложении спрягаемый модальный глагол уходит в самый конец: Ich weiß, dass der Bericht bis Freitag geschrieben werden muss."
+    ],
+    "table": {
+      "head": ["Модальный", "Пример", "Перевод"],
+      "rows": [
+        ["müssen", "Das muss geklärt werden.", "Это нужно выяснить."],
+        ["können", "Das kann nicht geändert werden.", "Это нельзя изменить."],
+        ["sollen", "Die Stelle soll bald besetzt werden.", "Должность скоро должны занять."],
+        ["dürfen", "Hier darf nicht geraucht werden.", "Здесь нельзя курить."],
+        ["Präteritum", "Der Termin musste verschoben werden.", "Встречу пришлось перенести."]
+      ]
+    },
+    "drills": [
+      {"q": "Der Bericht muss bis Freitag ___ werden.", "a": "geschrieben", "opts": ["geschrieben", "schreiben", "geschrieben haben", "schreibt"], "ru": "Отчёт нужно написать до пятницы.", "hint": "Partizip II + werden"},
+      {"q": "Das Problem kann leider nicht sofort gelöst ___.", "a": "werden", "opts": ["werden", "wird", "worden", "sein"], "ru": "К сожалению, проблему нельзя решить сразу.", "hint": "в конце — инфинитив werden"},
+      {"q": "Der Termin ___ gestern verschoben werden.", "a": "musste", "opts": ["musste", "muss", "müssen", "gemusst"], "ru": "Встречу вчера пришлось перенести.", "hint": "Präteritum"},
+      {"q": "In diesem Büro darf nicht ___ werden.", "a": "telefoniert", "opts": ["telefoniert", "telefonieren", "telefonierte", "telefonierend"], "ru": "В этом офисе нельзя разговаривать по телефону.", "hint": "Partizip II"},
+      {"q": "Ich glaube, dass die Stelle bald besetzt werden ___.", "a": "soll", "opts": ["soll", "sollt", "sollen", "gesollt"], "ru": "Думаю, что должность скоро займут.", "hint": "модальный — в конце придаточного"},
+      {"q": "Die Verträge müssen noch ___ werden.", "a": "unterschrieben", "opts": ["unterschrieben", "unterschreiben", "unterschreibt", "unterschrieb"], "ru": "Договоры ещё нужно подписать.", "hint": "Partizip II"}
+    ]
+  },
+  "words": [
+    {"de": "die Verhandlung", "ru": "переговоры", "ex": "Die Verhandlung dauerte drei Stunden.", "exRu": "Переговоры длились три часа."},
+    {"de": "verhandeln", "ru": "вести переговоры", "ex": "Man muss über das Gehalt verhandeln.", "exRu": "О зарплате нужно договариваться."},
+    {"de": "befördern", "ru": "повысить в должности", "ex": "Er wurde zum Teamleiter befördert.", "exRu": "Его повысили до руководителя команды."},
+    {"de": "die Gehaltserhöhung", "ru": "прибавка к зарплате", "ex": "Ich möchte eine Gehaltserhöhung.", "exRu": "Я хочу прибавку."},
+    {"de": "brutto", "ru": "брутто (до налогов)", "ex": "Ich verdiene 4000 Euro brutto.", "exRu": "Я зарабатываю 4000 евро брутто."},
+    {"de": "netto", "ru": "нетто (на руки)", "ex": "Wie viel bleibt netto übrig?", "exRu": "Сколько остаётся на руки?"},
+    {"de": "die Führungskraft", "ru": "руководитель", "ex": "Gute Führungskräfte hören zu.", "exRu": "Хорошие руководители умеют слушать."},
+    {"de": "der Mitarbeiter", "ru": "сотрудник", "ex": "Die Firma hat 200 Mitarbeiter.", "exRu": "В фирме 200 сотрудников."},
+    {"de": "erledigen", "ru": "выполнить, сделать", "ex": "Ich erledige das sofort.", "exRu": "Я сделаю это сразу."},
+    {"de": "die Leistung", "ru": "достижение, результат работы", "ex": "Ihre Leistung war hervorragend.", "exRu": "Ваша работа была превосходной."},
+    {"de": "die Fähigkeit", "ru": "способность, навык", "ex": "Er hat gute Fähigkeiten im Verkauf.", "exRu": "У него хорошие навыки продаж."},
+    {"de": "das Gegenangebot", "ru": "встречное предложение", "ex": "Ich mache Ihnen ein Gegenangebot.", "exRu": "Я сделаю вам встречное предложение."},
+    {"de": "die Kündigungsfrist", "ru": "срок предупреждения об увольнении", "ex": "Die Kündigungsfrist beträgt drei Monate.", "exRu": "Срок предупреждения — три месяца."},
+    {"de": "ehrgeizig", "ru": "амбициозный", "ex": "Sie ist sehr ehrgeizig.", "exRu": "Она очень амбициозная."},
+    {"de": "die Konkurrenz", "ru": "конкуренция", "ex": "Die Konkurrenz ist groß.", "exRu": "Конкуренция большая."},
+    {"de": "besetzen", "ru": "занять (должность)", "ex": "Die Stelle ist schon besetzt.", "exRu": "Должность уже занята."},
+    {"de": "die Prämie", "ru": "премия", "ex": "Am Jahresende gibt es eine Prämie.", "exRu": "В конце года бывает премия."},
+    {"de": "der Arbeitsmarkt", "ru": "рынок труда", "ex": "Der Arbeitsmarkt verändert sich.", "exRu": "Рынок труда меняется."},
+    {"de": "das Mitarbeitergespräch", "ru": "беседа с руководителем", "ex": "Morgen habe ich ein Mitarbeitergespräch.", "exRu": "Завтра у меня беседа с начальником."},
+    {"de": "die Zielvereinbarung", "ru": "соглашение о целях", "ex": "Wir besprechen die Zielvereinbarung.", "exRu": "Мы обсуждаем цели на год."},
+    {"de": "der Aufstieg", "ru": "продвижение (по службе)", "ex": "Der Aufstieg ging schnell.", "exRu": "Продвижение было быстрым."},
+    {"de": "der Headhunter", "ru": "хедхантер", "ex": "Ein Headhunter hat mich angerufen.", "exRu": "Мне позвонил хедхантер."},
+    {"de": "delegieren", "ru": "делегировать", "ex": "Ein guter Chef kann delegieren.", "exRu": "Хороший начальник умеет делегировать."},
+    {"de": "die Abfindung", "ru": "выходное пособие", "ex": "Er hat eine hohe Abfindung bekommen.", "exRu": "Он получил большое выходное пособие."},
+    {"de": "die Laufbahn", "ru": "карьера, путь", "ex": "Sie plant ihre berufliche Laufbahn.", "exRu": "Она планирует свою карьеру."},
+    {"de": "sich durchsetzen", "ru": "отстоять своё", "ex": "Man muss sich durchsetzen können.", "exRu": "Нужно уметь отстаивать своё."},
+    {"de": "die Teamleitung", "ru": "руководство командой", "ex": "Ich habe die Teamleitung übernommen.", "exRu": "Я взял на себя руководство командой."},
+    {"de": "umschulen", "ru": "переучиваться", "ex": "Viele müssen umschulen.", "exRu": "Многим приходится переучиваться."}
+  ]
+}

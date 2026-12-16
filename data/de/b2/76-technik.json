@@ -1,0 +1,64 @@
+{
+  "id": "b2/76-technik",
+  "title": "Технологии и ИИ",
+  "titleDe": "Technik und künstliche Intelligenz",
+  "emoji": "🤖",
+  "talk": {"role": "Julia, программистка из берлинского стартапа", "scene": "Вы спорите, как искусственный интеллект изменит жизнь.", "tasks": ["скажи, чем пользуешься каждый день: App, Chatbot, Cloud", "передай слухи и предположения: Die neue KI soll sehr gut sein / Das dürfte teuer werden", "назови риски: Datenschutz, Abhängigkeit, Betrug"]},
+  "grammar": {
+    "title": "Er soll reich sein — модальные глаголы-предположения",
+    "text": [
+      "Модальные глаголы могут выражать не обязанность, а предположение или слух. sollen — «говорят, что»: Die neue App soll sehr gut sein (говорят, приложение очень хорошее). wollen — «утверждает о себе»: Er will alles selbst programmiert haben (он утверждает, что всё запрограммировал сам).",
+      "Степень уверенности: muss — «наверняка» (Das muss ein Fehler sein), dürfte — «вероятно» (Das dürfte teuer werden), kann/könnte — «возможно» (Das könnte ein Virus sein), kann nicht — «не может быть» (Das kann nicht stimmen).",
+      "О прошлом: модальный + Partizip II + haben/sein: Er muss das Passwort vergessen haben (он, должно быть, забыл пароль). Sie soll schon nach Berlin gezogen sein."
+    ],
+    "table": {
+      "head": ["Глагол", "Значение", "Пример"],
+      "rows": [
+        ["muss", "наверняка", "Das muss ein Fehler sein."],
+        ["dürfte", "вероятно", "Das dürfte nicht billig sein."],
+        ["kann / könnte", "возможно", "Das könnte ein Virus sein."],
+        ["kann nicht", "не может быть", "Das kann nicht stimmen."],
+        ["soll", "говорят, что", "Die KI soll sehr klug sein."],
+        ["will", "утверждает о себе", "Er will das allein gemacht haben."]
+      ]
+    },
+    "drills": [
+      {"q": "Der Computer startet nicht. Das ___ ein Virus sein.", "a": "könnte", "opts": ["könnte", "soll", "will", "darf"], "ru": "Компьютер не запускается. Это может быть вирус.", "hint": "возможно"},
+      {"q": "Die neue App ___ sehr gut sein, sagen alle.", "a": "soll", "opts": ["soll", "will", "darf", "mag"], "ru": "Говорят, новое приложение очень хорошее.", "hint": "слух"},
+      {"q": "Er ___ alles selbst programmiert haben, aber ich glaube ihm nicht.", "a": "will", "opts": ["will", "soll", "muss", "darf"], "ru": "Он утверждает, что всё запрограммировал сам, но я ему не верю.", "hint": "утверждает о себе"},
+      {"q": "Das Licht ist an, er ___ zu Hause sein.", "a": "muss", "opts": ["muss", "will", "soll", "darf"], "ru": "Свет горит — он наверняка дома.", "hint": "наверняка"},
+      {"q": "Hundert Euro für ein Kabel? Das ___ nicht stimmen!", "a": "kann", "opts": ["kann", "muss", "soll", "will"], "ru": "Сто евро за кабель? Не может быть!", "hint": "не может быть"},
+      {"q": "Sie muss das Passwort vergessen ___.", "a": "haben", "opts": ["haben", "sein", "hat", "werden"], "ru": "Она, должно быть, забыла пароль.", "hint": "о прошлом: Partizip II + haben"}
+    ]
+  },
+  "words": [
+    {"de": "der Algorithmus", "ru": "алгоритм", "ex": "Der Algorithmus entscheidet, was wir sehen.", "exRu": "Алгоритм решает, что мы видим."},
+    {"de": "der Datenschutz", "ru": "защита данных", "ex": "Datenschutz ist mir sehr wichtig.", "exRu": "Защита данных для меня очень важна."},
+    {"de": "der Nutzer", "ru": "пользователь", "ex": "Die App hat eine Million Nutzer.", "exRu": "У приложения миллион пользователей."},
+    {"de": "das Update", "ru": "обновление", "ex": "Das Update dauert zehn Minuten.", "exRu": "Обновление занимает десять минут."},
+    {"de": "die Software", "ru": "программа, ПО", "ex": "Die Software ist kostenlos.", "exRu": "Программа бесплатная."},
+    {"de": "programmieren", "ru": "программировать", "ex": "Ich lerne programmieren.", "exRu": "Я учусь программировать."},
+    {"de": "der Entwickler", "ru": "разработчик", "ex": "Er arbeitet als Entwickler.", "exRu": "Он работает разработчиком."},
+    {"de": "die Sicherungskopie", "ru": "резервная копия", "ex": "Mach immer eine Sicherungskopie!", "exRu": "Всегда делай резервную копию!"},
+    {"de": "die Cloud", "ru": "облако (хранилище)", "ex": "Meine Fotos sind in der Cloud.", "exRu": "Мои фото в облаке."},
+    {"de": "die Automatisierung", "ru": "автоматизация", "ex": "Die Automatisierung verändert die Arbeit.", "exRu": "Автоматизация меняет работу."},
+    {"de": "die Abhängigkeit", "ru": "зависимость", "ex": "Die Abhängigkeit vom Handy wächst.", "exRu": "Зависимость от телефона растёт."},
+    {"de": "hacken", "ru": "взламывать", "ex": "Mein Konto wurde gehackt.", "exRu": "Мой аккаунт взломали."},
+    {"de": "die virtuelle Realität", "ru": "виртуальная реальность", "ex": "Ich habe virtuelle Realität ausprobiert.", "exRu": "Я попробовал виртуальную реальность."},
+    {"de": "vernetzt", "ru": "подключённый к сети", "ex": "Alles ist heute vernetzt.", "exRu": "Сегодня всё подключено к сети."},
+    {"de": "das Netzwerk", "ru": "сеть", "ex": "Das Netzwerk ist heute langsam.", "exRu": "Сеть сегодня медленная."},
+    {"de": "eingeben", "ru": "вводить (данные)", "ex": "Geben Sie den Code ein.", "exRu": "Введите код."},
+    {"de": "der Chatbot", "ru": "чат-бот", "ex": "Ich habe den Chatbot gefragt.", "exRu": "Я спросил чат-бота."},
+    {"de": "technisch", "ru": "технический", "ex": "Das ist ein technisches Problem.", "exRu": "Это техническая проблема."},
+    {"de": "die Digitalisierung", "ru": "цифровизация", "ex": "Die Digitalisierung geht langsam voran.", "exRu": "Цифровизация идёт медленно."},
+    {"de": "installieren", "ru": "устанавливать", "ex": "Ich muss das Programm installieren.", "exRu": "Мне нужно установить программу."},
+    {"de": "der Account", "ru": "аккаунт", "ex": "Ich habe einen Account erstellt.", "exRu": "Я создал аккаунт."},
+    {"de": "die Cybersicherheit", "ru": "кибербезопасность", "ex": "Cybersicherheit wird immer wichtiger.", "exRu": "Кибербезопасность всё важнее."},
+    {"de": "die Plattform", "ru": "платформа", "ex": "Wir nutzen eine Online-Plattform.", "exRu": "Мы пользуемся онлайн-платформой."},
+    {"de": "der Sensor", "ru": "датчик", "ex": "Der Sensor misst die Temperatur.", "exRu": "Датчик измеряет температуру."},
+    {"de": "veraltet", "ru": "устаревший", "ex": "Dieses Handy ist veraltet.", "exRu": "Этот телефон устарел."},
+    {"de": "sensibel", "ru": "чувствительный, конфиденциальный", "ex": "Das sind sensible Daten.", "exRu": "Это конфиденциальные данные."},
+    {"de": "abstürzen", "ru": "зависнуть, упасть (о программе)", "ex": "Der Computer ist abgestürzt.", "exRu": "Компьютер завис."},
+    {"de": "das maschinelle Lernen", "ru": "машинное обучение", "ex": "Maschinelles Lernen braucht viele Daten.", "exRu": "Машинному обучению нужно много данных."}
+  ]
+}

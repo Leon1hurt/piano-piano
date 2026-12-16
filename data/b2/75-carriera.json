@@ -1,0 +1,63 @@
+{
+  "id": "b2/75-carriera",
+  "title": "Карьера и переговоры",
+  "titleIt": "Carriera e trattative",
+  "emoji": "📈",
+  "talk": {"role": "Лоренца, директор по персоналу миланской фирмы", "scene": "Ты пришёл обсудить повышение и новую зарплату.", "tasks": ["объясни, чего ты добился за год: ho raggiunto, ho gestito", "используй согласование времён: Pensavo che mi avreste offerto… / Speravo che fosse possibile…", "договорись о компромиссе: aumento, benefit, smart working"]},
+  "grammar": {
+    "title": "Credo che venga / Credevo che venisse — согласование времён",
+    "text": [
+      "Время congiuntivo зависит от времени главного глагола. Если главный глагол в настоящем (penso, credo, spero), то одновременность — congiuntivo presente (Penso che sia vero), а то, что было раньше, — congiuntivo passato (Penso che sia partito).",
+      "Если главный глагол в прошедшем (pensavo, ho creduto, speravo), всё «сдвигается назад»: одновременность — congiuntivo imperfetto (Pensavo che fosse vero), раньше — congiuntivo trapassato (Pensavo che fosse già partito).",
+      "А будущее после прошедшего — condizionale passato: Pensavo che sarebbe arrivato (думал, что он придёт). Это правило работает и с è importante che → era importante che, voglio che → volevo che."
+    ],
+    "table": {
+      "head": ["Главный глагол", "Одновременно", "Раньше"],
+      "rows": [
+        ["Penso che…", "lui lavori", "lui abbia lavorato"],
+        ["Pensavo che…", "lui lavorasse", "lui avesse lavorato"],
+        ["Pensavo che… (позже)", "lui avrebbe lavorato", "—"],
+        ["Voglio che…", "tu venga", "—"],
+        ["Volevo che…", "tu venissi", "—"]
+      ]
+    },
+    "drills": [
+      {"q": "Pensavo che il direttore ___ in ufficio, ma era in ferie.", "a": "fosse", "opts": ["fosse", "sia", "è", "sarà"], "ru": "Я думал, что директор в офисе, а он был в отпуске.", "hint": "прошедшее + одновременно"},
+      {"q": "Credo che Marta ___ già la promozione l'anno scorso.", "a": "abbia ottenuto", "opts": ["abbia ottenuto", "avesse ottenuto", "ottenga", "ottenesse"], "ru": "Думаю, Марта уже получила повышение в прошлом году.", "hint": "настоящее + раньше"},
+      {"q": "Speravo che mi ___ un aumento, invece niente.", "a": "dessero", "opts": ["dessero", "diano", "danno", "daranno"], "ru": "Я надеялся, что мне дадут прибавку, а в итоге ничего.", "hint": "speravo → imperfetto"},
+      {"q": "Non sapevo che tu ___ già quel lavoro prima.", "a": "avessi fatto", "opts": ["avessi fatto", "abbia fatto", "facessi", "farai"], "ru": "Я не знал, что ты уже раньше делал эту работу.", "hint": "прошедшее + раньше"},
+      {"q": "Il capo voleva che tutti ___ alla riunione.", "a": "partecipassero", "opts": ["partecipassero", "partecipino", "partecipano", "parteciperanno"], "ru": "Начальник хотел, чтобы все пришли на совещание.", "hint": "voleva → imperfetto"},
+      {"q": "Ero sicuro che il contratto ___ firmato il giorno dopo.", "a": "sarebbe stato", "opts": ["sarebbe stato", "sarà", "sia stato", "fu"], "ru": "Я был уверен, что договор подпишут на следующий день.", "hint": "будущее в прошлом"}
+    ]
+  },
+  "words": [
+    {"it": "la trattativa", "ru": "переговоры", "ex": "La trattativa è durata un mese.", "exRu": "Переговоры длились месяц."},
+    {"it": "trattare", "ru": "вести переговоры, торговаться", "ex": "Bisogna saper trattare sullo stipendio.", "exRu": "Нужно уметь договариваться о зарплате."},
+    {"it": "l'aumento", "ru": "прибавка", "ex": "Ho chiesto un aumento di stipendio.", "exRu": "Я попросил прибавку к зарплате."},
+    {"it": "il benefit", "ru": "льгота, бонус", "ex": "L'azienda offre molti benefit.", "exRu": "Компания предлагает много льгот."},
+    {"it": "la retribuzione", "ru": "оплата труда", "ex": "La retribuzione è adeguata.", "exRu": "Оплата труда достойная."},
+    {"it": "lordo", "ru": "брутто (до налогов)", "ex": "Guadagno 40.000 euro lordi.", "exRu": "Я зарабатываю 40 000 евро брутто."},
+    {"it": "netto", "ru": "нетто (на руки)", "ex": "Quanto prendi netto al mese?", "exRu": "Сколько ты получаешь на руки в месяц?"},
+    {"it": "il dirigente", "ru": "руководитель", "ex": "È dirigente in una banca.", "exRu": "Он руководитель в банке."},
+    {"it": "il sottoposto", "ru": "подчинённый", "ex": "Tratta bene i suoi sottoposti.", "exRu": "Он хорошо обращается с подчинёнными."},
+    {"it": "la competenza", "ru": "компетенция, навык", "ex": "Ha ottime competenze digitali.", "exRu": "У неё отличные цифровые навыки."},
+    {"it": "la valutazione", "ru": "оценка", "ex": "A dicembre c'è la valutazione annuale.", "exRu": "В декабре — ежегодная оценка."},
+    {"it": "il compromesso", "ru": "компромисс", "ex": "Abbiamo trovato un compromesso.", "exRu": "Мы нашли компромисс."},
+    {"it": "la controproposta", "ru": "встречное предложение", "ex": "Ho fatto una controproposta.", "exRu": "Я сделал встречное предложение."},
+    {"it": "negoziare", "ru": "вести переговоры", "ex": "Ho negoziato le condizioni del contratto.", "exRu": "Я обсудил условия договора."},
+    {"it": "rassegnare le dimissioni", "ru": "подать в отставку", "ex": "Ha rassegnato le dimissioni ieri.", "exRu": "Вчера он подал заявление об уходе."},
+    {"it": "il preavviso", "ru": "срок предупреждения", "ex": "Il preavviso è di un mese.", "exRu": "Срок предупреждения — месяц."},
+    {"it": "la gavetta", "ru": "работа «с низов»", "ex": "Ho fatto la gavetta per anni.", "exRu": "Я годами начинал с самых низов."},
+    {"it": "ambizioso", "ru": "амбициозный", "ex": "È una ragazza molto ambiziosa.", "exRu": "Она очень амбициозная девушка."},
+    {"it": "la concorrenza", "ru": "конкуренция", "ex": "La concorrenza è forte.", "exRu": "Конкуренция сильная."},
+    {"it": "il premio di produzione", "ru": "премия за результаты", "ex": "A fine anno c'è il premio di produzione.", "exRu": "В конце года бывает премия."},
+    {"it": "il mercato del lavoro", "ru": "рынок труда", "ex": "Il mercato del lavoro cambia.", "exRu": "Рынок труда меняется."},
+    {"it": "assumersi", "ru": "брать на себя", "ex": "Mi assumo la responsabilità.", "exRu": "Я беру ответственность на себя."},
+    {"it": "l'avanzamento", "ru": "продвижение (по службе)", "ex": "Spero in un avanzamento di carriera.", "exRu": "Надеюсь на продвижение по службе."},
+    {"it": "il curriculum vitae", "ru": "резюме", "ex": "Aggiorna il curriculum vitae.", "exRu": "Обнови резюме."},
+    {"it": "il cacciatore di teste", "ru": "хедхантер", "ex": "Mi ha chiamato un cacciatore di teste.", "exRu": "Мне позвонил хедхантер."},
+    {"it": "la leadership", "ru": "лидерство", "ex": "Ha una leadership naturale.", "exRu": "У неё природное лидерство."},
+    {"it": "delegare", "ru": "делегировать", "ex": "Un buon capo sa delegare.", "exRu": "Хороший начальник умеет делегировать."},
+    {"it": "la buonuscita", "ru": "выходное пособие", "ex": "Ha ricevuto una buonuscita generosa.", "exRu": "Он получил щедрое выходное пособие."}
+  ]
+}

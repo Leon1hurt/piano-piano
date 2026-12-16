@@ -1,0 +1,63 @@
+{
+  "id": "b2/78-bildung",
+  "title": "Образование",
+  "titleDe": "Das Bildungssystem",
+  "emoji": "🎓",
+  "talk": {"role": "Frau Schmidt, учительница гимназии в Гамбурге", "scene": "Вы сравниваете школьную систему Германии и твоей страны.", "tasks": ["расскажи, как ты учился: Grundschule, Abitur, Studium", "используй двойные союзы: zwar … aber, nicht nur … sondern auch", "скажи, что бы ты изменил в школе"]},
+  "grammar": {
+    "title": "Zwar … aber, nicht nur … sondern auch — двойные союзы",
+    "text": [
+      "zwar … aber — «хотя и …, но»: признаём одно и добавляем противоположное. Das Gymnasium ist zwar anstrengend, aber es bereitet gut auf die Uni vor. После zwar порядок слов как обычно: глагол на втором месте.",
+      "nicht nur … sondern auch — «не только…, но и»: Sie spricht nicht nur Englisch, sondern auch Chinesisch. После sondern auch глагол не переставляют, это просто продолжение.",
+      "Повторим ещё два: entweder … oder (или … или): Entweder du lernst, oder du fällst durch. je nachdem (смотря по тому): Die Schulzeit dauert 12 oder 13 Jahre, je nachdem, in welchem Bundesland man wohnt."
+    ],
+    "table": {
+      "head": ["Союз", "Значение", "Пример"],
+      "rows": [
+        ["zwar … aber", "хотя и …, но", "Er ist zwar klug, aber faul."],
+        ["nicht nur … sondern auch", "не только …, но и", "nicht nur Mathe, sondern auch Physik"],
+        ["entweder … oder", "или … или", "Entweder Studium oder Ausbildung."],
+        ["sowohl … als auch", "как …, так и", "sowohl Schüler als auch Lehrer"],
+        ["je nachdem", "смотря по тому", "je nachdem, wo man wohnt"]
+      ]
+    },
+    "drills": [
+      {"q": "Das Studium ist ___ teuer, aber es lohnt sich.", "a": "zwar", "opts": ["zwar", "nicht nur", "entweder", "sowohl"], "ru": "Учёба хоть и дорогая, но того стоит.", "hint": "… aber"},
+      {"q": "Sie lernt nicht nur Deutsch, ___ auch Spanisch.", "a": "sondern", "opts": ["sondern", "aber", "oder", "als"], "ru": "Она учит не только немецкий, но и испанский.", "hint": "nicht nur …"},
+      {"q": "___ du machst eine Ausbildung, oder du gehst an die Uni.", "a": "Entweder", "opts": ["Entweder", "Zwar", "Sowohl", "Weder"], "ru": "Или ты идёшь учиться на профессию, или в университет.", "hint": "… oder"},
+      {"q": "Die Prüfung war zwar schwer, ___ ich habe sie bestanden.", "a": "aber", "opts": ["aber", "sondern", "oder", "denn auch"], "ru": "Экзамен был трудным, но я его сдал.", "hint": "zwar …"},
+      {"q": "Das Abitur macht man nach zwölf oder dreizehn Jahren, ___, wo man wohnt.", "a": "je nachdem", "opts": ["je nachdem", "zwar", "entweder", "sondern"], "ru": "Абитур сдают после 12 или 13 лет, смотря где живёшь.", "hint": "смотря по тому"},
+      {"q": "___ die Schüler als auch die Lehrer waren zufrieden.", "a": "Sowohl", "opts": ["Sowohl", "Entweder", "Zwar", "Nicht nur"], "ru": "Довольны были как ученики, так и учителя.", "hint": "… als auch"}
+    ]
+  },
+  "words": [
+    {"de": "die Bildung", "ru": "образование", "ex": "Bildung ist in Deutschland Ländersache.", "exRu": "Образование в Германии — дело земель."},
+    {"de": "die Schulpflicht", "ru": "обязательное школьное обучение", "ex": "Die Schulpflicht dauert neun Jahre.", "exRu": "Обязательное обучение длится девять лет."},
+    {"de": "das Gymnasium", "ru": "гимназия", "ex": "Ich habe das Gymnasium besucht.", "exRu": "Я учился в гимназии."},
+    {"de": "die Realschule", "ru": "реальная школа", "ex": "Mein Bruder geht auf die Realschule.", "exRu": "Мой брат ходит в реальную школу."},
+    {"de": "das Abitur", "ru": "аттестат зрелости", "ex": "Ich habe das Abitur mit 1,5 gemacht.", "exRu": "Я сдал абитур на 1,5."},
+    {"de": "sitzen bleiben", "ru": "остаться на второй год", "ex": "Sie ist einmal sitzen geblieben.", "exRu": "Она однажды осталась на второй год."},
+    {"de": "die Klassenarbeit", "ru": "контрольная работа", "ex": "Die Klassenarbeit war schwer.", "exRu": "Контрольная была трудной."},
+    {"de": "die Hausaufgaben", "ru": "домашнее задание", "ex": "Hast du die Hausaufgaben gemacht?", "exRu": "Ты сделал домашку?"},
+    {"de": "das Schulfach", "ru": "школьный предмет", "ex": "Mein Lieblingsfach ist Geschichte.", "exRu": "Мой любимый предмет — история."},
+    {"de": "der Lehrplan", "ru": "учебная программа", "ex": "Der Lehrplan ist zu voll.", "exRu": "Программа перегружена."},
+    {"de": "die Lehrkraft", "ru": "учитель (официально)", "ex": "Es fehlen viele Lehrkräfte.", "exRu": "Не хватает многих учителей."},
+    {"de": "der Schulleiter", "ru": "директор школы", "ex": "Der Schulleiter hat die Eltern angerufen.", "exRu": "Директор позвонил родителям."},
+    {"de": "der Schulabbrecher", "ru": "бросивший школу", "ex": "Die Zahl der Schulabbrecher sinkt.", "exRu": "Число бросивших школу снижается."},
+    {"de": "verpflichtend", "ru": "обязательный", "ex": "Der Unterricht ist verpflichtend.", "exRu": "Посещение обязательно."},
+    {"de": "staatlich", "ru": "государственный", "ex": "Ich war auf einer staatlichen Schule.", "exRu": "Я учился в государственной школе."},
+    {"de": "die Privatschule", "ru": "частная школа", "ex": "Die Privatschule kostet viel Geld.", "exRu": "Частная школа стоит дорого."},
+    {"de": "der Leistungsdruck", "ru": "давление (из-за оценок)", "ex": "Der Leistungsdruck an Schulen ist hoch.", "exRu": "Давление в школах высокое."},
+    {"de": "das Klassenzimmer", "ru": "класс (комната)", "ex": "Das Klassenzimmer ist hell.", "exRu": "Класс светлый."},
+    {"de": "die Berufsschule", "ru": "профессиональная школа", "ex": "Zweimal pro Woche gehe ich in die Berufsschule.", "exRu": "Дважды в неделю я хожу в профшколу."},
+    {"de": "der Elternabend", "ru": "родительское собрание", "ex": "Heute ist Elternabend.", "exRu": "Сегодня родительское собрание."},
+    {"de": "die Primarstufe", "ru": "начальная ступень", "ex": "Die Primarstufe dauert vier Jahre.", "exRu": "Начальная ступень длится четыре года."},
+    {"de": "das Halbjahreszeugnis", "ru": "табель за полугодие", "ex": "Im Februar gibt es das Halbjahreszeugnis.", "exRu": "В феврале выдают табель за полугодие."},
+    {"de": "der Dozent", "ru": "преподаватель вуза", "ex": "Der Dozent erklärt sehr gut.", "exRu": "Преподаватель очень хорошо объясняет."},
+    {"de": "die Hochschulreife", "ru": "право на поступление в вуз", "ex": "Mit dem Abitur hat man die Hochschulreife.", "exRu": "С абитуром можно поступать в вуз."},
+    {"de": "die Prüfungsangst", "ru": "страх экзаменов", "ex": "Viele leiden unter Prüfungsangst.", "exRu": "Многие страдают от страха экзаменов."},
+    {"de": "der Studienplatz", "ru": "место в вузе", "ex": "Er hat einen Studienplatz in Medizin bekommen.", "exRu": "Он получил место на медицинском."},
+    {"de": "die Chancengleichheit", "ru": "равенство возможностей", "ex": "Bildung soll Chancengleichheit schaffen.", "exRu": "Образование должно давать равные шансы."},
+    {"de": "die Schulreform", "ru": "школьная реформа", "ex": "Die Schulreform war umstritten.", "exRu": "Школьная реформа была спорной."}
+  ]
+}

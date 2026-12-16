@@ -1,0 +1,63 @@
+{
+  "id": "b2/78-istruzione",
+  "title": "Образование",
+  "titleIt": "Il sistema scolastico",
+  "emoji": "🎓",
+  "talk": {"role": "Профессоресса Санти, учительница лицея в Неаполе", "scene": "Вы сравниваете школьную систему Италии и твоей страны.", "tasks": ["расскажи, как ты учился: liceo, maturità, laurea", "используй gerundio passato и participio: Avendo finito la scuola… / Finiti gli esami…", "скажи, что бы ты изменил в школе"]},
+  "grammar": {
+    "title": "Avendo finito… / Finiti gli esami… — gerundio passato и participio",
+    "text": [
+      "Gerundio passato — avendo/essendo + причастие — показывает действие, которое случилось раньше главного: Avendo finito il liceo, mi sono iscritto all'università (окончив лицей…). С глаголами движения и возвратными — essendo: Essendo arrivato tardi, ho perso la lezione.",
+      "Ещё короче — один participio passato: Finito il liceo, sono partito. Причастие согласуется со словом, к которому относится: Finita la scuola, Finiti gli esami, Finite le vacanze.",
+      "Местоимения присоединяются в конце: Avendolo saputo prima… (узнав это заранее), Laureatasi a Pisa, ha trovato lavoro (окончив университет в Пизе — о женщине)."
+    ],
+    "table": {
+      "head": ["Форма", "Когда", "Пример"],
+      "rows": [
+        ["avendo + participio", "большинство глаголов", "Avendo studiato molto, ho superato l'esame."],
+        ["essendo + participio", "движение, возвратные", "Essendo partita presto, è arrivata in tempo."],
+        ["participio (м. р. ед.)", "il corso", "Finito il corso, ho ricevuto il diploma."],
+        ["participio (ж. р. мн.)", "le lezioni", "Finite le lezioni, siamo usciti."],
+        ["+ местоимение", "в конце", "Avendolo letto, ne conosco la storia."]
+      ]
+    },
+    "drills": [
+      {"q": "___ il liceo, si è iscritta a medicina.", "a": "Finito", "opts": ["Finito", "Finita", "Finiti", "Finite"], "ru": "Окончив лицей, она поступила на медицинский.", "hint": "il liceo"},
+      {"q": "___ gli esami, siamo andati al mare.", "a": "Superati", "opts": ["Superati", "Superato", "Superata", "Superate"], "ru": "Сдав экзамены, мы поехали на море.", "hint": "gli esami — м. р. мн. ч."},
+      {"q": "Avendo ___ tutta la notte, era stanchissimo.", "a": "studiato", "opts": ["studiato", "studiando", "studiare", "studia"], "ru": "Проучив всю ночь, он был страшно уставшим.", "hint": "avendo + participio"},
+      {"q": "___ arrivato in ritardo, non ho potuto fare il compito.", "a": "Essendo", "opts": ["Essendo", "Avendo", "Stando", "Facendo"], "ru": "Поскольку я опоздал, я не смог написать контрольную.", "hint": "arrivare — с essere"},
+      {"q": "___ le vacanze, i ragazzi tornano a scuola.", "a": "Finite", "opts": ["Finite", "Finiti", "Finito", "Finita"], "ru": "Каникулы закончились — ребята возвращаются в школу.", "hint": "le vacanze — ж. р. мн. ч."},
+      {"q": "Non ___ letto il libro, non ho capito la lezione.", "a": "avendo", "opts": ["avendo", "essendo", "avuto", "avere"], "ru": "Не прочитав книгу, я не понял урок.", "hint": "leggere — с avere"}
+    ]
+  },
+  "words": [
+    {"it": "l'istruzione", "ru": "образование", "ex": "L'istruzione è obbligatoria fino a 16 anni.", "exRu": "Образование обязательно до 16 лет."},
+    {"it": "la scuola dell'obbligo", "ru": "обязательная школа", "ex": "La scuola dell'obbligo dura dieci anni.", "exRu": "Обязательное обучение длится десять лет."},
+    {"it": "la scuola media", "ru": "средняя школа (11–14 лет)", "ex": "Alla scuola media ho iniziato l'inglese.", "exRu": "В средней школе я начал английский."},
+    {"it": "il liceo", "ru": "лицей", "ex": "Ho fatto il liceo classico.", "exRu": "Я окончил классический лицей."},
+    {"it": "l'istituto tecnico", "ru": "техникум", "ex": "Mio fratello va all'istituto tecnico.", "exRu": "Мой брат учится в техникуме."},
+    {"it": "il diploma", "ru": "аттестат, диплом", "ex": "Ho il diploma di ragioneria.", "exRu": "У меня диплом бухгалтера."},
+    {"it": "il voto", "ru": "оценка", "ex": "Ho preso un bel voto.", "exRu": "Я получил хорошую оценку."},
+    {"it": "promosso", "ru": "переведённый, сдавший", "ex": "Sono stato promosso!", "exRu": "Меня перевели в следующий класс!"},
+    {"it": "l'interrogazione", "ru": "устный опрос", "ex": "Domani ho l'interrogazione di storia.", "exRu": "Завтра меня спрашивают по истории."},
+    {"it": "il compito in classe", "ru": "контрольная", "ex": "Il compito in classe era difficile.", "exRu": "Контрольная была трудной."},
+    {"it": "i compiti", "ru": "домашнее задание", "ex": "Hai fatto i compiti?", "exRu": "Ты сделал домашку?"},
+    {"it": "la materia", "ru": "предмет", "ex": "La mia materia preferita è la storia.", "exRu": "Мой любимый предмет — история."},
+    {"it": "il preside", "ru": "директор школы", "ex": "Il preside ha chiamato i genitori.", "exRu": "Директор вызвал родителей."},
+    {"it": "il master", "ru": "магистерская программа", "ex": "Dopo la laurea ho fatto un master.", "exRu": "После вуза я окончил магистратуру."},
+    {"it": "l'abbandono scolastico", "ru": "уход из школы", "ex": "L'abbandono scolastico è un problema.", "exRu": "Отсев из школ — проблема."},
+    {"it": "pubblico", "ru": "государственный", "ex": "Ho studiato in una scuola pubblica.", "exRu": "Я учился в государственной школе."},
+    {"it": "privato", "ru": "частный", "ex": "La scuola privata costa molto.", "exRu": "Частная школа стоит дорого."},
+    {"it": "il registro elettronico", "ru": "электронный журнал", "ex": "I voti sono sul registro elettronico.", "exRu": "Оценки в электронном журнале."},
+    {"it": "la pagella", "ru": "табель", "ex": "La pagella arriva a giugno.", "exRu": "Табель выдают в июне."},
+    {"it": "la ricreazione", "ru": "перемена", "ex": "Durante la ricreazione giochiamo.", "exRu": "На перемене мы играем."},
+    {"it": "frequentare", "ru": "посещать", "ex": "Frequento un corso serale.", "exRu": "Я хожу на вечерний курс."},
+    {"it": "il bidello", "ru": "школьный сторож", "ex": "Il bidello apre la scuola.", "exRu": "Сторож открывает школу."},
+    {"it": "la scuola primaria", "ru": "начальная школа", "ex": "La scuola primaria dura cinque anni.", "exRu": "Начальная школа длится пять лет."},
+    {"it": "l'esame di Stato", "ru": "госэкзамен (выпускной)", "ex": "L'esame di Stato è a giugno.", "exRu": "Госэкзамен в июне."},
+    {"it": "il docente", "ru": "преподаватель", "ex": "Il docente spiega benissimo.", "exRu": "Преподаватель отлично объясняет."},
+    {"it": "lo studente fuori sede", "ru": "иногородний студент", "ex": "Gli studenti fuori sede pagano l'affitto.", "exRu": "Иногородние студенты платят за жильё."},
+    {"it": "il credito formativo", "ru": "зачётная единица", "ex": "Mi mancano dieci crediti.", "exRu": "Мне не хватает десяти зачётных единиц."},
+    {"it": "l'apprendimento", "ru": "обучение, усвоение", "ex": "L'apprendimento richiede tempo.", "exRu": "Учёба требует времени."}
+  ]
+}
