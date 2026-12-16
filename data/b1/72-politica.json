@@ -1,0 +1,64 @@
+{
+  "id": "b1/72-politica",
+  "title": "Общество и политика",
+  "titleIt": "Politica e società",
+  "emoji": "🏛️",
+  "talk": {"role": "Марко, студент-политолог из Рима", "scene": "Перед выборами Марко спрашивает, что ты думаешь о политике.", "tasks": ["скажи, во что веришь и на кого рассчитываешь: Credo in … / Conto su …", "расскажи, участвуешь ли в общественной жизни: Partecipo a …", "спроси его мнение: Che ne pensi di …?"]},
+  "grammar": {
+    "title": "Глаголы с предлогами: credere in, contare su",
+    "text": [
+      "Многие глаголы требуют свой предлог: pensare a (думать о), pensare di + инфинитив (собираться), credere a (верить кому-то, чему-то), credere in (верить в), contare su (рассчитывать на), dipendere da (зависеть от), partecipare a (участвовать в), votare per (голосовать за).",
+      "Penso a mia madre. — Penso di votare. Credo in Dio. — Non credo alle promesse. Dipende da te!",
+      "Вместо «a + это» говорят ci: Ci penso io. — Я этим займусь. Ci credi? Вместо «di + это» — ne: Che ne pensi? — Что ты об этом думаешь?"
+    ],
+    "table": {
+      "head": ["Глагол", "Предлог", "Пример"],
+      "rows": [
+        ["pensare", "a / di", "Penso a te. Penso di andare."],
+        ["credere", "a / in", "Credo in te."],
+        ["contare", "su", "Conto su di te."],
+        ["dipendere", "da", "Dipende dal governo."],
+        ["partecipare", "a", "Partecipo alla manifestazione."],
+        ["votare", "per", "Voto per lei."]
+      ]
+    },
+    "drills": [
+      {"q": "Non credo ___ promesse dei politici.", "a": "alle", "opts": ["alle", "nelle", "delle", "sulle"], "ru": "Я не верю обещаниям политиков.", "hint": "credere a + le"},
+      {"q": "Puoi contare ___ di me.", "a": "su", "opts": ["su", "a", "in", "da"], "ru": "Можешь на меня рассчитывать.", "hint": "contare …"},
+      {"q": "Tutto dipende ___ risultato delle elezioni.", "a": "dal", "opts": ["dal", "al", "del", "nel"], "ru": "Всё зависит от результата выборов.", "hint": "dipendere da + il"},
+      {"q": "Domani partecipo ___ manifestazione.", "a": "alla", "opts": ["alla", "della", "nella", "dalla"], "ru": "Завтра я участвую в демонстрации.", "hint": "partecipare a + la"},
+      {"q": "Che ___ pensi della nuova legge?", "a": "ne", "opts": ["ne", "ci", "lo", "si"], "ru": "Что ты думаешь о новом законе?", "hint": "«об этом» — di + это"},
+      {"q": "Penso ___ votare per il partito verde.", "a": "di", "opts": ["di", "a", "per", "da"], "ru": "Я собираюсь голосовать за партию зелёных.", "hint": "pensare … + инфинитив"}
+    ]
+  },
+  "words": [
+    {"it": "il parlamento", "ru": "парламент", "ex": "Il parlamento ha approvato la legge.", "exRu": "Парламент принял закон."},
+    {"it": "il partito", "ru": "партия", "ex": "Di quale partito sei?", "exRu": "Ты за какую партию?"},
+    {"it": "l'elettore", "ru": "избиратель", "ex": "Gli elettori sono stanchi.", "exRu": "Избиратели устали."},
+    {"it": "la destra", "ru": "правые (в политике)", "ex": "La destra ha vinto le elezioni.", "exRu": "Правые выиграли выборы."},
+    {"it": "la democrazia", "ru": "демократия", "ex": "La democrazia ha bisogno di partecipazione.", "exRu": "Демократии нужно участие граждан."},
+    {"it": "la manifestazione", "ru": "демонстрация", "ex": "C'è una manifestazione in piazza.", "exRu": "На площади демонстрация."},
+    {"it": "manifestare", "ru": "выходить на демонстрацию", "ex": "Gli studenti manifestano per il clima.", "exRu": "Студенты выходят на демонстрацию за климат."},
+    {"it": "la Costituzione", "ru": "конституция", "ex": "La Costituzione italiana è del 1948.", "exRu": "Конституция Италии принята в 1948 году."},
+    {"it": "i diritti umani", "ru": "права человека", "ex": "Difendiamo i diritti umani.", "exRu": "Мы защищаем права человека."},
+    {"it": "l'uguaglianza", "ru": "равенство", "ex": "Lottano per l'uguaglianza.", "exRu": "Они борются за равенство."},
+    {"it": "la disuguaglianza", "ru": "неравенство", "ex": "La disuguaglianza è cresciuta.", "exRu": "Неравенство выросло."},
+    {"it": "la riforma", "ru": "реформа", "ex": "La riforma della scuola è discussa.", "exRu": "Школьную реформу обсуждают."},
+    {"it": "il deputato", "ru": "депутат", "ex": "Il deputato ha fatto un discorso.", "exRu": "Депутат выступил с речью."},
+    {"it": "il presidente della Repubblica", "ru": "президент республики", "ex": "Il presidente della Repubblica vive al Quirinale.", "exRu": "Президент республики живёт в Квиринале."},
+    {"it": "il presidente del Consiglio", "ru": "премьер-министр (Италии)", "ex": "Il presidente del Consiglio guida il governo.", "exRu": "Премьер-министр возглавляет правительство."},
+    {"it": "la campagna elettorale", "ru": "предвыборная кампания", "ex": "La campagna elettorale è iniziata.", "exRu": "Предвыборная кампания началась."},
+    {"it": "il programma elettorale", "ru": "предвыборная программа", "ex": "Hai letto il programma elettorale?", "exRu": "Ты читал предвыборную программу?"},
+    {"it": "la corruzione", "ru": "коррупция", "ex": "La corruzione è un problema grave.", "exRu": "Коррупция — серьёзная проблема."},
+    {"it": "il referendum", "ru": "референдум", "ex": "Domenica c'è un referendum.", "exRu": "В воскресенье референдум."},
+    {"it": "l'astensione", "ru": "неявка на выборы", "ex": "L'astensione è stata alta.", "exRu": "Многие не пришли голосовать."},
+    {"it": "la maggioranza", "ru": "большинство", "ex": "La maggioranza è d'accordo.", "exRu": "Большинство согласно."},
+    {"it": "l'opposizione", "ru": "оппозиция", "ex": "L'opposizione critica il governo.", "exRu": "Оппозиция критикует правительство."},
+    {"it": "la crisi di governo", "ru": "правительственный кризис", "ex": "C'è di nuovo una crisi di governo.", "exRu": "Снова правительственный кризис."},
+    {"it": "la società", "ru": "общество", "ex": "La società sta cambiando.", "exRu": "Общество меняется."},
+    {"it": "la legge", "ru": "закон", "ex": "Nessuno è sopra la legge.", "exRu": "Никто не выше закона."},
+    {"it": "eleggere", "ru": "избирать (eletto)", "ex": "Hanno eletto un nuovo sindaco.", "exRu": "Избрали нового мэра."},
+    {"it": "la coalizione", "ru": "коалиция", "ex": "La coalizione ha la maggioranza.", "exRu": "У коалиции большинство."},
+    {"it": "il diritto di voto", "ru": "право голоса", "ex": "A diciotto anni si ha il diritto di voto.", "exRu": "В восемнадцать лет получают право голоса."}
+  ]
+}

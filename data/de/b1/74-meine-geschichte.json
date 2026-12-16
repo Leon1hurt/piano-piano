@@ -1,0 +1,64 @@
+{
+  "id": "b1/74-meine-geschichte",
+  "title": "Моя история",
+  "titleDe": "Meine Geschichte",
+  "emoji": "📖",
+  "talk": {"role": "Albert, ведущий подкаста «Außergewöhnliche Leben» о жизни обычных людей", "scene": "Альберт берёт у тебя интервью: расскажи свою историю от детства до сегодня.", "tasks": ["расскажи по порядку: zuerst, danach, später, schließlich", "свяжи рассказ: außerdem, allerdings, stattdessen, daher", "скажи, чем гордишься и что хочешь сделать дальше"]},
+  "grammar": {
+    "title": "Связки для рассказа: außerdem, allerdings, daher",
+    "text": [
+      "Связки-наречия часто стоят на 1-м месте, и сразу за ними идёт глагол: Außerdem habe ich Deutsch gelernt. Добавить: außerdem, zudem (кроме того).",
+      "Противопоставить: allerdings (однако, впрочем), stattdessen (вместо этого), dagegen (а, зато). Вывод: daher, deshalb, folglich (поэтому). Условие: sonst (иначе).",
+      "Порядок событий: zuerst, danach, später, schließlich (в конце концов). Ich hatte kein Geld. Stattdessen hatte ich viel Zeit."
+    ],
+    "table": {
+      "head": ["Связка", "Значение", "Пример"],
+      "rows": [
+        ["außerdem", "кроме того", "Außerdem spreche ich Englisch."],
+        ["allerdings", "однако", "Allerdings war es teuer."],
+        ["stattdessen", "вместо этого", "Stattdessen bin ich gereist."],
+        ["daher", "поэтому", "Daher lerne ich Deutsch."],
+        ["sonst", "иначе", "Beeil dich, sonst kommen wir zu spät."],
+        ["schließlich", "в конце концов", "Schließlich habe ich es geschafft."]
+      ]
+    },
+    "drills": [
+      {"q": "Ich spreche Englisch. Außerdem ___ ich ein bisschen Deutsch.", "a": "spreche", "opts": ["spreche", "sprechen", "sprichst", "gesprochen"], "ru": "Я говорю по-английски. Кроме того, немного говорю по-немецки.", "hint": "после связки — сразу глагол"},
+      {"q": "Ich wollte Medizin studieren. ___ habe ich Informatik gewählt.", "a": "Stattdessen", "opts": ["Stattdessen", "Außerdem", "Sonst", "Daher"], "ru": "Я хотел изучать медицину. Вместо этого выбрал информатику.", "hint": "«вместо этого»"},
+      {"q": "Beeil dich, ___ verpassen wir den Zug.", "a": "sonst", "opts": ["sonst", "daher", "außerdem", "allerdings"], "ru": "Поторопись, иначе опоздаем на поезд.", "hint": "«иначе»"},
+      {"q": "Die Wohnung war schön. ___ war sie sehr teuer.", "a": "Allerdings", "opts": ["Allerdings", "Daher", "Stattdessen", "Sonst"], "ru": "Квартира была красивой. Однако очень дорогой.", "hint": "«однако»"},
+      {"q": "Ich will in Berlin arbeiten. ___ lerne ich Deutsch.", "a": "Daher", "opts": ["Daher", "Allerdings", "Sonst", "Stattdessen"], "ru": "Я хочу работать в Берлине. Поэтому учу немецкий.", "hint": "«поэтому»"},
+      {"q": "Es war ein langer Weg. Schließlich ___ ich es geschafft.", "a": "habe", "opts": ["habe", "bin", "hat", "haben"], "ru": "Это был долгий путь. В конце концов я справился.", "hint": "schaffen — с haben"}
+    ]
+  },
+  "words": [
+    {"de": "die Biografie", "ru": "биография", "ex": "Ich lese die Biografie von Einstein.", "exRu": "Я читаю биографию Эйнштейна."},
+    {"de": "die Autobiografie", "ru": "автобиография", "ex": "Er hat eine Autobiografie geschrieben.", "exRu": "Он написал автобиографию."},
+    {"de": "der Werdegang", "ru": "жизненный путь, карьера", "ex": "Erzählen Sie von Ihrem Werdegang.", "exRu": "Расскажите о своём пути."},
+    {"de": "der Wendepunkt", "ru": "поворотный момент", "ex": "Das war der Wendepunkt in meinem Leben.", "exRu": "Это был поворотный момент в моей жизни."},
+    {"de": "das Scheitern", "ru": "неудача, провал", "ex": "Aus dem Scheitern habe ich viel gelernt.", "exRu": "Неудача меня многому научила."},
+    {"de": "scheitern", "ru": "потерпеть неудачу", "ex": "Ich bin gescheitert, aber ich versuche es wieder.", "exRu": "У меня не получилось, но я попробую снова."},
+    {"de": "sich einer Herausforderung stellen", "ru": "принять вызов", "ex": "Ich stelle mich der Herausforderung.", "exRu": "Я принимаю вызов."},
+    {"de": "reifen", "ru": "взрослеть, созревать", "ex": "In diesen Jahren bin ich sehr gereift.", "exRu": "За эти годы я сильно повзрослел."},
+    {"de": "zurückblicken", "ru": "оглядываться назад", "ex": "Wenn ich zurückblicke, lächle ich.", "exRu": "Когда я оглядываюсь назад, я улыбаюсь."},
+    {"de": "der Stolz", "ru": "гордость", "ex": "Ich sage das mit Stolz.", "exRu": "Я говорю это с гордостью."},
+    {"de": "die Lebenserfahrung", "ru": "жизненный опыт", "ex": "Er hat viel Lebenserfahrung.", "exRu": "У него большой жизненный опыт."},
+    {"de": "die Motivation", "ru": "мотивация", "ex": "Verlier nicht die Motivation!", "exRu": "Не теряй мотивацию!"},
+    {"de": "die Ausdauer", "ru": "выносливость, упорство", "ex": "Mit Ausdauer kommt man weit.", "exRu": "Упорство ведёт далеко."},
+    {"de": "etwas wagen", "ru": "отважиться на что-то", "ex": "Ich habe es gewagt.", "exRu": "Я отважился."},
+    {"de": "die Komfortzone", "ru": "зона комфорта", "ex": "Verlass deine Komfortzone!", "exRu": "Выйди из зоны комфорта!"},
+    {"de": "der Meilenstein", "ru": "важный этап, веха", "ex": "Der Umzug war ein Meilenstein.", "exRu": "Переезд был важной вехой."},
+    {"de": "der Rückschlag", "ru": "неудача, откат назад", "ex": "Nach dem Rückschlag habe ich weitergemacht.", "exRu": "После неудачи я продолжил."},
+    {"de": "aufgeben", "ru": "сдаваться", "ex": "Ich gebe niemals auf.", "exRu": "Я никогда не сдаюсь."},
+    {"de": "durchhalten", "ru": "выдержать, не сдаться", "ex": "Du musst nur durchhalten!", "exRu": "Тебе нужно просто продержаться!"},
+    {"de": "außerdem", "ru": "кроме того", "ex": "Außerdem habe ich Gitarre gelernt.", "exRu": "Кроме того, я научился играть на гитаре."},
+    {"de": "allerdings", "ru": "однако", "ex": "Das stimmt, allerdings nicht ganz.", "exRu": "Это так, хотя не совсем."},
+    {"de": "schließlich", "ru": "в конце концов", "ex": "Schließlich hat alles geklappt.", "exRu": "В конце концов всё получилось."},
+    {"de": "das Kapitel", "ru": "глава", "ex": "Jetzt beginnt ein neues Kapitel.", "exRu": "Теперь начинается новая глава."},
+    {"de": "sich verwirklichen", "ru": "реализоваться", "ex": "Im Beruf habe ich mich verwirklicht.", "exRu": "Я реализовался в профессии."},
+    {"de": "die Lebensbilanz", "ru": "итог жизни", "ex": "Für eine Lebensbilanz ist es zu früh.", "exRu": "Подводить итоги жизни рано."},
+    {"de": "weitermachen", "ru": "продолжать", "ex": "Wir machen einfach weiter.", "exRu": "Мы просто продолжаем."},
+    {"de": "die Lektion", "ru": "урок", "ex": "Das war eine wichtige Lektion.", "exRu": "Это был важный урок."},
+    {"de": "die Anstrengung", "ru": "усилие", "ex": "Jede Anstrengung lohnt sich.", "exRu": "Каждое усилие окупается."}
+  ]
+}

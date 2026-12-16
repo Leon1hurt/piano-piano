@@ -1,0 +1,64 @@
+{
+  "id": "b1/74-la-mia-storia",
+  "title": "Моя история",
+  "titleIt": "La mia storia",
+  "emoji": "📖",
+  "talk": {"role": "Альберто, ведущий подкаста «Vite straordinarie» о жизни обычных людей", "scene": "Альберто берёт у тебя интервью: расскажи свою историю от детства до сегодня.", "tasks": ["расскажи по порядку: all'inizio, in seguito, alla fine", "свяжи рассказ: inoltre, invece, eppure, perciò, infatti", "скажи, чем гордишься и что хочешь сделать дальше"]},
+  "grammar": {
+    "title": "Связки для рассказа: inoltre, eppure, perciò",
+    "text": [
+      "Чтобы рассказ звучал гладко, нужны связки. Добавить: inoltre (кроме того), anzi (более того; наоборот). Противопоставить: invece (а, зато), eppure (и всё же), comunque (всё-таки, в любом случае).",
+      "Пояснить: infatti (и действительно), cioè (то есть). Сделать вывод: quindi, dunque, perciò (поэтому).",
+      "Порядок событий: all'inizio, in seguito, poi, alla fine, infine. Связка обычно стоит в начале фразы: Il lavoro era duro; eppure mi piaceva."
+    ],
+    "table": {
+      "head": ["Связка", "Значение", "Пример"],
+      "rows": [
+        ["inoltre", "кроме того", "Inoltre, ho imparato il tedesco."],
+        ["invece", "а, зато", "Io lavoravo, lui invece studiava."],
+        ["eppure", "и всё же", "Era difficile, eppure ce l'ho fatta."],
+        ["infatti", "и действительно", "Era stanco: infatti dormiva."],
+        ["perciò", "поэтому", "Non avevo soldi, perciò lavoravo."],
+        ["cioè", "то есть", "Vivo al nord, cioè a Milano."]
+      ]
+    },
+    "drills": [
+      {"q": "Era difficile, ___ ce l'ho fatta.", "a": "eppure", "opts": ["eppure", "infatti", "perciò", "inoltre"], "ru": "Было трудно, и всё же я справился.", "hint": "«и всё же»"},
+      {"q": "Non avevo soldi, ___ ho trovato un lavoro.", "a": "perciò", "opts": ["perciò", "eppure", "anzi", "cioè"], "ru": "У меня не было денег, поэтому я нашёл работу.", "hint": "«поэтому»"},
+      {"q": "Parlo inglese; ___, ho imparato anche il tedesco.", "a": "inoltre", "opts": ["inoltre", "eppure", "perciò", "invece"], "ru": "Я говорю по-английски; кроме того, я выучил ещё и немецкий.", "hint": "«кроме того»"},
+      {"q": "Mio fratello è rimasto in Russia, io ___ sono partito.", "a": "invece", "opts": ["invece", "infatti", "inoltre", "perciò"], "ru": "Мой брат остался в России, а я уехал.", "hint": "противопоставление"},
+      {"q": "Era molto stanco: ___ si è addormentato subito.", "a": "infatti", "opts": ["infatti", "eppure", "invece", "inoltre"], "ru": "Он очень устал: и действительно, сразу уснул.", "hint": "«и действительно»"},
+      {"q": "Ho vissuto al nord, ___ a Milano.", "a": "cioè", "opts": ["cioè", "eppure", "invece", "inoltre"], "ru": "Я жил на севере, то есть в Милане.", "hint": "«то есть»"}
+    ]
+  },
+  "words": [
+    {"it": "la biografia", "ru": "биография", "ex": "Sto leggendo la biografia di Fellini.", "exRu": "Я читаю биографию Феллини."},
+    {"it": "l'autobiografia", "ru": "автобиография", "ex": "Ha scritto un'autobiografia.", "exRu": "Он написал автобиографию."},
+    {"it": "il percorso", "ru": "путь", "ex": "Il mio percorso non è stato facile.", "exRu": "Мой путь был нелёгким."},
+    {"it": "il bivio", "ru": "развилка, выбор", "ex": "Mi sono trovato a un bivio.", "exRu": "Я оказался на распутье."},
+    {"it": "il traguardo", "ru": "цель, финиш", "ex": "Ho raggiunto un traguardo importante.", "exRu": "Я достиг важной цели."},
+    {"it": "raggiungere", "ru": "достигать (raggiunto)", "ex": "Ho raggiunto il mio obiettivo.", "exRu": "Я достиг своей цели."},
+    {"it": "il fallimento", "ru": "неудача, провал", "ex": "Il fallimento mi ha insegnato molto.", "exRu": "Неудача меня многому научила."},
+    {"it": "fallire", "ru": "потерпеть неудачу", "ex": "Ho fallito, ma ci riprovo.", "exRu": "У меня не получилось, но я попробую снова."},
+    {"it": "la sfida", "ru": "вызов, испытание", "ex": "Imparare l'italiano è una sfida.", "exRu": "Выучить итальянский — это вызов."},
+    {"it": "la crescita personale", "ru": "личностный рост", "ex": "Viaggiare aiuta la crescita personale.", "exRu": "Путешествия помогают личностному росту."},
+    {"it": "maturare", "ru": "взрослеть, созревать", "ex": "In quegli anni sono maturato molto.", "exRu": "За те годы я сильно повзрослел."},
+    {"it": "guardarsi indietro", "ru": "оглядываться назад", "ex": "Quando mi guardo indietro, sorrido.", "exRu": "Когда я оглядываюсь назад, я улыбаюсь."},
+    {"it": "l'orgoglio", "ru": "гордость", "ex": "Lo dico con orgoglio.", "exRu": "Говорю это с гордостью."},
+    {"it": "essere orgoglioso", "ru": "гордиться", "ex": "Sono orgoglioso dei miei figli.", "exRu": "Я горжусь своими детьми."},
+    {"it": "essere grato", "ru": "быть благодарным", "ex": "Sono grato ai miei genitori.", "exRu": "Я благодарен своим родителям."},
+    {"it": "ricominciare", "ru": "начать заново", "ex": "A trent'anni ho ricominciato da zero.", "exRu": "В тридцать лет я начал с нуля."},
+    {"it": "la lezione di vita", "ru": "жизненный урок", "ex": "È stata una lezione di vita.", "exRu": "Это был жизненный урок."},
+    {"it": "la motivazione", "ru": "мотивация", "ex": "Non perdere la motivazione!", "exRu": "Не теряй мотивацию!"},
+    {"it": "la perseveranza", "ru": "упорство", "ex": "Con la perseveranza si arriva lontano.", "exRu": "Упорство ведёт далеко."},
+    {"it": "mettersi in gioco", "ru": "рискнуть, попробовать себя", "ex": "Ho deciso di mettermi in gioco.", "exRu": "Я решил попробовать себя."},
+    {"it": "la zona di comfort", "ru": "зона комфорта", "ex": "Esci dalla zona di comfort!", "exRu": "Выйди из зоны комфорта!"},
+    {"it": "il punto di svolta", "ru": "поворотный момент", "ex": "Quell'incontro fu il punto di svolta.", "exRu": "Та встреча стала поворотным моментом."},
+    {"it": "in seguito", "ru": "впоследствии, потом", "ex": "In seguito mi sono trasferito a Roma.", "exRu": "Потом я переехал в Рим."},
+    {"it": "eppure", "ru": "и всё же", "ex": "Eppure non mi arrendo.", "exRu": "И всё же я не сдаюсь."},
+    {"it": "arrendersi", "ru": "сдаваться (arreso)", "ex": "Non mi arrendo mai.", "exRu": "Я никогда не сдаюсь."},
+    {"it": "il bilancio della vita", "ru": "итог жизни", "ex": "È presto per fare il bilancio della vita.", "exRu": "Рано подводить итоги жизни."},
+    {"it": "realizzarsi", "ru": "реализоваться", "ex": "Mi sono realizzato nel lavoro.", "exRu": "Я реализовался в работе."},
+    {"it": "il capitolo", "ru": "глава", "ex": "Si apre un nuovo capitolo.", "exRu": "Начинается новая глава."}
+  ]
+}

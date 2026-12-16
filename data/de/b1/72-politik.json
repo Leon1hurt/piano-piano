@@ -1,0 +1,64 @@
+{
+  "id": "b1/72-politik",
+  "title": "Общество и политика",
+  "titleDe": "Politik und Gesellschaft",
+  "emoji": "🏛️",
+  "talk": {"role": "Max, студент-политолог из Берлина", "scene": "Перед выборами Макс спрашивает, что ты думаешь о политике и новостях.", "tasks": ["скажи, интересуешься ли политикой и почему", "перескажи новость, как журналист: Der Minister sagte, er sei …", "спроси его мнение о выборах в Германии"]},
+  "grammar": {
+    "title": "Konjunktiv I: Er sagte, er sei zufrieden",
+    "text": [
+      "В новостях чужие слова передают в Konjunktiv I — так журналист показывает: «это сказал он, а не я». Der Minister sagte, er sei zufrieden. Die Polizei teilte mit, es gebe keine Verletzten.",
+      "Чаще всего встречается 3-е лицо единственного числа: основа + -e: er habe, er komme, er wisse, er müsse. sein — особый: er sei, sie seien.",
+      "Если Konjunktiv I совпадает с обычной формой (sie haben), берут Konjunktiv II: Sie sagten, sie hätten keine Zeit. В разговоре проще: Er hat gesagt, dass er zufrieden ist. Konjunktiv I достаточно узнавать при чтении."
+    ],
+    "table": {
+      "head": ["Инфинитив", "er / sie (Konj. I)", "Пример"],
+      "rows": [
+        ["sein", "sei", "Er sagte, er sei müde."],
+        ["haben", "habe", "Sie sagt, sie habe keine Zeit."],
+        ["werden", "werde", "Er erklärte, er werde zurücktreten."],
+        ["können", "könne", "Sie meint, man könne das ändern."],
+        ["geben", "gebe", "Es hieß, es gebe Probleme."],
+        ["wissen", "wisse", "Er behauptet, er wisse nichts."]
+      ]
+    },
+    "drills": [
+      {"q": "Der Minister sagte, er ___ mit dem Ergebnis zufrieden.", "a": "sei", "opts": ["sei", "seid", "bin", "sein"], "ru": "Министр сказал, что доволен результатом.", "hint": "sein, Konjunktiv I"},
+      {"q": "Die Polizei teilte mit, es ___ keine Verletzten.", "a": "gebe", "opts": ["gebe", "geben", "gibst", "gegeben"], "ru": "Полиция сообщила, что пострадавших нет.", "hint": "es gibt → Konjunktiv I"},
+      {"q": "Die Kanzlerin erklärte, sie ___ nicht zurücktreten.", "a": "werde", "opts": ["werde", "werdet", "worden", "werden"], "ru": "Канцлер заявила, что не уйдёт в отставку.", "hint": "werden, sie (она)"},
+      {"q": "Der Sprecher behauptet, er ___ nichts von dem Skandal.", "a": "wisse", "opts": ["wisse", "wissen", "wusst", "gewusst"], "ru": "Пресс-секретарь утверждает, что ничего не знает о скандале.", "hint": "wissen, er"},
+      {"q": "Die Partei sagt, man ___ die Steuern senken.", "a": "müsse", "opts": ["müsse", "müssen", "musst", "gemusst"], "ru": "Партия говорит, что налоги нужно снизить.", "hint": "müssen, man"},
+      {"q": "Die Bürger sagten, sie ___ keine Lust mehr auf Versprechen.", "a": "hätten", "opts": ["hätten", "habe", "habet", "gehabt"], "ru": "Граждане сказали, что устали от обещаний.", "hint": "sie haben = обычная форма → Konjunktiv II"}
+    ]
+  },
+  "words": [
+    {"de": "der Bundestag", "ru": "бундестаг (парламент)", "ex": "Der Bundestag hat das Gesetz beschlossen.", "exRu": "Бундестаг принял закон."},
+    {"de": "die Partei", "ru": "партия", "ex": "Welche Partei wählst du?", "exRu": "За какую партию ты голосуешь?"},
+    {"de": "der Wähler", "ru": "избиратель", "ex": "Die Wähler sind unzufrieden.", "exRu": "Избиратели недовольны."},
+    {"de": "die Demokratie", "ru": "демократия", "ex": "Demokratie braucht Beteiligung.", "exRu": "Демократии нужно участие граждан."},
+    {"de": "die Demonstration", "ru": "демонстрация", "ex": "Am Samstag gibt es eine Demonstration.", "exRu": "В субботу будет демонстрация."},
+    {"de": "demonstrieren", "ru": "выходить на демонстрацию", "ex": "Die Schüler demonstrieren für das Klima.", "exRu": "Школьники выходят на демонстрацию за климат."},
+    {"de": "das Grundgesetz", "ru": "Основной закон (конституция)", "ex": "Das Grundgesetz ist von 1949.", "exRu": "Основной закон принят в 1949 году."},
+    {"de": "die Menschenrechte", "ru": "права человека", "ex": "Wir verteidigen die Menschenrechte.", "exRu": "Мы защищаем права человека."},
+    {"de": "die Gleichberechtigung", "ru": "равноправие", "ex": "Sie kämpft für Gleichberechtigung.", "exRu": "Она борется за равноправие."},
+    {"de": "die Ungleichheit", "ru": "неравенство", "ex": "Die soziale Ungleichheit wächst.", "exRu": "Социальное неравенство растёт."},
+    {"de": "die Reform", "ru": "реформа", "ex": "Die Rentenreform wird diskutiert.", "exRu": "Пенсионную реформу обсуждают."},
+    {"de": "der Abgeordnete", "ru": "депутат", "ex": "Der Abgeordnete hielt eine Rede.", "exRu": "Депутат выступил с речью."},
+    {"de": "der Bundeskanzler", "ru": "федеральный канцлер", "ex": "Der Bundeskanzler leitet die Regierung.", "exRu": "Федеральный канцлер возглавляет правительство."},
+    {"de": "der Bundespräsident", "ru": "федеральный президент", "ex": "Der Bundespräsident wohnt im Schloss Bellevue.", "exRu": "Федеральный президент живёт во дворце Бельвю."},
+    {"de": "der Wahlkampf", "ru": "предвыборная кампания", "ex": "Der Wahlkampf hat begonnen.", "exRu": "Предвыборная кампания началась."},
+    {"de": "das Wahlprogramm", "ru": "предвыборная программа", "ex": "Hast du das Wahlprogramm gelesen?", "exRu": "Ты читал предвыборную программу?"},
+    {"de": "die Korruption", "ru": "коррупция", "ex": "Korruption ist ein großes Problem.", "exRu": "Коррупция — большая проблема."},
+    {"de": "die Volksabstimmung", "ru": "референдум", "ex": "In der Schweiz gibt es oft Volksabstimmungen.", "exRu": "В Швейцарии часто бывают референдумы."},
+    {"de": "die Wahlbeteiligung", "ru": "явка на выборы", "ex": "Die Wahlbeteiligung war niedrig.", "exRu": "Явка была низкой."},
+    {"de": "die Mehrheit", "ru": "большинство", "ex": "Die Mehrheit ist dafür.", "exRu": "Большинство за."},
+    {"de": "die Opposition", "ru": "оппозиция", "ex": "Die Opposition kritisiert die Regierung.", "exRu": "Оппозиция критикует правительство."},
+    {"de": "die Koalition", "ru": "коалиция", "ex": "Die Koalition hat die Mehrheit.", "exRu": "У коалиции большинство."},
+    {"de": "die Gesellschaft", "ru": "общество", "ex": "Die Gesellschaft verändert sich.", "exRu": "Общество меняется."},
+    {"de": "das Wahlrecht", "ru": "право голоса", "ex": "Mit achtzehn bekommt man das Wahlrecht.", "exRu": "В восемнадцать получают право голоса."},
+    {"de": "mitteilen", "ru": "сообщать", "ex": "Das Ministerium teilte mit, dass …", "exRu": "Министерство сообщило, что …"},
+    {"de": "die Freiheit", "ru": "свобода", "ex": "Freiheit ist nicht selbstverständlich.", "exRu": "Свобода не даётся сама собой."},
+    {"de": "der Protest", "ru": "протест", "ex": "Der Protest blieb friedlich.", "exRu": "Протест остался мирным."},
+    {"de": "der Stimmzettel", "ru": "избирательный бюллетень", "ex": "Wirf den Stimmzettel in die Urne.", "exRu": "Опусти бюллетень в урну."}
+  ]
+}

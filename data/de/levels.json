@@ -31,7 +31,7 @@
     {
       "id": "B1",
       "title": "Средний",
-      "topics": ["b1/51-meinungen", "b1/52-erinnerungen", "b1/53-sitten", "b1/54-wenn-ich", "b1/55-beruf", "b1/56-umwelt", "b1/57-beziehungen", "b1/58-medien", "b1/59-beschwerden", "b1/60-wissenschaft", "b1/61-kunst", "b1/62-gesund-leben", "b1/63-reisepannen", "b1/64-stadtleben", "b1/65-geld", "b1/66-nachbarn", "b1/67-studium", "b1/68-kueche", "b1/69-ehrenamt", "b1/70-ausland"]
+      "topics": ["b1/51-meinungen", "b1/52-erinnerungen", "b1/53-sitten", "b1/54-wenn-ich", "b1/55-beruf", "b1/56-umwelt", "b1/57-beziehungen", "b1/58-medien", "b1/59-beschwerden", "b1/60-wissenschaft", "b1/61-kunst", "b1/62-gesund-leben", "b1/63-reisepannen", "b1/64-stadtleben", "b1/65-geld", "b1/66-nachbarn", "b1/67-studium", "b1/68-kueche", "b1/69-ehrenamt", "b1/70-ausland", "b1/71-mode", "b1/72-politik", "b1/73-psychologie", "b1/74-meine-geschichte"]
     },
     { "id": "B2", "title": "Выше среднего", "topics": [] },
     { "id": "C1", "title": "Продвинутый", "topics": [] }

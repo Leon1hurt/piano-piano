@@ -1,0 +1,64 @@
+{
+  "id": "b1/71-mode",
+  "title": "Мода и стиль",
+  "titleDe": "Mode und Stil",
+  "emoji": "👗",
+  "talk": {"role": "Franziska, продавщица в бутике в Дюссельдорфе", "scene": "Ты ищешь наряд на свадьбу друга, и Франциска помогает выбрать.", "tasks": ["опиши, что ищешь: Stil, Farbe, Stoff, Größe", "спроси про ателье: Kann ich die Hose kürzen lassen?", "предложи подруге: Lass uns … gehen!"]},
+  "grammar": {
+    "title": "lassen: Ich lasse mir die Haare schneiden",
+    "text": [
+      "lassen + инфинитив — сделать что-то не самому, а поручить другому: Ich lasse meine Hose kürzen. — Я отдаю брюки укоротить. Ich lasse mir die Haare schneiden. — Я стригусь (у парикмахера).",
+      "lassen меняет гласную: ich lasse, du lässt, er lässt. Инфинитив стоит в конце. В Perfekt — два инфинитива: Ich habe das Kleid ändern lassen.",
+      "lassen значит ещё «оставлять» и «разрешать»: Lass mich in Ruhe! Meine Eltern lassen mich allein ausgehen. Lass uns … — «давай …»: Lass uns shoppen gehen!"
+    ],
+    "table": {
+      "head": ["Лицо", "lassen", "Пример"],
+      "rows": [
+        ["ich", "lasse", "Ich lasse die Jacke reinigen."],
+        ["du", "lässt", "Lässt du dir die Haare färben?"],
+        ["er / sie / es", "lässt", "Sie lässt das Kleid kürzen."],
+        ["wir", "lassen", "Wir lassen die Schuhe reparieren."],
+        ["ihr", "lasst", "Lasst ihr euch fotografieren?"],
+        ["sie / Sie", "lassen", "Sie lassen den Anzug nähen."]
+      ]
+    },
+    "drills": [
+      {"q": "Ich ___ meine Hose kürzen.", "a": "lasse", "opts": ["lasse", "lässt", "lassen", "lässe"], "ru": "Я отдаю брюки укоротить.", "hint": "ich"},
+      {"q": "Sie lässt sich die Haare ___.", "a": "schneiden", "opts": ["schneiden", "geschnitten", "schneidet", "zu schneiden"], "ru": "Она стрижётся.", "hint": "инфинитив без zu"},
+      {"q": "___ du dir den Anzug nähen?", "a": "Lässt", "opts": ["Lässt", "Lasst", "Lasse", "Lassen"], "ru": "Ты шьёшь костюм на заказ?", "hint": "du — с умлаутом"},
+      {"q": "Ich habe das Kleid ändern ___.", "a": "lassen", "opts": ["lassen", "gelassen", "gelasst", "lässt"], "ru": "Я отдал платье переделать.", "hint": "Perfekt — два инфинитива"},
+      {"q": "___ uns am Samstag shoppen gehen!", "a": "Lass", "opts": ["Lass", "Lässt", "Lasse", "Gelassen"], "ru": "Давай в субботу пойдём по магазинам!", "hint": "«давай»"},
+      {"q": "Wir ___ die Schuhe beim Schuster reparieren.", "a": "lassen", "opts": ["lassen", "lasst", "lässt", "lasse"], "ru": "Мы отдаём обувь в ремонт сапожнику.", "hint": "wir"}
+    ]
+  },
+  "words": [
+    {"de": "modisch", "ru": "модный", "ex": "Sie zieht sich immer modisch an.", "exRu": "Она всегда модно одевается."},
+    {"de": "altmodisch", "ru": "старомодный", "ex": "Diese Jacke ist altmodisch.", "exRu": "Эта куртка старомодная."},
+    {"de": "der Trend", "ru": "тренд", "ex": "Das ist der Trend des Jahres.", "exRu": "Это тренд года."},
+    {"de": "der Modedesigner", "ru": "модельер", "ex": "Karl Lagerfeld war ein berühmter Modedesigner.", "exRu": "Карл Лагерфельд был знаменитым модельером."},
+    {"de": "die Modenschau", "ru": "показ мод", "ex": "Die Modenschau findet in Berlin statt.", "exRu": "Показ мод проходит в Берлине."},
+    {"de": "der Laufsteg", "ru": "подиум", "ex": "Die Models laufen über den Laufsteg.", "exRu": "Модели идут по подиуму."},
+    {"de": "das Kleidungsstück", "ru": "предмет одежды", "ex": "Ich habe drei Kleidungsstücke im Sale gekauft.", "exRu": "Я купил три вещи на распродаже."},
+    {"de": "der Stoff", "ru": "ткань", "ex": "Was ist das für ein Stoff?", "exRu": "Что это за ткань?"},
+    {"de": "die Seide", "ru": "шёлк", "ex": "Die Bluse ist aus Seide.", "exRu": "Блузка шёлковая."},
+    {"de": "das Leinen", "ru": "лён", "ex": "Im Sommer trage ich Leinen.", "exRu": "Летом я ношу лён."},
+    {"de": "kombinieren", "ru": "сочетать", "ex": "Wie kombiniere ich diesen Rock?", "exRu": "С чем сочетать эту юбку?"},
+    {"de": "lässig", "ru": "непринуждённый, повседневный", "ex": "Am Freitag ist das Büro lässig.", "exRu": "По пятницам в офисе можно одеваться свободно."},
+    {"de": "der Schneider", "ru": "портной", "ex": "Ich bringe die Hose zum Schneider.", "exRu": "Отнесу брюки портному."},
+    {"de": "kürzen", "ru": "укоротить", "ex": "Die Ärmel müssen gekürzt werden.", "exRu": "Рукава нужно укоротить."},
+    {"de": "ändern lassen", "ru": "отдать переделать", "ex": "Ich lasse das Kleid ändern.", "exRu": "Я отдам платье переделать."},
+    {"de": "das Outlet", "ru": "аутлет", "ex": "Wir fahren ins Outlet nach Metzingen.", "exRu": "Мы поедем в аутлет в Метцинген."},
+    {"de": "die Fast Fashion", "ru": "быстрая мода", "ex": "Fast Fashion schadet der Umwelt.", "exRu": "Быстрая мода вредит природе."},
+    {"de": "secondhand", "ru": "подержанный", "ex": "Ich kaufe oft secondhand.", "exRu": "Я часто покупаю подержанные вещи."},
+    {"de": "der Look", "ru": "образ, стиль", "ex": "Wie findest du meinen neuen Look?", "exRu": "Как тебе мой новый образ?"},
+    {"de": "die Eleganz", "ru": "элегантность", "ex": "Sie hat viel Eleganz.", "exRu": "В ней много элегантности."},
+    {"de": "schlampig", "ru": "неряшливый", "ex": "Geh nicht so schlampig zum Vorstellungsgespräch!", "exRu": "Не иди на собеседование таким неряшливым!"},
+    {"de": "maßgeschneidert", "ru": "сшитый на заказ", "ex": "Der Anzug ist maßgeschneidert.", "exRu": "Костюм сшит на заказ."},
+    {"de": "das Schaufenster", "ru": "витрина", "ex": "Ich habe das Kleid im Schaufenster gesehen.", "exRu": "Я видел платье в витрине."},
+    {"de": "färben", "ru": "красить", "ex": "Sie lässt sich die Haare färben.", "exRu": "Она красит волосы в салоне."},
+    {"de": "der Schuster", "ru": "сапожник", "ex": "Der Schuster repariert meine Stiefel.", "exRu": "Сапожник чинит мои сапоги."},
+    {"de": "reinigen lassen", "ru": "отдать в химчистку", "ex": "Ich lasse den Mantel reinigen.", "exRu": "Я отдам пальто в химчистку."},
+    {"de": "der Kleiderschrank", "ru": "платяной шкаф, гардероб", "ex": "Mein Kleiderschrank ist voll.", "exRu": "Мой шкаф забит."},
+    {"de": "das Accessoire", "ru": "аксессуар", "ex": "Ein Schal ist ein schönes Accessoire.", "exRu": "Шарф — красивый аксессуар."}
+  ]
+}

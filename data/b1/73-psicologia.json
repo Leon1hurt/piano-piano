@@ -1,0 +1,63 @@
+{
+  "id": "b1/73-psicologia",
+  "title": "Психология",
+  "titleIt": "Psicologia e benessere mentale",
+  "emoji": "🧠",
+  "talk": {"role": "доктор Валли, психолог", "scene": "Ты пришёл на консультацию, потому что в последнее время много стресса.", "tasks": ["опиши, что чувствуешь: ansia, stanchezza, insicurezza", "выслушай советы и перескажи: È importante che io … / Bisogna che …", "скажи, что тебе помогает справляться"]},
+  "grammar": {
+    "title": "È importante che… — безличные выражения",
+    "text": [
+      "После безличных выражений «нужно, важно, лучше, жаль, нормально, возможно» + che идёт congiuntivo: È importante che tu dorma abbastanza. Bisogna che parliamo. È un peccato che tu non venga.",
+      "Частые выражения: è necessario che, bisogna che, è importante che, è meglio che, è normale che, è possibile che, è un peccato che, basta che.",
+      "Если не нужно называть, кто делает, — просто инфинитив без che: È importante dormire. Bisogna parlare. È meglio non pensarci."
+    ],
+    "table": {
+      "head": ["Выражение", "che + congiuntivo", "Инфинитив"],
+      "rows": [
+        ["è importante", "È importante che tu riposi.", "È importante riposare."],
+        ["bisogna", "Bisogna che tu ne parli.", "Bisogna parlarne."],
+        ["è meglio", "È meglio che tu non ci pensi.", "È meglio non pensarci."],
+        ["è normale", "È normale che tu sia triste.", "È normale essere tristi."],
+        ["è un peccato", "È un peccato che tu parta.", "È un peccato partire."]
+      ]
+    },
+    "drills": [
+      {"q": "È importante che tu ___ abbastanza.", "a": "dorma", "opts": ["dorma", "dormi", "dormire", "dormiresti"], "ru": "Важно, чтобы ты высыпался.", "hint": "che + congiuntivo"},
+      {"q": "Bisogna che noi ne ___.", "a": "parliamo", "opts": ["parliamo", "parlare", "parlate", "parlassimo"], "ru": "Нам нужно об этом поговорить.", "hint": "noi, congiuntivo presente"},
+      {"q": "È normale ___ tristi ogni tanto.", "a": "essere", "opts": ["essere", "siamo", "sia", "che sia"], "ru": "Нормально иногда грустить.", "hint": "без che — инфинитив"},
+      {"q": "È un peccato che tu non ___ venire.", "a": "possa", "opts": ["possa", "puoi", "potere", "potevi"], "ru": "Жаль, что ты не можешь прийти.", "hint": "potere, tu — congiuntivo"},
+      {"q": "È meglio che lui ___ da uno psicologo.", "a": "vada", "opts": ["vada", "va", "andare", "andrà"], "ru": "Лучше ему сходить к психологу.", "hint": "andare — congiuntivo"},
+      {"q": "Basta che tu ___ felice.", "a": "sia", "opts": ["sia", "sei", "essere", "eri"], "ru": "Главное, чтобы ты был счастлив.", "hint": "essere — congiuntivo"}
+    ]
+  },
+  "words": [
+    {"it": "la psicologia", "ru": "психология", "ex": "Studio psicologia a Padova.", "exRu": "Я изучаю психологию в Падуе."},
+    {"it": "lo psicoterapeuta", "ru": "психотерапевт", "ex": "Vado dallo psicoterapeuta ogni settimana.", "exRu": "Я хожу к психотерапевту каждую неделю."},
+    {"it": "la seduta", "ru": "сеанс", "ex": "La seduta dura cinquanta minuti.", "exRu": "Сеанс длится пятьдесят минут."},
+    {"it": "l'ansia", "ru": "тревога", "ex": "Prima degli esami ho l'ansia.", "exRu": "Перед экзаменами у меня тревога."},
+    {"it": "ansioso", "ru": "тревожный", "ex": "È una persona ansiosa.", "exRu": "Она тревожный человек."},
+    {"it": "la depressione", "ru": "депрессия", "ex": "La depressione è una malattia.", "exRu": "Депрессия — это болезнь."},
+    {"it": "l'autostima", "ru": "самооценка", "ex": "Ha poca autostima.", "exRu": "У него низкая самооценка."},
+    {"it": "la fiducia in se stessi", "ru": "уверенность в себе", "ex": "Lo sport mi dà fiducia in me stesso.", "exRu": "Спорт даёт мне уверенность в себе."},
+    {"it": "l'insicurezza", "ru": "неуверенность", "ex": "L'insicurezza mi blocca.", "exRu": "Неуверенность меня сковывает."},
+    {"it": "la fobia", "ru": "фобия", "ex": "Ho la fobia dei ragni.", "exRu": "У меня фобия пауков."},
+    {"it": "il trauma", "ru": "травма (психологическая)", "ex": "Ha superato il trauma.", "exRu": "Он преодолел травму."},
+    {"it": "affrontare", "ru": "встретиться лицом к лицу, справляться", "ex": "Bisogna affrontare le proprie paure.", "exRu": "Нужно смотреть своим страхам в лицо."},
+    {"it": "il burnout", "ru": "выгорание", "ex": "Dopo tre anni ho avuto un burnout.", "exRu": "Через три года у меня случилось выгорание."},
+    {"it": "esaurito", "ru": "истощённый", "ex": "Sono esaurito, ho bisogno di ferie.", "exRu": "Я выжат, мне нужен отпуск."},
+    {"it": "sfogarsi", "ru": "выговориться", "ex": "Ho bisogno di sfogarmi.", "exRu": "Мне нужно выговориться."},
+    {"it": "la frustrazione", "ru": "разочарование, фрустрация", "ex": "Capisco la tua frustrazione.", "exRu": "Я понимаю твоё разочарование."},
+    {"it": "frustrato", "ru": "раздосадованный", "ex": "Mi sento frustrato.", "exRu": "Мне досадно."},
+    {"it": "la gratitudine", "ru": "благодарность", "ex": "Scrivo un diario della gratitudine.", "exRu": "Я веду дневник благодарности."},
+    {"it": "la consapevolezza", "ru": "осознанность", "ex": "La meditazione aumenta la consapevolezza.", "exRu": "Медитация развивает осознанность."},
+    {"it": "consapevole", "ru": "осознающий", "ex": "Sono consapevole del problema.", "exRu": "Я осознаю проблему."},
+    {"it": "la resilienza", "ru": "стойкость", "ex": "La resilienza si può allenare.", "exRu": "Стойкость можно тренировать."},
+    {"it": "l'equilibrio", "ru": "равновесие", "ex": "Cerco un equilibrio tra lavoro e vita.", "exRu": "Я ищу баланс между работой и жизнью."},
+    {"it": "reprimere", "ru": "подавлять", "ex": "Non reprimere le emozioni.", "exRu": "Не подавляй эмоции."},
+    {"it": "esprimere", "ru": "выражать", "ex": "È difficile esprimere quello che sento.", "exRu": "Трудно выразить то, что я чувствую."},
+    {"it": "il pensiero positivo", "ru": "позитивное мышление", "ex": "Il pensiero positivo aiuta.", "exRu": "Позитивное мышление помогает."},
+    {"it": "prendersi cura di sé", "ru": "заботиться о себе", "ex": "È importante prendersi cura di sé.", "exRu": "Важно заботиться о себе."},
+    {"it": "il disagio psicologico", "ru": "психологический дискомфорт", "ex": "Molti giovani vivono un disagio psicologico.", "exRu": "Многие молодые люди испытывают психологические трудности."},
+    {"it": "chiedere aiuto", "ru": "попросить о помощи", "ex": "Chiedere aiuto non è una debolezza.", "exRu": "Просить о помощи — не слабость."}
+  ]
+}

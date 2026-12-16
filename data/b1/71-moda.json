@@ -1,0 +1,63 @@
+{
+  "id": "b1/71-moda",
+  "title": "Мода и стиль",
+  "titleIt": "Moda e stile",
+  "emoji": "👗",
+  "talk": {"role": "Франческа, продавщица в бутике во Флоренции", "scene": "Ты ищешь наряд на свадьбу друга, и Франческа помогает выбрать.", "tasks": ["опиши, что ищешь: stile, colore, tessuto, taglia", "используй суффиксы: una borsetta, un cappellino, che tempaccio!", "спроси, можно ли подшить или обменять вещь"]},
+  "grammar": {
+    "title": "Casetta, librone, tempaccio — суффиксы",
+    "text": [
+      "Итальянцы любят суффиксы, которые меняют оттенок слова. -ino, -etto — «маленький, милый»: il cappello → il cappellino, la borsa → la borsetta, la casa → la casetta.",
+      "-one — «большой»: il libro → il librone, la borsa → il borsone (часто слово становится мужского рода). -accio — «плохой»: il tempo → il tempaccio, la parola → la parolaccia (ругательство).",
+      "Суффиксы подходят не ко всем словам, а некоторые слова с ними стали отдельными словами: il telefonino (мобильный), il panino, il fazzoletto. С прилагательными тоже: caro → carino (милый), bene → benino (неплохо)."
+    ],
+    "table": {
+      "head": ["Суффикс", "Смысл", "Пример"],
+      "rows": [
+        ["-ino / -ina", "маленький, милый", "il cappello → il cappellino"],
+        ["-etto / -etta", "маленький", "la borsa → la borsetta"],
+        ["-one", "большой", "il libro → il librone"],
+        ["-accio / -accia", "плохой", "il tempo → il tempaccio"],
+        ["-ino у прилагательных", "мило, слегка", "caro → carino"]
+      ]
+    },
+    "drills": [
+      {"q": "Ho comprato un ___ di lana per il bambino.", "a": "cappellino", "opts": ["cappellino", "cappellone", "cappellaccio", "cappellato"], "ru": "Я купил шерстяную шапочку для малыша.", "hint": "маленький"},
+      {"q": "Oggi piove e fa freddo: che ___!", "a": "tempaccio", "opts": ["tempaccio", "tempino", "tempone", "tempetto"], "ru": "Сегодня дождь и холодно: ну и погодка!", "hint": "плохой"},
+      {"q": "Questa ___ è perfetta per la sera.", "a": "borsetta", "opts": ["borsetta", "borsone", "borsaccia", "borsetto"], "ru": "Эта сумочка идеальна для вечера.", "hint": "маленькая, ж. р."},
+      {"q": "Per la palestra uso un ___ sportivo.", "a": "borsone", "opts": ["borsone", "borsetta", "borsaccia", "borsino"], "ru": "Для спортзала я беру большую спортивную сумку.", "hint": "большой"},
+      {"q": "Non dire ___ davanti ai bambini!", "a": "parolacce", "opts": ["parolacce", "paroline", "parolone", "parolette"], "ru": "Не ругайся при детях!", "hint": "«плохие слова»"},
+      {"q": "Che vestito ___! Ti sta benissimo.", "a": "carino", "opts": ["carino", "caraccio", "carone", "caretto"], "ru": "Какое милое платье! Тебе очень идёт.", "hint": "милый"}
+    ]
+  },
+  "words": [
+    {"it": "alla moda", "ru": "модный", "ex": "Si veste sempre alla moda.", "exRu": "Она всегда модно одевается."},
+    {"it": "fuori moda", "ru": "немодный", "ex": "Questa giacca è fuori moda.", "exRu": "Эта куртка вышла из моды."},
+    {"it": "la tendenza", "ru": "тенденция, тренд", "ex": "È la tendenza di quest'anno.", "exRu": "Это тренд этого года."},
+    {"it": "lo stilista", "ru": "модельер", "ex": "Armani è uno stilista famoso.", "exRu": "Армани — знаменитый модельер."},
+    {"it": "la sfilata", "ru": "показ мод", "ex": "La sfilata è a Milano.", "exRu": "Показ проходит в Милане."},
+    {"it": "la passerella", "ru": "подиум", "ex": "Le modelle sfilano in passerella.", "exRu": "Модели идут по подиуму."},
+    {"it": "il marchio", "ru": "бренд, марка", "ex": "È un marchio italiano.", "exRu": "Это итальянский бренд."},
+    {"it": "l'abbigliamento", "ru": "одежда (в целом)", "ex": "Lavoro in un negozio di abbigliamento.", "exRu": "Я работаю в магазине одежды."},
+    {"it": "il tessuto", "ru": "ткань", "ex": "Che tessuto è?", "exRu": "Что это за ткань?"},
+    {"it": "la seta", "ru": "шёлк", "ex": "La camicetta è di seta.", "exRu": "Блузка шёлковая."},
+    {"it": "il lino", "ru": "лён", "ex": "D'estate porto il lino.", "exRu": "Летом я ношу лён."},
+    {"it": "abbinare", "ru": "сочетать", "ex": "Come abbino questa gonna?", "exRu": "С чем сочетать эту юбку?"},
+    {"it": "l'abbinamento", "ru": "сочетание", "ex": "È un abbinamento perfetto.", "exRu": "Это идеальное сочетание."},
+    {"it": "casual", "ru": "повседневный", "ex": "Il venerdì l'ufficio è casual.", "exRu": "По пятницам в офисе повседневная одежда."},
+    {"it": "il sarto", "ru": "портной", "ex": "Porto i pantaloni dal sarto.", "exRu": "Отнесу брюки портному."},
+    {"it": "accorciare", "ru": "укоротить", "ex": "Bisogna accorciare le maniche.", "exRu": "Нужно укоротить рукава."},
+    {"it": "l'outlet", "ru": "аутлет", "ex": "Andiamo all'outlet a Serravalle.", "exRu": "Поедем в аутлет в Серравалле."},
+    {"it": "il fast fashion", "ru": "быстрая мода", "ex": "Il fast fashion inquina molto.", "exRu": "Быстрая мода сильно загрязняет природу."},
+    {"it": "l'usato", "ru": "секонд-хенд", "ex": "Compro spesso vestiti usati.", "exRu": "Я часто покупаю подержанную одежду."},
+    {"it": "vintage", "ru": "винтажный", "ex": "È una borsa vintage degli anni Settanta.", "exRu": "Это винтажная сумка семидесятых."},
+    {"it": "il look", "ru": "образ, стиль", "ex": "Ti piace il mio nuovo look?", "exRu": "Тебе нравится мой новый образ?"},
+    {"it": "l'eleganza", "ru": "элегантность", "ex": "Gli italiani amano l'eleganza.", "exRu": "Итальянцы любят элегантность."},
+    {"it": "trasandato", "ru": "неряшливый", "ex": "Non andare al colloquio trasandato!", "exRu": "Не иди на собеседование неряшливым!"},
+    {"it": "su misura", "ru": "на заказ (по меркам)", "ex": "L'abito è fatto su misura.", "exRu": "Костюм сшит на заказ."},
+    {"it": "la vetrina", "ru": "витрина", "ex": "Ho visto quel vestito in vetrina.", "exRu": "Я видел это платье в витрине."},
+    {"it": "il cappellino", "ru": "шапочка, кепка", "ex": "Metti il cappellino, c'è il sole!", "exRu": "Надень кепку, солнце!"},
+    {"it": "la borsetta", "ru": "сумочка", "ex": "Ha una borsetta rossa.", "exRu": "У неё красная сумочка."},
+    {"it": "la cerniera", "ru": "молния", "ex": "La cerniera è rotta.", "exRu": "Молния сломалась."}
+  ]
+}

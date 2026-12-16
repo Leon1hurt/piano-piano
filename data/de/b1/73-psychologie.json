@@ -1,0 +1,62 @@
+{
+  "id": "b1/73-psychologie",
+  "title": "Психология",
+  "titleDe": "Psychologie",
+  "emoji": "🧠",
+  "talk": {"role": "Dr. Vogel, психолог", "scene": "Ты пришёл на консультацию, потому что в последнее время много стресса.", "tasks": ["опиши, что чувствуешь: Angst, Erschöpfung, Unsicherheit", "сформулируй правила: Je mehr …, desto … / Je weniger …, desto …", "скажи, что тебе помогает справляться"]},
+  "grammar": {
+    "title": "Je mehr, desto besser — «чем …, тем …»",
+    "text": [
+      "je + сравнительная степень …, desto (или umso) + сравнительная степень … — «чем …, тем …»: Je mehr ich schlafe, desto besser fühle ich mich.",
+      "Порядок слов: после je — придаточное, глагол в конце; после desto — сразу глагол: Je älter man wird, desto ruhiger wird man.",
+      "Сравнительная степень: -er (schnell → schneller), часто с умлаутом (alt → älter, groß → größer). Особые: gut → besser, viel → mehr, gern → lieber."
+    ],
+    "table": {
+      "head": ["je … (глагол в конце)", "desto … (глагол сразу)"],
+      "rows": [
+        ["Je mehr ich lerne,", "desto mehr weiß ich."],
+        ["Je früher du schläfst,", "desto fitter bist du."],
+        ["Je älter man wird,", "desto ruhiger wird man."],
+        ["Je weniger Stress,", "desto besser."]
+      ]
+    },
+    "drills": [
+      {"q": "Je mehr ich schlafe, ___ besser fühle ich mich.", "a": "desto", "opts": ["desto", "je", "als", "wie"], "ru": "Чем больше я сплю, тем лучше себя чувствую.", "hint": "je …, …"},
+      {"q": "___ älter man wird, desto ruhiger wird man.", "a": "Je", "opts": ["Je", "Desto", "Als", "Wenn"], "ru": "Чем старше становишься, тем спокойнее.", "hint": "…, desto"},
+      {"q": "Je mehr du übst, desto ___ wirst du.", "a": "sicherer", "opts": ["sicherer", "sicher", "am sichersten", "sicherste"], "ru": "Чем больше тренируешься, тем увереннее становишься.", "hint": "сравнительная степень"},
+      {"q": "Je weniger Stress ich habe, desto ___ schlafe ich.", "a": "besser", "opts": ["besser", "gut", "guter", "am besten"], "ru": "Чем меньше у меня стресса, тем лучше я сплю.", "hint": "gut → …"},
+      {"q": "Je früher du ins Bett ___, desto fitter bist du morgen.", "a": "gehst", "opts": ["gehst", "gehen", "geht", "gegangen"], "ru": "Чем раньше ляжешь спать, тем бодрее будешь завтра.", "hint": "после je глагол в конце, du"},
+      {"q": "Je länger ich darüber nachdenke, desto weniger ___ ich es.", "a": "verstehe", "opts": ["verstehe", "verstanden", "verstehen", "versteht"], "ru": "Чем дольше я об этом думаю, тем меньше понимаю.", "hint": "после desto — глагол, ich"}
+    ]
+  },
+  "words": [
+    {"de": "die Psychologie", "ru": "психология", "ex": "Ich studiere Psychologie in Leipzig.", "exRu": "Я изучаю психологию в Лейпциге."},
+    {"de": "der Psychotherapeut", "ru": "психотерапевт", "ex": "Ich gehe jede Woche zum Psychotherapeuten.", "exRu": "Я хожу к психотерапевту каждую неделю."},
+    {"de": "die Sitzung", "ru": "сеанс; заседание", "ex": "Die Sitzung dauert fünfzig Minuten.", "exRu": "Сеанс длится пятьдесят минут."},
+    {"de": "die Depression", "ru": "депрессия", "ex": "Depression ist eine Krankheit.", "exRu": "Депрессия — это болезнь."},
+    {"de": "das Selbstwertgefühl", "ru": "самооценка", "ex": "Er hat ein geringes Selbstwertgefühl.", "exRu": "У него низкая самооценка."},
+    {"de": "das Selbstbewusstsein", "ru": "уверенность в себе", "ex": "Sport gibt mir Selbstbewusstsein.", "exRu": "Спорт даёт мне уверенность в себе."},
+    {"de": "die Unsicherheit", "ru": "неуверенность", "ex": "Die Unsicherheit blockiert mich.", "exRu": "Неуверенность меня сковывает."},
+    {"de": "die Phobie", "ru": "фобия", "ex": "Ich habe eine Phobie vor Spinnen.", "exRu": "У меня фобия пауков."},
+    {"de": "das Trauma", "ru": "травма (психологическая)", "ex": "Er hat das Trauma überwunden.", "exRu": "Он преодолел травму."},
+    {"de": "überwinden", "ru": "преодолевать", "ex": "Man kann seine Ängste überwinden.", "exRu": "Свои страхи можно преодолеть."},
+    {"de": "bewältigen", "ru": "справляться", "ex": "Wie bewältigst du den Stress?", "exRu": "Как ты справляешься со стрессом?"},
+    {"de": "der Burnout", "ru": "выгорание", "ex": "Nach drei Jahren hatte ich einen Burnout.", "exRu": "Через три года у меня было выгорание."},
+    {"de": "sich aussprechen", "ru": "выговориться", "ex": "Ich muss mich mal aussprechen.", "exRu": "Мне надо выговориться."},
+    {"de": "die Frustration", "ru": "разочарование, фрустрация", "ex": "Ich verstehe deine Frustration.", "exRu": "Я понимаю твоё разочарование."},
+    {"de": "frustriert", "ru": "раздосадованный", "ex": "Ich bin total frustriert.", "exRu": "Мне ужасно досадно."},
+    {"de": "die Dankbarkeit", "ru": "благодарность", "ex": "Ich schreibe ein Dankbarkeitstagebuch.", "exRu": "Я веду дневник благодарности."},
+    {"de": "die Achtsamkeit", "ru": "осознанность", "ex": "Meditation fördert die Achtsamkeit.", "exRu": "Медитация развивает осознанность."},
+    {"de": "achtsam", "ru": "внимательный, осознанный", "ex": "Sei achtsam mit dir selbst.", "exRu": "Будь внимателен к себе."},
+    {"de": "die Resilienz", "ru": "стойкость", "ex": "Resilienz kann man trainieren.", "exRu": "Стойкость можно тренировать."},
+    {"de": "das Gleichgewicht", "ru": "равновесие", "ex": "Ich suche ein Gleichgewicht zwischen Arbeit und Leben.", "exRu": "Я ищу баланс между работой и жизнью."},
+    {"de": "verdrängen", "ru": "вытеснять, подавлять", "ex": "Man sollte Gefühle nicht verdrängen.", "exRu": "Не стоит подавлять чувства."},
+    {"de": "ausdrücken", "ru": "выражать", "ex": "Es ist schwer, Gefühle auszudrücken.", "exRu": "Трудно выражать чувства."},
+    {"de": "positiv denken", "ru": "мыслить позитивно", "ex": "Versuch, positiv zu denken!", "exRu": "Постарайся мыслить позитивно!"},
+    {"de": "die Selbstfürsorge", "ru": "забота о себе", "ex": "Selbstfürsorge ist kein Egoismus.", "exRu": "Забота о себе — не эгоизм."},
+    {"de": "um Hilfe bitten", "ru": "просить о помощи", "ex": "Um Hilfe zu bitten ist keine Schwäche.", "exRu": "Просить о помощи — не слабость."},
+    {"de": "die Erschöpfung", "ru": "истощение", "ex": "Ich spüre eine große Erschöpfung.", "exRu": "Я чувствую сильное истощение."},
+    {"de": "die Stimmung", "ru": "настроение", "ex": "Heute ist meine Stimmung gut.", "exRu": "Сегодня у меня хорошее настроение."},
+    {"de": "die Einsamkeit", "ru": "одиночество", "ex": "Einsamkeit kann krank machen.", "exRu": "Одиночество может довести до болезни."}
+  ]
+}
