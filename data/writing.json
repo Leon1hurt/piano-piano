@@ -590,6 +590,307 @@
           ]
         }
       ]
+    },
+    {
+      "id": "write/b2-01-lettera-sindaco",
+      "level": "B2",
+      "after": "b2/84-citta-futuro",
+      "emoji": "🏙️",
+      "title": "Письмо мэру",
+      "task": "Напиши официальное письмо мэру своего города: опиши одну проблему (транспорт, зелень, жильё), объясни её последствия и предложи решение. Используй congiuntivo после è necessario che / bisognerebbe che.",
+      "plan": [
+        "Официальное обращение и цель письма",
+        "В чём проблема",
+        "Какие последствия для жителей",
+        "Твоё предложение",
+        "Официальное прощание"
+      ],
+      "phrases": [
+        {
+          "it": "Egregio Signor Sindaco,",
+          "ru": "Уважаемый господин мэр,"
+        },
+        {
+          "it": "Le scrivo per richiamare la Sua attenzione su…",
+          "ru": "Пишу Вам, чтобы обратить Ваше внимание на…"
+        },
+        {
+          "it": "Sarebbe opportuno che il Comune…",
+          "ru": "Было бы уместно, чтобы мэрия…"
+        },
+        {
+          "it": "In attesa di un Suo cortese riscontro, porgo distinti saluti.",
+          "ru": "В ожидании Вашего ответа, с уважением."
+        }
+      ],
+      "words": [
+        150,
+        250
+      ],
+      "check": [
+        {
+          "label": "Официальное обращение: Egregio, Gentile",
+          "any": [
+            "egregio",
+            "gentile",
+            "spettabile"
+          ]
+        },
+        {
+          "label": "Congiuntivo: sia, venga, possano, faccia…",
+          "any": [
+            "sia",
+            "siano",
+            "venga",
+            "vengano",
+            "possa",
+            "possano",
+            "faccia",
+            "facciano",
+            "abbia"
+          ]
+        },
+        {
+          "label": "Последствия: di conseguenza, perciò, il che",
+          "any": [
+            "di conseguenza",
+            "percio",
+            "il che",
+            "per cui",
+            "quindi"
+          ]
+        },
+        {
+          "label": "Официальное прощание: distinti saluti, cordiali saluti",
+          "any": [
+            "distinti saluti",
+            "cordiali saluti",
+            "in attesa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b2-02-recensione-film",
+      "level": "B2",
+      "after": "b2/80-cinema-libri",
+      "emoji": "🎬",
+      "title": "Рецензия на фильм или книгу",
+      "task": "Напиши рецензию на фильм или книгу, которые тебя впечатлили: о чём сюжет (без спойлеров!), что получилось, что нет и кому ты их советуешь.",
+      "plan": [
+        "Название, автор или режиссёр, жанр",
+        "Коротко о сюжете",
+        "Сильные стороны",
+        "Слабые стороны",
+        "Кому советуешь и почему"
+      ],
+      "phrases": [
+        {
+          "it": "Il film racconta la storia di…",
+          "ru": "Фильм рассказывает историю…"
+        },
+        {
+          "it": "Ciò che mi ha colpito di più è…",
+          "ru": "Больше всего меня поразило…"
+        },
+        {
+          "it": "Peccato che…",
+          "ru": "Жаль, что…"
+        },
+        {
+          "it": "Lo consiglierei a chi…",
+          "ru": "Я бы посоветовал его тем, кто…"
+        }
+      ],
+      "words": [
+        150,
+        250
+      ],
+      "check": [
+        {
+          "label": "О сюжете: racconta, la trama, il protagonista",
+          "any": [
+            "racconta",
+            "trama",
+            "protagonista",
+            "personaggio",
+            "ambientato"
+          ]
+        },
+        {
+          "label": "Оценка: mi ha colpito, peccato che, purtroppo",
+          "any": [
+            "mi ha colpito",
+            "peccato che",
+            "purtroppo",
+            "deludente",
+            "riuscito"
+          ]
+        },
+        {
+          "label": "Совет: consiglierei, consiglio, vale la pena",
+          "any": [
+            "consiglierei",
+            "consiglio",
+            "vale la pena",
+            "da non perdere"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b2-03-saggio-pro-contro",
+      "level": "B2",
+      "after": "b2/92-benessere-digitale",
+      "emoji": "⚖️",
+      "title": "Эссе «за и против»",
+      "task": "Напиши эссе: «Социальные сети приносят больше пользы, чем вреда?» Приведи доводы за и против и сделай собственный вывод.",
+      "plan": [
+        "Введение: почему тема важна",
+        "Доводы «за»",
+        "Доводы «против»",
+        "Твоё мнение и вывод"
+      ],
+      "phrases": [
+        {
+          "it": "Al giorno d'oggi…",
+          "ru": "В наши дни…"
+        },
+        {
+          "it": "Da un lato… dall'altro…",
+          "ru": "С одной стороны… с другой…"
+        },
+        {
+          "it": "Bisogna tuttavia considerare che…",
+          "ru": "Однако нужно учитывать, что…"
+        },
+        {
+          "it": "In conclusione, ritengo che…",
+          "ru": "В заключение, я считаю, что…"
+        }
+      ],
+      "words": [
+        180,
+        280
+      ],
+      "check": [
+        {
+          "label": "Две стороны: da un lato, dall'altro, d'altra parte",
+          "any": [
+            "da un lato",
+            "dall'altro",
+            "d'altra parte",
+            "mentre"
+          ]
+        },
+        {
+          "label": "Связки: innanzitutto, inoltre, tuttavia, pertanto",
+          "any": [
+            "innanzitutto",
+            "inoltre",
+            "tuttavia",
+            "pertanto",
+            "infatti",
+            "eppure"
+          ]
+        },
+        {
+          "label": "Мнение + congiuntivo: ritengo che, credo che, è vero che",
+          "any": [
+            "ritengo che",
+            "credo che",
+            "penso che",
+            "a mio avviso",
+            "secondo me"
+          ]
+        },
+        {
+          "label": "Вывод: in conclusione, per concludere",
+          "any": [
+            "in conclusione",
+            "per concludere",
+            "insomma",
+            "in sintesi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b2-04-lettera-motivazionale",
+      "level": "B2",
+      "after": "b2/75-carriera",
+      "emoji": "💼",
+      "title": "Мотивационное письмо",
+      "task": "Напиши мотивационное письмо на работу или стажировку в Италии: почему тебя интересует это место, какой у тебя опыт и чем ты можешь быть полезен.",
+      "plan": [
+        "Обращение и на какую должность",
+        "Почему именно эта компания",
+        "Твой опыт и навыки",
+        "Чем ты будешь полезен",
+        "Просьба о собеседовании и прощание"
+      ],
+      "phrases": [
+        {
+          "it": "Con la presente desidero candidarmi per…",
+          "ru": "Настоящим хочу предложить свою кандидатуру на…"
+        },
+        {
+          "it": "Ho maturato esperienza nel campo di…",
+          "ru": "У меня есть опыт в области…"
+        },
+        {
+          "it": "Sarei lieto di poter contribuire…",
+          "ru": "Я был бы рад внести вклад…"
+        },
+        {
+          "it": "Resto a disposizione per un colloquio.",
+          "ru": "Готов прийти на собеседование."
+        }
+      ],
+      "words": [
+        150,
+        250
+      ],
+      "check": [
+        {
+          "label": "Должность: candidarmi, posizione, tirocinio",
+          "any": [
+            "candidarmi",
+            "candidatura",
+            "posizione",
+            "tirocinio",
+            "annuncio"
+          ]
+        },
+        {
+          "label": "Опыт: ho lavorato, ho maturato, esperienza",
+          "any": [
+            "ho lavorato",
+            "ho maturato",
+            "esperienza",
+            "competenze",
+            "mi sono occupato"
+          ]
+        },
+        {
+          "label": "Вежливое условное: sarei lieto, vorrei, potrei",
+          "any": [
+            "sarei",
+            "vorrei",
+            "potrei",
+            "mi piacerebbe"
+          ]
+        },
+        {
+          "label": "Собеседование: colloquio, a disposizione",
+          "any": [
+            "colloquio",
+            "a disposizione",
+            "distinti saluti",
+            "cordiali saluti"
+          ]
+        }
+      ]
     }
   ]
 }

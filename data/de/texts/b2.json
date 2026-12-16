@@ -1,0 +1,1098 @@
+{
+ "level": "B2",
+ "texts": [
+  {
+   "id": "text/b2-01-seedorf",
+   "title": "Деревня и миллион гостей",
+   "titleDe": "Ein Dorf und eine Million Gäste",
+   "emoji": "🏔️",
+   "after": "b2/83-tourismus",
+   "paragraphs": [
+    [
+     {
+      "de": "Seedorf ist ein kleines Dorf in den Alpen mit nur siebenhundert Einwohnern.",
+      "ru": "Зеедорф — маленькая альпийская деревня, где живёт всего семьсот человек."
+     },
+     {
+      "de": "Seit hier ein Film gedreht wurde, kommen jedes Jahr fast eine Million Touristen.",
+      "ru": "С тех пор как здесь сняли фильм, каждый год приезжает почти миллион туристов."
+     }
+    ],
+    [
+     {
+      "de": "An manchen Tagen stehen zwanzig Busse auf dem Parkplatz, und die engen Gassen sind völlig überlaufen.",
+      "ru": "В некоторые дни на парковке стоят двадцать автобусов, а узкие улочки забиты людьми."
+     },
+     {
+      "de": "Viele Besucher benehmen sich, als ob das Dorf ein Freizeitpark wäre: Sie fotografieren durch die Fenster und laufen durch private Gärten.",
+      "ru": "Многие гости ведут себя так, будто деревня — парк развлечений: фотографируют через окна и ходят по частным садам."
+     }
+    ],
+    [
+     {
+      "de": "Die Einheimischen sind geteilter Meinung.",
+      "ru": "Мнения местных разделились."
+     },
+     {
+      "de": "Der Bäcker freut sich über den Umsatz, die Lehrerin Maria hingegen sagt: «Hätten wir das nur früher geahnt! Inzwischen fühle ich mich in meinem eigenen Dorf fremd.»",
+      "ru": "Пекарь рад выручке, а учительница Мария говорит: «Если бы мы только знали это раньше! Теперь я чувствую себя чужой в собственной деревне»."
+     }
+    ],
+    [
+     {
+      "de": "Jetzt hat der Gemeinderat neue Regeln beschlossen: weniger Busse, eine Kurtaxe für Tagestouristen und Schilder in mehreren Sprachen.",
+      "ru": "Теперь совет общины принял новые правила: меньше автобусов, сбор с однодневных туристов и таблички на нескольких языках."
+     },
+     {
+      "de": "Ob das reicht, weiß niemand.",
+      "ru": "Хватит ли этого, не знает никто."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Почему в деревню приезжает столько туристов?",
+     "opts": [
+      "Здесь сняли фильм",
+      "Здесь лучшие лыжные склоны",
+      "Здесь дешёвые гостиницы"
+     ]
+    },
+    {
+     "q": "Как ведут себя многие гости?",
+     "opts": [
+      "Как будто деревня — парк развлечений",
+      "Очень тихо и вежливо",
+      "Остаются на неделю"
+     ]
+    },
+    {
+     "q": "Что чувствует учительница Мария?",
+     "opts": [
+      "Что она чужая в собственной деревне",
+      "Радость от выручки",
+      "Гордость за фильм"
+     ]
+    },
+    {
+     "q": "Какие правила приняла община?",
+     "opts": [
+      "Меньше автобусов и сбор с однодневных туристов",
+      "Полный запрет туристов",
+      "Бесплатные парковки"
+     ]
+    }
+   ],
+   "gloss": {
+    "seedorf": {
+     "ru": "Зеедорф (название деревни)"
+    },
+    "siebenhundert": {
+     "ru": "семьсот"
+    },
+    "einwohnern": {
+     "l": "der Einwohner",
+     "ru": "житель",
+     "f": "Dativ мн. ч."
+    },
+    "film": {
+     "l": "der Film",
+     "ru": "фильм"
+    },
+    "gedreht": {
+     "l": "drehen",
+     "ru": "снимать (фильм)",
+     "f": "gedreht wurde — был снят"
+    },
+    "wurde": {
+     "l": "werden",
+     "ru": "становиться; (пассив) был …-н",
+     "f": "wurde renoviert — отремонтировали"
+    },
+    "jedes": {
+     "l": "jeder",
+     "ru": "каждый",
+     "f": "ср. р.: jedes Jahr — каждый год"
+    },
+    "fast": {
+     "ru": "почти"
+    },
+    "touristen": {
+     "l": "der Tourist",
+     "ru": "турист",
+     "f": "мн. ч."
+    },
+    "manchen": {
+     "l": "mancher",
+     "ru": "некоторый",
+     "f": "an manchen Tagen — в некоторые дни"
+    },
+    "stehen": {
+     "ru": "стоять"
+    },
+    "busse": {
+     "l": "der Bus",
+     "ru": "автобус",
+     "f": "мн. ч."
+    },
+    "parkplatz": {
+     "l": "der Parkplatz",
+     "ru": "парковка"
+    },
+    "engen": {
+     "l": "eng",
+     "ru": "узкий"
+    },
+    "gassen": {
+     "l": "die Gasse",
+     "ru": "переулок, улочка",
+     "f": "мн. ч."
+    },
+    "völlig": {
+     "ru": "полностью, совершенно"
+    },
+    "überlaufen": {
+     "ru": "переполненный (туристами)"
+    },
+    "besucher": {
+     "l": "der Besucher",
+     "ru": "посетитель",
+     "f": "мн. ч. тоже Besucher"
+    },
+    "benehmen": {
+     "l": "sich benehmen",
+     "ru": "вести себя"
+    },
+    "ob": {
+     "ru": "ли"
+    },
+    "freizeitpark": {
+     "l": "der Freizeitpark",
+     "ru": "парк развлечений"
+    },
+    "fotografieren": {
+     "ru": "фотографировать"
+    },
+    "laufen": {
+     "ru": "бегать; идти пешком"
+    },
+    "private": {
+     "l": "privat",
+     "ru": "частный"
+    },
+    "gärten": {
+     "l": "der Garten",
+     "ru": "сад",
+     "f": "мн. ч."
+    },
+    "einheimischen": {
+     "l": "die Einheimischen",
+     "ru": "местные жители"
+    },
+    "geteilter": {
+     "l": "geteilt",
+     "ru": "разделённый",
+     "f": "geteilter Meinung sein — расходиться во мнениях"
+    },
+    "meinung": {
+     "l": "die Meinung",
+     "ru": "мнение"
+    },
+    "bäcker": {
+     "l": "der Bäcker",
+     "ru": "пекарь"
+    },
+    "umsatz": {
+     "l": "der Umsatz",
+     "ru": "оборот, выручка"
+    },
+    "maria": {
+     "ru": "Мария (имя)"
+    },
+    "hingegen": {
+     "ru": "напротив, а вот"
+    },
+    "hätten": {
+     "l": "haben",
+     "ru": "иметь",
+     "f": "hätten … sollen — следовало бы"
+    },
+    "früher": {
+     "ru": "раньше"
+    },
+    "geahnt": {
+     "l": "ahnen",
+     "ru": "предчувствовать, догадываться",
+     "f": "hätten wir das geahnt — если бы мы знали"
+    },
+    "inzwischen": {
+     "ru": "тем временем, теперь уже"
+    },
+    "eigenen": {
+     "l": "eigen",
+     "ru": "собственный"
+    },
+    "fremd": {
+     "ru": "чужой"
+    },
+    "gemeinderat": {
+     "l": "der Gemeinderat",
+     "ru": "совет общины"
+    },
+    "regeln": {
+     "l": "die Regel",
+     "ru": "правило",
+     "f": "мн. ч."
+    },
+    "beschlossen": {
+     "l": "beschließen",
+     "ru": "решить",
+     "f": "hat beschlossen — решил"
+    },
+    "weniger": {
+     "l": "wenig",
+     "ru": "меньше"
+    },
+    "kurtaxe": {
+     "l": "die Kurtaxe",
+     "ru": "курортный сбор"
+    },
+    "tagestouristen": {
+     "l": "der Tagestourist",
+     "ru": "однодневный турист",
+     "f": "мн. ч."
+    },
+    "schilder": {
+     "l": "das Schild",
+     "ru": "табличка, вывеска",
+     "f": "мн. ч."
+    },
+    "mehreren": {
+     "l": "mehrere",
+     "ru": "несколько",
+     "f": "Dativ"
+    },
+    "reicht": {
+     "l": "reichen",
+     "ru": "хватать",
+     "f": "хватает"
+    },
+    "weiß": {
+     "ru": "белый"
+    },
+    "niemand": {
+     "ru": "никто"
+    }
+   }
+  },
+  {
+   "id": "text/b2-02-wolf",
+   "title": "Волк, которого не было",
+   "titleDe": "Der Wolf, der keiner war",
+   "emoji": "🐺",
+   "after": "b2/87-fake-news",
+   "paragraphs": [
+    [
+     {
+      "de": "An einem Montagmorgen tauchte in der Elterngruppe einer Grundschule in Brandenburg eine beunruhigende Nachricht auf.",
+      "ru": "В понедельник утром в родительском чате одной начальной школы в Бранденбурге появилось тревожное сообщение."
+     },
+     {
+      "de": "Ein Wolf sei auf dem Schulhof gesehen worden, hieß es, dazu gab es ein unscharfes Foto.",
+      "ru": "Будто бы во дворе школы видели волка, — говорилось там, — и к этому прилагалось размытое фото."
+     }
+    ],
+    [
+     {
+      "de": "Innerhalb weniger Stunden wurde die Nachricht hundertfach geteilt.",
+      "ru": "За несколько часов сообщением поделились сотни раз."
+     },
+     {
+      "de": "Manche Eltern ließen ihre Kinder zu Hause, andere riefen die Polizei an.",
+      "ru": "Одни родители оставили детей дома, другие позвонили в полицию."
+     }
+    ],
+    [
+     {
+      "de": "Eine Reporterin der Lokalzeitung fragte sich, wer das Foto gemacht hatte und wo.",
+      "ru": "Репортёр местной газеты задалась вопросом, кто и где сделал это фото."
+     },
+     {
+      "de": "Nach einer kurzen Bildersuche war klar: Das Bild stammte aus Rumänien und war schon Jahre alt.",
+      "ru": "После короткого поиска по картинкам стало ясно: снимок из Румынии, и ему уже много лет."
+     }
+    ],
+    [
+     {
+      "de": "Trotz des Dementis der Schulleitung glaubten viele weiter an die Geschichte.",
+      "ru": "Несмотря на опровержение руководства школы, многие продолжали верить этой истории."
+     },
+     {
+      "de": "«Eine erschreckende Nachricht zu glauben ist leichter, als sie zu überprüfen», schrieb die Reporterin in ihrem Artikel.",
+      "ru": "«Поверить страшной новости проще, чем её проверить», — написала репортёр в своей статье."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Что говорилось в сообщении?",
+     "opts": [
+      "Будто во дворе школы видели волка",
+      "Школу закрыли на ремонт",
+      "В деревне потерялся ребёнок"
+     ]
+    },
+    {
+     "q": "Как отреагировали некоторые родители?",
+     "opts": [
+      "Оставили детей дома",
+      "Пошли искать волка",
+      "Удалили сообщение"
+     ]
+    },
+    {
+     "q": "Что выяснила репортёр?",
+     "opts": [
+      "Фото из Румынии, и ему много лет",
+      "Фото сделал директор",
+      "Волка видели в соседней деревне"
+     ]
+    },
+    {
+     "q": "Какой вывод делает репортёр?",
+     "opts": [
+      "Поверить страшной новости проще, чем проверить",
+      "Соцсети нужно запретить",
+      "Волки опасны для детей"
+     ]
+    }
+   ],
+   "gloss": {
+    "montagmorgen": {
+     "l": "der Montagmorgen",
+     "ru": "утро понедельника"
+    },
+    "tauchte": {
+     "l": "auftauchen",
+     "ru": "появиться",
+     "f": "tauchte … auf — появилось"
+    },
+    "elterngruppe": {
+     "l": "die Elterngruppe",
+     "ru": "родительский чат"
+    },
+    "grundschule": {
+     "l": "die Grundschule",
+     "ru": "начальная школа"
+    },
+    "brandenburg": {
+     "ru": "Бранденбург (земля Германии)"
+    },
+    "beunruhigende": {
+     "l": "beunruhigend",
+     "ru": "тревожный"
+    },
+    "wolf": {
+     "l": "der Wolf",
+     "ru": "волк"
+    },
+    "sei": {
+     "l": "sein",
+     "ru": "быть",
+     "f": "Konjunktiv I: sei gesehen worden — якобы был замечен"
+    },
+    "schulhof": {
+     "l": "der Schulhof",
+     "ru": "школьный двор"
+    },
+    "gesehen": {
+     "l": "sehen",
+     "ru": "видеть",
+     "f": "Partizip II"
+    },
+    "worden": {
+     "l": "werden",
+     "ru": "форма werden в пассиве",
+     "f": "gesehen worden — был замечен"
+    },
+    "hieß": {
+     "l": "heißen",
+     "ru": "говориться",
+     "f": "es hieß — говорилось"
+    },
+    "dazu": {
+     "ru": "к тому же, к этому"
+    },
+    "gab": {
+     "l": "geben",
+     "ru": "давать",
+     "f": "es gab — было, имелось (Präteritum)"
+    },
+    "unscharfes": {
+     "l": "unscharf",
+     "ru": "размытый, нечёткий"
+    },
+    "foto": {
+     "l": "das Foto",
+     "ru": "фотография"
+    },
+    "weniger": {
+     "l": "wenig",
+     "ru": "меньше"
+    },
+    "wurde": {
+     "l": "werden",
+     "ru": "становиться; (пассив) был …-н",
+     "f": "wurde renoviert — отремонтировали"
+    },
+    "hundertfach": {
+     "ru": "сотни раз"
+    },
+    "geteilt": {
+     "l": "teilen",
+     "ru": "делиться, расшаривать",
+     "f": "wurde geteilt — им поделились"
+    },
+    "manche": {
+     "l": "mancher",
+     "ru": "некоторые"
+    },
+    "ließen": {
+     "l": "lassen",
+     "ru": "оставлять",
+     "f": "Präteritum: ließen zu Hause — оставили дома"
+    },
+    "andere": {
+     "l": "ander-",
+     "ru": "другой"
+    },
+    "riefen": {
+     "l": "anrufen",
+     "ru": "звонить",
+     "f": "riefen … an — позвонили"
+    },
+    "polizei": {
+     "l": "die Polizei",
+     "ru": "полиция"
+    },
+    "reporterin": {
+     "l": "die Reporterin",
+     "ru": "репортёр (женщина)"
+    },
+    "lokalzeitung": {
+     "l": "die Lokalzeitung",
+     "ru": "местная газета"
+    },
+    "fragte": {
+     "l": "fragen",
+     "ru": "спрашивать",
+     "f": "fragte sich — задалась вопросом"
+    },
+    "wer": {
+     "ru": "кто"
+    },
+    "kurzen": {
+     "l": "kurz",
+     "ru": "короткий"
+    },
+    "bildersuche": {
+     "l": "die Bildersuche",
+     "ru": "поиск по картинкам"
+    },
+    "klar": {
+     "ru": "конечно; ясно"
+    },
+    "stammte": {
+     "l": "stammen",
+     "ru": "происходить",
+     "f": "stammte aus — был из"
+    },
+    "rumänien": {
+     "ru": "Румыния"
+    },
+    "trotz": {
+     "l": "trotz",
+     "ru": "несмотря на",
+     "f": "+ Genitiv"
+    },
+    "des": {
+     "l": "der",
+     "ru": "артикль Genitiv"
+    },
+    "dementis": {
+     "l": "das Dementi",
+     "ru": "опровержение",
+     "f": "Genitiv"
+    },
+    "schulleitung": {
+     "l": "die Schulleitung",
+     "ru": "руководство школы"
+    },
+    "glaubten": {
+     "l": "glauben",
+     "ru": "верить",
+     "f": "Präteritum: верили"
+    },
+    "weiter": {
+     "ru": "дальше, по-прежнему"
+    },
+    "geschichte": {
+     "l": "die Geschichte",
+     "ru": "история; рассказ"
+    },
+    "erschreckende": {
+     "l": "erschreckend",
+     "ru": "пугающий, страшный"
+    },
+    "glauben": {
+     "ru": "верить; думать"
+    },
+    "leichter": {
+     "l": "leicht",
+     "ru": "легче"
+    },
+    "überprüfen": {
+     "ru": "проверять"
+    },
+    "schrieb": {
+     "l": "schreiben",
+     "ru": "писать",
+     "f": "Präteritum: написала"
+    },
+    "ihrem": {
+     "l": "ihr",
+     "ru": "её",
+     "f": "Dativ"
+    },
+    "artikel": {
+     "l": "der Artikel",
+     "ru": "статья"
+    }
+   }
+  },
+  {
+   "id": "text/b2-03-patchwork",
+   "title": "Большая сложная семья",
+   "titleDe": "Meine Patchworkfamilie",
+   "emoji": "👨‍👩‍👧‍👦",
+   "after": "b2/85-familie-heute",
+   "paragraphs": [
+    [
+     {
+      "de": "Lena ist vierzehn und hat, wie sie selbst sagt, «eine ziemlich komplizierte Familie».",
+      "ru": "Лене четырнадцать, и у неё, как она сама говорит, «довольно сложная семья»."
+     },
+     {
+      "de": "Ihre Eltern haben sich getrennt, als sie sechs war, und seitdem wohnt sie eine Woche bei der Mutter und eine Woche beim Vater.",
+      "ru": "Её родители расстались, когда ей было шесть, и с тех пор она живёт неделю у мамы и неделю у папы."
+     }
+    ],
+    [
+     {
+      "de": "Der Vater hat wieder geheiratet, und seine neue Frau Anna hatte schon zwei Söhne.",
+      "ru": "Папа снова женился, и у его новой жены Анны уже было двое сыновей."
+     },
+     {
+      "de": "«Am Anfang war ich halt auf alle sauer, vor allem auf Anna», gibt Lena zu.",
+      "ru": "«Сначала я, ну, злилась на всех, особенно на Анну», — признаётся Лена."
+     }
+    ],
+    [
+     {
+      "de": "Mit der Zeit hat sie verstanden, dass Anna ihr die Mutter nicht ersetzen wollte.",
+      "ru": "Со временем она поняла, что Анна не хотела заменить ей маму."
+     },
+     {
+      "de": "Heute sind ihre Stiefbrüder ihre besten Freunde, und zusammen kommen sie auch ohne Eltern gut zurecht.",
+      "ru": "Сегодня сводные братья — её лучшие друзья, и вместе они хорошо справляются даже без родителей."
+     }
+    ],
+    [
+     {
+      "de": "Geburtstage und Weihnachten zu organisieren ist allerdings eine echte Herausforderung.",
+      "ru": "Правда, устроить дни рождения и Рождество — настоящее испытание."
+     },
+     {
+      "de": "«Aber je mehr wir sind, desto mehr Geschenke bekomme ich!», sagt Lena und lacht.",
+      "ru": "«Зато чем нас больше, тем больше подарков я получаю!» — смеётся Лена."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Как живёт Лена после развода родителей?",
+     "opts": [
+      "Неделю у мамы, неделю у папы",
+      "Только у папы",
+      "У бабушки"
+     ]
+    },
+    {
+     "q": "На кого Лена сначала злилась больше всего?",
+     "opts": [
+      "На Анну",
+      "На сводных братьев",
+      "На маму"
+     ]
+    },
+    {
+     "q": "Кем стали для неё сводные братья?",
+     "opts": [
+      "Лучшими друзьями",
+      "Соперниками",
+      "Чужими людьми"
+     ]
+    },
+    {
+     "q": "Что трудно организовать в такой семье?",
+     "opts": [
+      "Дни рождения и Рождество",
+      "Отпуск на море",
+      "Дорогу в школу"
+     ]
+    }
+   ],
+   "gloss": {
+    "lena": {
+     "ru": "Лена (имя)"
+    },
+    "ziemlich": {
+     "ru": "довольно"
+    },
+    "komplizierte": {
+     "l": "kompliziert",
+     "ru": "сложный"
+    },
+    "getrennt": {
+     "ru": "раздельно"
+    },
+    "seitdem": {
+     "ru": "с тех пор"
+    },
+    "beim": {
+     "ru": "при, у, на",
+     "f": "bei + dem"
+    },
+    "geheiratet": {
+     "l": "heiraten",
+     "ru": "жениться, выйти замуж",
+     "f": "hat geheiratet — женился"
+    },
+    "anna": {
+     "ru": "Анна (имя)"
+    },
+    "söhne": {
+     "l": "der Sohn",
+     "ru": "сын",
+     "f": "мн. ч."
+    },
+    "halt": {
+     "l": "halt",
+     "ru": "ну, уж (частица)",
+     "f": "так уж было"
+    },
+    "sauer": {
+     "ru": "кислый"
+    },
+    "allem": {
+     "l": "alles",
+     "ru": "всё",
+     "f": "vor allem — особенно"
+    },
+    "zeit": {
+     "l": "die Zeit",
+     "ru": "время"
+    },
+    "verstanden": {
+     "l": "verstehen",
+     "ru": "понять",
+     "f": "hat verstanden — поняла"
+    },
+    "ersetzen": {
+     "ru": "заменять"
+    },
+    "wollte": {
+     "l": "wollen",
+     "ru": "хотеть",
+     "f": "Präteritum: хотела"
+    },
+    "stiefbrüder": {
+     "l": "der Stiefbruder",
+     "ru": "сводный брат",
+     "f": "мн. ч."
+    },
+    "besten": {
+     "l": "gut → best-",
+     "ru": "лучший"
+    },
+    "zurecht": {
+     "l": "zurechtkommen",
+     "ru": "справляться",
+     "f": "kommen gut zurecht — хорошо справляются"
+    },
+    "geburtstage": {
+     "l": "der Geburtstag",
+     "ru": "день рождения",
+     "f": "мн. ч."
+    },
+    "weihnachten": {
+     "ru": "Рождество"
+    },
+    "organisieren": {
+     "ru": "организовать"
+    },
+    "allerdings": {
+     "ru": "однако"
+    },
+    "echte": {
+     "l": "echt",
+     "ru": "настоящий"
+    },
+    "herausforderung": {
+     "l": "die Herausforderung",
+     "ru": "испытание, вызов"
+    },
+    "je": {
+     "ru": "когда-либо; чем (je … desto)"
+    },
+    "mehr": {
+     "ru": "больше"
+    },
+    "desto": {
+     "ru": "тем (je … desto — чем … тем)"
+    },
+    "geschenke": {
+     "l": "das Geschenk",
+     "ru": "подарок",
+     "f": "мн. ч."
+    },
+    "bekomme": {
+     "l": "bekommen",
+     "ru": "получать",
+     "f": "получаю"
+    },
+    "lacht": {
+     "l": "lachen",
+     "ru": "смеяться",
+     "f": "смеётся"
+    }
+   }
+  },
+  {
+   "id": "text/b2-04-handyverbot",
+   "title": "Телефоны на уроке: да или нет?",
+   "titleDe": "Handys im Unterricht: ja oder nein?",
+   "emoji": "📱",
+   "after": "b2/98-argumentieren",
+   "paragraphs": [
+    [
+     {
+      "de": "Seit diesem Schuljahr sind Smartphones an vielen Schulen während des Unterrichts verboten.",
+      "ru": "С этого учебного года во многих школах смартфоны на уроках запрещены."
+     },
+     {
+      "de": "Die Entscheidung hat eine hitzige Debatte zwischen Lehrkräften, Eltern und Schülern ausgelöst.",
+      "ru": "Это решение вызвало жаркие споры между учителями, родителями и учениками."
+     }
+    ],
+    [
+     {
+      "de": "Zunächst betonen die Befürworter des Verbots, dass das Handy ablenkt: Eine einzige Benachrichtigung genügt, um die Konzentration zu verlieren.",
+      "ru": "Прежде всего сторонники запрета подчёркивают, что телефон отвлекает: одного уведомления хватает, чтобы потерять концентрацию."
+     },
+     {
+      "de": "Außerdem zeigen einige Studien, dass Schüler ohne Handy bessere Noten bekommen.",
+      "ru": "Кроме того, некоторые исследования показывают, что ученики без телефона получают лучшие оценки."
+     }
+    ],
+    [
+     {
+      "de": "Die Gegner hingegen sind der Ansicht, dass die Schule den bewussten Umgang mit Technik lehren sollte, anstatt sie zu verbieten.",
+      "ru": "Противники же считают, что школа должна учить осознанно обращаться с техникой, а не запрещать её."
+     },
+     {
+      "de": "Etwas zu verbieten sei einfacher, als zu erziehen, sagen sie.",
+      "ru": "Запретить что-то проще, чем воспитывать, — говорят они."
+     }
+    ],
+    [
+     {
+      "de": "Meiner Meinung nach haben beide Seiten teilweise recht.",
+      "ru": "По-моему, обе стороны отчасти правы."
+     },
+     {
+      "de": "Folglich halte ich einen Kompromiss für die beste Lösung: keine Handys im Unterricht, aber einige Stunden pro Woche für Medienbildung.",
+      "ru": "Поэтому я считаю лучшим решением компромисс: никаких телефонов на уроках, но несколько часов в неделю на медиаграмотность."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Что запрещено с этого учебного года?",
+     "opts": [
+      "Смартфоны на уроках",
+      "Приносить телефон в школу",
+      "Компьютеры в классе"
+     ]
+    },
+    {
+     "q": "Какой довод у сторонников запрета?",
+     "opts": [
+      "Телефон отвлекает",
+      "Телефоны дорогие",
+      "Родители против"
+     ]
+    },
+    {
+     "q": "Что предлагают противники запрета?",
+     "opts": [
+      "Учить осознанно обращаться с техникой",
+      "Разрешить телефоны везде",
+      "Отменить уроки информатики"
+     ]
+    },
+    {
+     "q": "Какое решение предлагает автор?",
+     "opts": [
+      "Компромисс: без телефонов на уроках, но с медиаграмотностью",
+      "Полный запрет",
+      "Полная свобода"
+     ]
+    }
+   ],
+   "gloss": {
+    "diesem": {
+     "l": "dieser",
+     "ru": "этот",
+     "f": "Dativ"
+    },
+    "schuljahr": {
+     "l": "das Schuljahr",
+     "ru": "учебный год"
+    },
+    "smartphones": {
+     "l": "das Smartphone",
+     "ru": "смартфон",
+     "f": "мн. ч."
+    },
+    "schulen": {
+     "l": "die Schule",
+     "ru": "школа",
+     "f": "мн. ч."
+    },
+    "während": {
+     "l": "während",
+     "ru": "во время",
+     "f": "+ Genitiv"
+    },
+    "des": {
+     "l": "der",
+     "ru": "артикль Genitiv"
+    },
+    "unterrichts": {
+     "l": "der Unterricht",
+     "ru": "урок, занятия",
+     "f": "Genitiv"
+    },
+    "verboten": {
+     "ru": "запрещено"
+    },
+    "entscheidung": {
+     "l": "die Entscheidung",
+     "ru": "решение"
+    },
+    "hitzige": {
+     "l": "hitzig",
+     "ru": "жаркий, горячий"
+    },
+    "debatte": {
+     "l": "die Debatte",
+     "ru": "спор, дебаты"
+    },
+    "zwischen": {
+     "ru": "между"
+    },
+    "lehrkräften": {
+     "l": "die Lehrkraft",
+     "ru": "учитель",
+     "f": "мн. ч., Dativ"
+    },
+    "schülern": {
+     "l": "der Schüler",
+     "ru": "ученик",
+     "f": "мн. ч., Dativ"
+    },
+    "ausgelöst": {
+     "l": "auslösen",
+     "ru": "вызвать",
+     "f": "hat ausgelöst — вызвало"
+    },
+    "zunächst": {
+     "ru": "прежде всего, сначала"
+    },
+    "betonen": {
+     "ru": "подчёркивать"
+    },
+    "befürworter": {
+     "l": "der Befürworter",
+     "ru": "сторонник"
+    },
+    "verbots": {
+     "l": "das Verbot",
+     "ru": "запрет",
+     "f": "Genitiv"
+    },
+    "ablenkt": {
+     "l": "ablenken",
+     "ru": "отвлекать",
+     "f": "отвлекает"
+    },
+    "einzige": {
+     "l": "einzig",
+     "ru": "единственный"
+    },
+    "benachrichtigung": {
+     "l": "die Benachrichtigung",
+     "ru": "уведомление"
+    },
+    "genügt": {
+     "l": "genügen",
+     "ru": "хватать",
+     "f": "хватает"
+    },
+    "konzentration": {
+     "l": "die Konzentration",
+     "ru": "концентрация"
+    },
+    "verlieren": {
+     "ru": "терять"
+    },
+    "außerdem": {
+     "ru": "кроме того"
+    },
+    "zeigen": {
+     "ru": "показывать"
+    },
+    "einige": {
+     "l": "einig-",
+     "ru": "некоторые"
+    },
+    "studien": {
+     "l": "die Studie",
+     "ru": "исследование",
+     "f": "мн. ч."
+    },
+    "schüler": {
+     "l": "der Schüler",
+     "ru": "школьник, ученик"
+    },
+    "bessere": {
+     "l": "besser",
+     "ru": "лучший"
+    },
+    "noten": {
+     "l": "die Note",
+     "ru": "оценка",
+     "f": "мн. ч."
+    },
+    "gegner": {
+     "l": "der Gegner",
+     "ru": "соперник"
+    },
+    "hingegen": {
+     "ru": "напротив, же"
+    },
+    "ansicht": {
+     "l": "die Ansicht",
+     "ru": "взгляд, мнение"
+    },
+    "bewussten": {
+     "l": "bewusst",
+     "ru": "осознанный"
+    },
+    "umgang": {
+     "l": "der Umgang",
+     "ru": "обращение (с чем-то)",
+     "f": "Umgang mit Technik — обращение с техникой"
+    },
+    "technik": {
+     "l": "die Technik",
+     "ru": "техника"
+    },
+    "lehren": {
+     "ru": "учить (кого-то)"
+    },
+    "sollte": {
+     "ru": "следовало бы"
+    },
+    "anstatt": {
+     "l": "anstatt … zu",
+     "ru": "вместо того чтобы"
+    },
+    "verbieten": {
+     "ru": "запрещать"
+    },
+    "sei": {
+     "l": "sein",
+     "ru": "быть",
+     "f": "Konjunktiv I: (говорят, что) это"
+    },
+    "einfacher": {
+     "l": "einfach",
+     "ru": "проще"
+    },
+    "erziehen": {
+     "ru": "воспитывать"
+    },
+    "meinung": {
+     "l": "die Meinung",
+     "ru": "мнение"
+    },
+    "beide": {
+     "ru": "оба"
+    },
+    "seiten": {
+     "l": "die Seite",
+     "ru": "сторона",
+     "f": "мн. ч."
+    },
+    "teilweise": {
+     "ru": "отчасти"
+    },
+    "recht": {
+     "ru": "правота",
+     "f": "recht haben — быть правым"
+    },
+    "folglich": {
+     "ru": "следовательно, поэтому"
+    },
+    "halte": {
+     "l": "halten",
+     "ru": "считать",
+     "f": "halte für — считаю (кем-то, чем-то)"
+    },
+    "kompromiss": {
+     "l": "der Kompromiss",
+     "ru": "компромисс"
+    },
+    "lösung": {
+     "l": "die Lösung",
+     "ru": "решение"
+    },
+    "handys": {
+     "l": "das Handy",
+     "ru": "мобильный телефон",
+     "f": "мн. ч."
+    },
+    "unterricht": {
+     "l": "der Unterricht",
+     "ru": "урок, занятия"
+    },
+    "medienbildung": {
+     "l": "die Medienbildung",
+     "ru": "медиаграмотность"
+    }
+   }
+  }
+ ]
+}

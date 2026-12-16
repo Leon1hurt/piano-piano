@@ -1,0 +1,1313 @@
+{
+ "level": "B2",
+ "texts": [
+  {
+   "id": "text/b2-01-venezia",
+   "title": "Венеция за вход",
+   "titleIt": "Venezia a pagamento",
+   "emoji": "🎟️",
+   "after": "b2/83-turismo-sostenibile",
+   "paragraphs": [
+    [
+     {
+      "it": "Da qualche anno chi vuole visitare Venezia in giornata deve pagare un biglietto d'ingresso, come se la città fosse un museo.",
+      "ru": "С недавних пор тот, кто приезжает в Венецию на один день, должен платить за вход, как будто город — музей."
+     },
+     {
+      "it": "Il comune spera così di ridurre il turismo di massa, che rende la vita dei residenti sempre più difficile.",
+      "ru": "Так мэрия надеется сократить массовый туризм, из-за которого жизнь местных становится всё труднее."
+     }
+    ],
+    [
+     {
+      "it": "Marina, che è nata a Venezia sessant'anni fa, racconta che il suo quartiere è cambiato completamente.",
+      "ru": "Марина, которая родилась в Венеции шестьдесят лет назад, рассказывает, что её район полностью изменился."
+     },
+     {
+      "it": "«Dove prima c'erano il fornaio e il ferramenta, adesso ci sono solo negozi di souvenir e appartamenti in affitto breve», dice.",
+      "ru": "«Там, где раньше были булочная и хозяйственный магазин, теперь только сувенирные лавки и квартиры посуточно», — говорит она."
+     }
+    ],
+    [
+     {
+      "it": "Molti suoi amici se ne sono andati in terraferma, perché gli affitti erano diventati troppo cari.",
+      "ru": "Многие её друзья уехали на материк, потому что аренда стала слишком дорогой."
+     },
+     {
+      "it": "Oggi nel centro storico vivono meno di cinquantamila persone, mentre ogni anno arrivano milioni di turisti.",
+      "ru": "Сегодня в историческом центре живёт меньше пятидесяти тысяч человек, а туристов каждый год приезжают миллионы."
+     }
+    ],
+    [
+     {
+      "it": "Non tutti però sono d'accordo con il biglietto: secondo alcuni è una tassa che non risolve il problema.",
+      "ru": "Однако не все согласны с платой за вход: по мнению некоторых, это налог, который не решает проблему."
+     },
+     {
+      "it": "«Magari bastasse un biglietto!», sospira Marina. «Servirebbero case per i giovani, non solo tornelli.»",
+      "ru": "«Если бы хватало одного билета!» — вздыхает Марина. — «Нужны дома для молодых, а не только турникеты»."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Что должен делать однодневный турист в Венеции?",
+     "opts": [
+      "Платить за вход",
+      "Ночевать в городе",
+      "Брать гида"
+     ]
+    },
+    {
+     "q": "Что изменилось в районе Марины?",
+     "opts": [
+      "Вместо обычных магазинов — сувениры и квартиры посуточно",
+      "Построили новый мост",
+      "Открылось много булочных"
+     ]
+    },
+    {
+     "q": "Почему друзья Марины уехали?",
+     "opts": [
+      "Аренда стала слишком дорогой",
+      "Им не нравились туристы",
+      "Они нашли работу за границей"
+     ]
+    },
+    {
+     "q": "Что, по мнению Марины, нужно городу?",
+     "opts": [
+      "Жильё для молодых",
+      "Больше турникетов",
+      "Больше круизных лайнеров"
+     ]
+    }
+   ],
+   "gloss": {
+    "visitare": {
+     "ru": "посещать"
+    },
+    "venezia": {
+     "ru": "Венеция"
+    },
+    "deve": {
+     "l": "dovere",
+     "ru": "быть должным",
+     "f": "deve — должен, должна"
+    },
+    "biglietto": {
+     "l": "il biglietto",
+     "ru": "билет"
+    },
+    "ingresso": {
+     "l": "l'ingresso",
+     "ru": "вход",
+     "f": "biglietto d'ingresso — входной билет"
+    },
+    "città": {
+     "l": "la città",
+     "ru": "город"
+    },
+    "fosse": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "congiuntivo imperfetto"
+    },
+    "museo": {
+     "ru": "музей"
+    },
+    "comune": {
+     "l": "il comune",
+     "ru": "мэрия; муниципалитет"
+    },
+    "spera": {
+     "l": "sperare",
+     "ru": "надеяться",
+     "f": "надеется"
+    },
+    "ridurre": {
+     "ru": "сокращать (ridotto)"
+    },
+    "turismo": {
+     "l": "il turismo",
+     "ru": "туризм",
+     "f": "turismo di massa — массовый туризм"
+    },
+    "massa": {
+     "l": "la massa",
+     "ru": "масса",
+     "f": "di massa — массовый"
+    },
+    "rende": {
+     "l": "rendere",
+     "ru": "делать (каким-то)",
+     "f": "rende difficile — делает трудной"
+    },
+    "vita": {
+     "l": "la vita",
+     "ru": "жизнь"
+    },
+    "residenti": {
+     "l": "i residenti",
+     "ru": "местные жители"
+    },
+    "difficile": {
+     "ru": "трудный"
+    },
+    "marina": {
+     "ru": "Марина (имя)"
+    },
+    "nata": {
+     "l": "nascere",
+     "ru": "родиться",
+     "f": "sono nata — я родилась"
+    },
+    "sessant'": {
+     "l": "sessanta",
+     "ru": "шестьдесят",
+     "f": "sessant'anni — шестьдесят лет"
+    },
+    "racconta": {
+     "l": "raccontare",
+     "ru": "рассказывать",
+     "f": "рассказывает"
+    },
+    "quartiere": {
+     "l": "il quartiere",
+     "ru": "район"
+    },
+    "cambiato": {
+     "l": "cambiare",
+     "ru": "меняться",
+     "f": "è cambiato — изменился"
+    },
+    "completamente": {
+     "ru": "полностью"
+    },
+    "erano": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "imperfetto: были"
+    },
+    "fornaio": {
+     "l": "il fornaio",
+     "ru": "булочная, пекарь"
+    },
+    "ferramenta": {
+     "l": "il ferramenta",
+     "ru": "хозяйственный магазин"
+    },
+    "negozi": {
+     "l": "il negozio",
+     "ru": "магазин",
+     "f": "мн. ч."
+    },
+    "souvenir": {
+     "l": "il souvenir",
+     "ru": "сувенир"
+    },
+    "appartamenti": {
+     "l": "l'appartamento",
+     "ru": "квартира",
+     "f": "мн. ч."
+    },
+    "affitto": {
+     "l": "l'affitto",
+     "ru": "аренда; in affitto — в аренду"
+    },
+    "breve": {
+     "l": "breve",
+     "ru": "краткий",
+     "f": "affitto breve — посуточная аренда"
+    },
+    "molti": {
+     "l": "molto",
+     "ru": "много",
+     "f": "molti — многие"
+    },
+    "suoi": {
+     "l": "suo",
+     "ru": "его, её",
+     "f": "i suoi — его/её (мн. ч.)"
+    },
+    "amici": {
+     "l": "l'amico",
+     "ru": "друг",
+     "f": "мн. ч.: друзья"
+    },
+    "andati": {
+     "l": "andare",
+     "ru": "идти, ехать",
+     "f": "причастие мн. ч.: пошли"
+    },
+    "terraferma": {
+     "l": "la terraferma",
+     "ru": "материк, суша"
+    },
+    "affitti": {
+     "l": "l'affitto",
+     "ru": "аренда, квартплата",
+     "f": "мн. ч."
+    },
+    "diventati": {
+     "l": "diventare",
+     "ru": "стать",
+     "f": "siamo diventati — мы стали"
+    },
+    "troppo": {
+     "ru": "слишком"
+    },
+    "cari": {
+     "l": "caro",
+     "ru": "дорогой",
+     "f": "мн. ч."
+    },
+    "centro": {
+     "l": "il centro",
+     "ru": "центр"
+    },
+    "storico": {
+     "l": "storico",
+     "ru": "исторический",
+     "f": "centro storico — исторический центр"
+    },
+    "vivono": {
+     "l": "vivere",
+     "ru": "жить",
+     "f": "живут"
+    },
+    "cinquantamila": {
+     "ru": "пятьдесят тысяч"
+    },
+    "persone": {
+     "l": "la persona",
+     "ru": "человек",
+     "f": "мн. ч.: люди"
+    },
+    "arrivano": {
+     "l": "arrivare",
+     "ru": "приходить, прибывать",
+     "f": "они приходят, они (родом) из"
+    },
+    "milioni": {
+     "l": "il milione",
+     "ru": "миллион",
+     "f": "мн. ч."
+    },
+    "turisti": {
+     "l": "turista",
+     "ru": "турист",
+     "f": "turisti — туристы"
+    },
+    "accordo": {
+     "ru": "согласие; d'accordo — договорились, согласен"
+    },
+    "secondo": {
+     "ru": "второй; il secondo (piatto) — второе блюдо"
+    },
+    "alcuni": {
+     "ru": "некоторые, несколько"
+    },
+    "tassa": {
+     "l": "la tassa",
+     "ru": "налог, сбор"
+    },
+    "risolve": {
+     "l": "risolvere",
+     "ru": "решать",
+     "f": "решает"
+    },
+    "problema": {
+     "l": "il problema",
+     "ru": "проблема (м.р.!)"
+    },
+    "magari": {
+     "ru": "хорошо бы; может быть"
+    },
+    "bastasse": {
+     "l": "bastare",
+     "ru": "хватать, быть достаточным",
+     "f": "magari bastasse — если бы хватало"
+    },
+    "sospira": {
+     "l": "sospirare",
+     "ru": "вздыхать",
+     "f": "вздыхает"
+    },
+    "servirebbero": {
+     "l": "servire",
+     "ru": "быть нужным",
+     "f": "condizionale: были бы нужны"
+    },
+    "case": {
+     "l": "la casa",
+     "ru": "дом",
+     "f": "мн. ч."
+    },
+    "giovani": {
+     "l": "giovane",
+     "ru": "молодой",
+     "f": "мн. ч.: молодые люди"
+    },
+    "tornelli": {
+     "l": "il tornello",
+     "ru": "турникет",
+     "f": "мн. ч."
+    }
+   }
+  },
+  {
+   "id": "text/b2-02-lupo",
+   "title": "Волк, которого не было",
+   "titleIt": "Il lupo che non c'era",
+   "emoji": "🐺",
+   "after": "b2/87-informazione",
+   "paragraphs": [
+    [
+     {
+      "it": "Una mattina di novembre, nel gruppo WhatsApp dei genitori di una scuola umbra, è comparso un messaggio allarmante.",
+      "ru": "Однажды ноябрьским утром в WhatsApp-группе родителей одной школы в Умбрии появилось тревожное сообщение."
+     },
+     {
+      "it": "Secondo il testo, un lupo sarebbe entrato nel cortile della scuola elementare.",
+      "ru": "Согласно тексту, волк якобы забрался во двор начальной школы."
+     }
+    ],
+    [
+     {
+      "it": "In poche ore il messaggio è stato condiviso centinaia di volte, insieme a una foto sfocata.",
+      "ru": "За несколько часов сообщение разошлось сотни раз вместе с размытой фотографией."
+     },
+     {
+      "it": "Alcuni genitori hanno tenuto i figli a casa, altri hanno chiamato i carabinieri.",
+      "ru": "Одни родители оставили детей дома, другие позвонили карабинерам."
+     }
+    ],
+    [
+     {
+      "it": "Una giornalista del quotidiano locale si è chiesta chi avesse scattato la foto e dove.",
+      "ru": "Журналистка местной газеты задалась вопросом, кто и где сделал это фото."
+     },
+     {
+      "it": "Con una semplice ricerca ha scoperto che l'immagine era stata pubblicata anni prima in Romania.",
+      "ru": "Простым поиском она выяснила, что снимок был опубликован годами раньше в Румынии."
+     }
+    ],
+    [
+     {
+      "it": "Il preside ha diffuso una smentita, ma molti hanno continuato a credere alla storia.",
+      "ru": "Директор школы выпустил опровержение, но многие продолжали верить этой истории."
+     },
+     {
+      "it": "«È più facile credere a una notizia spaventosa che verificarla», ha scritto la giornalista nel suo articolo.",
+      "ru": "«Поверить страшной новости легче, чем её проверить», — написала журналистка в своей статье."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Что говорилось в сообщении?",
+     "opts": [
+      "Волк якобы забрался во двор школы",
+      "Школу закрыли на ремонт",
+      "В деревне потерялся ребёнок"
+     ]
+    },
+    {
+     "q": "Как отреагировали некоторые родители?",
+     "opts": [
+      "Оставили детей дома",
+      "Пошли искать волка",
+      "Удалили сообщение"
+     ]
+    },
+    {
+     "q": "Что выяснила журналистка?",
+     "opts": [
+      "Фото было опубликовано годами раньше в Румынии",
+      "Фото сделал директор",
+      "Волка видели в соседней деревне"
+     ]
+    },
+    {
+     "q": "Какой вывод делает журналистка?",
+     "opts": [
+      "Поверить страшной новости легче, чем проверить",
+      "Соцсети нужно запретить",
+      "Волки опасны для детей"
+     ]
+    }
+   ],
+   "gloss": {
+    "novembre": {
+     "ru": "ноябрь"
+    },
+    "gruppo": {
+     "ru": "группа"
+    },
+    "whatsapp": {
+     "ru": "WhatsApp (мессенджер)"
+    },
+    "genitori": {
+     "l": "i genitori",
+     "ru": "родители"
+    },
+    "scuola": {
+     "l": "la scuola",
+     "ru": "школа"
+    },
+    "umbra": {
+     "l": "umbro",
+     "ru": "умбрийский",
+     "f": "ж. р.: из Умбрии"
+    },
+    "comparso": {
+     "l": "comparire",
+     "ru": "появиться",
+     "f": "è comparso — появилось"
+    },
+    "messaggio": {
+     "l": "il messaggio",
+     "ru": "сообщение"
+    },
+    "allarmante": {
+     "ru": "тревожный"
+    },
+    "secondo": {
+     "ru": "второй; il secondo (piatto) — второе блюдо"
+    },
+    "testo": {
+     "l": "il testo",
+     "ru": "текст (песни)"
+    },
+    "lupo": {
+     "l": "il lupo",
+     "ru": "волк"
+    },
+    "sarebbe": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "condizionale: был бы; sarebbe diventato — станет (будущее в прошлом)"
+    },
+    "entrato": {
+     "l": "entrare",
+     "ru": "войти",
+     "f": "sarebbe entrato — якобы вошёл"
+    },
+    "cortile": {
+     "l": "il cortile",
+     "ru": "двор"
+    },
+    "elementare": {
+     "l": "elementare",
+     "ru": "начальный",
+     "f": "scuola elementare — начальная школа"
+    },
+    "poche": {
+     "l": "poco",
+     "ru": "немного",
+     "f": "ж. р. мн. ч.: in poche ore — за несколько часов"
+    },
+    "ore": {
+     "l": "l'ora",
+     "ru": "час",
+     "f": "мн. ч."
+    },
+    "condiviso": {
+     "l": "condividere",
+     "ru": "делиться, расшаривать",
+     "f": "è stato condiviso — им поделились"
+    },
+    "centinaia": {
+     "l": "il centinaio",
+     "ru": "сотни",
+     "f": "мн. ч.: centinaia di volte — сотни раз"
+    },
+    "volte": {
+     "l": "la volta",
+     "ru": "раз",
+     "f": "мн. ч.; due volte al giorno — два раза в день"
+    },
+    "foto": {
+     "l": "la foto",
+     "ru": "фото, фотография (мн. ч. тоже foto)"
+    },
+    "sfocata": {
+     "l": "sfocato",
+     "ru": "размытый",
+     "f": "ж. р."
+    },
+    "alcuni": {
+     "ru": "некоторые, несколько"
+    },
+    "tenuto": {
+     "l": "tenere",
+     "ru": "держать",
+     "f": "hanno tenuto a casa — оставили дома"
+    },
+    "figli": {
+     "l": "figlio",
+     "ru": "сын; дети",
+     "f": "figli — дети (мн. ч.)"
+    },
+    "chiamato": {
+     "l": "chiamare",
+     "ru": "звонить, звать",
+     "f": "hanno chiamato — позвонили"
+    },
+    "carabinieri": {
+     "l": "il carabiniere",
+     "ru": "карабинеры (полиция)",
+     "f": "мн. ч."
+    },
+    "giornalista": {
+     "l": "il giornalista",
+     "ru": "журналист"
+    },
+    "quotidiano": {
+     "l": "il quotidiano",
+     "ru": "ежедневная газета"
+    },
+    "locale": {
+     "ru": "местный"
+    },
+    "chiesta": {
+     "l": "chiedere",
+     "ru": "спрашивать",
+     "f": "si è chiesta — задалась вопросом"
+    },
+    "avesse": {
+     "l": "avere",
+     "ru": "иметь",
+     "f": "congiuntivo trapassato: chi avesse scattato — кто сделал"
+    },
+    "scattato": {
+     "l": "scattare",
+     "ru": "сделать (снимок)",
+     "f": "scattare una foto — сфотографировать"
+    },
+    "semplice": {
+     "ru": "простой"
+    },
+    "ricerca": {
+     "l": "la ricerca",
+     "ru": "исследование"
+    },
+    "scoperto": {
+     "l": "scoprire",
+     "ru": "обнаружить",
+     "f": "abbiamo scoperto — обнаружили"
+    },
+    "immagine": {
+     "l": "l'immagine",
+     "ru": "изображение"
+    },
+    "pubblicata": {
+     "l": "pubblicare",
+     "ru": "публиковать",
+     "f": "era stata pubblicata — была опубликована"
+    },
+    "romania": {
+     "ru": "Румыния"
+    },
+    "preside": {
+     "l": "il preside",
+     "ru": "директор школы"
+    },
+    "diffuso": {
+     "ru": "распространённый"
+    },
+    "smentita": {
+     "l": "la smentita",
+     "ru": "опровержение"
+    },
+    "molti": {
+     "l": "molto",
+     "ru": "много",
+     "f": "molti — многие"
+    },
+    "continuato": {
+     "l": "continuare",
+     "ru": "продолжать",
+     "f": "hanno continuato a — продолжали"
+    },
+    "credere": {
+     "ru": "верить, полагать"
+    },
+    "storia": {
+     "l": "la storia",
+     "ru": "история, рассказ"
+    },
+    "facile": {
+     "ru": "лёгкий, простой"
+    },
+    "notizia": {
+     "l": "la notizia",
+     "ru": "новость"
+    },
+    "spaventosa": {
+     "l": "spaventoso",
+     "ru": "страшный",
+     "f": "ж. р."
+    },
+    "verificarla": {
+     "l": "verificare + la",
+     "ru": "проверить её"
+    },
+    "scritto": {
+     "l": "scrivere",
+     "ru": "написать",
+     "f": "причастие"
+    },
+    "articolo": {
+     "l": "l'articolo",
+     "ru": "статья"
+    }
+   }
+  },
+  {
+   "id": "text/b2-03-famiglia-allargata",
+   "title": "Большая сложная семья",
+   "titleIt": "Una famiglia allargata",
+   "emoji": "👨‍👩‍👧‍👦",
+   "after": "b2/85-famiglia-oggi",
+   "paragraphs": [
+    [
+     {
+      "it": "Giulia ha quattordici anni e, come dice lei, «una famiglia un po' complicata».",
+      "ru": "Джулии четырнадцать, и у неё, как она говорит, «немного сложная семья»."
+     },
+     {
+      "it": "I suoi genitori si sono separati quando aveva sei anni, e da allora vive una settimana con la mamma e una con il papà.",
+      "ru": "Её родители расстались, когда ей было шесть, и с тех пор она живёт неделю у мамы и неделю у папы."
+     }
+    ],
+    [
+     {
+      "it": "Il papà si è risposato con Anna, che aveva già due figli, mentre la mamma convive con Luca.",
+      "ru": "Папа снова женился — на Анне, у которой уже было двое детей, а мама живёт с Лукой."
+     },
+     {
+      "it": "«All'inizio ce l'avevo con tutti, soprattutto con Anna», ammette Giulia.",
+      "ru": "«Сначала я злилась на всех, особенно на Анну», — признаётся Джулия."
+     }
+    ],
+    [
+     {
+      "it": "Poi, piano piano, ha capito che Anna non voleva prendere il posto di sua madre.",
+      "ru": "Потом постепенно она поняла, что Анна не хочет занять место её мамы."
+     },
+     {
+      "it": "Oggi i due fratellastri sono i suoi migliori amici, e insieme se la cavano benissimo anche quando i genitori non ci sono.",
+      "ru": "Сегодня двое сводных братьев — её лучшие друзья, и вместе они прекрасно справляются, даже когда родителей нет дома."
+     }
+    ],
+    [
+     {
+      "it": "Certo, organizzare i compleanni e il Natale è un'impresa: ci vogliono settimane per mettere d'accordo tutti.",
+      "ru": "Конечно, устроить дни рождения и Рождество — целый подвиг: нужны недели, чтобы всех согласовать."
+     },
+     {
+      "it": "«Ma alla fine», dice Giulia ridendo, «più siamo, più regali riceviamo!»",
+      "ru": "«Но в итоге, — смеётся Джулия, — чем нас больше, тем больше подарков!»"
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Как живёт Джулия после развода родителей?",
+     "opts": [
+      "Неделю у мамы, неделю у папы",
+      "Только у папы",
+      "У бабушки"
+     ]
+    },
+    {
+     "q": "На кого Джулия сначала злилась больше всего?",
+     "opts": [
+      "На Анну",
+      "На Луку",
+      "На маму"
+     ]
+    },
+    {
+     "q": "Кем стали для неё сводные братья?",
+     "opts": [
+      "Лучшими друзьями",
+      "Соперниками",
+      "Чужими людьми"
+     ]
+    },
+    {
+     "q": "Что трудно организовать в такой семье?",
+     "opts": [
+      "Дни рождения и Рождество",
+      "Отпуск на море",
+      "Дорогу в школу"
+     ]
+    }
+   ],
+   "gloss": {
+    "giulia": {
+     "ru": "Джулия (имя)"
+    },
+    "quattordici": {
+     "ru": "четырнадцать"
+    },
+    "famiglia": {
+     "l": "la famiglia",
+     "ru": "семья"
+    },
+    "complicata": {
+     "l": "complicato",
+     "ru": "сложный",
+     "f": "ж. р."
+    },
+    "suoi": {
+     "l": "suo",
+     "ru": "его, её",
+     "f": "i suoi — его/её (мн. ч.)"
+    },
+    "genitori": {
+     "l": "i genitori",
+     "ru": "родители"
+    },
+    "separati": {
+     "l": "separarsi",
+     "ru": "расстаться",
+     "f": "si sono separati — расстались"
+    },
+    "vive": {
+     "l": "vivere",
+     "ru": "жить",
+     "f": "живёт"
+    },
+    "settimana": {
+     "ru": "неделя; il fine settimana — выходные"
+    },
+    "mamma": {
+     "l": "la mamma",
+     "ru": "мама"
+    },
+    "papà": {
+     "l": "il papà",
+     "ru": "папа"
+    },
+    "risposato": {
+     "l": "risposarsi",
+     "ru": "снова жениться",
+     "f": "si è risposato — снова женился"
+    },
+    "anna": {
+     "ru": "Анна (имя)"
+    },
+    "figli": {
+     "l": "figlio",
+     "ru": "сын; дети",
+     "f": "figli — дети (мн. ч.)"
+    },
+    "convive": {
+     "l": "convivere",
+     "ru": "жить вместе",
+     "f": "живёт вместе (без брака)"
+    },
+    "luca": {
+     "ru": "Лука (имя)"
+    },
+    "inizio": {
+     "l": "l'inizio",
+     "ru": "начало",
+     "f": "all'inizio — сначала"
+    },
+    "ce": {
+     "l": "avercela con",
+     "ru": "частица в avercela",
+     "f": "ce l'avevo con tutti — я злилась на всех"
+    },
+    "avevo": {
+     "l": "avere",
+     "ru": "иметь",
+     "f": "imperfetto: у меня было"
+    },
+    "soprattutto": {
+     "ru": "особенно"
+    },
+    "ammette": {
+     "l": "ammettere",
+     "ru": "признавать",
+     "f": "признаёт"
+    },
+    "piano": {
+     "l": "il piano",
+     "ru": "этаж",
+     "f": "al quarto piano — на пятом этаже (первый этаж у итальянцев — piano terra)"
+    },
+    "capito": {
+     "l": "capire",
+     "ru": "понять",
+     "f": "ha capito — поняла"
+    },
+    "voleva": {
+     "l": "volere",
+     "ru": "хотеть",
+     "f": "imperfetto: хотела"
+    },
+    "posto": {
+     "l": "il posto",
+     "ru": "место"
+    },
+    "madre": {
+     "ru": "мать"
+    },
+    "fratellastri": {
+     "l": "il fratellastro",
+     "ru": "сводный брат",
+     "f": "мн. ч."
+    },
+    "migliori": {
+     "l": "migliore",
+     "ru": "лучший",
+     "f": "migliori — лучшие"
+    },
+    "amici": {
+     "l": "l'amico",
+     "ru": "друг",
+     "f": "мн. ч.: друзья"
+    },
+    "cavano": {
+     "l": "cavarsela",
+     "ru": "справляться",
+     "f": "se la cavano — справляются"
+    },
+    "benissimo": {
+     "l": "bene",
+     "ru": "хорошо",
+     "f": "очень хорошо, прекрасно"
+    },
+    "organizzare": {
+     "ru": "организовывать"
+    },
+    "compleanni": {
+     "l": "il compleanno",
+     "ru": "день рождения",
+     "f": "мн. ч."
+    },
+    "natale": {
+     "l": "il Natale",
+     "ru": "Рождество"
+    },
+    "impresa": {
+     "l": "l'impresa",
+     "ru": "предприятие"
+    },
+    "vogliono": {
+     "l": "volere",
+     "ru": "хотеть",
+     "f": "они хотят"
+    },
+    "settimane": {
+     "l": "la settimana",
+     "ru": "неделя",
+     "f": "мн. ч."
+    },
+    "mettere": {
+     "ru": "класть, ставить"
+    },
+    "accordo": {
+     "ru": "согласие; d'accordo — договорились, согласен"
+    },
+    "fine": {
+     "l": "la fine",
+     "ru": "конец",
+     "f": "il fine settimana — выходные; alla fine — в конце"
+    },
+    "ridendo": {
+     "l": "ridere",
+     "ru": "смеяться",
+     "f": "gerundio: смеясь"
+    },
+    "regali": {
+     "l": "il regalo",
+     "ru": "подарок",
+     "f": "мн. ч."
+    },
+    "riceviamo": {
+     "l": "ricevere",
+     "ru": "получать",
+     "f": "получаем"
+    }
+   }
+  },
+  {
+   "id": "text/b2-04-telefoni",
+   "title": "Телефоны в классе: да или нет?",
+   "titleIt": "Telefoni in classe: sì o no?",
+   "emoji": "📱",
+   "after": "b2/98-argomentare",
+   "paragraphs": [
+    [
+     {
+      "it": "Da settembre in molte scuole italiane è vietato usare lo smartphone in classe, anche per scopi didattici.",
+      "ru": "С сентября во многих итальянских школах запрещено пользоваться смартфоном в классе, даже для учёбы."
+     },
+     {
+      "it": "La decisione ha aperto un dibattito acceso tra insegnanti, genitori e studenti.",
+      "ru": "Это решение вызвало жаркие споры между учителями, родителями и учениками."
+     }
+    ],
+    [
+     {
+      "it": "In primo luogo, i sostenitori del divieto ricordano che il telefono distrae: basta una notifica per perdere la concentrazione.",
+      "ru": "Во-первых, сторонники запрета напоминают, что телефон отвлекает: достаточно одного уведомления, чтобы потерять концентрацию."
+     },
+     {
+      "it": "Inoltre, secondo alcuni studi, gli studenti senza telefono ottengono risultati migliori.",
+      "ru": "Кроме того, по некоторым исследованиям, ученики без телефона показывают лучшие результаты."
+     }
+    ],
+    [
+     {
+      "it": "D'altra parte, chi è contrario sostiene che la scuola dovrebbe insegnare a usare la tecnologia in modo consapevole, invece di vietarla.",
+      "ru": "С другой стороны, противники запрета утверждают, что школа должна учить осознанно пользоваться технологиями, а не запрещать их."
+     },
+     {
+      "it": "Vietare tutto, dicono, è più facile che educare.",
+      "ru": "Запретить всё, говорят они, проще, чем воспитывать."
+     }
+    ],
+    [
+     {
+      "it": "A mio avviso, entrambe le posizioni hanno una parte di ragione.",
+      "ru": "На мой взгляд, в обеих позициях есть доля правды."
+     },
+     {
+      "it": "Pertanto ritengo che la soluzione migliore sia un compromesso: niente telefoni durante le lezioni, ma qualche ora alla settimana dedicata all'educazione digitale.",
+      "ru": "Поэтому я считаю, что лучшее решение — компромисс: никаких телефонов на уроках, но несколько часов в неделю на цифровую грамотность."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Что запрещено с сентября?",
+     "opts": [
+      "Пользоваться смартфоном в классе",
+      "Приносить телефон в школу",
+      "Пользоваться компьютерами"
+     ]
+    },
+    {
+     "q": "Какой довод у сторонников запрета?",
+     "opts": [
+      "Телефон отвлекает",
+      "Телефоны дорогие",
+      "Родители против"
+     ]
+    },
+    {
+     "q": "Что предлагают противники запрета?",
+     "opts": [
+      "Учить осознанно пользоваться технологиями",
+      "Разрешить телефоны везде",
+      "Отменить уроки информатики"
+     ]
+    },
+    {
+     "q": "Какое решение предлагает автор?",
+     "opts": [
+      "Компромисс: без телефонов на уроках, но с цифровой грамотностью",
+      "Полный запрет",
+      "Полная свобода"
+     ]
+    }
+   ],
+   "gloss": {
+    "settembre": {
+     "ru": "сентябрь"
+    },
+    "molte": {
+     "l": "molto",
+     "ru": "много",
+     "f": "molte — многие (ж. р.)"
+    },
+    "scuole": {
+     "l": "la scuola",
+     "ru": "школа",
+     "f": "мн. ч."
+    },
+    "italiane": {
+     "l": "italiano",
+     "ru": "итальянка",
+     "f": "ж. р. мн. ч."
+    },
+    "vietato": {
+     "l": "vietare",
+     "ru": "запрещённый",
+     "f": "è vietato — запрещено"
+    },
+    "usare": {
+     "ru": "использовать"
+    },
+    "smartphone": {
+     "l": "lo smartphone",
+     "ru": "смартфон"
+    },
+    "classe": {
+     "l": "la classe",
+     "ru": "класс",
+     "f": "in classe — в классе, на уроке"
+    },
+    "scopi": {
+     "l": "lo scopo",
+     "ru": "цель",
+     "f": "мн. ч."
+    },
+    "didattici": {
+     "l": "didattico",
+     "ru": "учебный",
+     "f": "мн. ч."
+    },
+    "decisione": {
+     "l": "la decisione",
+     "ru": "решение"
+    },
+    "aperto": {
+     "l": "aprire",
+     "ru": "открыть",
+     "f": "ha aperto un dibattito — вызвал спор"
+    },
+    "dibattito": {
+     "l": "il dibattito",
+     "ru": "дебаты"
+    },
+    "acceso": {
+     "l": "acceso",
+     "ru": "жаркий (о споре)",
+     "f": "буквально «зажжённый»"
+    },
+    "insegnanti": {
+     "l": "l'insegnante",
+     "ru": "учитель",
+     "f": "мн. ч."
+    },
+    "genitori": {
+     "l": "i genitori",
+     "ru": "родители"
+    },
+    "studenti": {
+     "l": "lo studente",
+     "ru": "ученик, студент",
+     "f": "мн. ч."
+    },
+    "primo": {
+     "ru": "первый"
+    },
+    "luogo": {
+     "l": "il luogo",
+     "ru": "место",
+     "f": "in primo luogo — во-первых"
+    },
+    "sostenitori": {
+     "l": "il sostenitore",
+     "ru": "сторонник",
+     "f": "мн. ч."
+    },
+    "divieto": {
+     "l": "il divieto",
+     "ru": "запрет"
+    },
+    "ricordano": {
+     "l": "ricordare",
+     "ru": "напоминать",
+     "f": "напоминают"
+    },
+    "telefono": {
+     "ru": "телефон; al telefono — по телефону"
+    },
+    "distrae": {
+     "l": "distrarre",
+     "ru": "отвлекать",
+     "f": "отвлекает"
+    },
+    "basta": {
+     "l": "bastare",
+     "ru": "хватать",
+     "f": "хватит; basta così — это всё"
+    },
+    "notifica": {
+     "l": "la notifica",
+     "ru": "уведомление"
+    },
+    "perdere": {
+     "ru": "терять; опаздывать на"
+    },
+    "concentrazione": {
+     "l": "la concentrazione",
+     "ru": "концентрация"
+    },
+    "inoltre": {
+     "ru": "кроме того"
+    },
+    "secondo": {
+     "ru": "второй; il secondo (piatto) — второе блюдо"
+    },
+    "alcuni": {
+     "ru": "некоторые, несколько"
+    },
+    "studi": {
+     "l": "studiare",
+     "ru": "учить, изучать",
+     "f": "ты учишь"
+    },
+    "ottengono": {
+     "l": "ottenere",
+     "ru": "получать, добиваться",
+     "f": "получают"
+    },
+    "risultati": {
+     "l": "il risultato",
+     "ru": "результат",
+     "f": "мн. ч."
+    },
+    "migliori": {
+     "l": "migliore",
+     "ru": "лучший",
+     "f": "migliori — лучшие"
+    },
+    "altra": {
+     "l": "altro",
+     "ru": "другой",
+     "f": "ж. р."
+    },
+    "parte": {
+     "l": "la parte",
+     "ru": "часть, сторона; da parte — в сторону"
+    },
+    "contrario": {
+     "ru": "выступающий против"
+    },
+    "sostiene": {
+     "l": "sostenere",
+     "ru": "утверждать",
+     "f": "утверждает"
+    },
+    "scuola": {
+     "l": "la scuola",
+     "ru": "школа"
+    },
+    "dovrebbe": {
+     "l": "dovere",
+     "ru": "быть должным",
+     "f": "condizionale: должна бы"
+    },
+    "insegnare": {
+     "ru": "преподавать, учить кого-то"
+    },
+    "tecnologia": {
+     "l": "la tecnologia",
+     "ru": "техника, технологии"
+    },
+    "modo": {
+     "l": "il modo",
+     "ru": "способ",
+     "f": "in modo consapevole — осознанно"
+    },
+    "consapevole": {
+     "ru": "осознающий"
+    },
+    "vietarla": {
+     "l": "vietare + la",
+     "ru": "запретить её"
+    },
+    "vietare": {
+     "ru": "запрещать"
+    },
+    "dicono": {
+     "l": "dire",
+     "ru": "говорить",
+     "f": "говорят"
+    },
+    "facile": {
+     "ru": "лёгкий, простой"
+    },
+    "educare": {
+     "ru": "воспитывать"
+    },
+    "avviso": {
+     "l": "l'avviso",
+     "ru": "мнение",
+     "f": "a mio avviso — на мой взгляд"
+    },
+    "entrambe": {
+     "l": "entrambi",
+     "ru": "обе",
+     "f": "ж. р."
+    },
+    "posizioni": {
+     "l": "la posizione",
+     "ru": "позиция",
+     "f": "мн. ч."
+    },
+    "ragione": {
+     "l": "la ragione",
+     "ru": "правота",
+     "f": "avere ragione — быть правым"
+    },
+    "pertanto": {
+     "ru": "поэтому, следовательно"
+    },
+    "ritengo": {
+     "l": "ritenere",
+     "ru": "считать",
+     "f": "я считаю"
+    },
+    "soluzione": {
+     "l": "la soluzione",
+     "ru": "решение"
+    },
+    "migliore": {
+     "ru": "лучший, лучше (прил.)"
+    },
+    "sia": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "congiuntivo; sia stato — был (congiuntivo passato)"
+    },
+    "compromesso": {
+     "l": "il compromesso",
+     "ru": "компромисс"
+    },
+    "niente": {
+     "ru": "ничего; per niente — совсем (не)"
+    },
+    "telefoni": {
+     "l": "il telefono",
+     "ru": "телефон",
+     "f": "мн. ч."
+    },
+    "durante": {
+     "ru": "во время"
+    },
+    "lezioni": {
+     "l": "lezione",
+     "ru": "урок, занятие",
+     "f": "lezioni — занятия"
+    },
+    "settimana": {
+     "ru": "неделя; il fine settimana — выходные"
+    },
+    "dedicata": {
+     "l": "dedicare",
+     "ru": "посвящённый",
+     "f": "ж. р.: отведённая (чему-то)"
+    },
+    "educazione": {
+     "l": "l'educazione",
+     "ru": "воспитанность; воспитание"
+    },
+    "digitale": {
+     "ru": "цифровой"
+    }
+   }
+  }
+ ]
+}

@@ -17,7 +17,7 @@ import { showFeedback } from './feedback.js';
 import { loadTexts, wordsHTML, wireWords, askQuestions, SHEET_HTML } from './reading.js';
 import { esc } from './util.js';
 
-const FILES = LANG.packs; // data/dialogues/<имя>.json (немецкий — data/de/dialogues/), список — в lang.js
+const FILES = LANG.dialogues; // data/dialogues/<имя>.json (немецкий — data/de/dialogues/), список — в lang.js
 
 let cache = null;
 

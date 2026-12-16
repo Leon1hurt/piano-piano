@@ -575,6 +575,298 @@
           ]
         }
       ]
+    },
+    {
+      "id": "write/b2-01-brief-buergermeister",
+      "level": "B2",
+      "after": "b2/84-stadt-zukunft",
+      "emoji": "🏙️",
+      "title": "Письмо мэру",
+      "task": "Напиши официальное письмо бургомистру своего города: опиши одну проблему (транспорт, зелень, жильё), объясни её последствия и предложи решение. Используй Passiv и Konjunktiv II: Es sollte… / Es wäre sinnvoll, wenn…",
+      "plan": [
+        "Официальное обращение и цель письма",
+        "В чём проблема",
+        "Какие последствия для жителей",
+        "Твоё предложение",
+        "Официальное прощание"
+      ],
+      "phrases": [
+        {
+          "de": "Sehr geehrte Frau Bürgermeisterin, / Sehr geehrter Herr Bürgermeister,",
+          "ru": "Уважаемая госпожа / уважаемый господин бургомистр,"
+        },
+        {
+          "de": "Ich wende mich an Sie, weil…",
+          "ru": "Обращаюсь к Вам, потому что…"
+        },
+        {
+          "de": "Es wäre sinnvoll, wenn die Stadt…",
+          "ru": "Было бы разумно, если бы город…"
+        },
+        {
+          "de": "Ich freue mich auf Ihre Antwort. Mit freundlichen Grüßen",
+          "ru": "Жду Вашего ответа. С уважением"
+        }
+      ],
+      "words": [
+        150,
+        250
+      ],
+      "check": [
+        {
+          "label": "Официальное обращение: Sehr geehrte…",
+          "any": [
+            "sehr geehrte"
+          ]
+        },
+        {
+          "label": "Konjunktiv II: wäre, sollte, könnte, würde",
+          "any": [
+            "ware",
+            "sollte",
+            "konnte",
+            "wurde"
+          ]
+        },
+        {
+          "label": "Последствия: deshalb, folglich, sodass",
+          "any": [
+            "deshalb",
+            "folglich",
+            "sodass",
+            "daher",
+            "deswegen"
+          ]
+        },
+        {
+          "label": "Официальное прощание: Mit freundlichen Grüßen",
+          "any": [
+            "mit freundlichen grussen",
+            "ihre antwort"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b2-02-rezension",
+      "level": "B2",
+      "after": "b2/80-film-literatur",
+      "emoji": "🎬",
+      "title": "Рецензия на фильм или книгу",
+      "task": "Напиши рецензию на фильм или книгу, которые тебя впечатлили: о чём сюжет (без спойлеров!), что получилось, что нет и кому ты их советуешь.",
+      "plan": [
+        "Название, автор или режиссёр, жанр",
+        "Коротко о сюжете",
+        "Сильные стороны",
+        "Слабые стороны",
+        "Кому советуешь и почему"
+      ],
+      "phrases": [
+        {
+          "de": "Der Film erzählt die Geschichte von…",
+          "ru": "Фильм рассказывает историю…"
+        },
+        {
+          "de": "Besonders beeindruckt hat mich…",
+          "ru": "Особенно меня впечатлило…"
+        },
+        {
+          "de": "Schade ist allerdings, dass…",
+          "ru": "Жаль, правда, что…"
+        },
+        {
+          "de": "Ich empfehle ihn allen, die…",
+          "ru": "Советую его всем, кто…"
+        }
+      ],
+      "words": [
+        150,
+        250
+      ],
+      "check": [
+        {
+          "label": "О сюжете: erzählt, die Handlung, die Hauptfigur",
+          "any": [
+            "erzahlt",
+            "handlung",
+            "hauptfigur",
+            "geschichte",
+            "spielt in"
+          ]
+        },
+        {
+          "label": "Оценка: beeindruckt, schade, leider",
+          "any": [
+            "beeindruckt",
+            "schade",
+            "leider",
+            "enttauschend",
+            "gelungen"
+          ]
+        },
+        {
+          "label": "Совет: empfehle, empfehlenswert, lohnt sich",
+          "any": [
+            "empfehle",
+            "empfehlenswert",
+            "lohnt sich",
+            "sehenswert",
+            "lesenswert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b2-03-eroerterung",
+      "level": "B2",
+      "after": "b2/92-digital-detox",
+      "emoji": "⚖️",
+      "title": "Эссе «за и против»",
+      "task": "Напиши эссе (Erörterung): «Приносят ли соцсети больше пользы, чем вреда?» Приведи доводы за и против и сделай собственный вывод.",
+      "plan": [
+        "Введение: почему тема важна",
+        "Доводы «за»",
+        "Доводы «против»",
+        "Твоё мнение и вывод"
+      ],
+      "phrases": [
+        {
+          "de": "Heutzutage…",
+          "ru": "В наши дни…"
+        },
+        {
+          "de": "Einerseits… andererseits…",
+          "ru": "С одной стороны… с другой…"
+        },
+        {
+          "de": "Dagegen spricht allerdings, dass…",
+          "ru": "Против, однако, говорит то, что…"
+        },
+        {
+          "de": "Zusammenfassend bin ich der Ansicht, dass…",
+          "ru": "Подводя итог, я считаю, что…"
+        }
+      ],
+      "words": [
+        180,
+        280
+      ],
+      "check": [
+        {
+          "label": "Две стороны: einerseits, andererseits, hingegen",
+          "any": [
+            "einerseits",
+            "andererseits",
+            "hingegen",
+            "dagegen",
+            "wahrend"
+          ]
+        },
+        {
+          "label": "Связки: zunächst, außerdem, jedoch, folglich",
+          "any": [
+            "zunachst",
+            "ausserdem",
+            "jedoch",
+            "folglich",
+            "trotzdem",
+            "allerdings"
+          ]
+        },
+        {
+          "label": "Мнение: ich bin der Ansicht, meiner Meinung nach",
+          "any": [
+            "der ansicht",
+            "meiner meinung nach",
+            "ich finde",
+            "ich bin uberzeugt"
+          ]
+        },
+        {
+          "label": "Вывод: zusammenfassend, alles in allem",
+          "any": [
+            "zusammenfassend",
+            "alles in allem",
+            "insgesamt",
+            "abschliessend"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b2-04-bewerbung",
+      "level": "B2",
+      "after": "b2/75-karriere",
+      "emoji": "💼",
+      "title": "Мотивационное письмо",
+      "task": "Напиши мотивационное письмо (Bewerbung) на работу или стажировку в Германии: почему тебя интересует это место, какой у тебя опыт и чем ты можешь быть полезен.",
+      "plan": [
+        "Обращение и на какую должность",
+        "Почему именно эта компания",
+        "Твой опыт и навыки",
+        "Чем ты будешь полезен",
+        "Просьба о собеседовании и прощание"
+      ],
+      "phrases": [
+        {
+          "de": "Hiermit bewerbe ich mich um die Stelle als…",
+          "ru": "Настоящим подаю заявку на должность…"
+        },
+        {
+          "de": "Ich verfüge über Erfahrung im Bereich…",
+          "ru": "У меня есть опыт в области…"
+        },
+        {
+          "de": "Ich würde mich freuen, Ihr Team zu unterstützen.",
+          "ru": "Я был бы рад поддержать вашу команду."
+        },
+        {
+          "de": "Über eine Einladung zum Vorstellungsgespräch freue ich mich.",
+          "ru": "Буду рад приглашению на собеседование."
+        }
+      ],
+      "words": [
+        150,
+        250
+      ],
+      "check": [
+        {
+          "label": "Должность: bewerbe, Stelle, Praktikum",
+          "any": [
+            "bewerbe",
+            "bewerbung",
+            "stelle",
+            "praktikum",
+            "anzeige"
+          ]
+        },
+        {
+          "label": "Опыт: Erfahrung, habe gearbeitet, Kenntnisse",
+          "any": [
+            "erfahrung",
+            "habe gearbeitet",
+            "kenntnisse",
+            "verfuge"
+          ]
+        },
+        {
+          "label": "Вежливое условное: würde, könnte, hätte",
+          "any": [
+            "wurde",
+            "konnte",
+            "hatte",
+            "mochte"
+          ]
+        },
+        {
+          "label": "Собеседование: Vorstellungsgespräch, Mit freundlichen Grüßen",
+          "any": [
+            "vorstellungsgesprach",
+            "mit freundlichen grussen",
+            "einladung"
+          ]
+        }
+      ]
     }
   ]
 }
