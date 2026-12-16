@@ -1,0 +1,63 @@
+{
+  "id": "c1/116-burnout",
+  "title": "Выгорание и баланс",
+  "titleIt": "Burnout ed equilibrio",
+  "emoji": "🔥",
+  "talk": {"role": "Валерия, бывшая менеджер, которая пережила выгорание", "scene": "Вы встретились на семинаре о стрессе на работе, и она делится своей историей.", "tasks": ["спроси, как она поняла, что выгорела", "используй sé stesso и da sé: Bisogna prendersi cura di sé stessi / Si è ripresa da sé", "обсудите, как найти баланс между работой и жизнью"]},
+  "grammar": {
+    "title": "Sé stesso, da sé, fra sé e sé — «себя»",
+    "text": [
+      "Sé — ударная форма возвратного местоимения для 3-го лица (себя): Pensa solo a sé (думает только о себе). Parla di sé. С stesso для усиления: Ha fiducia in sé stessa (она уверена в себе). Для «мы, вы» — noi stessi, voi stessi: Dobbiamo prenderci cura di noi stessi.",
+      "Устойчивые выражения: da sé (сам, без помощи): La cosa si risolverà da sé. Fra sé e sé (про себя): Ha pensato fra sé e sé. Di per sé (само по себе): Il lavoro di per sé non è stressante. Va da sé (само собой разумеется).",
+      "Не путай: si — безударное перед глаголом (si lava), sé — ударное после предлога (pensa a sé). Сейчас допускается и «se stesso» без ударения, но «da sé, fra sé» пишутся с ударением."
+    ],
+    "table": {
+      "head": ["Выражение", "Перевод", "Пример"],
+      "rows": [
+        ["pensare a sé", "думать о себе", "Pensa solo a sé."],
+        ["sé stesso / -a", "сам себя", "Ha fiducia in sé stessa."],
+        ["da sé", "сам по себе, без помощи", "Si risolverà da sé."],
+        ["fra sé e sé", "про себя", "Rideva fra sé e sé."],
+        ["di per sé / va da sé", "само по себе / само собой", "Va da sé che sei invitato."]
+      ]
+    },
+    "drills": [
+      {"q": "Pensa solo a ___ e mai agli altri.", "a": "sé", "opts": ["sé", "si", "lui stesso", "lo"], "ru": "Он думает только о себе и никогда о других.", "hint": "после предлога — ударная форма"},
+      {"q": "Il problema si risolverà da ___.", "a": "sé", "opts": ["sé", "solo", "stesso", "lui"], "ru": "Проблема решится сама собой.", "hint": "сам по себе"},
+      {"q": "Dopo il burnout ha ritrovato fiducia in sé ___.", "a": "stessa", "opts": ["stessa", "stesso", "stesse", "sola"], "ru": "После выгорания она вновь обрела уверенность в себе.", "hint": "она"},
+      {"q": "Dobbiamo prenderci cura di ___ stessi.", "a": "noi", "opts": ["noi", "sé", "ci", "nostri"], "ru": "Мы должны заботиться о себе.", "hint": "мы"},
+      {"q": "Ha sorriso fra sé e ___.", "a": "sé", "opts": ["sé", "lui", "se stesso", "si"], "ru": "Он улыбнулся про себя.", "hint": "устойчивое выражение"},
+      {"q": "Va ___ sé che il lavoro non è tutto.", "a": "da", "opts": ["da", "di", "per", "a"], "ru": "Само собой разумеется, что работа — не всё.", "hint": "само собой"}
+    ]
+  },
+  "words": [
+    {"it": "l'esaurimento", "ru": "истощение", "ex": "Era sull'orlo dell'esaurimento.", "exRu": "Она была на грани истощения."},
+    {"it": "sovraccarico", "ru": "перегруженный", "ex": "Sono sovraccarico di lavoro.", "exRu": "Я перегружен работой."},
+    {"it": "il carico di lavoro", "ru": "рабочая нагрузка", "ex": "Il carico di lavoro è insostenibile.", "exRu": "Нагрузка невыносима."},
+    {"it": "gli straordinari", "ru": "сверхурочные", "ex": "Faccio straordinari ogni sera.", "exRu": "Я каждый вечер перерабатываю."},
+    {"it": "lo stacanovista", "ru": "трудоголик", "ex": "Mio padre era uno stacanovista.", "exRu": "Мой отец был трудоголиком."},
+    {"it": "la reperibilità", "ru": "доступность (быть на связи)", "ex": "La reperibilità continua mi stressa.", "exRu": "Постоянная необходимость быть на связи меня напрягает."},
+    {"it": "l'equilibrio tra lavoro e vita privata", "ru": "баланс работы и личной жизни", "ex": "Cerco un equilibrio tra lavoro e vita privata.", "exRu": "Я ищу баланс между работой и личной жизнью."},
+    {"it": "staccare", "ru": "отключиться, отдохнуть", "ex": "Nel weekend devo staccare.", "exRu": "На выходных мне нужно отключиться."},
+    {"it": "ricaricare le batterie", "ru": "перезарядить батарейки", "ex": "In vacanza ricarico le batterie.", "exRu": "В отпуске я перезаряжаюсь."},
+    {"it": "il congedo", "ru": "отпуск (особый)", "ex": "Ha preso un congedo di tre mesi.", "exRu": "Она взяла отпуск на три месяца."},
+    {"it": "l'anno sabbatico", "ru": "творческий отпуск", "ex": "Sogno un anno sabbatico.", "exRu": "Мечтаю о годичном отпуске."},
+    {"it": "il malessere", "ru": "недомогание, плохое самочувствие", "ex": "Il malessere è anche psicologico.", "exRu": "Недомогание и психологическое тоже."},
+    {"it": "la stanchezza cronica", "ru": "хроническая усталость", "ex": "Soffre di stanchezza cronica.", "exRu": "Он страдает хронической усталостью."},
+    {"it": "l'irritabilità", "ru": "раздражительность", "ex": "L'irritabilità è un segnale d'allarme.", "exRu": "Раздражительность — тревожный сигнал."},
+    {"it": "il campanello d'allarme", "ru": "тревожный звоночек", "ex": "L'insonnia è stata il primo campanello d'allarme.", "exRu": "Бессонница стала первым тревожным звоночком."},
+    {"it": "riprendersi", "ru": "прийти в себя, восстановиться", "ex": "Ci ho messo un anno a riprendermi.", "exRu": "Мне понадобился год, чтобы прийти в себя."},
+    {"it": "i limiti", "ru": "границы", "ex": "Impara a mettere dei limiti.", "exRu": "Научись ставить границы."},
+    {"it": "dire di no", "ru": "говорить «нет»", "ex": "Ho imparato a dire di no.", "exRu": "Я научился говорить «нет»."},
+    {"it": "il perfezionismo", "ru": "перфекционизм", "ex": "Il perfezionismo porta al burnout.", "exRu": "Перфекционизм ведёт к выгоранию."},
+    {"it": "perfezionista", "ru": "перфекционист", "ex": "Sono una perfezionista.", "exRu": "Я перфекционистка."},
+    {"it": "il senso di colpa", "ru": "чувство вины", "ex": "Quando riposo ho sensi di colpa.", "exRu": "Когда отдыхаю, я чувствую вину."},
+    {"it": "il lavoro agile", "ru": "гибкий / удалённый формат работы", "ex": "Il lavoro agile riduce lo stress.", "exRu": "Гибкий формат снижает стресс."},
+    {"it": "la settimana corta", "ru": "четырёхдневная неделя", "ex": "L'azienda sperimenta la settimana corta.", "exRu": "Компания пробует четырёхдневку."},
+    {"it": "il benessere aziendale", "ru": "благополучие сотрудников", "ex": "Investono nel benessere aziendale.", "exRu": "Они вкладываются в благополучие сотрудников."},
+    {"it": "le dimissioni volontarie", "ru": "увольнение по собственному желанию", "ex": "Le dimissioni volontarie sono in aumento.", "exRu": "Увольнений по собственному желанию становится больше."},
+    {"it": "demotivato", "ru": "без мотивации", "ex": "Mi sento demotivato.", "exRu": "У меня нет мотивации."},
+    {"it": "di per sé", "ru": "само по себе", "ex": "Il lavoro di per sé mi piace.", "exRu": "Сама работа мне нравится."},
+    {"it": "da sé", "ru": "сам, без помощи", "ex": "Le cose non si sistemano da sé.", "exRu": "Само собой ничего не наладится."}
+  ]
+}

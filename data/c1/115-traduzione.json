@@ -1,0 +1,63 @@
+{
+  "id": "c1/115-traduzione",
+  "title": "Перевод и ложные друзья",
+  "titleIt": "Tradurre e i falsi amici",
+  "emoji": "🗣️",
+  "talk": {"role": "Клаудия, переводчица-синхронистка из Триеста", "scene": "Ты пришёл на день открытых дверей школы переводчиков и расспрашиваешь её о профессии.", "tasks": ["спроси о трудностях перевода: i falsi amici, i giochi di parole", "используй a + инфинитив: A dire il vero…, A pensarci bene…", "переведите вместе пару русских поговорок"]},
+  "grammar": {
+    "title": "A pensarci bene… — a + инфинитив вместо «если»",
+    "text": [
+      "A + инфинитив в начале фразы может значить «если»: A pensarci bene, hai ragione tu (если хорошенько подумать, ты прав). A sentire lui, è tutto facile (если его послушать, всё просто). A vederla, non diresti che ha cinquant'anni.",
+      "Это очень частые устойчивые обороты: a dire il vero (по правде говоря), a quanto pare (судя по всему), a giudicare da (судя по), a essere sincero (если честно), a farla breve (короче говоря).",
+      "Ещё a + инфинитив после первого, последнего, единственного: È stato il primo a parlare (он первым заговорил). Sei l'unico a capirmi. Fu l'ultimo ad andarsene."
+    ],
+    "table": {
+      "head": ["Оборот", "Перевод", "Пример"],
+      "rows": [
+        ["a pensarci bene", "если подумать", "A pensarci bene, è meglio così."],
+        ["a sentire lui", "если его послушать", "A sentire lui, è un genio."],
+        ["a dire il vero", "по правде говоря", "A dire il vero, non lo so."],
+        ["a giudicare da", "судя по", "A giudicare dal titolo…"],
+        ["il primo / l'unico a", "первый / единственный, кто", "Fu il primo a tradurlo."]
+      ]
+    },
+    "drills": [
+      {"q": "___ pensarci bene, la tua traduzione è migliore.", "a": "A", "opts": ["A", "Di", "Per", "Da"], "ru": "Если подумать, твой перевод лучше.", "hint": "a + инфинитив = если"},
+      {"q": "A ___ il vero, non ho letto il libro originale.", "a": "dire", "opts": ["dire", "detto", "dicendo", "dico"], "ru": "По правде говоря, я не читал оригинал.", "hint": "устойчивый оборот"},
+      {"q": "A ___ dal titolo, è un romanzo d'amore.", "a": "giudicare", "opts": ["giudicare", "giudicando", "giudizio", "giudicato"], "ru": "Судя по названию, это любовный роман.", "hint": "судя по"},
+      {"q": "Fu il primo ___ tradurre Dostoevskij in italiano.", "a": "a", "opts": ["a", "di", "per", "che"], "ru": "Он первым перевёл Достоевского на итальянский.", "hint": "il primo …"},
+      {"q": "A ___ lui, tradurre è facilissimo.", "a": "sentire", "opts": ["sentire", "sentito", "sentendo", "senti"], "ru": "Если его послушать, переводить проще простого.", "hint": "если послушать"},
+      {"q": "A farla ___, il contratto è saltato.", "a": "breve", "opts": ["breve", "corta", "presto", "piccola"], "ru": "Короче говоря, договор сорвался.", "hint": "короче говоря"}
+    ]
+  },
+  "words": [
+    {"it": "tradurre", "ru": "переводить", "ex": "Traduco dal russo all'italiano.", "exRu": "Я перевожу с русского на итальянский."},
+    {"it": "la traduzione letterale", "ru": "дословный перевод", "ex": "La traduzione letterale suona strana.", "exRu": "Дословный перевод звучит странно."},
+    {"it": "l'interpretazione simultanea", "ru": "синхронный перевод", "ex": "L'interpretazione simultanea è stancante.", "exRu": "Синхронный перевод утомителен."},
+    {"it": "la consecutiva", "ru": "последовательный перевод", "ex": "Alla riunione abbiamo fatto la consecutiva.", "exRu": "На встрече мы делали последовательный перевод."},
+    {"it": "la lingua di partenza", "ru": "исходный язык", "ex": "La lingua di partenza è il tedesco.", "exRu": "Исходный язык — немецкий."},
+    {"it": "la lingua d'arrivo", "ru": "язык перевода", "ex": "La lingua d'arrivo è l'italiano.", "exRu": "Язык перевода — итальянский."},
+    {"it": "il falso amico", "ru": "ложный друг переводчика", "ex": "«Camera» è un falso amico: non vuol dire «камера».", "exRu": "«Camera» — ложный друг: это не «камера»."},
+    {"it": "il gioco di parole", "ru": "игра слов", "ex": "Il gioco di parole è intraducibile.", "exRu": "Игру слов невозможно перевести."},
+    {"it": "intraducibile", "ru": "непереводимый", "ex": "Questa parola è intraducibile.", "exRu": "Это слово непереводимо."},
+    {"it": "la sfumatura", "ru": "оттенок", "ex": "La traduzione perde le sfumature.", "exRu": "Перевод теряет оттенки."},
+    {"it": "il significato", "ru": "значение", "ex": "Qual è il significato preciso?", "exRu": "Каково точное значение?"},
+    {"it": "il contesto", "ru": "контекст", "ex": "Dipende dal contesto.", "exRu": "Зависит от контекста."},
+    {"it": "l'equivalente", "ru": "эквивалент", "ex": "Non esiste un equivalente russo.", "exRu": "Русского эквивалента нет."},
+    {"it": "rendere", "ru": "передать (смысл)", "ex": "È difficile rendere l'ironia.", "exRu": "Трудно передать иронию."},
+    {"it": "fedele", "ru": "точный, верный (о переводе)", "ex": "La traduzione è fedele all'originale.", "exRu": "Перевод верен оригиналу."},
+    {"it": "libero", "ru": "вольный", "ex": "Ha fatto una traduzione molto libera.", "exRu": "Он сделал очень вольный перевод."},
+    {"it": "il sottotitolo", "ru": "субтитр", "ex": "Guardo i film con i sottotitoli.", "exRu": "Я смотрю фильмы с субтитрами."},
+    {"it": "il traduttore automatico", "ru": "машинный переводчик", "ex": "Il traduttore automatico sbaglia i modi di dire.", "exRu": "Машинный переводчик ошибается в идиомах."},
+    {"it": "la revisione", "ru": "редактура, вычитка", "ex": "Il testo ha bisogno di una revisione.", "exRu": "Тексту нужна вычитка."},
+    {"it": "il glossario", "ru": "глоссарий", "ex": "Prepara un glossario dei termini tecnici.", "exRu": "Подготовь глоссарий терминов."},
+    {"it": "il termine tecnico", "ru": "термин", "ex": "Non conosco questo termine tecnico.", "exRu": "Я не знаю этого термина."},
+    {"it": "bilingue", "ru": "двуязычный", "ex": "I miei figli sono bilingui.", "exRu": "Мои дети двуязычны."},
+    {"it": "madrelingua", "ru": "носитель языка", "ex": "Cerco un insegnante madrelingua.", "exRu": "Ищу учителя-носителя языка."},
+    {"it": "il calco", "ru": "калька", "ex": "«Grattacielo» è un calco dall'inglese.", "exRu": "«Grattacielo» — калька с английского."},
+    {"it": "a dire il vero", "ru": "по правде говоря", "ex": "A dire il vero, preferisco l'originale.", "exRu": "По правде говоря, я предпочитаю оригинал."},
+    {"it": "a quanto pare", "ru": "судя по всему", "ex": "A quanto pare, il libro uscirà in inglese.", "exRu": "Судя по всему, книга выйдет на английском."},
+    {"it": "a farla breve", "ru": "короче говоря", "ex": "A farla breve, ho cambiato lavoro.", "exRu": "Короче говоря, я сменил работу."},
+    {"it": "traduttore, traditore", "ru": "переводчик — предатель (поговорка)", "ex": "Come si dice: traduttore, traditore!", "exRu": "Как говорится: переводчик — предатель!"}
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "c1/118-demografia",
+  "title": "Демография и старение",
+  "titleIt": "Demografia e invecchiamento",
+  "emoji": "👵",
+  "talk": {"role": "Профессор Риччи, демограф из Рима", "scene": "Ты берёшь интервью для студенческой газеты о старении населения.", "tasks": ["спроси о причинах низкой рождаемости", "используй парные связки: sia… sia, né… né, non solo… ma anche", "обсудите будущее пенсий и ухода за пожилыми"]},
+  "grammar": {
+    "title": "Sia… sia, né… né, non solo… ma anche — парные союзы",
+    "text": [
+      "Sia … sia / sia … che — «и … и»: Il problema riguarda sia il Nord sia il Sud. Né … né — «ни … ни», и если стоит после глагола, нужно non: Non ho né figli né nipoti. В начале фразы non не нужно: Né io né lui abbiamo figli.",
+      "Non solo … ma anche — «не только … но и»: L'invecchiamento è non solo un problema economico, ma anche sociale. O … o — «или … или» (выбор): O si fanno riforme, o il sistema crolla.",
+      "Tanto … quanto — «как …, так и»: Riguarda tanto i giovani quanto gli anziani. Подлежащее с sia … sia или né … né обычно требует множественного числа: Sia la madre sia il padre lavorano."
+    ],
+    "table": {
+      "head": ["Связка", "Значение", "Пример"],
+      "rows": [
+        ["sia … sia / che", "и … и", "sia i giovani sia gli anziani"],
+        ["né … né (+ non)", "ни … ни", "Non ho né tempo né soldi."],
+        ["non solo … ma anche", "не только … но и", "non solo caro ma anche lento"],
+        ["o … o", "или … или", "O lavori o studi."],
+        ["tanto … quanto", "как …, так и", "tanto al Nord quanto al Sud"]
+      ]
+    },
+    "drills": [
+      {"q": "Il calo delle nascite riguarda ___ il Nord sia il Sud.", "a": "sia", "opts": ["sia", "né", "o", "tanto"], "ru": "Падение рождаемости касается и Севера, и Юга.", "hint": "и … и"},
+      {"q": "Non ho ___ figli né nipoti.", "a": "né", "opts": ["né", "sia", "o", "non"], "ru": "У меня нет ни детей, ни внуков.", "hint": "ни … ни"},
+      {"q": "È non solo un problema economico, ___ anche sociale.", "a": "ma", "opts": ["ma", "però", "e", "sia"], "ru": "Это не только экономическая, но и социальная проблема.", "hint": "non solo … … anche"},
+      {"q": "___ io né mia sorella abbiamo figli.", "a": "Né", "opts": ["Né", "Non", "Sia", "O"], "ru": "Ни у меня, ни у сестры нет детей.", "hint": "в начале фразы — без non"},
+      {"q": "Sia la madre sia il padre ___ a tempo pieno.", "a": "lavorano", "opts": ["lavorano", "lavora", "lavorava", "lavori"], "ru": "И мать, и отец работают полный день.", "hint": "множественное число"},
+      {"q": "___ si alzano le tasse, o si riducono le pensioni.", "a": "O", "opts": ["O", "Sia", "Né", "Tanto"], "ru": "Либо повышают налоги, либо сокращают пенсии.", "hint": "или … или"}
+    ]
+  },
+  "words": [
+    {"it": "la demografia", "ru": "демография", "ex": "La demografia italiana preoccupa.", "exRu": "Демография Италии вызывает тревогу."},
+    {"it": "il demografo", "ru": "демограф", "ex": "Il demografo prevede un calo della popolazione.", "exRu": "Демограф прогнозирует сокращение населения."},
+    {"it": "il tasso di fecondità", "ru": "коэффициент рождаемости", "ex": "Il tasso di fecondità è di 1,2 figli per donna.", "exRu": "Коэффициент рождаемости — 1,2 ребёнка на женщину."},
+    {"it": "il calo delle nascite", "ru": "падение рождаемости", "ex": "Il calo delle nascite è costante.", "exRu": "Рождаемость постоянно падает."},
+    {"it": "l'inverno demografico", "ru": "демографическая зима", "ex": "L'Italia è in pieno inverno demografico.", "exRu": "Италия переживает демографическую зиму."},
+    {"it": "l'invecchiamento", "ru": "старение", "ex": "L'invecchiamento della popolazione è rapido.", "exRu": "Население быстро стареет."},
+    {"it": "l'aspettativa di vita", "ru": "ожидаемая продолжительность жизни", "ex": "L'aspettativa di vita supera gli 83 anni.", "exRu": "Ожидаемая продолжительность жизни превышает 83 года."},
+    {"it": "la longevità", "ru": "долголетие", "ex": "La Sardegna è famosa per la longevità.", "exRu": "Сардиния знаменита долгожителями."},
+    {"it": "il centenario", "ru": "долгожитель (100 лет)", "ex": "In questo paese vivono dieci centenari.", "exRu": "В этой деревне живут десять столетних."},
+    {"it": "la terza età", "ru": "пожилой возраст", "ex": "Corsi di informatica per la terza età.", "exRu": "Курсы информатики для пожилых."},
+    {"it": "il pensionato", "ru": "пенсионер", "ex": "I pensionati fanno volontariato.", "exRu": "Пенсионеры занимаются волонтёрством."},
+    {"it": "l'età pensionabile", "ru": "пенсионный возраст", "ex": "L'età pensionabile è salita a 67 anni.", "exRu": "Пенсионный возраст поднялся до 67 лет."},
+    {"it": "il sistema previdenziale", "ru": "пенсионная система", "ex": "Il sistema previdenziale è sotto pressione.", "exRu": "Пенсионная система под давлением."},
+    {"it": "la badante", "ru": "сиделка (живущая в семье)", "ex": "La badante si occupa della nonna.", "exRu": "Сиделка ухаживает за бабушкой."},
+    {"it": "la casa di riposo", "ru": "дом престарелых", "ex": "Il nonno vive in una casa di riposo.", "exRu": "Дедушка живёт в доме престарелых."},
+    {"it": "la non autosufficienza", "ru": "неспособность к самообслуживанию", "ex": "La non autosufficienza è un costo enorme.", "exRu": "Уход за немощными стоит огромных денег."},
+    {"it": "il caregiver", "ru": "ухаживающий родственник", "ex": "Molte donne fanno da caregiver.", "exRu": "Многие женщины ухаживают за родными."},
+    {"it": "il paese fantasma", "ru": "деревня-призрак", "ex": "In Molise ci sono paesi fantasma.", "exRu": "В Молизе есть деревни-призраки."},
+    {"it": "il saldo migratorio", "ru": "миграционный прирост", "ex": "Il saldo migratorio è positivo.", "exRu": "Миграционный прирост положительный."},
+    {"it": "la popolazione attiva", "ru": "трудоспособное население", "ex": "La popolazione attiva diminuisce.", "exRu": "Трудоспособного населения становится меньше."},
+    {"it": "il ricambio generazionale", "ru": "смена поколений", "ex": "Manca il ricambio generazionale.", "exRu": "Не хватает смены поколений."},
+    {"it": "il bonus bebè", "ru": "пособие при рождении ребёнка", "ex": "Il governo ha introdotto un bonus bebè.", "exRu": "Правительство ввело пособие при рождении."},
+    {"it": "il censimento", "ru": "перепись", "ex": "L'ultimo censimento risale al 2021.", "exRu": "Последняя перепись была в 2021 году."},
+    {"it": "l'ISTAT", "ru": "ИСТАТ (статистическое агентство)", "ex": "Secondo l'ISTAT la popolazione cala.", "exRu": "По данным ИСТАТ, население сокращается."},
+    {"it": "la piramide delle età", "ru": "возрастная пирамида", "ex": "La piramide delle età è rovesciata.", "exRu": "Возрастная пирамида перевёрнута."},
+    {"it": "intergenerazionale", "ru": "межпоколенческий", "ex": "Un progetto di convivenza intergenerazionale.", "exRu": "Проект совместного проживания поколений."},
+    {"it": "il nonno-sitter", "ru": "бабушка/дедушка, сидящие с внуками", "ex": "I nonni fanno da nonno-sitter.", "exRu": "Бабушки и дедушки сидят с внуками."},
+    {"it": "l'invecchiamento attivo", "ru": "активное долголетие", "ex": "Promuoviamo l'invecchiamento attivo.", "exRu": "Мы поддерживаем активное долголетие."}
+  ]
+}

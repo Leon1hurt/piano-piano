@@ -1,0 +1,63 @@
+{
+  "id": "c1/116-burnout",
+  "title": "Выгорание и баланс",
+  "titleDe": "Burnout und Work-Life-Balance",
+  "emoji": "🔥",
+  "talk": {"role": "Valerie, бывшая менеджер, которая пережила выгорание", "scene": "Вы встретились на семинаре о стрессе на работе, и она делится своей историей.", "tasks": ["спроси, как она поняла, что выгорела", "используй существительные с предлогами: Angst vor, Lust auf, Druck auf, Interesse an", "обсудите, как найти баланс между работой и жизнью"]},
+  "grammar": {
+    "title": "Angst vor, Lust auf, Interesse an — существительные с предлогами",
+    "text": [
+      "Как и глаголы, многие существительные требуют своего предлога. Часто это тот же предлог, что у родственного глагола: sich interessieren für → das Interesse an (!), Angst haben vor → die Angst vor, sich freuen auf → die Vorfreude auf.",
+      "Частые: die Angst vor + Dat. (страх перед), die Lust auf + Akk. (желание), der Druck auf (давление на), die Kritik an + Dat. (критика), das Interesse an + Dat., der Mangel an + Dat. (нехватка), die Sorge um (забота, беспокойство о), der Anspruch auf (право на), die Rücksicht auf (учёт, внимание к).",
+      "Вопрос и местоимение: Wovor hast du Angst? — Davor, dass … Worauf hast du Lust? — Darauf, dass … Учи существительное сразу с предлогом и падежом!"
+    ],
+    "table": {
+      "head": ["Существительное", "Предлог + падеж", "Пример"],
+      "rows": [
+        ["die Angst", "vor + Dat.", "Angst vor dem Scheitern"],
+        ["die Lust", "auf + Akk.", "keine Lust auf Arbeit"],
+        ["das Interesse / die Kritik", "an + Dat.", "Kritik an der Firma"],
+        ["der Mangel", "an + Dat.", "Mangel an Schlaf"],
+        ["der Anspruch / die Rücksicht", "auf + Akk.", "Anspruch auf Urlaub"]
+      ]
+    },
+    "drills": [
+      {"q": "Sie hatte große Angst ___ dem Scheitern.", "a": "vor", "opts": ["vor", "auf", "an", "über"], "ru": "Она очень боялась провала.", "hint": "Angst …"},
+      {"q": "Ich habe heute keine Lust ___ Überstunden.", "a": "auf", "opts": ["auf", "an", "für", "zu"], "ru": "Мне сегодня совсем не хочется перерабатывать.", "hint": "Lust …"},
+      {"q": "Es herrscht ein Mangel ___ Personal.", "a": "an", "opts": ["an", "von", "für", "aus"], "ru": "Не хватает персонала.", "hint": "Mangel …"},
+      {"q": "Jeder Arbeitnehmer hat Anspruch ___ Urlaub.", "a": "auf", "opts": ["auf", "an", "für", "zu"], "ru": "Каждый работник имеет право на отпуск.", "hint": "Anspruch …"},
+      {"q": "Die Mitarbeiter üben Kritik ___ der Geschäftsführung.", "a": "an", "opts": ["an", "über", "gegen", "auf"], "ru": "Сотрудники критикуют руководство.", "hint": "Kritik …"},
+      {"q": "___ hast du am meisten Angst? — Vor dem Chef.", "a": "Wovor", "opts": ["Wovor", "Worauf", "Woran", "Wofür"], "ru": "Чего ты больше всего боишься? — Начальника.", "hint": "Angst vor → wo(r)+…"}
+    ]
+  },
+  "words": [
+    {"de": "das Burnout", "ru": "выгорание", "ex": "Burnout ist als Syndrom anerkannt.", "exRu": "Выгорание признано синдромом."},
+    {"de": "ausgebrannt", "ru": "выгоревший", "ex": "Ich fühle mich ausgebrannt.", "exRu": "Я чувствую себя выгоревшим."},
+    {"de": "überlastet", "ru": "перегруженный", "ex": "Ich bin völlig überlastet.", "exRu": "Я совершенно перегружен."},
+    {"de": "die Arbeitsbelastung", "ru": "рабочая нагрузка", "ex": "Die Arbeitsbelastung ist nicht mehr tragbar.", "exRu": "Нагрузка уже невыносима."},
+    {"de": "die Überstunden", "ru": "сверхурочные", "ex": "Ich mache jeden Abend Überstunden.", "exRu": "Я каждый вечер перерабатываю."},
+    {"de": "der Workaholic", "ru": "трудоголик", "ex": "Mein Vater war ein Workaholic.", "exRu": "Мой отец был трудоголиком."},
+    {"de": "die ständige Erreichbarkeit", "ru": "постоянная доступность", "ex": "Die ständige Erreichbarkeit stresst mich.", "exRu": "Необходимость быть всегда на связи меня напрягает."},
+    {"de": "die Work-Life-Balance", "ru": "баланс работы и жизни", "ex": "Ich suche eine bessere Work-Life-Balance.", "exRu": "Я ищу лучший баланс работы и жизни."},
+    {"de": "die Akkus aufladen", "ru": "перезарядить батарейки", "ex": "Im Urlaub lade ich meine Akkus auf.", "exRu": "В отпуске я перезаряжаюсь."},
+    {"de": "die Auszeit", "ru": "перерыв, пауза", "ex": "Sie hat sich eine Auszeit genommen.", "exRu": "Она взяла паузу."},
+    {"de": "das Sabbatjahr", "ru": "творческий отпуск", "ex": "Ich träume von einem Sabbatjahr.", "exRu": "Мечтаю о годичном отпуске."},
+    {"de": "die chronische Müdigkeit", "ru": "хроническая усталость", "ex": "Er leidet an chronischer Müdigkeit.", "exRu": "Он страдает хронической усталостью."},
+    {"de": "gereizt", "ru": "раздражённый", "ex": "Ich bin ständig gereizt.", "exRu": "Я постоянно раздражён."},
+    {"de": "das Warnsignal", "ru": "тревожный сигнал", "ex": "Schlaflosigkeit war das erste Warnsignal.", "exRu": "Бессонница стала первым тревожным сигналом."},
+    {"de": "zusammenbrechen", "ru": "сломаться, рухнуть", "ex": "Eines Tages bin ich im Büro zusammengebrochen.", "exRu": "Однажды я сломалась прямо в офисе."},
+    {"de": "Grenzen setzen", "ru": "ставить границы", "ex": "Lerne, Grenzen zu setzen.", "exRu": "Научись ставить границы."},
+    {"de": "Nein sagen", "ru": "говорить «нет»", "ex": "Ich habe gelernt, Nein zu sagen.", "exRu": "Я научился говорить «нет»."},
+    {"de": "der Perfektionismus", "ru": "перфекционизм", "ex": "Perfektionismus führt zum Burnout.", "exRu": "Перфекционизм ведёт к выгоранию."},
+    {"de": "das schlechte Gewissen", "ru": "угрызения совести", "ex": "Wenn ich mich ausruhe, habe ich ein schlechtes Gewissen.", "exRu": "Когда я отдыхаю, меня мучает совесть."},
+    {"de": "die Vier-Tage-Woche", "ru": "четырёхдневная неделя", "ex": "Die Firma testet die Vier-Tage-Woche.", "exRu": "Фирма пробует четырёхдневку."},
+    {"de": "das betriebliche Gesundheitsmanagement", "ru": "забота о здоровье сотрудников", "ex": "Die Firma investiert ins betriebliche Gesundheitsmanagement.", "exRu": "Фирма вкладывается в здоровье сотрудников."},
+    {"de": "demotiviert", "ru": "без мотивации", "ex": "Ich fühle mich demotiviert.", "exRu": "У меня нет мотивации."},
+    {"de": "die Angst vor", "ru": "страх перед", "ex": "Die Angst vor dem Versagen lähmt mich.", "exRu": "Страх неудачи меня парализует."},
+    {"de": "die Lust auf", "ru": "желание чего-то", "ex": "Ich habe Lust auf Urlaub.", "exRu": "Хочу в отпуск."},
+    {"de": "der Mangel an", "ru": "нехватка", "ex": "Mangel an Schlaf macht krank.", "exRu": "Нехватка сна вредит здоровью."},
+    {"de": "der Anspruch auf", "ru": "право на", "ex": "Sie hat Anspruch auf Elternzeit.", "exRu": "У неё есть право на отпуск по уходу."},
+    {"de": "das Tempo", "ru": "темп", "ex": "Das Tempo ist zu hoch.", "exRu": "Темп слишком высокий."},
+    {"de": "kürzertreten", "ru": "сбавить обороты", "ex": "Der Arzt hat mir geraten kürzerzutreten.", "exRu": "Врач посоветовал мне сбавить обороты."}
+  ]
+}

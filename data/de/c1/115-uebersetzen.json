@@ -1,0 +1,63 @@
+{
+  "id": "c1/115-uebersetzen",
+  "title": "Перевод и ложные друзья",
+  "titleDe": "Übersetzen und falsche Freunde",
+  "emoji": "🗣️",
+  "talk": {"role": "Claudia, синхронная переводчица из Женевы", "scene": "Ты пришёл на день открытых дверей школы переводчиков и расспрашиваешь её о профессии.", "tasks": ["спроси о трудностях перевода: falsche Freunde, Wortspiele", "различай значения werden: Ich werde Dolmetscher / Das wird übersetzt / Er wird krank sein", "переведите вместе пару русских поговорок"]},
+  "grammar": {
+    "title": "Пять лиц werden",
+    "text": [
+      "Werden — самый многоликий глагол. 1) Самостоятельный — «становиться»: Ich werde Dolmetscher. Es wird dunkel. 2) Futur I: Ich werde morgen übersetzen. 3) Пассив: Der Text wird übersetzt (текст переводят).",
+      "4) Konjunktiv II (würde): Ich würde gern Arabisch lernen. 5) Предположение о настоящем или прошлом: Er wird wohl krank sein (он, наверное, болен). Sie wird den Zug verpasst haben (она, должно быть, опоздала на поезд). Часто с wohl, schon, sicher.",
+      "Как понять, что перед тобой? Смотри на вторую часть: прилагательное или существительное — «становиться»; инфинитив — будущее или предположение; Partizip II — пассив. Wurde — прошедшее (wurde übersetzt), würde — сослагательное."
+    ],
+    "table": {
+      "head": ["Роль", "Форма", "Пример"],
+      "rows": [
+        ["становиться", "werden + сущ./прил.", "Er wird Übersetzer."],
+        ["будущее", "werden + Infinitiv", "Ich werde es übersetzen."],
+        ["пассив", "werden + Partizip II", "Das Buch wird übersetzt."],
+        ["Konjunktiv II", "würde + Infinitiv", "Ich würde das anders sagen."],
+        ["предположение", "werden + wohl + Infinitiv", "Er wird wohl müde sein."]
+      ]
+    },
+    "drills": [
+      {"q": "Nach dem Studium will sie Dolmetscherin ___.", "a": "werden", "opts": ["werden", "sein", "wird", "worden"], "ru": "После учёбы она хочет стать переводчицей.", "hint": "становиться"},
+      {"q": "Der Roman ___ gerade ins Russische übersetzt.", "a": "wird", "opts": ["wird", "würde", "ist", "hat"], "ru": "Роман сейчас переводят на русский.", "hint": "пассив, процесс"},
+      {"q": "Er antwortet nicht — er ___ wohl schon schlafen.", "a": "wird", "opts": ["wird", "würde", "wurde", "ist"], "ru": "Он не отвечает — наверное, уже спит.", "hint": "предположение"},
+      {"q": "Ich ___ diesen Satz anders übersetzen.", "a": "würde", "opts": ["würde", "wurde", "werde", "wird"], "ru": "Я бы перевёл эту фразу иначе.", "hint": "«бы»"},
+      {"q": "Das Buch ___ 1950 zum ersten Mal übersetzt.", "a": "wurde", "opts": ["wurde", "würde", "wird", "war"], "ru": "Книгу впервые перевели в 1950 году.", "hint": "пассив, прошедшее"},
+      {"q": "Sie wird den Zug verpasst ___.", "a": "haben", "opts": ["haben", "sein", "werden", "hat"], "ru": "Она, должно быть, опоздала на поезд.", "hint": "предположение о прошлом"}
+    ]
+  },
+  "words": [
+    {"de": "übersetzen", "ru": "переводить (письменно)", "ex": "Ich übersetze aus dem Russischen ins Deutsche.", "exRu": "Я перевожу с русского на немецкий."},
+    {"de": "die wörtliche Übersetzung", "ru": "дословный перевод", "ex": "Die wörtliche Übersetzung klingt seltsam.", "exRu": "Дословный перевод звучит странно."},
+    {"de": "das Simultandolmetschen", "ru": "синхронный перевод", "ex": "Simultandolmetschen ist anstrengend.", "exRu": "Синхронный перевод утомителен."},
+    {"de": "die Ausgangssprache", "ru": "исходный язык", "ex": "Die Ausgangssprache ist Italienisch.", "exRu": "Исходный язык — итальянский."},
+    {"de": "die Zielsprache", "ru": "язык перевода", "ex": "Die Zielsprache ist Deutsch.", "exRu": "Язык перевода — немецкий."},
+    {"de": "der falsche Freund", "ru": "ложный друг переводчика", "ex": "«Familiar» und «familiär» sind falsche Freunde.", "exRu": "«Familiar» и «familiär» — ложные друзья."},
+    {"de": "das Wortspiel", "ru": "игра слов", "ex": "Das Wortspiel ist unübersetzbar.", "exRu": "Игру слов невозможно перевести."},
+    {"de": "unübersetzbar", "ru": "непереводимый", "ex": "Das Wort «Heimat» gilt als unübersetzbar.", "exRu": "Слово «Heimat» считается непереводимым."},
+    {"de": "die Nuance", "ru": "нюанс, оттенок", "ex": "Die Übersetzung verliert Nuancen.", "exRu": "Перевод теряет нюансы."},
+    {"de": "die Bedeutung", "ru": "значение", "ex": "Was ist die genaue Bedeutung?", "exRu": "Каково точное значение?"},
+    {"de": "der Zusammenhang", "ru": "контекст, связь", "ex": "Das hängt vom Zusammenhang ab.", "exRu": "Это зависит от контекста."},
+    {"de": "die Entsprechung", "ru": "соответствие, эквивалент", "ex": "Es gibt keine russische Entsprechung.", "exRu": "Русского эквивалента нет."},
+    {"de": "wiedergeben", "ru": "передать (смысл)", "ex": "Ironie ist schwer wiederzugeben.", "exRu": "Иронию трудно передать."},
+    {"de": "originalgetreu", "ru": "близкий к оригиналу", "ex": "Die Übersetzung ist originalgetreu.", "exRu": "Перевод близок к оригиналу."},
+    {"de": "frei übersetzen", "ru": "переводить вольно", "ex": "Er hat den Titel frei übersetzt.", "exRu": "Он вольно перевёл название."},
+    {"de": "synchronisieren", "ru": "дублировать", "ex": "Der Film wurde schlecht synchronisiert.", "exRu": "Фильм плохо дублировали."},
+    {"de": "die maschinelle Übersetzung", "ru": "машинный перевод", "ex": "Maschinelle Übersetzung scheitert an Redewendungen.", "exRu": "Машинный перевод спотыкается на идиомах."},
+    {"de": "das Lektorat", "ru": "редактура", "ex": "Der Text geht ins Lektorat.", "exRu": "Текст идёт на редактуру."},
+    {"de": "das Glossar", "ru": "глоссарий", "ex": "Erstelle ein Glossar der Fachbegriffe.", "exRu": "Составь глоссарий терминов."},
+    {"de": "der Fachbegriff", "ru": "термин", "ex": "Diesen Fachbegriff kenne ich nicht.", "exRu": "Этот термин мне незнаком."},
+    {"de": "die Zweisprachigkeit", "ru": "двуязычие", "ex": "Zweisprachigkeit trainiert das Gehirn.", "exRu": "Двуязычие тренирует мозг."},
+    {"de": "umschreiben", "ru": "перефразировать", "ex": "Versuch, den Satz umzuschreiben.", "exRu": "Попробуй перефразировать предложение."},
+    {"de": "die Mehrdeutigkeit", "ru": "многозначность, двусмысленность", "ex": "Der Satz hat eine Mehrdeutigkeit.", "exRu": "У фразы двойной смысл."},
+    {"de": "mehrdeutig", "ru": "двусмысленный", "ex": "Das Original ist mehrdeutig.", "exRu": "Оригинал двусмыслен."},
+    {"de": "die Lokalisierung", "ru": "локализация", "ex": "Ich arbeite in der Lokalisierung von Spielen.", "exRu": "Я работаю в локализации игр."},
+    {"de": "der Übersetzer", "ru": "переводчик (письменный)", "ex": "Der Übersetzer hat gute Arbeit geleistet.", "exRu": "Переводчик хорошо поработал."},
+    {"de": "beeidigt", "ru": "присяжный (о переводчике)", "ex": "Ich brauche einen beeidigten Übersetzer.", "exRu": "Мне нужен присяжный переводчик."},
+    {"de": "die Dolmetscherkabine", "ru": "кабина переводчика", "ex": "In der Dolmetscherkabine ist es eng.", "exRu": "В кабине переводчика тесно."}
+  ]
+}

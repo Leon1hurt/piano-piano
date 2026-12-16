@@ -1,0 +1,63 @@
+{
+  "id": "c1/117-enogastronomia",
+  "title": "Гастрономия и вино",
+  "titleIt": "Enogastronomia",
+  "emoji": "🍷",
+  "talk": {"role": "Альберто, сомелье из Пьемонта", "scene": "Ты на дегустации в винодельне в Ланге.", "tasks": ["сравни вина: Questo è più fruttato che tannico / più costoso di quello", "спроси, какое вино подойдёт к блюду", "расскажи о гастрономии своей страны"]},
+  "grammar": {
+    "title": "Più di или più che? — тонкости сравнения",
+    "text": [
+      "Più … di — когда сравниваем два предмета (или лица) по одному признаку: Il Barolo è più caro del Dolcetto. Questo vino è più famoso di quello. После di — существительное или местоимение.",
+      "Più … che — когда сравниваем два признака одного предмета, два глагола, два предлога или два количества: Questo vino è più fruttato che tannico (скорее фруктовое, чем танинное). Mi piace più bere che mangiare. Fa più caldo a Roma che a Milano. C'è più acqua che vino.",
+      "Перед глаголом в личной форме — di quanto (+ congiuntivo или индикатив): È più buono di quanto pensassi (вкуснее, чем я думал). Равенство: tanto … quanto, così … come: È tanto elegante quanto potente."
+    ],
+    "table": {
+      "head": ["Что сравниваем", "Связка", "Пример"],
+      "rows": [
+        ["два предмета", "più … di", "Il Barolo è più caro del Dolcetto."],
+        ["два признака", "più … che", "È più dolce che secco."],
+        ["два глагола / места", "più … che", "Più bere che mangiare. Più a Roma che a Milano."],
+        ["с придаточным", "più … di quanto", "Più buono di quanto pensassi."],
+        ["равенство", "tanto … quanto", "Tanto fresco quanto profumato."]
+      ]
+    },
+    "drills": [
+      {"q": "Il Barolo è più caro ___ Dolcetto.", "a": "del", "opts": ["del", "che il", "di quanto", "come il"], "ru": "Бароло дороже Дольчетто.", "hint": "два предмета"},
+      {"q": "Questo vino è più fruttato ___ tannico.", "a": "che", "opts": ["che", "di", "del", "quanto"], "ru": "Это вино скорее фруктовое, чем танинное.", "hint": "два признака"},
+      {"q": "Mi piace più cucinare ___ mangiare.", "a": "che", "opts": ["che", "di", "del", "come"], "ru": "Мне больше нравится готовить, чем есть.", "hint": "два глагола"},
+      {"q": "Il piatto era più buono di ___ pensassi.", "a": "quanto", "opts": ["quanto", "che", "come", "quello"], "ru": "Блюдо оказалось вкуснее, чем я думал.", "hint": "перед глаголом"},
+      {"q": "Si beve più vino al Nord ___ al Sud?", "a": "che", "opts": ["che", "di", "del", "quanto"], "ru": "На Севере пьют больше вина, чем на Юге?", "hint": "два места с предлогом"},
+      {"q": "È un vino tanto elegante ___ potente.", "a": "quanto", "opts": ["quanto", "che", "di", "come"], "ru": "Это вино настолько же элегантное, насколько мощное.", "hint": "tanto …"}
+    ]
+  },
+  "words": [
+    {"it": "l'enogastronomia", "ru": "гастрономия и вино", "ex": "L'enogastronomia attira molti turisti.", "exRu": "Гастрономия и вино привлекают многих туристов."},
+    {"it": "il sommelier", "ru": "сомелье", "ex": "Il sommelier consiglia un rosso.", "exRu": "Сомелье советует красное."},
+    {"it": "la degustazione", "ru": "дегустация", "ex": "Abbiamo prenotato una degustazione.", "exRu": "Мы записались на дегустацию."},
+    {"it": "la cantina", "ru": "винодельня; погреб", "ex": "La cantina produce Barolo da un secolo.", "exRu": "Винодельня делает бароло уже век."},
+    {"it": "il vitigno", "ru": "сорт винограда", "ex": "Il Nebbiolo è un vitigno piemontese.", "exRu": "Неббиоло — пьемонтский сорт винограда."},
+    {"it": "la vendemmia", "ru": "сбор винограда", "ex": "La vendemmia inizia a settembre.", "exRu": "Сбор винограда начинается в сентябре."},
+    {"it": "l'annata", "ru": "год урожая (вина)", "ex": "Il 2016 è stata un'ottima annata.", "exRu": "2016-й был отличным годом."},
+    {"it": "invecchiare", "ru": "выдерживать (вино)", "ex": "Il vino invecchia in botti di rovere.", "exRu": "Вино выдерживают в дубовых бочках."},
+    {"it": "la botte", "ru": "бочка", "ex": "Il vino riposa in botte.", "exRu": "Вино отдыхает в бочке."},
+    {"it": "il bouquet", "ru": "букет (аромат)", "ex": "Il bouquet è complesso.", "exRu": "Букет сложный."},
+    {"it": "fruttato", "ru": "фруктовый", "ex": "Il bianco è fresco e fruttato.", "exRu": "Белое свежее и фруктовое."},
+    {"it": "tannico", "ru": "танинный", "ex": "Il Barolo giovane è molto tannico.", "exRu": "Молодое бароло очень танинное."},
+    {"it": "corposo", "ru": "насыщенный, плотный", "ex": "Preferisco i vini corposi.", "exRu": "Я предпочитаю насыщенные вина."},
+    {"it": "secco", "ru": "сухой", "ex": "Un bianco secco, per favore.", "exRu": "Белое сухое, пожалуйста."},
+    {"it": "frizzante", "ru": "игристый, слегка газированный", "ex": "Il Lambrusco è frizzante.", "exRu": "Ламбруско игристое."},
+    {"it": "il DOC", "ru": "вино контролируемого происхождения", "ex": "È un vino DOC.", "exRu": "Это вино с контролем происхождения."},
+    {"it": "il presidio Slow Food", "ru": "продукт под защитой Slow Food", "ex": "Questo formaggio è un presidio Slow Food.", "exRu": "Этот сыр под защитой Slow Food."},
+    {"it": "il prodotto tipico", "ru": "местный продукт", "ex": "Compriamo prodotti tipici.", "exRu": "Покупаем местные продукты."},
+    {"it": "il tartufo", "ru": "трюфель", "ex": "Il tartufo bianco d'Alba costa una fortuna.", "exRu": "Белый трюфель из Альбы стоит целое состояние."},
+    {"it": "lo chef stellato", "ru": "шеф со звездой Мишлен", "ex": "Lo chef stellato ha aperto una trattoria.", "exRu": "Шеф со звездой открыл тратторию."},
+    {"it": "la ricetta tradizionale", "ru": "традиционный рецепт", "ex": "È la ricetta tradizionale della nonna.", "exRu": "Это традиционный бабушкин рецепт."},
+    {"it": "il palato", "ru": "нёбо, вкус", "ex": "Ha un palato raffinato.", "exRu": "У него тонкий вкус."},
+    {"it": "il retrogusto", "ru": "послевкусие", "ex": "Ha un retrogusto amaro.", "exRu": "У него горькое послевкусие."},
+    {"it": "sorseggiare", "ru": "потягивать", "ex": "Sorseggiavamo un rosso al tramonto.", "exRu": "Мы потягивали красное на закате."},
+    {"it": "il calice", "ru": "бокал (на ножке)", "ex": "Un calice di Prosecco, grazie.", "exRu": "Бокал просекко, спасибо."},
+    {"it": "astemio", "ru": "непьющий", "ex": "Sono astemio, prendo un'acqua.", "exRu": "Я не пью, возьму воду."},
+    {"it": "il buongustaio", "ru": "гурман", "ex": "Mio zio è un buongustaio.", "exRu": "Мой дядя — гурман."},
+    {"it": "la stella Michelin", "ru": "звезда Мишлен", "ex": "Il ristorante ha due stelle Michelin.", "exRu": "У ресторана две звезды Мишлен."}
+  ]
+}

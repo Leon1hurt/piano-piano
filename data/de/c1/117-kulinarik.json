@@ -1,0 +1,63 @@
+{
+  "id": "c1/117-kulinarik",
+  "title": "Гастрономия и вино",
+  "titleDe": "Kulinarik und Wein",
+  "emoji": "🍷",
+  "talk": {"role": "Albert, сомелье из долины Мозеля", "scene": "Ты на дегустации в винодельне на Мозеле.", "tasks": ["расскажи, когда, почему, как и куда ты поедешь: Ich fahre morgen wegen der Weinprobe mit dem Zug an die Mosel", "спроси, какое вино подойдёт к блюду", "расскажи о гастрономии своей страны"]},
+  "grammar": {
+    "title": "Wann? Warum? Wie? Wo? — порядок обстоятельств",
+    "text": [
+      "Если в предложении несколько обстоятельств, их обычный порядок: когда — почему — как — где/куда (Te-Ka-Mo-Lo: temporal, kausal, modal, lokal). Ich fahre morgen (wann) wegen der Weinprobe (warum) mit dem Zug (wie) an die Mosel (wohin).",
+      "Дополнения: местоимение стоит раньше обстоятельств, а существительное в Akkusativ — обычно после времени: Ich habe ihm gestern den Wein gezeigt. Ich habe gestern meinem Freund den Wein gezeigt. Nicht стоит перед тем, что отрицает, обычно перед местом и способом: Ich fahre nicht mit dem Auto.",
+      "Любое обстоятельство можно вынести на первое место для выделения — тогда остальные сохраняют порядок: Wegen der Weinprobe fahre ich morgen mit dem Zug an die Mosel."
+    ],
+    "table": {
+      "head": ["Te — wann?", "Ka — warum?", "Mo — wie?", "Lo — wo / wohin?"],
+      "rows": [
+        ["morgen", "wegen der Probe", "mit dem Zug", "an die Mosel"],
+        ["am Samstag", "aus Neugier", "zu Fuß", "zum Markt"],
+        ["jeden Abend", "zur Entspannung", "gemütlich", "auf der Terrasse"],
+        ["gestern", "wegen des Regens", "schnell", "nach Hause"],
+        ["heute", "aus Zeitmangel", "mit dem Bus", "ins Büro"]
+      ]
+    },
+    "drills": [
+      {"q": "Ich fahre morgen ___ mit dem Zug an die Mosel.", "a": "wegen der Weinprobe", "opts": ["wegen der Weinprobe", "an die Mosel", "morgen", "mit dem Auto"], "ru": "Я завтра из-за дегустации еду поездом на Мозель.", "hint": "когда — почему — как — куда"},
+      {"q": "Wir haben am Samstag ___ auf dem Markt Käse gekauft.", "a": "gemütlich", "opts": ["gemütlich", "am Samstag", "auf dem Markt", "nach Hause"], "ru": "В субботу мы не спеша купили сыр на рынке.", "hint": "как? — перед где?"},
+      {"q": "Er trinkt abends ___ ein Glas Wein auf der Terrasse.", "a": "zur Entspannung", "opts": ["zur Entspannung", "auf dem Balkon", "nach Hause", "abends"], "ru": "Вечером он для расслабления выпивает бокал вина на террасе.", "hint": "почему/зачем — после когда"},
+      {"q": "Ich habe ___ gestern den Wein gezeigt.", "a": "ihm", "opts": ["ihm", "ihn", "er", "sein"], "ru": "Я вчера показал ему вино.", "hint": "местоимение — рано"},
+      {"q": "Wegen des Regens ___ wir gestern zu Hause gekocht.", "a": "haben", "opts": ["haben", "wir haben", "sind", "hatten wir"], "ru": "Из-за дождя мы вчера готовили дома.", "hint": "после вынесенного — сразу глагол"},
+      {"q": "Wir fahren ___ mit dem Auto, sondern mit dem Fahrrad.", "a": "nicht", "opts": ["nicht", "kein", "keine", "nichts"], "ru": "Мы едем не на машине, а на велосипеде.", "hint": "отрицание способа"}
+    ]
+  },
+  "words": [
+    {"de": "die Kulinarik", "ru": "гастрономия, кулинарное искусство", "ex": "Die regionale Kulinarik zieht Touristen an.", "exRu": "Местная гастрономия привлекает туристов."},
+    {"de": "der Sommelier", "ru": "сомелье", "ex": "Der Sommelier empfiehlt einen Riesling.", "exRu": "Сомелье рекомендует рислинг."},
+    {"de": "die Weinprobe", "ru": "дегустация вина", "ex": "Wir haben eine Weinprobe gebucht.", "exRu": "Мы записались на дегустацию."},
+    {"de": "das Weingut", "ru": "винодельня", "ex": "Das Weingut gibt es seit 1850.", "exRu": "Винодельня существует с 1850 года."},
+    {"de": "der Winzer", "ru": "винодел", "ex": "Der Winzer führt uns durch den Keller.", "exRu": "Винодел проводит нас по погребу."},
+    {"de": "die Rebsorte", "ru": "сорт винограда", "ex": "Riesling ist die wichtigste Rebsorte an der Mosel.", "exRu": "Рислинг — главный сорт на Мозеле."},
+    {"de": "die Weinlese", "ru": "сбор винограда", "ex": "Die Weinlese beginnt im September.", "exRu": "Сбор винограда начинается в сентябре."},
+    {"de": "der Jahrgang", "ru": "год урожая", "ex": "2019 war ein ausgezeichneter Jahrgang.", "exRu": "2019 год был превосходным."},
+    {"de": "das Fass", "ru": "бочка", "ex": "Der Wein liegt zwei Jahre im Fass.", "exRu": "Вино два года лежит в бочке."},
+    {"de": "das Bukett", "ru": "букет (аромат)", "ex": "Das Bukett ist sehr komplex.", "exRu": "Букет очень сложный."},
+    {"de": "fruchtig", "ru": "фруктовый", "ex": "Der Weißwein ist frisch und fruchtig.", "exRu": "Белое свежее и фруктовое."},
+    {"de": "herb", "ru": "терпкий", "ex": "Der junge Rotwein ist sehr herb.", "exRu": "Молодое красное очень терпкое."},
+    {"de": "vollmundig", "ru": "насыщенный, полнотелый", "ex": "Ich mag vollmundige Rotweine.", "exRu": "Я люблю насыщенные красные."},
+    {"de": "trocken", "ru": "сухой", "ex": "Einen trockenen Weißwein, bitte.", "exRu": "Белое сухое, пожалуйста."},
+    {"de": "lieblich", "ru": "полусладкий", "ex": "Meine Oma trinkt nur liebliche Weine.", "exRu": "Бабушка пьёт только полусладкие."},
+    {"de": "der Sekt", "ru": "игристое вино", "ex": "Zum Geburtstag gibt es Sekt.", "exRu": "На день рождения — игристое."},
+    {"de": "passen zu", "ru": "подходить к", "ex": "Welcher Wein passt zu Fisch?", "exRu": "Какое вино подходит к рыбе?"},
+    {"de": "das Gütesiegel", "ru": "знак качества", "ex": "Der Käse trägt ein Gütesiegel.", "exRu": "На сыре знак качества."},
+    {"de": "die Spezialität", "ru": "фирменное блюдо, специалитет", "ex": "Das ist eine Spezialität der Region.", "exRu": "Это местный специалитет."},
+    {"de": "aus der Region", "ru": "местного производства", "ex": "Wir kochen nur mit Zutaten aus der Region.", "exRu": "Мы готовим только из местных продуктов."},
+    {"de": "der Sternekoch", "ru": "шеф со звездой", "ex": "Der Sternekoch eröffnet ein Bistro.", "exRu": "Звёздный шеф открывает бистро."},
+    {"de": "das Familienrezept", "ru": "семейный рецепт", "ex": "Das ist ein altes Familienrezept.", "exRu": "Это старый семейный рецепт."},
+    {"de": "der Gaumen", "ru": "нёбо, вкус", "ex": "Er hat einen feinen Gaumen.", "exRu": "У него тонкий вкус."},
+    {"de": "der Abgang", "ru": "послевкусие (вина)", "ex": "Der Wein hat einen langen Abgang.", "exRu": "У вина долгое послевкусие."},
+    {"de": "das Weinglas", "ru": "бокал для вина", "ex": "Ein Weinglas ist zerbrochen.", "exRu": "Разбился бокал."},
+    {"de": "der Feinschmecker", "ru": "гурман", "ex": "Mein Onkel ist ein Feinschmecker.", "exRu": "Мой дядя — гурман."},
+    {"de": "der Michelin-Stern", "ru": "звезда Мишлен", "ex": "Das Restaurant hat zwei Michelin-Sterne.", "exRu": "У ресторана две звезды Мишлен."},
+    {"de": "die Straußwirtschaft", "ru": "сезонный винный трактир", "ex": "Im Herbst öffnen die Straußwirtschaften.", "exRu": "Осенью открываются сезонные винные трактиры."}
+  ]
+}

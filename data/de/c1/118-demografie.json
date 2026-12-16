@@ -1,0 +1,63 @@
+{
+  "id": "c1/118-demografie",
+  "title": "Демография и старение",
+  "titleDe": "Demografie und Alterung",
+  "emoji": "👵",
+  "talk": {"role": "Professorin Richter, демограф из Ростока", "scene": "Ты берёшь интервью для студенческой газеты о старении населения.", "tasks": ["спроси о причинах низкой рождаемости", "используй книжные глаголы с Genitiv: Die Rente bedarf einer Reform / Wir gedenken der Opfer", "обсудите будущее пенсий и ухода за пожилыми"]},
+  "grammar": {
+    "title": "Bedürfen, sich annehmen, gedenken — глаголы с Genitiv",
+    "text": [
+      "Немного глаголов требуют родительного падежа — они звучат книжно и официально. Bedürfen (нуждаться): Das System bedarf einer Reform. Gedenken (чтить память): Wir gedenken der Opfer. Sich annehmen (взяться за, позаботиться): Der Staat muss sich der Pflege annehmen.",
+      "Ещё: sich erinnern + Gen. (книжно, обычно an + Akk.): Er erinnerte sich des Tages. Sich schämen + Gen. (стыдиться): Sie schämt sich ihrer Armut. Jemanden beschuldigen + Gen. (обвинять): Man beschuldigt ihn des Betrugs. Sich enthalten (воздержаться): Er enthielt sich der Stimme.",
+      "В разговоре их обычно заменяют: brauchen (вместо bedürfen), sich kümmern um (вместо sich annehmen), sich erinnern an. Но в газетах, законах и речах Genitiv-глаголы встречаются постоянно."
+    ],
+    "table": {
+      "head": ["Глагол", "Значение", "Пример"],
+      "rows": [
+        ["bedürfen + Gen.", "нуждаться", "Das bedarf einer Erklärung."],
+        ["gedenken + Gen.", "чтить память", "Wir gedenken der Toten."],
+        ["sich annehmen + Gen.", "взяться за", "Sie nahm sich des Problems an."],
+        ["beschuldigen + Akk. + Gen.", "обвинять в", "Man beschuldigt ihn des Diebstahls."],
+        ["sich enthalten + Gen.", "воздержаться", "Er enthielt sich der Stimme."]
+      ]
+    },
+    "drills": [
+      {"q": "Das Rentensystem bedarf ___ dringenden Reform.", "a": "einer", "opts": ["einer", "eine", "einen", "einem"], "ru": "Пенсионная система срочно нуждается в реформе.", "hint": "Genitiv, ж. р."},
+      {"q": "Am Sonntag gedenken wir ___ Opfer.", "a": "der", "opts": ["der", "den", "die", "dem"], "ru": "В воскресенье мы чтим память жертв.", "hint": "Genitiv мн. ч."},
+      {"q": "Der Staat muss sich ___ Pflege annehmen.", "a": "der", "opts": ["der", "die", "den", "dem"], "ru": "Государство должно взять на себя заботу об уходе.", "hint": "die Pflege → Genitiv"},
+      {"q": "Man beschuldigt ihn ___ Betrugs.", "a": "des", "opts": ["des", "dem", "den", "der"], "ru": "Его обвиняют в мошенничестве.", "hint": "der Betrug → Genitiv"},
+      {"q": "Bei der Abstimmung enthielt sie sich ___ Stimme.", "a": "der", "opts": ["der", "die", "ihre", "dem"], "ru": "При голосовании она воздержалась.", "hint": "устойчиво: sich der Stimme enthalten"},
+      {"q": "Umgangssprachlich sagt man statt «Das bedarf keiner Erklärung»: Das ___ keine Erklärung.", "a": "braucht", "opts": ["braucht", "bedarf", "gedenkt", "nimmt"], "ru": "Разговорно вместо «не нуждается в объяснении» говорят: …", "hint": "простой глагол"}
+    ]
+  },
+  "words": [
+    {"de": "die Demografie", "ru": "демография", "ex": "Die Demografie Deutschlands verändert sich.", "exRu": "Демография Германии меняется."},
+    {"de": "der demografische Wandel", "ru": "демографические изменения", "ex": "Der demografische Wandel betrifft alle.", "exRu": "Демографические изменения касаются всех."},
+    {"de": "der Geburtenrückgang", "ru": "снижение рождаемости", "ex": "Der Geburtenrückgang hat viele Ursachen.", "exRu": "У снижения рождаемости много причин."},
+    {"de": "die Alterung", "ru": "старение", "ex": "Die Alterung der Gesellschaft schreitet voran.", "exRu": "Общество стареет."},
+    {"de": "die Lebenserwartung", "ru": "ожидаемая продолжительность жизни", "ex": "Die Lebenserwartung liegt bei 81 Jahren.", "exRu": "Ожидаемая продолжительность жизни — 81 год."},
+    {"de": "die Hochbetagten", "ru": "люди очень преклонного возраста", "ex": "Die Zahl der Hochbetagten wächst.", "exRu": "Число людей очень преклонного возраста растёт."},
+    {"de": "die Senioren", "ru": "пожилые люди", "ex": "Kurse für Senioren sind sehr beliebt.", "exRu": "Курсы для пожилых очень популярны."},
+    {"de": "der Ruhestand", "ru": "пенсия (состояние)", "ex": "Mein Vater ist seit Mai im Ruhestand.", "exRu": "Мой отец с мая на пенсии."},
+    {"de": "das Renteneintrittsalter", "ru": "пенсионный возраст", "ex": "Das Renteneintrittsalter steigt auf 67.", "exRu": "Пенсионный возраст поднимается до 67."},
+    {"de": "die Rentenversicherung", "ru": "пенсионное страхование", "ex": "Die Rentenversicherung steht unter Druck.", "exRu": "Пенсионное страхование под давлением."},
+    {"de": "der Generationenvertrag", "ru": "договор поколений", "ex": "Der Generationenvertrag wackelt.", "exRu": "Договор поколений шатается."},
+    {"de": "pflegebedürftig", "ru": "нуждающийся в уходе", "ex": "Immer mehr Menschen sind pflegebedürftig.", "exRu": "Всё больше людей нуждаются в уходе."},
+    {"de": "pflegende Angehörige", "ru": "ухаживающие родственники", "ex": "Pflegende Angehörige brauchen Unterstützung.", "exRu": "Ухаживающим родственникам нужна поддержка."},
+    {"de": "die Landflucht", "ru": "бегство из деревни", "ex": "Die Landflucht entleert die Dörfer.", "exRu": "Бегство из деревни опустошает сёла."},
+    {"de": "die Erwerbsbevölkerung", "ru": "трудоспособное население", "ex": "Die Erwerbsbevölkerung nimmt ab.", "exRu": "Трудоспособного населения становится меньше."},
+    {"de": "schrumpfen", "ru": "сокращаться", "ex": "Die Bevölkerung schrumpft.", "exRu": "Население сокращается."},
+    {"de": "das Kindergeld", "ru": "детское пособие", "ex": "Das Kindergeld wurde erhöht.", "exRu": "Детское пособие повысили."},
+    {"de": "der Kita-Platz", "ru": "место в детском саду", "ex": "Wir suchen seit Monaten einen Kita-Platz.", "exRu": "Мы месяцами ищем место в детсаду."},
+    {"de": "die Vereinbarkeit von Familie und Beruf", "ru": "совмещение семьи и работы", "ex": "Die Vereinbarkeit von Familie und Beruf ist schwierig.", "exRu": "Совмещать семью и работу трудно."},
+    {"de": "die Volkszählung", "ru": "перепись населения", "ex": "Die letzte Volkszählung war 2022.", "exRu": "Последняя перепись была в 2022 году."},
+    {"de": "das Statistische Bundesamt", "ru": "Федеральное статистическое ведомство", "ex": "Laut Statistischem Bundesamt sinkt die Geburtenrate.", "exRu": "По данным Федерального статистического ведомства, рождаемость падает."},
+    {"de": "die Alterspyramide", "ru": "возрастная пирамида", "ex": "Die Alterspyramide sieht aus wie ein Pilz.", "exRu": "Возрастная пирамида похожа на гриб."},
+    {"de": "das Mehrgenerationenhaus", "ru": "дом нескольких поколений", "ex": "Im Mehrgenerationenhaus treffen sich Jung und Alt.", "exRu": "В доме поколений встречаются молодые и старые."},
+    {"de": "bedürfen", "ru": "нуждаться (книжно)", "ex": "Das bedarf keiner Erklärung.", "exRu": "Это не нуждается в объяснении."},
+    {"de": "gedenken", "ru": "чтить память", "ex": "Wir gedenken der Verstorbenen.", "exRu": "Мы чтим память умерших."},
+    {"de": "sich annehmen", "ru": "взяться за, позаботиться", "ex": "Die Stadt nimmt sich des Problems an.", "exRu": "Город берётся за решение проблемы."},
+    {"de": "die Altersvorsorge", "ru": "накопления на старость", "ex": "Man sollte früh mit der Altersvorsorge beginnen.", "exRu": "Копить на старость стоит начинать рано."},
+    {"de": "die Grundrente", "ru": "базовая пенсия", "ex": "Die Grundrente hilft Geringverdienern.", "exRu": "Базовая пенсия помогает малообеспеченным."}
+  ]
+}
