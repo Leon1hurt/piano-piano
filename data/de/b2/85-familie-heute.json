@@ -1,0 +1,63 @@
+{
+  "id": "b2/85-familie-heute",
+  "title": "Семья сегодня",
+  "titleDe": "Familie heute",
+  "emoji": "👨‍👩‍👧",
+  "talk": {"role": "Oma Hilde, бабушка большой семьи из Шварцвальда", "scene": "За воскресным обедом вы спорите, как изменилась семья за 50 лет.", "tasks": ["сравни семью раньше и сейчас: Großfamilie, Einzelkind, Patchworkfamilie", "говори живо, с частицами: Das ist halt so! Komm doch mal vorbei! Wo warst du denn?", "обсудите, как совместить работу и детей"]},
+  "grammar": {
+    "title": "Doch, ja, mal, denn, halt — частицы живой речи",
+    "text": [
+      "Немецкая разговорная речь полна маленьких слов, которые не переводятся дословно, но добавляют эмоцию. Denn — в вопросах, интерес или удивление: Wo warst du denn? Mal — смягчает просьбу: Kannst du mal helfen?",
+      "Doch — упрёк, напоминание или дружеский призыв: Das habe ich dir doch gesagt! (Я же тебе говорил!) Komm doch mal vorbei! (Заходи как-нибудь!) Ja — «ведь, же» про общеизвестное или удивление: Du bist ja schon da!",
+      "Halt и eben — «так уж есть, ничего не поделаешь»: Teenager sind halt so. Das ist eben so. Halt больше говорят на юге, eben — на севере. Частицы стоят в середине фразы, после глагола и местоимений."
+    ],
+    "table": {
+      "head": ["Частица", "Оттенок", "Пример"],
+      "rows": [
+        ["denn", "интерес в вопросе", "Was ist denn los?"],
+        ["mal", "мягкая просьба", "Hilf mir mal!"],
+        ["doch", "упрёк, призыв", "Komm doch mit!"],
+        ["ja", "ведь, же; удивление", "Das weißt du ja."],
+        ["halt / eben", "так уж есть", "Kinder sind halt laut."]
+      ]
+    },
+    "drills": [
+      {"q": "Wo warst du ___ so lange?", "a": "denn", "opts": ["denn", "mal", "eben", "halt"], "ru": "Где же ты был так долго?", "hint": "интерес в вопросе"},
+      {"q": "Kannst du ___ kurz den Tisch decken?", "a": "mal", "opts": ["mal", "denn", "halt", "ja"], "ru": "Можешь быстренько накрыть на стол?", "hint": "мягкая просьба"},
+      {"q": "Das habe ich dir ___ schon hundertmal gesagt!", "a": "doch", "opts": ["doch", "denn", "mal", "etwa"], "ru": "Я же тебе это уже сто раз говорил!", "hint": "упрёк"},
+      {"q": "Teenager sind ___ so, da kann man nichts machen.", "a": "halt", "opts": ["halt", "denn", "mal", "etwa"], "ru": "Подростки уж такие, ничего не поделаешь.", "hint": "так уж есть"},
+      {"q": "Du bist ___ schon da! Wir dachten, du kommst später.", "a": "ja", "opts": ["ja", "denn", "mal", "etwa"], "ru": "Ты уже здесь! Мы думали, ты придёшь позже.", "hint": "удивление"},
+      {"q": "Ruf ___ deine Oma an, sie freut sich!", "a": "doch mal", "opts": ["doch mal", "denn mal", "mal denn", "ja denn"], "ru": "Позвони-ка бабушке, она обрадуется!", "hint": "дружеский призыв"}
+    ]
+  },
+  "words": [
+    {"de": "die Patchworkfamilie", "ru": "семья с детьми от разных браков", "ex": "Wir sind eine Patchworkfamilie.", "exRu": "У нас семья с детьми от разных браков."},
+    {"de": "alleinerziehend", "ru": "воспитывающий ребёнка один", "ex": "Sie ist alleinerziehend mit zwei Kindern.", "exRu": "Она одна растит двоих детей."},
+    {"de": "die Alleinerziehende", "ru": "мать-одиночка", "ex": "Alleinerziehende brauchen mehr Hilfe.", "exRu": "Матерям-одиночкам нужно больше помощи."},
+    {"de": "die eingetragene Partnerschaft", "ru": "зарегистрированное партнёрство", "ex": "Sie leben in einer eingetragenen Partnerschaft.", "exRu": "Они в зарегистрированном партнёрстве."},
+    {"de": "die Ehe für alle", "ru": "брак для всех (однополый брак)", "ex": "Die Ehe für alle gibt es seit 2017.", "exRu": "Брак для всех существует с 2017 года."},
+    {"de": "das Sorgerecht", "ru": "право опеки", "ex": "Beide Eltern haben das Sorgerecht.", "exRu": "У обоих родителей право опеки."},
+    {"de": "der Unterhalt", "ru": "алименты, содержание", "ex": "Er zahlt jeden Monat Unterhalt.", "exRu": "Он каждый месяц платит алименты."},
+    {"de": "der Stiefvater", "ru": "отчим", "ex": "Ich verstehe mich gut mit meinem Stiefvater.", "exRu": "Я хорошо лажу с отчимом."},
+    {"de": "die Stiefmutter", "ru": "мачеха", "ex": "Im Märchen ist die Stiefmutter immer böse.", "exRu": "В сказках мачеха всегда злая."},
+    {"de": "der Halbbruder", "ru": "единокровный/единоутробный брат", "ex": "Mein Halbbruder ist zehn.", "exRu": "Моему брату по одному из родителей десять."},
+    {"de": "die Großfamilie", "ru": "большая семья", "ex": "Früher lebte man in Großfamilien.", "exRu": "Раньше жили большими семьями."},
+    {"de": "das Einzelkind", "ru": "единственный ребёнок", "ex": "Als Einzelkind war ich verwöhnt.", "exRu": "Как единственный ребёнок я был избалован."},
+    {"de": "die Geburtenrate", "ru": "рождаемость", "ex": "Die Geburtenrate ist niedrig.", "exRu": "Рождаемость низкая."},
+    {"de": "die Elternzeit", "ru": "отпуск по уходу за ребёнком", "ex": "Er nimmt sechs Monate Elternzeit.", "exRu": "Он берёт полгода отпуска по уходу за ребёнком."},
+    {"de": "das Elterngeld", "ru": "пособие родителям", "ex": "Das Elterngeld hilft im ersten Jahr.", "exRu": "Родительское пособие помогает в первый год."},
+    {"de": "die Kita", "ru": "детский сад, ясли", "ex": "Wir haben endlich einen Kitaplatz.", "exRu": "Мы наконец получили место в садике."},
+    {"de": "die Vereinbarkeit", "ru": "совместимость (работы и семьи)", "ex": "Die Vereinbarkeit von Familie und Beruf ist schwer.", "exRu": "Совмещать семью и работу трудно."},
+    {"de": "die Rollenverteilung", "ru": "распределение ролей", "ex": "Die Rollenverteilung hat sich verändert.", "exRu": "Распределение ролей изменилось."},
+    {"de": "der Hausmann", "ru": "домохозяин", "ex": "Mein Bruder ist gerne Hausmann.", "exRu": "Мой брат охотно занимается домом."},
+    {"de": "der Nesthocker", "ru": "взрослый, живущий с родителями", "ex": "Mit dreißig noch zu Hause — ein echter Nesthocker!", "exRu": "В тридцать всё ещё дома — настоящий «птенец»!"},
+    {"de": "die Adoption", "ru": "усыновление", "ex": "Die Adoption dauerte zwei Jahre.", "exRu": "Усыновление заняло два года."},
+    {"de": "adoptieren", "ru": "усыновлять", "ex": "Sie haben ein Mädchen adoptiert.", "exRu": "Они удочерили девочку."},
+    {"de": "der Generationenkonflikt", "ru": "конфликт поколений", "ex": "Beim Essen spürt man den Generationenkonflikt.", "exRu": "За столом чувствуется конфликт поколений."},
+    {"de": "die Bindung", "ru": "привязанность, связь", "ex": "Die Bindung zu den Großeltern ist eng.", "exRu": "Связь с бабушкой и дедушкой тесная."},
+    {"de": "das Erbe", "ru": "наследство", "ex": "Sie haben sich wegen des Erbes gestritten.", "exRu": "Они поссорились из-за наследства."},
+    {"de": "erben", "ru": "наследовать", "ex": "Er hat das Haus geerbt.", "exRu": "Он унаследовал дом."},
+    {"de": "das Pflegeheim", "ru": "дом престарелых", "ex": "Sie will nicht ins Pflegeheim.", "exRu": "Она не хочет в дом престарелых."},
+    {"de": "die Pflegekraft", "ru": "сиделка, работник по уходу", "ex": "Eine Pflegekraft kommt jeden Morgen.", "exRu": "Каждое утро приходит сиделка."}
+  ]
+}

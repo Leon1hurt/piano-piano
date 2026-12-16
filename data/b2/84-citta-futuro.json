@@ -1,0 +1,63 @@
+{
+  "id": "b2/84-citta-futuro",
+  "title": "Город будущего",
+  "titleIt": "La città del futuro",
+  "emoji": "🏙️",
+  "talk": {"role": "Даниэле, архитектор-урбанист в Милане", "scene": "Ты пришёл на общественное обсуждение нового квартала.", "tasks": ["расскажи, что не нравится в твоём районе: traffico, smog, poco verde", "используй fare + infinito: Il comune dovrebbe far costruire… / Mi sono fatto spiegare il progetto", "предложи идеи: piste ciclabili, tetti verdi, zone pedonali"]},
+  "grammar": {
+    "title": "Far costruire, farsi sentire — fare + infinito",
+    "text": [
+      "Fare + инфинитив значит «поручить, заставить сделать» — делает кто-то другой: Il comune ha fatto costruire un parco (муниципалитет построил парк — руками строителей). Ho fatto riparare la bici (мне починили велосипед).",
+      "Местоимения ставятся перед fare: La faccio riparare. L'ho fatta riparare (причастие согласуется с la). Кому поручают — через a: Ho fatto riparare la bici al meccanico → Gliel'ho fatta riparare.",
+      "Farsi + инфинитив — «сделать для себя у кого-то»: Mi sono fatto tagliare i capelli. Устойчивые выражения: farsi sentire (заявить о себе), farsi vedere (показаться), farsi capire (объясниться). А lasciare + инфинитив значит «позволить»: Lasciami parlare!"
+    ],
+    "table": {
+      "head": ["Конструкция", "Значение", "Пример"],
+      "rows": [
+        ["fare + infinito", "поручить сделать", "Il comune fa costruire una scuola."],
+        ["la / lo + fare + infinito", "с местоимением", "L'ho fatta riparare."],
+        ["fare + infinito + a qualcuno", "поручить кому-то", "Ho fatto controllare i conti al commercialista."],
+        ["farsi + infinito", "сделать себе (у кого-то)", "Mi sono fatto tagliare i capelli."],
+        ["lasciare + infinito", "позволить", "Lascia giocare i bambini!"]
+      ]
+    },
+    "drills": [
+      {"q": "Il sindaco ha fatto ___ un nuovo parco.", "a": "costruire", "opts": ["costruire", "costruito", "costruendo", "costruisce"], "ru": "Мэр построил новый парк (поручил построить).", "hint": "fare + инфинитив"},
+      {"q": "La bici era rotta, così l'ho fatta ___.", "a": "riparare", "opts": ["riparare", "riparata", "riparato", "riparando"], "ru": "Велосипед был сломан, и я отдал его в ремонт.", "hint": "fare + инфинитив"},
+      {"q": "Mi sono fatto ___ i capelli.", "a": "tagliare", "opts": ["tagliare", "tagliato", "tagliati", "tagliando"], "ru": "Я подстригся (в парикмахерской).", "hint": "farsi + инфинитив"},
+      {"q": "I cittadini devono farsi ___ dal comune.", "a": "sentire", "opts": ["sentire", "sentito", "sentiti", "sentono"], "ru": "Жители должны заявить о себе муниципалитету.", "hint": "farsi + инфинитив"},
+      {"q": "Il sindaco non lascia ___ le auto nel centro.", "a": "entrare", "opts": ["entrare", "entrate", "entrato", "entrino"], "ru": "Мэр не пускает машины в центр.", "hint": "lasciare + инфинитив"},
+      {"q": "La nuova metro? La ___ costruire una ditta francese.", "a": "fa", "opts": ["fa", "ha", "è", "sta"], "ru": "Новое метро? Его строит (по заказу) французская фирма.", "hint": "fare + инфинитив"}
+    ]
+  },
+  "words": [
+    {"it": "la città intelligente", "ru": "умный город", "ex": "Una città intelligente usa i dati per il traffico.", "exRu": "Умный город использует данные для управления движением."},
+    {"it": "la mobilità sostenibile", "ru": "экологичный транспорт", "ex": "Il comune punta sulla mobilità sostenibile.", "exRu": "Город делает ставку на экологичный транспорт."},
+    {"it": "il car sharing", "ru": "каршеринг", "ex": "Uso il car sharing due volte a settimana.", "exRu": "Я пользуюсь каршерингом два раза в неделю."},
+    {"it": "il monopattino elettrico", "ru": "электросамокат", "ex": "I monopattini elettrici sono ovunque.", "exRu": "Электросамокаты повсюду."},
+    {"it": "la zona a traffico limitato", "ru": "зона ограниченного движения", "ex": "Non puoi entrare nella zona a traffico limitato.", "exRu": "Тебе нельзя въезжать в зону ограниченного движения."},
+    {"it": "il verde urbano", "ru": "городская зелень", "ex": "Serve più verde urbano.", "exRu": "Нужно больше зелени в городе."},
+    {"it": "il bosco verticale", "ru": "«вертикальный лес» (дом с деревьями)", "ex": "Il Bosco Verticale è famoso nel mondo.", "exRu": "«Вертикальный лес» известен на весь мир."},
+    {"it": "il tetto verde", "ru": "зелёная крыша", "ex": "I tetti verdi rinfrescano gli edifici.", "exRu": "Зелёные крыши охлаждают здания."},
+    {"it": "riqualificare", "ru": "обновлять, реконструировать", "ex": "Vogliono riqualificare la vecchia fabbrica.", "exRu": "Хотят перестроить старую фабрику."},
+    {"it": "l'urbanista", "ru": "урбанист, градостроитель", "ex": "L'urbanista ha presentato il progetto.", "exRu": "Урбанист представил проект."},
+    {"it": "il piano regolatore", "ru": "генплан города", "ex": "Il piano regolatore vieta nuove costruzioni.", "exRu": "Генплан запрещает новое строительство."},
+    {"it": "il consumo di suolo", "ru": "застройка земли", "ex": "Bisogna fermare il consumo di suolo.", "exRu": "Нужно остановить застройку земли."},
+    {"it": "la colonnina di ricarica", "ru": "зарядная станция", "ex": "Non trovo una colonnina di ricarica.", "exRu": "Не могу найти зарядную станцию."},
+    {"it": "l'auto elettrica", "ru": "электромобиль", "ex": "Ho comprato un'auto elettrica.", "exRu": "Я купил электромобиль."},
+    {"it": "la vivibilità", "ru": "комфорт для жизни", "ex": "La vivibilità della città è migliorata.", "exRu": "Жить в городе стало комфортнее."},
+    {"it": "la gentrificazione", "ru": "джентрификация", "ex": "La gentrificazione fa salire gli affitti.", "exRu": "Джентрификация поднимает аренду."},
+    {"it": "l'orto urbano", "ru": "городской огород", "ex": "Coltivo pomodori nell'orto urbano.", "exRu": "Я выращиваю помидоры в городском огороде."},
+    {"it": "l'isola di calore", "ru": "остров тепла", "ex": "Il cemento crea isole di calore.", "exRu": "Бетон создаёт острова тепла."},
+    {"it": "la città dei 15 minuti", "ru": "город 15 минут", "ex": "Nella città dei 15 minuti tutto è vicino.", "exRu": "В «городе 15 минут» всё рядом."},
+    {"it": "la densità", "ru": "плотность", "ex": "La densità abitativa è molto alta.", "exRu": "Плотность населения очень высокая."},
+    {"it": "l'edificio", "ru": "здание", "ex": "È un edificio a basso consumo.", "exRu": "Это энергоэффективное здание."},
+    {"it": "il degrado urbano", "ru": "запустение в городе", "ex": "Il degrado urbano alimenta la paura.", "exRu": "Запустение в городе усиливает страх."},
+    {"it": "pedonalizzare", "ru": "делать пешеходным", "ex": "Vogliono pedonalizzare la piazza.", "exRu": "Хотят сделать площадь пешеходной."},
+    {"it": "il quartiere dormitorio", "ru": "спальный район", "ex": "Vivo in un quartiere dormitorio.", "exRu": "Я живу в спальном районе."},
+    {"it": "progettare", "ru": "проектировать", "ex": "Hanno progettato un quartiere senza auto.", "exRu": "Спроектировали квартал без машин."},
+    {"it": "la pista ciclabile protetta", "ru": "отделённая велодорожка", "ex": "Serve una pista ciclabile protetta.", "exRu": "Нужна отделённая велодорожка."},
+    {"it": "la rigenerazione urbana", "ru": "обновление городской среды", "ex": "La rigenerazione urbana parte dalle periferie.", "exRu": "Обновление городской среды начинается с окраин."},
+    {"it": "l'edilizia popolare", "ru": "социальное жильё", "ex": "Mancano case di edilizia popolare.", "exRu": "Не хватает социального жилья."}
+  ]
+}

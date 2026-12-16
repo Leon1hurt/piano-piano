@@ -1,0 +1,63 @@
+{
+  "id": "b2/84-stadt-zukunft",
+  "title": "Город будущего",
+  "titleDe": "Die Stadt der Zukunft",
+  "emoji": "🏙️",
+  "talk": {"role": "Herr Wagner, градостроитель в Гамбурге", "scene": "Ты пришёл на общественное обсуждение нового квартала.", "tasks": ["расскажи, что не нравится в твоём районе: Verkehr, Lärm, wenig Grün", "прочитай правила из проекта с sein/haben + zu: Fahrräder sind im Hof abzustellen", "предложи идеи: Radwege, Dachgärten, autofreie Straßen"]},
+  "grammar": {
+    "title": "Das ist zu beachten — sein / haben + zu + инфинитив",
+    "text": [
+      "В официальных текстах — правилах, инструкциях, объявлениях — вместо müssen и können часто пишут sein + zu + инфинитив. Значение пассивное: Die Regeln sind zu beachten = Die Regeln müssen beachtet werden. Das Problem ist nicht zu lösen = kann nicht gelöst werden.",
+      "Haben + zu + инфинитив значит «быть обязанным» (активно): Sie haben den Ausweis vorzuzeigen = Sie müssen den Ausweis vorzeigen. В разговоре: Ich habe noch viel zu tun (у меня ещё много дел).",
+      "У глаголов с отделяемой приставкой zu встаёт внутрь: abstellen → abzustellen, einreichen → einzureichen, anmelden → anzumelden. Что значит фраза — «надо» или «можно», — понятно из контекста."
+    ],
+    "table": {
+      "head": ["Конструкция", "= Что значит", "Пример"],
+      "rows": [
+        ["sein + zu", "muss … werden", "Der Antrag ist bis Mai einzureichen."],
+        ["sein + zu", "kann … werden", "Der Lärm ist kaum zu ertragen."],
+        ["nicht zu + Inf.", "нельзя", "Das ist nicht zu ändern."],
+        ["haben + zu", "müssen (активно)", "Sie haben den Ausweis vorzuzeigen."],
+        ["приставка", "zu внутри", "anmelden → anzumelden"]
+      ]
+    },
+    "drills": [
+      {"q": "Die Fahrräder sind im Hof ___.", "a": "abzustellen", "opts": ["abzustellen", "zu abstellen", "abstellen", "abgestellt zu"], "ru": "Велосипеды нужно ставить во дворе.", "hint": "zu внутри отделяемого глагола"},
+      {"q": "Der Lärm ist kaum ___ ertragen.", "a": "zu", "opts": ["zu", "um", "zum", "an"], "ru": "Шум почти невозможно вынести.", "hint": "sein + zu"},
+      {"q": "Die Bürger ___ ihre Meinung bis Mai mitzuteilen.", "a": "haben", "opts": ["haben", "sind", "werden", "müssen"], "ru": "Жители должны сообщить своё мнение до мая.", "hint": "активно: обязаны"},
+      {"q": "Das Problem ist leider nicht zu ___.", "a": "lösen", "opts": ["lösen", "gelöst", "löst", "lösend"], "ru": "Эту проблему, к сожалению, не решить.", "hint": "zu + инфинитив"},
+      {"q": "Bauanträge sind online ___.", "a": "einzureichen", "opts": ["einzureichen", "zu einreichen", "einreichen", "eingereicht"], "ru": "Заявки на строительство подаются онлайн.", "hint": "zu внутри отделяемого глагола"},
+      {"q": "Wir ___ noch viel zu tun, bis die Stadt grün ist.", "a": "haben", "opts": ["haben", "sind", "werden", "lassen"], "ru": "Нам ещё много предстоит сделать, пока город не станет зелёным.", "hint": "haben + zu"}
+    ]
+  },
+  "words": [
+    {"de": "die Smart City", "ru": "умный город", "ex": "Eine Smart City nutzt Daten für den Verkehr.", "exRu": "Умный город использует данные для управления транспортом."},
+    {"de": "die Verkehrswende", "ru": "переход на экологичный транспорт", "ex": "Die Verkehrswende braucht Zeit.", "exRu": "Переход на экологичный транспорт требует времени."},
+    {"de": "das Carsharing", "ru": "каршеринг", "ex": "Ich nutze Carsharing statt eines eigenen Autos.", "exRu": "Я пользуюсь каршерингом вместо своей машины."},
+    {"de": "der Feinstaub", "ru": "мелкодисперсная пыль", "ex": "Der Feinstaub ist schlecht für die Lunge.", "exRu": "Мелкая пыль вредна для лёгких."},
+    {"de": "die Luftverschmutzung", "ru": "загрязнение воздуха", "ex": "Die Luftverschmutzung ist im Winter am höchsten.", "exRu": "Загрязнение воздуха выше всего зимой."},
+    {"de": "das Stadtgrün", "ru": "городская зелень", "ex": "Wir brauchen mehr Stadtgrün.", "exRu": "Нам нужно больше зелени в городе."},
+    {"de": "die Dachbegrünung", "ru": "озеленение крыш", "ex": "Dachbegrünung kühlt die Gebäude.", "exRu": "Озеленение крыш охлаждает здания."},
+    {"de": "die Sanierung", "ru": "капитальный ремонт, реконструкция", "ex": "Die Sanierung des Viertels ist fertig.", "exRu": "Реконструкция квартала завершена."},
+    {"de": "der Stadtplaner", "ru": "градостроитель", "ex": "Der Stadtplaner stellte das Projekt vor.", "exRu": "Градостроитель представил проект."},
+    {"de": "das Hochhaus", "ru": "высотка", "ex": "Am Hafen entsteht ein neues Hochhaus.", "exRu": "В порту строится новая высотка."},
+    {"de": "der Bebauungsplan", "ru": "план застройки", "ex": "Der Bebauungsplan erlaubt keine Hochhäuser.", "exRu": "План застройки не разрешает высотки."},
+    {"de": "die Flächenversiegelung", "ru": "запечатывание почвы (асфальт, бетон)", "ex": "Flächenversiegelung führt zu Überschwemmungen.", "exRu": "Асфальтирование земли ведёт к наводнениям."},
+    {"de": "der Nahverkehr", "ru": "общественный транспорт (городской)", "ex": "Der Nahverkehr soll billiger werden.", "exRu": "Городской транспорт должен подешеветь."},
+    {"de": "die Ladesäule", "ru": "зарядная станция", "ex": "Ich finde keine freie Ladesäule.", "exRu": "Не могу найти свободную зарядку."},
+    {"de": "das E-Auto", "ru": "электромобиль", "ex": "Er hat sich ein E-Auto gekauft.", "exRu": "Он купил электромобиль."},
+    {"de": "die Lebensqualität", "ru": "качество жизни", "ex": "Die Lebensqualität ist hier hoch.", "exRu": "Качество жизни здесь высокое."},
+    {"de": "die Gentrifizierung", "ru": "джентрификация", "ex": "Die Gentrifizierung verdrängt alte Mieter.", "exRu": "Джентрификация вытесняет старых жильцов."},
+    {"de": "der Leerstand", "ru": "пустующие помещения", "ex": "In der Innenstadt gibt es viel Leerstand.", "exRu": "В центре много пустующих помещений."},
+    {"de": "der Gemeinschaftsgarten", "ru": "общественный сад", "ex": "Im Gemeinschaftsgarten wachsen Tomaten.", "exRu": "В общественном саду растут помидоры."},
+    {"de": "die Hitzeinsel", "ru": "остров тепла", "ex": "Beton macht die Stadt zur Hitzeinsel.", "exRu": "Бетон превращает город в остров тепла."},
+    {"de": "die Bürgerbeteiligung", "ru": "участие жителей", "ex": "Ohne Bürgerbeteiligung geht es nicht.", "exRu": "Без участия жителей ничего не выйдет."},
+    {"de": "der Stadtrat", "ru": "городской совет", "ex": "Der Stadtrat hat das Projekt beschlossen.", "exRu": "Городской совет одобрил проект."},
+    {"de": "der Bewohner", "ru": "житель", "ex": "Die Bewohner wurden befragt.", "exRu": "Жителей опросили."},
+    {"de": "autofrei", "ru": "без машин", "ex": "Die Innenstadt soll autofrei werden.", "exRu": "Центр должен стать свободным от машин."},
+    {"de": "die Wohnungsnot", "ru": "нехватка жилья", "ex": "Die Wohnungsnot ist das größte Problem.", "exRu": "Нехватка жилья — главная проблема."},
+    {"de": "der Sozialwohnungsbau", "ru": "строительство социального жилья", "ex": "Der Sozialwohnungsbau muss steigen.", "exRu": "Строительство социального жилья должно расти."},
+    {"de": "die Fassadenbegrünung", "ru": "вертикальное озеленение фасадов", "ex": "Fassadenbegrünung verbessert die Luft.", "exRu": "Озеленение фасадов улучшает воздух."},
+    {"de": "die Straßenbeleuchtung", "ru": "уличное освещение", "ex": "Die Straßenbeleuchtung ist jetzt aus LED.", "exRu": "Уличное освещение теперь светодиодное."}
+  ]
+}

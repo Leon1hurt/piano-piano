@@ -1,0 +1,63 @@
+{
+  "id": "b2/83-turismo-sostenibile",
+  "title": "Ответственный туризм",
+  "titleIt": "Turismo sostenibile",
+  "emoji": "🧳",
+  "talk": {"role": "Сильвия, жительница Венеции и активистка", "scene": "Вы спорите о том, как туристы меняют её город.", "tasks": ["опиши, как ведут себя некоторые туристы: Si comportano come se fossero a casa loro", "вырази сожаление или мечту: Magari ci fossero meno navi! / Magari l'avessi saputo prima!", "предложи, как путешествовать ответственно: bassa stagione, guide locali, treno"]},
+  "grammar": {
+    "title": "Come se fosse casa sua — come se и magari + congiuntivo",
+    "text": [
+      "Come se значит «как будто» и всегда требует congiuntivo imperfetto, если речь об одновременном действии: Si comportano come se fossero a casa loro. Parla come se sapesse tutto. Время главного глагола не важно — после come se всё равно imperfetto.",
+      "Если «как будто» относится к тому, что было раньше, — congiuntivo trapassato: Mi ha guardato come se avessi detto una sciocchezza. Parla di Roma come se ci avesse vissuto per anni.",
+      "Magari + congiuntivo imperfetto выражает мечту — «вот бы!»: Magari potessi viaggiare di più! А с trapassato — сожаление о прошлом: Magari l'avessi saputo prima! (Если бы я знал раньше!) В обычной речи magari ещё значит «может быть»: Magari vengo anch'io."
+    ],
+    "table": {
+      "head": ["Конструкция", "Значение", "Пример"],
+      "rows": [
+        ["come se + cong. imperfetto", "как будто (сейчас)", "Si comporta come se fosse a casa."],
+        ["come se + cong. trapassato", "как будто (раньше)", "Parla come se l'avesse visto."],
+        ["magari + cong. imperfetto", "вот бы! (мечта)", "Magari avessi più tempo!"],
+        ["magari + cong. trapassato", "если бы тогда! (сожаление)", "Magari fossi partito prima!"],
+        ["magari + indicativo", "может быть", "Magari ci vediamo domani."]
+      ]
+    },
+    "drills": [
+      {"q": "I turisti si comportano come se ___ a casa loro.", "a": "fossero", "opts": ["fossero", "sono", "siano", "saranno"], "ru": "Туристы ведут себя так, будто они у себя дома.", "hint": "come se + cong. imperfetto"},
+      {"q": "Mi ha guardato come se ___ una sciocchezza.", "a": "avessi detto", "opts": ["avessi detto", "ho detto", "dirò", "abbia detto"], "ru": "Он посмотрел на меня так, будто я сказал глупость.", "hint": "раньше → trapassato"},
+      {"q": "Magari ___ più tempo per viaggiare!", "a": "avessi", "opts": ["avessi", "ho", "abbia", "avrò"], "ru": "Вот бы у меня было больше времени на путешествия!", "hint": "мечта"},
+      {"q": "Il centro sembra un museo, come se nessuno ci ___ più.", "a": "vivesse", "opts": ["vivesse", "vive", "viva", "vivrà"], "ru": "Центр похож на музей, как будто там больше никто не живёт.", "hint": "come se + cong. imperfetto"},
+      {"q": "Magari l'___ prima! Avremmo evitato la folla.", "a": "avessimo saputo", "opts": ["avessimo saputo", "abbiamo saputo", "sapevamo", "sapremo"], "ru": "Если бы мы знали раньше! Мы бы избежали толпы.", "hint": "сожаление о прошлом"},
+      {"q": "Parla di Roma come se ci ___ per anni.", "a": "avesse vissuto", "opts": ["avesse vissuto", "ha vissuto", "vivrà", "abbia vissuto"], "ru": "Он говорит о Риме так, будто прожил там годы.", "hint": "раньше → trapassato"}
+    ]
+  },
+  "words": [
+    {"it": "il turismo di massa", "ru": "массовый туризм", "ex": "Il turismo di massa sta cambiando Venezia.", "exRu": "Массовый туризм меняет Венецию."},
+    {"it": "il turismo sostenibile", "ru": "устойчивый туризм", "ex": "Il turismo sostenibile rispetta il territorio.", "exRu": "Устойчивый туризм бережёт территорию."},
+    {"it": "l'overtourism", "ru": "перетуризм", "ex": "L'overtourism è un problema in molte città.", "exRu": "Перетуризм — проблема многих городов."},
+    {"it": "la meta", "ru": "цель путешествия, направление", "ex": "La Toscana è una meta molto amata.", "exRu": "Тоскана — очень любимое направление."},
+    {"it": "l'affitto breve", "ru": "краткосрочная аренда", "ex": "Gli affitti brevi fanno salire i prezzi.", "exRu": "Краткосрочная аренда поднимает цены."},
+    {"it": "la struttura ricettiva", "ru": "место размещения (гостиница и т. п.)", "ex": "Le strutture ricettive sono tutte piene.", "exRu": "Все гостиницы заполнены."},
+    {"it": "l'escursionista", "ru": "турист-пешеход, экскурсант", "ex": "Gli escursionisti devono restare sui sentieri.", "exRu": "Туристы должны оставаться на тропах."},
+    {"it": "lo spopolamento", "ru": "убыль населения", "ex": "Lo spopolamento colpisce i paesi di montagna.", "exRu": "Убыль населения затрагивает горные деревни."},
+    {"it": "la tassa di soggiorno", "ru": "туристический сбор", "ex": "La tassa di soggiorno è di tre euro a notte.", "exRu": "Туристический сбор — три евро за ночь."},
+    {"it": "il ticket d'ingresso", "ru": "плата за вход", "ex": "Venezia ha introdotto un ticket d'ingresso.", "exRu": "Венеция ввела плату за вход."},
+    {"it": "l'alta stagione", "ru": "высокий сезон", "ex": "In alta stagione i prezzi raddoppiano.", "exRu": "В высокий сезон цены удваиваются."},
+    {"it": "la bassa stagione", "ru": "низкий сезон", "ex": "Viaggio sempre in bassa stagione.", "exRu": "Я всегда путешествую в низкий сезон."},
+    {"it": "il turista mordi e fuggi", "ru": "турист «на один день»", "ex": "Il turista mordi e fuggi spende poco.", "exRu": "Однодневный турист тратит мало."},
+    {"it": "la nave da crociera", "ru": "круизный лайнер", "ex": "Le navi da crociera non entrano più in laguna.", "exRu": "Круизные лайнеры больше не заходят в лагуну."},
+    {"it": "l'artigianato locale", "ru": "местные ремёсла", "ex": "Compra souvenir di artigianato locale.", "exRu": "Покупай сувениры местных мастеров."},
+    {"it": "la guida locale", "ru": "местный гид", "ex": "La guida locale conosce ogni angolo.", "exRu": "Местный гид знает каждый уголок."},
+    {"it": "il patrimonio dell'umanità", "ru": "всемирное наследие", "ex": "Il centro storico è patrimonio dell'umanità.", "exRu": "Исторический центр — объект всемирного наследия."},
+    {"it": "preservare", "ru": "сохранять", "ex": "Bisogna preservare il paesaggio.", "exRu": "Нужно сохранять ландшафт."},
+    {"it": "il cammino", "ru": "паломнический маршрут, путь", "ex": "Ho fatto il cammino di Francesco a piedi.", "exRu": "Я прошёл путь святого Франциска пешком."},
+    {"it": "lo zaino in spalla", "ru": "с рюкзаком за плечами", "ex": "Ha girato l'Europa con lo zaino in spalla.", "exRu": "Он объездил Европу с рюкзаком."},
+    {"it": "i residenti", "ru": "местные жители", "ex": "I residenti protestano contro il rumore.", "exRu": "Местные жители протестуют против шума."},
+    {"it": "la folla", "ru": "толпа", "ex": "Abbiamo evitato la folla partendo all'alba.", "exRu": "Мы избежали толпы, выехав на рассвете."},
+    {"it": "rispettoso", "ru": "уважительный", "ex": "Sii rispettoso delle usanze locali.", "exRu": "Уважай местные обычаи."},
+    {"it": "l'ecoturismo", "ru": "экотуризм", "ex": "L'ecoturismo è in crescita.", "exRu": "Экотуризм растёт."},
+    {"it": "il flusso turistico", "ru": "поток туристов", "ex": "Bisogna gestire il flusso turistico.", "exRu": "Нужно управлять потоком туристов."},
+    {"it": "deturpare", "ru": "уродовать, портить (вид)", "ex": "Quell'albergo deturpa la costa.", "exRu": "Этот отель уродует побережье."},
+    {"it": "la capacità di carico", "ru": "допустимая нагрузка", "ex": "L'isola ha superato la sua capacità di carico.", "exRu": "Остров превысил допустимую нагрузку."},
+    {"it": "il viaggio lento", "ru": "неспешное путешествие", "ex": "Preferisco il viaggio lento, in treno.", "exRu": "Я предпочитаю неспешные путешествия на поезде."}
+  ]
+}

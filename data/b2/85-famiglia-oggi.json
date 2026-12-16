@@ -1,0 +1,64 @@
+{
+  "id": "b2/85-famiglia-oggi",
+  "title": "Семья сегодня",
+  "titleIt": "La famiglia di oggi",
+  "emoji": "👨‍👩‍👧",
+  "talk": {"role": "Нонна Розалия, бабушка большой семьи из Апулии", "scene": "За воскресным обедом вы спорите, как изменилась семья за 50 лет.", "tasks": ["сравни семью раньше и сейчас: famiglie numerose, figli unici, coppie di fatto", "используй глаголы вроде andarsene, cavarsela, prendersela: Non te la prendere, nonna!", "обсудите, как совместить работу и детей"]},
+  "grammar": {
+    "title": "Andarsene, cavarsela, prendersela — глаголы с частицами",
+    "text": [
+      "В итальянском много глаголов, к которым «приросли» частицы si, ne, la, ci, и от этого меняется смысл: andare — идти, а andarsene — уйти, уехать насовсем. Cavarsela — справиться, prendersela — обидеться, avercela con — злиться на кого-то, smetterla — перестать, metterci — тратить (время).",
+      "При спряжении si превращается в me, te, se, ce, ve: me ne vado, te ne vai, se ne va; me la cavo, te la cavi, se la cava. В прошедшем — с essere: Se n'è andato. Me la sono cavata. Se l'è presa.",
+      "Avercela con: ce l'ho con te, ce l'hai con me? Smetterla в повелительном: Smettila! Smettetela! Metterci: Ci metto mezz'ora (у меня уходит полчаса). Quanto ci metti?"
+    ],
+    "table": {
+      "head": ["Глагол", "Значение", "Пример"],
+      "rows": [
+        ["andarsene", "уйти, уехать", "Me ne vado. Se n'è andato di casa."],
+        ["cavarsela", "справиться", "Me la cavo da solo."],
+        ["prendersela", "обидеться", "Non te la prendere!"],
+        ["avercela con", "злиться на", "Ce l'hai con me?"],
+        ["smetterla", "перестать", "Smettila di urlare!"],
+        ["metterci", "тратить (время)", "Ci metto un'ora."]
+      ]
+    },
+    "drills": [
+      {"q": "Mio figlio a vent'anni ___ andato di casa.", "a": "se n'è", "opts": ["se n'è", "si è", "ne ha", "ci ha"], "ru": "Мой сын в двадцать лет ушёл из дома.", "hint": "andarsene в прошедшем"},
+      {"q": "Non preoccuparti, mia madre ___ cava benissimo da sola.", "a": "se la", "opts": ["se la", "si", "la", "se ne"], "ru": "Не волнуйся, мама прекрасно справляется сама.", "hint": "cavarsela"},
+      {"q": "Non ___ prendere, scherzavo!", "a": "te la", "opts": ["te la", "ti", "la", "te ne"], "ru": "Не обижайся, я шутил!", "hint": "prendersela"},
+      {"q": "Perché ___ con me? Non ho fatto niente!", "a": "ce l'hai", "opts": ["ce l'hai", "l'hai", "ci hai", "te la hai"], "ru": "Почему ты на меня злишься? Я ничего не сделал!", "hint": "avercela con"},
+      {"q": "Ragazzi, ___! Basta litigare!", "a": "smettetela", "opts": ["smettetela", "smettetene", "smettetevi", "smettetelo"], "ru": "Ребята, хватит! Перестаньте ссориться!", "hint": "smetterla, повелительное"},
+      {"q": "Quanto tempo ___ per arrivare a scuola?", "a": "ci metti", "opts": ["ci metti", "metti", "ti metti", "ne metti"], "ru": "Сколько времени у тебя уходит на дорогу до школы?", "hint": "metterci"}
+    ]
+  },
+  "words": [
+    {"it": "la famiglia allargata", "ru": "семья с детьми от разных браков", "ex": "Viviamo in una famiglia allargata.", "exRu": "У нас семья с детьми от разных браков."},
+    {"it": "la famiglia monogenitoriale", "ru": "неполная семья", "ex": "Le famiglie monogenitoriali sono in aumento.", "exRu": "Неполных семей становится больше."},
+    {"it": "il genitore single", "ru": "родитель-одиночка", "ex": "Fare il genitore single è faticoso.", "exRu": "Быть родителем-одиночкой тяжело."},
+    {"it": "la coppia di fatto", "ru": "гражданский брак", "ex": "Sono una coppia di fatto da dieci anni.", "exRu": "Они живут в гражданском браке десять лет."},
+    {"it": "l'unione civile", "ru": "гражданский союз (официальный)", "ex": "Hanno celebrato l'unione civile in comune.", "exRu": "Они заключили гражданский союз в мэрии."},
+    {"it": "divorziare", "ru": "разводиться", "ex": "I miei genitori hanno divorziato.", "exRu": "Мои родители развелись."},
+    {"it": "l'affidamento", "ru": "опека (над детьми)", "ex": "L'affidamento dei figli è condiviso.", "exRu": "Опека над детьми совместная."},
+    {"it": "l'assegno di mantenimento", "ru": "алименты", "ex": "Paga l'assegno di mantenimento ogni mese.", "exRu": "Он платит алименты каждый месяц."},
+    {"it": "il patrigno", "ru": "отчим", "ex": "Vado d'accordo con il mio patrigno.", "exRu": "Я лажу с отчимом."},
+    {"it": "la matrigna", "ru": "мачеха", "ex": "La matrigna delle fiabe è sempre cattiva.", "exRu": "Мачеха в сказках всегда злая."},
+    {"it": "il fratellastro", "ru": "сводный брат", "ex": "Il mio fratellastro ha dieci anni.", "exRu": "Моему сводному брату десять лет."},
+    {"it": "la famiglia numerosa", "ru": "многодетная семья", "ex": "Vengo da una famiglia numerosa.", "exRu": "Я из многодетной семьи."},
+    {"it": "il figlio unico", "ru": "единственный ребёнок", "ex": "Da figlio unico ero un po' viziato.", "exRu": "Как единственный ребёнок я был немного избалован."},
+    {"it": "la natalità", "ru": "рождаемость", "ex": "In Italia la natalità è molto bassa.", "exRu": "В Италии очень низкая рождаемость."},
+    {"it": "la denatalità", "ru": "падение рождаемости", "ex": "La denatalità preoccupa il governo.", "exRu": "Падение рождаемости беспокоит правительство."},
+    {"it": "il congedo parentale", "ru": "отпуск по уходу за ребёнком", "ex": "Ha preso sei mesi di congedo parentale.", "exRu": "Он взял полгода отпуска по уходу за ребёнком."},
+    {"it": "la paternità", "ru": "отцовство", "ex": "Il congedo di paternità è troppo breve.", "exRu": "Отпуск по отцовству слишком короткий."},
+    {"it": "la maternità", "ru": "материнство, декрет", "ex": "È in maternità fino a settembre.", "exRu": "Она в декрете до сентября."},
+    {"it": "l'asilo nido", "ru": "ясли", "ex": "L'asilo nido costa troppo.", "exRu": "Ясли стоят слишком дорого."},
+    {"it": "conciliare", "ru": "совмещать", "ex": "È difficile conciliare lavoro e famiglia.", "exRu": "Трудно совмещать работу и семью."},
+    {"it": "il carico mentale", "ru": "ментальная нагрузка", "ex": "Il carico mentale pesa sulle madri.", "exRu": "Ментальная нагрузка ложится на матерей."},
+    {"it": "le faccende domestiche", "ru": "домашние дела", "ex": "Dividiamo le faccende domestiche.", "exRu": "Мы делим домашние дела."},
+    {"it": "il mammone", "ru": "маменькин сынок", "ex": "A trent'anni vive ancora con la mamma: un vero mammone!", "exRu": "В тридцать живёт с мамой — настоящий маменькин сынок!"},
+    {"it": "l'adozione", "ru": "усыновление", "ex": "L'adozione richiede anni.", "exRu": "Усыновление занимает годы."},
+    {"it": "adottare", "ru": "усыновлять", "ex": "Hanno adottato una bambina.", "exRu": "Они удочерили девочку."},
+    {"it": "il divario generazionale", "ru": "разрыв поколений", "ex": "Il divario generazionale si sente a tavola.", "exRu": "Разрыв поколений чувствуется за столом."},
+    {"it": "il legame", "ru": "связь, узы", "ex": "Il legame tra nonni e nipoti è forte.", "exRu": "Связь бабушек и внуков крепкая."},
+    {"it": "riconciliarsi", "ru": "мириться", "ex": "Dopo anni si sono riconciliati.", "exRu": "Через годы они помирились."}
+  ]
+}

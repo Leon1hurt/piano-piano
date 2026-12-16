@@ -1,0 +1,62 @@
+{
+  "id": "b2/86-pubblicita",
+  "title": "Реклама и маркетинг",
+  "titleIt": "Pubblicità e marketing",
+  "emoji": "📣",
+  "talk": {"role": "Федерика, копирайтер рекламного агентства в Милане", "scene": "Вы смотрите новый рекламный ролик и гадаете, сколько он стоил и сработает ли.", "tasks": ["выскажи догадки: Costerà milioni. L'attore avrà guadagnato tantissimo.", "оцени ролик: lo slogan, il messaggio, il target", "поспорьте: реклама информирует или обманывает?"]},
+  "grammar": {
+    "title": "Sarà vero? Avrà speso molto — будущее время для догадок",
+    "text": [
+      "В итальянском будущее время часто говорит не о будущем, а о догадке сейчас: Che ore sono? — Saranno le sei (наверное, шесть). Dov'è Luca? — Sarà in riunione (наверное, на совещании).",
+      "Futuro anteriore (avrà fatto, sarà andato) — догадка о прошлом: Avrà speso un sacco di soldi (наверное, потратил кучу денег). Il prodotto è sparito: sarà stato un flop (видимо, провалился).",
+      "Так часто говорят с оттенком сомнения или удивления: Sarà vero? (Неужели правда?) Sarà, ma non ci credo (Может быть, но я не верю). По-русски это переводится словами «наверное, видимо, должно быть»."
+    ],
+    "table": {
+      "head": ["Что", "Форма", "Пример"],
+      "rows": [
+        ["догадка сейчас", "futuro semplice", "Sarà stanco. Costerà cento euro."],
+        ["догадка о прошлом", "futuro anteriore", "Avrà perso il treno."],
+        ["с essere", "sarà stato / sarà andato", "Sarà stato un errore."],
+        ["сомнение", "Sarà, ma…", "Sarà, ma io non ci credo."]
+      ]
+    },
+    "drills": [
+      {"q": "Non so quanto costa questa crema, ___ almeno cinquanta euro.", "a": "costerà", "opts": ["costerà", "costi", "costasse", "costato"], "ru": "Не знаю, сколько стоит этот крем, наверное, не меньше пятидесяти евро.", "hint": "догадка сейчас"},
+      {"q": "Quell'attore ___ un sacco di soldi per lo spot.", "a": "avrà guadagnato", "opts": ["avrà guadagnato", "abbia guadagnato", "guadagnasse", "guadagnando"], "ru": "Этот актёр, наверное, заработал кучу денег на ролике.", "hint": "догадка о прошлом"},
+      {"q": "Dov'è Luca? — Non so, ___ ancora in riunione.", "a": "sarà", "opts": ["sarà", "sia", "fosse", "stato"], "ru": "Где Лука? — Не знаю, наверное, ещё на совещании.", "hint": "догадка сейчас"},
+      {"q": "Il prodotto è sparito dai negozi: ___ stato un flop.", "a": "sarà", "opts": ["sarà", "avrà", "sia", "fosse"], "ru": "Товар исчез из магазинов — видимо, провалился.", "hint": "futuro anteriore с essere"},
+      {"q": "Che ore sono? — Boh, ___ le sei.", "a": "saranno", "opts": ["saranno", "sarà", "siano", "fossero"], "ru": "Который час? — Не знаю, наверное, шесть.", "hint": "мн. число: le sei"},
+      {"q": "Ha comprato tutto quello che ha visto in TV: ___ creduto alla pubblicità.", "a": "avrà", "opts": ["avrà", "sarà", "abbia", "avesse"], "ru": "Он купил всё, что видел по телевизору, — видимо, поверил рекламе.", "hint": "credere — с avere"}
+    ]
+  },
+  "words": [
+    {"it": "lo spot", "ru": "рекламный ролик", "ex": "Lo spot dura trenta secondi.", "exRu": "Ролик длится тридцать секунд."},
+    {"it": "il cartellone pubblicitario", "ru": "рекламный щит", "ex": "Il cartellone pubblicitario copre la facciata.", "exRu": "Рекламный щит закрывает фасад."},
+    {"it": "lo slogan", "ru": "слоган", "ex": "Tutti ricordano quello slogan.", "exRu": "Все помнят этот слоган."},
+    {"it": "il logo", "ru": "логотип", "ex": "Hanno cambiato il logo.", "exRu": "Они сменили логотип."},
+    {"it": "il testimonial", "ru": "лицо рекламы", "ex": "Il testimonial è un calciatore famoso.", "exRu": "Лицо рекламы — известный футболист."},
+    {"it": "l'influencer", "ru": "инфлюенсер", "ex": "L'influencer ha due milioni di follower.", "exRu": "У инфлюенсера два миллиона подписчиков."},
+    {"it": "la sponsorizzazione", "ru": "спонсорство", "ex": "La squadra vive di sponsorizzazioni.", "exRu": "Команда живёт за счёт спонсоров."},
+    {"it": "sponsorizzare", "ru": "спонсировать", "ex": "Una banca sponsorizza il festival.", "exRu": "Банк спонсирует фестиваль."},
+    {"it": "il target", "ru": "целевая аудитория", "ex": "Il target sono i ragazzi tra 15 e 25 anni.", "exRu": "Целевая аудитория — молодёжь от 15 до 25."},
+    {"it": "la campagna pubblicitaria", "ru": "рекламная кампания", "ex": "La campagna pubblicitaria è costata milioni.", "exRu": "Рекламная кампания стоила миллионы."},
+    {"it": "il consumismo", "ru": "потребительство", "ex": "Critica il consumismo delle feste.", "exRu": "Он критикует праздничное потребительство."},
+    {"it": "ingannevole", "ru": "вводящий в заблуждение", "ex": "È una pubblicità ingannevole.", "exRu": "Это вводящая в заблуждение реклама."},
+    {"it": "l'agenzia pubblicitaria", "ru": "рекламное агентство", "ex": "Lavora in un'agenzia pubblicitaria.", "exRu": "Она работает в рекламном агентстве."},
+    {"it": "il pubblicitario", "ru": "рекламщик", "ex": "Il pubblicitario ha inventato lo slogan.", "exRu": "Рекламщик придумал слоган."},
+    {"it": "persuadere", "ru": "убеждать", "ex": "La pubblicità vuole persuadere.", "exRu": "Реклама хочет убедить."},
+    {"it": "persuasivo", "ru": "убедительный", "ex": "Il messaggio è molto persuasivo.", "exRu": "Послание очень убедительное."},
+    {"it": "attirare l'attenzione", "ru": "привлекать внимание", "ex": "Il colore rosso attira l'attenzione.", "exRu": "Красный цвет привлекает внимание."},
+    {"it": "il volantino", "ru": "листовка", "ex": "Ho trovato un volantino nella cassetta.", "exRu": "Я нашёл листовку в почтовом ящике."},
+    {"it": "il bisogno indotto", "ru": "навязанная потребность", "ex": "La pubblicità crea bisogni indotti.", "exRu": "Реклама создаёт навязанные потребности."},
+    {"it": "l'acquisto d'impulso", "ru": "импульсивная покупка", "ex": "Le caramelle alla cassa sono acquisti d'impulso.", "exRu": "Конфеты у кассы — импульсивные покупки."},
+    {"it": "il greenwashing", "ru": "гринвошинг", "ex": "Molte aziende fanno greenwashing.", "exRu": "Многие компании занимаются гринвошингом."},
+    {"it": "la ricerca di mercato", "ru": "маркетинговое исследование", "ex": "La ricerca di mercato ha dato buoni risultati.", "exRu": "Исследование рынка дало хорошие результаты."},
+    {"it": "la fedeltà al marchio", "ru": "приверженность бренду", "ex": "La fedeltà al marchio è sempre più rara.", "exRu": "Приверженность бренду встречается всё реже."},
+    {"it": "la carta fedeltà", "ru": "карта лояльности", "ex": "Ha la carta fedeltà del supermercato?", "exRu": "У вас есть карта супермаркета?"},
+    {"it": "il jingle", "ru": "рекламная мелодия", "ex": "Non riesco a togliermi quel jingle dalla testa.", "exRu": "Не могу выкинуть эту мелодию из головы."},
+    {"it": "il banner", "ru": "баннер", "ex": "Clicco sempre per sbaglio sui banner.", "exRu": "Я всегда случайно нажимаю на баннеры."},
+    {"it": "il marketing", "ru": "маркетинг", "ex": "Lavora nel marketing.", "exRu": "Он работает в маркетинге."},
+    {"it": "il messaggio pubblicitario", "ru": "рекламное послание", "ex": "Il messaggio pubblicitario è chiaro.", "exRu": "Рекламное послание понятное."}
+  ]
+}

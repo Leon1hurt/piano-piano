@@ -1,0 +1,63 @@
+{
+  "id": "b2/83-tourismus",
+  "title": "Ответственный туризм",
+  "titleDe": "Nachhaltiger Tourismus",
+  "emoji": "🧳",
+  "talk": {"role": "Frau Gruber, жительница Гальштата в Австрии", "scene": "Вы спорите о том, как туристы меняют её маленький город.", "tasks": ["опиши, как ведут себя некоторые туристы: Sie benehmen sich, als ob sie hier zu Hause wären", "вырази сожаление или мечту: Wenn doch nur weniger Busse kämen! / Hätte ich das nur früher gewusst!", "предложи, как путешествовать ответственно: Nebensaison, Bahn, lokale Führer"]},
+  "grammar": {
+    "title": "Als ob er hier wohnen würde — als ob и Konjunktiv II",
+    "text": [
+      "Als ob (или als wenn) значит «как будто», и после него идёт Konjunktiv II, глагол — в конце: Er tut so, als ob er hier zu Hause wäre. Sie sieht aus, als ob sie müde wäre. Можно и короче, без ob, — тогда глагол сразу после als: Er tut so, als wäre er zu Hause.",
+      "Если «как будто» относится к прошлому, берём hätte/wäre + Partizip II: Er sah mich an, als ob ich etwas Dummes gesagt hätte. Sie spricht über Rom, als ob sie dort gelebt hätte.",
+      "Тот же Konjunktiv II нужен для мечты и сожаления: Wenn ich doch nur mehr Zeit hätte! (Вот бы у меня было больше времени!) Hätte ich das nur früher gewusst! (Если бы я знал раньше!) Слова doch и nur усиливают чувство."
+    ],
+    "table": {
+      "head": ["Конструкция", "Значение", "Пример"],
+      "rows": [
+        ["als ob + … wäre / hätte", "как будто (сейчас)", "Er tut so, als ob er alles wüsste."],
+        ["als + wäre / hätte …", "то же, короче", "Er tut so, als wüsste er alles."],
+        ["als ob + … gemacht hätte", "как будто (раньше)", "…, als ob sie dort gelebt hätte."],
+        ["Wenn … doch nur …!", "вот бы! (мечта)", "Wenn ich doch nur Zeit hätte!"],
+        ["Hätte ich … nur …!", "если бы тогда!", "Hätte ich das nur gewusst!"]
+      ]
+    },
+    "drills": [
+      {"q": "Die Touristen benehmen sich, als ob sie hier zu Hause ___.", "a": "wären", "opts": ["wären", "sein", "gewesen", "werden"], "ru": "Туристы ведут себя так, будто они здесь дома.", "hint": "als ob + Konjunktiv II"},
+      {"q": "Er sah mich an, als ob ich etwas Dummes gesagt ___.", "a": "hätte", "opts": ["hätte", "wäre", "würde", "hat"], "ru": "Он посмотрел на меня так, будто я сказал глупость.", "hint": "прошлое: hätte + Partizip II"},
+      {"q": "Die Altstadt wirkt, als ___ dort niemand mehr.", "a": "wohnte", "opts": ["wohnte", "wohnt", "wohnen", "gewohnt"], "ru": "Старый город выглядит так, будто там больше никто не живёт.", "hint": "als + Konjunktiv II сразу после als"},
+      {"q": "Wenn ich doch nur mehr Zeit zum Reisen ___!", "a": "hätte", "opts": ["hätte", "habe", "hatte", "haben"], "ru": "Вот бы у меня было больше времени на путешествия!", "hint": "мечта"},
+      {"q": "___ ich das nur früher gewusst!", "a": "Hätte", "opts": ["Hätte", "Habe", "Wäre", "Würde"], "ru": "Если бы я знал это раньше!", "hint": "wissen — с haben"},
+      {"q": "Sie spricht über Rom, als ob sie jahrelang dort gelebt ___.", "a": "hätte", "opts": ["hätte", "wäre", "hat", "würde"], "ru": "Она говорит о Риме так, будто прожила там годы.", "hint": "leben — с haben"}
+    ]
+  },
+  "words": [
+    {"de": "der Massentourismus", "ru": "массовый туризм", "ex": "Der Massentourismus verändert die Insel.", "exRu": "Массовый туризм меняет остров."},
+    {"de": "der sanfte Tourismus", "ru": "щадящий туризм", "ex": "Das Dorf setzt auf sanften Tourismus.", "exRu": "Деревня делает ставку на щадящий туризм."},
+    {"de": "der Overtourism", "ru": "перетуризм", "ex": "Overtourism ist in vielen Städten ein Problem.", "exRu": "Перетуризм — проблема многих городов."},
+    {"de": "überlaufen", "ru": "переполненный (туристами)", "ex": "Im August ist der Strand total überlaufen.", "exRu": "В августе пляж забит людьми."},
+    {"de": "die Kurzzeitvermietung", "ru": "краткосрочная аренда", "ex": "Kurzzeitvermietung treibt die Mieten hoch.", "exRu": "Краткосрочная аренда поднимает цены на жильё."},
+    {"de": "der Wanderer", "ru": "турист-пешеход", "ex": "Die Wanderer sollen auf den Wegen bleiben.", "exRu": "Туристы должны держаться троп."},
+    {"de": "die Abwanderung", "ru": "отток населения", "ex": "Die Abwanderung trifft die Bergdörfer.", "exRu": "Отток населения затрагивает горные деревни."},
+    {"de": "die Kurtaxe", "ru": "курортный сбор", "ex": "Die Kurtaxe beträgt drei Euro pro Nacht.", "exRu": "Курортный сбор — три евро за ночь."},
+    {"de": "die Hauptsaison", "ru": "высокий сезон", "ex": "In der Hauptsaison verdoppeln sich die Preise.", "exRu": "В высокий сезон цены удваиваются."},
+    {"de": "die Nebensaison", "ru": "низкий сезон", "ex": "Ich reise immer in der Nebensaison.", "exRu": "Я всегда путешествую в низкий сезон."},
+    {"de": "der Tagestourist", "ru": "однодневный турист", "ex": "Tagestouristen geben wenig Geld aus.", "exRu": "Однодневные туристы тратят мало."},
+    {"de": "die Kreuzfahrt", "ru": "круиз", "ex": "Sie haben eine Kreuzfahrt gebucht.", "exRu": "Они забронировали круиз."},
+    {"de": "das Kreuzfahrtschiff", "ru": "круизный лайнер", "ex": "Das Kreuzfahrtschiff bringt 5000 Menschen.", "exRu": "Лайнер привозит 5000 человек."},
+    {"de": "echt", "ru": "подлинный, настоящий", "ex": "Wir suchen echte Erlebnisse.", "exRu": "Мы ищем настоящие впечатления."},
+    {"de": "das Kunsthandwerk", "ru": "ремёсла", "ex": "Kauf lieber lokales Kunsthandwerk.", "exRu": "Лучше покупай местные изделия ручной работы."},
+    {"de": "das Weltkulturerbe", "ru": "всемирное культурное наследие", "ex": "Die Altstadt ist Weltkulturerbe.", "exRu": "Старый город — объект всемирного наследия."},
+    {"de": "bewahren", "ru": "сохранять", "ex": "Wir müssen die Landschaft bewahren.", "exRu": "Мы должны сохранить ландшафт."},
+    {"de": "schonen", "ru": "беречь", "ex": "Sanfter Tourismus schont die Natur.", "exRu": "Щадящий туризм бережёт природу."},
+    {"de": "die Einheimischen", "ru": "местные жители", "ex": "Die Einheimischen protestieren gegen den Lärm.", "exRu": "Местные протестуют против шума."},
+    {"de": "der Ansturm", "ru": "наплыв", "ex": "Der Ansturm der Touristen beginnt im Mai.", "exRu": "Наплыв туристов начинается в мае."},
+    {"de": "der Pilgerweg", "ru": "паломнический путь", "ex": "Ich bin den Pilgerweg nach Santiago gegangen.", "exRu": "Я прошёл паломнический путь в Сантьяго."},
+    {"de": "der Rucksacktourist", "ru": "турист с рюкзаком", "ex": "Als Rucksacktourist schläft er in Hostels.", "exRu": "Как турист с рюкзаком он ночует в хостелах."},
+    {"de": "die Flugscham", "ru": "стыд за перелёты", "ex": "Aus Flugscham fährt sie nur noch Zug.", "exRu": "Из-за стыда за перелёты она ездит только поездом."},
+    {"de": "die Anwohner", "ru": "жители (района)", "ex": "Die Anwohner wollen weniger Busse.", "exRu": "Жители хотят меньше автобусов."},
+    {"de": "die Menschenmenge", "ru": "толпа", "ex": "Wir sind früh los, um der Menschenmenge zu entgehen.", "exRu": "Мы выехали рано, чтобы избежать толпы."},
+    {"de": "das Ökosiegel", "ru": "экомаркировка", "ex": "Das Hotel hat ein Ökosiegel.", "exRu": "У отеля есть экосертификат."},
+    {"de": "die Belastung", "ru": "нагрузка", "ex": "Die Belastung für die Insel ist zu hoch.", "exRu": "Нагрузка на остров слишком велика."},
+    {"de": "die Reisewelle", "ru": "волна путешествий", "ex": "Zu Ostern beginnt die Reisewelle.", "exRu": "На Пасху начинается волна поездок."}
+  ]
+}

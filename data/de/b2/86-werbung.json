@@ -1,0 +1,63 @@
+{
+  "id": "b2/86-werbung",
+  "title": "Реклама и маркетинг",
+  "titleDe": "Werbung und Marketing",
+  "emoji": "📣",
+  "talk": {"role": "Frau Klein, копирайтер рекламного агентства в Берлине", "scene": "Вы смотрите новый рекламный ролик и спорите, сработает ли он.", "tasks": ["оцени ролик со следствием: Der Spot ist so laut, dass… / zu teuer, um…", "обсудите: der Slogan, die Zielgruppe, die Botschaft", "поспорьте: реклама информирует или обманывает?"]},
+  "grammar": {
+    "title": "So laut, dass… / zu gut, um wahr zu sein — следствие",
+    "text": [
+      "Чтобы сказать «настолько…, что», используем so + прилагательное … dass: Der Spot war so lustig, dass alle darüber sprachen. Если следствие просто вытекает из всей фразы, пишем sodass (одно слово): Die Kampagne lief überall, sodass jeder den Slogan kannte.",
+      "So viel / so viele … dass — «столько, что»: Es gab so viel Werbung, dass ich abgeschaltet habe. Вместо so перед существительным можно solch-: Er hatte solche Angst, dass…",
+      "Zu + прилагательное, um … zu — «слишком…, чтобы»: Das Angebot ist zu gut, um wahr zu sein. Если подлежащие разные — zu …, als dass + Konjunktiv II: Der Preis ist zu hoch, als dass ich ihn bezahlen könnte."
+    ],
+    "table": {
+      "head": ["Конструкция", "Значение", "Пример"],
+      "rows": [
+        ["so + прил. …, dass", "настолько…, что", "Es war so laut, dass ich ging."],
+        ["…, sodass", "так что", "Es regnete, sodass wir blieben."],
+        ["so viel …, dass", "столько…, что", "Er hat so viel gekauft, dass…"],
+        ["zu + прил., um … zu", "слишком…, чтобы", "Zu schön, um wahr zu sein."],
+        ["zu + прил., als dass + K. II", "слишком…, чтобы (разные лица)", "Zu teuer, als dass ich es kaufen könnte."]
+      ]
+    },
+    "drills": [
+      {"q": "Der Spot war ___ lustig, dass alle darüber sprachen.", "a": "so", "opts": ["so", "zu", "sodass", "als"], "ru": "Ролик был таким смешным, что все о нём говорили.", "hint": "настолько…, что"},
+      {"q": "Die Kampagne lief überall, ___ jeder den Slogan kannte.", "a": "sodass", "opts": ["sodass", "damit", "obwohl", "als"], "ru": "Кампания шла везде, так что каждый знал слоган.", "hint": "так что"},
+      {"q": "Das Angebot ist zu gut, ___ wahr zu sein.", "a": "um", "opts": ["um", "als", "dass", "so"], "ru": "Предложение слишком хорошее, чтобы быть правдой.", "hint": "zu …, um … zu"},
+      {"q": "Der Preis ist zu hoch, als dass ich ihn bezahlen ___.", "a": "könnte", "opts": ["könnte", "kann", "konnte", "können"], "ru": "Цена слишком высокая, чтобы я мог её заплатить.", "hint": "als dass + Konjunktiv II"},
+      {"q": "Es gab ___ viel Werbung, dass ich den Film abgeschaltet habe.", "a": "so", "opts": ["so", "zu", "sehr", "solch"], "ru": "Было столько рекламы, что я выключил фильм.", "hint": "столько…, что"},
+      {"q": "Er war zu müde, ___ die Werbung zu beachten.", "a": "um", "opts": ["um", "als", "dass", "damit"], "ru": "Он слишком устал, чтобы обращать внимание на рекламу.", "hint": "zu …, um … zu"}
+    ]
+  },
+  "words": [
+    {"de": "der Werbespot", "ru": "рекламный ролик", "ex": "Der Werbespot dauert dreißig Sekunden.", "exRu": "Ролик длится тридцать секунд."},
+    {"de": "die Werbetafel", "ru": "рекламный щит", "ex": "Die Werbetafel steht direkt an der Autobahn.", "exRu": "Рекламный щит стоит прямо у автобана."},
+    {"de": "der Slogan", "ru": "слоган", "ex": "Jeder kennt diesen Slogan.", "exRu": "Все знают этот слоган."},
+    {"de": "das Logo", "ru": "логотип", "ex": "Die Firma hat ein neues Logo.", "exRu": "У фирмы новый логотип."},
+    {"de": "der Werbeträger", "ru": "лицо рекламы, рекламоноситель", "ex": "Der Fußballer ist ein beliebter Werbeträger.", "exRu": "Футболист — популярное лицо рекламы."},
+    {"de": "der Influencer", "ru": "инфлюенсер", "ex": "Der Influencer hat zwei Millionen Follower.", "exRu": "У инфлюенсера два миллиона подписчиков."},
+    {"de": "das Sponsoring", "ru": "спонсорство", "ex": "Der Verein lebt vom Sponsoring.", "exRu": "Клуб живёт за счёт спонсоров."},
+    {"de": "sponsern", "ru": "спонсировать", "ex": "Eine Bank sponsert das Festival.", "exRu": "Банк спонсирует фестиваль."},
+    {"de": "die Zielgruppe", "ru": "целевая аудитория", "ex": "Die Zielgruppe sind junge Leute.", "exRu": "Целевая аудитория — молодёжь."},
+    {"de": "die Werbekampagne", "ru": "рекламная кампания", "ex": "Die Werbekampagne kostete Millionen.", "exRu": "Рекламная кампания стоила миллионы."},
+    {"de": "die Konsumgesellschaft", "ru": "общество потребления", "ex": "Er kritisiert die Konsumgesellschaft.", "exRu": "Он критикует общество потребления."},
+    {"de": "irreführend", "ru": "вводящий в заблуждение", "ex": "Das ist irreführende Werbung.", "exRu": "Это вводящая в заблуждение реклама."},
+    {"de": "die Schleichwerbung", "ru": "скрытая реклама", "ex": "In Filmen gibt es viel Schleichwerbung.", "exRu": "В фильмах много скрытой рекламы."},
+    {"de": "das Marketing", "ru": "маркетинг", "ex": "Sie arbeitet im Marketing.", "exRu": "Она работает в маркетинге."},
+    {"de": "die Werbeagentur", "ru": "рекламное агентство", "ex": "Er arbeitet in einer Werbeagentur.", "exRu": "Он работает в рекламном агентстве."},
+    {"de": "der Werbetexter", "ru": "копирайтер", "ex": "Der Werbetexter hat den Slogan erfunden.", "exRu": "Копирайтер придумал слоган."},
+    {"de": "überzeugend", "ru": "убедительный", "ex": "Die Botschaft ist sehr überzeugend.", "exRu": "Послание очень убедительное."},
+    {"de": "die Aufmerksamkeit", "ru": "внимание", "ex": "Rot zieht die Aufmerksamkeit an.", "exRu": "Красный привлекает внимание."},
+    {"de": "der Prospekt", "ru": "рекламный буклет", "ex": "Im Briefkasten liegen nur Prospekte.", "exRu": "В почтовом ящике одни буклеты."},
+    {"de": "das Bedürfnis", "ru": "потребность", "ex": "Werbung weckt neue Bedürfnisse.", "exRu": "Реклама пробуждает новые потребности."},
+    {"de": "der Impulskauf", "ru": "импульсивная покупка", "ex": "Süßigkeiten an der Kasse sind Impulskäufe.", "exRu": "Сладости у кассы — импульсивные покупки."},
+    {"de": "das Greenwashing", "ru": "гринвошинг", "ex": "Viele Firmen betreiben Greenwashing.", "exRu": "Многие фирмы занимаются гринвошингом."},
+    {"de": "die Marktforschung", "ru": "маркетинговое исследование", "ex": "Die Marktforschung zeigt gute Ergebnisse.", "exRu": "Исследование рынка показывает хорошие результаты."},
+    {"de": "die Markentreue", "ru": "приверженность бренду", "ex": "Markentreue wird immer seltener.", "exRu": "Приверженность бренду встречается всё реже."},
+    {"de": "die Kundenkarte", "ru": "карта лояльности", "ex": "Haben Sie eine Kundenkarte?", "exRu": "У вас есть карта покупателя?"},
+    {"de": "die Werbepause", "ru": "рекламная пауза", "ex": "In der Werbepause hole ich Chips.", "exRu": "В рекламную паузу я иду за чипсами."},
+    {"de": "die Werbebotschaft", "ru": "рекламное послание", "ex": "Die Werbebotschaft ist klar.", "exRu": "Рекламное послание понятное."},
+    {"de": "verführen", "ru": "соблазнять", "ex": "Werbung will uns zum Kaufen verführen.", "exRu": "Реклама хочет соблазнить нас покупать."}
+  ]
+}
