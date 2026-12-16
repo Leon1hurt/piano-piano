@@ -1,0 +1,63 @@
+{
+  "id": "b2/97-ernaehrung",
+  "title": "Питание и экология",
+  "titleDe": "Ernährung und Nachhaltigkeit",
+  "emoji": "🥗",
+  "talk": {"role": "Herr Krause, повар ресторана «без отходов» в Берлине", "scene": "Ты берёшь у него интервью для блога о еде.", "tasks": ["спроси, как он избегает отходов: Reste, regional, saisonal", "используй количественные слова: viele junge Gäste, alle frischen Zutaten, einige alte Rezepte", "обсудите, сколько стоит здоровое питание и кто может себе его позволить"]},
+  "grammar": {
+    "title": "Viele junge Leute, alle jungen Leute — прилагательное после viele, alle",
+    "text": [
+      "После viele, einige, mehrere, wenige и чисел прилагательное во множественном числе получает «сильное» окончание, как будто артикля нет: viele junge Leute, einige frische Produkte, mehrere neue Studien, zwei große Supermärkte. В Dativ: mit vielen frischen Zutaten.",
+      "После alle, beide, keine, die meisten и притяжательных (meine, unsere) — «слабое» окончание -en: alle jungen Leute, beide neuen Studien, die meisten großen Supermärkte, keine frischen Produkte.",
+      "Простое правило: если слово перед прилагательным уже показывает падеж «как артикль» (alle, beide, keine), прилагательное берёт -en. Если нет (viele, einige, wenige), оно само показывает падеж: -e, -en, -er."
+    ],
+    "table": {
+      "head": ["Слово", "Nominativ / Akkusativ", "Dativ"],
+      "rows": [
+        ["viele / einige / mehrere", "viele junge Leute", "mit vielen jungen Leuten"],
+        ["wenige / zwei, drei", "wenige frische Produkte", "mit wenigen frischen Produkten"],
+        ["alle / beide", "alle jungen Leute", "mit allen jungen Leuten"],
+        ["keine / meine", "keine frischen Produkte", "mit keinen frischen Produkten"],
+        ["die meisten", "die meisten großen Läden", "in den meisten großen Läden"]
+      ]
+    },
+    "drills": [
+      {"q": "Viele ___ Leute essen kein Fleisch.", "a": "junge", "opts": ["junge", "jungen", "junger", "jung"], "ru": "Многие молодые люди не едят мясо.", "hint": "после viele — сильное"},
+      {"q": "Alle ___ Produkte sind bio.", "a": "regionalen", "opts": ["regionalen", "regionale", "regionaler", "regional"], "ru": "Все местные продукты органические.", "hint": "после alle — -en"},
+      {"q": "Ich koche mit einigen ___ Zutaten.", "a": "frischen", "opts": ["frischen", "frische", "frischer", "frisch"], "ru": "Я готовлю из нескольких свежих ингредиентов.", "hint": "Dativ мн. ч."},
+      {"q": "Mehrere ___ Studien zeigen das.", "a": "neue", "opts": ["neue", "neuen", "neuer", "neu"], "ru": "Несколько новых исследований это показывают.", "hint": "после mehrere — сильное"},
+      {"q": "Wenige ___ Lebensmittel sind wirklich gesund.", "a": "verarbeitete", "opts": ["verarbeitete", "verarbeiteten", "verarbeiteter", "verarbeitet"], "ru": "Немногие переработанные продукты действительно полезны.", "hint": "после wenige — сильное"},
+      {"q": "Die meisten ___ Supermärkte verkaufen vegane Produkte.", "a": "großen", "opts": ["großen", "große", "großer", "groß"], "ru": "Большинство крупных супермаркетов продают веганские продукты.", "hint": "die meisten → -en"}
+    ]
+  },
+  "words": [
+    {"de": "die mediterrane Ernährung", "ru": "средиземноморская диета", "ex": "Die mediterrane Ernährung gilt als gesund.", "exRu": "Средиземноморская диета считается полезной."},
+    {"de": "die Lebensmittelverschwendung", "ru": "выбрасывание еды", "ex": "Lebensmittelverschwendung ist ein Skandal.", "exRu": "Выбрасывание еды — позор."},
+    {"de": "die Reste", "ru": "остатки (еды)", "ex": "Aus den Resten koche ich eine Suppe.", "exRu": "Из остатков я варю суп."},
+    {"de": "saisonal", "ru": "сезонный", "ex": "Ich kaufe nur saisonales Gemüse.", "exRu": "Я покупаю только сезонные овощи."},
+    {"de": "der ökologische Landbau", "ru": "органическое земледелие", "ex": "Im ökologischen Landbau gibt es keine Pestizide.", "exRu": "В органическом земледелии нет пестицидов."},
+    {"de": "das Pestizid", "ru": "пестицид", "ex": "Pestizide töten Bienen.", "exRu": "Пестициды убивают пчёл."},
+    {"de": "die Gentechnik", "ru": "генная инженерия", "ex": "Viele lehnen Gentechnik im Essen ab.", "exRu": "Многие против ГМО в еде."},
+    {"de": "das Laborfleisch", "ru": "искусственное мясо", "ex": "Würdest du Laborfleisch essen?", "exRu": "Ты бы стал есть искусственное мясо?"},
+    {"de": "das pflanzliche Eiweiß", "ru": "растительный белок", "ex": "Linsen enthalten viel pflanzliches Eiweiß.", "exRu": "В чечевице много растительного белка."},
+    {"de": "die Hülsenfrüchte", "ru": "бобовые", "ex": "Ich esse dreimal pro Woche Hülsenfrüchte.", "exRu": "Я ем бобовые три раза в неделю."},
+    {"de": "hochverarbeitet", "ru": "ультраобработанный", "ex": "Hochverarbeitete Lebensmittel machen krank.", "exRu": "Ультраобработанная еда вредит здоровью."},
+    {"de": "das Junkfood", "ru": "вредная еда", "ex": "Jugendliche essen zu viel Junkfood.", "exRu": "Подростки едят слишком много вредной еды."},
+    {"de": "die Fettleibigkeit", "ru": "ожирение", "ex": "Fettleibigkeit bei Kindern nimmt zu.", "exRu": "Детское ожирение растёт."},
+    {"de": "die Nährwertangabe", "ru": "пищевая ценность (на упаковке)", "ex": "Lies immer die Nährwertangaben.", "exRu": "Всегда читай пищевую ценность."},
+    {"de": "die gesättigten Fettsäuren", "ru": "насыщенные жиры", "ex": "Butter enthält viele gesättigte Fettsäuren.", "exRu": "В масле много насыщенных жиров."},
+    {"de": "die Unverträglichkeit", "ru": "непереносимость", "ex": "Sie hat eine Laktoseunverträglichkeit.", "exRu": "У неё непереносимость лактозы."},
+    {"de": "glutenfrei", "ru": "без глютена", "ex": "Haben Sie glutenfreie Nudeln?", "exRu": "У вас есть макароны без глютена?"},
+    {"de": "flexitarisch", "ru": "флекситарианский (почти без мяса)", "ex": "Ich ernähre mich flexitarisch.", "exRu": "Я почти не ем мяса."},
+    {"de": "die Ernährungssicherheit", "ru": "продовольственная безопасность", "ex": "Ernährungssicherheit ist ein globales Thema.", "exRu": "Продовольственная безопасность — глобальная тема."},
+    {"de": "der Welthunger", "ru": "голод в мире", "ex": "Der Welthunger ist nicht besiegt.", "exRu": "Голод в мире не побеждён."},
+    {"de": "die Mangelernährung", "ru": "недоедание", "ex": "Mangelernährung betrifft Millionen Kinder.", "exRu": "От недоедания страдают миллионы детей."},
+    {"de": "der Bauernmarkt", "ru": "фермерский рынок", "ex": "Samstags gehe ich auf den Bauernmarkt.", "exRu": "По субботам я хожу на фермерский рынок."},
+    {"de": "das Foodsharing", "ru": "фудшеринг", "ex": "Übrige Lebensmittel gebe ich ans Foodsharing.", "exRu": "Лишние продукты я отдаю через фудшеринг."},
+    {"de": "die Schulkantine", "ru": "школьная столовая", "ex": "Die Schulkantine kocht mit Bio-Produkten.", "exRu": "Школьная столовая готовит из органических продуктов."},
+    {"de": "der Fleischkonsum", "ru": "потребление мяса", "ex": "Der Fleischkonsum ist gesunken.", "exRu": "Потребление мяса снизилось."},
+    {"de": "die Aquakultur", "ru": "рыбоводство", "ex": "Fisch aus Aquakultur ist nicht immer besser.", "exRu": "Рыба с ферм не всегда лучше."},
+    {"de": "das essbare Insekt", "ru": "съедобное насекомое", "ex": "Hast du schon essbare Insekten probiert?", "exRu": "Ты уже пробовал съедобных насекомых?"},
+    {"de": "das Mindesthaltbarkeitsdatum", "ru": "срок годности («годен до»)", "ex": "Das Mindesthaltbarkeitsdatum ist abgelaufen.", "exRu": "Срок годности истёк."}
+  ]
+}

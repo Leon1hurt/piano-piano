@@ -1,0 +1,63 @@
+{
+  "id": "b2/95-weltraum",
+  "title": "Наука и космос",
+  "titleDe": "Wissenschaft und Weltraum",
+  "emoji": "🚀",
+  "talk": {"role": "Dr. Maier, астрофизик из Центра управления полётами в Дармштадте", "scene": "Ты пришёл на день открытых дверей и расспрашиваешь её.", "tasks": ["спроси о последних открытиях: der Mars, Schwarze Löcher, ferne Planeten", "спроси, как учёные это узнают: Wie misst man…? — Indem man…", "обсудите: стоит ли тратить деньги на космос?"]},
+  "grammar": {
+    "title": "Indem man misst… / dadurch, dass… — как? каким способом?",
+    "text": [
+      "Indem отвечает на вопрос «как? каким способом?» и переводится деепричастием: Man findet Planeten, indem man das Licht der Sterne misst (находят планеты, измеряя свет звёзд). Глагол — в конце.",
+      "Dadurch, dass — то же значение, но dadurch стоит в главной части: Die Rakete spart Geld dadurch, dass sie wiederverwendet wird. Особенно удобно, когда подлежащие разные. Короче — durch + существительное: Durch den Einsatz von Robotern sind Missionen sicherer.",
+      "Не путай с sodass (результат: «так что») и damit (цель: «чтобы»): Die Sonde sendet Daten, sodass wir den Mars besser verstehen."
+    ],
+    "table": {
+      "head": ["Конструкция", "Значение", "Пример"],
+      "rows": [
+        ["…, indem …", "тем, что; делая", "Man lernt, indem man übt."],
+        ["dadurch, dass …", "за счёт того, что", "Sterne entstehen dadurch, dass sich Gas verdichtet."],
+        ["durch + Akkusativ", "благодаря, путём", "durch Messungen"],
+        ["…, sodass …", "так что (результат)", "Es regnete, sodass der Start ausfiel."],
+        ["…, damit …", "чтобы (цель)", "Wir forschen, damit wir verstehen."]
+      ]
+    },
+    "drills": [
+      {"q": "Man kann Planeten finden, ___ man das Licht der Sterne misst.", "a": "indem", "opts": ["indem", "damit", "sodass", "obwohl"], "ru": "Планеты можно найти, измеряя свет звёзд.", "hint": "каким способом?"},
+      {"q": "Die Rakete spart Geld ___, dass sie wiederverwendet wird.", "a": "dadurch", "opts": ["dadurch", "damit", "indem", "durch"], "ru": "Ракета экономит деньги за счёт того, что её используют повторно.", "hint": "…, dass"},
+      {"q": "___ den Einsatz von Robotern sind Missionen sicherer.", "a": "Durch", "opts": ["Durch", "Indem", "Dadurch", "Damit"], "ru": "Благодаря роботам миссии безопаснее.", "hint": "предлог + Akkusativ"},
+      {"q": "Er wurde berühmt, indem er einen Kometen ___.", "a": "entdeckte", "opts": ["entdeckte", "entdecken", "zu entdecken", "entdeckend"], "ru": "Он прославился, открыв комету.", "hint": "глагол в конце, прошедшее"},
+      {"q": "Die Sonde sendet Daten zur Erde, ___ wir den Mars besser verstehen.", "a": "sodass", "opts": ["sodass", "indem", "durch", "dadurch"], "ru": "Зонд отправляет данные на Землю, так что мы лучше понимаем Марс.", "hint": "результат"},
+      {"q": "Sterne entstehen dadurch, ___ sich Gas verdichtet.", "a": "dass", "opts": ["dass", "indem", "ob", "wenn"], "ru": "Звёзды возникают за счёт того, что газ сжимается.", "hint": "dadurch, …"}
+    ]
+  },
+  "words": [
+    {"de": "die Astronomie", "ru": "астрономия", "ex": "Die Astronomie fasziniert mich seit meiner Kindheit.", "exRu": "Астрономия увлекает меня с детства."},
+    {"de": "der Astronom", "ru": "астроном", "ex": "Der Astronom entdeckte einen neuen Stern.", "exRu": "Астроном открыл новую звезду."},
+    {"de": "das Raumschiff", "ru": "космический корабль", "ex": "Das Raumschiff ist zur Erde zurückgekehrt.", "exRu": "Корабль вернулся на Землю."},
+    {"de": "die Rakete", "ru": "ракета", "ex": "Die Rakete startete im Morgengrauen.", "exRu": "Ракета стартовала на рассвете."},
+    {"de": "der Raketenstart", "ru": "запуск ракеты", "ex": "Der Raketenstart wurde verschoben.", "exRu": "Запуск ракеты перенесли."},
+    {"de": "die Umlaufbahn", "ru": "орбита", "ex": "Der Satellit ist seit zehn Jahren in der Umlaufbahn.", "exRu": "Спутник десять лет на орбите."},
+    {"de": "der Satellit", "ru": "спутник", "ex": "Satelliten beobachten das Klima.", "exRu": "Спутники следят за климатом."},
+    {"de": "die Raumstation", "ru": "космическая станция", "ex": "Er lebte sechs Monate auf der Raumstation.", "exRu": "Он прожил полгода на космической станции."},
+    {"de": "das Sonnensystem", "ru": "Солнечная система", "ex": "Das Sonnensystem hat acht Planeten.", "exRu": "В Солнечной системе восемь планет."},
+    {"de": "die Galaxie", "ru": "галактика", "ex": "Unsere Galaxie heißt Milchstraße.", "exRu": "Наша галактика называется Млечный Путь."},
+    {"de": "der Komet", "ru": "комета", "ex": "Der Komet ist mit bloßem Auge sichtbar.", "exRu": "Комету видно невооружённым глазом."},
+    {"de": "der Asteroid", "ru": "астероид", "ex": "Ein Asteroid flog nah an der Erde vorbei.", "exRu": "Рядом с Землёй пролетел астероид."},
+    {"de": "das Schwarze Loch", "ru": "чёрная дыра", "ex": "Man hat ein Schwarzes Loch fotografiert.", "exRu": "Сфотографировали чёрную дыру."},
+    {"de": "die Landung", "ru": "посадка", "ex": "Die Landung auf dem Mars war perfekt.", "exRu": "Посадка на Марс прошла идеально."},
+    {"de": "die Schwerkraft", "ru": "сила тяжести", "ex": "Auf dem Mond ist die Schwerkraft schwächer.", "exRu": "На Луне сила тяжести слабее."},
+    {"de": "das Teleskop", "ru": "телескоп", "ex": "Das neue Teleskop sieht sehr ferne Galaxien.", "exRu": "Новый телескоп видит очень далёкие галактики."},
+    {"de": "die Raumfahrt", "ru": "космонавтика", "ex": "Die Raumfahrt kostet Milliarden.", "exRu": "Космонавтика стоит миллиарды."},
+    {"de": "die Raumfahrtbehörde", "ru": "космическое агентство", "ex": "Die europäische Raumfahrtbehörde heißt ESA.", "exRu": "Европейское космическое агентство называется ESA."},
+    {"de": "der Rover", "ru": "марсоход, луноход", "ex": "Der Rover sammelt Gesteinsproben.", "exRu": "Марсоход собирает образцы породы."},
+    {"de": "die Sonde", "ru": "зонд", "ex": "Die Sonde hat Jupiter erreicht.", "exRu": "Зонд долетел до Юпитера."},
+    {"de": "außerirdisches Leben", "ru": "внеземная жизнь", "ex": "Glaubst du an außerirdisches Leben?", "exRu": "Ты веришь во внеземную жизнь?"},
+    {"de": "das Universum", "ru": "Вселенная", "ex": "Das Universum dehnt sich aus.", "exRu": "Вселенная расширяется."},
+    {"de": "der Urknall", "ru": "Большой взрыв", "ex": "Der Urknall war vor 13,8 Milliarden Jahren.", "exRu": "Большой взрыв был 13,8 миллиарда лет назад."},
+    {"de": "die Grundlagenforschung", "ru": "фундаментальные исследования", "ex": "Die Grundlagenforschung bekommt wenig Geld.", "exRu": "На фундаментальные исследования дают мало денег."},
+    {"de": "der Teilchenbeschleuniger", "ru": "ускоритель частиц", "ex": "Das CERN hat den größten Teilchenbeschleuniger.", "exRu": "В ЦЕРН самый большой ускоритель частиц."},
+    {"de": "der Physiker", "ru": "физик", "ex": "Der Physiker bekam den Nobelpreis.", "exRu": "Физик получил Нобелевскую премию."},
+    {"de": "der Meteorit", "ru": "метеорит", "ex": "Ein Meteorit fiel in Sibirien.", "exRu": "В Сибири упал метеорит."},
+    {"de": "die Sonnenfinsternis", "ru": "солнечное затмение", "ex": "Morgen gibt es eine Sonnenfinsternis.", "exRu": "Завтра будет солнечное затмение."}
+  ]
+}

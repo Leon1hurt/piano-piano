@@ -1,0 +1,63 @@
+{
+  "id": "b2/98-argumentieren",
+  "title": "Спорить и убеждать",
+  "titleDe": "Argumentieren und diskutieren",
+  "emoji": "🎤",
+  "talk": {"role": "Модератор школьных дебатов в Цюрихе", "scene": "Ты участвуешь в дебатах: «Нужно ли запретить телефоны в школе?»", "tasks": ["построй речь по плану: zunächst…, zweitens…, zusammenfassend…", "признай аргумент соперника и возрази: Es stimmt zwar, dass…, jedoch…", "сделай вывод: folglich, daraus folgt, ich bin der Ansicht, dass…"]},
+  "grammar": {
+    "title": "Zunächst, einerseits … andererseits, folglich — связки для аргументации",
+    "text": [
+      "Порядок: zunächst / erstens (сначала, во-первых), zweitens, drittens, schließlich (наконец). Две стороны: einerseits … andererseits (с одной стороны … с другой). Противопоставление: jedoch (однако), hingegen (напротив, а вот): Er isst Fleisch, ich hingegen lebe vegan.",
+      "Следствие: folglich, demnach, daher (следовательно), daraus folgt, dass… Итог: zusammenfassend lässt sich sagen (подводя итог), alles in allem (в целом). Уступка в споре: Es stimmt zwar, dass…, aber / jedoch…",
+      "Мнение: meiner Meinung nach (+ глагол сразу после), ich bin der Ansicht / der Meinung, dass… (глагол в конце). Помни: после связок вроде folglich, jedoch, hingegen в начале фразы глагол идёт сразу за ними: Folglich müssen wir handeln."
+    ],
+    "table": {
+      "head": ["Задача", "Связки", "Пример"],
+      "rows": [
+        ["порядок", "zunächst, erstens, schließlich", "Zunächst möchte ich danken."],
+        ["две стороны", "einerseits … andererseits", "Einerseits teuer, andererseits nützlich."],
+        ["контраст", "jedoch, hingegen", "Ich hingegen bin dagegen."],
+        ["вывод", "folglich, daher, daraus folgt", "Folglich müssen wir handeln."],
+        ["итог", "zusammenfassend, alles in allem", "Zusammenfassend: Die Vorteile überwiegen."]
+      ]
+    },
+    "drills": [
+      {"q": "___ möchte ich allen Anwesenden danken.", "a": "Zunächst", "opts": ["Zunächst", "Folglich", "Jedoch", "Hingegen"], "ru": "Прежде всего хочу поблагодарить всех присутствующих.", "hint": "начало речи"},
+      {"q": "Einerseits ist das Projekt teuer, ___ schafft es Arbeitsplätze.", "a": "andererseits", "opts": ["andererseits", "folglich", "zunächst", "erstens"], "ru": "С одной стороны, проект дорогой, с другой — он создаёт рабочие места.", "hint": "einerseits …"},
+      {"q": "Die Daten sind eindeutig, ___ müssen wir sofort handeln.", "a": "folglich", "opts": ["folglich", "jedoch", "hingegen", "einerseits"], "ru": "Данные однозначны, следовательно, надо действовать немедленно.", "hint": "вывод"},
+      {"q": "Ich bin der ___, dass Handys im Unterricht stören.", "a": "Ansicht", "opts": ["Ansicht", "Idee", "Gedanke", "Punkt"], "ru": "Я считаю, что телефоны мешают на уроках.", "hint": "ich bin der … , dass"},
+      {"q": "Mein Bruder isst gern Fleisch, ich ___ lebe vegan.", "a": "hingegen", "opts": ["hingegen", "folglich", "zunächst", "erstens"], "ru": "Мой брат любит мясо, а я, напротив, веган.", "hint": "контраст"},
+      {"q": "Wir haben Pro und Contra gehört. ___ lässt sich sagen: Die Vorteile überwiegen.", "a": "Zusammenfassend", "opts": ["Zusammenfassend", "Erstens", "Einerseits", "Hingegen"], "ru": "Мы выслушали за и против. Подводя итог: преимущества перевешивают.", "hint": "итог"}
+    ]
+  },
+  "words": [
+    {"de": "die Argumentation", "ru": "аргументация", "ex": "Seine Argumentation ist schlüssig.", "exRu": "Его аргументация убедительна."},
+    {"de": "argumentieren", "ru": "аргументировать", "ex": "Du musst sachlich argumentieren.", "exRu": "Нужно аргументировать по существу."},
+    {"de": "die These", "ru": "тезис", "ex": "Meine These ist einfach.", "exRu": "Мой тезис прост."},
+    {"de": "die Gegenthese", "ru": "антитезис", "ex": "Jetzt stelle ich die Gegenthese vor.", "exRu": "Теперь представлю противоположный тезис."},
+    {"de": "das Pro und Contra", "ru": "за и против", "ex": "Wir wägen das Pro und Contra ab.", "exRu": "Взвесим за и против."},
+    {"de": "der Gesprächspartner", "ru": "собеседник", "ex": "Respektiere deinen Gesprächspartner.", "exRu": "Уважай собеседника."},
+    {"de": "erwidern", "ru": "возражать, отвечать", "ex": "Darauf erwiderte sie mit einem Beispiel.", "exRu": "На это она ответила примером."},
+    {"de": "einwenden", "ru": "возражать", "ex": "Man könnte einwenden, dass es zu teuer ist.", "exRu": "Можно возразить, что это слишком дорого."},
+    {"de": "der Einwand", "ru": "возражение", "ex": "Ich antworte gleich auf deinen Einwand.", "exRu": "Сразу отвечу на твоё возражение."},
+    {"de": "widerlegen", "ru": "опровергать", "ex": "Die Daten lassen sich kaum widerlegen.", "exRu": "Данные трудно опровергнуть."},
+    {"de": "vertreten", "ru": "отстаивать (мнение)", "ex": "Sie vertritt eine klare Position.", "exRu": "Она отстаивает чёткую позицию."},
+    {"de": "der Befürworter", "ru": "сторонник", "ex": "Die Befürworter des Verbots sind in der Minderheit.", "exRu": "Сторонников запрета меньшинство."},
+    {"de": "die Voraussetzung", "ru": "предпосылка, условие", "ex": "Vertrauen ist die Voraussetzung für Erfolg.", "exRu": "Доверие — условие успеха."},
+    {"de": "die Schlussfolgerung", "ru": "вывод", "ex": "Ich komme zu folgender Schlussfolgerung.", "exRu": "Я прихожу к следующему выводу."},
+    {"de": "ableiten", "ru": "выводить (из чего-то)", "ex": "Daraus kann man ableiten, dass…", "exRu": "Из этого можно вывести, что…"},
+    {"de": "der Konsens", "ru": "консенсус", "ex": "Wir haben einen Konsens gefunden.", "exRu": "Мы нашли консенсус."},
+    {"de": "die Zustimmung", "ru": "согласие, одобрение", "ex": "Der Vorschlag fand breite Zustimmung.", "exRu": "Предложение получило широкую поддержку."},
+    {"de": "die Ablehnung", "ru": "отказ, неприятие", "ex": "Die Ablehnung war deutlich.", "exRu": "Отказ был однозначным."},
+    {"de": "Stellung nehmen", "ru": "высказать позицию", "ex": "Bitte nehmen Sie dazu Stellung.", "exRu": "Пожалуйста, выскажите свою позицию."},
+    {"de": "verallgemeinern", "ru": "обобщать", "ex": "Man sollte nicht verallgemeinern.", "exRu": "Не стоит обобщать."},
+    {"de": "betonen", "ru": "подчёркивать", "ex": "Ich möchte einen Punkt betonen.", "exRu": "Хочу подчеркнуть один момент."},
+    {"de": "hervorheben", "ru": "выделять", "ex": "Die Studie hebt ein Problem hervor.", "exRu": "Исследование выделяет проблему."},
+    {"de": "der Widerspruch", "ru": "противоречие", "ex": "In deiner Rede gibt es einen Widerspruch.", "exRu": "В твоей речи есть противоречие."},
+    {"de": "die Begründung", "ru": "обоснование", "ex": "Was ist die Begründung für die Entscheidung?", "exRu": "Чем обосновано решение?"},
+    {"de": "begründen", "ru": "обосновывать", "ex": "Begründe deine Antwort.", "exRu": "Обоснуй свой ответ."},
+    {"de": "dafür sein", "ru": "быть за", "ex": "Ich bin dafür.", "exRu": "Я за."},
+    {"de": "schlüssig", "ru": "логичный, убедительный", "ex": "Das Argument ist nicht schlüssig.", "exRu": "Аргумент неубедителен."},
+    {"de": "sachlich", "ru": "по существу, объективно", "ex": "Bleiben wir bitte sachlich.", "exRu": "Давайте говорить по существу."}
+  ]
+}

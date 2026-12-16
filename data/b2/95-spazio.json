@@ -1,0 +1,62 @@
+{
+  "id": "b2/95-spazio",
+  "title": "Наука и космос",
+  "titleIt": "Scienza e spazio",
+  "emoji": "🚀",
+  "talk": {"role": "Саманта, астрофизик из Европейского космического агентства", "scene": "Ты пришёл на день открытых дверей обсерватории и расспрашиваешь её.", "tasks": ["спроси о последних открытиях: Marte, i buchi neri, i pianeti lontani", "делай выводы с il che / per cui: C'era acqua, il che significa…", "обсудите: стоит ли тратить деньги на космос?"]},
+  "grammar": {
+    "title": "Il che, per cui, al che — связки-выводы",
+    "text": [
+      "Il che значит «что» и относится ко всей предыдущей фразе, а не к одному слову: Su Marte c'era acqua, il che significa che forse c'era vita (а это значит…). L'esperimento è fallito tre volte, il che è normale nella ricerca.",
+      "Per cui вводит следствие — «поэтому, так что»: Il tempo era brutto, per cui il lancio è stato rinviato. Ещё per cui значит «по которой»: la ragione per cui ho scelto fisica (причина, по которой…).",
+      "Al che — «после чего, на что» (о реакции): Il professore ha finito di parlare, al che tutti hanno applaudito. Эти связки делают речь связной и «взрослой» — их любят в эссе и на экзаменах."
+    ],
+    "table": {
+      "head": ["Связка", "Значение", "Пример"],
+      "rows": [
+        ["il che", "что (вся фраза)", "Hanno trovato acqua, il che è incredibile."],
+        ["per cui", "поэтому, так что", "Pioveva, per cui siamo rimasti."],
+        ["la ragione per cui", "причина, по которой", "Ecco la ragione per cui studio."],
+        ["al che", "после чего, на что", "Ha riso, al che mi sono arrabbiato."]
+      ]
+    },
+    "drills": [
+      {"q": "Su Marte c'era acqua, ___ fa pensare che ci fosse vita.", "a": "il che", "opts": ["il che", "che", "cui", "il quale"], "ru": "На Марсе была вода, а это наводит на мысль, что там была жизнь.", "hint": "относится ко всей фразе"},
+      {"q": "Il tempo era brutto, ___ il lancio è stato rinviato.", "a": "per cui", "opts": ["per cui", "il che", "al che", "che"], "ru": "Погода была плохой, поэтому запуск перенесли.", "hint": "поэтому"},
+      {"q": "Questa è la ragione ___ ho scelto fisica.", "a": "per cui", "opts": ["per cui", "che", "il che", "a cui"], "ru": "Вот причина, по которой я выбрал физику.", "hint": "по которой"},
+      {"q": "Il professore ha finito di parlare, ___ tutti hanno applaudito.", "a": "al che", "opts": ["al che", "il che", "che", "cui"], "ru": "Профессор закончил говорить, после чего все зааплодировали.", "hint": "после чего"},
+      {"q": "L'esperimento è fallito tre volte, ___ è normale nella ricerca.", "a": "il che", "opts": ["il che", "per cui", "al che", "cui"], "ru": "Эксперимент провалился трижды, что нормально в науке.", "hint": "что (это)"},
+      {"q": "Non ci sono fondi, ___ la missione è a rischio.", "a": "per cui", "opts": ["per cui", "il che", "che", "al che"], "ru": "Денег нет, так что миссия под угрозой.", "hint": "так что"}
+    ]
+  },
+  "words": [
+    {"it": "l'astronomia", "ru": "астрономия", "ex": "L'astronomia mi affascina fin da bambino.", "exRu": "Астрономия увлекает меня с детства."},
+    {"it": "l'astronomo", "ru": "астроном", "ex": "L'astronomo ha scoperto una nuova stella.", "exRu": "Астроном открыл новую звезду."},
+    {"it": "la navicella spaziale", "ru": "космический корабль", "ex": "La navicella spaziale è tornata sulla Terra.", "exRu": "Космический корабль вернулся на Землю."},
+    {"it": "il razzo", "ru": "ракета", "ex": "Il razzo è decollato all'alba.", "exRu": "Ракета стартовала на рассвете."},
+    {"it": "il lancio", "ru": "запуск", "ex": "Il lancio è stato un successo.", "exRu": "Запуск прошёл успешно."},
+    {"it": "l'orbita", "ru": "орбита", "ex": "Il satellite è in orbita da dieci anni.", "exRu": "Спутник на орбите уже десять лет."},
+    {"it": "il satellite", "ru": "спутник", "ex": "I satelliti controllano il clima.", "exRu": "Спутники следят за климатом."},
+    {"it": "la stazione spaziale", "ru": "космическая станция", "ex": "Ha vissuto sei mesi sulla stazione spaziale.", "exRu": "Она прожила полгода на космической станции."},
+    {"it": "il sistema solare", "ru": "Солнечная система", "ex": "Il sistema solare ha otto pianeti.", "exRu": "В Солнечной системе восемь планет."},
+    {"it": "la galassia", "ru": "галактика", "ex": "La nostra galassia è la Via Lattea.", "exRu": "Наша галактика — Млечный Путь."},
+    {"it": "la cometa", "ru": "комета", "ex": "La cometa è visibile a occhio nudo.", "exRu": "Комету видно невооружённым глазом."},
+    {"it": "l'asteroide", "ru": "астероид", "ex": "Un asteroide è passato vicino alla Terra.", "exRu": "Рядом с Землёй пролетел астероид."},
+    {"it": "il buco nero", "ru": "чёрная дыра", "ex": "Hanno fotografato un buco nero.", "exRu": "Сфотографировали чёрную дыру."},
+    {"it": "l'atterraggio", "ru": "посадка", "ex": "L'atterraggio su Marte è stato perfetto.", "exRu": "Посадка на Марс прошла идеально."},
+    {"it": "la gravità", "ru": "гравитация", "ex": "Sulla Luna la gravità è più debole.", "exRu": "На Луне гравитация слабее."},
+    {"it": "il telescopio", "ru": "телескоп", "ex": "Il nuovo telescopio vede galassie lontanissime.", "exRu": "Новый телескоп видит очень далёкие галактики."},
+    {"it": "l'agenzia spaziale", "ru": "космическое агентство", "ex": "L'agenzia spaziale italiana ha sede a Roma.", "exRu": "Итальянское космическое агентство находится в Риме."},
+    {"it": "l'esplorazione spaziale", "ru": "освоение космоса", "ex": "L'esplorazione spaziale costa miliardi.", "exRu": "Освоение космоса стоит миллиарды."},
+    {"it": "il rover", "ru": "марсоход, луноход", "ex": "Il rover raccoglie campioni di roccia.", "exRu": "Марсоход собирает образцы породы."},
+    {"it": "la sonda", "ru": "зонд", "ex": "La sonda ha raggiunto Giove.", "exRu": "Зонд долетел до Юпитера."},
+    {"it": "la vita extraterrestre", "ru": "внеземная жизнь", "ex": "Credi nella vita extraterrestre?", "exRu": "Ты веришь во внеземную жизнь?"},
+    {"it": "l'universo", "ru": "Вселенная", "ex": "L'universo si espande.", "exRu": "Вселенная расширяется."},
+    {"it": "il big bang", "ru": "Большой взрыв", "ex": "Il big bang è avvenuto 13,8 miliardi di anni fa.", "exRu": "Большой взрыв произошёл 13,8 миллиарда лет назад."},
+    {"it": "la ricerca di base", "ru": "фундаментальные исследования", "ex": "La ricerca di base riceve pochi fondi.", "exRu": "На фундаментальные исследования дают мало денег."},
+    {"it": "l'acceleratore di particelle", "ru": "ускоритель частиц", "ex": "Il CERN ha il più grande acceleratore di particelle.", "exRu": "В ЦЕРН самый большой ускоритель частиц."},
+    {"it": "il fisico", "ru": "физик", "ex": "Il fisico ha vinto il Nobel.", "exRu": "Физик получил Нобелевскую премию."},
+    {"it": "il meteorite", "ru": "метеорит", "ex": "Un meteorite è caduto in Siberia.", "exRu": "В Сибири упал метеорит."},
+    {"it": "l'eclissi", "ru": "затмение", "ex": "Domani ci sarà un'eclissi di sole.", "exRu": "Завтра будет солнечное затмение."}
+  ]
+}

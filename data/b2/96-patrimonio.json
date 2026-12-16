@@ -1,0 +1,64 @@
+{
+  "id": "b2/96-patrimonio",
+  "title": "Искусство и культурное наследие",
+  "titleIt": "Arte e patrimonio",
+  "emoji": "🏛️",
+  "talk": {"role": "Беатриче, реставратор фресок во Флоренции", "scene": "Ты пришёл на экскурсию в мастерскую реставрации.", "tasks": ["расскажи, что уже видел, с местоимениями: Gli Uffizi? Li ho visti! Musei? Ne ho visitati cinque.", "спроси, как восстанавливают фрески и кто за это платит", "обсудите: туристы и сохранение памятников"]},
+  "grammar": {
+    "title": "L'ho vista, ne ho visitati tre — согласование причастия",
+    "text": [
+      "Если перед avere стоят местоимения lo, la, li, le, причастие согласуется с ними в роде и числе: La mostra? L'ho vista. Gli affreschi? Li hanno restaurati. Le statue? Le hanno trovate in mare.",
+      "С ne причастие согласуется с тем, о чём речь (сколько штук): Musei? Ne ho visitati cinque. Chiese? Ne abbiamo viste due. Перед гласной lo и la сокращаются до l': L'ho comprata (la guida), L'ho visto (il quadro) — род видно только по окончанию причастия.",
+      "С mi, ti, ci, vi согласование не обязательно: Ci hanno visto / Ci hanno visti. А с косвенными gli, le (кому) причастие не меняется: Le ho regalato un libro."
+    ],
+    "table": {
+      "head": ["Местоимение", "Причастие", "Пример"],
+      "rows": [
+        ["lo / l' (м. р.)", "-o", "Il quadro? L'ho visto."],
+        ["la / l' (ж. р.)", "-a", "La mostra? L'ho vista."],
+        ["li (м. р. мн.)", "-i", "Gli affreschi? Li ho visti."],
+        ["le (ж. р. мн.)", "-e", "Le statue? Le ho viste."],
+        ["ne + число", "по смыслу", "Ne ho visitati tre (musei)."],
+        ["gli / le (кому)", "не меняется", "Le ho mandato una foto."]
+      ]
+    },
+    "drills": [
+      {"q": "La mostra su Caravaggio? L'ho ___ ieri.", "a": "vista", "opts": ["vista", "visti", "viste", "vedere"], "ru": "Выставка Караваджо? Я видел её вчера.", "hint": "la mostra → ж. р."},
+      {"q": "Gli affreschi? Li hanno ___ l'anno scorso.", "a": "restaurati", "opts": ["restaurati", "restaurato", "restaurate", "restaurata"], "ru": "Фрески? Их отреставрировали в прошлом году.", "hint": "li → м. р. мн. ч."},
+      {"q": "Musei a Firenze? Ne ho ___ cinque.", "a": "visitati", "opts": ["visitati", "visitata", "visitate", "visitare"], "ru": "Музеев во Флоренции? Я посетил пять.", "hint": "ne + musei"},
+      {"q": "Le statue? Le ___ trovate in mare.", "a": "hanno", "opts": ["hanno", "sono", "avere", "essendo"], "ru": "Статуи? Их нашли в море.", "hint": "trovare — с avere"},
+      {"q": "Quella guida? L'abbiamo ___ in libreria.", "a": "comprata", "opts": ["comprata", "comprati", "comprate", "comprare"], "ru": "Тот путеводитель? Мы купили его в книжном.", "hint": "la guida → ж. р."},
+      {"q": "I biglietti? ___ ho già presi.", "a": "Li", "opts": ["Li", "Le", "Gli", "Ne"], "ru": "Билеты? Я их уже взял.", "hint": "biglietti — м. р. мн. ч."}
+    ]
+  },
+  "words": [
+    {"it": "il patrimonio culturale", "ru": "культурное наследие", "ex": "L'Italia ha un patrimonio culturale immenso.", "exRu": "У Италии огромное культурное наследие."},
+    {"it": "il bene culturale", "ru": "объект культурного наследия", "ex": "Il castello è un bene culturale protetto.", "exRu": "Замок — охраняемый объект наследия."},
+    {"it": "il sito archeologico", "ru": "археологический памятник", "ex": "Pompei è il sito archeologico più visitato.", "exRu": "Помпеи — самый посещаемый археологический памятник."},
+    {"it": "gli scavi", "ru": "раскопки", "ex": "Gli scavi continuano da cento anni.", "exRu": "Раскопки идут уже сто лет."},
+    {"it": "l'archeologo", "ru": "археолог", "ex": "L'archeologo ha trovato una moneta romana.", "exRu": "Археолог нашёл римскую монету."},
+    {"it": "il reperto", "ru": "находка, экспонат", "ex": "I reperti sono esposti al museo.", "exRu": "Находки выставлены в музее."},
+    {"it": "il restauratore", "ru": "реставратор", "ex": "Il restauratore lavora con il pennello.", "exRu": "Реставратор работает кистью."},
+    {"it": "la statua", "ru": "статуя", "ex": "La statua è alta cinque metri.", "exRu": "Статуя высотой пять метров."},
+    {"it": "la collezione", "ru": "коллекция", "ex": "La collezione conta mille opere.", "exRu": "В коллекции тысяча произведений."},
+    {"it": "il collezionista", "ru": "коллекционер", "ex": "Un collezionista ha donato i quadri al museo.", "exRu": "Коллекционер подарил картины музею."},
+    {"it": "il curatore", "ru": "куратор", "ex": "Il curatore ha scelto le opere.", "exRu": "Куратор отобрал работы."},
+    {"it": "la pinacoteca", "ru": "картинная галерея", "ex": "La pinacoteca di Brera è a Milano.", "exRu": "Пинакотека Брера находится в Милане."},
+    {"it": "la tutela", "ru": "охрана, защита", "ex": "La tutela dei monumenti è un dovere.", "exRu": "Охрана памятников — долг."},
+    {"it": "tutelare", "ru": "охранять", "ex": "Lo Stato deve tutelare il paesaggio.", "exRu": "Государство должно охранять ландшафт."},
+    {"it": "il furto d'arte", "ru": "кража произведений искусства", "ex": "Il furto d'arte è un business enorme.", "exRu": "Кражи произведений искусства — огромный бизнес."},
+    {"it": "il falso", "ru": "подделка", "ex": "Il quadro si è rivelato un falso.", "exRu": "Картина оказалась подделкой."},
+    {"it": "il Barocco", "ru": "барокко", "ex": "Roma è piena di chiese barocche.", "exRu": "Рим полон барочных церквей."},
+    {"it": "l'arte contemporanea", "ru": "современное искусство", "ex": "Non sempre capisco l'arte contemporanea.", "exRu": "Я не всегда понимаю современное искусство."},
+    {"it": "l'installazione", "ru": "инсталляция", "ex": "L'installazione occupa tutta la sala.", "exRu": "Инсталляция занимает весь зал."},
+    {"it": "la rovina", "ru": "руины, развалины", "ex": "Abbiamo visitato le rovine di un tempio.", "exRu": "Мы побывали на руинах храма."},
+    {"it": "crollare", "ru": "обрушиться", "ex": "Il muro è crollato dopo la pioggia.", "exRu": "Стена обрушилась после дождя."},
+    {"it": "la conservazione", "ru": "сохранение", "ex": "La conservazione degli affreschi è difficile.", "exRu": "Сохранить фрески непросто."},
+    {"it": "conservare", "ru": "сохранять, хранить", "ex": "Il museo conserva manoscritti antichi.", "exRu": "Музей хранит древние рукописи."},
+    {"it": "l'ingresso gratuito", "ru": "бесплатный вход", "ex": "La prima domenica del mese l'ingresso è gratuito.", "exRu": "В первое воскресенье месяца вход бесплатный."},
+    {"it": "il patrimonio immateriale", "ru": "нематериальное наследие", "ex": "L'opera dei pupi è patrimonio immateriale.", "exRu": "Сицилийский кукольный театр — нематериальное наследие."},
+    {"it": "la cupola", "ru": "купол", "ex": "La cupola di Brunelleschi è un miracolo.", "exRu": "Купол Брунеллески — чудо."},
+    {"it": "la facciata", "ru": "фасад", "ex": "La facciata della chiesa è di marmo.", "exRu": "Фасад церкви из мрамора."},
+    {"it": "l'epoca", "ru": "эпоха", "ex": "È un palazzo d'epoca romana.", "exRu": "Это здание римской эпохи."}
+  ]
+}

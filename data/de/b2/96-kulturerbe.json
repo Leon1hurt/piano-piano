@@ -1,0 +1,63 @@
+{
+  "id": "b2/96-kulturerbe",
+  "title": "Искусство и культурное наследие",
+  "titleDe": "Kunst und Kulturerbe",
+  "emoji": "🏛️",
+  "talk": {"role": "Frau Wolf, реставратор в Дрездене", "scene": "Ты пришёл на экскурсию в мастерскую реставрации.", "tasks": ["спроси о состоянии работ: Wird das Bild noch restauriert oder ist es schon fertig restauriert?", "спроси, как восстанавливают картины и кто за это платит", "обсудите: туристы и сохранение памятников"]},
+  "grammar": {
+    "title": "Wird restauriert / ist restauriert — процесс и результат",
+    "text": [
+      "В немецком два пассива. Werden + Partizip II — процесс, действие идёт: Das Bild wird restauriert (картину реставрируют). Sein + Partizip II — результат, состояние: Das Bild ist restauriert (картина отреставрирована, уже готова).",
+      "Многие таблички — это пассив состояния: Das Museum ist montags geschlossen. Fotografieren ist verboten. Der Eingang ist geöffnet. Со словами seit, schon, bereits часто нужен именно sein.",
+      "В прошедшем: процесс — wurde (Die Kirche wurde im 12. Jahrhundert gebaut), состояние — war (Als wir ankamen, war die Ausstellung schon geschlossen)."
+    ],
+    "table": {
+      "head": ["Пассив", "Значение", "Пример"],
+      "rows": [
+        ["wird + Partizip II", "процесс сейчас", "Das Fresko wird restauriert."],
+        ["ist + Partizip II", "результат, состояние", "Das Fresko ist restauriert."],
+        ["wurde + Partizip II", "процесс в прошлом", "Die Burg wurde 1200 gebaut."],
+        ["war + Partizip II", "состояние в прошлом", "Das Museum war geschlossen."],
+        ["таблички", "почти всегда sein", "Rauchen ist verboten."]
+      ]
+    },
+    "drills": [
+      {"q": "Das Museum ___ montags geschlossen.", "a": "ist", "opts": ["ist", "wird", "hat", "sind"], "ru": "По понедельникам музей закрыт.", "hint": "состояние"},
+      {"q": "Das Fresko ___ gerade restauriert, deshalb ist die Kapelle zu.", "a": "wird", "opts": ["wird", "ist", "hat", "werden"], "ru": "Фреску сейчас реставрируют, поэтому капелла закрыта.", "hint": "процесс: gerade"},
+      {"q": "Fotografieren ___ hier verboten.", "a": "ist", "opts": ["ist", "wird", "hat", "sind"], "ru": "Фотографировать здесь запрещено.", "hint": "табличка — состояние"},
+      {"q": "Die Kirche ___ im 12. Jahrhundert gebaut.", "a": "wurde", "opts": ["wurde", "ist", "hat", "wird"], "ru": "Церковь построили в XII веке.", "hint": "процесс в прошлом"},
+      {"q": "Seit letztem Jahr ___ die Burg vollständig renoviert.", "a": "ist", "opts": ["ist", "wird", "wurde", "hat"], "ru": "С прошлого года крепость полностью отремонтирована.", "hint": "seit + состояние"},
+      {"q": "Als wir ankamen, ___ die Ausstellung schon geschlossen.", "a": "war", "opts": ["war", "hatte", "ist", "wird"], "ru": "Когда мы пришли, выставка уже была закрыта.", "hint": "состояние в прошлом"}
+    ]
+  },
+  "words": [
+    {"de": "das Kulturgut", "ru": "культурная ценность", "ex": "Die Bibliothek ist ein wertvolles Kulturgut.", "exRu": "Библиотека — ценное культурное достояние."},
+    {"de": "die Ausgrabungsstätte", "ru": "место раскопок", "ex": "Die Ausgrabungsstätte ist öffentlich zugänglich.", "exRu": "Место раскопок открыто для публики."},
+    {"de": "die Ausgrabung", "ru": "раскопки", "ex": "Die Ausgrabungen dauern seit Jahren.", "exRu": "Раскопки идут уже годы."},
+    {"de": "der Archäologe", "ru": "археолог", "ex": "Der Archäologe fand eine römische Münze.", "exRu": "Археолог нашёл римскую монету."},
+    {"de": "der Fund", "ru": "находка", "ex": "Der Fund ist 2000 Jahre alt.", "exRu": "Находке 2000 лет."},
+    {"de": "der Restaurator", "ru": "реставратор", "ex": "Die Restauratorin arbeitet mit einem feinen Pinsel.", "exRu": "Реставратор работает тонкой кистью."},
+    {"de": "das Fresko", "ru": "фреска", "ex": "Das Fresko stammt aus dem Mittelalter.", "exRu": "Фреска относится к Средневековью."},
+    {"de": "die Statue", "ru": "статуя", "ex": "Die Statue ist fünf Meter hoch.", "exRu": "Статуя высотой пять метров."},
+    {"de": "die Sammlung", "ru": "коллекция, собрание", "ex": "Die Sammlung umfasst tausend Werke.", "exRu": "Собрание насчитывает тысячу работ."},
+    {"de": "der Sammler", "ru": "коллекционер", "ex": "Ein Sammler schenkte dem Museum seine Bilder.", "exRu": "Коллекционер подарил музею свои картины."},
+    {"de": "der Kurator", "ru": "куратор", "ex": "Die Kuratorin hat die Werke ausgewählt.", "exRu": "Куратор отобрала работы."},
+    {"de": "die Gemäldegalerie", "ru": "картинная галерея", "ex": "Die Gemäldegalerie in Dresden ist berühmt.", "exRu": "Дрезденская картинная галерея знаменита."},
+    {"de": "der Denkmalschutz", "ru": "охрана памятников", "ex": "Das Haus steht unter Denkmalschutz.", "exRu": "Дом находится под охраной как памятник."},
+    {"de": "der Kunstraub", "ru": "кража произведений искусства", "ex": "Der Kunstraub aus dem Grünen Gewölbe war spektakulär.", "exRu": "Кража из «Зелёного свода» была громкой."},
+    {"de": "die Fälschung", "ru": "подделка", "ex": "Das Gemälde war eine Fälschung.", "exRu": "Картина оказалась подделкой."},
+    {"de": "der Mäzen", "ru": "меценат", "ex": "Ohne Mäzene gäbe es das Museum nicht.", "exRu": "Без меценатов музея бы не было."},
+    {"de": "der Barock", "ru": "барокко", "ex": "Dresden ist eine Stadt des Barocks.", "exRu": "Дрезден — город барокко."},
+    {"de": "die Gegenwartskunst", "ru": "современное искусство", "ex": "Gegenwartskunst verstehe ich nicht immer.", "exRu": "Современное искусство я понимаю не всегда."},
+    {"de": "die Installation", "ru": "инсталляция", "ex": "Die Installation füllt den ganzen Raum.", "exRu": "Инсталляция занимает весь зал."},
+    {"de": "die Ruine", "ru": "руины", "ex": "Wir besuchten die Ruine einer Burg.", "exRu": "Мы побывали на руинах крепости."},
+    {"de": "einstürzen", "ru": "обрушиться", "ex": "Die Mauer ist nach dem Regen eingestürzt.", "exRu": "Стена обрушилась после дождя."},
+    {"de": "die Erhaltung", "ru": "сохранение", "ex": "Die Erhaltung alter Gebäude ist teuer.", "exRu": "Сохранение старых зданий дорого стоит."},
+    {"de": "der freie Eintritt", "ru": "бесплатный вход", "ex": "Sonntags ist freier Eintritt.", "exRu": "По воскресеньям вход бесплатный."},
+    {"de": "die Kapelle", "ru": "капелла, часовня", "ex": "Die Kapelle ist wegen Restaurierung geschlossen.", "exRu": "Капелла закрыта на реставрацию."},
+    {"de": "das immaterielle Kulturerbe", "ru": "нематериальное наследие", "ex": "Der Karneval gehört zum immateriellen Kulturerbe.", "exRu": "Карнавал входит в нематериальное наследие."},
+    {"de": "die Epoche", "ru": "эпоха", "ex": "Das Schloss stammt aus der gleichen Epoche.", "exRu": "Замок относится к той же эпохе."},
+    {"de": "die Baukunst", "ru": "зодчество, архитектура", "ex": "Der Dom ist ein Meisterwerk der Baukunst.", "exRu": "Собор — шедевр зодчества."},
+    {"de": "die Fassade", "ru": "фасад", "ex": "Die Fassade ist aus Sandstein.", "exRu": "Фасад из песчаника."}
+  ]
+}

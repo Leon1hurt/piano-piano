@@ -1,0 +1,63 @@
+{
+  "id": "b2/98-argomentare",
+  "title": "Спорить и убеждать",
+  "titleIt": "Argomentare e discutere",
+  "emoji": "🎤",
+  "talk": {"role": "Модератор школьных дебатов в Болонье", "scene": "Ты участвуешь в дебатах: «Нужно ли запретить телефоны в школе?»", "tasks": ["построй речь по плану: innanzitutto…, in secondo luogo…, in conclusione…", "признай аргумент соперника и возрази: È vero che…, tuttavia…", "сделай вывод: pertanto, di conseguenza, ritengo che + congiuntivo"]},
+  "grammar": {
+    "title": "Innanzitutto, tuttavia, pertanto — связки для аргументации",
+    "text": [
+      "Хорошая речь или эссе держится на связках. Начало и порядок: innanzitutto / in primo luogo (прежде всего), in secondo luogo (во-вторых), infine (наконец). Противопоставление: tuttavia (однако), d'altra parte (с другой стороны), al contrario (напротив).",
+      "Следствие и вывод: pertanto, di conseguenza (следовательно), in conclusione, insomma (в итоге). Уступка в споре: È vero che…, ma… / Pur ammettendo che…, ritengo che…",
+      "Мнение: secondo me, a mio avviso, a mio parere (+ indicativo); ritengo che, credo che, mi sembra che (+ congiuntivo): Ritengo che la scuola abbia un ruolo fondamentale."
+    ],
+    "table": {
+      "head": ["Задача", "Связки", "Пример"],
+      "rows": [
+        ["начать", "innanzitutto, in primo luogo", "Innanzitutto, grazie a tutti."],
+        ["возразить", "tuttavia, d'altra parte", "Costa molto; tuttavia è utile."],
+        ["вывести", "pertanto, di conseguenza", "Pertanto dobbiamo agire."],
+        ["мнение", "a mio avviso; ritengo che + cong.", "Ritengo che sia giusto."],
+        ["закончить", "in conclusione, insomma", "In conclusione, sono favorevole."]
+      ]
+    },
+    "drills": [
+      {"q": "___, vorrei ringraziare tutti i presenti.", "a": "Innanzitutto", "opts": ["Innanzitutto", "Pertanto", "Tuttavia", "Insomma"], "ru": "Прежде всего хочу поблагодарить всех присутствующих.", "hint": "начало речи"},
+      {"q": "Il progetto costa molto; ___, porterà nuovi posti di lavoro.", "a": "d'altra parte", "opts": ["d'altra parte", "pertanto", "innanzitutto", "di conseguenza"], "ru": "Проект стоит дорого; с другой стороны, он даст новые рабочие места.", "hint": "противопоставление"},
+      {"q": "I dati sono chiari; ___, dobbiamo agire subito.", "a": "pertanto", "opts": ["pertanto", "tuttavia", "innanzitutto", "al contrario"], "ru": "Данные ясны; следовательно, нужно действовать немедленно.", "hint": "вывод"},
+      {"q": "A mio ___, la proposta è debole.", "a": "avviso", "opts": ["avviso", "idea", "pensiero", "punto"], "ru": "На мой взгляд, предложение слабое.", "hint": "a mio …"},
+      {"q": "Ritengo che la scuola ___ un ruolo fondamentale.", "a": "abbia", "opts": ["abbia", "ha", "avrà", "avere"], "ru": "Я считаю, что у школы ключевая роль.", "hint": "ritengo che + congiuntivo"},
+      {"q": "Abbiamo visto i pro e i contro. ___, i vantaggi superano gli svantaggi.", "a": "In conclusione", "opts": ["In conclusione", "In primo luogo", "Al contrario", "Innanzitutto"], "ru": "Мы рассмотрели плюсы и минусы. В итоге преимущества перевешивают недостатки.", "hint": "итог"}
+    ]
+  },
+  "words": [
+    {"it": "l'argomentazione", "ru": "аргументация", "ex": "La sua argomentazione è solida.", "exRu": "Его аргументация убедительна."},
+    {"it": "argomentare", "ru": "аргументировать", "ex": "Devi argomentare la tua tesi.", "exRu": "Ты должен обосновать свой тезис."},
+    {"it": "l'antitesi", "ru": "антитезис, противоположное мнение", "ex": "Ora presento l'antitesi.", "exRu": "Теперь представлю противоположную точку зрения."},
+    {"it": "il dibattito", "ru": "дебаты", "ex": "Il dibattito è stato acceso.", "exRu": "Дебаты были жаркими."},
+    {"it": "il moderatore", "ru": "модератор", "ex": "Il moderatore dà la parola.", "exRu": "Модератор предоставляет слово."},
+    {"it": "l'interlocutore", "ru": "собеседник", "ex": "Rispetta il tuo interlocutore.", "exRu": "Уважай собеседника."},
+    {"it": "ribattere", "ru": "возражать, парировать", "ex": "Ha ribattuto con un esempio.", "exRu": "Он возразил, приведя пример."},
+    {"it": "la replica", "ru": "ответ, реплика", "ex": "Ora hai due minuti per la replica.", "exRu": "Теперь у тебя две минуты на ответ."},
+    {"it": "obiettare", "ru": "возражать", "ex": "Qualcuno potrebbe obiettare che costa troppo.", "exRu": "Кто-то может возразить, что это слишком дорого."},
+    {"it": "l'obiezione", "ru": "возражение", "ex": "Rispondo subito alla tua obiezione.", "exRu": "Сразу отвечу на твоё возражение."},
+    {"it": "confutare", "ru": "опровергать (довод)", "ex": "È difficile confutare i dati.", "exRu": "Данные трудно опровергнуть."},
+    {"it": "il sostenitore", "ru": "сторонник", "ex": "I sostenitori della legge sono pochi.", "exRu": "У закона мало сторонников."},
+    {"it": "la premessa", "ru": "исходное положение", "ex": "Partiamo da una premessa.", "exRu": "Начнём с исходного положения."},
+    {"it": "la conclusione", "ru": "вывод, заключение", "ex": "Sono arrivato a una conclusione.", "exRu": "Я пришёл к выводу."},
+    {"it": "dedurre", "ru": "делать вывод", "ex": "Da questi dati deduco che…", "exRu": "Из этих данных я делаю вывод, что…"},
+    {"it": "il consenso", "ru": "согласие, консенсус", "ex": "Abbiamo raggiunto un consenso.", "exRu": "Мы пришли к согласию."},
+    {"it": "il dissenso", "ru": "несогласие", "ex": "Ha espresso il suo dissenso.", "exRu": "Он выразил несогласие."},
+    {"it": "schierarsi", "ru": "занимать сторону", "ex": "Mi schiero con chi vuole il divieto.", "exRu": "Я на стороне тех, кто за запрет."},
+    {"it": "il luogo comune", "ru": "стереотип, клише", "ex": "È solo un luogo comune.", "exRu": "Это просто клише."},
+    {"it": "generalizzare", "ru": "обобщать", "ex": "Non bisogna generalizzare.", "exRu": "Не нужно обобщать."},
+    {"it": "sottolineare", "ru": "подчёркивать", "ex": "Vorrei sottolineare un punto.", "exRu": "Хочу подчеркнуть один момент."},
+    {"it": "evidenziare", "ru": "выделять, показывать", "ex": "Lo studio evidenzia un problema.", "exRu": "Исследование выявляет проблему."},
+    {"it": "la contraddizione", "ru": "противоречие", "ex": "Nel tuo discorso c'è una contraddizione.", "exRu": "В твоей речи есть противоречие."},
+    {"it": "contraddire", "ru": "противоречить", "ex": "Non voglio contraddirti, ma…", "exRu": "Не хочу тебе противоречить, но…"},
+    {"it": "favorevole", "ru": "выступающий за", "ex": "Sono favorevole alla proposta.", "exRu": "Я за это предложение."},
+    {"it": "contrario", "ru": "выступающий против", "ex": "La maggioranza è contraria.", "exRu": "Большинство против."},
+    {"it": "motivare", "ru": "обосновывать", "ex": "Motiva la tua risposta.", "exRu": "Обоснуй свой ответ."},
+    {"it": "valutare", "ru": "оценивать, взвешивать", "ex": "Bisogna valutare tutte le opzioni.", "exRu": "Нужно взвесить все варианты."}
+  ]
+}

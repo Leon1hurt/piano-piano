@@ -1,0 +1,63 @@
+{
+  "id": "b2/97-alimentazione",
+  "title": "Питание и экология",
+  "titleIt": "Cibo e sostenibilità",
+  "emoji": "🥗",
+  "talk": {"role": "Лоренцо, шеф-повар ресторана «с нулевыми отходами» в Турине", "scene": "Ты берёшь у него интервью для блога о еде.", "tasks": ["спроси, как он избегает отходов: avanzi, filiera corta, di stagione", "используй gerundio как условие: Mangiando meno carne, … / Comprando di stagione, …", "обсудите, сколько стоит здоровое питание и кто может себе его позволить"]},
+  "grammar": {
+    "title": "Mangiando meno carne… — gerundio вместо «если», «так как», «тем, что»",
+    "text": [
+      "Gerundio (mangiando, essendo, avendo) может заменить целое придаточное, если подлежащее то же. Условие: Mangiando meno carne, inquineremmo meno (если бы мы ели меньше мяса). Причина: Essendo vegano, non mangia formaggio (так как он веган).",
+      "Способ — «тем, что, за счёт»: Si risparmia comprando frutta di stagione (экономят, покупая сезонные фрукты). Уступка — с pur: Pur conoscendo i rischi, mangiamo troppo zucchero.",
+      "Если действие было раньше — gerundio passato: avendo mangiato, essendo arrivato. Non ставится перед gerundio: Non avendo fatto colazione, avevo fame. Местоимения прилепляются в конце: Comprandolo al mercato, risparmi."
+    ],
+    "table": {
+      "head": ["Смысл", "Пример", "= Придаточное"],
+      "rows": [
+        ["условие", "Mangiando meno carne, …", "Se mangiassimo meno carne, …"],
+        ["причина", "Essendo vegano, …", "Siccome è vegano, …"],
+        ["способ", "… comprando di stagione", "… se si compra di stagione"],
+        ["уступка", "Pur sapendolo, …", "Anche se lo sa, …"],
+        ["раньше", "Non avendo mangiato, …", "Siccome non avevo mangiato, …"]
+      ]
+    },
+    "drills": [
+      {"q": "___ meno carne, ridurremmo le emissioni.", "a": "Mangiando", "opts": ["Mangiando", "Mangiato", "Mangiare", "Mangiamo"], "ru": "Если бы мы ели меньше мяса, мы бы сократили выбросы.", "hint": "gerundio = если"},
+      {"q": "___ vegano, non mangia neanche il miele.", "a": "Essendo", "opts": ["Essendo", "Stato", "Essere", "È"], "ru": "Так как он веган, он не ест даже мёд.", "hint": "gerundio = так как"},
+      {"q": "Si risparmia molto ___ frutta di stagione.", "a": "comprando", "opts": ["comprando", "comprato", "comprare", "compra"], "ru": "Можно много сэкономить, покупая сезонные фрукты.", "hint": "способ"},
+      {"q": "Non ___ fatto colazione, avevo una fame terribile.", "a": "avendo", "opts": ["avendo", "avere", "avuto", "ho"], "ru": "Не позавтракав, я был ужасно голоден.", "hint": "gerundio passato"},
+      {"q": "___ il cibo, contribuiamo alla crisi climatica.", "a": "Sprecando", "opts": ["Sprecando", "Sprecato", "Sprecare", "Sprechiamo"], "ru": "Выбрасывая еду, мы способствуем климатическому кризису.", "hint": "gerundio"},
+      {"q": "Pur ___ i rischi, molti mangiano troppo zucchero.", "a": "conoscendo", "opts": ["conoscendo", "conosciuto", "conoscere", "conoscono"], "ru": "Хотя многие знают о рисках, они едят слишком много сахара.", "hint": "pur + gerundio"}
+    ]
+  },
+  "words": [
+    {"it": "la dieta mediterranea", "ru": "средиземноморская диета", "ex": "La dieta mediterranea è patrimonio UNESCO.", "exRu": "Средиземноморская диета — наследие ЮНЕСКО."},
+    {"it": "lo spreco alimentare", "ru": "пищевые отходы", "ex": "Lo spreco alimentare è uno scandalo.", "exRu": "Выбрасывание еды — это позор."},
+    {"it": "gli avanzi", "ru": "остатки (еды)", "ex": "Con gli avanzi faccio una frittata.", "exRu": "Из остатков я делаю омлет."},
+    {"it": "la filiera corta", "ru": "короткая цепочка (от фермера к покупателю)", "ex": "Compro solo prodotti di filiera corta.", "exRu": "Я покупаю только у местных производителей."},
+    {"it": "a chilometro zero", "ru": "местного производства", "ex": "Il ristorante usa ingredienti a chilometro zero.", "exRu": "Ресторан использует местные продукты."},
+    {"it": "di stagione", "ru": "сезонный", "ex": "Compra sempre verdura di stagione.", "exRu": "Всегда покупай сезонные овощи."},
+    {"it": "l'agricoltura biologica", "ru": "органическое земледелие", "ex": "L'agricoltura biologica non usa pesticidi.", "exRu": "Органическое земледелие обходится без пестицидов."},
+    {"it": "il pesticida", "ru": "пестицид", "ex": "I pesticidi uccidono le api.", "exRu": "Пестициды убивают пчёл."},
+    {"it": "l'OGM", "ru": "ГМО", "ex": "In Italia gli OGM non si coltivano.", "exRu": "В Италии ГМО не выращивают."},
+    {"it": "la carne coltivata", "ru": "искусственное мясо", "ex": "La carne coltivata è vietata in Italia.", "exRu": "Искусственное мясо в Италии запрещено."},
+    {"it": "le proteine vegetali", "ru": "растительные белки", "ex": "I legumi sono ricchi di proteine vegetali.", "exRu": "Бобовые богаты растительным белком."},
+    {"it": "i legumi", "ru": "бобовые", "ex": "Mangio legumi tre volte a settimana.", "exRu": "Я ем бобовые три раза в неделю."},
+    {"it": "il cibo ultraprocessato", "ru": "ультраобработанная еда", "ex": "Il cibo ultraprocessato fa male.", "exRu": "Ультраобработанная еда вредна."},
+    {"it": "il cibo spazzatura", "ru": "вредная еда, фастфуд", "ex": "I ragazzi mangiano troppo cibo spazzatura.", "exRu": "Подростки едят слишком много вредной еды."},
+    {"it": "l'obesità", "ru": "ожирение", "ex": "L'obesità infantile è in aumento.", "exRu": "Детское ожирение растёт."},
+    {"it": "l'etichetta nutrizionale", "ru": "таблица пищевой ценности", "ex": "Leggi sempre l'etichetta nutrizionale.", "exRu": "Всегда читай состав на этикетке."},
+    {"it": "i grassi saturi", "ru": "насыщенные жиры", "ex": "Il burro contiene molti grassi saturi.", "exRu": "В сливочном масле много насыщенных жиров."},
+    {"it": "l'intolleranza alimentare", "ru": "пищевая непереносимость", "ex": "Ha un'intolleranza al lattosio.", "exRu": "У неё непереносимость лактозы."},
+    {"it": "la celiachia", "ru": "целиакия", "ex": "Con la celiachia non si può mangiare glutine.", "exRu": "При целиакии нельзя есть глютен."},
+    {"it": "senza glutine", "ru": "без глютена", "ex": "Avete pasta senza glutine?", "exRu": "У вас есть паста без глютена?"},
+    {"it": "flessitariano", "ru": "флекситарианец (почти не ест мяса)", "ex": "Sono flessitariano: carne una volta al mese.", "exRu": "Я флекситарианец: мясо раз в месяц."},
+    {"it": "la sicurezza alimentare", "ru": "продовольственная безопасность", "ex": "La sicurezza alimentare è un tema globale.", "exRu": "Продовольственная безопасность — глобальная тема."},
+    {"it": "la fame nel mondo", "ru": "голод в мире", "ex": "La fame nel mondo non è sconfitta.", "exRu": "Голод в мире не побеждён."},
+    {"it": "la malnutrizione", "ru": "недоедание", "ex": "La malnutrizione colpisce milioni di bambini.", "exRu": "От недоедания страдают миллионы детей."},
+    {"it": "il mercato contadino", "ru": "фермерский рынок", "ex": "Il sabato vado al mercato contadino.", "exRu": "По субботам я хожу на фермерский рынок."},
+    {"it": "la mensa scolastica", "ru": "школьная столовая", "ex": "La mensa scolastica usa prodotti bio.", "exRu": "В школьной столовой используют органические продукты."},
+    {"it": "il consumo di carne", "ru": "потребление мяса", "ex": "Il consumo di carne è calato.", "exRu": "Потребление мяса снизилось."},
+    {"it": "la pesca sostenibile", "ru": "устойчивое рыболовство", "ex": "Scegli pesce da pesca sostenibile.", "exRu": "Выбирай рыбу из устойчивого лова."}
+  ]
+}
