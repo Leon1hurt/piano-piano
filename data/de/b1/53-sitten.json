@@ -59,6 +59,25 @@
     {"de": "der Fremde", "ru": "незнакомец; чужой", "ex": "Mit Fremden spricht man nicht.", "exRu": "С незнакомцами не разговаривают."},
     {"de": "die Schlange", "ru": "очередь", "ex": "Man muss sich in die Schlange stellen.", "exRu": "Нужно встать в очередь."},
     {"de": "das Pfand", "ru": "залог (за бутылки)", "ex": "Auf diese Flasche gibt es Pfand.", "exRu": "За эту бутылку берут залог."},
-    {"de": "die Aufenthaltserlaubnis", "ru": "вид на жительство", "ex": "Ich habe meine Aufenthaltserlaubnis verlängert.", "exRu": "Я продлил вид на жительство."}
+    {"de": "die Aufenthaltserlaubnis", "ru": "вид на жительство", "ex": "Ich habe meine Aufenthaltserlaubnis verlängert.", "exRu": "Я продлил вид на жительство."},
+    {"de": "stimmt so", "ru": "сдачи не надо", "ex": "Zwanzig Euro, stimmt so!", "exRu": "Двадцать евро, сдачи не надо!"},
+    {"de": "getrennt oder zusammen", "ru": "раздельно или вместе (о счёте)", "ex": "Zahlen Sie getrennt oder zusammen?", "exRu": "Платите раздельно или вместе?"},
+    {"de": "die Begrüßung", "ru": "приветствие", "ex": "Die Begrüßung ist eher förmlich.", "exRu": "Приветствие скорее формальное."},
+    {"de": "begrüßen", "ru": "приветствовать", "ex": "Er begrüßt alle mit Handschlag.", "exRu": "Он со всеми здоровается за руку."},
+    {"de": "der Handschlag", "ru": "рукопожатие", "ex": "Ein fester Handschlag ist wichtig.", "exRu": "Крепкое рукопожатие важно."},
+    {"de": "das Tabu", "ru": "табу", "ex": "Über Gehalt zu sprechen ist ein Tabu.", "exRu": "Говорить о зарплате — табу."},
+    {"de": "sich entschuldigen", "ru": "извиняться", "ex": "Er hat sich für die Verspätung entschuldigt.", "exRu": "Он извинился за опоздание."},
+    {"de": "stören", "ru": "мешать, беспокоить", "ex": "Entschuldigung, darf ich kurz stören?", "exRu": "Извините, можно вас побеспокоить?"},
+    {"de": "die Mittagsruhe", "ru": "время тишины в обед", "ex": "Während der Mittagsruhe soll man leise sein.", "exRu": "Во время обеденной тишины нужно не шуметь."},
+    {"de": "der Feierabend", "ru": "конец рабочего дня", "ex": "Nach dem Feierabend gehen wir ein Bier trinken.", "exRu": "После работы пойдём выпьем пива."},
+    {"de": "gastfreundlich", "ru": "гостеприимный", "ex": "Die Familie war sehr gastfreundlich.", "exRu": "Семья была очень гостеприимной."},
+    {"de": "der Gastgeber", "ru": "хозяин (принимающий гостей)", "ex": "Der Gastgeber hat uns Kaffee angeboten.", "exRu": "Хозяин предложил нам кофе."},
+    {"de": "das Mitbringsel", "ru": "небольшой подарок гостю", "ex": "Als Mitbringsel haben wir Blumen gekauft.", "exRu": "В подарок мы купили цветы."},
+    {"de": "die Etikette", "ru": "этикет", "ex": "Bei Tisch gilt eine strenge Etikette.", "exRu": "За столом строгий этикет."},
+    {"de": "die Kehrwoche", "ru": "неделя уборки (в доме, швабск.)", "ex": "Diese Woche habe ich Kehrwoche.", "exRu": "На этой неделе моя очередь убирать."},
+    {"de": "Mahlzeit!", "ru": "приятного аппетита (на работе)", "ex": "Im Büro sagt man mittags «Mahlzeit!».", "exRu": "В офисе в обед говорят «Mahlzeit!»."},
+    {"de": "sich vorstellen", "ru": "представиться", "ex": "Er hat sich mit vollem Namen vorgestellt.", "exRu": "Он представился полным именем."},
+    {"de": "die Einladung zum Essen", "ru": "приглашение на ужин", "ex": "Wir haben eine Einladung zum Essen bekommen.", "exRu": "Нас пригласили на ужин."},
+    {"de": "die Kaffeetafel", "ru": "кофе с пирогами (за столом)", "ex": "Sonntags gibt es eine große Kaffeetafel.", "exRu": "По воскресеньям большое кофепитие с пирогами."}
   ]
 }

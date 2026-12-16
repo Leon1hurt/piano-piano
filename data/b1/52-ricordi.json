@@ -59,6 +59,20 @@
     {"it": "la generazione", "ru": "поколение", "ex": "La mia generazione è cresciuta con la TV.", "exRu": "Моё поколение выросло с телевизором."},
     {"it": "l'anziano", "ru": "пожилой человек", "ex": "Gli anziani raccontano storie bellissime.", "exRu": "Пожилые люди рассказывают прекрасные истории."},
     {"it": "il passato", "ru": "прошлое", "ex": "Non pensare troppo al passato.", "exRu": "Не думай слишком много о прошлом."},
-    {"it": "il periodo", "ru": "период", "ex": "Era un periodo difficile.", "exRu": "Это был трудный период."}
+    {"it": "il periodo", "ru": "период", "ex": "Era un periodo difficile.", "exRu": "Это был трудный период."},
+    {"it": "ricordarsi di", "ru": "вспоминать, помнить о", "ex": "Ti ricordi di quella estate?", "exRu": "Ты помнишь то лето?"},
+    {"it": "dimenticarsi di", "ru": "забыть о", "ex": "Mi sono dimenticato del suo compleanno.", "exRu": "Я забыл о его дне рождения."},
+    {"it": "il ricordo d'infanzia", "ru": "детское воспоминание", "ex": "È il mio primo ricordo d'infanzia.", "exRu": "Это моё первое детское воспоминание."},
+    {"it": "nostalgico", "ru": "ностальгический", "ex": "Ascolto canzoni nostalgiche.", "exRu": "Я слушаю ностальгические песни."},
+    {"it": "il primo amore", "ru": "первая любовь", "ex": "Non si dimentica il primo amore.", "exRu": "Первую любовь не забывают."},
+    {"it": "la gita scolastica", "ru": "школьная экскурсия", "ex": "Ricordo la gita scolastica a Roma.", "exRu": "Помню школьную поездку в Рим."},
+    {"it": "il paese natale", "ru": "родная деревня, родной городок", "ex": "Torno spesso al mio paese natale.", "exRu": "Я часто возвращаюсь в родной городок."},
+    {"it": "il soprannome", "ru": "прозвище", "ex": "A scuola il mio soprannome era «Topo».", "exRu": "В школе моё прозвище было «Мышь»."},
+    {"it": "risalire a", "ru": "восходить к, относиться к (времени)", "ex": "Questa foto risale al 1990.", "exRu": "Эта фотография 1990 года."},
+    {"it": "il compagno di banco", "ru": "сосед по парте", "ex": "Il mio compagno di banco era Marco.", "exRu": "Моим соседом по парте был Марко."},
+    {"it": "ripensare a", "ru": "вспоминать, снова думать о", "ex": "Ripenso spesso a quei giorni.", "exRu": "Я часто вспоминаю те дни."},
+    {"it": "il cassetto dei ricordi", "ru": "ящик с памятными вещами", "ex": "Nel cassetto dei ricordi ho trovato una lettera.", "exRu": "В ящике с памятными вещами я нашла письмо."},
+    {"it": "il vecchio amico", "ru": "старый друг", "ex": "Ho incontrato un vecchio amico per caso.", "exRu": "Я случайно встретил старого друга."},
+    {"it": "ingiallito", "ru": "пожелтевший", "ex": "Una foto ingiallita dal tempo.", "exRu": "Фотография, пожелтевшая от времени."}
   ]
 }

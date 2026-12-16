@@ -58,6 +58,20 @@
     {"it": "la fila", "ru": "очередь", "ex": "Bisogna fare la fila.", "exRu": "Нужно стоять в очереди."},
     {"it": "il brindisi", "ru": "тост", "ex": "Facciamo un brindisi agli sposi!", "exRu": "Поднимем тост за молодых!"},
     {"it": "accomodarsi", "ru": "проходить, располагаться", "ex": "Prego, si accomodi!", "exRu": "Проходите, располагайтесь!"},
-    {"it": "il permesso di soggiorno", "ru": "вид на жительство", "ex": "Ho rinnovato il permesso di soggiorno.", "exRu": "Я продлил вид на жительство."}
+    {"it": "il permesso di soggiorno", "ru": "вид на жительство", "ex": "Ho rinnovato il permesso di soggiorno.", "exRu": "Я продлил вид на жительство."},
+    {"it": "il saluto", "ru": "приветствие", "ex": "Il saluto cambia da regione a regione.", "exRu": "Приветствие меняется от региона к региону."},
+    {"it": "salutare", "ru": "здороваться, прощаться", "ex": "Saluta sempre quando entri in un negozio.", "exRu": "Всегда здоровайся, когда входишь в магазин."},
+    {"it": "vietato", "ru": "запрещённый", "ex": "È vietato fumare.", "exRu": "Курить запрещено."},
+    {"it": "consentito", "ru": "разрешённый", "ex": "Qui è consentito l'accesso ai cani.", "exRu": "Сюда можно с собаками."},
+    {"it": "chiedere scusa", "ru": "извиниться", "ex": "Ha chiesto scusa per il ritardo.", "exRu": "Он извинился за опоздание."},
+    {"it": "il pisolino", "ru": "дневной сон", "ex": "Dopo pranzo il nonno fa il pisolino.", "exRu": "После обеда дедушка дремлет."},
+    {"it": "la passeggiata serale", "ru": "вечерняя прогулка", "ex": "La passeggiata serale è un rito.", "exRu": "Вечерняя прогулка — это ритуал."},
+    {"it": "ospitale", "ru": "гостеприимный", "ex": "La gente del Sud è molto ospitale.", "exRu": "Люди на Юге очень гостеприимны."},
+    {"it": "il padrone di casa", "ru": "хозяин дома", "ex": "Il padrone di casa ci ha offerto un caffè.", "exRu": "Хозяин дома угостил нас кофе."},
+    {"it": "il buon costume", "ru": "приличия", "ex": "Il buon costume lo vieta.", "exRu": "Приличия этого не позволяют."},
+    {"it": "presentarsi", "ru": "представиться", "ex": "Si è presentato con nome e cognome.", "exRu": "Он представился по имени и фамилии."},
+    {"it": "il convenevole", "ru": "любезность (формальная)", "ex": "Basta con i convenevoli!", "exRu": "Хватит любезностей!"},
+    {"it": "l'invito a cena", "ru": "приглашение на ужин", "ex": "Ho ricevuto un invito a cena.", "exRu": "Меня пригласили на ужин."},
+    {"it": "portare un pensierino", "ru": "принести небольшой подарок", "ex": "Quando sei invitato, porta un pensierino.", "exRu": "Когда тебя приглашают, принеси небольшой подарок."}
   ]
 }

@@ -59,6 +59,20 @@
     {"it": "ammettere", "ru": "признавать (ammesso)", "ex": "Devo ammettere che è bravo.", "exRu": "Должен признать, что он молодец."},
     {"it": "il confronto", "ru": "сравнение; спор", "ex": "Il confronto tra le due città è difficile.", "exRu": "Сравнивать эти два города трудно."},
     {"it": "criticare", "ru": "критиковать", "ex": "Non criticare sempre tutto!", "exRu": "Не критикуй всё подряд!"},
-    {"it": "la critica", "ru": "критика", "ex": "Accetto volentieri la critica.", "exRu": "Я охотно принимаю критику."}
+    {"it": "la critica", "ru": "критика", "ex": "Accetto volentieri la critica.", "exRu": "Я охотно принимаю критику."},
+    {"it": "a mio avviso", "ru": "на мой взгляд", "ex": "A mio avviso, è la scelta migliore.", "exRu": "На мой взгляд, это лучший выбор."},
+    {"it": "ritenere", "ru": "считать, полагать", "ex": "Ritengo che tu abbia ragione.", "exRu": "Я считаю, что ты прав."},
+    {"it": "la posizione", "ru": "позиция", "ex": "Qual è la tua posizione su questo tema?", "exRu": "Какова твоя позиция по этой теме?"},
+    {"it": "condividere", "ru": "разделять (мнение)", "ex": "Condivido la tua opinione.", "exRu": "Я разделяю твоё мнение."},
+    {"it": "essere contrario", "ru": "быть против", "ex": "Sono contrario a questa proposta.", "exRu": "Я против этого предложения."},
+    {"it": "essere favorevole", "ru": "быть за", "ex": "Siamo favorevoli al progetto.", "exRu": "Мы за этот проект."},
+    {"it": "la ragione", "ru": "довод; правота", "ex": "Hai le tue ragioni.", "exRu": "У тебя есть свои причины."},
+    {"it": "esagerare", "ru": "преувеличивать", "ex": "Secondo me stai esagerando.", "exRu": "По-моему, ты преувеличиваешь."},
+    {"it": "obiettivo", "ru": "объективный", "ex": "Cerca di essere obiettivo.", "exRu": "Постарайся быть объективным."},
+    {"it": "soggettivo", "ru": "субъективный", "ex": "Il gusto è soggettivo.", "exRu": "Вкус субъективен."},
+    {"it": "convincente", "ru": "убедительный", "ex": "Il tuo argomento non è convincente.", "exRu": "Твой довод неубедителен."},
+    {"it": "la maggior parte", "ru": "большинство", "ex": "La maggior parte della gente è d'accordo.", "exRu": "Большинство людей согласны."},
+    {"it": "dipende", "ru": "смотря как, зависит", "ex": "Dipende dalla situazione.", "exRu": "Зависит от ситуации."},
+    {"it": "in fin dei conti", "ru": "в конце концов", "ex": "In fin dei conti hai ragione tu.", "exRu": "В конце концов, ты прав."}
   ]
 }

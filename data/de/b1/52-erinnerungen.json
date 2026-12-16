@@ -59,6 +59,25 @@
     {"de": "auswandern", "ru": "эмигрировать", "ex": "Meine Großeltern sind nach Kanada ausgewandert.", "exRu": "Мои бабушка с дедушкой эмигрировали в Канаду."},
     {"de": "die Heimat", "ru": "родина", "ex": "Ich vermisse meine Heimat.", "exRu": "Я скучаю по родине."},
     {"de": "die Zeitzeugin", "ru": "свидетельница эпохи", "ex": "Meine Oma ist eine echte Zeitzeugin.", "exRu": "Моя бабушка — настоящая свидетельница эпохи."},
-    {"de": "einst", "ru": "когда-то", "ex": "Hier stand einst eine Burg.", "exRu": "Когда-то здесь стоял замок."}
+    {"de": "einst", "ru": "когда-то", "ex": "Hier stand einst eine Burg.", "exRu": "Когда-то здесь стоял замок."},
+    {"de": "sich erinnern an", "ru": "вспоминать", "ex": "Erinnerst du dich an den Sommer?", "exRu": "Ты помнишь то лето?"},
+    {"de": "die Nostalgie", "ru": "ностальгия", "ex": "Beim Anblick der Fotos kommt Nostalgie auf.", "exRu": "При виде фото накатывает ностальгия."},
+    {"de": "nostalgisch", "ru": "ностальгический", "ex": "Ich werde nostalgisch.", "exRu": "Меня охватывает ностальгия."},
+    {"de": "die erste Liebe", "ru": "первая любовь", "ex": "Die erste Liebe vergisst man nie.", "exRu": "Первую любовь не забывают."},
+    {"de": "die Klassenfahrt", "ru": "школьная поездка", "ex": "Ich erinnere mich an die Klassenfahrt nach Berlin.", "exRu": "Помню школьную поездку в Берлин."},
+    {"de": "der Heimatort", "ru": "родной город", "ex": "Ich besuche oft meinen Heimatort.", "exRu": "Я часто бываю в родном городе."},
+    {"de": "der Spitzname", "ru": "прозвище", "ex": "In der Schule war mein Spitzname «Maus».", "exRu": "В школе моё прозвище было «Мышь»."},
+    {"de": "stammen aus", "ru": "происходить из, относиться к", "ex": "Das Foto stammt aus dem Jahr 1990.", "exRu": "Это фото 1990 года."},
+    {"de": "der Banknachbar", "ru": "сосед по парте", "ex": "Mein Banknachbar hieß Tim.", "exRu": "Моего соседа по парте звали Тим."},
+    {"de": "zurückdenken an", "ru": "вспоминать (о прошлом)", "ex": "Ich denke gern an diese Zeit zurück.", "exRu": "Я с удовольствием вспоминаю то время."},
+    {"de": "das Erinnerungsstück", "ru": "памятная вещь", "ex": "Diese Uhr ist ein Erinnerungsstück.", "exRu": "Эти часы — памятная вещь."},
+    {"de": "die Wende", "ru": "поворот; объединение Германии (1989–90)", "ex": "Nach der Wende zog die Familie nach Leipzig.", "exRu": "После объединения семья переехала в Лейпциг."},
+    {"de": "das Klassentreffen", "ru": "встреча одноклассников", "ex": "Beim Klassentreffen habe ich alle wiedergesehen.", "exRu": "На встрече одноклассников я всех снова увидел."},
+    {"de": "der alte Freund", "ru": "старый друг", "ex": "Ich habe zufällig einen alten Freund getroffen.", "exRu": "Я случайно встретил старого друга."},
+    {"de": "das Schulheft", "ru": "школьная тетрадь", "ex": "Ich habe noch meine alten Schulhefte.", "exRu": "У меня ещё есть старые школьные тетради."},
+    {"de": "vergilbt", "ru": "пожелтевший", "ex": "Ein vergilbtes Foto.", "exRu": "Пожелтевшая фотография."},
+    {"de": "das Kinderzimmer", "ru": "детская комната", "ex": "Mein Kinderzimmer war voller Poster.", "exRu": "Моя детская была полна постеров."},
+    {"de": "sich verändern", "ru": "меняться", "ex": "Die Stadt hat sich sehr verändert.", "exRu": "Город очень изменился."},
+    {"de": "die Jugendliebe", "ru": "юношеская любовь", "ex": "Er hat seine Jugendliebe geheiratet.", "exRu": "Он женился на своей первой любви."}
   ]
 }

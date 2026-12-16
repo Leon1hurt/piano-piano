@@ -58,6 +58,25 @@
     {"de": "kritisieren", "ru": "критиковать", "ex": "Kritisier nicht immer alles!", "exRu": "Не критикуй всё подряд!"},
     {"de": "die Kritik", "ru": "критика", "ex": "Ich nehme die Kritik gern an.", "exRu": "Я охотно принимаю критику."},
     {"de": "abwägen", "ru": "взвешивать", "ex": "Wir müssen die Vor- und Nachteile abwägen.", "exRu": "Мы должны взвесить плюсы и минусы."},
-    {"de": "einerseits … andererseits", "ru": "с одной стороны … с другой стороны", "ex": "Einerseits ist es praktisch, andererseits teuer.", "exRu": "С одной стороны, это практично, с другой — дорого."}
+    {"de": "einerseits … andererseits", "ru": "с одной стороны … с другой стороны", "ex": "Einerseits ist es praktisch, andererseits teuer.", "exRu": "С одной стороны, это практично, с другой — дорого."},
+    {"de": "meinen", "ru": "считать, полагать", "ex": "Ich meine, du hast recht.", "exRu": "Я считаю, ты прав."},
+    {"de": "halten von", "ru": "быть мнения о", "ex": "Was hältst du von der Idee?", "exRu": "Что ты думаешь об этой идее?"},
+    {"de": "der Meinung sein", "ru": "быть мнения", "ex": "Ich bin der Meinung, dass das falsch ist.", "exRu": "Я считаю, что это неправильно."},
+    {"de": "teilen", "ru": "разделять (мнение)", "ex": "Ich teile deine Meinung nicht.", "exRu": "Я не разделяю твоего мнения."},
+    {"de": "übertreiben", "ru": "преувеличивать", "ex": "Du übertreibst!", "exRu": "Ты преувеличиваешь!"},
+    {"de": "objektiv", "ru": "объективный", "ex": "Versuch, objektiv zu sein.", "exRu": "Постарайся быть объективным."},
+    {"de": "subjektiv", "ru": "субъективный", "ex": "Geschmack ist subjektiv.", "exRu": "Вкус субъективен."},
+    {"de": "letztendlich", "ru": "в конце концов", "ex": "Letztendlich hast du recht.", "exRu": "В конце концов, ты прав."},
+    {"de": "der Gesichtspunkt", "ru": "точка зрения, аспект", "ex": "Aus diesem Gesichtspunkt hast du recht.", "exRu": "С этой точки зрения ты прав."},
+    {"de": "Recht haben", "ru": "быть правым", "ex": "Da hast du Recht.", "exRu": "Тут ты прав."},
+    {"de": "einverstanden", "ru": "согласен", "ex": "Bist du einverstanden?", "exRu": "Ты согласен?"},
+    {"de": "die Einstellung", "ru": "отношение, установка", "ex": "Er hat eine positive Einstellung.", "exRu": "У него позитивный настрой."},
+    {"de": "ablehnen", "ru": "отклонять, быть против", "ex": "Ich lehne den Vorschlag ab.", "exRu": "Я против этого предложения."},
+    {"de": "befürworten", "ru": "поддерживать", "ex": "Wir befürworten das Projekt.", "exRu": "Мы поддерживаем проект."},
+    {"de": "die Begeisterung", "ru": "восторг", "ex": "Die Idee stößt auf Begeisterung.", "exRu": "Идея вызывает восторг."},
+    {"de": "bezweifeln", "ru": "сомневаться в", "ex": "Ich bezweifle, dass das stimmt.", "exRu": "Сомневаюсь, что это так."},
+    {"de": "eindeutig", "ru": "однозначный", "ex": "Die Antwort ist eindeutig.", "exRu": "Ответ однозначный."},
+    {"de": "fragwürdig", "ru": "сомнительный", "ex": "Das Argument ist fragwürdig.", "exRu": "Довод сомнительный."},
+    {"de": "aus meiner Sicht", "ru": "с моей точки зрения", "ex": "Aus meiner Sicht ist das ein Fehler.", "exRu": "С моей точки зрения, это ошибка."}
   ]
 }

@@ -59,6 +59,20 @@
     {"it": "immaginario", "ru": "воображаемый", "ex": "È un mondo immaginario.", "exRu": "Это воображаемый мир."},
     {"it": "il caso", "ru": "случай; случайность", "ex": "L'ho incontrato per caso.", "exRu": "Я встретил его случайно."},
     {"it": "eventualmente", "ru": "при необходимости, возможно", "ex": "Eventualmente ti chiamo domani.", "exRu": "Если что, позвоню тебе завтра."},
-    {"it": "assurdo", "ru": "абсурдный", "ex": "È un'idea assurda!", "exRu": "Это абсурдная идея!"}
+    {"it": "assurdo", "ru": "абсурдный", "ex": "È un'idea assurda!", "exRu": "Это абсурдная идея!"},
+    {"it": "ipotetico", "ru": "предположительный, гипотетический", "ex": "È solo un caso ipotetico.", "exRu": "Это лишь гипотетический случай."},
+    {"it": "immaginare", "ru": "представлять", "ex": "Immagina di vincere alla lotteria.", "exRu": "Представь, что выиграл в лотерею."},
+    {"it": "il sogno nel cassetto", "ru": "заветная мечта", "ex": "Il mio sogno nel cassetto è aprire un bar.", "exRu": "Моя заветная мечта — открыть бар."},
+    {"it": "se solo", "ru": "если бы только", "ex": "Se solo avessi più tempo!", "exRu": "Если бы только у меня было больше времени!"},
+    {"it": "la scelta", "ru": "выбор", "ex": "È stata la scelta giusta.", "exRu": "Это был правильный выбор."},
+    {"it": "la possibilità", "ru": "возможность", "ex": "Non avevo altra possibilità.", "exRu": "У меня не было другой возможности."},
+    {"it": "approfittare di", "ru": "воспользоваться", "ex": "Approfitta dell'occasione!", "exRu": "Воспользуйся случаем!"},
+    {"it": "perdere l'occasione", "ru": "упустить шанс", "ex": "Ho perso l'occasione della mia vita.", "exRu": "Я упустил шанс всей жизни."},
+    {"it": "il superpotere", "ru": "суперсила", "ex": "Se avessi un superpotere, volerei.", "exRu": "Будь у меня суперсила, я бы летал."},
+    {"it": "volare", "ru": "летать", "ex": "Da bambino sognavo di volare.", "exRu": "В детстве я мечтал летать."},
+    {"it": "realizzabile", "ru": "осуществимый", "ex": "È un piano realizzabile.", "exRu": "Это осуществимый план."},
+    {"it": "chissà", "ru": "кто знает", "ex": "Chissà cosa sarebbe successo.", "exRu": "Кто знает, что бы случилось."},
+    {"it": "il colpo di fortuna", "ru": "удача, везение", "ex": "È stato un colpo di fortuna.", "exRu": "Это была удача."},
+    {"it": "il rimorso", "ru": "угрызения совести", "ex": "Non ho rimorsi.", "exRu": "У меня нет угрызений совести."}
   ]
 }

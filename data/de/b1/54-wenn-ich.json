@@ -59,6 +59,25 @@
     {"de": "zufällig", "ru": "случайно", "ex": "Ich habe ihn zufällig getroffen.", "exRu": "Я встретил его случайно."},
     {"de": "gegebenenfalls", "ru": "при необходимости", "ex": "Gegebenenfalls rufe ich dich morgen an.", "exRu": "При необходимости позвоню тебе завтра."},
     {"de": "absurd", "ru": "абсурдный", "ex": "Das ist eine absurde Idee!", "exRu": "Это абсурдная идея!"},
-    {"de": "die Fantasie", "ru": "фантазия", "ex": "Du hast aber viel Fantasie!", "exRu": "Ну и фантазия у тебя!"}
+    {"de": "die Fantasie", "ru": "фантазия", "ex": "Du hast aber viel Fantasie!", "exRu": "Ну и фантазия у тебя!"},
+    {"de": "hypothetisch", "ru": "гипотетический", "ex": "Das ist eine rein hypothetische Frage.", "exRu": "Это чисто гипотетический вопрос."},
+    {"de": "das Lotto", "ru": "лотерея", "ex": "Ich spiele jede Woche Lotto.", "exRu": "Я каждую неделю играю в лотерею."},
+    {"de": "wenn … nur", "ru": "если бы только", "ex": "Wenn ich nur mehr Zeit hätte!", "exRu": "Если бы только у меня было больше времени!"},
+    {"de": "wählen", "ru": "выбирать", "ex": "Wenn ich wählen könnte, würde ich in Rom leben.", "exRu": "Если бы я мог выбирать, жил бы в Риме."},
+    {"de": "nutzen", "ru": "использовать", "ex": "Nutze die Gelegenheit!", "exRu": "Используй возможность!"},
+    {"de": "die Gelegenheit", "ru": "удобный случай", "ex": "Ich habe die Gelegenheit verpasst.", "exRu": "Я упустил случай."},
+    {"de": "die Superkraft", "ru": "суперсила", "ex": "Wenn ich eine Superkraft hätte, würde ich fliegen.", "exRu": "Будь у меня суперсила, я бы летал."},
+    {"de": "wer weiß", "ru": "кто знает", "ex": "Wer weiß, was passiert wäre.", "exRu": "Кто знает, что бы случилось."},
+    {"de": "beinahe", "ru": "чуть не", "ex": "Ich hätte beinahe den Zug verpasst.", "exRu": "Я чуть не опоздал на поезд."},
+    {"de": "die Lebensentscheidung", "ru": "решение на всю жизнь", "ex": "Das war eine echte Lebensentscheidung.", "exRu": "Это было решение на всю жизнь."},
+    {"de": "der Glücksfall", "ru": "счастливый случай", "ex": "Das war ein echter Glücksfall.", "exRu": "Это был настоящий счастливый случай."},
+    {"de": "die Weggabelung", "ru": "развилка", "ex": "Ich stand an einer Weggabelung.", "exRu": "Я стоял на распутье."},
+    {"de": "anders kommen", "ru": "сложиться иначе", "ex": "Es hätte auch anders kommen können.", "exRu": "Всё могло сложиться иначе."},
+    {"de": "das Wunder", "ru": "чудо", "ex": "Wenn ein Wunder geschähe…", "exRu": "Если бы случилось чудо…"},
+    {"de": "die Lottozahlen", "ru": "выигрышные номера лотереи", "ex": "Ich kenne die Lottozahlen leider nicht.", "exRu": "Номеров лотереи я, увы, не знаю."},
+    {"de": "sorglos", "ru": "беззаботный", "ex": "Ein sorgloses Leben am Strand.", "exRu": "Беззаботная жизнь на пляже."},
+    {"de": "in Erfüllung gehen", "ru": "сбываться", "ex": "Mein Traum ist in Erfüllung gegangen.", "exRu": "Моя мечта сбылась."},
+    {"de": "die Vorstellungskraft", "ru": "воображение", "ex": "Kinder haben eine riesige Vorstellungskraft.", "exRu": "У детей огромное воображение."},
+    {"de": "rückgängig machen", "ru": "отменить, вернуть назад", "ex": "Ich würde den Fehler gern rückgängig machen.", "exRu": "Я бы хотел исправить ту ошибку."}
   ]
 }
