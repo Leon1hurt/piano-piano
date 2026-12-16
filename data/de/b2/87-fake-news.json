@@ -1,0 +1,63 @@
+{
+  "id": "b2/87-fake-news",
+  "title": "Фейки и информация",
+  "titleDe": "Fake News und Medienkompetenz",
+  "emoji": "📰",
+  "talk": {"role": "Frau Schneider, журналистка-фактчекер из Гамбурга", "scene": "Ты показываешь ей подозрительную новость из соцсетей.", "tasks": ["перескажи новость газетным стилем: Nach der Veröffentlichung des Videos… / Wegen fehlender Beweise…", "спроси, как проверить источник: die Quelle, das Datum, der Autor", "обсудите, почему люди верят фейкам"]},
+  "grammar": {
+    "title": "Nach der Veröffentlichung — номинальный стиль",
+    "text": [
+      "В новостях и официальных текстах немцы любят существительные вместо глаголов. Глагол превращается в существительное (чаще всего на -ung): veröffentlichen → die Veröffentlichung, prüfen → die Prüfung, verbreiten → die Verbreitung. Иногда без -ung: weitergeben → die Weitergabe.",
+      "Придаточное заменяется предлогом: Nachdem der Artikel veröffentlicht wurde → Nach der Veröffentlichung des Artikels. Weil Beweise fehlten → Wegen fehlender Beweise. Wenn man Fakten prüft → Bei der Prüfung von Fakten. Bevor man etwas teilt → Vor dem Teilen.",
+      "Дополнение глагола становится Genitiv или идёт с von: den Artikel veröffentlichen → die Veröffentlichung des Artikels; Falschmeldungen verbreiten → die Verbreitung von Falschmeldungen. Так фраза короче, но тяжелее — в разговоре лучше говорить глаголами."
+    ],
+    "table": {
+      "head": ["Глагольный стиль", "Номинальный стиль", "Предлог"],
+      "rows": [
+        ["Nachdem der Artikel erschien, …", "Nach dem Erscheinen des Artikels …", "nach"],
+        ["Weil Beweise fehlten, …", "Wegen fehlender Beweise …", "wegen"],
+        ["Wenn man Quellen prüft, …", "Bei der Prüfung der Quellen …", "bei"],
+        ["Bevor man eine Nachricht teilt, …", "Vor dem Teilen einer Nachricht …", "vor"],
+        ["Obwohl es dementiert wurde, …", "Trotz des Dementis …", "trotz"]
+      ]
+    },
+    "drills": [
+      {"q": "Nach der ___ des Artikels gab es viele Kommentare.", "a": "Veröffentlichung", "opts": ["Veröffentlichung", "veröffentlichen", "veröffentlicht", "Veröffentlicher"], "ru": "После публикации статьи было много комментариев.", "hint": "существительное на -ung"},
+      {"q": "Bei der Prüfung ___ Quellen helfen Faktenchecker.", "a": "der", "opts": ["der", "die", "den", "dem"], "ru": "При проверке источников помогают фактчекеры.", "hint": "Genitiv мн. ч."},
+      {"q": "___ der fehlenden Beweise wurde die Meldung gelöscht.", "a": "Wegen", "opts": ["Wegen", "Weil", "Da", "Obwohl"], "ru": "Из-за отсутствия доказательств сообщение удалили.", "hint": "предлог, а не союз"},
+      {"q": "Die ___ von Falschmeldungen ist ein großes Problem.", "a": "Verbreitung", "opts": ["Verbreitung", "verbreiten", "verbreitet", "Verbreiter"], "ru": "Распространение фейков — большая проблема.", "hint": "die + -ung"},
+      {"q": "Vor der ___ einer Nachricht sollte man sie prüfen.", "a": "Weitergabe", "opts": ["Weitergabe", "weitergeben", "weitergegeben", "Weitergeben"], "ru": "Прежде чем передавать новость дальше, её стоит проверить.", "hint": "die … (weitergeben)"},
+      {"q": "Trotz ___ Dementis glaubten viele das Gerücht.", "a": "des", "opts": ["des", "dem", "der", "den"], "ru": "Несмотря на опровержение, многие поверили слуху.", "hint": "trotz + Genitiv"}
+    ]
+  },
+  "words": [
+    {"de": "die Fake News", "ru": "фейковые новости", "ex": "Fake News verbreiten sich schnell.", "exRu": "Фейки распространяются быстро."},
+    {"de": "die Desinformation", "ru": "дезинформация", "ex": "Desinformation gefährdet die Demokratie.", "exRu": "Дезинформация угрожает демократии."},
+    {"de": "glaubwürdig", "ru": "достоверный, внушающий доверие", "ex": "Die Quelle ist nicht glaubwürdig.", "exRu": "Источник не внушает доверия."},
+    {"de": "die Glaubwürdigkeit", "ru": "достоверность, доверие", "ex": "Die Zeitung hat ihre Glaubwürdigkeit verloren.", "exRu": "Газета потеряла доверие."},
+    {"de": "überprüfen", "ru": "проверять", "ex": "Überprüfe die Nachricht, bevor du sie teilst.", "exRu": "Проверь новость, прежде чем делиться."},
+    {"de": "der Faktencheck", "ru": "проверка фактов", "ex": "Der Faktencheck zeigte: alles falsch.", "exRu": "Проверка показала: всё ложь."},
+    {"de": "der Faktenchecker", "ru": "фактчекер", "ex": "Faktenchecker arbeiten rund um die Uhr.", "exRu": "Фактчекеры работают круглосуточно."},
+    {"de": "die Verschwörungstheorie", "ru": "теория заговора", "ex": "Er glaubt an jede Verschwörungstheorie.", "exRu": "Он верит любой теории заговора."},
+    {"de": "der Verschwörungstheoretiker", "ru": "конспиролог", "ex": "Mein Onkel ist Verschwörungstheoretiker geworden.", "exRu": "Мой дядя стал конспирологом."},
+    {"de": "die Propaganda", "ru": "пропаганда", "ex": "Das war reine Propaganda.", "exRu": "Это была чистая пропаганда."},
+    {"de": "zensieren", "ru": "цензурировать", "ex": "Der Film wurde zensiert.", "exRu": "Фильм подвергся цензуре."},
+    {"de": "die Filterblase", "ru": "информационный пузырь", "ex": "Wir leben alle in einer Filterblase.", "exRu": "Мы все живём в информационном пузыре."},
+    {"de": "die Echokammer", "ru": "эхо-камера", "ex": "Soziale Netzwerke sind oft Echokammern.", "exRu": "Соцсети часто — эхо-камеры."},
+    {"de": "der Deepfake", "ru": "дипфейк", "ex": "Das Video war ein Deepfake.", "exRu": "Видео оказалось дипфейком."},
+    {"de": "manipulieren", "ru": "манипулировать", "ex": "Man will die Wähler manipulieren.", "exRu": "Хотят манипулировать избирателями."},
+    {"de": "die Medienkompetenz", "ru": "медиаграмотность", "ex": "Medienkompetenz lernt man in der Schule.", "exRu": "Медиаграмотности учатся в школе."},
+    {"de": "die Pressemitteilung", "ru": "пресс-релиз", "ex": "Die Firma veröffentlichte eine Pressemitteilung.", "exRu": "Фирма выпустила пресс-релиз."},
+    {"de": "das Dementi", "ru": "опровержение", "ex": "Das Ministerium gab ein Dementi heraus.", "exRu": "Министерство выпустило опровержение."},
+    {"de": "die Richtigstellung", "ru": "поправка, уточнение", "ex": "Die Zeitung druckte eine Richtigstellung.", "exRu": "Газета напечатала поправку."},
+    {"de": "das Gerücht", "ru": "слух", "ex": "Das ist nur ein Gerücht.", "exRu": "Это всего лишь слух."},
+    {"de": "der Enthüllungsjournalismus", "ru": "журналистские расследования", "ex": "Enthüllungsjournalismus ist teuer.", "exRu": "Журналистские расследования стоят дорого."},
+    {"de": "die Enthüllung", "ru": "разоблачение", "ex": "Die Enthüllung führte zum Rücktritt.", "exRu": "Разоблачение привело к отставке."},
+    {"de": "der Klickköder", "ru": "кликбейт", "ex": "Solche Überschriften sind Klickköder.", "exRu": "Такие заголовки — кликбейт."},
+    {"de": "der Troll", "ru": "тролль", "ex": "Füttere die Trolle nicht.", "exRu": "Не корми троллей."},
+    {"de": "die Hassrede", "ru": "язык вражды", "ex": "Hassrede im Netz wird verfolgt.", "exRu": "За язык вражды в сети преследуют."},
+    {"de": "verbreiten", "ru": "распространять", "ex": "Wer Lügen verbreitet, schadet allen.", "exRu": "Кто распространяет ложь, вредит всем."},
+    {"de": "die Verbreitung", "ru": "распространение", "ex": "Die Verbreitung geht rasend schnell.", "exRu": "Распространение идёт с бешеной скоростью."},
+    {"de": "die Veröffentlichung", "ru": "публикация", "ex": "Nach der Veröffentlichung kam die Kritik.", "exRu": "После публикации пришла критика."}
+  ]
+}

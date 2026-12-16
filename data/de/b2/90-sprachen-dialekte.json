@@ -1,0 +1,63 @@
+{
+  "id": "b2/90-sprachen-dialekte",
+  "title": "Языки и диалекты",
+  "titleDe": "Sprachen und Dialekte",
+  "emoji": "🗣️",
+  "talk": {"role": "Professor Huber, лингвист из Вены", "scene": "После лекции ты спрашиваешь его о диалектах немецкого.", "tasks": ["расскажи о своём опыте: Ich bin froh, Deutsch gelernt zu haben / Ich scheine schon besser zu verstehen", "спроси, чем диалект отличается от литературного языка", "обсудите английские слова в немецком и русском"]},
+  "grammar": {
+    "title": "Er scheint zu verstehen / froh, es gelernt zu haben",
+    "text": [
+      "Scheinen + zu + инфинитив значит «кажется, похоже»: Der Kellner scheint Schwäbisch zu sprechen (официант, похоже, говорит по-швабски). Es scheint zu regnen. Это вежливый способ высказать догадку.",
+      "Если действие уже произошло, используем Infinitiv Perfekt: Partizip II + zu haben / zu sein. Er scheint den Witz nicht verstanden zu haben. Sie scheint schon angekommen zu sein. Haben или sein — как в Perfekt.",
+      "Infinitiv Perfekt работает и после других глаголов и прилагательных: Ich bin froh, Deutsch gelernt zu haben. Er behauptet, schon dreimal in Wien gewesen zu sein. Ich erinnere mich, das gehört zu haben."
+    ],
+    "table": {
+      "head": ["Конструкция", "Значение", "Пример"],
+      "rows": [
+        ["scheinen + zu + Inf.", "похоже, …", "Er scheint Bayer zu sein."],
+        ["… zu haben", "уже сделал (haben)", "Sie scheint alles verstanden zu haben."],
+        ["… zu sein", "уже сделал (sein)", "Er scheint gegangen zu sein."],
+        ["froh / sicher, … zu haben", "рад, что сделал", "Ich bin froh, es gelernt zu haben."],
+        ["behaupten, … zu sein", "утверждать, что", "Er behauptet, dort gewesen zu sein."]
+      ]
+    },
+    "drills": [
+      {"q": "Der Kellner scheint Schwäbisch ___ sprechen.", "a": "zu", "opts": ["zu", "um", "zum", "für"], "ru": "Официант, похоже, говорит по-швабски.", "hint": "scheinen + zu"},
+      {"q": "Ich bin froh, Deutsch gelernt zu ___.", "a": "haben", "opts": ["haben", "sein", "werden", "hatte"], "ru": "Я рад, что выучил немецкий.", "hint": "lernen — с haben"},
+      {"q": "Er behauptet, schon dreimal in Wien gewesen zu ___.", "a": "sein", "opts": ["sein", "haben", "werden", "ist"], "ru": "Он утверждает, что уже трижды был в Вене.", "hint": "sein — с sein"},
+      {"q": "Du scheinst den Witz nicht ___ zu haben.", "a": "verstanden", "opts": ["verstanden", "verstehen", "versteht", "verstand"], "ru": "Ты, похоже, не понял шутку.", "hint": "Partizip II"},
+      {"q": "Ich erinnere mich, diesen Dialekt schon einmal ___ zu haben.", "a": "gehört", "opts": ["gehört", "hören", "hörte", "gehören"], "ru": "Я помню, что уже слышал этот диалект.", "hint": "Partizip II"},
+      {"q": "Nach drei Jahren scheint er sich gut ___ zu haben.", "a": "eingelebt", "opts": ["eingelebt", "einleben", "eingeleben", "lebt ein"], "ru": "За три года он, похоже, хорошо освоился.", "hint": "Partizip II отделяемого глагола"}
+    ]
+  },
+  "words": [
+    {"de": "die Mundart", "ru": "говор, диалект", "ex": "Er spricht eine schwäbische Mundart.", "exRu": "Он говорит на швабском говоре."},
+    {"de": "die Mehrsprachigkeit", "ru": "многоязычие", "ex": "Mehrsprachigkeit ist in der Schweiz normal.", "exRu": "Многоязычие в Швейцарии — норма."},
+    {"de": "mehrsprachig", "ru": "многоязычный", "ex": "Die Kinder wachsen mehrsprachig auf.", "exRu": "Дети растут многоязычными."},
+    {"de": "die Minderheitensprache", "ru": "язык меньшинства", "ex": "Sorbisch ist eine Minderheitensprache.", "exRu": "Лужицкий — язык меньшинства."},
+    {"de": "die Umgangssprache", "ru": "разговорный язык", "ex": "In der Umgangssprache sagt man das anders.", "exRu": "В разговорной речи это говорят иначе."},
+    {"de": "umgangssprachlich", "ru": "разговорный", "ex": "Das Wort ist umgangssprachlich.", "exRu": "Это разговорное слово."},
+    {"de": "der Jargon", "ru": "жаргон", "ex": "Ich verstehe den Jargon der Jugendlichen nicht.", "exRu": "Я не понимаю молодёжный жаргон."},
+    {"de": "das Lehnwort", "ru": "заимствование", "ex": "«Fenster» ist ein altes Lehnwort aus dem Latein.", "exRu": "«Fenster» — старое заимствование из латыни."},
+    {"de": "der Anglizismus", "ru": "англицизм", "ex": "Er benutzt zu viele Anglizismen.", "exRu": "Он использует слишком много англицизмов."},
+    {"de": "das Denglisch", "ru": "смесь немецкого и английского", "ex": "«Downloaden» ist typisches Denglisch.", "exRu": "«Downloaden» — типичный денглиш."},
+    {"de": "die Wortneuschöpfung", "ru": "неологизм", "ex": "«Googeln» war einmal eine Wortneuschöpfung.", "exRu": "«Googeln» когда-то было неологизмом."},
+    {"de": "die Satzstellung", "ru": "порядок слов", "ex": "Die deutsche Satzstellung ist schwierig.", "exRu": "Немецкий порядок слов сложный."},
+    {"de": "der Dolmetscher", "ru": "устный переводчик", "ex": "Beim Gipfel arbeiteten zehn Dolmetscher.", "exRu": "На саммите работали десять переводчиков."},
+    {"de": "dolmetschen", "ru": "переводить устно", "ex": "Sie dolmetscht simultan.", "exRu": "Она переводит синхронно."},
+    {"de": "die tote Sprache", "ru": "мёртвый язык", "ex": "Latein ist eine tote Sprache.", "exRu": "Латынь — мёртвый язык."},
+    {"de": "das Hochdeutsch", "ru": "литературный немецкий", "ex": "In der Schule spricht man Hochdeutsch.", "exRu": "В школе говорят на литературном немецком."},
+    {"de": "das Plattdeutsch", "ru": "нижненемецкий", "ex": "Mein Opa spricht noch Plattdeutsch.", "exRu": "Мой дед ещё говорит на нижненемецком."},
+    {"de": "das Schweizerdeutsch", "ru": "швейцарский немецкий", "ex": "Schweizerdeutsch verstehe ich kaum.", "exRu": "Швейцарский немецкий я почти не понимаю."},
+    {"de": "missverstehen", "ru": "неправильно понять", "ex": "Du hast mich missverstanden.", "exRu": "Ты меня неправильно понял."},
+    {"de": "der Zungenbrecher", "ru": "скороговорка", "ex": "«Fischers Fritz fischt frische Fische» ist ein Zungenbrecher.", "exRu": "«Fischers Fritz fischt frische Fische» — скороговорка."},
+    {"de": "beherrschen", "ru": "владеть (языком)", "ex": "Sie beherrscht vier Sprachen.", "exRu": "Она владеет четырьмя языками."},
+    {"de": "das Sprachgefühl", "ru": "чувство языка", "ex": "Sie hat ein gutes Sprachgefühl.", "exRu": "У неё хорошее чувство языка."},
+    {"de": "die Sprachbarriere", "ru": "языковой барьер", "ex": "Die Sprachbarriere war am Anfang groß.", "exRu": "Сначала языковой барьер был большим."},
+    {"de": "die Amtssprache", "ru": "официальный язык", "ex": "Die Schweiz hat vier Amtssprachen.", "exRu": "В Швейцарии четыре официальных языка."},
+    {"de": "die Herkunft eines Wortes", "ru": "происхождение слова", "ex": "Die Herkunft dieses Wortes ist unklar.", "exRu": "Происхождение этого слова неясно."},
+    {"de": "die Lehnübersetzung", "ru": "калька", "ex": "«Wolkenkratzer» ist eine Lehnübersetzung.", "exRu": "«Wolkenkratzer» — калька."},
+    {"de": "die Weltsprache", "ru": "мировой язык", "ex": "Englisch ist eine Weltsprache.", "exRu": "Английский — мировой язык."},
+    {"de": "die Sprachfamilie", "ru": "языковая семья", "ex": "Deutsch gehört zur germanischen Sprachfamilie.", "exRu": "Немецкий относится к германской языковой семье."}
+  ]
+}

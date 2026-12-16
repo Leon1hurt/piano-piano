@@ -1,0 +1,63 @@
+{
+  "id": "b2/88-animali",
+  "title": "Животные и их защита",
+  "titleIt": "Animali e diritti",
+  "emoji": "🐾",
+  "talk": {"role": "Джорджо, волонтёр приюта для собак под Флоренцией", "scene": "Ты пришёл взять собаку и спрашиваешь об обитателях приюта.", "tasks": ["расспроси о собаках с il cui / la cui: il cane, il cui padrone… / la cagnolina, i cui cuccioli…", "спроси, почему люди бросают животных", "обсудите: зоопарки, охота, опыты на животных — за или против?"]},
+  "grammar": {
+    "title": "Il cane, il cui padrone… — il cui, la cui, i cui",
+    "text": [
+      "Il cui значит «чей, которого» — это относительное слово для принадлежности: Il cane, il cui padrone è partito, vive al canile (собака, хозяин которой уехал).",
+      "Главное правило: артикль перед cui согласуется с тем, ЧТО принадлежит, а не с владельцем: la gatta, i cui cuccioli… (котята — мн. ч. м. р. → i); il ragazzo, la cui madre… (madre → la); gli elefanti, le cui zanne… (zanne → le).",
+      "Не путай с a cui, di cui, con cui, где cui — просто «который» с предлогом: Il ragazzo a cui ho regalato il gatto (мальчик, которому…). Il cui есть только там, где можно сказать «чей / которого / которой»."
+    ],
+    "table": {
+      "head": ["Что принадлежит", "Форма", "Пример"],
+      "rows": [
+        ["м. р. ед. ч.", "il cui", "La specie, il cui habitat scompare…"],
+        ["ж. р. ед. ч.", "la cui", "Il veterinario, la cui clinica…"],
+        ["м. р. мн. ч.", "i cui", "La gatta, i cui cuccioli…"],
+        ["ж. р. мн. ч.", "le cui", "Gli elefanti, le cui zanne…"],
+        ["«которому, о котором»", "a cui, di cui", "Il ragazzo a cui ho regalato il gatto."]
+      ]
+    },
+    "drills": [
+      {"q": "Ho adottato un cane ___ padrone era morto.", "a": "il cui", "opts": ["il cui", "che", "che il", "chi"], "ru": "Я взял собаку, чей хозяин умер.", "hint": "padrone — м. р. ед. ч."},
+      {"q": "È un'associazione ___ volontari salvano gatti randagi.", "a": "i cui", "opts": ["i cui", "la cui", "il cui", "che"], "ru": "Это организация, чьи волонтёры спасают бездомных кошек.", "hint": "volontari — мн. ч."},
+      {"q": "La specie, ___ habitat sta scomparendo, è protetta.", "a": "il cui", "opts": ["il cui", "la cui", "i cui", "cui"], "ru": "Вид, среда обитания которого исчезает, находится под защитой.", "hint": "habitat — м. р."},
+      {"q": "Ho conosciuto una veterinaria ___ clinica è aperta 24 ore.", "a": "la cui", "opts": ["la cui", "il cui", "le cui", "che"], "ru": "Я познакомился с ветеринаром, чья клиника работает круглосуточно.", "hint": "clinica — ж. р."},
+      {"q": "Gli elefanti, ___ zanne valgono molto, sono vittime dei bracconieri.", "a": "le cui", "opts": ["le cui", "i cui", "la cui", "il cui"], "ru": "Слоны, чьи бивни стоят дорого, — жертвы браконьеров.", "hint": "zanne — ж. р. мн. ч."},
+      {"q": "Il ragazzo ___ ho regalato il gattino è felicissimo.", "a": "a cui", "opts": ["a cui", "il cui", "che", "di cui"], "ru": "Мальчик, которому я подарил котёнка, счастлив.", "hint": "кому?"}
+    ]
+  },
+  "words": [
+    {"it": "i diritti degli animali", "ru": "права животных", "ex": "Lotta per i diritti degli animali.", "exRu": "Она борется за права животных."},
+    {"it": "l'animalista", "ru": "зоозащитник", "ex": "Gli animalisti protestano davanti allo zoo.", "exRu": "Зоозащитники протестуют у зоопарка."},
+    {"it": "il benessere animale", "ru": "благополучие животных", "ex": "La legge tutela il benessere animale.", "exRu": "Закон защищает благополучие животных."},
+    {"it": "il maltrattamento", "ru": "жестокое обращение", "ex": "Il maltrattamento di animali è un reato.", "exRu": "Жестокое обращение с животными — преступление."},
+    {"it": "maltrattare", "ru": "жестоко обращаться", "ex": "Chi maltratta un animale va punito.", "exRu": "Кто мучает животное, должен быть наказан."},
+    {"it": "l'abbandono", "ru": "оставление (брошенность)", "ex": "D'estate aumentano gli abbandoni.", "exRu": "Летом животных бросают чаще."},
+    {"it": "abbandonare", "ru": "бросать", "ex": "Non abbandonare il tuo cane!", "exRu": "Не бросай свою собаку!"},
+    {"it": "il canile", "ru": "приют для собак", "ex": "Ho preso il mio cane al canile.", "exRu": "Я взял собаку из приюта."},
+    {"it": "il gattile", "ru": "приют для кошек", "ex": "Il gattile cerca volontari.", "exRu": "Приют для кошек ищет волонтёров."},
+    {"it": "randagio", "ru": "бездомный (о животном)", "ex": "Ci sono molti cani randagi.", "exRu": "Здесь много бездомных собак."},
+    {"it": "la specie in via d'estinzione", "ru": "вымирающий вид", "ex": "La lince è una specie in via d'estinzione.", "exRu": "Рысь — вымирающий вид."},
+    {"it": "l'estinzione", "ru": "вымирание", "ex": "Molte specie rischiano l'estinzione.", "exRu": "Многим видам грозит вымирание."},
+    {"it": "la fauna selvatica", "ru": "дикая фауна", "ex": "La fauna selvatica è protetta.", "exRu": "Дикие животные под охраной."},
+    {"it": "l'allevamento intensivo", "ru": "промышленное животноводство", "ex": "L'allevamento intensivo inquina.", "exRu": "Промышленное животноводство загрязняет природу."},
+    {"it": "l'allevatore", "ru": "животновод", "ex": "L'allevatore ha cento mucche.", "exRu": "У фермера сто коров."},
+    {"it": "la caccia", "ru": "охота", "ex": "La caccia è vietata nel parco.", "exRu": "Охота в парке запрещена."},
+    {"it": "il cacciatore", "ru": "охотник", "ex": "Il cacciatore ha sparato a un cinghiale.", "exRu": "Охотник выстрелил в кабана."},
+    {"it": "il bracconaggio", "ru": "браконьерство", "ex": "Il bracconaggio minaccia gli elefanti.", "exRu": "Браконьерство угрожает слонам."},
+    {"it": "il bracconiere", "ru": "браконьер", "ex": "Hanno arrestato tre bracconieri.", "exRu": "Арестовали трёх браконьеров."},
+    {"it": "la riserva naturale", "ru": "заповедник", "ex": "Abbiamo visitato una riserva naturale.", "exRu": "Мы побывали в заповеднике."},
+    {"it": "la gabbia", "ru": "клетка", "ex": "Gli uccelli non dovrebbero stare in gabbia.", "exRu": "Птицы не должны сидеть в клетке."},
+    {"it": "la sperimentazione animale", "ru": "опыты на животных", "ex": "È contraria alla sperimentazione animale.", "exRu": "Она против опытов на животных."},
+    {"it": "la pelliccia", "ru": "мех, шуба", "ex": "Molti stilisti hanno rinunciato alla pelliccia.", "exRu": "Многие дизайнеры отказались от меха."},
+    {"it": "il microchip", "ru": "чип (для животных)", "ex": "Il cane deve avere il microchip.", "exRu": "У собаки должен быть чип."},
+    {"it": "il guinzaglio", "ru": "поводок", "ex": "Tieni il cane al guinzaglio.", "exRu": "Держи собаку на поводке."},
+    {"it": "la museruola", "ru": "намордник", "ex": "Sui mezzi serve la museruola.", "exRu": "В транспорте нужен намордник."},
+    {"it": "l'ape", "ru": "пчела", "ex": "Senza le api non c'è frutta.", "exRu": "Без пчёл не будет фруктов."},
+    {"it": "l'impollinazione", "ru": "опыление", "ex": "Le api garantiscono l'impollinazione.", "exRu": "Пчёлы обеспечивают опыление."}
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "b2/89-sport-societa",
+  "title": "Спорт и общество",
+  "titleIt": "Sport e società",
+  "emoji": "🏟️",
+  "talk": {"role": "Лука, спортивный журналист из Турина", "scene": "Вы смотрите повтор матча и обсуждаете скандал с допингом.", "tasks": ["расскажи, что чуть не случилось: Stava per segnare, ma…", "объясни причины с per + infinito passato: È stato squalificato per aver…", "обсудите деньги в спорте, болельщиков и женский спорт"]},
+  "grammar": {
+    "title": "Stava per vincere / squalificato per aver… — stare per и per aver fatto",
+    "text": [
+      "Stare per + инфинитив значит «вот-вот, собираться»: La partita sta per cominciare (матч вот-вот начнётся). В прошедшем stava per часто значит «чуть не»: Stava per vincere, ma è caduto (он чуть не выиграл, но упал).",
+      "Essere sul punto di + инфинитив — то же, но сильнее, «на грани»: La squadra è sul punto di fallire (клуб на грани банкротства).",
+      "Per + infinito passato объясняет причину — «за то, что»: È stato squalificato per aver usato il doping. È stato premiato per aver salvato un bambino. С глаголами на essere: Si è scusato per essere arrivato tardi. Обрати внимание: aver(e) / essere + participio."
+    ],
+    "table": {
+      "head": ["Конструкция", "Значение", "Пример"],
+      "rows": [
+        ["stare per + inf.", "вот-вот", "La gara sta per iniziare."],
+        ["stava per + inf.", "чуть не / собирался", "Stava per segnare."],
+        ["essere sul punto di", "на грани", "È sul punto di ritirarsi."],
+        ["per aver + participio", "за то, что (avere)", "Multato per aver insultato l'arbitro."],
+        ["per essere + participio", "за то, что (essere)", "Punito per essere arrivato tardi."]
+      ]
+    },
+    "drills": [
+      {"q": "Sbrigati, la partita sta ___ cominciare!", "a": "per", "opts": ["per", "a", "di", "da"], "ru": "Быстрее, матч вот-вот начнётся!", "hint": "stare per"},
+      {"q": "Il pilota ___ per vincere, ma è uscito di pista all'ultimo giro.", "a": "stava", "opts": ["stava", "era", "aveva", "faceva"], "ru": "Гонщик чуть не победил, но вылетел с трассы на последнем круге.", "hint": "чуть не"},
+      {"q": "L'atleta è stato squalificato per ___ usato sostanze dopanti.", "a": "aver", "opts": ["aver", "avendo", "ha", "avuto"], "ru": "Спортсмена дисквалифицировали за употребление допинга.", "hint": "per + infinito passato"},
+      {"q": "La squadra è sul punto ___ fallire.", "a": "di", "opts": ["di", "per", "a", "da"], "ru": "Клуб на грани банкротства.", "hint": "essere sul punto…"},
+      {"q": "Si è scusato per ___ arrivato in ritardo all'allenamento.", "a": "essere", "opts": ["essere", "avere", "stato", "sta"], "ru": "Он извинился за опоздание на тренировку.", "hint": "arrivare — с essere"},
+      {"q": "I tifosi ___ per invadere il campo quando è arrivata la polizia.", "a": "stavano", "opts": ["stavano", "erano", "avevano", "andavano"], "ru": "Болельщики собирались выбежать на поле, когда приехала полиция.", "hint": "собирались"}
+    ]
+  },
+  "words": [
+    {"it": "lo sport di squadra", "ru": "командный спорт", "ex": "Il calcio è uno sport di squadra.", "exRu": "Футбол — командный вид спорта."},
+    {"it": "l'agonismo", "ru": "соревновательный дух", "ex": "Nel tennis c'è molto agonismo.", "exRu": "В теннисе много соревновательного духа."},
+    {"it": "agonistico", "ru": "соревновательный, профессиональный", "ex": "Fa nuoto a livello agonistico.", "exRu": "Он занимается плаванием профессионально."},
+    {"it": "il dilettante", "ru": "любитель", "ex": "Gioca in una squadra di dilettanti.", "exRu": "Он играет в любительской команде."},
+    {"it": "il doping", "ru": "допинг", "ex": "Il doping rovina lo sport.", "exRu": "Допинг губит спорт."},
+    {"it": "dopato", "ru": "под допингом", "ex": "Era dopato durante la gara.", "exRu": "На соревнованиях он был под допингом."},
+    {"it": "il controllo antidoping", "ru": "допинг-контроль", "ex": "È risultato positivo al controllo antidoping.", "exRu": "Допинг-тест у него оказался положительным."},
+    {"it": "squalificare", "ru": "дисквалифицировать", "ex": "Lo hanno squalificato per due anni.", "exRu": "Его дисквалифицировали на два года."},
+    {"it": "la squalifica", "ru": "дисквалификация", "ex": "La squalifica è ingiusta.", "exRu": "Дисквалификация несправедлива."},
+    {"it": "la tifoseria", "ru": "болельщики (клуба)", "ex": "La tifoseria ha cantato tutta la partita.", "exRu": "Болельщики пели весь матч."},
+    {"it": "gli ultras", "ru": "ультрас", "ex": "Gli ultras hanno acceso i fumogeni.", "exRu": "Ультрас зажгли файеры."},
+    {"it": "la violenza negli stadi", "ru": "насилие на стадионах", "ex": "La violenza negli stadi va fermata.", "exRu": "Насилие на стадионах надо остановить."},
+    {"it": "il fair play", "ru": "честная игра", "ex": "Ha vinto un premio per il fair play.", "exRu": "Он получил приз за честную игру."},
+    {"it": "i diritti televisivi", "ru": "права на трансляцию", "ex": "I diritti televisivi valgono miliardi.", "exRu": "Права на трансляцию стоят миллиарды."},
+    {"it": "il calciomercato", "ru": "трансферный рынок", "ex": "Il calciomercato apre a luglio.", "exRu": "Трансферное окно открывается в июле."},
+    {"it": "l'ingaggio", "ru": "контракт, гонорар (спортсмена)", "ex": "Ha un ingaggio di cinque milioni.", "exRu": "У него контракт на пять миллионов."},
+    {"it": "il procuratore", "ru": "агент (спортсмена)", "ex": "Il procuratore tratta il nuovo contratto.", "exRu": "Агент обсуждает новый контракт."},
+    {"it": "le Paralimpiadi", "ru": "Паралимпийские игры", "ex": "Ha vinto l'oro alle Paralimpiadi.", "exRu": "Она выиграла золото на Паралимпиаде."},
+    {"it": "l'inclusione", "ru": "инклюзия", "ex": "Lo sport favorisce l'inclusione.", "exRu": "Спорт способствует инклюзии."},
+    {"it": "lo sport femminile", "ru": "женский спорт", "ex": "Lo sport femminile cresce.", "exRu": "Женский спорт растёт."},
+    {"it": "la parità salariale", "ru": "равная оплата", "ex": "Le calciatrici chiedono la parità salariale.", "exRu": "Футболистки требуют равной оплаты."},
+    {"it": "battere un record", "ru": "побить рекорд", "ex": "Ha battuto il record del mondo.", "exRu": "Он побил мировой рекорд."},
+    {"it": "il podio", "ru": "пьедестал", "ex": "È salita sul podio per la prima volta.", "exRu": "Она впервые поднялась на пьедестал."},
+    {"it": "il VAR", "ru": "видеоповтор (VAR)", "ex": "L'arbitro ha controllato il VAR.", "exRu": "Судья посмотрел видеоповтор."},
+    {"it": "sedentario", "ru": "малоподвижный", "ex": "Ho un lavoro sedentario.", "exRu": "У меня сидячая работа."},
+    {"it": "l'attività fisica", "ru": "физическая активность", "ex": "Fa un'ora di attività fisica al giorno.", "exRu": "Он занимается спортом час в день."},
+    {"it": "la società sportiva", "ru": "спортивный клуб", "ex": "La società sportiva cerca allenatori.", "exRu": "Спортклуб ищет тренеров."},
+    {"it": "il vivaio", "ru": "молодёжная школа клуба", "ex": "È cresciuto nel vivaio dell'Atalanta.", "exRu": "Он вырос в школе «Аталанты»."}
+  ]
+}

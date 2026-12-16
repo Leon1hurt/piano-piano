@@ -1,0 +1,63 @@
+{
+  "id": "b2/89-sport-gesellschaft",
+  "title": "Спорт и общество",
+  "titleDe": "Sport und Gesellschaft",
+  "emoji": "🏟️",
+  "talk": {"role": "Herr Hartmann, спортивный журналист из Дортмунда", "scene": "Вы смотрите повтор матча и обсуждаете скандал с допингом.", "tasks": ["оцени шансы: Der Rekord lässt sich kaum brechen / Die Mannschaft ist unschlagbar", "объясни, что можно и что нельзя изменить: Das lässt sich ändern / Das ist unvermeidbar", "обсудите деньги в спорте, болельщиков и женский спорт"]},
+  "grammar": {
+    "title": "Das lässt sich ändern / unschlagbar — замена пассива",
+    "text": [
+      "Вместо «kann … werden» немцы часто говорят короче. Sich lassen + инфинитив: Der Rekord lässt sich kaum brechen = Der Rekord kann kaum gebrochen werden. Das lässt sich ändern (это можно изменить). Das lässt sich nicht vermeiden (этого не избежать).",
+      "Прилагательные на -bar значат «который можно …»: machbar (выполнимый), erreichbar (достижимый), vermeidbar (которого можно избежать). С приставкой un- — «невозможно»: unschlagbar (непобедимый), unvermeidbar (неизбежный).",
+      "Некоторые прилагательные с тем же смыслом кончаются на -lich: verständlich (понятный), unverzeihlich (непростительный), erhältlich (в продаже). А sein + zu мы уже знаем: Das ist nicht zu schaffen."
+    ],
+    "table": {
+      "head": ["Форма", "= Пассив", "Пример"],
+      "rows": [
+        ["sich lassen + Inf.", "kann … werden", "Das lässt sich reparieren."],
+        ["-bar", "который можно …", "Das Ziel ist erreichbar."],
+        ["un- … -bar", "который нельзя …", "Die Mannschaft ist unschlagbar."],
+        ["-lich", "который можно …", "Seine Wut ist verständlich."],
+        ["sein + zu", "kann / muss … werden", "Das ist nicht zu schaffen."]
+      ]
+    },
+    "drills": [
+      {"q": "Der Weltrekord ___ sich kaum brechen.", "a": "lässt", "opts": ["lässt", "ist", "wird", "kann"], "ru": "Мировой рекорд вряд ли можно побить.", "hint": "sich lassen + инфинитив"},
+      {"q": "Diese Mannschaft ist einfach ___.", "a": "unschlagbar", "opts": ["unschlagbar", "unschlagend", "unschlagt", "nichtschlagbar"], "ru": "Эта команда просто непобедима.", "hint": "un- … -bar"},
+      {"q": "Verletzungen sind im Profisport leider kaum ___.", "a": "vermeidbar", "opts": ["vermeidbar", "vermeidend", "vermieden", "vermeiden"], "ru": "Травм в профессиональном спорте, к сожалению, почти не избежать.", "hint": "-bar"},
+      {"q": "Das Problem mit dem Doping ___ sich nicht leicht lösen.", "a": "lässt", "opts": ["lässt", "wird", "ist", "hat"], "ru": "Проблему допинга нелегко решить.", "hint": "sich lassen"},
+      {"q": "Das Ziel ist mit hartem Training ___.", "a": "erreichbar", "opts": ["erreichbar", "erreichend", "erreichlich", "erreichen"], "ru": "Цель достижима с упорными тренировками.", "hint": "-bar"},
+      {"q": "Seine Wut nach dem Spiel war ___.", "a": "verständlich", "opts": ["verständlich", "verstandbar", "verstehend", "verstehen"], "ru": "Его злость после игры была понятна.", "hint": "-lich"}
+    ]
+  },
+  "words": [
+    {"de": "der Mannschaftssport", "ru": "командный спорт", "ex": "Fußball ist ein Mannschaftssport.", "exRu": "Футбол — командный вид спорта."},
+    {"de": "der Einzelsport", "ru": "индивидуальный спорт", "ex": "Tennis ist ein Einzelsport.", "exRu": "Теннис — индивидуальный вид спорта."},
+    {"de": "der Leistungssport", "ru": "профессиональный спорт", "ex": "Leistungssport ist sehr hart.", "exRu": "Профессиональный спорт очень тяжёлый."},
+    {"de": "der Breitensport", "ru": "массовый спорт", "ex": "Die Stadt fördert den Breitensport.", "exRu": "Город поддерживает массовый спорт."},
+    {"de": "der Amateur", "ru": "любитель", "ex": "Er spielt bei den Amateuren.", "exRu": "Он играет в любительской команде."},
+    {"de": "das Doping", "ru": "допинг", "ex": "Doping zerstört den Sport.", "exRu": "Допинг разрушает спорт."},
+    {"de": "gedopt", "ru": "под допингом", "ex": "Er war während des Rennens gedopt.", "exRu": "Во время гонки он был под допингом."},
+    {"de": "die Dopingkontrolle", "ru": "допинг-контроль", "ex": "Sie wurde bei der Dopingkontrolle positiv getestet.", "exRu": "Её допинг-тест оказался положительным."},
+    {"de": "die Sperre", "ru": "дисквалификация", "ex": "Die Sperre ist ungerecht.", "exRu": "Дисквалификация несправедлива."},
+    {"de": "die Fankurve", "ru": "фанатская трибуна", "ex": "Die Fankurve sang das ganze Spiel.", "exRu": "Фанатская трибуна пела весь матч."},
+    {"de": "der Hooligan", "ru": "хулиган (футбольный)", "ex": "Die Polizei stoppte die Hooligans.", "exRu": "Полиция остановила хулиганов."},
+    {"de": "das Fairplay", "ru": "честная игра", "ex": "Er bekam einen Preis für Fairplay.", "exRu": "Он получил приз за честную игру."},
+    {"de": "die Übertragungsrechte", "ru": "права на трансляцию", "ex": "Die Übertragungsrechte kosten Milliarden.", "exRu": "Права на трансляцию стоят миллиарды."},
+    {"de": "der Transfer", "ru": "трансфер (игрока)", "ex": "Der Transfer kostete 80 Millionen.", "exRu": "Трансфер стоил 80 миллионов."},
+    {"de": "die Ablösesumme", "ru": "сумма трансфера", "ex": "Die Ablösesumme ist ein Rekord.", "exRu": "Сумма трансфера — рекордная."},
+    {"de": "der Spielerberater", "ru": "агент игрока", "ex": "Der Spielerberater verhandelt den Vertrag.", "exRu": "Агент обсуждает контракт."},
+    {"de": "die Paralympics", "ru": "Паралимпийские игры", "ex": "Sie gewann Gold bei den Paralympics.", "exRu": "Она выиграла золото на Паралимпиаде."},
+    {"de": "der Frauenfußball", "ru": "женский футбол", "ex": "Frauenfußball wird immer beliebter.", "exRu": "Женский футбол всё популярнее."},
+    {"de": "die gleiche Bezahlung", "ru": "равная оплата", "ex": "Die Spielerinnen fordern gleiche Bezahlung.", "exRu": "Футболистки требуют равной оплаты."},
+    {"de": "einen Rekord brechen", "ru": "побить рекорд", "ex": "Sie hat den Weltrekord gebrochen.", "exRu": "Она побила мировой рекорд."},
+    {"de": "das Siegerpodest", "ru": "пьедестал", "ex": "Er stand zum ersten Mal auf dem Siegerpodest.", "exRu": "Он впервые стоял на пьедестале."},
+    {"de": "der Videobeweis", "ru": "видеоповтор (VAR)", "ex": "Der Schiedsrichter prüfte den Videobeweis.", "exRu": "Судья проверил видеоповтор."},
+    {"de": "die Nachwuchsarbeit", "ru": "работа с молодёжью (в клубе)", "ex": "Der Verein investiert in die Nachwuchsarbeit.", "exRu": "Клуб вкладывается в работу с молодёжью."},
+    {"de": "die Rivalität", "ru": "соперничество", "ex": "Die Rivalität der Vereine ist alt.", "exRu": "Соперничество клубов давнее."},
+    {"de": "das Derby", "ru": "дерби", "ex": "Das Derby ist immer ausverkauft.", "exRu": "На дерби всегда аншлаг."},
+    {"de": "die Olympischen Spiele", "ru": "Олимпийские игры", "ex": "Die Olympischen Spiele finden alle vier Jahre statt.", "exRu": "Олимпиада проходит раз в четыре года."},
+    {"de": "der Ausdauersport", "ru": "спорт на выносливость", "ex": "Radfahren ist ein Ausdauersport.", "exRu": "Велоспорт — спорт на выносливость."},
+    {"de": "unschlagbar", "ru": "непобедимый", "ex": "Die Mannschaft scheint unschlagbar.", "exRu": "Команда кажется непобедимой."}
+  ]
+}

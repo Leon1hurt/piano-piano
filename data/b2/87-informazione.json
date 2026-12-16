@@ -1,0 +1,63 @@
+{
+  "id": "b2/87-informazione",
+  "title": "Фейки и информация",
+  "titleIt": "Informazione e fake news",
+  "emoji": "📰",
+  "talk": {"role": "Паола, журналистка-фактчекер из Рима", "scene": "Ты показываешь ей подозрительную новость из соцсетей.", "tasks": ["вырази сомнение: Mi chiedo se sia vero / Non so chi l'abbia scritto", "спроси, как проверить источник: la fonte, la data, l'autore", "обсудите, почему люди верят фейкам"]},
+  "grammar": {
+    "title": "Mi chiedo se sia vero — косвенный вопрос с congiuntivo",
+    "text": [
+      "Когда вопрос «вложен» в другую фразу (я спрашиваю себя, не знаю, хочу понять), в литературном итальянском после se, chi, dove, perché, come ставят congiuntivo: Mi chiedo se sia vero. Non so chi l'abbia scritto. Vorrei capire perché la gente ci creda.",
+      "Время подчиняется согласованию: после прошедшего — congiuntivo imperfetto или trapassato: Mi chiedevo se fosse vero. Non sapevo chi l'avesse scritto.",
+      "В разговоре часто используют обычное indicativo (Non so chi l'ha scritto), и это не ошибка — просто менее формально. Chissà se… — «интересно, …ли»: Chissà se è vero! В письменной речи и на экзамене лучше выбирать congiuntivo."
+    ],
+    "table": {
+      "head": ["Главная фраза", "Вложенный вопрос", "Пример"],
+      "rows": [
+        ["Mi chiedo / Non so", "congiuntivo presente", "Non so se sia vero."],
+        ["Non so (раньше)", "congiuntivo passato", "Non so chi l'abbia scritto."],
+        ["Mi chiedevo / Non sapevo", "congiuntivo imperfetto", "Mi chiedevo se fosse vero."],
+        ["Non sapevo (ещё раньше)", "congiuntivo trapassato", "Non sapevo chi l'avesse scritto."],
+        ["Chissà se…", "чаще indicativo", "Chissà se è vero!"]
+      ]
+    },
+    "drills": [
+      {"q": "Mi chiedo se questa notizia ___ vera.", "a": "sia", "opts": ["sia", "essere", "sii", "stato"], "ru": "Я задаюсь вопросом, правдива ли эта новость.", "hint": "congiuntivo presente"},
+      {"q": "Non so chi ___ scritto questo articolo.", "a": "abbia", "opts": ["abbia", "abbiamo", "avere", "avuto"], "ru": "Не знаю, кто написал эту статью.", "hint": "congiuntivo passato"},
+      {"q": "Mi chiedevo se ___ una fonte affidabile.", "a": "fosse", "opts": ["fosse", "sia", "sarà", "essere"], "ru": "Я спрашивал себя, надёжный ли это источник.", "hint": "после прошедшего"},
+      {"q": "Vorrei capire perché tante persone ___ alle bufale.", "a": "credano", "opts": ["credano", "credere", "creduto", "credendo"], "ru": "Хочу понять, почему столько людей верят фейкам.", "hint": "congiuntivo presente"},
+      {"q": "Il giornalista non ha spiegato dove ___ trovato le informazioni.", "a": "avesse", "opts": ["avesse", "avere", "avuto", "avendo"], "ru": "Журналист не объяснил, где он нашёл информацию.", "hint": "trapassato: avesse + participio"},
+      {"q": "___ se è vero! Bisogna verificare.", "a": "Chissà", "opts": ["Chissà", "Magari", "Purché", "Come se"], "ru": "Интересно, правда ли это! Надо проверить.", "hint": "интересно, …ли"}
+    ]
+  },
+  "words": [
+    {"it": "la fake news", "ru": "фейковая новость", "ex": "Le fake news si diffondono in fretta.", "exRu": "Фейки распространяются быстро."},
+    {"it": "la disinformazione", "ru": "дезинформация", "ex": "La disinformazione è un pericolo per la democrazia.", "exRu": "Дезинформация — угроза для демократии."},
+    {"it": "verificare", "ru": "проверять", "ex": "Prima di condividere, verifica.", "exRu": "Прежде чем делиться, проверь."},
+    {"it": "il fact-checking", "ru": "проверка фактов", "ex": "Il fact-checking richiede tempo.", "exRu": "Проверка фактов требует времени."},
+    {"it": "il titolo acchiappaclic", "ru": "кликбейтный заголовок", "ex": "Odio i titoli acchiappaclic.", "exRu": "Ненавижу кликбейтные заголовки."},
+    {"it": "la propaganda", "ru": "пропаганда", "ex": "Era pura propaganda.", "exRu": "Это была чистая пропаганда."},
+    {"it": "censurare", "ru": "цензурировать", "ex": "Il governo ha censurato il film.", "exRu": "Правительство запретило фильм."},
+    {"it": "la teoria del complotto", "ru": "теория заговора", "ex": "Crede a ogni teoria del complotto.", "exRu": "Он верит любой теории заговора."},
+    {"it": "il complottista", "ru": "конспиролог", "ex": "Mio zio è diventato un complottista.", "exRu": "Мой дядя стал конспирологом."},
+    {"it": "la bolla di filtro", "ru": "информационный пузырь", "ex": "Viviamo tutti in una bolla di filtro.", "exRu": "Мы все живём в информационном пузыре."},
+    {"it": "la camera dell'eco", "ru": "эхо-камера", "ex": "Sui social si finisce in una camera dell'eco.", "exRu": "В соцсетях попадаешь в эхо-камеру."},
+    {"it": "il deepfake", "ru": "дипфейк", "ex": "Il video era un deepfake.", "exRu": "Видео оказалось дипфейком."},
+    {"it": "manipolare", "ru": "манипулировать", "ex": "Vogliono manipolare l'opinione pubblica.", "exRu": "Хотят манипулировать общественным мнением."},
+    {"it": "la manipolazione", "ru": "манипуляция", "ex": "È un caso di manipolazione.", "exRu": "Это случай манипуляции."},
+    {"it": "lo spirito critico", "ru": "критическое мышление", "ex": "La scuola deve sviluppare lo spirito critico.", "exRu": "Школа должна развивать критическое мышление."},
+    {"it": "la testata giornalistica", "ru": "издание (газета, сайт)", "ex": "È una testata giornalistica seria.", "exRu": "Это серьёзное издание."},
+    {"it": "l'agenzia di stampa", "ru": "информационное агентство", "ex": "La notizia arriva da un'agenzia di stampa.", "exRu": "Новость пришла от информагентства."},
+    {"it": "il comunicato stampa", "ru": "пресс-релиз", "ex": "Hanno pubblicato un comunicato stampa.", "exRu": "Опубликовали пресс-релиз."},
+    {"it": "la smentita", "ru": "опровержение", "ex": "Il ministero ha diffuso una smentita.", "exRu": "Министерство выпустило опровержение."},
+    {"it": "la rettifica", "ru": "поправка (в СМИ)", "ex": "Il giornale ha pubblicato una rettifica.", "exRu": "Газета опубликовала поправку."},
+    {"it": "lo scoop", "ru": "сенсация, эксклюзив", "ex": "Ha fatto lo scoop dell'anno.", "exRu": "Он сделал главную сенсацию года."},
+    {"it": "il giornalismo d'inchiesta", "ru": "журналистские расследования", "ex": "Il giornalismo d'inchiesta costa molto.", "exRu": "Журналистские расследования стоят дорого."},
+    {"it": "il troll", "ru": "тролль", "ex": "Non rispondere ai troll.", "exRu": "Не отвечай троллям."},
+    {"it": "il linguaggio d'odio", "ru": "язык вражды", "ex": "Il linguaggio d'odio va segnalato.", "exRu": "О языке вражды нужно сообщать."},
+    {"it": "diffondere", "ru": "распространять", "ex": "Chi diffonde bufale fa danni.", "exRu": "Кто распространяет фейки, вредит."},
+    {"it": "la credibilità", "ru": "доверие, авторитет", "ex": "Il giornale ha perso credibilità.", "exRu": "Газета потеряла доверие."},
+    {"it": "la fonte primaria", "ru": "первоисточник", "ex": "Risali sempre alla fonte primaria.", "exRu": "Всегда ищи первоисточник."},
+    {"it": "l'alfabetizzazione mediatica", "ru": "медиаграмотность", "ex": "L'alfabetizzazione mediatica si impara a scuola.", "exRu": "Медиаграмотности учатся в школе."}
+  ]
+}

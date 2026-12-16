@@ -1,0 +1,62 @@
+{
+  "id": "b2/90-lingue-dialetti",
+  "title": "Языки и диалекты",
+  "titleIt": "Lingue e dialetti",
+  "emoji": "🗣️",
+  "talk": {"role": "Профессор Ди Мауро, лингвист из Палермо", "scene": "После лекции ты спрашиваешь его о диалектах Италии.", "tasks": ["расскажи о своём опыте: ho cercato di…, sono riuscito a…, ho smesso di…", "спроси, чем диалект отличается от языка", "обсудите английские слова в итальянском и русском"]},
+  "grammar": {
+    "title": "Decidere di, riuscire a, difficile da — предлоги перед инфинитивом",
+    "text": [
+      "Многие глаголы требуют di перед инфинитивом: decidere di, cercare di, smettere di, finire di, sperare di, ricordarsi di, avere paura di. Ho deciso di imparare il siciliano.",
+      "Другие требуют a — чаще всего глаголы начала, движения и умения: riuscire a, cominciare a, imparare a, continuare a, abituarsi a, aiutare a. Sono riuscito a capire mia nonna. А volere, potere, dovere, preferire, sapere идут без предлога: Preferisco parlare in dialetto.",
+      "Da + инфинитив значит «который нужно / можно сделать»: Ho molte parole da imparare (слова, которые надо выучить). È difficile da capire (это трудно понять). Una lingua da salvare (язык, который нужно спасти)."
+    ],
+    "table": {
+      "head": ["Предлог", "Глаголы / слова", "Пример"],
+      "rows": [
+        ["di", "decidere, cercare, smettere, finire, sperare", "Ho smesso di tradurre."],
+        ["a", "riuscire, cominciare, imparare, abituarsi", "Mi sono abituato a parlare italiano."],
+        ["—", "volere, potere, preferire, sapere", "So parlare tre lingue."],
+        ["da", "difficile / facile da, molto da fare", "È facile da pronunciare."]
+      ]
+    },
+    "drills": [
+      {"q": "Ho deciso ___ imparare il siciliano.", "a": "di", "opts": ["di", "a", "da", "con"], "ru": "Я решил выучить сицилийский.", "hint": "decidere …"},
+      {"q": "Finalmente sono riuscito ___ capire mia nonna!", "a": "a", "opts": ["a", "di", "da", "con"], "ru": "Наконец-то я смог понять свою бабушку!", "hint": "riuscire …"},
+      {"q": "Il napoletano è difficile ___ capire.", "a": "da", "opts": ["da", "di", "a", "con"], "ru": "Неаполитанский трудно понять.", "hint": "difficile …"},
+      {"q": "Mi sono abituato ___ parlare italiano tutto il giorno.", "a": "a", "opts": ["a", "di", "da", "per"], "ru": "Я привык говорить по-итальянски весь день.", "hint": "abituarsi …"},
+      {"q": "Ho smesso ___ tradurre tutto nella mia testa.", "a": "di", "opts": ["di", "a", "da", "per"], "ru": "Я перестал всё переводить в уме.", "hint": "smettere …"},
+      {"q": "Ho ancora molte parole ___ imparare.", "a": "da", "opts": ["da", "di", "a", "per"], "ru": "Мне ещё нужно выучить много слов.", "hint": "которые нужно…"}
+    ]
+  },
+  "words": [
+    {"it": "dialettale", "ru": "диалектный", "ex": "È un'espressione dialettale.", "exRu": "Это диалектное выражение."},
+    {"it": "il bilinguismo", "ru": "двуязычие", "ex": "In Alto Adige il bilinguismo è normale.", "exRu": "В Южном Тироле двуязычие — норма."},
+    {"it": "il plurilinguismo", "ru": "многоязычие", "ex": "La Svizzera è un esempio di plurilinguismo.", "exRu": "Швейцария — пример многоязычия."},
+    {"it": "la minoranza linguistica", "ru": "языковое меньшинство", "ex": "In Italia ci sono dodici minoranze linguistiche.", "exRu": "В Италии двенадцать языковых меньшинств."},
+    {"it": "la cadenza", "ru": "интонация, говор", "ex": "Ha una forte cadenza romana.", "exRu": "У него сильный римский говор."},
+    {"it": "il registro", "ru": "стиль речи (регистр)", "ex": "Bisogna scegliere il registro giusto.", "exRu": "Нужно выбрать правильный стиль речи."},
+    {"it": "il gergo", "ru": "жаргон", "ex": "Non capisco il gergo dei ragazzi.", "exRu": "Я не понимаю молодёжный жаргон."},
+    {"it": "lo slang", "ru": "сленг", "ex": "Lo slang cambia ogni anno.", "exRu": "Сленг меняется каждый год."},
+    {"it": "il prestito linguistico", "ru": "заимствование", "ex": "«Computer» è un prestito linguistico.", "exRu": "«Computer» — заимствование."},
+    {"it": "l'anglicismo", "ru": "англицизм", "ex": "Usa troppi anglicismi.", "exRu": "Он использует слишком много англицизмов."},
+    {"it": "il neologismo", "ru": "неологизм", "ex": "«Googlare» è un neologismo.", "exRu": "«Googlare» — неологизм."},
+    {"it": "il modo di dire", "ru": "выражение, поговорка", "ex": "È un modo di dire milanese.", "exRu": "Это миланское выражение."},
+    {"it": "l'espressione idiomatica", "ru": "идиома", "ex": "Le espressioni idiomatiche non si traducono alla lettera.", "exRu": "Идиомы не переводят дословно."},
+    {"it": "la sintassi", "ru": "синтаксис", "ex": "La sintassi tedesca è complicata.", "exRu": "Немецкий синтаксис сложный."},
+    {"it": "il lessico", "ru": "лексика", "ex": "Il lessico dei giovani è ricchissimo.", "exRu": "Лексика молодёжи очень богата."},
+    {"it": "il traduttore", "ru": "переводчик (письменный)", "ex": "Fa il traduttore di romanzi.", "exRu": "Он переводит романы."},
+    {"it": "l'interprete", "ru": "переводчик (устный)", "ex": "Al vertice c'erano dieci interpreti.", "exRu": "На саммите было десять переводчиков."},
+    {"it": "la lingua morta", "ru": "мёртвый язык", "ex": "Il latino è una lingua morta.", "exRu": "Латынь — мёртвый язык."},
+    {"it": "la parlata", "ru": "говор", "ex": "La parlata di Bergamo è particolare.", "exRu": "Бергамский говор особенный."},
+    {"it": "storpiare", "ru": "коверкать", "ex": "Storpia sempre il mio nome.", "exRu": "Он всегда коверкает моё имя."},
+    {"it": "la lingua standard", "ru": "литературный язык", "ex": "A scuola si insegna la lingua standard.", "exRu": "В школе учат литературный язык."},
+    {"it": "l'italiano regionale", "ru": "региональный итальянский", "ex": "L'italiano regionale cambia da città a città.", "exRu": "Региональный итальянский меняется от города к городу."},
+    {"it": "il fraintendimento", "ru": "недоразумение", "ex": "È stato solo un fraintendimento.", "exRu": "Это было просто недоразумение."},
+    {"it": "fraintendere", "ru": "неправильно понять", "ex": "Mi hai frainteso.", "exRu": "Ты меня неправильно понял."},
+    {"it": "lo scioglilingua", "ru": "скороговорка", "ex": "Prova a dire questo scioglilingua!", "exRu": "Попробуй сказать эту скороговорку!"},
+    {"it": "la padronanza", "ru": "владение (языком)", "ex": "Ha un'ottima padronanza dell'italiano.", "exRu": "Он отлично владеет итальянским."},
+    {"it": "padroneggiare", "ru": "владеть в совершенстве", "ex": "Padroneggia quattro lingue.", "exRu": "Он свободно владеет четырьмя языками."},
+    {"it": "l'immersione linguistica", "ru": "языковое погружение", "ex": "L'immersione linguistica è il metodo migliore.", "exRu": "Языковое погружение — лучший метод."}
+  ]
+}

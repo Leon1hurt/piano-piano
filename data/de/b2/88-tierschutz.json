@@ -1,0 +1,63 @@
+{
+  "id": "b2/88-tierschutz",
+  "title": "Животные и их защита",
+  "titleDe": "Tiere und Tierschutz",
+  "emoji": "🐾",
+  "talk": {"role": "Herr Becker, волонтёр приюта для животных под Мюнхеном", "scene": "Ты пришёл взять собаку и спрашиваешь об обитателях приюта.", "tasks": ["расспроси о собаках с dessen / deren: der Hund, dessen Besitzer… / die Hündin, deren Welpen…", "спроси, почему люди бросают животных", "обсудите: зоопарки, охота, опыты на животных — за или против?"]},
+  "grammar": {
+    "title": "Der Hund, dessen Besitzer… — dessen и deren",
+    "text": [
+      "Dessen и deren значат «чей, которого / которой» в относительном придаточном. Dessen — если владелец мужского или среднего рода: der Hund, dessen Besitzer…; das Tier, dessen Lebensraum… Deren — если владелец женского рода или во множественном числе: die Katze, deren Junge…; die Elefanten, deren Stoßzähne…",
+      "Выбор зависит только от владельца, а не от того, что ему принадлежит! Сравни: der Verein, dessen Helfer… (Verein — м. р.) и die Organisation, deren Helfer…",
+      "Существительное после dessen/deren идёт без артикля, а прилагательное получает «сильное» окончание: der Hund, dessen alter Besitzer starb; die Katze, deren kleine Junge… Падеж определяется ролью этого существительного в придаточном."
+    ],
+    "table": {
+      "head": ["Владелец", "Форма", "Пример"],
+      "rows": [
+        ["м. р. (der)", "dessen", "der Hund, dessen Besitzer gestorben ist"],
+        ["ср. р. (das)", "dessen", "das Tier, dessen Lebensraum verschwindet"],
+        ["ж. р. (die)", "deren", "die Katze, deren Junge im Heim leben"],
+        ["мн. ч. (die)", "deren", "die Elefanten, deren Stoßzähne wertvoll sind"],
+        ["+ прилагательное", "без артикля", "der Hund, dessen alter Besitzer …"]
+      ]
+    },
+    "drills": [
+      {"q": "Ich habe einen Hund adoptiert, ___ Besitzer gestorben war.", "a": "dessen", "opts": ["dessen", "deren", "dem", "der"], "ru": "Я взял собаку, чей хозяин умер.", "hint": "der Hund → м. р."},
+      {"q": "Das ist die Katze, ___ Junge im Tierheim leben.", "a": "deren", "opts": ["deren", "dessen", "die", "denen"], "ru": "Это кошка, чьи котята живут в приюте.", "hint": "die Katze → ж. р."},
+      {"q": "Der Verein, ___ Helfer Straßenhunde retten, braucht Spenden.", "a": "dessen", "opts": ["dessen", "deren", "der", "den"], "ru": "Организации, чьи волонтёры спасают бездомных собак, нужны пожертвования.", "hint": "смотри на владельца: der Verein"},
+      {"q": "Elefanten, ___ Stoßzähne wertvoll sind, werden gejagt.", "a": "deren", "opts": ["deren", "dessen", "denen", "die"], "ru": "На слонов, чьи бивни ценны, охотятся.", "hint": "владелец во мн. ч."},
+      {"q": "Das Tier, ___ Lebensraum verschwindet, ist bedroht.", "a": "dessen", "opts": ["dessen", "deren", "das", "dem"], "ru": "Животное, среда обитания которого исчезает, под угрозой.", "hint": "das Tier → ср. р."},
+      {"q": "Die Tierärztin, ___ ich meinen Hund bringe, ist sehr nett.", "a": "zu der", "opts": ["zu der", "deren", "dessen", "zu dessen"], "ru": "Ветеринар, к которой я вожу собаку, очень милая.", "hint": "к кому? — не «чей»"}
+    ]
+  },
+  "words": [
+    {"de": "der Tierschutz", "ru": "защита животных", "ex": "Der Tierschutz steht im Grundgesetz.", "exRu": "Защита животных закреплена в Основном законе."},
+    {"de": "der Tierschützer", "ru": "зоозащитник", "ex": "Tierschützer protestieren vor dem Zoo.", "exRu": "Зоозащитники протестуют у зоопарка."},
+    {"de": "das Tierwohl", "ru": "благополучие животных", "ex": "Das Tierwohl hat seinen Preis.", "exRu": "У благополучия животных есть цена."},
+    {"de": "die Tierquälerei", "ru": "жестокое обращение с животными", "ex": "Tierquälerei ist strafbar.", "exRu": "Жестокое обращение с животными наказуемо."},
+    {"de": "quälen", "ru": "мучить", "ex": "Wer Tiere quält, wird bestraft.", "exRu": "Кто мучает животных, будет наказан."},
+    {"de": "aussetzen", "ru": "бросать (животное)", "ex": "Im Sommer werden viele Hunde ausgesetzt.", "exRu": "Летом бросают много собак."},
+    {"de": "das Tierheim", "ru": "приют для животных", "ex": "Ich habe meine Katze aus dem Tierheim.", "exRu": "Я взял кошку из приюта."},
+    {"de": "der Straßenhund", "ru": "бездомная собака", "ex": "In Südeuropa gibt es viele Straßenhunde.", "exRu": "На юге Европы много бездомных собак."},
+    {"de": "streunend", "ru": "бродячий", "ex": "Streunende Katzen werden kastriert.", "exRu": "Бродячих кошек стерилизуют."},
+    {"de": "der Welpe", "ru": "щенок", "ex": "Der Welpe ist acht Wochen alt.", "exRu": "Щенку восемь недель."},
+    {"de": "die bedrohte Art", "ru": "вымирающий вид", "ex": "Der Luchs ist eine bedrohte Art.", "exRu": "Рысь — вымирающий вид."},
+    {"de": "das Aussterben", "ru": "вымирание", "ex": "Viele Arten sind vom Aussterben bedroht.", "exRu": "Многим видам грозит вымирание."},
+    {"de": "das Wildtier", "ru": "дикое животное", "ex": "Wildtiere gehören nicht in den Zirkus.", "exRu": "Диким животным не место в цирке."},
+    {"de": "die Massentierhaltung", "ru": "промышленное животноводство", "ex": "Massentierhaltung schadet der Umwelt.", "exRu": "Промышленное животноводство вредит природе."},
+    {"de": "der Viehzüchter", "ru": "животновод", "ex": "Der Viehzüchter hat hundert Kühe.", "exRu": "У животновода сто коров."},
+    {"de": "die Jagd", "ru": "охота", "ex": "Die Jagd ist im Park verboten.", "exRu": "Охота в парке запрещена."},
+    {"de": "der Jäger", "ru": "охотник", "ex": "Der Jäger hat ein Wildschwein geschossen.", "exRu": "Охотник подстрелил кабана."},
+    {"de": "die Wilderei", "ru": "браконьерство", "ex": "Wilderei bedroht die Nashörner.", "exRu": "Браконьерство угрожает носорогам."},
+    {"de": "der Wilderer", "ru": "браконьер", "ex": "Drei Wilderer wurden festgenommen.", "exRu": "Задержали трёх браконьеров."},
+    {"de": "das Naturschutzgebiet", "ru": "заповедник", "ex": "Im Naturschutzgebiet sind Hunde an der Leine.", "exRu": "В заповеднике собаки на поводке."},
+    {"de": "der Käfig", "ru": "клетка", "ex": "Vögel gehören nicht in einen Käfig.", "exRu": "Птицам не место в клетке."},
+    {"de": "der Tierversuch", "ru": "опыт на животных", "ex": "Sie ist gegen Tierversuche.", "exRu": "Она против опытов на животных."},
+    {"de": "der Pelz", "ru": "мех", "ex": "Viele Designer verzichten auf Pelz.", "exRu": "Многие дизайнеры отказываются от меха."},
+    {"de": "die Leine", "ru": "поводок", "ex": "Halte den Hund an der Leine.", "exRu": "Держи собаку на поводке."},
+    {"de": "der Maulkorb", "ru": "намордник", "ex": "In der U-Bahn braucht der Hund einen Maulkorb.", "exRu": "В метро собаке нужен намордник."},
+    {"de": "die Bestäubung", "ru": "опыление", "ex": "Bienen sind wichtig für die Bestäubung.", "exRu": "Пчёлы важны для опыления."},
+    {"de": "der Lebensraum", "ru": "среда обитания", "ex": "Ihr Lebensraum verschwindet.", "exRu": "Их среда обитания исчезает."},
+    {"de": "der Gnadenhof", "ru": "приют для старых животных", "ex": "Das alte Pferd lebt jetzt auf einem Gnadenhof.", "exRu": "Старая лошадь теперь живёт в приюте."}
+  ]
+}
