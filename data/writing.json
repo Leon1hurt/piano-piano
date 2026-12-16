@@ -891,6 +891,333 @@
           ]
         }
       ]
+    },
+    {
+      "id": "write/c1-01-articolo-opinione",
+      "level": "C1",
+      "after": "c1/100-giornali",
+      "emoji": "📰",
+      "title": "Колонка в газету",
+      "task": "Напиши колонку-мнение для газеты на тему «Нужно ли ограничивать туризм в исторических городах?». Начни с яркого примера, приведи доводы, ответь на возражения и закончи сильным выводом. Используй номинальный стиль (l'aumento, la riduzione…) и congiuntivo.",
+      "plan": [
+        "Заголовок и яркое начало (пример, цифра, вопрос)",
+        "Твоя позиция",
+        "Два-три довода с примерами",
+        "Возражение и твой ответ на него",
+        "Вывод и призыв"
+      ],
+      "phrases": [
+        {
+          "it": "Basta fare un giro in centro per rendersi conto che…",
+          "ru": "Достаточно прогуляться по центру, чтобы понять, что…"
+        },
+        {
+          "it": "Si potrebbe obiettare che…; eppure…",
+          "ru": "Можно возразить, что…; и всё же…"
+        },
+        {
+          "it": "Non si tratta di…, bensì di…",
+          "ru": "Речь идёт не о…, а о…"
+        },
+        {
+          "it": "È ora che le istituzioni…",
+          "ru": "Пора, чтобы власти…"
+        }
+      ],
+      "words": [
+        220,
+        350
+      ],
+      "check": [
+        {
+          "label": "Номинальный стиль: l'aumento, la riduzione, la crescita",
+          "any": [
+            "aumento",
+            "riduzione",
+            "crescita",
+            "calo",
+            "diminuzione",
+            "introduzione"
+          ]
+        },
+        {
+          "label": "Возражение: si potrebbe obiettare, eppure, tuttavia",
+          "any": [
+            "obiettare",
+            "eppure",
+            "tuttavia",
+            "ciononostante",
+            "d'altra parte",
+            "e vero che"
+          ]
+        },
+        {
+          "label": "Congiuntivo: sia, siano, venga, possa, debba…",
+          "any": [
+            "sia",
+            "siano",
+            "venga",
+            "vengano",
+            "possa",
+            "possano",
+            "debba",
+            "facciano",
+            "abbiano"
+          ]
+        },
+        {
+          "label": "Вывод: in definitiva, insomma, e ora che",
+          "any": [
+            "in definitiva",
+            "insomma",
+            "e ora che",
+            "in conclusione",
+            "per concludere"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/c1-02-reclamo-formale",
+      "level": "C1",
+      "after": "c1/103-burocrazia",
+      "emoji": "📨",
+      "title": "Официальная жалоба",
+      "task": "Напиши официальную жалобу в управление (comune, страховую или авиакомпанию): опиши, что случилось, по пунктам, сошлись на свои права, потребуй конкретного решения и назначь срок.",
+      "plan": [
+        "Официальное обращение, номер дела или заявки",
+        "Хронология: что и когда произошло",
+        "Почему это нарушение",
+        "Что именно ты требуешь и в какой срок",
+        "Что сделаешь, если ответа не будет; прощание"
+      ],
+      "phrases": [
+        {
+          "it": "Spett.le Ufficio…, con la presente intendo segnalare…",
+          "ru": "Уважаемое управление…, настоящим сообщаю о…"
+        },
+        {
+          "it": "In data 3 marzo ho presentato la domanda n. …",
+          "ru": "3 марта я подал заявление № …"
+        },
+        {
+          "it": "Dal momento che il termine è scaduto, chiedo che…",
+          "ru": "Поскольку срок истёк, прошу, чтобы…"
+        },
+        {
+          "it": "Qualora non ricevessi risposta entro quindici giorni, mi vedrò costretto a…",
+          "ru": "Если в течение пятнадцати дней я не получу ответа, буду вынужден…"
+        }
+      ],
+      "words": [
+        180,
+        300
+      ],
+      "check": [
+        {
+          "label": "Официальное начало: spett.le, gentile, con la presente",
+          "any": [
+            "spett",
+            "gentile",
+            "egregio",
+            "con la presente"
+          ]
+        },
+        {
+          "label": "Причина: dal momento che, poiche, dato che",
+          "any": [
+            "dal momento che",
+            "poiche",
+            "dato che",
+            "in quanto",
+            "visto che"
+          ]
+        },
+        {
+          "label": "Условие: qualora, nel caso in cui",
+          "any": [
+            "qualora",
+            "nel caso in cui",
+            "ove",
+            "laddove"
+          ]
+        },
+        {
+          "label": "Требование: chiedo che, richiedo, pretendo",
+          "any": [
+            "chiedo che",
+            "richiedo",
+            "pretendo",
+            "esigo",
+            "chiedo di"
+          ]
+        },
+        {
+          "label": "Прощание: distinti saluti, in attesa",
+          "any": [
+            "distinti saluti",
+            "cordiali saluti",
+            "in attesa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/c1-03-saggio-bioetica",
+      "level": "C1",
+      "after": "c1/120-bioetica",
+      "emoji": "🧬",
+      "title": "Аргументированное эссе",
+      "task": "Напиши эссе на тему «Должен ли человек сам решать, когда закончить лечение?» Покажи разные позиции, взвесь их и сформулируй взвешенную собственную точку зрения.",
+      "plan": [
+        "Введение: почему вопрос стоит остро",
+        "Доводы за право решать самому",
+        "Доводы против и опасения",
+        "Твоя позиция с оговорками",
+        "Вывод"
+      ],
+      "phrases": [
+        {
+          "it": "Si tratta di una questione che divide…",
+          "ru": "Это вопрос, который разделяет…"
+        },
+        {
+          "it": "I sostenitori di… ritengono che…",
+          "ru": "Сторонники… считают, что…"
+        },
+        {
+          "it": "Pur riconoscendo che…, ritengo che…",
+          "ru": "Признавая, что…, я считаю, что…"
+        },
+        {
+          "it": "Vorrei che la legge…",
+          "ru": "Я бы хотел, чтобы закон…"
+        }
+      ],
+      "words": [
+        250,
+        400
+      ],
+      "check": [
+        {
+          "label": "Позиции: i sostenitori, i critici, secondo alcuni",
+          "any": [
+            "sostenitori",
+            "critici",
+            "secondo alcuni",
+            "c'e chi",
+            "favorevoli",
+            "contrari"
+          ]
+        },
+        {
+          "label": "Уступка: pur riconoscendo, sebbene, benche",
+          "any": [
+            "pur",
+            "sebbene",
+            "benche",
+            "nonostante",
+            "per quanto"
+          ]
+        },
+        {
+          "label": "Желание: vorrei che, sarebbe meglio che",
+          "any": [
+            "vorrei che",
+            "sarebbe meglio che",
+            "preferirei che",
+            "sarebbe opportuno"
+          ]
+        },
+        {
+          "label": "Связки: innanzitutto, inoltre, pertanto, in definitiva",
+          "any": [
+            "innanzitutto",
+            "inoltre",
+            "pertanto",
+            "in definitiva",
+            "di conseguenza"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/c1-04-discorso",
+      "level": "C1",
+      "after": "c1/122-parlare-in-pubblico",
+      "emoji": "🎤",
+      "title": "Торжественная речь",
+      "task": "Напиши речь, которую ты произнесёшь на выпускном, свадьбе друга или юбилее компании. Обратись к слушателям, расскажи забавную историю, скажи что-то личное и закончи тостом или пожеланием.",
+      "plan": [
+        "Обращение к гостям и благодарность",
+        "Кто ты и почему говоришь",
+        "Забавная или трогательная история",
+        "Главная мысль",
+        "Пожелание или тост"
+      ],
+      "phrases": [
+        {
+          "it": "Cari amici, permettetemi di…",
+          "ru": "Дорогие друзья, позвольте мне…"
+        },
+        {
+          "it": "Non dimenticherò mai il giorno in cui…",
+          "ru": "Никогда не забуду тот день, когда…"
+        },
+        {
+          "it": "Se c'è una cosa che ho imparato, è che…",
+          "ru": "Если я чему-то и научился, так это тому, что…"
+        },
+        {
+          "it": "Alzate i calici: brindiamo a…!",
+          "ru": "Поднимите бокалы: выпьем за…!"
+        }
+      ],
+      "words": [
+        180,
+        300
+      ],
+      "check": [
+        {
+          "label": "Обращение к залу: cari, gentili ospiti, signore e signori",
+          "any": [
+            "cari",
+            "care",
+            "gentili ospiti",
+            "signore e signori"
+          ]
+        },
+        {
+          "label": "Императив с местоимением: permettetemi, lasciatemi, ascoltatemi",
+          "any": [
+            "permettetemi",
+            "lasciatemi",
+            "ascoltatemi",
+            "fatemi",
+            "ditemi",
+            "concedetemi"
+          ]
+        },
+        {
+          "label": "История: ricordo, non dimentichero mai, una volta",
+          "any": [
+            "ricordo",
+            "non dimentichero",
+            "una volta",
+            "quel giorno"
+          ]
+        },
+        {
+          "label": "Тост и пожелание: brindiamo, auguro, alzate i calici",
+          "any": [
+            "brindiamo",
+            "auguro",
+            "auguri",
+            "alzate",
+            "salute"
+          ]
+        }
+      ]
     }
   ]
 }

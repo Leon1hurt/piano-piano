@@ -28,7 +28,7 @@ export const LANGS = {
     storageKey: 'piano-piano-progress',
     appId: 'piano-piano',
     syncSalt: 'piano-piano',
-    packs: ['a1', 'a2', 'b1', 'b2'],  // тексты: data/texts/<имя>.json
+    packs: ['a1', 'a2', 'b1', 'b2', 'c1'],  // тексты: data/texts/<имя>.json
     dialogues: ['a1', 'a2', 'b1'],    // диалоги: data/dialogues/<имя>.json (для B2 диалогов нет)
     accents: ['à', 'è', 'é', 'ì', 'ò', 'ù', "'"],
     accentWord: 'ударение',      // «Обрати внимание на ударение»
@@ -78,7 +78,7 @@ export const LANGS = {
     storageKey: 'piano-piano-progress-de',
     appId: 'piano-piano-de',
     syncSalt: 'piano-piano-de',
-    packs: ['a1', 'a2', 'b1', 'b2'],
+    packs: ['a1', 'a2', 'b1', 'b2', 'c1'],
     dialogues: ['a1', 'a2', 'b1'],
     accents: ['ä', 'ö', 'ü', 'ß', 'Ä', 'Ö', 'Ü'],
     accentWord: 'умлаут и ß',

@@ -1,0 +1,1299 @@
+{
+ "level": "C1",
+ "texts": [
+  {
+   "id": "text/c1-01-dorf",
+   "title": "Деревня, которая не хочет умирать",
+   "titleDe": "Das Dorf, das nicht sterben will",
+   "emoji": "🏚️",
+   "after": "c1/118-demografie",
+   "paragraphs": [
+    [
+     {
+      "de": "In einem kleinen Dorf in Brandenburg leben heute nur noch 180 Menschen – vor dreißig Jahren waren es fast doppelt so viele.",
+      "ru": "В маленькой деревне в Бранденбурге сегодня живёт всего 180 человек — тридцать лет назад их было почти вдвое больше."
+     },
+     {
+      "de": "Die Schule wurde geschlossen, der letzte Laden machte vor fünf Jahren zu, und der Bus fährt nur noch zweimal am Tag.",
+      "ru": "Школу закрыли, последний магазин закрылся пять лет назад, а автобус ходит всего два раза в день."
+     }
+    ],
+    [
+     {
+      "de": "Je mehr junge Leute in die Städte abwandern, desto älter wird das Dorf.",
+      "ru": "Чем больше молодёжи уезжает в города, тем старше становится деревня."
+     },
+     {
+      "de": "Viele Häuser stehen leer, und wer hier alt wird, ist auf die Hilfe der Nachbarn angewiesen.",
+      "ru": "Многие дома пустуют, а кто здесь стареет, зависит от помощи соседей."
+     }
+    ],
+    [
+     {
+      "de": "Doch vor zwei Jahren haben einige Bewohner beschlossen, sich nicht mit dem Niedergang abzufinden.",
+      "ru": "Но два года назад несколько жителей решили не мириться с упадком."
+     },
+     {
+      "de": "Sie gründeten einen Verein, bauten die alte Schule zu einem Mehrgenerationenhaus um und eröffneten einen kleinen Dorfladen, der ehrenamtlich betrieben wird.",
+      "ru": "Они основали общество, перестроили старую школу в дом поколений и открыли маленький деревенский магазин, где работают волонтёры."
+     }
+    ],
+    [
+     {
+      "de": "Inzwischen sind sogar drei Familien aus Berlin hergezogen, die von zu Hause aus arbeiten.",
+      "ru": "С тех пор сюда даже переехали три семьи из Берлина, которые работают из дома."
+     },
+     {
+      "de": "«Wir haben verstanden, dass uns niemand retten wird», sagt die Vorsitzende des Vereins. «Es kommt darauf an, dass wir es selbst in die Hand nehmen.»",
+      "ru": "«Мы поняли, что нас никто не спасёт, — говорит председатель общества. — Главное, чтобы мы сами взяли всё в свои руки»."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Что случилось с населением деревни?",
+     "opts": [
+      "Оно сократилось почти вдвое",
+      "Оно выросло",
+      "Оно не изменилось"
+     ]
+    },
+    {
+     "q": "Кто в деревне зависит от помощи соседей?",
+     "opts": [
+      "Те, кто стареет",
+      "Дети",
+      "Туристы"
+     ]
+    },
+    {
+     "q": "Что жители сделали из старой школы?",
+     "opts": [
+      "Дом поколений",
+      "Гостиницу",
+      "Новую школу"
+     ]
+    },
+    {
+     "q": "Какой вывод делает председатель общества?",
+     "opts": [
+      "Нужно самим взять всё в свои руки",
+      "Государство всё исправит",
+      "Деревню уже не спасти"
+     ]
+    }
+   ],
+   "gloss": {
+    "brandenburg": {
+     "ru": "Бранденбург (земля Германии)"
+    },
+    "leben": {
+     "l": "leben",
+     "ru": "жить",
+     "f": "живут"
+    },
+    "jahren": {
+     "l": "das Jahr",
+     "ru": "год",
+     "f": "vor drei Jahren — три года назад"
+    },
+    "fast": {
+     "ru": "почти"
+    },
+    "doppelt": {
+     "ru": "вдвое",
+     "f": "doppelt so viele — вдвое больше"
+    },
+    "wurde": {
+     "l": "werden",
+     "ru": "становиться; (пассив) был …-н",
+     "f": "wurde renoviert — отремонтировали"
+    },
+    "letzte": {
+     "ru": "последний"
+    },
+    "laden": {
+     "l": "der Laden",
+     "ru": "лавка, магазин"
+    },
+    "machte": {
+     "l": "machen",
+     "ru": "делать",
+     "f": "machte zu — закрылся"
+    },
+    "bus": {
+     "l": "der Bus",
+     "ru": "автобус"
+    },
+    "zweimal": {
+     "ru": "дважды"
+    },
+    "je": {
+     "ru": "когда-либо; чем (je … desto)"
+    },
+    "mehr": {
+     "ru": "больше"
+    },
+    "junge": {
+     "l": "jung",
+     "ru": "молодой",
+     "f": "junge Leute — молодёжь"
+    },
+    "leute": {
+     "l": "die Leute",
+     "ru": "люди (мн. ч.)"
+    },
+    "städte": {
+     "l": "die Stadt",
+     "ru": "город",
+     "f": "мн. ч.: die Städte"
+    },
+    "abwandern": {
+     "ru": "уезжать (из региона)"
+    },
+    "desto": {
+     "ru": "тем (je … desto — чем … тем)"
+    },
+    "älter": {
+     "ru": "старше"
+    },
+    "wird": {
+     "l": "werden",
+     "ru": "становиться; (пассив)",
+     "f": "wird serviert — подаётся"
+    },
+    "häuser": {
+     "l": "das Haus",
+     "ru": "дом",
+     "f": "мн. ч.: die Häuser"
+    },
+    "stehen": {
+     "ru": "стоять"
+    },
+    "leer": {
+     "ru": "пустой"
+    },
+    "wer": {
+     "ru": "кто"
+    },
+    "hilfe": {
+     "l": "die Hilfe",
+     "ru": "помощь"
+    },
+    "angewiesen": {
+     "l": "angewiesen sein auf",
+     "ru": "зависимый",
+     "f": "auf Hilfe angewiesen — зависит от помощи"
+    },
+    "einige": {
+     "l": "einig-",
+     "ru": "некоторые"
+    },
+    "bewohner": {
+     "l": "der Bewohner",
+     "ru": "житель",
+     "f": "мн. ч."
+    },
+    "beschlossen": {
+     "l": "beschließen",
+     "ru": "решить",
+     "f": "hat beschlossen — решил"
+    },
+    "niedergang": {
+     "l": "der Niedergang",
+     "ru": "упадок"
+    },
+    "abzufinden": {
+     "l": "sich abfinden mit",
+     "ru": "смириться",
+     "f": "zu-инфинитив"
+    },
+    "gründeten": {
+     "l": "gründen",
+     "ru": "основать",
+     "f": "основали"
+    },
+    "verein": {
+     "l": "der Verein",
+     "ru": "клуб, общество"
+    },
+    "bauten": {
+     "l": "bauen",
+     "ru": "строить",
+     "f": "bauten … um — перестроили"
+    },
+    "alte": {
+     "l": "alt",
+     "ru": "старый"
+    },
+    "mehrgenerationenhaus": {
+     "l": "das Mehrgenerationenhaus",
+     "ru": "дом нескольких поколений"
+    },
+    "eröffneten": {
+     "l": "eröffnen",
+     "ru": "открыть",
+     "f": "открыли"
+    },
+    "dorfladen": {
+     "l": "der Dorfladen",
+     "ru": "деревенский магазин"
+    },
+    "ehrenamtlich": {
+     "ru": "на общественных началах"
+    },
+    "betrieben": {
+     "l": "betreiben",
+     "ru": "управлять (делом)",
+     "f": "wird betrieben — работает, управляется"
+    },
+    "inzwischen": {
+     "ru": "тем временем, теперь уже"
+    },
+    "familien": {
+     "l": "die Familie",
+     "ru": "семья",
+     "f": "мн. ч."
+    },
+    "hergezogen": {
+     "l": "herziehen",
+     "ru": "переехать сюда",
+     "f": "sind hergezogen — переехали сюда"
+    },
+    "verstanden": {
+     "l": "verstehen",
+     "ru": "понять",
+     "f": "hat verstanden — поняла"
+    },
+    "niemand": {
+     "ru": "никто"
+    },
+    "retten": {
+     "ru": "спасать"
+    },
+    "vorsitzende": {
+     "l": "die/der Vorsitzende",
+     "ru": "председатель"
+    },
+    "des": {
+     "l": "der",
+     "ru": "артикль Genitiv"
+    },
+    "vereins": {
+     "l": "der Verein",
+     "ru": "общество, объединение",
+     "f": "Genitiv: des Vereins"
+    },
+    "hand": {
+     "l": "die Hand",
+     "ru": "рука (кисть)"
+    }
+   }
+  },
+  {
+   "id": "text/c1-02-uebersetzerin",
+   "title": "Переводчица и машина",
+   "titleDe": "Die Übersetzerin und die Maschine",
+   "emoji": "🤖",
+   "after": "c1/115-uebersetzen",
+   "paragraphs": [
+    [
+     {
+      "de": "Seit zwanzig Jahren übersetzt Elena Romane aus dem Russischen, und lange glaubte sie, keine Maschine werde je ihre Arbeit machen können.",
+      "ru": "Двадцать лет Елена переводит романы с русского и долго верила, что никакая машина никогда не сможет делать её работу."
+     },
+     {
+      "de": "Heute bitten manche Verlage sie nur noch, Texte zu überarbeiten, die bereits von einer KI übersetzt wurden.",
+      "ru": "Сегодня некоторые издательства просят её только дорабатывать тексты, уже переведённые искусственным интеллектом."
+     }
+    ],
+    [
+     {
+      "de": "«Das Ergebnis ist korrekt, aber flach», erklärt sie. «Die Maschine gibt den Sinn wieder, nicht die Nuancen.»",
+      "ru": "«Результат правильный, но плоский, — объясняет она. — Машина передаёт смысл, но не оттенки»."
+     },
+     {
+      "de": "Ein Wortspiel, ein ironischer Ton, eine regionale Redewendung – genau dort zeige sich der Unterschied, meint sie.",
+      "ru": "Игра слов, ироничный тон, местное выражение — именно там, по её мнению, видна разница."
+     }
+    ],
+    [
+     {
+      "de": "Das Problem ist auch finanziell: Für ein Lektorat bekommt sie nur die Hälfte dessen, was sie früher für eine Übersetzung verdiente.",
+      "ru": "Проблема и денежная: за редактуру она получает лишь половину того, что раньше зарабатывала за перевод."
+     },
+     {
+      "de": "Viele jüngere Kolleginnen und Kollegen haben den Beruf bereits gewechselt, weil sie glauben, er habe keine Zukunft.",
+      "ru": "Многие коллеги помоложе уже сменили профессию, потому что считают, что у неё нет будущего."
+     }
+    ],
+    [
+     {
+      "de": "Elena gibt trotzdem nicht auf: Sie lässt die Maschine die technischen Passagen vorübersetzen und nutzt die gewonnene Zeit für die schwierigen Stellen.",
+      "ru": "И всё же Елена не сдаётся: черновой перевод технических мест она поручает машине, а выигранное время тратит на трудные отрывки."
+     },
+     {
+      "de": "«Übersetzen heißt nicht, Wörter zu ersetzen», sagt sie. «Übersetzen heißt, sich zu entscheiden.»",
+      "ru": "«Переводить — это не заменять слова, — говорит она. — Переводить — значит делать выбор»."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "О чём сегодня просят Елену некоторые издательства?",
+     "opts": [
+      "Дорабатывать машинный перевод",
+      "Переводить больше книг",
+      "Писать свои романы"
+     ]
+    },
+    {
+     "q": "Чего, по её словам, не умеет машина?",
+     "opts": [
+      "Передавать оттенки",
+      "Передавать смысл",
+      "Переводить с русского"
+     ]
+    },
+    {
+     "q": "Почему многие молодые коллеги сменили профессию?",
+     "opts": [
+      "Считают, что у неё нет будущего",
+      "Нашли работу получше в издательстве",
+      "Уехали за границу"
+     ]
+    },
+    {
+     "q": "Как Елена использует машину?",
+     "opts": [
+      "Для чернового перевода технических мест",
+      "Для всего текста целиком",
+      "Никак не использует"
+     ]
+    }
+   ],
+   "gloss": {
+    "jahren": {
+     "l": "das Jahr",
+     "ru": "год",
+     "f": "vor drei Jahren — три года назад"
+    },
+    "übersetzt": {
+     "l": "übersetzen",
+     "ru": "переводить",
+     "f": "переводит; переведённый"
+    },
+    "elena": {
+     "ru": "Елена (имя)"
+    },
+    "romane": {
+     "l": "der Roman",
+     "ru": "роман",
+     "f": "мн. ч."
+    },
+    "russischen": {
+     "l": "das Russische",
+     "ru": "русский язык",
+     "f": "aus dem Russischen — с русского"
+    },
+    "glaubte": {
+     "l": "glauben",
+     "ru": "верить, думать",
+     "f": "думала"
+    },
+    "maschine": {
+     "l": "die Maschine",
+     "ru": "машина, аппарат"
+    },
+    "werde": {
+     "l": "werden",
+     "ru": "становиться; будущее время",
+     "f": "Konjunktiv I: (что) будет"
+    },
+    "je": {
+     "ru": "когда-либо; чем (je … desto)"
+    },
+    "bitten": {
+     "ru": "просить"
+    },
+    "manche": {
+     "l": "mancher",
+     "ru": "некоторые"
+    },
+    "verlage": {
+     "l": "der Verlag",
+     "ru": "издательство",
+     "f": "мн. ч."
+    },
+    "texte": {
+     "l": "der Text",
+     "ru": "текст",
+     "f": "мн. ч."
+    },
+    "überarbeiten": {
+     "ru": "перерабатывать, дорабатывать"
+    },
+    "bereits": {
+     "ru": "уже"
+    },
+    "ki": {
+     "l": "die KI",
+     "ru": "ИИ",
+     "f": "künstliche Intelligenz"
+    },
+    "wurden": {
+     "l": "werden",
+     "ru": "становиться; (пассив)",
+     "f": "wurden ersetzt — были заменены"
+    },
+    "ergebnis": {
+     "l": "das Ergebnis",
+     "ru": "результат"
+    },
+    "korrekt": {
+     "ru": "правильный"
+    },
+    "flach": {
+     "ru": "плоский"
+    },
+    "erklärt": {
+     "l": "erklären",
+     "ru": "объяснять",
+     "f": "объясняет"
+    },
+    "sinn": {
+     "l": "der Sinn",
+     "ru": "смысл"
+    },
+    "nuancen": {
+     "l": "die Nuance",
+     "ru": "нюанс, оттенок",
+     "f": "мн. ч."
+    },
+    "wortspiel": {
+     "l": "das Wortspiel",
+     "ru": "игра слов"
+    },
+    "ironischer": {
+     "l": "ironisch",
+     "ru": "ироничный"
+    },
+    "ton": {
+     "l": "der Ton",
+     "ru": "тон"
+    },
+    "regionale": {
+     "l": "regional",
+     "ru": "региональный, местный"
+    },
+    "redewendung": {
+     "l": "die Redewendung",
+     "ru": "оборот речи, выражение"
+    },
+    "genau": {
+     "ru": "точно",
+     "f": "genau dort — именно там"
+    },
+    "zeige": {
+     "l": "sich zeigen",
+     "ru": "показываться",
+     "f": "Konjunktiv I: (там) видна"
+    },
+    "unterschied": {
+     "l": "der Unterschied",
+     "ru": "разница"
+    },
+    "meint": {
+     "l": "meinen",
+     "ru": "считать, иметь в виду",
+     "f": "считает"
+    },
+    "problem": {
+     "l": "das Problem",
+     "ru": "проблема"
+    },
+    "finanziell": {
+     "ru": "финансовый"
+    },
+    "lektorat": {
+     "l": "das Lektorat",
+     "ru": "редактура"
+    },
+    "bekommt": {
+     "l": "bekommen",
+     "ru": "получать",
+     "f": "получает"
+    },
+    "hälfte": {
+     "l": "die Hälfte",
+     "ru": "половина"
+    },
+    "dessen": {
+     "ru": "того",
+     "f": "die Hälfte dessen, was… — половина того, что…"
+    },
+    "früher": {
+     "ru": "раньше"
+    },
+    "übersetzung": {
+     "l": "die Übersetzung",
+     "ru": "перевод"
+    },
+    "verdiente": {
+     "l": "verdienen",
+     "ru": "зарабатывать",
+     "f": "зарабатывала"
+    },
+    "jüngere": {
+     "l": "jung",
+     "ru": "более молодой",
+     "f": "сравнительная степень"
+    },
+    "kolleginnen": {
+     "l": "die Kollegin",
+     "ru": "коллега (ж. р.)",
+     "f": "мн. ч."
+    },
+    "kollegen": {
+     "l": "der Kollege",
+     "ru": "коллега",
+     "f": "мн. ч."
+    },
+    "beruf": {
+     "l": "der Beruf",
+     "ru": "профессия"
+    },
+    "gewechselt": {
+     "l": "wechseln",
+     "ru": "менять",
+     "f": "haben gewechselt — сменили"
+    },
+    "glauben": {
+     "ru": "верить; думать"
+    },
+    "zukunft": {
+     "l": "die Zukunft",
+     "ru": "будущее"
+    },
+    "lässt": {
+     "l": "lassen",
+     "ru": "поручать; позволять",
+     "f": "lässt … vorübersetzen — поручает перевести начерно"
+    },
+    "technischen": {
+     "l": "technisch",
+     "ru": "технический"
+    },
+    "passagen": {
+     "l": "die Passage",
+     "ru": "отрывок",
+     "f": "мн. ч."
+    },
+    "vorübersetzen": {
+     "ru": "перевести начерно"
+    },
+    "nutzt": {
+     "l": "nutzen",
+     "ru": "использовать",
+     "f": "использует"
+    },
+    "gewonnene": {
+     "l": "gewinnen",
+     "ru": "выигранный",
+     "f": "die gewonnene Zeit — выигранное время"
+    },
+    "zeit": {
+     "l": "die Zeit",
+     "ru": "время"
+    },
+    "schwierigen": {
+     "l": "schwierig",
+     "ru": "трудный"
+    },
+    "stellen": {
+     "ru": "ставить"
+    },
+    "übersetzen": {
+     "ru": "переводить (письменно)"
+    },
+    "wörter": {
+     "l": "das Wort",
+     "ru": "слово",
+     "f": "мн. ч."
+    },
+    "ersetzen": {
+     "ru": "заменять"
+    },
+    "entscheiden": {
+     "ru": "решать (принимать решение)"
+    }
+   }
+  },
+  {
+   "id": "text/c1-03-burnout",
+   "title": "Когда тело говорит «хватит»",
+   "titleDe": "Wenn der Körper Nein sagt",
+   "emoji": "🔥",
+   "after": "c1/116-burnout",
+   "paragraphs": [
+    [
+     {
+      "de": "Jahrelang war Valentin derjenige, den die Kollegen halb bewundernd, halb spöttisch den Workaholic des Büros nannten.",
+      "ru": "Годами Валентин был тем, кого коллеги — то ли с восхищением, то ли с насмешкой — называли главным трудоголиком офиса."
+     },
+     {
+      "de": "Er beantwortete E-Mails noch um Mitternacht und hatte seit zwei Jahren keinen einzigen Urlaubstag genommen.",
+      "ru": "Он отвечал на письма даже в полночь и два года не брал ни одного дня отпуска."
+     }
+    ],
+    [
+     {
+      "de": "Das erste Warnsignal war die Schlaflosigkeit; dann kamen Kopfschmerzen, Gereiztheit und das Gefühl, es nicht mehr zu schaffen.",
+      "ru": "Первым тревожным сигналом стала бессонница; потом пришли головные боли, раздражительность и чувство, что больше не справляешься."
+     },
+     {
+      "de": "An einem Montagmorgen brach er vor dem Computer ohne erkennbaren Grund in Tränen aus.",
+      "ru": "Однажды в понедельник утром он без видимой причины расплакался перед компьютером."
+     }
+    ],
+    [
+     {
+      "de": "Die Ärztin stellte ein Burnout fest und schrieb ihn für drei Monate krank.",
+      "ru": "Врач диагностировала выгорание и выписала ему больничный на три месяца."
+     },
+     {
+      "de": "«Am Anfang hatte ich ein schlechtes Gewissen, weil ich dachte, ohne mich würde das Büro zusammenbrechen», gibt er zu. «Aber es lief wunderbar weiter.»",
+      "ru": "«Сначала меня мучила совесть: я думал, что без меня офис развалится, — признаётся он. — А всё прекрасно работало дальше»."
+     }
+    ],
+    [
+     {
+      "de": "Heute arbeitet Valentin vier Tage pro Woche, und den Freitag verbringt er mit seiner Familie in den Bergen.",
+      "ru": "Сегодня Валентин работает четыре дня в неделю, а пятницу проводит с семьёй в горах."
+     },
+     {
+      "de": "«Ich habe gelernt, Grenzen zu setzen und Nein zu sagen», sagt er. «Je weniger ich arbeite, desto mehr lebe ich.»",
+      "ru": "«Я научился ставить границы и говорить «нет», — говорит он. — Чем меньше я работаю, тем больше живу»."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Как коллеги называли Валентина?",
+     "opts": [
+      "Трудоголиком",
+      "Лентяем",
+      "Начальником"
+     ]
+    },
+    {
+     "q": "Что стало первым тревожным сигналом?",
+     "opts": [
+      "Бессонница",
+      "Ссора с начальником",
+      "Боль в спине"
+     ]
+    },
+    {
+     "q": "Чего он боялся, когда ушёл на больничный?",
+     "opts": [
+      "Что без него офис развалится",
+      "Что его уволят",
+      "Что не выздоровеет"
+     ]
+    },
+    {
+     "q": "Как он живёт сегодня?",
+     "opts": [
+      "Работает четыре дня в неделю",
+      "Сменил профессию",
+      "Совсем не работает"
+     ]
+    }
+   ],
+   "gloss": {
+    "jahrelang": {
+     "ru": "годами"
+    },
+    "valentin": {
+     "ru": "Валентин (имя)"
+    },
+    "derjenige": {
+     "l": "derjenige",
+     "ru": "тот (самый)",
+     "f": "derjenige, den… — тот, кого…"
+    },
+    "kollegen": {
+     "l": "der Kollege",
+     "ru": "коллега",
+     "f": "мн. ч."
+    },
+    "bewundernd": {
+     "l": "bewundern",
+     "ru": "восхищённо"
+    },
+    "spöttisch": {
+     "ru": "насмешливо"
+    },
+    "workaholic": {
+     "l": "der Workaholic",
+     "ru": "трудоголик"
+    },
+    "des": {
+     "l": "der",
+     "ru": "артикль Genitiv"
+    },
+    "büros": {
+     "l": "das Büro",
+     "ru": "офис",
+     "f": "Genitiv: des Büros"
+    },
+    "nannten": {
+     "l": "nennen",
+     "ru": "называть",
+     "f": "называли"
+    },
+    "beantwortete": {
+     "l": "beantworten",
+     "ru": "отвечать (на)",
+     "f": "отвечал"
+    },
+    "e": {
+     "ru": "буква E"
+    },
+    "mails": {
+     "l": "die E-Mail",
+     "ru": "электронное письмо",
+     "f": "мн. ч."
+    },
+    "mitternacht": {
+     "l": "die Mitternacht",
+     "ru": "полночь"
+    },
+    "jahren": {
+     "l": "das Jahr",
+     "ru": "год",
+     "f": "vor drei Jahren — три года назад"
+    },
+    "einzigen": {
+     "l": "einzig",
+     "ru": "единственный",
+     "f": "keinen einzigen — ни одного"
+    },
+    "urlaubstag": {
+     "l": "der Urlaubstag",
+     "ru": "день отпуска"
+    },
+    "genommen": {
+     "l": "nehmen",
+     "ru": "брать",
+     "f": "hatte genommen — брал"
+    },
+    "erste": {
+     "ru": "первый"
+    },
+    "warnsignal": {
+     "l": "das Warnsignal",
+     "ru": "тревожный сигнал"
+    },
+    "schlaflosigkeit": {
+     "l": "die Schlaflosigkeit",
+     "ru": "бессонница"
+    },
+    "kamen": {
+     "l": "kommen",
+     "ru": "приходить",
+     "f": "пришли"
+    },
+    "kopfschmerzen": {
+     "l": "die Kopfschmerzen",
+     "ru": "головная боль (мн. ч.)"
+    },
+    "gereiztheit": {
+     "l": "die Gereiztheit",
+     "ru": "раздражительность"
+    },
+    "gefühl": {
+     "l": "das Gefühl",
+     "ru": "чувство"
+    },
+    "mehr": {
+     "ru": "больше"
+    },
+    "schaffen": {
+     "l": "es schaffen",
+     "ru": "справиться"
+    },
+    "montagmorgen": {
+     "l": "der Montagmorgen",
+     "ru": "утро понедельника"
+    },
+    "brach": {
+     "l": "brechen",
+     "ru": "ломать; разразиться",
+     "f": "brach in Tränen aus — расплакался"
+    },
+    "computer": {
+     "l": "der Computer",
+     "ru": "компьютер"
+    },
+    "erkennbaren": {
+     "l": "erkennbar",
+     "ru": "видимый, заметный"
+    },
+    "grund": {
+     "l": "der Grund",
+     "ru": "причина"
+    },
+    "tränen": {
+     "l": "die Träne",
+     "ru": "слеза",
+     "f": "мн. ч."
+    },
+    "stellte": {
+     "l": "stellen",
+     "ru": "ставить",
+     "f": "stellte … fest — установила, диагностировала"
+    },
+    "burnout": {
+     "l": "der Burnout",
+     "ru": "выгорание"
+    },
+    "fest": {
+     "l": "festsitzen",
+     "ru": "застрять",
+     "f": "saßen fest — застряли"
+    },
+    "schrieb": {
+     "l": "schreiben",
+     "ru": "писать",
+     "f": "Präteritum: написала"
+    },
+    "ihn": {
+     "ru": "его (вин. п., м. р.)"
+    },
+    "monate": {
+     "l": "der Monat",
+     "ru": "месяц",
+     "f": "мн. ч."
+    },
+    "krank": {
+     "ru": "больной"
+    },
+    "schlechtes": {
+     "l": "schlecht",
+     "ru": "плохой",
+     "f": "schlechtes Wetter — плохая погода"
+    },
+    "gewissen": {
+     "l": "das Gewissen",
+     "ru": "совесть"
+    },
+    "dachte": {
+     "l": "denken",
+     "ru": "думать",
+     "f": "думал"
+    },
+    "zusammenbrechen": {
+     "ru": "сломаться, рухнуть"
+    },
+    "lief": {
+     "l": "laufen",
+     "ru": "бежать; идти (о делах)",
+     "f": "es lief weiter — всё шло дальше"
+    },
+    "weiter": {
+     "ru": "дальше, по-прежнему"
+    },
+    "verbringt": {
+     "l": "verbringen",
+     "ru": "проводить (время)",
+     "f": "проводит"
+    },
+    "seiner": {
+     "l": "sein",
+     "ru": "его",
+     "f": "Dativ ж. р.: mit seiner Familie"
+    },
+    "bergen": {
+     "ru": "спасать, извлекать"
+    },
+    "gelernt": {
+     "l": "lernen",
+     "ru": "учить, выучить",
+     "f": "hatte gelernt — выучила (раньше)"
+    },
+    "grenzen": {
+     "l": "die Grenze",
+     "ru": "граница",
+     "f": "Grenzen setzen — ставить границы"
+    },
+    "setzen": {
+     "l": "sich setzen",
+     "ru": "садиться",
+     "f": "setzen Sie sich — садитесь"
+    },
+    "je": {
+     "ru": "когда-либо; чем (je … desto)"
+    },
+    "weniger": {
+     "l": "wenig",
+     "ru": "меньше"
+    },
+    "arbeite": {
+     "l": "arbeiten",
+     "ru": "работать"
+    },
+    "desto": {
+     "ru": "тем (je … desto — чем … тем)"
+    },
+    "lebe": {
+     "l": "leben",
+     "ru": "жить"
+    }
+   }
+  },
+  {
+   "id": "text/c1-04-t-shirt",
+   "title": "Футболка за пять евро",
+   "titleDe": "Ein T-Shirt für fünf Euro",
+   "emoji": "👕",
+   "after": "c1/119-mode",
+   "paragraphs": [
+    [
+     {
+      "de": "Ein T-Shirt für fünf Euro scheint ein Schnäppchen zu sein, doch irgendjemand zahlt irgendwo den wahren Preis.",
+      "ru": "Футболка за пять евро кажется удачной покупкой, но кто-то где-то платит за неё настоящую цену."
+     },
+     {
+      "de": "Die Wegwerfmode hat unser Kaufverhalten verändert: Neue Kollektionen erscheinen nicht mehr zweimal im Jahr, sondern jede Woche.",
+      "ru": "Одноразовая мода изменила то, как мы покупаем: новые коллекции выходят уже не дважды в год, а каждую неделю."
+     }
+    ],
+    [
+     {
+      "de": "Zunächst sind da die menschlichen Kosten: In den Textilfabriken Asiens arbeiten viele Näherinnen zwölf Stunden am Tag für einen Hungerlohn.",
+      "ru": "Прежде всего, есть цена человеческая: на текстильных фабриках Азии многие швеи работают по двенадцать часов в день за нищенскую плату."
+     },
+     {
+      "de": "Außerdem gehört die Modeindustrie zu den umweltschädlichsten Branchen der Welt, und ein Großteil der Kleidung landet nach wenigen Wochen im Müll.",
+      "ru": "Кроме того, индустрия моды — одна из самых вредных для природы, и большая часть одежды через несколько недель оказывается в мусоре."
+     }
+    ],
+    [
+     {
+      "de": "Andererseits kann sich nicht jeder nachhaltige Mode leisten, die oft dreimal so viel kostet.",
+      "ru": "С другой стороны, не каждый может позволить себе экологичную одежду, которая часто стоит втрое дороже."
+     },
+     {
+      "de": "Es wäre ungerecht, nur denen die Schuld zu geben, die billig einkaufen: Verantwortung tragen sowohl die Kunden als auch die Unternehmen.",
+      "ru": "Было бы несправедливо винить только тех, кто покупает дёшево: ответственность несут и покупатели, и компании."
+     }
+    ],
+    [
+     {
+      "de": "Meiner Meinung nach liegt die Lösung nicht darin, besser zu kaufen, sondern weniger: Eine gute gebrauchte Jacke ist mehr wert als zehn neue Teile.",
+      "ru": "По-моему, решение не в том, чтобы покупать лучше, а в том, чтобы покупать меньше: хорошая подержанная куртка стоит больше десяти новых вещей."
+     },
+     {
+      "de": "Außerdem fände ich es richtig, wenn Modemarken gesetzlich verpflichtet würden, ihre gesamte Lieferkette offenzulegen.",
+      "ru": "А ещё я считал бы правильным, если бы модные бренды по закону были обязаны раскрывать всю цепочку поставок."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Как часто выходят новые коллекции в одноразовой моде?",
+     "opts": [
+      "Каждую неделю",
+      "Раз в год",
+      "Раз в пять лет"
+     ]
+    },
+    {
+     "q": "Какую «человеческую цену» называет автор?",
+     "opts": [
+      "Тяжёлый труд швей за гроши",
+      "Болезни покупателей",
+      "Закрытие магазинов"
+     ]
+    },
+    {
+     "q": "Почему автор не хочет винить только покупателей?",
+     "opts": [
+      "Не все могут позволить себе дорогую одежду",
+      "Они не знают о проблеме",
+      "Им нравится мода"
+     ]
+    },
+    {
+     "q": "Какое решение предлагает автор?",
+     "opts": [
+      "Покупать меньше",
+      "Покупать только новое",
+      "Шить одежду самим"
+     ]
+    }
+   ],
+   "gloss": {
+    "t": {
+     "ru": "буква T"
+    },
+    "shirt": {
+     "l": "das T-Shirt",
+     "ru": "футболка"
+    },
+    "scheint": {
+     "l": "scheinen",
+     "ru": "казаться",
+     "f": "scheint … zu sein — кажется"
+    },
+    "schnäppchen": {
+     "l": "das Schnäppchen",
+     "ru": "выгодная покупка"
+    },
+    "irgendjemand": {
+     "ru": "кто-то"
+    },
+    "zahlt": {
+     "l": "zahlen",
+     "ru": "платить",
+     "f": "платит"
+    },
+    "irgendwo": {
+     "ru": "где-то"
+    },
+    "wahren": {
+     "l": "wahr",
+     "ru": "настоящий, истинный"
+    },
+    "preis": {
+     "l": "der Preis",
+     "ru": "цена"
+    },
+    "wegwerfmode": {
+     "l": "die Wegwerfmode",
+     "ru": "быстрая (одноразовая) мода"
+    },
+    "unser": {
+     "ru": "наш"
+    },
+    "kaufverhalten": {
+     "l": "das Kaufverhalten",
+     "ru": "покупательское поведение"
+    },
+    "verändert": {
+     "l": "verändern",
+     "ru": "изменять",
+     "f": "hat verändert — изменила"
+    },
+    "kollektionen": {
+     "l": "die Kollektion",
+     "ru": "коллекция",
+     "f": "мн. ч."
+    },
+    "erscheinen": {
+     "ru": "выходить (о книге)"
+    },
+    "mehr": {
+     "ru": "больше"
+    },
+    "zweimal": {
+     "ru": "дважды"
+    },
+    "jede": {
+     "l": "jeder",
+     "ru": "каждый",
+     "f": "jede Woche — каждую неделю"
+    },
+    "zunächst": {
+     "ru": "прежде всего, сначала"
+    },
+    "menschlichen": {
+     "l": "menschlich",
+     "ru": "человеческий"
+    },
+    "kosten": {
+     "ru": "стоить"
+    },
+    "textilfabriken": {
+     "l": "die Textilfabrik",
+     "ru": "текстильная фабрика",
+     "f": "мн. ч."
+    },
+    "asiens": {
+     "l": "Asien",
+     "ru": "Азия",
+     "f": "Genitiv: Asiens"
+    },
+    "näherinnen": {
+     "l": "die Näherin",
+     "ru": "швея",
+     "f": "мн. ч."
+    },
+    "hungerlohn": {
+     "l": "der Hungerlohn",
+     "ru": "нищенская зарплата"
+    },
+    "außerdem": {
+     "ru": "кроме того"
+    },
+    "gehört": {
+     "l": "gehören zu",
+     "ru": "относиться (к)",
+     "f": "gehört zu — относится к"
+    },
+    "modeindustrie": {
+     "l": "die Modeindustrie",
+     "ru": "индустрия моды"
+    },
+    "umweltschädlichsten": {
+     "l": "umweltschädlich",
+     "ru": "самый вредный для природы",
+     "f": "превосходная степень"
+    },
+    "branchen": {
+     "l": "die Branche",
+     "ru": "отрасль",
+     "f": "мн. ч."
+    },
+    "großteil": {
+     "l": "der Großteil",
+     "ru": "большая часть"
+    },
+    "landet": {
+     "l": "landen",
+     "ru": "оказаться, приземлиться",
+     "f": "landet im Müll — оказывается в мусоре"
+    },
+    "wenigen": {
+     "l": "wenige",
+     "ru": "немногие",
+     "f": "nach wenigen Wochen — через несколько недель"
+    },
+    "müll": {
+     "l": "der Müll",
+     "ru": "мусор"
+    },
+    "andererseits": {
+     "ru": "с другой стороны"
+    },
+    "jeder": {
+     "ru": "каждый"
+    },
+    "nachhaltige": {
+     "l": "nachhaltig",
+     "ru": "экологичный, устойчивый"
+    },
+    "mode": {
+     "l": "die Mode",
+     "ru": "мода"
+    },
+    "leisten": {
+     "l": "sich leisten",
+     "ru": "позволить себе"
+    },
+    "ungerecht": {
+     "ru": "несправедливый"
+    },
+    "denen": {
+     "ru": "тем",
+     "f": "denen, die… — тем, кто…"
+    },
+    "schuld": {
+     "l": "die Schuld",
+     "ru": "вина",
+     "f": "die Schuld geben — винить"
+    },
+    "einkaufen": {
+     "ru": "делать покупки"
+    },
+    "verantwortung": {
+     "l": "die Verantwortung",
+     "ru": "ответственность"
+    },
+    "tragen": {
+     "ru": "носить; нести"
+    },
+    "sowohl": {
+     "ru": "как … так и",
+     "f": "sowohl … als auch — и … и"
+    },
+    "kunden": {
+     "l": "der Kunde",
+     "ru": "клиент, покупатель",
+     "f": "мн. ч."
+    },
+    "unternehmen": {
+     "l": "das Unternehmen",
+     "ru": "предприятие, компания"
+    },
+    "meinung": {
+     "l": "die Meinung",
+     "ru": "мнение"
+    },
+    "lösung": {
+     "l": "die Lösung",
+     "ru": "решение"
+    },
+    "darin": {
+     "ru": "в этом",
+     "f": "liegt darin, … zu — состоит в том, чтобы"
+    },
+    "weniger": {
+     "l": "wenig",
+     "ru": "меньше"
+    },
+    "gebrauchte": {
+     "l": "gebraucht",
+     "ru": "подержанный"
+    },
+    "wert": {
+     "l": "wert sein",
+     "ru": "стоящий",
+     "f": "mehr wert als — стоит больше, чем"
+    },
+    "teile": {
+     "l": "das Teil",
+     "ru": "вещь, часть",
+     "f": "мн. ч."
+    },
+    "fände": {
+     "l": "finden",
+     "ru": "находить, считать",
+     "f": "Konjunktiv II: я бы счёл"
+    },
+    "modemarken": {
+     "l": "die Modemarke",
+     "ru": "модный бренд",
+     "f": "мн. ч."
+    },
+    "gesetzlich": {
+     "ru": "по закону"
+    },
+    "verpflichtet": {
+     "l": "verpflichten",
+     "ru": "обязанный",
+     "f": "verpflichtet würden — были бы обязаны"
+    },
+    "würden": {
+     "l": "werden",
+     "ru": "бы (Konjunktiv II)"
+    },
+    "gesamte": {
+     "l": "gesamt",
+     "ru": "весь, целый"
+    },
+    "lieferkette": {
+     "l": "die Lieferkette",
+     "ru": "цепочка поставок"
+    },
+    "offenzulegen": {
+     "l": "offenlegen",
+     "ru": "раскрыть",
+     "f": "zu-инфинитив"
+    }
+   }
+  }
+ ]
+}

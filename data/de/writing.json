@@ -867,6 +867,320 @@
           ]
         }
       ]
+    },
+    {
+      "id": "write/c1-01-kommentar",
+      "level": "C1",
+      "after": "c1/100-presse",
+      "emoji": "📰",
+      "title": "Колонка в газету",
+      "task": "Напиши комментарий для газеты на тему «Sollte der Tourismus in historischen Städten begrenzt werden?». Начни с яркого примера, приведи доводы, ответь на возражения и закончи сильным выводом. Используй номинальный стиль (die Zunahme, die Begrenzung…) и Konjunktiv II.",
+      "plan": [
+        "Заголовок и яркое начало (пример, цифра, вопрос)",
+        "Твоя позиция",
+        "Два-три довода с примерами",
+        "Возражение и твой ответ на него",
+        "Вывод и призыв"
+      ],
+      "phrases": [
+        {
+          "de": "Man muss nur einmal durch die Altstadt gehen, um zu sehen, dass…",
+          "ru": "Достаточно один раз пройтись по старому городу, чтобы увидеть, что…"
+        },
+        {
+          "de": "Man könnte einwenden, dass…; dennoch…",
+          "ru": "Можно возразить, что…; и всё же…"
+        },
+        {
+          "de": "Es geht nicht um…, sondern um…",
+          "ru": "Речь не о…, а о…"
+        },
+        {
+          "de": "Es ist höchste Zeit, dass die Politik…",
+          "ru": "Давно пора, чтобы политики…"
+        }
+      ],
+      "words": [
+        220,
+        350
+      ],
+      "check": [
+        {
+          "label": "Номинальный стиль: die Zunahme, die Begrenzung, die Einführung",
+          "any": [
+            "zunahme",
+            "begrenzung",
+            "einfuhrung",
+            "ruckgang",
+            "verringerung",
+            "anstieg"
+          ]
+        },
+        {
+          "label": "Возражение: man konnte einwenden, dennoch, zwar … aber",
+          "any": [
+            "einwenden",
+            "dennoch",
+            "zwar",
+            "trotzdem",
+            "allerdings"
+          ]
+        },
+        {
+          "label": "Konjunktiv II: ware, sollte, konnte, wurde",
+          "any": [
+            "ware",
+            "waren",
+            "sollte",
+            "sollten",
+            "konnte",
+            "konnten",
+            "wurde",
+            "wurden"
+          ]
+        },
+        {
+          "label": "Вывод: alles in allem, letztlich, es ist hochste zeit",
+          "any": [
+            "alles in allem",
+            "letztlich",
+            "hochste zeit",
+            "zusammenfassend",
+            "abschliessend"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/c1-02-beschwerde",
+      "level": "C1",
+      "after": "c1/103-buerokratie",
+      "emoji": "📨",
+      "title": "Официальная жалоба",
+      "task": "Напиши официальную жалобу в ведомство, страховую или авиакомпанию: опиши, что случилось, по пунктам, сошлись на свои права, потребуй конкретного решения и назначь срок.",
+      "plan": [
+        "Официальное обращение, номер дела или заявки",
+        "Хронология: что и когда произошло",
+        "Почему это нарушение",
+        "Что именно ты требуешь и в какой срок",
+        "Что сделаешь, если ответа не будет; прощание"
+      ],
+      "phrases": [
+        {
+          "de": "Sehr geehrte Damen und Herren, hiermit möchte ich mich über … beschweren.",
+          "ru": "Уважаемые дамы и господа, настоящим хочу пожаловаться на…"
+        },
+        {
+          "de": "Am 3. März habe ich den Antrag Nr. … gestellt.",
+          "ru": "3 марта я подал заявление № …"
+        },
+        {
+          "de": "Da die Frist bereits abgelaufen ist, fordere ich Sie auf, …",
+          "ru": "Поскольку срок уже истёк, требую…"
+        },
+        {
+          "de": "Sollte ich bis zum … keine Antwort erhalten, sehe ich mich gezwungen, …",
+          "ru": "Если до … я не получу ответа, буду вынужден…"
+        }
+      ],
+      "words": [
+        180,
+        300
+      ],
+      "check": [
+        {
+          "label": "Официальное начало: sehr geehrte, hiermit",
+          "any": [
+            "sehr geehrte",
+            "hiermit"
+          ]
+        },
+        {
+          "label": "Причина: da, zumal, aufgrund",
+          "any": [
+            "da",
+            "zumal",
+            "aufgrund",
+            "infolge",
+            "weil"
+          ]
+        },
+        {
+          "label": "Условие без wenn: sollte ich…, falls",
+          "any": [
+            "sollte",
+            "falls",
+            "sofern"
+          ]
+        },
+        {
+          "label": "Требование: fordere, bitte ich sie, erwarte",
+          "any": [
+            "fordere",
+            "bitte ich sie",
+            "erwarte",
+            "verlange"
+          ]
+        },
+        {
+          "label": "Прощание: mit freundlichen grussen",
+          "any": [
+            "mit freundlichen grussen",
+            "hochachtungsvoll"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/c1-03-eroerterung",
+      "level": "C1",
+      "after": "c1/120-bioethik",
+      "emoji": "🧬",
+      "title": "Аргументированное эссе",
+      "task": "Напиши эссе (Erörterung) на тему «Sollte jeder Mensch selbst entscheiden dürfen, wann eine Behandlung endet?» Покажи разные позиции, взвесь их и сформулируй взвешенную собственную точку зрения.",
+      "plan": [
+        "Введение: почему вопрос стоит остро",
+        "Доводы за право решать самому",
+        "Доводы против и опасения",
+        "Твоя позиция с оговорками",
+        "Вывод"
+      ],
+      "phrases": [
+        {
+          "de": "Kaum eine Frage spaltet die Gesellschaft so sehr wie…",
+          "ru": "Едва ли какой-то вопрос так раскалывает общество, как…"
+        },
+        {
+          "de": "Befürworter argumentieren, dass…",
+          "ru": "Сторонники утверждают, что…"
+        },
+        {
+          "de": "Zwar ist es richtig, dass…, doch…",
+          "ru": "Правда, верно, что…, но…"
+        },
+        {
+          "de": "Je … desto …",
+          "ru": "Чем …, тем …"
+        }
+      ],
+      "words": [
+        250,
+        400
+      ],
+      "check": [
+        {
+          "label": "Позиции: befurworter, gegner, kritiker",
+          "any": [
+            "befurworter",
+            "gegner",
+            "kritiker",
+            "einerseits",
+            "andererseits"
+          ]
+        },
+        {
+          "label": "Уступка: zwar … doch, obwohl, auch wenn",
+          "any": [
+            "zwar",
+            "obwohl",
+            "auch wenn",
+            "obgleich",
+            "trotz"
+          ]
+        },
+        {
+          "label": "Je … desto / umso",
+          "any": [
+            "desto",
+            "umso"
+          ]
+        },
+        {
+          "label": "Вывод: alles in allem, letztlich, meines erachtens",
+          "any": [
+            "alles in allem",
+            "letztlich",
+            "meines erachtens",
+            "zusammenfassend",
+            "abschliessend"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/c1-04-festrede",
+      "level": "C1",
+      "after": "c1/122-reden",
+      "emoji": "🎤",
+      "title": "Торжественная речь",
+      "task": "Напиши речь, которую ты произнесёшь на выпускном, свадьбе друга или юбилее компании. Обратись к слушателям, расскажи забавную историю, скажи что-то личное и закончи тостом или пожеланием.",
+      "plan": [
+        "Обращение к гостям и благодарность",
+        "Кто ты и почему говоришь",
+        "Забавная или трогательная история",
+        "Главная мысль",
+        "Пожелание или тост"
+      ],
+      "phrases": [
+        {
+          "de": "Liebe Gäste, lassen Sie mich mit einer kleinen Geschichte beginnen.",
+          "ru": "Дорогие гости, позвольте начать с маленькой истории."
+        },
+        {
+          "de": "Ich werde nie den Tag vergessen, an dem…",
+          "ru": "Никогда не забуду тот день, когда…"
+        },
+        {
+          "de": "Wenn ich eins gelernt habe, dann dass…",
+          "ru": "Если я чему-то научился, так это тому, что…"
+        },
+        {
+          "de": "Erheben wir die Gläser auf…!",
+          "ru": "Поднимем бокалы за…!"
+        }
+      ],
+      "words": [
+        180,
+        300
+      ],
+      "check": [
+        {
+          "label": "Обращение к залу: liebe gaste, meine damen und herren",
+          "any": [
+            "liebe",
+            "lieber",
+            "meine damen und herren"
+          ]
+        },
+        {
+          "label": "Lassen: lassen sie mich, lasst uns",
+          "any": [
+            "lassen sie mich",
+            "lasst uns",
+            "lass uns",
+            "lassen sie uns"
+          ]
+        },
+        {
+          "label": "История: ich erinnere mich, nie vergessen, damals",
+          "any": [
+            "erinnere mich",
+            "vergessen",
+            "damals",
+            "einmal"
+          ]
+        },
+        {
+          "label": "Тост и пожелание: erheben wir die glaser, ich wunsche, prost",
+          "any": [
+            "glaser",
+            "wunsche",
+            "prost",
+            "zum wohl",
+            "auf euch"
+          ]
+        }
+      ]
     }
   ]
 }
