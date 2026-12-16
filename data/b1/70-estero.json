@@ -1,0 +1,64 @@
+{
+  "id": "b1/70-estero",
+  "title": "Жизнь за границей",
+  "titleIt": "Vivere all'estero",
+  "emoji": "✈️",
+  "talk": {"role": "Ирина, русская, которая уже десять лет живёт в Турине", "scene": "Ты думаешь о переезде в Италию, и Ирина рассказывает о своём опыте.", "tasks": ["спроси о бюрократии: permesso, codice fiscale, residenza", "расскажи, чего боишься: Non conosco nessuno… / Ho paura di …", "спроси совета: Hai qualche consiglio? C'è qualcuno che …?"]},
+  "grammar": {
+    "title": "Qualcuno, nessuno, qualche, ogni",
+    "text": [
+      "qualcuno — «кто-то», qualcosa — «что-то», nessuno — «никто», niente / nulla — «ничего». Если они стоят после глагола, перед глаголом нужно non: Non conosco nessuno. Если впереди — без non: Nessuno mi ha aiutato.",
+      "qualche + существительное в единственном числе, но значит «несколько»: qualche amico. alcuni / alcune + множественное: alcuni amici. ogni + ед. ч. — «каждый»: ogni giorno; ognuno — «каждый человек».",
+      "qualsiasi / qualunque — «любой»: Chiamami a qualsiasi ora. tutto, tutti — с артиклем: tutti i giorni, tutta la notte."
+    ],
+    "table": {
+      "head": ["Слово", "Значение", "Пример"],
+      "rows": [
+        ["qualcuno", "кто-то", "Qualcuno parla russo?"],
+        ["nessuno", "никто", "Non conosco nessuno."],
+        ["qualche (ед. ч.)", "несколько", "Ho qualche amico qui."],
+        ["alcuni / alcune", "несколько", "Alcuni colleghi sono stranieri."],
+        ["ogni / ognuno", "каждый", "Ognuno ha la sua storia."],
+        ["qualsiasi", "любой", "Chiamami a qualsiasi ora."]
+      ]
+    },
+    "drills": [
+      {"q": "Ho ___ amico italiano.", "a": "qualche", "opts": ["qualche", "alcuni", "nessuno", "qualcuno"], "ru": "У меня есть несколько друзей-итальянцев.", "hint": "+ ед. ч., смысл «несколько»"},
+      {"q": "All'inizio non conoscevo ___.", "a": "nessuno", "opts": ["nessuno", "qualcuno", "qualche", "ognuno"], "ru": "Сначала я никого не знал.", "hint": "non … «никого»"},
+      {"q": "___ colleghi parlano inglese.", "a": "Alcuni", "opts": ["Alcuni", "Qualche", "Ogni", "Nessuno"], "ru": "Некоторые коллеги говорят по-английски.", "hint": "+ мн. ч."},
+      {"q": "Puoi chiamarmi a ___ ora.", "a": "qualsiasi", "opts": ["qualsiasi", "qualche", "alcune", "nessuna"], "ru": "Можешь звонить мне в любое время.", "hint": "«любой»"},
+      {"q": "___ ha diritto a una seconda possibilità.", "a": "Ognuno", "opts": ["Ognuno", "Ogni", "Qualche", "Alcuni"], "ru": "Каждый имеет право на второй шанс.", "hint": "«каждый человек» — без существительного"},
+      {"q": "C'è ___ che parla russo qui?", "a": "qualcuno", "opts": ["qualcuno", "qualche", "alcuni", "ognuno"], "ru": "Здесь есть кто-нибудь, кто говорит по-русски?", "hint": "«кто-то»"}
+    ]
+  },
+  "words": [
+    {"it": "l'emigrazione", "ru": "эмиграция", "ex": "L'emigrazione italiana in America fu enorme.", "exRu": "Итальянская эмиграция в Америку была огромной."},
+    {"it": "l'immigrato", "ru": "иммигрант", "ex": "Molti immigrati lavorano nell'agricoltura.", "exRu": "Многие иммигранты работают в сельском хозяйстве."},
+    {"it": "l'espatriato", "ru": "экспат", "ex": "Gli espatriati si incontrano al pub.", "exRu": "Экспаты встречаются в пабе."},
+    {"it": "il trasferimento", "ru": "переезд", "ex": "Il trasferimento è stato faticoso.", "exRu": "Переезд был утомительным."},
+    {"it": "il permesso di lavoro", "ru": "разрешение на работу", "ex": "Aspetto il permesso di lavoro.", "exRu": "Я жду разрешения на работу."},
+    {"it": "la residenza", "ru": "регистрация по месту жительства", "ex": "Ho chiesto la residenza in comune.", "exRu": "Я подал на прописку в мэрии."},
+    {"it": "il codice fiscale", "ru": "налоговый номер", "ex": "Senza codice fiscale non puoi fare niente.", "exRu": "Без налогового номера ничего не сделаешь."},
+    {"it": "l'anagrafe", "ru": "отдел регистрации населения", "ex": "Vado all'anagrafe per il certificato.", "exRu": "Иду в отдел регистрации за справкой."},
+    {"it": "la burocrazia", "ru": "бюрократия", "ex": "La burocrazia italiana è lenta.", "exRu": "Итальянская бюрократия медленная."},
+    {"it": "le pratiche burocratiche", "ru": "бумажная волокита", "ex": "Le pratiche burocratiche richiedono mesi.", "exRu": "Оформление бумаг занимает месяцы."},
+    {"it": "lo shock culturale", "ru": "культурный шок", "ex": "All'inizio ho avuto uno shock culturale.", "exRu": "Сначала у меня был культурный шок."},
+    {"it": "adattarsi", "ru": "приспособиться", "ex": "Mi sono adattato in fretta.", "exRu": "Я быстро приспособился."},
+    {"it": "ambientarsi", "ru": "освоиться", "ex": "Ci vuole tempo per ambientarsi.", "exRu": "Чтобы освоиться, нужно время."},
+    {"it": "l'integrazione", "ru": "интеграция", "ex": "La lingua è la chiave dell'integrazione.", "exRu": "Язык — ключ к интеграции."},
+    {"it": "integrarsi", "ru": "интегрироваться", "ex": "Si è integrato bene.", "exRu": "Он хорошо интегрировался."},
+    {"it": "sentirsi straniero", "ru": "чувствовать себя чужим", "ex": "A volte mi sento straniero.", "exRu": "Иногда я чувствую себя чужим."},
+    {"it": "la lingua madre", "ru": "родной язык", "ex": "La mia lingua madre è il russo.", "exRu": "Мой родной язык — русский."},
+    {"it": "il madrelingua", "ru": "носитель языка", "ex": "Cerco un insegnante madrelingua.", "exRu": "Я ищу преподавателя — носителя языка."},
+    {"it": "il paese d'origine", "ru": "страна происхождения", "ex": "Torno spesso nel mio paese d'origine.", "exRu": "Я часто езжу на родину."},
+    {"it": "la cittadinanza", "ru": "гражданство", "ex": "Ha ottenuto la cittadinanza italiana.", "exRu": "Он получил итальянское гражданство."},
+    {"it": "la doppia cittadinanza", "ru": "двойное гражданство", "ex": "Ho la doppia cittadinanza.", "exRu": "У меня двойное гражданство."},
+    {"it": "la fuga dei cervelli", "ru": "утечка мозгов", "ex": "La fuga dei cervelli è un problema italiano.", "exRu": "Утечка мозгов — итальянская проблема."},
+    {"it": "le radici", "ru": "корни", "ex": "Non dimentico le mie radici.", "exRu": "Я не забываю свои корни."},
+    {"it": "la comunità russa", "ru": "русская община", "ex": "La comunità russa a Torino è grande.", "exRu": "Русская община в Турине большая."},
+    {"it": "rifarsi una vita", "ru": "начать жизнь заново", "ex": "Si è rifatto una vita in Italia.", "exRu": "Он начал жизнь заново в Италии."},
+    {"it": "il connazionale", "ru": "соотечественник", "ex": "Ho incontrato un connazionale al mercato.", "exRu": "Я встретил соотечественника на рынке."},
+    {"it": "il paese ospitante", "ru": "принимающая страна", "ex": "Rispetto le regole del paese ospitante.", "exRu": "Я соблюдаю правила принимающей страны."},
+    {"it": "tornare in patria", "ru": "вернуться на родину", "ex": "Un giorno tornerò in patria.", "exRu": "Однажды я вернусь на родину."}
+  ]
+}

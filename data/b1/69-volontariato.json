@@ -1,0 +1,63 @@
+{
+  "id": "b1/69-volontariato",
+  "title": "Волонтёрство",
+  "titleIt": "Il volontariato",
+  "emoji": "🤝",
+  "talk": {"role": "Кьяра, координатор волонтёров в Неаполе", "scene": "Ты пришёл на встречу, потому что хочешь стать волонтёром.", "tasks": ["объясни, почему хочешь помогать: Vorrei aiutare affinché …", "скажи, что можешь, хотя есть трудности: Benché abbia poco tempo, …", "спроси, чем можно заняться и сколько нужно времени"]},
+  "grammar": {
+    "title": "Benché, affinché, prima che + congiuntivo",
+    "text": [
+      "После некоторых союзов всегда нужен congiuntivo: benché / sebbene — «хотя», affinché — «чтобы», prima che — «до того как», senza che — «так, что … не», a meno che non — «если только не».",
+      "Faccio volontariato benché abbia poco tempo. Aiutiamo gli anziani affinché non si sentano soli. Vengo, a meno che non piova.",
+      "Если подлежащее одно и то же, лучше инфинитив: Prima di partire (я сам), но Prima che tu parta (ты). Si è iscritto senza dirmelo — senza che io lo sapessi."
+    ],
+    "table": {
+      "head": ["Союз", "Значение", "Пример"],
+      "rows": [
+        ["benché / sebbene", "хотя", "Benché sia stanco, aiuto."],
+        ["affinché", "чтобы", "Parlo piano affinché tutti capiscano."],
+        ["prima che", "до того как", "Torna prima che faccia buio."],
+        ["senza che", "так, что … не", "Aiuta senza che nessuno lo sappia."],
+        ["a meno che non", "если только не", "Vengo, a meno che non piova."]
+      ]
+    },
+    "drills": [
+      {"q": "Faccio volontariato ___ abbia poco tempo libero.", "a": "benché", "opts": ["benché", "quando", "se", "dopo"], "ru": "Я занимаюсь волонтёрством, хотя у меня мало свободного времени.", "hint": "«хотя» + congiuntivo"},
+      {"q": "Raccogliamo fondi affinché i bambini ___ andare a scuola.", "a": "possano", "opts": ["possano", "possono", "potranno", "potevano"], "ru": "Мы собираем деньги, чтобы дети могли ходить в школу.", "hint": "affinché + congiuntivo"},
+      {"q": "Torniamo prima che ___ buio.", "a": "faccia", "opts": ["faccia", "fa", "farà", "faceva"], "ru": "Вернёмся, пока не стемнело.", "hint": "prima che + congiuntivo"},
+      {"q": "Benché ___ stanchi, i volontari continuano a lavorare.", "a": "siano", "opts": ["siano", "sono", "sarebbero", "erano"], "ru": "Хотя волонтёры устали, они продолжают работать.", "hint": "essere, loro"},
+      {"q": "Verrò alla raccolta, a meno che non ___.", "a": "piova", "opts": ["piova", "piove", "pioverà", "pioveva"], "ru": "Я приду на сбор, если только не будет дождя.", "hint": "a meno che non + congiuntivo"},
+      {"q": "Ha aiutato tutti senza che nessuno lo ___.", "a": "sapesse", "opts": ["sapesse", "sappia", "sa", "sapeva"], "ru": "Он помог всем, и никто об этом не знал.", "hint": "главный глагол в прошлом → imperfetto"}
+    ]
+  },
+  "words": [
+    {"it": "l'associazione", "ru": "организация, ассоциация", "ex": "Lavoro con un'associazione di quartiere.", "exRu": "Я работаю с районной организацией."},
+    {"it": "no profit", "ru": "некоммерческий", "ex": "È un'organizzazione no profit.", "exRu": "Это некоммерческая организация."},
+    {"it": "la ONG", "ru": "НКО", "ex": "Lavora per una ONG in Africa.", "exRu": "Она работает в НКО в Африке."},
+    {"it": "la beneficenza", "ru": "благотворительность", "ex": "Il ricavato va in beneficenza.", "exRu": "Выручка идёт на благотворительность."},
+    {"it": "la raccolta fondi", "ru": "сбор средств", "ex": "Organizziamo una raccolta fondi.", "exRu": "Мы организуем сбор средств."},
+    {"it": "donare", "ru": "жертвовать, дарить", "ex": "Ho donato dieci euro.", "exRu": "Я пожертвовал десять евро."},
+    {"it": "la donazione", "ru": "пожертвование", "ex": "Ogni donazione è importante.", "exRu": "Каждое пожертвование важно."},
+    {"it": "il donatore", "ru": "донор, жертвователь", "ex": "Sono donatore di sangue.", "exRu": "Я донор крови."},
+    {"it": "la solidarietà", "ru": "солидарность", "ex": "Grazie per la vostra solidarietà.", "exRu": "Спасибо за вашу солидарность."},
+    {"it": "l'emarginazione", "ru": "социальная изоляция", "ex": "Combattiamo l'emarginazione.", "exRu": "Мы боремся с социальной изоляцией."},
+    {"it": "il bisognoso", "ru": "нуждающийся", "ex": "Distribuiamo pasti ai bisognosi.", "exRu": "Мы раздаём еду нуждающимся."},
+    {"it": "la povertà", "ru": "бедность", "ex": "La povertà è aumentata.", "exRu": "Бедность выросла."},
+    {"it": "la mensa dei poveri", "ru": "бесплатная столовая", "ex": "Il sabato aiuto alla mensa dei poveri.", "exRu": "По субботам я помогаю в бесплатной столовой."},
+    {"it": "il rifugiato", "ru": "беженец", "ex": "Insegno italiano ai rifugiati.", "exRu": "Я преподаю итальянский беженцам."},
+    {"it": "l'accoglienza", "ru": "приём, размещение", "ex": "Il centro di accoglienza è pieno.", "exRu": "Центр размещения переполнен."},
+    {"it": "accogliere", "ru": "принимать (гостей)", "ex": "Accogliamo tutti.", "exRu": "Мы принимаем всех."},
+    {"it": "la persona con disabilità", "ru": "человек с инвалидностью", "ex": "Accompagno una persona con disabilità.", "exRu": "Я сопровождаю человека с инвалидностью."},
+    {"it": "la Protezione Civile", "ru": "служба гражданской защиты", "ex": "La Protezione Civile cerca volontari.", "exRu": "Служба гражданской защиты ищет волонтёров."},
+    {"it": "l'impegno", "ru": "участие, вклад; обязательство", "ex": "Il tuo impegno è prezioso.", "exRu": "Твой вклад очень ценен."},
+    {"it": "impegnarsi", "ru": "стараться; участвовать", "ex": "Mi impegno per l'ambiente.", "exRu": "Я участвую в защите природы."},
+    {"it": "il terzo settore", "ru": "некоммерческий сектор", "ex": "Lavora nel terzo settore.", "exRu": "Он работает в некоммерческом секторе."},
+    {"it": "l'iniziativa", "ru": "инициатива", "ex": "È una bella iniziativa.", "exRu": "Это хорошая инициатива."},
+    {"it": "sensibilizzare", "ru": "привлекать внимание (к проблеме)", "ex": "Vogliamo sensibilizzare i giovani.", "exRu": "Мы хотим привлечь внимание молодёжи."},
+    {"it": "gratuitamente", "ru": "бесплатно", "ex": "Lavoro gratuitamente.", "exRu": "Я работаю бесплатно."},
+    {"it": "la Croce Rossa", "ru": "Красный Крест", "ex": "Faccio corsi con la Croce Rossa.", "exRu": "Я прохожу курсы в Красном Кресте."},
+    {"it": "il turno di volontariato", "ru": "смена волонтёра", "ex": "Il mio turno di volontariato è il giovedì.", "exRu": "Моя смена волонтёра по четвергам."},
+    {"it": "la comunità", "ru": "сообщество", "ex": "La comunità ci ha aiutato.", "exRu": "Сообщество нам помогло."},
+    {"it": "il senso civico", "ru": "гражданская ответственность", "ex": "Il volontariato sviluppa il senso civico.", "exRu": "Волонтёрство развивает гражданскую ответственность."}
+  ]
+}

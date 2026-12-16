@@ -1,0 +1,64 @@
+{
+  "id": "b1/68-cucina",
+  "title": "Региональная кухня",
+  "titleIt": "La cucina regionale",
+  "emoji": "🍝",
+  "talk": {"role": "нонна Тереза, бабушка из Эмилии-Романьи", "scene": "Бабушка учит тебя делать свежую пасту и командует на кухне.", "tasks": ["попроси показать: Fammi vedere! Dimmi come si fa!", "переспроси команды: Lo mescolo adesso? Quanto ne metto?", "расскажи о блюде из своего региона"]},
+  "grammar": {
+    "title": "Dammelo! — повелительное с местоимениями",
+    "text": [
+      "С повелительным на «ты», «мы», «вы» местоимения пишутся слитно в конце: Mangialo! Prendiamone due! Ditemi!",
+      "У коротких форм da', fa', di', sta', va' согласная местоимения удваивается: dammi, fammi, dimmi, vacci, dallo. Исключение — gli: dagli.",
+      "На «Вы» (Lei) местоимения стоят впереди: Lo assaggi! С отрицанием на «ты»: Non lo mangiare! или Non mangiarlo!"
+    ],
+    "table": {
+      "head": ["Без местоимения", "С местоимением", "Перевод"],
+      "rows": [
+        ["assaggia!", "assaggialo!", "попробуй его!"],
+        ["da'!", "dammi il sale!", "дай мне соль!"],
+        ["fa'!", "fammi vedere!", "покажи мне!"],
+        ["di'!", "dimmi la ricetta!", "скажи мне рецепт!"],
+        ["prendete!", "prendetene un po'!", "возьмите немного!"],
+        ["(Lei) assaggi!", "lo assaggi!", "попробуйте его!"]
+      ]
+    },
+    "drills": [
+      {"q": "Il sugo è pronto: ___!", "a": "assaggialo", "opts": ["assaggialo", "lo assaggia", "assaggiallo", "assaggia lo"], "ru": "Соус готов: попробуй его!", "hint": "местоимение слитно в конце"},
+      {"q": "___ il sale, per favore!", "a": "Dammi", "opts": ["Dammi", "Dami", "Mi da'", "Dà mi"], "ru": "Дай мне соль, пожалуйста!", "hint": "da' + mi → удвоение"},
+      {"q": "___ la ricetta della nonna!", "a": "Dimmi", "opts": ["Dimmi", "Dimi", "Di' mi", "Dicimi"], "ru": "Скажи мне бабушкин рецепт!", "hint": "di' + mi"},
+      {"q": "Signora, ___ assaggi, è buonissimo!", "a": "lo", "opts": ["lo", "la", "gli", "si"], "ru": "Синьора, попробуйте, это очень вкусно!", "hint": "Lei — местоимение впереди"},
+      {"q": "Non ___ mangiare tutto, lascia un po' per gli altri!", "a": "lo", "opts": ["lo", "gli", "ne", "si"], "ru": "Не ешь всё, оставь немного другим!", "hint": "non + местоимение + инфинитив"},
+      {"q": "Queste olive sono ottime, ___ un po'!", "a": "prendetene", "opts": ["prendetene", "ne prendete", "prendeteci", "prendetene ne"], "ru": "Эти оливки отличные, возьмите немного!", "hint": "voi + ne слитно"}
+    ]
+  },
+  "words": [
+    {"it": "la cucina regionale", "ru": "региональная кухня", "ex": "La cucina regionale italiana è molto varia.", "exRu": "Региональная кухня Италии очень разнообразна."},
+    {"it": "il piatto tipico", "ru": "традиционное блюдо", "ex": "Qual è il piatto tipico della tua città?", "exRu": "Какое традиционное блюдо в твоём городе?"},
+    {"it": "il prodotto DOP", "ru": "продукт с защищённым названием", "ex": "Il Parmigiano è un prodotto DOP.", "exRu": "Пармезан — продукт с защищённым наименованием."},
+    {"it": "il ragù", "ru": "рагу (мясной соус)", "ex": "Il ragù cuoce per tre ore.", "exRu": "Рагу готовится три часа."},
+    {"it": "la pasta fresca", "ru": "свежая паста", "ex": "La domenica facciamo la pasta fresca.", "exRu": "По воскресеньям мы делаем свежую пасту."},
+    {"it": "la sfoglia", "ru": "тонко раскатанное тесто", "ex": "La sfoglia deve essere sottile.", "exRu": "Тесто должно быть тонким."},
+    {"it": "il mattarello", "ru": "скалка", "ex": "Stendi la pasta con il mattarello.", "exRu": "Раскатай тесто скалкой."},
+    {"it": "impastare", "ru": "месить", "ex": "Impasta per dieci minuti.", "exRu": "Меси десять минут."},
+    {"it": "l'impasto", "ru": "тесто, смесь", "ex": "L'impasto deve riposare.", "exRu": "Тесто должно отдохнуть."},
+    {"it": "il soffritto", "ru": "зажарка (лук, морковь, сельдерей)", "ex": "Prepara il soffritto con cipolla e carota.", "exRu": "Сделай зажарку из лука и моркови."},
+    {"it": "rosolare", "ru": "обжаривать до корочки", "ex": "Rosola la carne a fuoco vivo.", "exRu": "Обжарь мясо на сильном огне."},
+    {"it": "sfumare", "ru": "добавить вино и выпарить", "ex": "Sfuma con il vino bianco.", "exRu": "Влей белое вино и дай выпариться."},
+    {"it": "insaporire", "ru": "придать вкус", "ex": "Lascia insaporire per cinque minuti.", "exRu": "Дай пропитаться пять минут."},
+    {"it": "il condimento", "ru": "заправка, приправа", "ex": "Il condimento è semplice: olio e limone.", "exRu": "Заправка простая: масло и лимон."},
+    {"it": "condire", "ru": "заправлять", "ex": "Condisci l'insalata.", "exRu": "Заправь салат."},
+    {"it": "q.b.", "ru": "по вкусу (quanto basta)", "ex": "Sale q.b.", "exRu": "Соль по вкусу."},
+    {"it": "a fuoco lento", "ru": "на медленном огне", "ex": "Cuoci a fuoco lento per un'ora.", "exRu": "Вари на медленном огне час."},
+    {"it": "il tegame", "ru": "сотейник", "ex": "Metti il tegame sul fuoco.", "exRu": "Поставь сотейник на огонь."},
+    {"it": "il caseificio", "ru": "сыроварня", "ex": "Compriamo la mozzarella al caseificio.", "exRu": "Купим моцареллу на сыроварне."},
+    {"it": "la mozzarella di bufala", "ru": "моцарелла из молока буйволицы", "ex": "La mozzarella di bufala viene dalla Campania.", "exRu": "Моцарелла из буйволиного молока родом из Кампании."},
+    {"it": "l'aceto balsamico", "ru": "бальзамический уксус", "ex": "L'aceto balsamico di Modena è famoso.", "exRu": "Бальзамический уксус из Модены знаменит."},
+    {"it": "l'arancino", "ru": "аранчино (рисовый шарик)", "ex": "In Sicilia ho mangiato gli arancini.", "exRu": "На Сицилии я ел аранчини."},
+    {"it": "lo street food", "ru": "уличная еда", "ex": "Palermo è la capitale dello street food.", "exRu": "Палермо — столица уличной еды."},
+    {"it": "la tradizione culinaria", "ru": "кулинарная традиция", "ex": "Ogni regione ha la sua tradizione culinaria.", "exRu": "У каждого региона своя кулинарная традиция."},
+    {"it": "tramandare", "ru": "передавать (из поколения в поколение)", "ex": "La nonna ci ha tramandato la ricetta.", "exRu": "Бабушка передала нам рецепт."},
+    {"it": "genuino", "ru": "натуральный, настоящий", "ex": "Qui il cibo è genuino.", "exRu": "Здесь еда натуральная."},
+    {"it": "la piadina", "ru": "пьядина (лепёшка)", "ex": "A Rimini ho mangiato la piadina.", "exRu": "В Римини я ел пьядину."},
+    {"it": "il tortellino", "ru": "тортеллино", "ex": "I tortellini si mangiano in brodo.", "exRu": "Тортеллини едят в бульоне."}
+  ]
+}

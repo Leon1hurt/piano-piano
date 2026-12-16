@@ -1,0 +1,61 @@
+{
+  "id": "b1/68-kueche",
+  "title": "Региональная кухня",
+  "titleDe": "Regionale Küche",
+  "emoji": "🥨",
+  "talk": {"role": "Oma Hilde, бабушка из Баварии", "scene": "Бабушка учит тебя делать кнёдели и командует на кухне.", "tasks": ["попроси показать: Zeig mir, wie man das macht!", "переспроси: Mit kaltem oder warmem Wasser? Wie viel Salz?", "расскажи о блюде из своего региона (frisches, hausgemachtes …)"]},
+  "grammar": {
+    "title": "Прилагательное без артикля: frisches Brot",
+    "text": [
+      "Если перед прилагательным нет артикля, окончание прилагательного само показывает род и падеж, как артикль: frisches Brot (das), guter Wein (der), kalte Milch (die).",
+      "Окончания почти как у der / die / das: Nom. -er, -e, -es, -e; Akk. -en, -e, -es, -e; Dat. -em, -er, -em, -en. Mit frischem Gemüse, mit kalter Milch.",
+      "Так пишут в рецептах, меню и рекламе: 200 g geriebener Käse, mit heißem Wasser, aus regionalen Zutaten."
+    ],
+    "table": {
+      "head": ["Падеж", "м. р.", "ж. р.", "ср. р.", "мн. ч."],
+      "rows": [
+        ["Nom.", "guter Wein", "frische Milch", "kaltes Wasser", "grüne Äpfel"],
+        ["Akk.", "guten Wein", "frische Milch", "kaltes Wasser", "grüne Äpfel"],
+        ["Dat.", "gutem Wein", "frischer Milch", "kaltem Wasser", "grünen Äpfeln"]
+      ]
+    },
+    "drills": [
+      {"q": "Hier gibt es ___ Brot vom Bäcker.", "a": "frisches", "opts": ["frisches", "frische", "frischer", "frischen"], "ru": "Здесь есть свежий хлеб от пекаря.", "hint": "das Brot, Akkusativ"},
+      {"q": "Die Kartoffeln mit ___ Wasser abspülen.", "a": "kaltem", "opts": ["kaltem", "kalter", "kaltes", "kalten"], "ru": "Промыть картофель холодной водой.", "hint": "mit + Dativ, das Wasser"},
+      {"q": "Ich trinke gern ___ Kaffee.", "a": "schwarzen", "opts": ["schwarzen", "schwarzer", "schwarzes", "schwarzem"], "ru": "Я люблю чёрный кофе.", "hint": "der Kaffee, Akkusativ"},
+      {"q": "Der Kuchen wird mit ___ Sahne serviert.", "a": "frischer", "opts": ["frischer", "frische", "frischem", "frischen"], "ru": "Пирог подают со свежими сливками.", "hint": "mit + Dativ, die Sahne"},
+      {"q": "Wir kochen nur mit ___ Zutaten.", "a": "regionalen", "opts": ["regionalen", "regionale", "regionaler", "regionales"], "ru": "Мы готовим только из местных продуктов.", "hint": "mit + Dativ, мн. ч."},
+      {"q": "___ Bier ist in Bayern sehr beliebt.", "a": "Dunkles", "opts": ["Dunkles", "Dunkle", "Dunkler", "Dunklen"], "ru": "Тёмное пиво очень популярно в Баварии.", "hint": "das Bier, Nominativ"}
+    ]
+  },
+  "words": [
+    {"de": "die regionale Küche", "ru": "региональная кухня", "ex": "Die regionale Küche in Deutschland ist sehr vielfältig.", "exRu": "Региональная кухня Германии очень разнообразна."},
+    {"de": "das Nationalgericht", "ru": "национальное блюдо", "ex": "Was ist das Nationalgericht in Russland?", "exRu": "Какое национальное блюдо в России?"},
+    {"de": "die Herkunft", "ru": "происхождение", "ex": "Die Herkunft der Produkte ist wichtig.", "exRu": "Происхождение продуктов важно."},
+    {"de": "der Eintopf", "ru": "густой суп, похлёбка", "ex": "Im Winter koche ich gern Eintopf.", "exRu": "Зимой я люблю варить густой суп."},
+    {"de": "der Knödel", "ru": "кнедль", "ex": "Zum Braten gibt es Knödel.", "exRu": "К жаркому подают кнедли."},
+    {"de": "die Spätzle", "ru": "шпецле (мелкая лапша)", "ex": "Spätzle kommen aus Schwaben.", "exRu": "Шпецле родом из Швабии."},
+    {"de": "das Sauerkraut", "ru": "квашеная капуста", "ex": "Zur Wurst gibt es Sauerkraut.", "exRu": "К колбаске — квашеная капуста."},
+    {"de": "die Brezel", "ru": "крендель", "ex": "Eine Brezel und ein Bier, bitte!", "exRu": "Крендель и пиво, пожалуйста!"},
+    {"de": "der Schweinebraten", "ru": "свиное жаркое", "ex": "Sonntags gibt es Schweinebraten.", "exRu": "По воскресеньям — свиное жаркое."},
+    {"de": "die Weißwurst", "ru": "белая колбаска", "ex": "Weißwurst isst man vor zwölf Uhr.", "exRu": "Белые колбаски едят до двенадцати."},
+    {"de": "der Leberkäse", "ru": "леберкезе (мясной хлебец)", "ex": "Ein Leberkäse-Brötchen, bitte.", "exRu": "Булочку с леберкезе, пожалуйста."},
+    {"de": "die Currywurst", "ru": "карривурст", "ex": "Die Currywurst kommt aus Berlin.", "exRu": "Карривурст родом из Берлина."},
+    {"de": "der Apfelstrudel", "ru": "яблочный штрудель", "ex": "Der Apfelstrudel kommt aus Österreich.", "exRu": "Яблочный штрудель родом из Австрии."},
+    {"de": "kneten", "ru": "месить", "ex": "Den Teig zehn Minuten kneten.", "exRu": "Месить тесто десять минут."},
+    {"de": "ausrollen", "ru": "раскатывать", "ex": "Den Teig dünn ausrollen.", "exRu": "Тонко раскатать тесто."},
+    {"de": "anbraten", "ru": "обжаривать", "ex": "Das Fleisch scharf anbraten.", "exRu": "Обжарить мясо на сильном огне."},
+    {"de": "schmoren", "ru": "тушить", "ex": "Das Fleisch drei Stunden schmoren.", "exRu": "Тушить мясо три часа."},
+    {"de": "würzen", "ru": "приправлять", "ex": "Mit Salz und Pfeffer würzen.", "exRu": "Приправить солью и перцем."},
+    {"de": "abschmecken", "ru": "довести до вкуса", "ex": "Die Soße mit Salz abschmecken.", "exRu": "Посолить соус по вкусу."},
+    {"de": "bei schwacher Hitze", "ru": "на слабом огне", "ex": "Bei schwacher Hitze eine Stunde kochen.", "exRu": "Варить час на слабом огне."},
+    {"de": "die Hausmannskost", "ru": "простая домашняя еда", "ex": "In diesem Gasthaus gibt es gute Hausmannskost.", "exRu": "В этом трактире хорошая домашняя еда."},
+    {"de": "das Gasthaus", "ru": "трактир", "ex": "Wir essen im Gasthaus am Marktplatz.", "exRu": "Мы обедаем в трактире на рыночной площади."},
+    {"de": "hausgemacht", "ru": "домашний", "ex": "Die Marmelade ist hausgemacht.", "exRu": "Варенье домашнее."},
+    {"de": "deftig", "ru": "сытный", "ex": "Die bayerische Küche ist deftig.", "exRu": "Баварская кухня сытная."},
+    {"de": "das Rezept weitergeben", "ru": "передавать рецепт", "ex": "Meine Oma hat mir das Rezept weitergegeben.", "exRu": "Бабушка передала мне рецепт."},
+    {"de": "die Zubereitung", "ru": "приготовление", "ex": "Die Zubereitung dauert eine Stunde.", "exRu": "Приготовление занимает час."},
+    {"de": "das Weinfest", "ru": "праздник вина", "ex": "Im September gibt es ein Weinfest.", "exRu": "В сентябре праздник вина."},
+    {"de": "der Kloß", "ru": "клёцка", "ex": "In Thüringen isst man Klöße.", "exRu": "В Тюрингии едят клёцки."}
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "b1/67-universita",
+  "title": "Университет",
+  "titleIt": "L'università",
+  "emoji": "🎓",
+  "talk": {"role": "Джакомо, студент Болонского университета", "scene": "Вы сидите в студенческой столовой и обсуждаете учёбу и экзамены.", "tasks": ["расскажи, где и чему учился (или учишься)", "пожалей о прошлом: Se avessi studiato di più, avrei …", "спроси о жизни студента в Италии: esami, voti, Erasmus"]},
+  "grammar": {
+    "title": "Если бы тогда… — periodo ipotetico в прошлом",
+    "text": [
+      "Нереальное условие в прошлом — то, что уже не изменить: se + congiuntivo trapassato → condizionale passato. Se avessi studiato di più, avrei passato l'esame. — Если бы я больше занимался, я бы сдал экзамен.",
+      "Congiuntivo trapassato: avessi / fossi + причастие (avessi saputo, fossi andato). Condizionale passato: avrei / sarei + причастие (avrei fatto, sarei venuto).",
+      "Смешанный тип — прошлое влияет на настоящее: Se avessi studiato medicina, ora sarei medico. — Если бы я изучал медицину, сейчас был бы врачом."
+    ],
+    "table": {
+      "head": ["Тип", "Se…", "…тогда"],
+      "rows": [
+        ["реальный", "se studio", "passo l'esame"],
+        ["возможный", "se studiassi", "passerei l'esame"],
+        ["невозможный (прошлое)", "se avessi studiato", "avrei passato l'esame"],
+        ["смешанный", "se avessi studiato medicina", "ora sarei medico"]
+      ]
+    },
+    "drills": [
+      {"q": "Se ___ studiato di più, avrei passato l'esame.", "a": "avessi", "opts": ["avessi", "fossi", "avrei", "ho"], "ru": "Если бы я больше занимался, я бы сдал экзамен.", "hint": "studiare — с avere, congiuntivo trapassato"},
+      {"q": "Se fossi arrivato prima, ___ trovato posto in aula.", "a": "avrei", "opts": ["avrei", "avessi", "sarei", "ho"], "ru": "Если бы я пришёл раньше, я бы нашёл место в аудитории.", "hint": "trovare — с avere, condizionale passato"},
+      {"q": "Se l'avessi saputo, ___ venuto anch'io.", "a": "sarei", "opts": ["sarei", "avrei", "fossi", "sono"], "ru": "Если бы я знал, я бы тоже пришёл.", "hint": "venire — с essere"},
+      {"q": "Se avessimo prenotato, non ___ aspettato così tanto.", "a": "avremmo", "opts": ["avremmo", "avessimo", "saremmo", "abbiamo"], "ru": "Если бы мы забронировали, мы бы не ждали так долго.", "hint": "aspettare — с avere, noi"},
+      {"q": "Se lei ___ partita per l'Erasmus, avrebbe imparato lo spagnolo.", "a": "fosse", "opts": ["fosse", "avesse", "sarebbe", "era"], "ru": "Если бы она поехала по Эразмусу, она бы выучила испанский.", "hint": "partire — с essere"},
+      {"q": "Se avessi studiato medicina, ora ___ medico.", "a": "sarei", "opts": ["sarei", "fossi", "avrei", "ero"], "ru": "Если бы я изучал медицину, сейчас был бы врачом.", "hint": "смешанный тип: ora + condizionale"}
+    ]
+  },
+  "words": [
+    {"it": "l'ateneo", "ru": "университет (книжн.)", "ex": "L'ateneo di Bologna è il più antico d'Europa.", "exRu": "Болонский университет — старейший в Европе."},
+    {"it": "la facoltà", "ru": "факультет", "ex": "Studio alla facoltà di Lettere.", "exRu": "Я учусь на филологическом факультете."},
+    {"it": "il corso di laurea", "ru": "специальность, программа", "ex": "Ho scelto il corso di laurea in Economia.", "exRu": "Я выбрал программу по экономике."},
+    {"it": "l'iscrizione", "ru": "зачисление, запись", "ex": "L'iscrizione chiude a settembre.", "exRu": "Запись заканчивается в сентябре."},
+    {"it": "la matricola", "ru": "первокурсник", "ex": "Le matricole hanno una festa.", "exRu": "У первокурсников праздник."},
+    {"it": "le tasse universitarie", "ru": "плата за обучение", "ex": "Le tasse universitarie non sono alte.", "exRu": "Плата за обучение невысокая."},
+    {"it": "la borsa di studio", "ru": "стипендия", "ex": "Ho vinto una borsa di studio.", "exRu": "Я получил стипендию."},
+    {"it": "il fuori sede", "ru": "иногородний студент", "ex": "Molti fuori sede vivono in appartamenti condivisi.", "exRu": "Многие иногородние студенты живут в общих квартирах."},
+    {"it": "l'appello", "ru": "экзаменационная сессия (дата)", "ex": "Mi presento all'appello di giugno.", "exRu": "Пойду сдавать в июньскую дату."},
+    {"it": "sostenere un esame", "ru": "сдавать экзамен", "ex": "Domani sostengo l'esame di storia.", "exRu": "Завтра сдаю экзамен по истории."},
+    {"it": "bocciare", "ru": "провалить (студента)", "ex": "Il professore mi ha bocciato.", "exRu": "Профессор меня завалил."},
+    {"it": "il trenta e lode", "ru": "высшая оценка (30 с отличием)", "ex": "Ha preso trenta e lode!", "exRu": "Он получил высшую оценку!"},
+    {"it": "la tesi", "ru": "дипломная работа", "ex": "Sto scrivendo la tesi.", "exRu": "Я пишу дипломную работу."},
+    {"it": "il relatore", "ru": "научный руководитель", "ex": "Il mio relatore è molto disponibile.", "exRu": "Мой научный руководитель всегда готов помочь."},
+    {"it": "la laurea triennale", "ru": "бакалавриат", "ex": "Dopo la triennale faccio la magistrale.", "exRu": "После бакалавриата пойду в магистратуру."},
+    {"it": "la laurea magistrale", "ru": "магистратура", "ex": "La laurea magistrale dura due anni.", "exRu": "Магистратура длится два года."},
+    {"it": "il dottorato", "ru": "аспирантура, PhD", "ex": "Sta facendo il dottorato in fisica.", "exRu": "Она учится в аспирантуре по физике."},
+    {"it": "l'Erasmus", "ru": "обмен Эразмус", "ex": "Ho fatto l'Erasmus a Valencia.", "exRu": "Я ездил по Эразмусу в Валенсию."},
+    {"it": "lo scambio", "ru": "обмен", "ex": "È uno studente di scambio.", "exRu": "Он студент по обмену."},
+    {"it": "l'aula", "ru": "аудитория", "ex": "L'aula è piena.", "exRu": "Аудитория полная."},
+    {"it": "gli appunti", "ru": "конспекты", "ex": "Mi presti gli appunti?", "exRu": "Одолжишь мне конспекты?"},
+    {"it": "il manuale", "ru": "учебник", "ex": "Il manuale costa sessanta euro.", "exRu": "Учебник стоит шестьдесят евро."},
+    {"it": "ripassare", "ru": "повторять (материал)", "ex": "Devo ripassare tutto per domani.", "exRu": "Мне нужно всё повторить к завтра."},
+    {"it": "il libretto", "ru": "зачётка", "ex": "Il voto è sul libretto elettronico.", "exRu": "Оценка в электронной зачётке."},
+    {"it": "i crediti", "ru": "кредиты, баллы (ECTS)", "ex": "Mi mancano dieci crediti.", "exRu": "Мне не хватает десяти кредитов."},
+    {"it": "il ricevimento", "ru": "приёмные часы преподавателя", "ex": "Il ricevimento è il martedì.", "exRu": "Приёмные часы по вторникам."},
+    {"it": "la lezione frontale", "ru": "лекция", "ex": "Le lezioni frontali sono noiose.", "exRu": "Лекции скучные."},
+    {"it": "il compagno di corso", "ru": "однокурсник", "ex": "Studio con un compagno di corso.", "exRu": "Я занимаюсь с однокурсником."}
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "b1/70-ausland",
+  "title": "Жизнь за границей",
+  "titleDe": "Leben im Ausland",
+  "emoji": "✈️",
+  "talk": {"role": "Irina, русская, которая уже десять лет живёт в Лейпциге", "scene": "Ты думаешь о переезде в Германию, и Ирина рассказывает о своём опыте.", "tasks": ["спроси о бюрократии: Anmeldung, Aufenthaltstitel, Steuer-ID", "расскажи, чего боишься: Ich kenne dort niemanden … / Ich habe Angst, dass …", "спроси совета: Kennst du jemanden, der …? Gibt es irgendwo …?"]},
+  "grammar": {
+    "title": "Jemand, niemand, etwas, irgendwo",
+    "text": [
+      "jemand — «кто-то», niemand — «никто», etwas — «что-то», nichts — «ничего». В Akkusativ и Dativ: jemanden / jemandem, niemanden / niemandem. Ich kenne niemanden.",
+      "irgend- добавляет «-нибудь, какой-то»: irgendwo — где-то, irgendwann — когда-нибудь, irgendwie — как-то, irgendjemand — кто-нибудь, irgendetwas — что-нибудь.",
+      "einige — «некоторые», manche — «иные», mehrere — «несколько», jeder / jede / jedes — «каждый». После etwas и nichts прилагательное с большой буквы и -es: etwas Neues, nichts Besonderes."
+    ],
+    "table": {
+      "head": ["Слово", "Значение", "Пример"],
+      "rows": [
+        ["jemand", "кто-то", "Spricht hier jemand Russisch?"],
+        ["niemand", "никто", "Ich kenne niemanden."],
+        ["etwas / nichts", "что-то / ничего", "Ich habe nichts verstanden."],
+        ["irgendwann", "когда-нибудь", "Irgendwann ziehe ich zurück."],
+        ["einige", "некоторые", "Einige Kollegen sprechen Englisch."],
+        ["jeder", "каждый", "Jeder hat seine Geschichte."]
+      ]
+    },
+    "drills": [
+      {"q": "Am Anfang kannte ich ___ in der Stadt.", "a": "niemanden", "opts": ["niemanden", "jemand", "niemandem", "irgendwo"], "ru": "Сначала я никого в городе не знал.", "hint": "kennen + Akkusativ"},
+      {"q": "Spricht hier ___ Russisch?", "a": "jemand", "opts": ["jemand", "jemanden", "etwas", "irgendwo"], "ru": "Здесь кто-нибудь говорит по-русски?", "hint": "подлежащее — Nominativ"},
+      {"q": "Ich möchte ___ Neues ausprobieren.", "a": "etwas", "opts": ["etwas", "jemand", "niemand", "irgendwo"], "ru": "Я хочу попробовать что-то новое.", "hint": "«что-то»"},
+      {"q": "___ möchte ich wieder in Russland leben.", "a": "Irgendwann", "opts": ["Irgendwann", "Irgendwer", "Jemand", "Niemand"], "ru": "Когда-нибудь я хочу снова жить в России.", "hint": "«когда-нибудь»"},
+      {"q": "___ Kollegen sprechen gut Englisch.", "a": "Einige", "opts": ["Einige", "Jeder", "Etwas", "Jemand"], "ru": "Некоторые коллеги хорошо говорят по-английски.", "hint": "+ мн. ч."},
+      {"q": "Hast du schon ___ von der Wohnung gehört?", "a": "etwas", "opts": ["etwas", "jemand", "niemand", "irgendwer"], "ru": "Ты уже что-нибудь слышал о квартире?", "hint": "«что-то»"}
+    ]
+  },
+  "words": [
+    {"de": "die Auswanderung", "ru": "эмиграция", "ex": "Die Auswanderung nach Amerika war im 19. Jahrhundert groß.", "exRu": "В XIX веке эмиграция в Америку была большой."},
+    {"de": "der Einwanderer", "ru": "иммигрант", "ex": "Viele Einwanderer arbeiten in der Pflege.", "exRu": "Многие иммигранты работают в уходе за больными."},
+    {"de": "die Einwanderung", "ru": "иммиграция", "ex": "Deutschland braucht Einwanderung.", "exRu": "Германии нужна иммиграция."},
+    {"de": "die Arbeitserlaubnis", "ru": "разрешение на работу", "ex": "Ich warte auf die Arbeitserlaubnis.", "exRu": "Я жду разрешения на работу."},
+    {"de": "der Aufenthaltstitel", "ru": "вид на жительство", "ex": "Der Aufenthaltstitel gilt drei Jahre.", "exRu": "Вид на жительство действует три года."},
+    {"de": "das Bürgeramt", "ru": "гражданская служба (МФЦ)", "ex": "Ich habe einen Termin im Bürgeramt.", "exRu": "У меня запись в гражданскую службу."},
+    {"de": "die Bürokratie", "ru": "бюрократия", "ex": "Die deutsche Bürokratie ist kompliziert.", "exRu": "Немецкая бюрократия сложная."},
+    {"de": "die Behördengänge", "ru": "походы по учреждениям", "ex": "Die Behördengänge haben Wochen gedauert.", "exRu": "Хождение по учреждениям заняло недели."},
+    {"de": "die Steuer-ID", "ru": "налоговый номер", "ex": "Ohne Steuer-ID kannst du nicht arbeiten.", "exRu": "Без налогового номера работать нельзя."},
+    {"de": "der Kulturschock", "ru": "культурный шок", "ex": "Am Anfang hatte ich einen Kulturschock.", "exRu": "Сначала у меня был культурный шок."},
+    {"de": "sich anpassen", "ru": "приспособиться", "ex": "Ich habe mich schnell angepasst.", "exRu": "Я быстро приспособился."},
+    {"de": "sich einleben", "ru": "освоиться", "ex": "Man braucht Zeit, um sich einzuleben.", "exRu": "Чтобы освоиться, нужно время."},
+    {"de": "die Integration", "ru": "интеграция", "ex": "Sprache ist der Schlüssel zur Integration.", "exRu": "Язык — ключ к интеграции."},
+    {"de": "sich integrieren", "ru": "интегрироваться", "ex": "Er hat sich gut integriert.", "exRu": "Он хорошо интегрировался."},
+    {"de": "der Integrationskurs", "ru": "интеграционный курс", "ex": "Ich besuche einen Integrationskurs.", "exRu": "Я хожу на интеграционный курс."},
+    {"de": "sich fremd fühlen", "ru": "чувствовать себя чужим", "ex": "Manchmal fühle ich mich fremd.", "exRu": "Иногда я чувствую себя чужим."},
+    {"de": "der Muttersprachler", "ru": "носитель языка", "ex": "Ich suche einen Muttersprachler zum Üben.", "exRu": "Я ищу носителя языка для практики."},
+    {"de": "das Herkunftsland", "ru": "страна происхождения", "ex": "Ich fahre oft in mein Herkunftsland.", "exRu": "Я часто езжу на родину."},
+    {"de": "das Gastland", "ru": "принимающая страна", "ex": "Ich respektiere die Regeln des Gastlandes.", "exRu": "Я соблюдаю правила принимающей страны."},
+    {"de": "die Staatsangehörigkeit", "ru": "гражданство", "ex": "Sie hat die deutsche Staatsangehörigkeit.", "exRu": "У неё немецкое гражданство."},
+    {"de": "die doppelte Staatsbürgerschaft", "ru": "двойное гражданство", "ex": "Ich habe die doppelte Staatsbürgerschaft.", "exRu": "У меня двойное гражданство."},
+    {"de": "die Rückkehr", "ru": "возвращение", "ex": "Die Rückkehr nach Russland ist für Mai geplant.", "exRu": "Возвращение в Россию запланировано на май."},
+    {"de": "der Fachkräftemangel", "ru": "нехватка специалистов", "ex": "Es gibt einen großen Fachkräftemangel.", "exRu": "Большая нехватка специалистов."},
+    {"de": "die Wurzeln", "ru": "корни", "ex": "Ich vergesse meine Wurzeln nicht.", "exRu": "Я не забываю свои корни."},
+    {"de": "die Gemeinschaft", "ru": "община, сообщество", "ex": "Die russische Gemeinschaft in Leipzig ist groß.", "exRu": "Русская община в Лейпциге большая."},
+    {"de": "neu anfangen", "ru": "начать заново", "ex": "Mit vierzig habe ich neu angefangen.", "exRu": "В сорок лет я начал всё заново."},
+    {"de": "der Landsmann", "ru": "соотечественник", "ex": "Ich habe auf dem Markt einen Landsmann getroffen.", "exRu": "Я встретил на рынке соотечественника."},
+    {"de": "die Ausländerbehörde", "ru": "ведомство по делам иностранцев", "ex": "Ich muss zur Ausländerbehörde.", "exRu": "Мне нужно в ведомство по делам иностранцев."}
+  ]
+}

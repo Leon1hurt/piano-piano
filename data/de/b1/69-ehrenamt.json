@@ -1,0 +1,63 @@
+{
+  "id": "b1/69-ehrenamt",
+  "title": "Волонтёрство",
+  "titleDe": "Ehrenamt",
+  "emoji": "🤝",
+  "talk": {"role": "Clara, координатор волонтёров в Гамбурге", "scene": "Ты пришёл на встречу, потому что хочешь стать волонтёром.", "tasks": ["объясни, почему хочешь помогать: nicht nur …, sondern auch …", "скажи, что можешь: Ich kann entweder … oder … / sowohl … als auch …", "спроси, чем можно заняться и сколько нужно времени"]},
+  "grammar": {
+    "title": "Парные союзы: sowohl … als auch, weder … noch",
+    "text": [
+      "Парные союзы связывают две части фразы: sowohl … als auch — «как …, так и»; nicht nur … sondern auch — «не только …, но и»; weder … noch — «ни …, ни»; entweder … oder — «или …, или»; zwar … aber — «хотя и …, но».",
+      "Sie hilft sowohl im Altenheim als auch bei der Tafel. Er hat weder Zeit noch Geld. Entweder kommst du mit, oder du bleibst hier.",
+      "Если entweder, zwar или nicht nur стоят в начале, глагол идёт сразу за ними, на 2-м месте: Zwar ist die Arbeit hart, aber sie macht Spaß."
+    ],
+    "table": {
+      "head": ["Союз", "Значение", "Пример"],
+      "rows": [
+        ["sowohl … als auch", "как …, так и", "sowohl Kinder als auch Senioren"],
+        ["nicht nur … sondern auch", "не только …, но и", "nicht nur Geld, sondern auch Zeit"],
+        ["weder … noch", "ни …, ни", "weder Zeit noch Lust"],
+        ["entweder … oder", "или …, или", "entweder heute oder morgen"],
+        ["zwar … aber", "хотя …, но", "Zwar ist es anstrengend, aber schön."]
+      ]
+    },
+    "drills": [
+      {"q": "Sie hilft sowohl im Altenheim ___ auch bei der Tafel.", "a": "als", "opts": ["als", "wie", "und", "noch"], "ru": "Она помогает и в доме престарелых, и в продовольственном банке.", "hint": "sowohl … … auch"},
+      {"q": "Ich habe weder Zeit ___ Geld.", "a": "noch", "opts": ["noch", "oder", "und", "als"], "ru": "У меня нет ни времени, ни денег.", "hint": "weder … …"},
+      {"q": "___ kommst du mit, oder du bleibst hier.", "a": "Entweder", "opts": ["Entweder", "Weder", "Sowohl", "Zwar"], "ru": "Или ты идёшь с нами, или остаёшься здесь.", "hint": "… oder"},
+      {"q": "Ehrenamt bringt nicht nur Freude, ___ auch neue Freunde.", "a": "sondern", "opts": ["sondern", "aber", "oder", "als"], "ru": "Волонтёрство приносит не только радость, но и новых друзей.", "hint": "nicht nur … … auch"},
+      {"q": "Zwar ist die Arbeit anstrengend, ___ sie macht Spaß.", "a": "aber", "opts": ["aber", "sondern", "oder", "noch"], "ru": "Работа хоть и тяжёлая, но приятная.", "hint": "zwar … …"},
+      {"q": "Er spendet ___ Geld noch Kleidung.", "a": "weder", "opts": ["weder", "entweder", "sowohl", "nicht"], "ru": "Он не жертвует ни деньги, ни одежду.", "hint": "… noch"}
+    ]
+  },
+  "words": [
+    {"de": "das Ehrenamt", "ru": "волонтёрская работа", "ex": "Sie hat ein Ehrenamt im Sportverein.", "exRu": "Она волонтёр в спортивном клубе."},
+    {"de": "ehrenamtlich", "ru": "на общественных началах", "ex": "Er arbeitet ehrenamtlich.", "exRu": "Он работает бесплатно, как волонтёр."},
+    {"de": "die Organisation", "ru": "организация", "ex": "Die Organisation hilft Kindern.", "exRu": "Организация помогает детям."},
+    {"de": "gemeinnützig", "ru": "некоммерческий, общественно полезный", "ex": "Das ist ein gemeinnütziger Verein.", "exRu": "Это некоммерческое объединение."},
+    {"de": "die Spende", "ru": "пожертвование", "ex": "Jede Spende hilft.", "exRu": "Каждое пожертвование помогает."},
+    {"de": "spenden", "ru": "жертвовать", "ex": "Ich spende jeden Monat zehn Euro.", "exRu": "Я жертвую по десять евро в месяц."},
+    {"de": "der Spender", "ru": "жертвователь, донор", "ex": "Ich bin Blutspender.", "exRu": "Я донор крови."},
+    {"de": "die Wohltätigkeit", "ru": "благотворительность", "ex": "Der Erlös geht an Wohltätigkeit.", "exRu": "Выручка идёт на благотворительность."},
+    {"de": "die Spendenaktion", "ru": "сбор средств", "ex": "Wir starten eine Spendenaktion.", "exRu": "Мы начинаем сбор средств."},
+    {"de": "die Solidarität", "ru": "солидарность", "ex": "Danke für eure Solidarität!", "exRu": "Спасибо за вашу солидарность!"},
+    {"de": "die Armut", "ru": "бедность", "ex": "Die Armut ist gestiegen.", "exRu": "Бедность выросла."},
+    {"de": "bedürftig", "ru": "нуждающийся", "ex": "Wir helfen bedürftigen Familien.", "exRu": "Мы помогаем нуждающимся семьям."},
+    {"de": "die Tafel", "ru": "продовольственный банк", "ex": "Ich helfe samstags bei der Tafel.", "exRu": "По субботам я помогаю в продовольственном банке."},
+    {"de": "der Flüchtling", "ru": "беженец", "ex": "Ich unterrichte Deutsch für Flüchtlinge.", "exRu": "Я преподаю немецкий беженцам."},
+    {"de": "das Altenheim", "ru": "дом престарелых", "ex": "Ich lese den Leuten im Altenheim vor.", "exRu": "Я читаю вслух людям в доме престарелых."},
+    {"de": "der Mensch mit Behinderung", "ru": "человек с инвалидностью", "ex": "Ich begleite einen Menschen mit Behinderung.", "exRu": "Я сопровождаю человека с инвалидностью."},
+    {"de": "das Rote Kreuz", "ru": "Красный Крест", "ex": "Ich mache einen Kurs beim Roten Kreuz.", "exRu": "Я прохожу курс в Красном Кресте."},
+    {"de": "freiwillig", "ru": "добровольно", "ex": "Die Arbeit ist freiwillig.", "exRu": "Работа добровольная."},
+    {"de": "sich engagieren", "ru": "участвовать, вкладываться", "ex": "Sie engagiert sich für den Umweltschutz.", "exRu": "Она участвует в защите природы."},
+    {"de": "das Engagement", "ru": "участие, вклад", "ex": "Dein Engagement ist wertvoll.", "exRu": "Твой вклад очень ценен."},
+    {"de": "die Initiative", "ru": "инициатива", "ex": "Das ist eine tolle Initiative.", "exRu": "Это отличная инициатива."},
+    {"de": "die Hilfsorganisation", "ru": "благотворительная организация", "ex": "Er arbeitet für eine Hilfsorganisation.", "exRu": "Он работает в благотворительной организации."},
+    {"de": "unentgeltlich", "ru": "безвозмездно", "ex": "Alle Helfer arbeiten unentgeltlich.", "exRu": "Все помощники работают безвозмездно."},
+    {"de": "sich einsetzen für", "ru": "выступать за, бороться за", "ex": "Wir setzen uns für Kinderrechte ein.", "exRu": "Мы выступаем за права детей."},
+    {"de": "die Obdachlosenhilfe", "ru": "помощь бездомным", "ex": "Ich arbeite in der Obdachlosenhilfe.", "exRu": "Я работаю в помощи бездомным."},
+    {"de": "etwas zurückgeben", "ru": "отдать что-то (обществу)", "ex": "Ich möchte der Gesellschaft etwas zurückgeben.", "exRu": "Я хочу что-то отдать обществу."},
+    {"de": "der Helfer", "ru": "помощник", "ex": "Wir suchen noch Helfer.", "exRu": "Мы ещё ищем помощников."},
+    {"de": "die Hilfsbereitschaft", "ru": "готовность помочь", "ex": "Die Hilfsbereitschaft war riesig.", "exRu": "Готовность помочь была огромной."}
+  ]
+}

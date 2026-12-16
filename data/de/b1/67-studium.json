@@ -1,0 +1,64 @@
+{
+  "id": "b1/67-studium",
+  "title": "Университет",
+  "titleDe": "Studium",
+  "emoji": "🎓",
+  "talk": {"role": "Jakob, студент Гейдельбергского университета", "scene": "Вы сидите в студенческой столовой и обсуждаете учёбу и экзамены.", "tasks": ["расскажи, где и чему учился (или учишься)", "опиши свою учёбу причастиями: die bestandene Prüfung, die lernenden Studenten", "спроси о жизни студента в Германии: Klausuren, Noten, Auslandssemester"]},
+  "grammar": {
+    "title": "Причастие как прилагательное: die bestandene Prüfung",
+    "text": [
+      "Причастия можно ставить перед существительным, как прилагательные. Partizip I = инфинитив + d: lachend, schlafend — «смеющийся, спящий», действие идёт сейчас: die lachenden Kinder.",
+      "Partizip II — «сделанный, законченный»: die bestandene Prüfung, das gekochte Ei, ein gebrauchtes Buch.",
+      "Окончания — как у прилагательных: der lernende Student, ein lernender Student, mit dem geschriebenen Text. Так часто пишут в учебных и официальных текстах: die teilnehmenden Studierenden."
+    ],
+    "table": {
+      "head": ["Причастие", "Значение", "Пример"],
+      "rows": [
+        ["lernend (P. I)", "учащийся", "die lernenden Studenten"],
+        ["schlafend (P. I)", "спящий", "das schlafende Baby"],
+        ["steigend (P. I)", "растущий", "steigende Preise"],
+        ["bestanden (P. II)", "сданный", "die bestandene Prüfung"],
+        ["gebraucht (P. II)", "подержанный", "ein gebrauchtes Buch"],
+        ["geschrieben (P. II)", "написанный", "der geschriebene Text"]
+      ]
+    },
+    "drills": [
+      {"q": "Die ___ Studenten sitzen in der Bibliothek.", "a": "lernenden", "opts": ["lernenden", "lerneten", "lernende", "lernend"], "ru": "Занимающиеся студенты сидят в библиотеке.", "hint": "Partizip I + окончание -en"},
+      {"q": "Ich habe ein ___ Lehrbuch gekauft.", "a": "gebrauchtes", "opts": ["gebrauchtes", "gebrauchte", "gebrauchten", "brauchendes"], "ru": "Я купил подержанный учебник.", "hint": "ein … das Lehrbuch"},
+      {"q": "Nach der ___ Prüfung haben wir gefeiert.", "a": "bestandenen", "opts": ["bestandenen", "bestehenden", "bestandene", "bestanden"], "ru": "После сданного экзамена мы праздновали.", "hint": "Partizip II, Dativ"},
+      {"q": "Psst! Weck das ___ Baby nicht!", "a": "schlafende", "opts": ["schlafende", "geschlafene", "schlafenden", "schlafend"], "ru": "Тсс! Не разбуди спящего малыша!", "hint": "Partizip I, das …"},
+      {"q": "Wegen der ___ Mieten suchen viele Studenten ein WG-Zimmer.", "a": "steigenden", "opts": ["steigenden", "steigende", "steigend", "steigender"], "ru": "Из-за растущей аренды многие студенты ищут комнату в общей квартире.", "hint": "wegen der … (Genitiv мн. ч.)"},
+      {"q": "Der ___ Text muss bis Freitag abgegeben werden.", "a": "geschriebene", "opts": ["geschriebene", "schreibende", "geschriebenen", "geschrieben"], "ru": "Написанный текст нужно сдать до пятницы.", "hint": "der … Nominativ"}
+    ]
+  },
+  "words": [
+    {"de": "die Hochschule", "ru": "вуз", "ex": "Sie studiert an einer Hochschule in Köln.", "exRu": "Она учится в вузе в Кёльне."},
+    {"de": "die Fakultät", "ru": "факультет", "ex": "Die Fakultät für Medizin ist groß.", "exRu": "Медицинский факультет большой."},
+    {"de": "der Studiengang", "ru": "специальность, программа", "ex": "Ich habe den Studiengang gewechselt.", "exRu": "Я сменил специальность."},
+    {"de": "sich einschreiben", "ru": "зачислиться", "ex": "Ich habe mich für Informatik eingeschrieben.", "exRu": "Я зачислился на информатику."},
+    {"de": "das Erstsemester", "ru": "первокурсник", "ex": "Die Erstsemester haben eine Party.", "exRu": "У первокурсников вечеринка."},
+    {"de": "die Studiengebühren", "ru": "плата за обучение", "ex": "In Deutschland gibt es kaum Studiengebühren.", "exRu": "В Германии почти нет платы за обучение."},
+    {"de": "das Stipendium", "ru": "стипендия", "ex": "Ich habe ein Stipendium bekommen.", "exRu": "Я получил стипендию."},
+    {"de": "die Vorlesung", "ru": "лекция", "ex": "Die Vorlesung beginnt um acht.", "exRu": "Лекция начинается в восемь."},
+    {"de": "das Seminar", "ru": "семинар", "ex": "Im Seminar diskutieren wir viel.", "exRu": "На семинаре мы много обсуждаем."},
+    {"de": "die Klausur", "ru": "письменный экзамен", "ex": "Morgen schreibe ich eine Klausur.", "exRu": "Завтра у меня письменный экзамен."},
+    {"de": "durchfallen", "ru": "провалиться (на экзамене)", "ex": "Ich bin durch die Prüfung gefallen.", "exRu": "Я провалил экзамен."},
+    {"de": "die Hausarbeit", "ru": "курсовая работа", "ex": "Die Hausarbeit hat zwanzig Seiten.", "exRu": "Курсовая — двадцать страниц."},
+    {"de": "die Abschlussarbeit", "ru": "дипломная работа", "ex": "Ich schreibe gerade meine Abschlussarbeit.", "exRu": "Я сейчас пишу дипломную работу."},
+    {"de": "der Betreuer", "ru": "научный руководитель", "ex": "Mein Betreuer ist sehr hilfsbereit.", "exRu": "Мой научный руководитель всегда готов помочь."},
+    {"de": "der Bachelor", "ru": "бакалавриат", "ex": "Nach dem Bachelor mache ich den Master.", "exRu": "После бакалавриата пойду в магистратуру."},
+    {"de": "der Master", "ru": "магистратура", "ex": "Der Master dauert zwei Jahre.", "exRu": "Магистратура длится два года."},
+    {"de": "die Promotion", "ru": "защита докторской (PhD)", "ex": "Sie arbeitet an ihrer Promotion.", "exRu": "Она работает над докторской."},
+    {"de": "das Auslandssemester", "ru": "семестр за границей", "ex": "Ich habe ein Auslandssemester in Spanien gemacht.", "exRu": "Я провёл семестр в Испании."},
+    {"de": "der Hörsaal", "ru": "аудитория (лекционная)", "ex": "Der Hörsaal ist voll.", "exRu": "Аудитория полная."},
+    {"de": "die Mitschrift", "ru": "конспект", "ex": "Kannst du mir deine Mitschrift leihen?", "exRu": "Одолжишь мне свой конспект?"},
+    {"de": "das Lehrbuch", "ru": "учебник", "ex": "Das Lehrbuch kostet sechzig Euro.", "exRu": "Учебник стоит шестьдесят евро."},
+    {"de": "der Studierende", "ru": "студент (нейтр.)", "ex": "Alle Studierenden müssen sich anmelden.", "exRu": "Все студенты должны записаться."},
+    {"de": "das Semester", "ru": "семестр", "ex": "Ich bin im dritten Semester.", "exRu": "Я на третьем семестре."},
+    {"de": "die Leistungspunkte", "ru": "кредиты, баллы (ECTS)", "ex": "Mir fehlen zehn Leistungspunkte.", "exRu": "Мне не хватает десяти кредитов."},
+    {"de": "der Kommilitone", "ru": "однокурсник", "ex": "Ich lerne mit einem Kommilitonen.", "exRu": "Я занимаюсь с однокурсником."},
+    {"de": "die Prüfungsphase", "ru": "сессия", "ex": "In der Prüfungsphase schlafe ich kaum.", "exRu": "Во время сессии я почти не сплю."},
+    {"de": "das Studentenwohnheim", "ru": "студенческое общежитие", "ex": "Ich wohne im Studentenwohnheim.", "exRu": "Я живу в студенческом общежитии."},
+    {"de": "der Rektor", "ru": "ректор", "ex": "Der Rektor hat das Semester eröffnet.", "exRu": "Ректор открыл семестр."}
+  ]
+}
