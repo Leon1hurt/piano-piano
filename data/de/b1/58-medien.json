@@ -59,6 +59,25 @@
     {"de": "der Zuhörer", "ru": "слушатель", "ex": "Die Zuhörer können live anrufen.", "exRu": "Слушатели могут позвонить в прямой эфир."},
     {"de": "die Auflage", "ru": "тираж", "ex": "Die Zeitung hat eine hohe Auflage.", "exRu": "У газеты большой тираж."},
     {"de": "seriös", "ru": "серьёзный, солидный", "ex": "Das ist eine seriöse Zeitung.", "exRu": "Это серьёзная газета."},
-    {"de": "die Reportage", "ru": "репортаж", "ex": "Hast du die Reportage über die Wahlen gesehen?", "exRu": "Ты видел репортаж о выборах?"}
+    {"de": "die Reportage", "ru": "репортаж", "ex": "Hast du die Reportage über die Wahlen gesehen?", "exRu": "Ты видел репортаж о выборах?"},
+    {"de": "die Nachrichten", "ru": "новости", "ex": "Ich schaue um acht die Nachrichten.", "exRu": "Я смотрю новости в восемь."},
+    {"de": "der Journalist", "ru": "журналист", "ex": "Der Journalist hat einen Artikel geschrieben.", "exRu": "Журналист написал статью."},
+    {"de": "der Podcast", "ru": "подкаст", "ex": "Ich höre einen Podcast über Politik.", "exRu": "Я слушаю подкаст о политике."},
+    {"de": "das Zeitgeschehen", "ru": "текущие события", "ex": "Wir sprechen über das Zeitgeschehen.", "exRu": "Мы говорим о текущих событиях."},
+    {"de": "die sozialen Netzwerke", "ru": "соцсети", "ex": "Viele informieren sich nur in sozialen Netzwerken.", "exRu": "Многие узнают новости только из соцсетей."},
+    {"de": "der Beitrag", "ru": "репортаж, материал", "ex": "Sie haben einen Beitrag über das Hochwasser gesendet.", "exRu": "Показали репортаж о наводнении."},
+    {"de": "senden", "ru": "передавать (в эфир)", "ex": "Das Spiel wird live gesendet.", "exRu": "Матч показывают в прямом эфире."},
+    {"de": "das Interview", "ru": "интервью", "ex": "Sie hat der Zeitung ein Interview gegeben.", "exRu": "Она дала газете интервью."},
+    {"de": "die Sensation", "ru": "сенсация", "ex": "Das ist eine echte Sensation!", "exRu": "Это настоящая сенсация!"},
+    {"de": "unparteiisch", "ru": "беспристрастный", "ex": "Ein Journalist sollte unparteiisch sein.", "exRu": "Журналист должен быть беспристрастным."},
+    {"de": "die Rundfunkgebühr", "ru": "плата за общественное ТВ и радио", "ex": "Jeder Haushalt zahlt die Rundfunkgebühr.", "exRu": "Каждое домохозяйство платит взнос за радио и ТВ."},
+    {"de": "das öffentlich-rechtliche Fernsehen", "ru": "общественное телевидение", "ex": "Das öffentlich-rechtliche Fernsehen hat einen Bildungsauftrag.", "exRu": "У общественного ТВ есть просветительская задача."},
+    {"de": "die Boulevardzeitung", "ru": "бульварная газета", "ex": "Die Boulevardzeitung liebt Skandale.", "exRu": "Бульварная газета обожает скандалы."},
+    {"de": "die Berichterstattung", "ru": "освещение (в СМИ)", "ex": "Die Berichterstattung war einseitig.", "exRu": "Освещение было однобоким."},
+    {"de": "die Tagesschau", "ru": "главные теленовости Германии", "ex": "Um acht kommt die Tagesschau.", "exRu": "В восемь начинается «Тагесшау»."},
+    {"de": "das Programm", "ru": "программа передач", "ex": "Was läuft heute im Programm?", "exRu": "Что сегодня в программе?"},
+    {"de": "die Eilmeldung", "ru": "срочное сообщение", "ex": "Eilmeldung: Der Zug steht.", "exRu": "Срочно: поезд стоит."},
+    {"de": "die Talkshow", "ru": "ток-шоу", "ex": "In der Talkshow wurde heftig gestritten.", "exRu": "В ток-шоу горячо спорили."},
+    {"de": "der Exklusivbericht", "ru": "эксклюзивный материал", "ex": "Die Zeitung bringt einen Exklusivbericht.", "exRu": "Газета публикует эксклюзив."}
   ]
 }

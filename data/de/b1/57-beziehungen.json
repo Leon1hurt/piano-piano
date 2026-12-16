@@ -59,6 +59,25 @@
     {"de": "der Seelenverwandte", "ru": "родственная душа", "ex": "Er ist mein Seelenverwandter.", "exRu": "Он моя родственная душа."},
     {"de": "flirten", "ru": "флиртовать", "ex": "Er flirtet mit allen.", "exRu": "Он флиртует со всеми."},
     {"de": "die Fernbeziehung", "ru": "отношения на расстоянии", "ex": "Eine Fernbeziehung ist nicht leicht.", "exRu": "Отношения на расстоянии — это непросто."},
-    {"de": "respektvoll", "ru": "уважительный", "ex": "Sie gehen respektvoll miteinander um.", "exRu": "Они уважительно относятся друг к другу."}
+    {"de": "respektvoll", "ru": "уважительный", "ex": "Sie gehen respektvoll miteinander um.", "exRu": "Они уважительно относятся друг к другу."},
+    {"de": "die Ehe", "ru": "брак", "ex": "Ihre Ehe hält seit dreißig Jahren.", "exRu": "Их браку тридцать лет."},
+    {"de": "sich scheiden lassen", "ru": "развестись", "ex": "Meine Eltern haben sich scheiden lassen.", "exRu": "Мои родители развелись."},
+    {"de": "das Paar", "ru": "пара", "ex": "Sie sind ein schönes Paar.", "exRu": "Они красивая пара."},
+    {"de": "das Date", "ru": "свидание", "ex": "Heute Abend habe ich ein Date.", "exRu": "Сегодня вечером у меня свидание."},
+    {"de": "verknallt", "ru": "втрескавшийся (разг.)", "ex": "Ich bin total in ihn verknallt.", "exRu": "Я по уши в него влюбилась."},
+    {"de": "der Ex", "ru": "бывший", "ex": "Ich habe meinen Ex wiedergesehen.", "exRu": "Я снова увидела бывшего."},
+    {"de": "die Zuneigung", "ru": "привязанность, симпатия", "ex": "Sie empfindet große Zuneigung für ihn.", "exRu": "Она испытывает к нему большую симпатию."},
+    {"de": "der gegenseitige Respekt", "ru": "взаимное уважение", "ex": "Gegenseitiger Respekt ist das Wichtigste.", "exRu": "Взаимное уважение — самое важное."},
+    {"de": "eine Liebeserklärung machen", "ru": "признаться в любви", "ex": "Endlich hat er ihr eine Liebeserklärung gemacht.", "exRu": "Наконец он признался ей в любви."},
+    {"de": "sich melden", "ru": "дать о себе знать", "ex": "Er meldet sich seit Wochen nicht.", "exRu": "Он неделями не даёт о себе знать."},
+    {"de": "das erste Date", "ru": "первое свидание", "ex": "Beim ersten Date war ich nervös.", "exRu": "На первом свидании я нервничал."},
+    {"de": "die Schwiegermutter", "ru": "свекровь, тёща", "ex": "Ich verstehe mich gut mit meiner Schwiegermutter.", "exRu": "Я хорошо лажу со свекровью."},
+    {"de": "der Liebeskummer", "ru": "любовная тоска", "ex": "Sie hat Liebeskummer.", "exRu": "Она страдает от несчастной любви."},
+    {"de": "der Heiratsantrag", "ru": "предложение руки и сердца", "ex": "Er hat ihr einen Heiratsantrag gemacht.", "exRu": "Он сделал ей предложение."},
+    {"de": "sich auseinanderleben", "ru": "отдалиться друг от друга", "ex": "Mit der Zeit haben sie sich auseinandergelebt.", "exRu": "Со временем они отдалились."},
+    {"de": "die Partnerbörse", "ru": "сайт знакомств", "ex": "Sie haben sich über eine Partnerbörse kennengelernt.", "exRu": "Они познакомились на сайте знакомств."},
+    {"de": "zärtlich", "ru": "нежный", "ex": "Er ist sehr zärtlich.", "exRu": "Он очень нежный."},
+    {"de": "die Beziehungspause", "ru": "пауза в отношениях", "ex": "Wir machen eine Beziehungspause.", "exRu": "Мы берём паузу в отношениях."},
+    {"de": "die Lebensgefährtin", "ru": "спутница жизни", "ex": "Das ist meine Lebensgefährtin.", "exRu": "Это моя спутница жизни."}
   ]
 }

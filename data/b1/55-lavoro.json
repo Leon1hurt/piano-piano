@@ -59,6 +59,20 @@
     {"it": "il lavoratore", "ru": "работник, трудящийся", "ex": "I lavoratori chiedono più sicurezza.", "exRu": "Работники требуют большей безопасности."},
     {"it": "il reddito", "ru": "доход", "ex": "Il reddito medio è aumentato.", "exRu": "Средний доход вырос."},
     {"it": "il compenso", "ru": "вознаграждение, оплата", "ex": "Il compenso è di mille euro.", "exRu": "Оплата — тысяча евро."},
-    {"it": "dimettersi", "ru": "уйти в отставку (dimesso)", "ex": "Il direttore si è dimesso.", "exRu": "Директор ушёл в отставку."}
+    {"it": "dimettersi", "ru": "уйти в отставку (dimesso)", "ex": "Il direttore si è dimesso.", "exRu": "Директор ушёл в отставку."},
+    {"it": "il colloquio di lavoro", "ru": "собеседование", "ex": "Domani ho un colloquio di lavoro.", "exRu": "Завтра у меня собеседование."},
+    {"it": "la candidatura", "ru": "кандидатура, отклик", "ex": "Ho inviato la mia candidatura.", "exRu": "Я отправил свой отклик."},
+    {"it": "il periodo di prova", "ru": "испытательный срок", "ex": "Il periodo di prova dura tre mesi.", "exRu": "Испытательный срок длится три месяца."},
+    {"it": "il turno di notte", "ru": "ночная смена", "ex": "Faccio il turno di notte in ospedale.", "exRu": "Я работаю в ночную смену в больнице."},
+    {"it": "la pausa pranzo", "ru": "обеденный перерыв", "ex": "La pausa pranzo dura un'ora.", "exRu": "Обеденный перерыв длится час."},
+    {"it": "il lavoro di squadra", "ru": "командная работа", "ex": "Qui conta il lavoro di squadra.", "exRu": "Здесь важна командная работа."},
+    {"it": "il cartellino", "ru": "пропуск; табель", "ex": "Ogni mattina timbro il cartellino.", "exRu": "Каждое утро я отмечаюсь на проходной."},
+    {"it": "l'orario flessibile", "ru": "гибкий график", "ex": "Abbiamo l'orario flessibile.", "exRu": "У нас гибкий график."},
+    {"it": "il contratto a progetto", "ru": "договор на проект", "ex": "Mi hanno offerto un contratto a progetto.", "exRu": "Мне предложили договор на проект."},
+    {"it": "il buono pasto", "ru": "талон на обед", "ex": "L'azienda ci dà i buoni pasto.", "exRu": "Компания даёт нам талоны на обед."},
+    {"it": "la trasferta", "ru": "командировка", "ex": "Sono in trasferta a Milano.", "exRu": "Я в командировке в Милане."},
+    {"it": "il collega d'ufficio", "ru": "коллега по офису", "ex": "Il mio collega d'ufficio parla troppo.", "exRu": "Мой коллега по офису слишком много говорит."},
+    {"it": "il caporeparto", "ru": "начальник отдела", "ex": "Il caporeparto ha approvato le ferie.", "exRu": "Начальник отдела утвердил отпуск."},
+    {"it": "il libero professionista", "ru": "фрилансер, специалист на себя", "ex": "Mio padre è un libero professionista.", "exRu": "Мой отец работает на себя."}
   ]
 }

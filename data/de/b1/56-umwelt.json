@@ -59,6 +59,25 @@
     {"de": "der Gletscher", "ru": "ледник", "ex": "Die Gletscher in den Alpen schmelzen.", "exRu": "Ледники в Альпах тают."},
     {"de": "schmelzen", "ru": "таять", "ex": "Der Schnee ist schon geschmolzen.", "exRu": "Снег уже растаял."},
     {"de": "der Waldbrand", "ru": "лесной пожар", "ex": "Der Waldbrand war nicht zu stoppen.", "exRu": "Лесной пожар было не остановить."},
-    {"de": "regional", "ru": "местный, региональный", "ex": "Ich kaufe regionales Gemüse.", "exRu": "Я покупаю местные овощи."}
+    {"de": "regional", "ru": "местный, региональный", "ex": "Ich kaufe regionales Gemüse.", "exRu": "Я покупаю местные овощи."},
+    {"de": "verschmutzen", "ru": "загрязнять", "ex": "Autos verschmutzen die Luft.", "exRu": "Машины загрязняют воздух."},
+    {"de": "der Biomüll", "ru": "пищевые отходы", "ex": "Die Schalen kommen in den Biomüll.", "exRu": "Очистки идут в пищевые отходы."},
+    {"de": "die gelbe Tonne", "ru": "жёлтый бак (для упаковки)", "ex": "Plastik gehört in die gelbe Tonne.", "exRu": "Пластик — в жёлтый бак."},
+    {"de": "das Einwegplastik", "ru": "одноразовый пластик", "ex": "Einwegplastik ist verboten.", "exRu": "Одноразовый пластик запрещён."},
+    {"de": "das Klima", "ru": "климат", "ex": "Das Klima verändert sich.", "exRu": "Климат меняется."},
+    {"de": "die Hitzewelle", "ru": "волна жары", "ex": "Eine Hitzewelle hat Europa erfasst.", "exRu": "Волна жары охватила Европу."},
+    {"de": "die Artenvielfalt", "ru": "биоразнообразие", "ex": "Wir müssen die Artenvielfalt schützen.", "exRu": "Нужно защищать биоразнообразие."},
+    {"de": "das Ökosystem", "ru": "экосистема", "ex": "Das Ökosystem im Meer ist empfindlich.", "exRu": "Морская экосистема хрупкая."},
+    {"de": "das Elektroauto", "ru": "электромобиль", "ex": "Ich fahre ein Elektroauto.", "exRu": "Я езжу на электромобиле."},
+    {"de": "Energie sparen", "ru": "экономить энергию", "ex": "Mach das Licht aus, um Energie zu sparen.", "exRu": "Выключи свет, чтобы экономить энергию."},
+    {"de": "das Trinkwasser", "ru": "питьевая вода", "ex": "Trinkwasser ist kostbar.", "exRu": "Питьевая вода драгоценна."},
+    {"de": "umweltfreundlich", "ru": "экологичный", "ex": "Das Produkt ist umweltfreundlich.", "exRu": "Продукт экологичный."},
+    {"de": "der Klimastreik", "ru": "климатическая забастовка", "ex": "Die Schüler gehen zum Klimastreik.", "exRu": "Школьники идут на климатическую забастовку."},
+    {"de": "der Umweltschutz", "ru": "охрана природы", "ex": "Umweltschutz geht uns alle an.", "exRu": "Охрана природы касается всех."},
+    {"de": "der Unverpacktladen", "ru": "магазин без упаковки", "ex": "Ich kaufe im Unverpacktladen ein.", "exRu": "Я покупаю в магазине без упаковки."},
+    {"de": "der CO2-Ausstoß", "ru": "выбросы CO2", "ex": "Der CO2-Ausstoß muss sinken.", "exRu": "Выбросы CO2 должны снизиться."},
+    {"de": "das Lastenrad", "ru": "грузовой велосипед", "ex": "Mit dem Lastenrad bringe ich die Kinder zur Kita.", "exRu": "На грузовом велосипеде я вожу детей в садик."},
+    {"de": "der Blühstreifen", "ru": "полоса цветов (для пчёл)", "ex": "Am Feld wurde ein Blühstreifen angelegt.", "exRu": "У поля посадили полосу цветов."},
+    {"de": "das Insektensterben", "ru": "вымирание насекомых", "ex": "Das Insektensterben bedroht die Natur.", "exRu": "Вымирание насекомых угрожает природе."}
   ]
 }

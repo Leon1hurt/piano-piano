@@ -57,6 +57,25 @@
     {"de": "der Lohn", "ru": "заработная плата", "ex": "Der Lohn wird am Monatsende überwiesen.", "exRu": "Зарплату переводят в конце месяца."},
     {"de": "das Einkommen", "ru": "доход", "ex": "Das durchschnittliche Einkommen ist gestiegen.", "exRu": "Средний доход вырос."},
     {"de": "die Rente", "ru": "пенсия", "ex": "Mein Vater geht nächstes Jahr in Rente.", "exRu": "Мой папа выходит на пенсию в следующем году."},
-    {"de": "das Praktikum", "ru": "стажировка", "ex": "Ich habe ein Praktikum von sechs Monaten gemacht.", "exRu": "Я прошёл шестимесячную стажировку."}
+    {"de": "das Praktikum", "ru": "стажировка", "ex": "Ich habe ein Praktikum von sechs Monaten gemacht.", "exRu": "Я прошёл шестимесячную стажировку."},
+    {"de": "der Arbeitsvertrag", "ru": "трудовой договор", "ex": "Ich habe den Arbeitsvertrag unterschrieben.", "exRu": "Я подписал трудовой договор."},
+    {"de": "die Nachtschicht", "ru": "ночная смена", "ex": "Diese Woche habe ich Nachtschicht.", "exRu": "На этой неделе у меня ночная смена."},
+    {"de": "die Mittagspause", "ru": "обеденный перерыв", "ex": "Die Mittagspause dauert eine Stunde.", "exRu": "Обеденный перерыв — час."},
+    {"de": "die Teamarbeit", "ru": "работа в команде", "ex": "Bei uns zählt Teamarbeit.", "exRu": "У нас важна работа в команде."},
+    {"de": "die Gleitzeit", "ru": "гибкий график", "ex": "Wir haben Gleitzeit.", "exRu": "У нас гибкий график."},
+    {"de": "der Betriebsrat", "ru": "производственный совет", "ex": "Der Betriebsrat vertritt die Mitarbeiter.", "exRu": "Производственный совет представляет сотрудников."},
+    {"de": "der Berufseinsteiger", "ru": "начинающий специалист", "ex": "Die Firma sucht Berufseinsteiger.", "exRu": "Фирма ищет начинающих специалистов."},
+    {"de": "die Stempeluhr", "ru": "табельные часы", "ex": "Morgens stemple ich an der Stempeluhr.", "exRu": "Утром я отмечаюсь на табельных часах."},
+    {"de": "der Krankenschein", "ru": "больничный лист", "ex": "Ich muss den Krankenschein abgeben.", "exRu": "Мне нужно сдать больничный."},
+    {"de": "das Arbeitszeugnis", "ru": "характеристика с работы", "ex": "Das Arbeitszeugnis war sehr gut.", "exRu": "Характеристика была очень хорошей."},
+    {"de": "die Dienstreise", "ru": "командировка", "ex": "Ich bin auf Dienstreise in München.", "exRu": "Я в командировке в Мюнхене."},
+    {"de": "der Abteilungsleiter", "ru": "начальник отдела", "ex": "Der Abteilungsleiter hat den Urlaub genehmigt.", "exRu": "Начальник отдела утвердил отпуск."},
+    {"de": "das Weihnachtsgeld", "ru": "рождественская премия", "ex": "Im Dezember gibt es Weihnachtsgeld.", "exRu": "В декабре — рождественская премия."},
+    {"de": "die Kantine", "ru": "столовая (на работе)", "ex": "Mittags essen wir in der Kantine.", "exRu": "В обед мы едим в столовой."},
+    {"de": "der Minijob", "ru": "мини-работа (до определённой суммы)", "ex": "Neben dem Studium habe ich einen Minijob.", "exRu": "Помимо учёбы у меня подработка."},
+    {"de": "der Feierabendverkehr", "ru": "пробки после работы", "ex": "Im Feierabendverkehr steht man lange.", "exRu": "В вечерних пробках стоишь долго."},
+    {"de": "der Quereinsteiger", "ru": "пришедший из другой профессии", "ex": "Als Quereinsteiger hatte ich es schwer.", "exRu": "Мне, как пришедшему из другой профессии, было трудно."},
+    {"de": "das Bewerbungsfoto", "ru": "фото для резюме", "ex": "Brauche ich ein Bewerbungsfoto?", "exRu": "Нужно ли мне фото для резюме?"},
+    {"de": "der Dienstwagen", "ru": "служебная машина", "ex": "Sie hat einen Dienstwagen.", "exRu": "У неё служебная машина."}
   ]
 }

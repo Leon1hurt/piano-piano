@@ -59,6 +59,20 @@
     {"it": "pubblicare", "ru": "публиковать", "ex": "Il giornale ha pubblicato l'intervista.", "exRu": "Газета опубликовала интервью."},
     {"it": "lo spettatore", "ru": "зритель", "ex": "Milioni di spettatori hanno visto la finale.", "exRu": "Миллионы зрителей смотрели финал."},
     {"it": "il discorso", "ru": "речь, выступление", "ex": "Il discorso del presidente è stato lungo.", "exRu": "Речь президента была длинной."},
-    {"it": "l'ascoltatore", "ru": "слушатель", "ex": "Gli ascoltatori possono chiamare in diretta.", "exRu": "Слушатели могут позвонить в прямой эфир."}
+    {"it": "l'ascoltatore", "ru": "слушатель", "ex": "Gli ascoltatori possono chiamare in diretta.", "exRu": "Слушатели могут позвонить в прямой эфир."},
+    {"it": "il podcast", "ru": "подкаст", "ex": "Ascolto un podcast di attualità.", "exRu": "Я слушаю подкаст о новостях."},
+    {"it": "l'attualità", "ru": "актуальные события", "ex": "Parliamo di attualità.", "exRu": "Поговорим о текущих событиях."},
+    {"it": "il servizio", "ru": "репортаж", "ex": "Hanno trasmesso un servizio sull'alluvione.", "exRu": "Показали репортаж о наводнении."},
+    {"it": "trasmettere", "ru": "транслировать", "ex": "La partita viene trasmessa in diretta.", "exRu": "Матч транслируют в прямом эфире."},
+    {"it": "la conferenza stampa", "ru": "пресс-конференция", "ex": "Il ministro ha tenuto una conferenza stampa.", "exRu": "Министр провёл пресс-конференцию."},
+    {"it": "il clickbait", "ru": "кликбейт", "ex": "Quel titolo è puro clickbait.", "exRu": "Этот заголовок — чистый кликбейт."},
+    {"it": "imparziale", "ru": "беспристрастный", "ex": "Un giornalista dovrebbe essere imparziale.", "exRu": "Журналист должен быть беспристрастным."},
+    {"it": "il giornale radio", "ru": "радионовости", "ex": "Ascolto il giornale radio in macchina.", "exRu": "Я слушаю радионовости в машине."},
+    {"it": "il palinsesto", "ru": "сетка вещания", "ex": "Il palinsesto cambia in estate.", "exRu": "Летом сетка вещания меняется."},
+    {"it": "l'ultima ora", "ru": "срочные новости", "ex": "Notizia dell'ultima ora: il treno è fermo.", "exRu": "Срочно: поезд стоит."},
+    {"it": "il talk show", "ru": "ток-шоу", "ex": "Il talk show politico va in onda il martedì.", "exRu": "Политическое ток-шоу выходит по вторникам."},
+    {"it": "il paparazzo", "ru": "папарацци", "ex": "I paparazzi aspettano davanti all'hotel.", "exRu": "Папарацци ждут у отеля."},
+    {"it": "il direttore del giornale", "ru": "главный редактор газеты", "ex": "Il direttore del giornale si è dimesso.", "exRu": "Главный редактор газеты ушёл в отставку."},
+    {"it": "l'emittente", "ru": "телерадиокомпания", "ex": "È un'emittente locale.", "exRu": "Это местная телекомпания."}
   ]
 }

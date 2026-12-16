@@ -59,6 +59,20 @@
     {"it": "sciogliersi", "ru": "таять (sciolto)", "ex": "La neve si è sciolta.", "exRu": "Снег растаял."},
     {"it": "la deforestazione", "ru": "вырубка лесов", "ex": "La deforestazione minaccia l'Amazzonia.", "exRu": "Вырубка лесов угрожает Амазонии."},
     {"it": "l'incendio", "ru": "пожар", "ex": "L'incendio ha bruciato il bosco.", "exRu": "Пожар сжёг лес."},
-    {"it": "a km zero", "ru": "местный (о продуктах)", "ex": "Compro solo verdura a km zero.", "exRu": "Я покупаю только местные овощи."}
+    {"it": "a km zero", "ru": "местный (о продуктах)", "ex": "Compro solo verdura a km zero.", "exRu": "Я покупаю только местные овощи."},
+    {"it": "inquinare", "ru": "загрязнять", "ex": "Le auto inquinano molto.", "exRu": "Машины сильно загрязняют воздух."},
+    {"it": "i rifiuti", "ru": "отходы, мусор", "ex": "I rifiuti si portano fuori la sera.", "exRu": "Мусор выносят вечером."},
+    {"it": "la plastica monouso", "ru": "одноразовый пластик", "ex": "La plastica monouso è vietata.", "exRu": "Одноразовый пластик запрещён."},
+    {"it": "il clima", "ru": "климат", "ex": "Il clima sta cambiando.", "exRu": "Климат меняется."},
+    {"it": "la temperatura media", "ru": "средняя температура", "ex": "La temperatura media è salita.", "exRu": "Средняя температура выросла."},
+    {"it": "l'ondata di caldo", "ru": "волна жары", "ex": "Un'ondata di caldo ha colpito il Sud.", "exRu": "Волна жары накрыла Юг."},
+    {"it": "la biodiversità", "ru": "биоразнообразие", "ex": "Bisogna proteggere la biodiversità.", "exRu": "Нужно защищать биоразнообразие."},
+    {"it": "l'ecosistema", "ru": "экосистема", "ex": "L'ecosistema marino è fragile.", "exRu": "Морская экосистема хрупкая."},
+    {"it": "risparmiare energia", "ru": "экономить энергию", "ex": "Spegni la luce per risparmiare energia.", "exRu": "Выключай свет, чтобы экономить энергию."},
+    {"it": "l'acqua potabile", "ru": "питьевая вода", "ex": "L'acqua potabile è preziosa.", "exRu": "Питьевая вода драгоценна."},
+    {"it": "il combustibile fossile", "ru": "ископаемое топливо", "ex": "Dobbiamo abbandonare i combustibili fossili.", "exRu": "Нужно отказаться от ископаемого топлива."},
+    {"it": "ecologico", "ru": "экологичный", "ex": "Uso detersivi ecologici.", "exRu": "Я пользуюсь экологичными моющими средствами."},
+    {"it": "lo sciopero per il clima", "ru": "климатическая забастовка", "ex": "Gli studenti partecipano allo sciopero per il clima.", "exRu": "Студенты участвуют в климатической забастовке."},
+    {"it": "la tutela dell'ambiente", "ru": "охрана природы", "ex": "La tutela dell'ambiente riguarda tutti.", "exRu": "Охрана природы касается всех."}
   ]
 }
