@@ -1,0 +1,62 @@
+{
+  "id": "b2/81-justiz",
+  "title": "Права и правосудие",
+  "titleDe": "Recht und Justiz",
+  "emoji": "⚖️",
+  "talk": {"role": "Herr Keller, журналист отдела криминальной хроники", "scene": "Вы вместе разбираете загадочную кражу из музея, о которой пишут все газеты.", "tasks": ["выскажи догадки о прошлом: Der Täter wird durch das Fenster eingestiegen sein", "отличи факты от предположений: wurde verhaftet vs. wird … gewesen sein", "скажи своё мнение о наказании: Die Strafe ist gerecht / zu milde"]},
+  "grammar": {
+    "title": "Er wird es vergessen haben — Futur II и предположения о прошлом",
+    "text": [
+      "Futur II строится так: werden + Partizip II + haben или sein в конце: Er wird den Bus verpasst haben. Sie wird schon angekommen sein. Haben или sein выбираем так же, как в Perfekt.",
+      "Чаще всего Futur II значит не будущее, а догадку о прошлом: «наверное, он…». Er ist nicht da. Er wird den Termin vergessen haben — «он, наверное, забыл про встречу». Часто добавляют wohl, sicher, schon.",
+      "Реже Futur II говорит о том, что будет завершено к сроку: Bis Mai werde ich die Prüfung bestanden haben — «к маю я уже сдам экзамен». В разговоре вместо этого чаще просто Perfekt: Bis Mai habe ich die Prüfung bestanden."
+    ],
+    "table": {
+      "head": ["Значение", "Пример", "Перевод"],
+      "rows": [
+        ["догадка о прошлом", "Er wird den Bus verpasst haben.", "Он, наверное, опоздал на автобус."],
+        ["с wohl / sicher", "Sie wird wohl krank gewesen sein.", "Она, видимо, болела."],
+        ["глагол с sein", "Der Dieb wird ins Ausland geflohen sein.", "Вор, наверное, сбежал за границу."],
+        ["завершится к сроку", "Bis Mai werde ich das Buch beendet haben.", "К маю я уже дочитаю книгу."]
+      ]
+    },
+    "drills": [
+      {"q": "Der Täter wird durch das Fenster ___ sein.", "a": "eingestiegen", "opts": ["eingestiegen", "einsteigen", "eingestiegen haben", "steigt ein"], "ru": "Преступник, наверное, залез через окно.", "hint": "Partizip II + sein"},
+      {"q": "Bis Freitag wird das Gericht das Urteil ___ haben.", "a": "gesprochen", "opts": ["gesprochen", "sprechen", "spricht", "gesprochen worden"], "ru": "К пятнице суд уже вынесет приговор.", "hint": "Partizip II + haben"},
+      {"q": "Er ist nicht da. Er wird den Termin vergessen ___.", "a": "haben", "opts": ["haben", "sein", "werden", "hat"], "ru": "Его нет. Наверное, он забыл про встречу.", "hint": "vergessen — с haben"},
+      {"q": "Die Zeugin wird sich wohl ___ haben.", "a": "geirrt", "opts": ["geirrt", "irren", "geirrt sein", "irrt"], "ru": "Свидетельница, видимо, ошиблась.", "hint": "Partizip II"},
+      {"q": "Bis morgen ___ die Polizei den Täter gefunden haben.", "a": "wird", "opts": ["wird", "hat", "ist", "würde"], "ru": "К завтрашнему дню полиция найдёт преступника.", "hint": "werden + … + haben"},
+      {"q": "Der Dieb wird schon längst ins Ausland ___ sein.", "a": "geflohen", "opts": ["geflohen", "fliehen", "flieht", "geflieht"], "ru": "Вор, наверное, давно сбежал за границу.", "hint": "fliehen — geflohen"}
+    ]
+  },
+  "words": [
+    {"de": "die Justiz", "ru": "правосудие, юстиция", "ex": "Die Justiz arbeitet zu langsam.", "exRu": "Правосудие работает слишком медленно."},
+    {"de": "der Richter", "ru": "судья", "ex": "Der Richter verkündete das Urteil.", "exRu": "Судья огласил приговор."},
+    {"de": "der Prozess", "ru": "судебный процесс", "ex": "Der Prozess dauert Monate.", "exRu": "Процесс длится месяцы."},
+    {"de": "der Angeklagte", "ru": "обвиняемый", "ex": "Der Angeklagte schweigt.", "exRu": "Обвиняемый молчит."},
+    {"de": "der Zeuge", "ru": "свидетель", "ex": "Der Zeuge hat alles gesehen.", "exRu": "Свидетель всё видел."},
+    {"de": "die Zeugenaussage", "ru": "показания свидетеля", "ex": "Ihre Zeugenaussage war entscheidend.", "exRu": "Её показания были решающими."},
+    {"de": "der Beweis", "ru": "доказательство", "ex": "Es fehlen Beweise.", "exRu": "Не хватает доказательств."},
+    {"de": "das Urteil", "ru": "приговор, решение суда", "ex": "Das Urteil fällt morgen.", "exRu": "Приговор вынесут завтра."},
+    {"de": "verurteilen", "ru": "приговаривать, осуждать", "ex": "Er wurde zu drei Jahren verurteilt.", "exRu": "Его приговорили к трём годам."},
+    {"de": "freisprechen", "ru": "оправдывать", "ex": "Das Gericht hat ihn freigesprochen.", "exRu": "Суд его оправдал."},
+    {"de": "die Straftat", "ru": "преступление", "ex": "Fahren ohne Führerschein ist eine Straftat.", "exRu": "Езда без прав — преступление."},
+    {"de": "der Betrüger", "ru": "мошенник", "ex": "Der Betrüger gab sich als Polizist aus.", "exRu": "Мошенник выдавал себя за полицейского."},
+    {"de": "der Verdächtige", "ru": "подозреваемый", "ex": "Der Verdächtige wurde verhört.", "exRu": "Подозреваемого допросили."},
+    {"de": "verhaften", "ru": "арестовывать", "ex": "Die Polizei hat zwei Männer verhaftet.", "exRu": "Полиция арестовала двух мужчин."},
+    {"de": "die Ermittlungen", "ru": "расследование", "ex": "Die Ermittlungen laufen noch.", "exRu": "Расследование ещё идёт."},
+    {"de": "ermitteln", "ru": "расследовать", "ex": "Die Polizei ermittelt wegen Diebstahls.", "exRu": "Полиция расследует кражу."},
+    {"de": "das Opfer", "ru": "жертва", "ex": "Das Opfer wurde leicht verletzt.", "exRu": "Пострадавший получил лёгкие травмы."},
+    {"de": "das Gefängnis", "ru": "тюрьма", "ex": "Er saß fünf Jahre im Gefängnis.", "exRu": "Он отсидел пять лет в тюрьме."},
+    {"de": "die Geldstrafe", "ru": "штраф (по суду)", "ex": "Sie musste eine Geldstrafe zahlen.", "exRu": "Ей пришлось заплатить штраф."},
+    {"de": "die Berufung", "ru": "апелляция", "ex": "Der Anwalt legt Berufung ein.", "exRu": "Адвокат подаёт апелляцию."},
+    {"de": "die Meinungsfreiheit", "ru": "свобода слова", "ex": "Meinungsfreiheit ist ein Grundrecht.", "exRu": "Свобода слова — основное право."},
+    {"de": "schuldig", "ru": "виновный", "ex": "Er wurde für schuldig erklärt.", "exRu": "Его признали виновным."},
+    {"de": "unschuldig", "ru": "невиновный", "ex": "Bis zum Urteil gilt sie als unschuldig.", "exRu": "До приговора она считается невиновной."},
+    {"de": "der Täter", "ru": "преступник", "ex": "Der Täter ist geflohen.", "exRu": "Преступник скрылся."},
+    {"de": "die Staatsanwältin", "ru": "прокурор (женщина)", "ex": "Die Staatsanwältin fordert zehn Jahre.", "exRu": "Прокурор требует десять лет."},
+    {"de": "der Einbruch", "ru": "кража со взломом", "ex": "Nach dem Einbruch fehlte der Schmuck.", "exRu": "После взлома пропали украшения."},
+    {"de": "der Tatort", "ru": "место преступления", "ex": "Die Polizei sperrte den Tatort ab.", "exRu": "Полиция оцепила место преступления."},
+    {"de": "gestehen", "ru": "признаваться", "ex": "Am Ende hat er alles gestanden.", "exRu": "В конце концов он во всём признался."}
+  ]
+}

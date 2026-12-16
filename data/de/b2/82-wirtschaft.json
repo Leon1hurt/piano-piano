@@ -1,0 +1,63 @@
+{
+  "id": "b2/82-wirtschaft",
+  "title": "Экономика и потребление",
+  "titleDe": "Wirtschaft und Konsum",
+  "emoji": "💹",
+  "talk": {"role": "Frau Hoffmann, консультант банка во Франкфурте", "scene": "Ты хочешь взять кредит на квартиру и обсуждаешь условия.", "tasks": ["спроси об условиях: der Zinssatz, die Laufzeit, die Sicherheiten", "используй условные союзы: Ich unterschreibe, sofern… / es sei denn, …", "обсудите, как инфляция и цены влияют на твои планы"]},
+  "grammar": {
+    "title": "Falls, sofern, es sei denn — условия без wenn",
+    "text": [
+      "Кроме wenn, условие можно выразить союзами falls и sofern — «если, в случае если», «при условии что». Глагол уходит в конец, как после wenn: Falls Sie Fragen haben, rufen Sie an. Ich leihe dir das Geld, sofern du es zurückzahlst.",
+      "Es sei denn — «если только не». После него обычный порядок слов, глагол на втором месте: Die Preise steigen weiter, es sei denn, die Zentralbank erhöht die Zinsen. Vorausgesetzt, dass — «при условии, что»: Wir kaufen, vorausgesetzt, dass der Preis stimmt.",
+      "Условие можно сказать и без глагола: bei + Dativ (bei Regen — в случае дождя, bei Fragen — если будут вопросы) или im Fall(e) + Genitiv (im Falle eines Streiks — в случае забастовки). Это типично для деловых текстов и объявлений."
+    ],
+    "table": {
+      "head": ["Союз", "Порядок слов", "Пример"],
+      "rows": [
+        ["falls / sofern", "глагол в конце", "Falls es regnet, bleiben wir zu Hause."],
+        ["es sei denn", "глагол на 2-м месте", "Ich komme, es sei denn, ich bin krank."],
+        ["vorausgesetzt, dass", "глагол в конце", "…, vorausgesetzt, dass du hilfst."],
+        ["bei + Dativ", "без глагола", "Bei Fragen melden Sie sich."],
+        ["im Fall(e) + Genitiv", "без глагола", "Im Falle eines Unfalls rufen Sie 112."]
+      ]
+    },
+    "drills": [
+      {"q": "Ich leihe dir das Geld, ___ du es bis Mai zurückzahlst.", "a": "sofern", "opts": ["sofern", "obwohl", "trotzdem", "deshalb"], "ru": "Я одолжу тебе денег, при условии что ты вернёшь их до мая.", "hint": "при условии что"},
+      {"q": "Die Preise steigen weiter, es sei denn, die Zentralbank ___ die Zinsen.", "a": "erhöht", "opts": ["erhöht", "erhöhe", "erhöhen", "erhöhst"], "ru": "Цены будут расти дальше, если только центробанк не поднимет ставки.", "hint": "обычный порядок, 3-е лицо"},
+      {"q": "___ Sie Fragen haben, rufen Sie uns an.", "a": "Falls", "opts": ["Falls", "Obwohl", "Damit", "Trotzdem"], "ru": "Если у вас будут вопросы, позвоните нам.", "hint": "если, в случае если"},
+      {"q": "Im Falle ___ Streiks fallen die Züge aus.", "a": "eines", "opts": ["eines", "ein", "einem", "einen"], "ru": "В случае забастовки поезда отменяются.", "hint": "im Falle + Genitiv"},
+      {"q": "Wir unterschreiben, vorausgesetzt, ___ der Preis stimmt.", "a": "dass", "opts": ["dass", "ob", "was", "als"], "ru": "Мы подпишем, при условии что цена устроит.", "hint": "vorausgesetzt, …"},
+      {"q": "___ schlechtem Wetter findet der Markt in der Halle statt.", "a": "Bei", "opts": ["Bei", "Im", "Falls", "Mit"], "ru": "В случае плохой погоды рынок проходит в зале.", "hint": "+ Dativ, без глагола"}
+    ]
+  },
+  "words": [
+    {"de": "die Wirtschaftskrise", "ru": "экономический кризис", "ex": "Die Wirtschaftskrise traf alle.", "exRu": "Экономический кризис ударил по всем."},
+    {"de": "die Inflation", "ru": "инфляция", "ex": "Die Inflation lag bei fünf Prozent.", "exRu": "Инфляция составляла пять процентов."},
+    {"de": "das Bruttoinlandsprodukt", "ru": "ВВП", "ex": "Das Bruttoinlandsprodukt stieg um ein Prozent.", "exRu": "ВВП вырос на один процент."},
+    {"de": "der Verbraucher", "ru": "потребитель", "ex": "Verbraucher haben Rechte.", "exRu": "У потребителей есть права."},
+    {"de": "der Konsum", "ru": "потребление", "ex": "Der Konsum ist im Dezember gesunken.", "exRu": "Потребление в декабре снизилось."},
+    {"de": "die Kaufkraft", "ru": "покупательская способность", "ex": "Die Kaufkraft hat abgenommen.", "exRu": "Покупательская способность снизилась."},
+    {"de": "die Preiserhöhung", "ru": "повышение цен", "ex": "Die Preiserhöhung trifft vor allem Familien.", "exRu": "Повышение цен бьёт прежде всего по семьям."},
+    {"de": "die Rezession", "ru": "рецессия, спад", "ex": "Das Land steckt in einer Rezession.", "exRu": "Страна в рецессии."},
+    {"de": "das Wachstum", "ru": "рост", "ex": "Man erwartet ein leichtes Wachstum.", "exRu": "Ожидают небольшой рост."},
+    {"de": "der Export", "ru": "экспорт", "ex": "Autos sind Deutschlands wichtigster Export.", "exRu": "Автомобили — главный экспорт Германии."},
+    {"de": "der Unternehmer", "ru": "предприниматель", "ex": "Er ist ein erfolgreicher Unternehmer.", "exRu": "Он успешный предприниматель."},
+    {"de": "der Umsatz", "ru": "оборот, выручка", "ex": "Der Umsatz hat sich verdoppelt.", "exRu": "Оборот удвоился."},
+    {"de": "die Bilanz", "ru": "баланс, итог", "ex": "Die Bilanz des Jahres ist positiv.", "exRu": "Итоги года положительные."},
+    {"de": "die Steuerhinterziehung", "ru": "уклонение от налогов", "ex": "Steuerhinterziehung ist eine Straftat.", "exRu": "Уклонение от налогов — преступление."},
+    {"de": "die Staatsverschuldung", "ru": "госдолг", "ex": "Die Staatsverschuldung ist gestiegen.", "exRu": "Госдолг вырос."},
+    {"de": "die Börse", "ru": "биржа", "ex": "Die Börse schloss im Minus.", "exRu": "Биржа закрылась в минусе."},
+    {"de": "die Aktie", "ru": "акция (ценная бумага)", "ex": "Sie hat Aktien gekauft.", "exRu": "Она купила акции."},
+    {"de": "die Globalisierung", "ru": "глобализация", "ex": "Die Globalisierung hat Vor- und Nachteile.", "exRu": "У глобализации есть плюсы и минусы."},
+    {"de": "Angebot und Nachfrage", "ru": "спрос и предложение", "ex": "Der Preis hängt von Angebot und Nachfrage ab.", "exRu": "Цена зависит от спроса и предложения."},
+    {"de": "der Mindestlohn", "ru": "минимальная зарплата", "ex": "Der Mindestlohn wurde erhöht.", "exRu": "Минимальную зарплату повысили."},
+    {"de": "der Wohlstand", "ru": "благосостояние", "ex": "Der Wohlstand ist ungleich verteilt.", "exRu": "Благосостояние распределено неравномерно."},
+    {"de": "die Lieferkette", "ru": "цепочка поставок", "ex": "Die Lieferkette ist unterbrochen.", "exRu": "Цепочка поставок прервана."},
+    {"de": "der Gewinn", "ru": "прибыль", "ex": "Die Firma macht hohe Gewinne.", "exRu": "Фирма получает высокую прибыль."},
+    {"de": "der Verlust", "ru": "убыток", "ex": "Dieses Jahr gab es Verluste.", "exRu": "В этом году были убытки."},
+    {"de": "die Hypothek", "ru": "ипотека", "ex": "Wir haben eine Hypothek aufgenommen.", "exRu": "Мы взяли ипотеку."},
+    {"de": "die Laufzeit", "ru": "срок (кредита, договора)", "ex": "Der Kredit hat eine Laufzeit von zehn Jahren.", "exRu": "Кредит выдан на десять лет."},
+    {"de": "die Verlagerung", "ru": "перенос (производства)", "ex": "Die Verlagerung nach Asien kostet Jobs.", "exRu": "Перенос производства в Азию стоит рабочих мест."},
+    {"de": "der Import", "ru": "импорт", "ex": "Der Import von Gas ist gesunken.", "exRu": "Импорт газа сократился."}
+  ]
+}

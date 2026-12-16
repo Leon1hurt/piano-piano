@@ -1,0 +1,63 @@
+{
+  "id": "b2/79-migration",
+  "title": "Миграция и интеграция",
+  "titleDe": "Migration und Integration",
+  "emoji": "🌍",
+  "talk": {"role": "Frau Yilmaz, консультант по интеграции в Кёльне", "scene": "Ты берёшь у неё интервью для статьи о жизни мигрантов в Германии.", "tasks": ["спроси, с какими трудностями сталкиваются новички: Behörden, Sprache, Arbeit", "используй расширенное определение: die in Köln lebenden Familien / der vor Jahren eingewanderte Vater", "спроси её мнение: что помогает интеграции, а что мешает"]},
+  "grammar": {
+    "title": "Die in Berlin lebenden Familien — расширенное определение",
+    "text": [
+      "В газетах и официальных текстах немцы часто «упаковывают» целое придаточное перед существительным. Вместо die Familien, die in Berlin leben пишут die in Berlin lebenden Familien. Это называется Partizipialattribut.",
+      "Partizip I (инфинитив + d: lebend, steigend, wartend) значит «который делает сейчас»: die steigenden Preise — растущие цены. Partizip II значит «который был сделан» или «который уже совершил»: das renovierte Haus, der angekommene Zug.",
+      "Причастие получает обычное окончание прилагательного (der lebende, eine lebende, den lebenden…), а все уточнения стоят между артиклем и причастием: der vor zehn Jahren aus Syrien eingewanderte Arzt. Читать удобно с конца: сначала существительное, потом — что о нём сказано."
+    ],
+    "table": {
+      "head": ["Тип", "Значение", "Пример"],
+      "rows": [
+        ["Partizip I", "который делает (сейчас)", "die wartenden Menschen"],
+        ["Partizip II", "который был сделан", "das anerkannte Diplom"],
+        ["Partizip II (sein-глаголы)", "который уже совершил", "der angekommene Zug"],
+        ["с уточнениями", "всё стоит перед существительным", "die in Berlin lebenden Familien"],
+        ["= Relativsatz", "то же придаточным", "die Familien, die in Berlin leben"]
+      ]
+    },
+    "drills": [
+      {"q": "Die in Deutschland ___ Menschen haben oft zwei Pässe.", "a": "lebenden", "opts": ["lebenden", "gelebten", "leben", "lebend"], "ru": "Люди, живущие в Германии, часто имеют два паспорта.", "hint": "Partizip I + окончание"},
+      {"q": "Der vor zehn Jahren ___ Arzt arbeitet jetzt in Köln.", "a": "eingewanderte", "opts": ["eingewanderte", "einwandernde", "eingewandert", "einwandern"], "ru": "Врач, иммигрировавший десять лет назад, теперь работает в Кёльне.", "hint": "уже совершил → Partizip II"},
+      {"q": "Die im Ausland ___ Abschlüsse müssen anerkannt werden.", "a": "erworbenen", "opts": ["erworbenen", "erwerbenden", "erworben", "erwerben"], "ru": "Дипломы, полученные за границей, должны быть признаны.", "hint": "были получены → Partizip II"},
+      {"q": "Die ständig ___ Zahl der Anträge ist ein Problem.", "a": "steigende", "opts": ["steigende", "steigend", "gestiegen", "steigen"], "ru": "Постоянно растущее число заявлений — проблема.", "hint": "растёт сейчас → Partizip I"},
+      {"q": "Wir sprachen mit einer gerade ___ Familie.", "a": "angekommenen", "opts": ["angekommenen", "angekommen", "angekommene", "ankommen"], "ru": "Мы поговорили с только что приехавшей семьёй.", "hint": "Dativ после einer"},
+      {"q": "Das von der Stadt ___ Programm hilft bei der Wohnungssuche.", "a": "organisierte", "opts": ["organisierte", "organisierende", "organisiert", "organisieren"], "ru": "Программа, организованная городом, помогает в поиске жилья.", "hint": "было организовано → Partizip II"}
+    ]
+  },
+  "words": [
+    {"de": "die Migration", "ru": "миграция", "ex": "Migration gab es schon immer.", "exRu": "Миграция была всегда."},
+    {"de": "der Migrant", "ru": "мигрант", "ex": "Viele Migranten arbeiten in der Pflege.", "exRu": "Многие мигранты работают в сфере ухода."},
+    {"de": "einwandern", "ru": "иммигрировать", "ex": "Seine Eltern sind 1990 eingewandert.", "exRu": "Его родители иммигрировали в 1990 году."},
+    {"de": "das Asyl", "ru": "убежище", "ex": "Er hat Asyl beantragt.", "exRu": "Он попросил убежища."},
+    {"de": "der Asylantrag", "ru": "заявление на убежище", "ex": "Ihr Asylantrag wurde anerkannt.", "exRu": "Её заявление на убежище одобрили."},
+    {"de": "die Einbürgerung", "ru": "получение гражданства", "ex": "Für die Einbürgerung braucht man einen Test.", "exRu": "Для получения гражданства нужен тест."},
+    {"de": "die Abschiebung", "ru": "депортация", "ex": "Ihm droht die Abschiebung.", "exRu": "Ему грозит депортация."},
+    {"de": "abschieben", "ru": "депортировать", "ex": "Die Familie wurde abgeschoben.", "exRu": "Семью депортировали."},
+    {"de": "die Fachkraft", "ru": "квалифицированный специалист", "ex": "Deutschland sucht Fachkräfte.", "exRu": "Германия ищет специалистов."},
+    {"de": "die Willkommenskultur", "ru": "культура гостеприимства", "ex": "Man sprach viel von Willkommenskultur.", "exRu": "Много говорили о культуре гостеприимства."},
+    {"de": "die Vielfalt", "ru": "многообразие", "ex": "Die Vielfalt macht die Stadt reich.", "exRu": "Многообразие делает город богаче."},
+    {"de": "die Diskriminierung", "ru": "дискриминация", "ex": "Diskriminierung bei der Wohnungssuche ist verboten.", "exRu": "Дискриминация при поиске жилья запрещена."},
+    {"de": "der Rassismus", "ru": "расизм", "ex": "Die Schule kämpft gegen Rassismus.", "exRu": "Школа борется с расизмом."},
+    {"de": "zweisprachig", "ru": "двуязычный", "ex": "Die Kinder wachsen zweisprachig auf.", "exRu": "Дети растут двуязычными."},
+    {"de": "die Zuwanderung", "ru": "приток мигрантов", "ex": "Ohne Zuwanderung schrumpft die Bevölkerung.", "exRu": "Без притока мигрантов население сокращается."},
+    {"de": "das Aufnahmeland", "ru": "принимающая страна", "ex": "Das Aufnahmeland bietet Sprachkurse an.", "exRu": "Принимающая страна предлагает языковые курсы."},
+    {"de": "die Anerkennung", "ru": "признание", "ex": "Die Anerkennung des Diploms dauert lange.", "exRu": "Признание диплома занимает много времени."},
+    {"de": "anerkennen", "ru": "признавать", "ex": "Ihr Abschluss wurde anerkannt.", "exRu": "Её диплом признали."},
+    {"de": "der Familiennachzug", "ru": "воссоединение семьи", "ex": "Der Familiennachzug ist streng geregelt.", "exRu": "Воссоединение семьи строго регулируется."},
+    {"de": "die Parallelgesellschaft", "ru": "замкнутая община", "ex": "Niemand will Parallelgesellschaften.", "exRu": "Никто не хочет замкнутых общин."},
+    {"de": "die Ausländerfeindlichkeit", "ru": "ксенофобия", "ex": "Ausländerfeindlichkeit hat viele Ursachen.", "exRu": "У ксенофобии много причин."},
+    {"de": "die zweite Generation", "ru": "второе поколение", "ex": "Die zweite Generation ist hier geboren.", "exRu": "Второе поколение родилось здесь."},
+    {"de": "der Zuwanderer", "ru": "приезжий, мигрант", "ex": "Viele Zuwanderer gründen eigene Firmen.", "exRu": "Многие приезжие открывают свои фирмы."},
+    {"de": "das Vorurteil", "ru": "предрассудок", "ex": "Wir müssen Vorurteile abbauen.", "exRu": "Нам нужно избавляться от предрассудков."},
+    {"de": "die Muttersprache", "ru": "родной язык", "ex": "Seine Muttersprache ist Arabisch.", "exRu": "Его родной язык — арабский."},
+    {"de": "die Erstaufnahmeeinrichtung", "ru": "центр первичного приёма", "ex": "Zuerst wohnte er in einer Erstaufnahmeeinrichtung.", "exRu": "Сначала он жил в центре первичного приёма."},
+    {"de": "die Duldung", "ru": "временный отказ от депортации", "ex": "Mit einer Duldung darf sie vorerst bleiben.", "exRu": "С «Duldung» она пока может остаться."},
+    {"de": "die Ausbeutung", "ru": "эксплуатация", "ex": "Die Ausbeutung von Erntehelfern ist verboten.", "exRu": "Эксплуатация сезонных рабочих запрещена."}
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "b2/81-giustizia",
+  "title": "Права и правосудие",
+  "titleIt": "Diritti e giustizia",
+  "emoji": "⚖️",
+  "talk": {"role": "Марко, журналист отдела криминальной хроники", "scene": "Вы вместе обсуждаете громкое дело о мошенничестве, о котором пишут все газеты.", "tasks": ["перескажи новость осторожно: Secondo la polizia, il truffatore sarebbe fuggito…", "отличи факты от слухов: è stato arrestato vs. avrebbe confessato", "скажи своё мнение о наказании: la pena è giusta / troppo leggera"]},
+  "grammar": {
+    "title": "Il ladro sarebbe fuggito — condizionale для непроверенных новостей",
+    "text": [
+      "В новостях итальянцы используют condizionale, когда информация не подтверждена: Il ladro sarebbe fuggito in moto — «вор, по имеющимся данным, скрылся на мотоцикле». Журналист как бы говорит: «так сообщают, но я не ручаюсь».",
+      "Для того, что происходит сейчас, — condizionale presente: Il sospettato si troverebbe a Roma (якобы находится в Риме). Для прошлого — condizionale passato: L'imputato avrebbe confessato (якобы признался).",
+      "Часто рядом стоят слова-источники: secondo la polizia, stando ai testimoni, secondo indiscrezioni. Если факт подтверждён, используют обычное indicativo: Il ladro è stato arrestato."
+    ],
+    "table": {
+      "head": ["Что", "Форма", "Пример"],
+      "rows": [
+        ["сейчас (не подтверждено)", "condizionale presente", "Il sospettato si troverebbe a Roma."],
+        ["в прошлом (не подтверждено)", "condizionale passato", "Il ladro sarebbe fuggito."],
+        ["источник", "secondo…, stando a…", "Secondo i testimoni, …"],
+        ["подтверждённый факт", "indicativo", "Il ladro è stato arrestato."]
+      ]
+    },
+    "drills": [
+      {"q": "Secondo la polizia, il ladro ___ dalla finestra.", "a": "sarebbe entrato", "opts": ["sarebbe entrato", "avrebbe entrato", "sarebbe entrare", "sia entrato"], "ru": "По данным полиции, вор проник через окно.", "hint": "прошлое, не подтверждено; entrare — с essere"},
+      {"q": "Secondo alcune fonti, il sospettato ___ in Spagna adesso.", "a": "si troverebbe", "opts": ["si troverebbe", "si trovasse", "trovarsi", "si trovando"], "ru": "По некоторым данным, подозреваемый сейчас находится в Испании.", "hint": "сейчас, не подтверждено"},
+      {"q": "Il giudice ___ già preso una decisione, ma non è ufficiale.", "a": "avrebbe", "opts": ["avrebbe", "sarebbe", "abbia", "avesse"], "ru": "Судья якобы уже принял решение, но это неофициально.", "hint": "prendere — с avere"},
+      {"q": "Stando alle prime indagini, i due uomini ___ complici.", "a": "sarebbero", "opts": ["sarebbero", "sarebbe", "avrebbero", "essendo"], "ru": "По данным первых расследований, эти двое — сообщники.", "hint": "мн. число, essere"},
+      {"q": "Secondo i giornali, l'imputato ___ tutto ieri sera.", "a": "avrebbe confessato", "opts": ["avrebbe confessato", "sarebbe confessato", "abbia confessato", "confessando"], "ru": "По сообщениям газет, обвиняемый вчера вечером во всём признался.", "hint": "прошлое, не подтверждено"},
+      {"q": "Le vittime della truffa ___ più di mille.", "a": "sarebbero", "opts": ["sarebbero", "sarebbe", "avrebbero", "fossero"], "ru": "Жертв мошенничества, по данным, больше тысячи.", "hint": "сейчас, мн. число"}
+    ]
+  },
+  "words": [
+    {"it": "la giustizia", "ru": "правосудие, справедливость", "ex": "Le vittime chiedono giustizia.", "exRu": "Пострадавшие требуют справедливости."},
+    {"it": "il tribunale", "ru": "суд", "ex": "Il caso è arrivato in tribunale.", "exRu": "Дело дошло до суда."},
+    {"it": "il giudice", "ru": "судья", "ex": "Il giudice ha letto la sentenza.", "exRu": "Судья зачитал приговор."},
+    {"it": "il processo", "ru": "судебный процесс", "ex": "Il processo durerà mesi.", "exRu": "Процесс продлится месяцы."},
+    {"it": "l'imputato", "ru": "обвиняемый", "ex": "L'imputato si dichiara innocente.", "exRu": "Обвиняемый заявляет, что невиновен."},
+    {"it": "il testimone", "ru": "свидетель", "ex": "Il testimone ha visto tutto.", "exRu": "Свидетель всё видел."},
+    {"it": "la testimonianza", "ru": "показания", "ex": "La sua testimonianza è decisiva.", "exRu": "Его показания решающие."},
+    {"it": "la prova", "ru": "доказательство", "ex": "Mancano le prove.", "exRu": "Не хватает доказательств."},
+    {"it": "la sentenza", "ru": "приговор, решение суда", "ex": "La sentenza arriverà domani.", "exRu": "Решение суда будет завтра."},
+    {"it": "condannare", "ru": "осуждать, приговаривать", "ex": "È stato condannato a tre anni.", "exRu": "Его приговорили к трём годам."},
+    {"it": "assolvere", "ru": "оправдывать", "ex": "Il tribunale lo ha assolto.", "exRu": "Суд его оправдал."},
+    {"it": "il reato", "ru": "преступление (правонарушение)", "ex": "Guidare ubriachi è un reato.", "exRu": "Водить в нетрезвом виде — преступление."},
+    {"it": "il truffatore", "ru": "мошенник", "ex": "Il truffatore fingeva di essere un tecnico.", "exRu": "Мошенник притворялся мастером."},
+    {"it": "il sospettato", "ru": "подозреваемый", "ex": "Il sospettato è stato interrogato.", "exRu": "Подозреваемого допросили."},
+    {"it": "arrestare", "ru": "арестовывать", "ex": "La polizia ha arrestato due persone.", "exRu": "Полиция арестовала двух человек."},
+    {"it": "le indagini", "ru": "расследование", "ex": "Le indagini sono ancora in corso.", "exRu": "Расследование ещё идёт."},
+    {"it": "indagare", "ru": "расследовать", "ex": "I carabinieri indagano sul furto.", "exRu": "Карабинеры расследуют кражу."},
+    {"it": "la vittima", "ru": "жертва, пострадавший", "ex": "La vittima ha sporto denuncia.", "exRu": "Пострадавший подал заявление."},
+    {"it": "il carcere", "ru": "тюрьма", "ex": "È uscito dal carcere dopo cinque anni.", "exRu": "Он вышел из тюрьмы через пять лет."},
+    {"it": "la pena", "ru": "наказание", "ex": "La pena è troppo leggera.", "exRu": "Наказание слишком мягкое."},
+    {"it": "il ricorso", "ru": "апелляция, жалоба", "ex": "L'avvocato farà ricorso.", "exRu": "Адвокат подаст апелляцию."},
+    {"it": "la libertà di espressione", "ru": "свобода слова", "ex": "La libertà di espressione è un diritto.", "exRu": "Свобода слова — это право."},
+    {"it": "la parità di genere", "ru": "гендерное равенство", "ex": "Lottiamo per la parità di genere.", "exRu": "Мы боремся за гендерное равенство."},
+    {"it": "colpevole", "ru": "виновный", "ex": "La giuria lo ha dichiarato colpevole.", "exRu": "Присяжные признали его виновным."},
+    {"it": "innocente", "ru": "невиновный", "ex": "Fino alla sentenza è innocente.", "exRu": "До приговора он невиновен."},
+    {"it": "il pubblico ministero", "ru": "прокурор", "ex": "Il pubblico ministero chiede dieci anni.", "exRu": "Прокурор требует десять лет."},
+    {"it": "il complice", "ru": "сообщник", "ex": "Il ladro aveva un complice.", "exRu": "У вора был сообщник."},
+    {"it": "confessare", "ru": "признаваться", "ex": "Alla fine ha confessato.", "exRu": "В конце концов он признался."}
+  ]
+}

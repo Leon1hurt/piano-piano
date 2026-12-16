@@ -1,0 +1,63 @@
+{
+  "id": "b2/80-cinema-libri",
+  "title": "Кино и литература",
+  "titleIt": "Cinema e letteratura",
+  "emoji": "🎬",
+  "talk": {"role": "Франко, владелец книжного магазина-кинотеки в Болонье", "scene": "Ты пришёл выбрать фильм и книгу на выходные и разговорился с ним.", "tasks": ["расскажи о любимом фильме или книге: la trama, il protagonista, il finale", "используй chi / ciò che: Chi ama i gialli… / Ciò che mi è piaciuto di più…", "попроси совет и объясни, что тебе не нравится"]},
+  "grammar": {
+    "title": "Chi legge, viaggia — chi, ciò che, quello che",
+    "text": [
+      "Chi значит «тот, кто» и сразу заменяет два слова: Chi legge molto, scrive bene (= Colui che legge…). Глагол после chi всегда в единственном числе: Chi ha visto il film dice che…",
+      "Ciò che и quello che значат «то, что»: Ciò che mi piace è la musica. Non ho capito quello che ha detto. С tutto получается «всё, что»: tutto quello che, tutto ciò che.",
+      "В книжном стиле вместо chi говорят colui che (тот, кто), colei che (та, кто), coloro che (те, кто): Coloro che hanno letto il libro… Обычное che само по себе так не работает: «Che legge» без слова перед ним — ошибка."
+    ],
+    "table": {
+      "head": ["Слово", "Значение", "Пример"],
+      "rows": [
+        ["chi", "тот, кто", "Chi legge, impara."],
+        ["colui / colei che", "тот / та, кто (книжн.)", "Colui che vince riceve un premio."],
+        ["coloro che", "те, кто", "Coloro che arrivano tardi aspettano fuori."],
+        ["ciò che / quello che", "то, что", "Ciò che conta è la storia."],
+        ["tutto quello che", "всё, что", "Ho letto tutto quello che ha scritto."]
+      ]
+    },
+    "drills": [
+      {"q": "___ ha visto il film dice che il finale è bellissimo.", "a": "Chi", "opts": ["Chi", "Che", "Cui", "Quale"], "ru": "Кто видел фильм, говорит, что финал прекрасный.", "hint": "тот, кто"},
+      {"q": "Non ho capito ___ voleva dire il regista.", "a": "quello che", "opts": ["quello che", "che", "chi", "cui"], "ru": "Я не понял, что хотел сказать режиссёр.", "hint": "то, что"},
+      {"q": "___ mi piace di questo romanzo è lo stile.", "a": "Ciò che", "opts": ["Ciò che", "Che", "Chi", "Cui"], "ru": "Что мне нравится в этом романе — это стиль.", "hint": "то, что"},
+      {"q": "Il premio va a ___ ha scritto la sceneggiatura migliore.", "a": "chi", "opts": ["chi", "che", "cui", "quale"], "ru": "Приз получает тот, кто написал лучший сценарий.", "hint": "тому, кто"},
+      {"q": "Ho letto tutto ___ ha scritto questa autrice.", "a": "quello che", "opts": ["quello che", "chi", "cui", "il quale"], "ru": "Я прочитал всё, что написала эта писательница.", "hint": "всё, что"},
+      {"q": "Colui ___ scrive deve anche leggere molto.", "a": "che", "opts": ["che", "chi", "cui", "quale"], "ru": "Тот, кто пишет, должен и много читать.", "hint": "colui + …"}
+    ]
+  },
+  "words": [
+    {"it": "la regia", "ru": "режиссура", "ex": "La regia è curata nei dettagli.", "exRu": "Режиссура продумана до мелочей."},
+    {"it": "la sceneggiatura", "ru": "сценарий", "ex": "La sceneggiatura è tratta da un romanzo.", "exRu": "Сценарий основан на романе."},
+    {"it": "lo sceneggiatore", "ru": "сценарист", "ex": "Lo sceneggiatore ha cambiato il finale.", "exRu": "Сценарист изменил финал."},
+    {"it": "il colpo di scena", "ru": "неожиданный поворот", "ex": "Il colpo di scena finale mi ha sorpreso.", "exRu": "Финальный поворот меня удивил."},
+    {"it": "il finale", "ru": "концовка", "ex": "Il finale è aperto.", "exRu": "Концовка открытая."},
+    {"it": "la colonna sonora", "ru": "саундтрек", "ex": "La colonna sonora è di Morricone.", "exRu": "Музыка к фильму — Морриконе."},
+    {"it": "il doppiaggio", "ru": "дубляж", "ex": "In Italia il doppiaggio è molto diffuso.", "exRu": "В Италии дубляж очень распространён."},
+    {"it": "doppiare", "ru": "дублировать", "ex": "Hanno doppiato il film in italiano.", "exRu": "Фильм дублировали на итальянский."},
+    {"it": "in lingua originale", "ru": "на языке оригинала", "ex": "Preferisco i film in lingua originale.", "exRu": "Я предпочитаю фильмы на языке оригинала."},
+    {"it": "il cortometraggio", "ru": "короткометражка", "ex": "Ha girato un cortometraggio di dieci minuti.", "exRu": "Он снял десятиминутную короткометражку."},
+    {"it": "il lungometraggio", "ru": "полнометражный фильм", "ex": "È il suo primo lungometraggio.", "exRu": "Это его первый полнометражный фильм."},
+    {"it": "la prima", "ru": "премьера", "ex": "Siamo andati alla prima del film.", "exRu": "Мы ходили на премьеру фильма."},
+    {"it": "il cast", "ru": "актёрский состав", "ex": "Il cast è straordinario.", "exRu": "Актёрский состав потрясающий."},
+    {"it": "tratto da", "ru": "по мотивам, основанный на", "ex": "Il film è tratto da una storia vera.", "exRu": "Фильм основан на реальной истории."},
+    {"it": "la trasposizione", "ru": "экранизация", "ex": "La trasposizione è fedele al libro.", "exRu": "Экранизация близка к книге."},
+    {"it": "il saggio", "ru": "эссе, научно-популярная книга", "ex": "Sta leggendo un saggio sulla storia.", "exRu": "Он читает книгу по истории."},
+    {"it": "la raccolta di racconti", "ru": "сборник рассказов", "ex": "Ha pubblicato una raccolta di racconti.", "exRu": "Она издала сборник рассказов."},
+    {"it": "la casa editrice", "ru": "издательство", "ex": "La casa editrice ha accettato il manoscritto.", "exRu": "Издательство приняло рукопись."},
+    {"it": "l'editore", "ru": "издатель", "ex": "L'editore vuole una seconda edizione.", "exRu": "Издатель хочет второе издание."},
+    {"it": "il narratore", "ru": "рассказчик", "ex": "Il narratore parla in prima persona.", "exRu": "Рассказчик говорит от первого лица."},
+    {"it": "il lettore", "ru": "читатель", "ex": "Il libro conquista il lettore.", "exRu": "Книга покоряет читателя."},
+    {"it": "la narrativa", "ru": "художественная проза", "ex": "Nel reparto narrativa trovi i romanzi.", "exRu": "Романы — в отделе художественной прозы."},
+    {"it": "il verso", "ru": "стих, строка", "ex": "Ricordo ancora quei versi a memoria.", "exRu": "Я до сих пор помню эти строки наизусть."},
+    {"it": "la metafora", "ru": "метафора", "ex": "Il mare è una metafora della libertà.", "exRu": "Море — метафора свободы."},
+    {"it": "il giallo", "ru": "детектив", "ex": "D'estate leggo solo gialli.", "exRu": "Летом я читаю только детективы."},
+    {"it": "il best seller", "ru": "бестселлер", "ex": "Il suo romanzo è diventato un best seller.", "exRu": "Его роман стал бестселлером."},
+    {"it": "l'ambientazione", "ru": "место и время действия", "ex": "L'ambientazione anni Cinquanta è perfetta.", "exRu": "Атмосфера пятидесятых передана идеально."},
+    {"it": "la recensione", "ru": "рецензия", "ex": "Ho scritto una recensione del libro.", "exRu": "Я написал рецензию на книгу."}
+  ]
+}

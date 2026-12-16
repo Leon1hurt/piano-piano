@@ -1,0 +1,63 @@
+{
+  "id": "b2/82-economia",
+  "title": "Экономика и потребление",
+  "titleIt": "Economia e consumi",
+  "emoji": "💹",
+  "talk": {"role": "Джулия, консультант банка в Риме", "scene": "Ты хочешь взять кредит на квартиру и обсуждаешь условия.", "tasks": ["спроси об условиях: il tasso di interesse, la durata, le garanzie", "используй условные союзы: Firmo, purché… / a meno che non…", "обсудите, как инфляция и цены влияют на твои планы"]},
+  "grammar": {
+    "title": "Purché, a meno che, nel caso in cui — условия с congiuntivo",
+    "text": [
+      "Кроме se, в итальянском много союзов для условий, и после всех них идёт congiuntivo. Purché — «лишь бы, при условии что»: Ti presto i soldi, purché tu me li restituisca. Так же работают a condizione che и a patto che.",
+      "A meno che (non) — «если только не»: Usciamo, a meno che non piova. Маленькое non здесь не делает фразу отрицательной — оно просто привычно стоит после a meno che.",
+      "Nel caso in cui и книжное qualora — «в случае если»: Nel caso in cui ci siano problemi, chiamateci. Qualora i prezzi aumentassero, dovremmo risparmiare. С прошедшим главным глаголом или гипотезой — congiuntivo imperfetto."
+    ],
+    "table": {
+      "head": ["Союз", "Значение", "Пример"],
+      "rows": [
+        ["purché", "лишь бы, при условии что", "Vengo, purché guidi tu."],
+        ["a condizione che / a patto che", "при условии, что", "Firmo, a patto che il prezzo sia giusto."],
+        ["a meno che (non)", "если только не", "Esco, a meno che non piova."],
+        ["nel caso in cui", "в случае если", "Nel caso in cui ci siano ritardi, avvisateci."],
+        ["qualora", "в случае если (книжн.)", "Qualora i prezzi aumentassero, risparmieremmo."]
+      ]
+    },
+    "drills": [
+      {"q": "Ti presto i soldi, ___ tu me li restituisca entro un mese.", "a": "purché", "opts": ["purché", "siccome", "poiché", "dato che"], "ru": "Я дам тебе денег в долг, при условии что ты вернёшь их через месяц.", "hint": "при условии что"},
+      {"q": "La banca concede il mutuo a condizione che il cliente ___ un lavoro fisso.", "a": "abbia", "opts": ["abbia", "ha", "avrà", "aveva"], "ru": "Банк даёт ипотеку при условии, что у клиента постоянная работа.", "hint": "+ congiuntivo"},
+      {"q": "I prezzi saliranno ancora, a meno che la banca centrale non ___ i tassi.", "a": "alzi", "opts": ["alzi", "alza", "alzerà", "alzava"], "ru": "Цены будут расти дальше, если только центробанк не поднимет ставки.", "hint": "a meno che + congiuntivo"},
+      {"q": "___ i prezzi aumentassero, dovremmo risparmiare di più.", "a": "Qualora", "opts": ["Qualora", "Purché", "Perché", "Mentre"], "ru": "Если цены вырастут, нам придётся больше экономить.", "hint": "в случае если"},
+      {"q": "Nel caso in cui ___ problemi, chiamate il servizio clienti.", "a": "ci siano", "opts": ["ci siano", "ci saremo", "ci sarebbero", "ci siamo stati"], "ru": "Если возникнут проблемы, звоните в службу поддержки.", "hint": "+ congiuntivo"},
+      {"q": "Firmo il contratto, a patto che lo stipendio ___ più alto.", "a": "sia", "opts": ["sia", "è", "sarà", "era"], "ru": "Я подпишу контракт, при условии что зарплата будет выше.", "hint": "a patto che + congiuntivo"}
+    ]
+  },
+  "words": [
+    {"it": "l'economia", "ru": "экономика", "ex": "L'economia italiana cresce lentamente.", "exRu": "Итальянская экономика растёт медленно."},
+    {"it": "la crisi economica", "ru": "экономический кризис", "ex": "La crisi economica ha colpito tutti.", "exRu": "Экономический кризис ударил по всем."},
+    {"it": "l'inflazione", "ru": "инфляция", "ex": "L'inflazione ha raggiunto il cinque per cento.", "exRu": "Инфляция достигла пяти процентов."},
+    {"it": "il PIL", "ru": "ВВП", "ex": "Il PIL è cresciuto dell'uno per cento.", "exRu": "ВВП вырос на один процент."},
+    {"it": "il consumatore", "ru": "потребитель", "ex": "Il consumatore ha dei diritti.", "exRu": "У потребителя есть права."},
+    {"it": "i consumi", "ru": "потребление, расходы", "ex": "I consumi sono calati a dicembre.", "exRu": "В декабре потребление снизилось."},
+    {"it": "il potere d'acquisto", "ru": "покупательская способность", "ex": "Il potere d'acquisto è diminuito.", "exRu": "Покупательская способность снизилась."},
+    {"it": "il rincaro", "ru": "подорожание", "ex": "Il rincaro della benzina pesa sulle famiglie.", "exRu": "Подорожание бензина бьёт по семьям."},
+    {"it": "la recessione", "ru": "рецессия, спад", "ex": "Il paese è entrato in recessione.", "exRu": "Страна вошла в рецессию."},
+    {"it": "la crescita", "ru": "рост", "ex": "Prevedono una crescita modesta.", "exRu": "Прогнозируют скромный рост."},
+    {"it": "l'esportazione", "ru": "экспорт", "ex": "Il vino è la prima esportazione della regione.", "exRu": "Вино — главный экспорт региона."},
+    {"it": "l'impresa", "ru": "предприятие", "ex": "Le piccole imprese soffrono di più.", "exRu": "Малые предприятия страдают больше."},
+    {"it": "l'imprenditore", "ru": "предприниматель", "ex": "È un imprenditore di successo.", "exRu": "Он успешный предприниматель."},
+    {"it": "il fatturato", "ru": "оборот, выручка", "ex": "Il fatturato è raddoppiato.", "exRu": "Оборот удвоился."},
+    {"it": "l'evasione fiscale", "ru": "уклонение от налогов", "ex": "L'evasione fiscale è un problema grave.", "exRu": "Уклонение от налогов — серьёзная проблема."},
+    {"it": "il debito pubblico", "ru": "госдолг", "ex": "Il debito pubblico italiano è alto.", "exRu": "Госдолг Италии высокий."},
+    {"it": "l'azione", "ru": "акция (ценная бумага)", "ex": "Ha comprato azioni di un'azienda tech.", "exRu": "Он купил акции технологической компании."},
+    {"it": "la globalizzazione", "ru": "глобализация", "ex": "La globalizzazione ha vantaggi e rischi.", "exRu": "У глобализации есть плюсы и риски."},
+    {"it": "la domanda e l'offerta", "ru": "спрос и предложение", "ex": "Il prezzo dipende dalla domanda e dall'offerta.", "exRu": "Цена зависит от спроса и предложения."},
+    {"it": "delocalizzare", "ru": "переносить производство за границу", "ex": "L'azienda ha delocalizzato in Romania.", "exRu": "Компания перенесла производство в Румынию."},
+    {"it": "il contratto a tempo determinato", "ru": "срочный контракт", "ex": "Ho un contratto a tempo determinato.", "exRu": "У меня срочный контракт."},
+    {"it": "il profitto", "ru": "прибыль", "ex": "L'azienda punta solo al profitto.", "exRu": "Компания думает только о прибыли."},
+    {"it": "la perdita", "ru": "убыток", "ex": "Quest'anno hanno chiuso in perdita.", "exRu": "В этом году они закончили с убытком."},
+    {"it": "il salario minimo", "ru": "минимальная зарплата", "ex": "In Italia si discute del salario minimo.", "exRu": "В Италии обсуждают минимальную зарплату."},
+    {"it": "la catena di approvvigionamento", "ru": "цепочка поставок", "ex": "La catena di approvvigionamento si è interrotta.", "exRu": "Цепочка поставок прервалась."},
+    {"it": "l'importazione", "ru": "импорт", "ex": "L'importazione di gas è diminuita.", "exRu": "Импорт газа сократился."},
+    {"it": "il calo", "ru": "спад, снижение", "ex": "C'è stato un calo delle vendite.", "exRu": "Продажи снизились."},
+    {"it": "la ripresa", "ru": "восстановление (экономики)", "ex": "Si spera in una ripresa rapida.", "exRu": "Надеются на быстрое восстановление."}
+  ]
+}

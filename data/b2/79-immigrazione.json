@@ -1,0 +1,64 @@
+{
+  "id": "b2/79-immigrazione",
+  "title": "Миграция и интеграция",
+  "titleIt": "Immigrazione e integrazione",
+  "emoji": "🌍",
+  "talk": {"role": "Амина, культурный медиатор в Турине", "scene": "Ты берёшь у неё интервью для статьи о жизни иммигрантов в Италии.", "tasks": ["спроси, с какими трудностями сталкиваются новички: documenti, lingua, lavoro", "используй уступку: Nonostante sia difficile… / Pur essendo qui da anni…", "спроси её мнение: что помогает интеграции, а что мешает"]},
+  "grammar": {
+    "title": "Pur essendo stanco… — уступка: nonostante, sebbene, per quanto",
+    "text": [
+      "Чтобы сказать «хотя», в книжной и деловой речи чаще всего используют nonostante, malgrado, sebbene, benché. После них в придаточном идёт congiuntivo: Nonostante sia tardi, lavoriamo ancora. Если речь о прошлом — congiuntivo imperfetto: Sebbene fosse stanco, ha continuato.",
+      "Nonostante и malgrado можно поставить и прямо перед существительным, без глагола: Nonostante le difficoltà… Malgrado la pioggia… А sebbene и benché — только перед глаголом. Устойчивое выражение: nonostante tutto — несмотря ни на что.",
+      "Ещё две полезные конструкции. Pur + gerundio — когда подлежащее то же самое: Pur essendo straniero, parla un italiano perfetto. Per quanto + congiuntivo — «как ни…»: Per quanto mi sforzi, non capisco. А разговорное anche se идёт с обычным indicativo: Anche se piove, esco."
+    ],
+    "table": {
+      "head": ["Связка", "После неё", "Пример"],
+      "rows": [
+        ["nonostante / malgrado", "congiuntivo", "Nonostante sia tardi, lavoriamo."],
+        ["sebbene / benché", "congiuntivo", "Sebbene fosse stanco, è venuto."],
+        ["nonostante / malgrado", "существительное", "Malgrado la crisi, ha trovato lavoro."],
+        ["pur", "gerundio", "Pur vivendo qui da anni, non ha la cittadinanza."],
+        ["per quanto", "congiuntivo", "Per quanto ci provi, non ci riesco."],
+        ["anche se", "indicativo", "Anche se piove, esco."]
+      ]
+    },
+    "drills": [
+      {"q": "___ fosse stanco, ha continuato a lavorare.", "a": "Sebbene", "opts": ["Sebbene", "Perché", "Siccome", "Quindi"], "ru": "Хотя он устал, он продолжил работать.", "hint": "хотя + congiuntivo"},
+      {"q": "___ le difficoltà, si è integrata benissimo.", "a": "Nonostante", "opts": ["Nonostante", "Sebbene", "Benché", "Affinché"], "ru": "Несмотря на трудности, она прекрасно интегрировалась.", "hint": "перед существительным"},
+      {"q": "Pur ___ in Italia da vent'anni, non ha la cittadinanza.", "a": "vivendo", "opts": ["vivendo", "vive", "viva", "vissuto"], "ru": "Хотя он живёт в Италии двадцать лет, у него нет гражданства.", "hint": "pur + gerundio"},
+      {"q": "Per quanto ___, non riesco a capire il dialetto.", "a": "mi sforzi", "opts": ["mi sforzi", "mi sforzo", "mi sforzerò", "sforzandomi"], "ru": "Как я ни стараюсь, не могу понять диалект.", "hint": "per quanto + congiuntivo"},
+      {"q": "Nonostante ___ la lingua, ha trovato lavoro subito.", "a": "non parlasse", "opts": ["non parlasse", "non parlava", "non parla", "non parlerà"], "ru": "Хотя он не говорил на языке, он сразу нашёл работу.", "hint": "прошлое → congiuntivo imperfetto"},
+      {"q": "È rimasto ottimista, ___ tutto.", "a": "nonostante", "opts": ["nonostante", "sebbene", "benché", "pur"], "ru": "Он остался оптимистом, несмотря ни на что.", "hint": "устойчивое выражение"}
+    ]
+  },
+  "words": [
+    {"it": "l'immigrazione", "ru": "иммиграция", "ex": "L'immigrazione è un tema molto discusso.", "exRu": "Иммиграция — очень обсуждаемая тема."},
+    {"it": "emigrare", "ru": "эмигрировать", "ex": "Mio nonno è emigrato in Argentina.", "exRu": "Мой дед эмигрировал в Аргентину."},
+    {"it": "il richiedente asilo", "ru": "соискатель убежища", "ex": "Il richiedente asilo aspetta una risposta.", "exRu": "Соискатель убежища ждёт ответа."},
+    {"it": "lo sbarco", "ru": "высадка (с судна)", "ex": "Ci sono stati molti sbarchi in estate.", "exRu": "Летом было много высадок."},
+    {"it": "multiculturale", "ru": "многокультурный", "ex": "Milano è una città multiculturale.", "exRu": "Милан — многокультурный город."},
+    {"it": "la discriminazione", "ru": "дискриминация", "ex": "La discriminazione sul lavoro è vietata.", "exRu": "Дискриминация на работе запрещена."},
+    {"it": "il razzismo", "ru": "расизм", "ex": "La scuola combatte il razzismo.", "exRu": "Школа борется с расизмом."},
+    {"it": "la seconda generazione", "ru": "второе поколение", "ex": "I ragazzi di seconda generazione sono nati qui.", "exRu": "Ребята второго поколения родились здесь."},
+    {"it": "la manodopera", "ru": "рабочая сила", "ex": "Manca manodopera nelle campagne.", "exRu": "В сельской местности не хватает рабочих рук."},
+    {"it": "il mediatore culturale", "ru": "культурный медиатор", "ex": "Il mediatore culturale aiuta a tradurre.", "exRu": "Культурный медиатор помогает с переводом."},
+    {"it": "sradicato", "ru": "оторванный от корней", "ex": "All'inizio mi sentivo sradicato.", "exRu": "Сначала я чувствовал себя оторванным от корней."},
+    {"it": "la rimessa", "ru": "денежный перевод на родину", "ex": "Le rimesse aiutano le famiglie rimaste a casa.", "exRu": "Переводы помогают семьям, оставшимся дома."},
+    {"it": "il ricongiungimento familiare", "ru": "воссоединение семьи", "ex": "Ha chiesto il ricongiungimento familiare.", "exRu": "Он подал на воссоединение семьи."},
+    {"it": "il flusso migratorio", "ru": "миграционный поток", "ex": "Il flusso migratorio è aumentato.", "exRu": "Миграционный поток вырос."},
+    {"it": "l'espulsione", "ru": "выдворение, высылка", "ex": "Rischia l'espulsione dal paese.", "exRu": "Ему грозит высылка из страны."},
+    {"it": "espellere", "ru": "высылать, исключать", "ex": "Lo hanno espulso per motivi di sicurezza.", "exRu": "Его выслали по соображениям безопасности."},
+    {"it": "la xenofobia", "ru": "ксенофобия", "ex": "La xenofobia nasce dalla paura.", "exRu": "Ксенофобия рождается из страха."},
+    {"it": "regolarizzare", "ru": "легализовать", "ex": "Il governo vuole regolarizzare i lavoratori.", "exRu": "Правительство хочет легализовать работников."},
+    {"it": "la diaspora", "ru": "диаспора", "ex": "La diaspora italiana in America è grande.", "exRu": "Итальянская диаспора в Америке большая."},
+    {"it": "lo straniero", "ru": "иностранец", "ex": "Gli stranieri residenti sono il dieci per cento.", "exRu": "Иностранцы среди жителей — десять процентов."},
+    {"it": "accogliente", "ru": "гостеприимный", "ex": "È una comunità molto accogliente.", "exRu": "Это очень гостеприимное сообщество."},
+    {"it": "la frontiera", "ru": "граница (государственная)", "ex": "Hanno attraversato la frontiera di notte.", "exRu": "Они пересекли границу ночью."},
+    {"it": "il clandestino", "ru": "нелегал", "ex": "La parola «clandestino» è spesso offensiva.", "exRu": "Слово «нелегал» часто звучит оскорбительно."},
+    {"it": "la sanatoria", "ru": "амнистия (легализация)", "ex": "Con la sanatoria ha ottenuto i documenti.", "exRu": "Благодаря амнистии он получил документы."},
+    {"it": "lo ius soli", "ru": "право почвы (гражданство по рождению)", "ex": "In Italia non c'è lo ius soli.", "exRu": "В Италии нет права гражданства по рождению."},
+    {"it": "il pregiudizio", "ru": "предрассудок", "ex": "Bisogna superare i pregiudizi.", "exRu": "Нужно преодолевать предрассудки."},
+    {"it": "la nostalgia di casa", "ru": "тоска по дому", "ex": "A Natale sento la nostalgia di casa.", "exRu": "На Рождество я скучаю по дому."},
+    {"it": "il centro di accoglienza", "ru": "центр приёма мигрантов", "ex": "Il centro di accoglienza ospita duecento persone.", "exRu": "Центр приёма вмещает двести человек."}
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "b2/80-film-literatur",
+  "title": "Кино и литература",
+  "titleDe": "Film und Literatur",
+  "emoji": "🎬",
+  "talk": {"role": "Herr Brandt, владелец книжного магазина с маленьким кинозалом в Лейпциге", "scene": "Ты выбираешь фильм и книгу на выходные и разговорился с ним.", "tasks": ["расскажи о любимом фильме или книге: die Handlung, die Hauptfigur, das Ende", "используй wer / was: Wer Krimis mag, … / Das Beste, was ich gelesen habe, …", "попроси совет и объясни, что тебе не нравится"]},
+  "grammar": {
+    "title": "Wer liest, weiß mehr — относительные wer, was, worüber",
+    "text": [
+      "Wer значит «тот, кто» и не требует слова перед собой: Wer viel liest, schreibt gut. Во второй части иногда ставят der (Wer zu spät kommt, den bestraft das Leben), особенно когда нужен другой падеж.",
+      "Was вместо das нужен после alles, nichts, etwas, vieles и после превосходной степени: Das ist alles, was ich weiß. Das Beste, was ich gelesen habe… Ещё was относится ко всей предыдущей фразе: Er hat den Preis gewonnen, was niemand erwartet hatte.",
+      "Если глагол требует предлога, получается wo(r) + предлог: sich freuen auf → Das ist etwas, worauf ich mich freue; sprechen über → Das ist ein Thema, worüber man oft spricht."
+    ],
+    "table": {
+      "head": ["Слово", "Когда", "Пример"],
+      "rows": [
+        ["wer …, (der) …", "тот, кто", "Wer liest, (der) weiß mehr."],
+        ["was", "после alles, nichts, etwas", "Alles, was ich weiß, …"],
+        ["was", "после das Beste, das Schönste", "Das Beste, was ich gesehen habe."],
+        ["was", "относится ко всей фразе", "Er kam spät, was mich ärgerte."],
+        ["wo(r) + предлог", "was + предлог", "Das ist etwas, worüber ich oft nachdenke."]
+      ]
+    },
+    "drills": [
+      {"q": "___ den Film gesehen hat, liebt das Ende.", "a": "Wer", "opts": ["Wer", "Der", "Was", "Welcher"], "ru": "Кто видел фильм, обожает концовку.", "hint": "тот, кто"},
+      {"q": "Das ist alles, ___ ich über den Regisseur weiß.", "a": "was", "opts": ["was", "das", "wer", "dass"], "ru": "Это всё, что я знаю о режиссёре.", "hint": "после alles"},
+      {"q": "Das Beste, ___ ich dieses Jahr gelesen habe, ist ein Krimi.", "a": "was", "opts": ["was", "das", "der", "wer"], "ru": "Лучшее, что я прочитал в этом году, — детектив.", "hint": "после превосходной степени"},
+      {"q": "Er hat den Preis gewonnen, ___ niemand erwartet hatte.", "a": "was", "opts": ["was", "das", "den", "wer"], "ru": "Он получил премию, чего никто не ожидал.", "hint": "относится ко всей фразе"},
+      {"q": "Die Premiere ist etwas, ___ ich mich sehr freue.", "a": "worauf", "opts": ["worauf", "was", "wofür", "woran"], "ru": "Премьера — это то, чего я очень жду.", "hint": "sich freuen auf"},
+      {"q": "Wem der Film nicht gefällt, ___ kann gehen.", "a": "der", "opts": ["der", "wer", "wem", "den"], "ru": "Кому фильм не нравится, тот может уйти.", "hint": "вторая часть: тот (Nominativ)"}
+    ]
+  },
+  "words": [
+    {"de": "die Regie", "ru": "режиссура", "ex": "Die Regie führte eine junge Frau.", "exRu": "Режиссёром была молодая женщина."},
+    {"de": "das Drehbuch", "ru": "сценарий", "ex": "Das Drehbuch basiert auf einem Roman.", "exRu": "Сценарий основан на романе."},
+    {"de": "der Drehbuchautor", "ru": "сценарист", "ex": "Der Drehbuchautor hat das Ende geändert.", "exRu": "Сценарист изменил концовку."},
+    {"de": "die Hauptfigur", "ru": "главный герой", "ex": "Die Hauptfigur ist eine junge Anwältin.", "exRu": "Главная героиня — молодой адвокат."},
+    {"de": "die Wendung", "ru": "поворот (сюжета)", "ex": "Die Wendung am Ende hat mich überrascht.", "exRu": "Поворот в конце меня удивил."},
+    {"de": "die Filmmusik", "ru": "музыка к фильму", "ex": "Die Filmmusik ist wunderschön.", "exRu": "Музыка к фильму прекрасна."},
+    {"de": "synchronisiert", "ru": "дублированный", "ex": "In Deutschland sind fast alle Filme synchronisiert.", "exRu": "В Германии почти все фильмы дублированы."},
+    {"de": "die Synchronisation", "ru": "дубляж", "ex": "Die Synchronisation ist gut gemacht.", "exRu": "Дубляж сделан хорошо."},
+    {"de": "im Original", "ru": "в оригинале", "ex": "Ich schaue Filme lieber im Original.", "exRu": "Я предпочитаю смотреть фильмы в оригинале."},
+    {"de": "der Untertitel", "ru": "субтитр", "ex": "Gibt es deutsche Untertitel?", "exRu": "Есть немецкие субтитры?"},
+    {"de": "der Kurzfilm", "ru": "короткометражка", "ex": "Sie hat einen Kurzfilm gedreht.", "exRu": "Она сняла короткометражку."},
+    {"de": "der Spielfilm", "ru": "художественный фильм", "ex": "Das ist sein erster Spielfilm.", "exRu": "Это его первый художественный фильм."},
+    {"de": "drehen", "ru": "снимать (фильм)", "ex": "Der Film wurde in Hamburg gedreht.", "exRu": "Фильм снимали в Гамбурге."},
+    {"de": "die Premiere", "ru": "премьера", "ex": "Wir waren bei der Premiere.", "exRu": "Мы были на премьере."},
+    {"de": "die Besetzung", "ru": "актёрский состав", "ex": "Die Besetzung ist hervorragend.", "exRu": "Актёрский состав великолепен."},
+    {"de": "der Schauplatz", "ru": "место действия", "ex": "Schauplatz des Romans ist Wien.", "exRu": "Место действия романа — Вена."},
+    {"de": "die Verfilmung", "ru": "экранизация", "ex": "Die Verfilmung ist besser als das Buch.", "exRu": "Экранизация лучше книги."},
+    {"de": "verfilmen", "ru": "экранизировать", "ex": "Der Roman wurde zweimal verfilmt.", "exRu": "Роман экранизировали дважды."},
+    {"de": "der Erzählband", "ru": "сборник рассказов", "ex": "Ihr neuer Erzählband ist gerade erschienen.", "exRu": "Её новый сборник рассказов только что вышел."},
+    {"de": "der Verlag", "ru": "издательство", "ex": "Der Verlag hat das Manuskript angenommen.", "exRu": "Издательство приняло рукопись."},
+    {"de": "erscheinen", "ru": "выходить (о книге)", "ex": "Das Buch erscheint im Herbst.", "exRu": "Книга выйдет осенью."},
+    {"de": "der Erzähler", "ru": "рассказчик", "ex": "Der Erzähler spricht in der Ich-Form.", "exRu": "Рассказчик говорит от первого лица."},
+    {"de": "der Leser", "ru": "читатель", "ex": "Das Buch fesselt den Leser.", "exRu": "Книга захватывает читателя."},
+    {"de": "die Belletristik", "ru": "художественная литература", "ex": "Romane findest du bei der Belletristik.", "exRu": "Романы — в отделе художественной литературы."},
+    {"de": "die Metapher", "ru": "метафора", "ex": "Das Meer ist eine Metapher für Freiheit.", "exRu": "Море — метафора свободы."},
+    {"de": "der Bestseller", "ru": "бестселлер", "ex": "Ihr Roman wurde ein Bestseller.", "exRu": "Её роман стал бестселлером."},
+    {"de": "die Fortsetzung", "ru": "продолжение", "ex": "Die Fortsetzung kommt nächstes Jahr.", "exRu": "Продолжение выйдет в следующем году."},
+    {"de": "fesselnd", "ru": "захватывающий", "ex": "Der Krimi ist fesselnd bis zur letzten Seite.", "exRu": "Детектив захватывает до последней страницы."}
+  ]
+}
