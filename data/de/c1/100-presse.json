@@ -1,0 +1,63 @@
+{
+  "id": "c1/100-presse",
+  "title": "Пресса и официальный язык",
+  "titleDe": "Die Sprache der Presse",
+  "emoji": "📰",
+  "talk": {"role": "Frau Schulz, редактор газеты в Мюнхене", "scene": "Ты стажёр в редакции, и вы вместе готовите утренний выпуск.", "tasks": ["перескажи новость газетным языком: Das Gesetz tritt in Kraft, die Regierung trifft eine Entscheidung", "переведи официальную фразу на простой язык: eine Entscheidung treffen = entscheiden", "обсудите, чем отличаются газета, сайт и соцсети"]},
+  "grammar": {
+    "title": "Eine Entscheidung treffen, in Kraft treten — устойчивые сочетания",
+    "text": [
+      "В газетах, письмах и на работе вместо простого глагола часто используют сочетание «существительное + глагол» (Funktionsverbgefüge): entscheiden → eine Entscheidung treffen, kritisieren → Kritik üben, fragen → eine Frage stellen. Смысл почти тот же, но звучит официальнее.",
+      "Глагол в таком сочетании почти теряет своё значение, и его нужно запоминать вместе с существительным: in Kraft treten (вступить в силу), zur Verfügung stellen (предоставить), in Frage kommen (рассматриваться как вариант), zum Ausdruck bringen (выразить), Bescheid geben (сообщить).",
+      "Часто так образуют и пассив: zur Diskussion stehen (обсуждаться), in Kritik geraten (подвергнуться критике), unter Druck stehen (быть под давлением): Die Regierung steht unter Druck."
+    ],
+    "table": {
+      "head": ["Сочетание", "Простой глагол", "Пример"],
+      "rows": [
+        ["eine Entscheidung treffen", "entscheiden", "Wir treffen morgen eine Entscheidung."],
+        ["in Kraft treten", "gültig werden", "Das Gesetz tritt im Mai in Kraft."],
+        ["zur Verfügung stellen", "geben", "Die Stadt stellt Räume zur Verfügung."],
+        ["Kritik üben an", "kritisieren", "Die Opposition übt Kritik an der Reform."],
+        ["unter Druck stehen", "gedrängt werden", "Der Minister steht unter Druck."]
+      ]
+    },
+    "drills": [
+      {"q": "Die Regierung hat eine wichtige Entscheidung ___.", "a": "getroffen", "opts": ["getroffen", "gemacht", "gegeben", "genommen"], "ru": "Правительство приняло важное решение.", "hint": "eine Entscheidung …"},
+      {"q": "Das neue Gesetz tritt im Januar in ___.", "a": "Kraft", "opts": ["Kraft", "Macht", "Geltung", "Wirkung"], "ru": "Новый закон вступает в силу в январе.", "hint": "in … treten"},
+      {"q": "Die Stadt stellt den Vereinen Räume zur ___.", "a": "Verfügung", "opts": ["Verfügung", "Hilfe", "Benutzung", "Auswahl"], "ru": "Город предоставляет клубам помещения.", "hint": "zur … stellen"},
+      {"q": "Die Opposition ___ scharfe Kritik an der Reform.", "a": "übt", "opts": ["übt", "macht", "gibt", "stellt"], "ru": "Оппозиция резко критикует реформу.", "hint": "Kritik …"},
+      {"q": "Der Minister steht unter ___.", "a": "Druck", "opts": ["Druck", "Kraft", "Stress", "Zwang"], "ru": "Министр под давлением.", "hint": "unter … stehen"},
+      {"q": "Darf ich Ihnen eine Frage ___?", "a": "stellen", "opts": ["stellen", "machen", "fragen", "geben"], "ru": "Можно задать Вам вопрос?", "hint": "eine Frage …"}
+    ]
+  },
+  "words": [
+    {"de": "die Wochenzeitung", "ru": "еженедельник", "ex": "«Die Zeit» ist eine Wochenzeitung.", "exRu": "«Die Zeit» — еженедельная газета."},
+    {"de": "das Boulevardblatt", "ru": "бульварная газета", "ex": "Das Boulevardblatt liebt Skandale.", "exRu": "Бульварная газета обожает скандалы."},
+    {"de": "der Chefredakteur", "ru": "главный редактор", "ex": "Der Chefredakteur hat die Schlagzeile gewählt.", "exRu": "Главный редактор выбрал заголовок."},
+    {"de": "der Korrespondent", "ru": "корреспондент", "ex": "Unser Korrespondent berichtet aus Brüssel.", "exRu": "Наш корреспондент ведёт репортаж из Брюсселя."},
+    {"de": "der Leitartikel", "ru": "передовица", "ex": "Der Leitartikel kritisiert die Regierung.", "exRu": "Передовица критикует правительство."},
+    {"de": "das Abonnement", "ru": "подписка", "ex": "Ich habe ein digitales Abonnement.", "exRu": "У меня цифровая подписка."},
+    {"de": "der Kiosk", "ru": "киоск", "ex": "Der Kiosk an der Ecke hat zugemacht.", "exRu": "Киоск на углу закрылся."},
+    {"de": "die Presseschau", "ru": "обзор прессы", "ex": "Ich höre morgens die Presseschau.", "exRu": "По утрам я слушаю обзор прессы."},
+    {"de": "die Pressekonferenz", "ru": "пресс-конференция", "ex": "Die Ministerin gab eine Pressekonferenz.", "exRu": "Министр дала пресс-конференцию."},
+    {"de": "die Recherche", "ru": "сбор материала, расследование", "ex": "Die Recherche dauerte ein Jahr.", "exRu": "Расследование длилось год."},
+    {"de": "recherchieren", "ru": "собирать материал", "ex": "Die Journalistin recherchiert seit Monaten.", "exRu": "Журналистка собирает материал уже месяцы."},
+    {"de": "eine Entscheidung treffen", "ru": "принять решение", "ex": "Wir müssen heute eine Entscheidung treffen.", "exRu": "Сегодня нужно принять решение."},
+    {"de": "in Kraft treten", "ru": "вступить в силу", "ex": "Die Regel tritt sofort in Kraft.", "exRu": "Правило вступает в силу немедленно."},
+    {"de": "zur Verfügung stellen", "ru": "предоставить", "ex": "Wir stellen Ihnen ein Auto zur Verfügung.", "exRu": "Мы предоставим Вам машину."},
+    {"de": "Kritik üben", "ru": "критиковать", "ex": "Experten üben Kritik am Plan.", "exRu": "Эксперты критикуют план."},
+    {"de": "unter Druck stehen", "ru": "быть под давлением", "ex": "Die Firma steht unter Druck.", "exRu": "Фирма под давлением."},
+    {"de": "in Frage kommen", "ru": "рассматриваться (как вариант)", "ex": "Diese Lösung kommt nicht in Frage.", "exRu": "Это решение не рассматривается."},
+    {"de": "zum Ausdruck bringen", "ru": "выразить", "ex": "Er brachte seine Sorge zum Ausdruck.", "exRu": "Он выразил свою обеспокоенность."},
+    {"de": "Bescheid geben", "ru": "сообщить, дать знать", "ex": "Gib mir bitte Bescheid.", "exRu": "Дай мне, пожалуйста, знать."},
+    {"de": "zur Diskussion stehen", "ru": "обсуждаться", "ex": "Das Thema steht nicht zur Diskussion.", "exRu": "Эта тема не обсуждается."},
+    {"de": "in Kritik geraten", "ru": "подвергнуться критике", "ex": "Der Minister geriet in Kritik.", "exRu": "Министр подвергся критике."},
+    {"de": "die Stellungnahme", "ru": "заявление, позиция", "ex": "Die Firma gab eine Stellungnahme ab.", "exRu": "Фирма сделала заявление."},
+    {"de": "der Rücktritt", "ru": "отставка", "ex": "Die Opposition fordert den Rücktritt.", "exRu": "Оппозиция требует отставки."},
+    {"de": "die Verleumdung", "ru": "клевета", "ex": "Er wurde wegen Verleumdung verklagt.", "exRu": "На него подали в суд за клевету."},
+    {"de": "blättern", "ru": "листать", "ex": "Ich blättere im Café in der Zeitung.", "exRu": "В кафе я листаю газету."},
+    {"de": "die Kolumne", "ru": "колонка (в газете)", "ex": "Sie schreibt eine wöchentliche Kolumne.", "exRu": "Она ведёт еженедельную колонку."},
+    {"de": "der Kolumnist", "ru": "колумнист", "ex": "Der Kolumnist kritisiert die Reform.", "exRu": "Колумнист критикует реформу."},
+    {"de": "das Ressort", "ru": "отдел редакции", "ex": "Er arbeitet im Ressort Wirtschaft.", "exRu": "Он работает в экономическом отделе."}
+  ]
+}

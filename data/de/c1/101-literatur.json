@@ -1,0 +1,63 @@
+{
+  "id": "c1/101-literatur",
+  "title": "Литература",
+  "titleDe": "Literatur",
+  "emoji": "📚",
+  "talk": {"role": "Professor Lang, преподаватель литературы в Гейдельберге", "scene": "Ты пришёл на консультацию обсудить роман, который читаешь.", "tasks": ["перескажи начало романа в Präteritum", "порассуждай об альтернативе: Hätte der Held das gewusst, wäre er geblieben", "объясни, что тебе понравилось в стиле автора"]},
+  "grammar": {
+    "title": "Hätte ich das gewusst… / Sollte es regnen… — условие без wenn",
+    "text": [
+      "Wenn в условии можно опустить — тогда глагол встаёт на первое место: Wenn ich das gewusst hätte, … = Hätte ich das gewusst, … (знай я это…). Вторая часть часто начинается с so или dann: Hätte er geschwiegen, so wäre nichts passiert.",
+      "Для реального, но маловероятного условия используют sollte в начале: Sollte es regnen, bleiben wir zu Hause (если вдруг пойдёт дождь…). Sollten Sie Fragen haben, rufen Sie an — так часто пишут в письмах.",
+      "Это книжный и официальный стиль: так пишут в романах, письмах и инструкциях. Помни: после такого условия в главной части глагол снова в начале — Hätte ich Zeit, würde ich kommen."
+    ],
+    "table": {
+      "head": ["С wenn", "Без wenn", "Значение"],
+      "rows": [
+        ["Wenn ich Zeit hätte, …", "Hätte ich Zeit, …", "будь у меня время"],
+        ["Wenn er das gewusst hätte, …", "Hätte er das gewusst, …", "знай он это (тогда)"],
+        ["Wenn es regnen sollte, …", "Sollte es regnen, …", "если вдруг пойдёт дождь"],
+        ["Wenn Sie Fragen haben, …", "Sollten Sie Fragen haben, …", "если у Вас будут вопросы"],
+        ["Wenn sie geblieben wäre, …", "Wäre sie geblieben, …", "останься она"]
+      ]
+    },
+    "drills": [
+      {"q": "___ ich das gewusst, wäre ich nicht gekommen.", "a": "Hätte", "opts": ["Hätte", "Wenn", "Hatte", "Habe"], "ru": "Знай я это, я бы не пришёл.", "hint": "без wenn, Konjunktiv II"},
+      {"q": "___ es morgen regnen, bleiben wir zu Hause.", "a": "Sollte", "opts": ["Sollte", "Wenn", "Würde", "Soll"], "ru": "Если вдруг завтра пойдёт дождь, мы останемся дома.", "hint": "маловероятно"},
+      {"q": "Sollten Sie Fragen ___, rufen Sie uns an.", "a": "haben", "opts": ["haben", "hätten", "hat", "gehabt"], "ru": "Если у Вас будут вопросы, позвоните нам.", "hint": "инфинитив в конце"},
+      {"q": "Wäre sie geblieben, ___ alles anders gekommen.", "a": "wäre", "opts": ["wäre", "hätte", "ist", "war"], "ru": "Останься она, всё вышло бы иначе.", "hint": "kommen → sein"},
+      {"q": "Hätte er geschwiegen, ___ wäre nichts passiert.", "a": "so", "opts": ["so", "wenn", "als", "dass"], "ru": "Промолчи он, ничего бы не случилось.", "hint": "книжное начало второй части"},
+      {"q": "Hätte ich mehr Zeit, ___ ich mehr lesen.", "a": "würde", "opts": ["würde", "werde", "wurde", "hätte"], "ru": "Будь у меня больше времени, я бы больше читал.", "hint": "würde + инфинитив"}
+    ]
+  },
+  "words": [
+    {"de": "der Roman", "ru": "роман", "ex": "Der Roman hat achthundert Seiten.", "exRu": "В романе восемьсот страниц."},
+    {"de": "das Sachbuch", "ru": "нон-фикшн", "ex": "Ich lese lieber Sachbücher.", "exRu": "Я больше люблю нон-фикшн."},
+    {"de": "der Essay", "ru": "эссе", "ex": "Sie schrieb einen Essay über Goethe.", "exRu": "Она написала эссе о Гёте."},
+    {"de": "der Reim", "ru": "рифма", "ex": "Das Gedicht hat keinen Reim.", "exRu": "У стихотворения нет рифмы."},
+    {"de": "die Nebenfigur", "ru": "второстепенный персонаж", "ex": "Die Nebenfigur ist am besten gelungen.", "exRu": "Второстепенный персонаж удался лучше всех."},
+    {"de": "der Schluss", "ru": "конец, развязка", "ex": "Der Schluss bleibt offen.", "exRu": "Развязка остаётся открытой."},
+    {"de": "der Stil", "ru": "стиль", "ex": "Sein Stil ist nüchtern.", "exRu": "Его стиль сдержанный."},
+    {"de": "das Symbol", "ru": "символ", "ex": "Die Rose ist ein Symbol der Liebe.", "exRu": "Роза — символ любви."},
+    {"de": "die Ironie", "ru": "ирония", "ex": "Das Buch ist voller Ironie.", "exRu": "Книга полна иронии."},
+    {"de": "der Klassiker", "ru": "классика (произведение)", "ex": "Ich lese gern Klassiker.", "exRu": "Я люблю читать классику."},
+    {"de": "das Erstlingswerk", "ru": "дебютное произведение", "ex": "Ihr Erstlingswerk war ein Bestseller.", "exRu": "Её дебютная книга стала бестселлером."},
+    {"de": "der Literaturpreis", "ru": "литературная премия", "ex": "Er bekam den Büchner-Preis, einen wichtigen Literaturpreis.", "exRu": "Он получил премию Бюхнера, важную литературную премию."},
+    {"de": "das Manuskript", "ru": "рукопись", "ex": "Das Manuskript wurde wiedergefunden.", "exRu": "Рукопись нашли."},
+    {"de": "die Übersetzung", "ru": "перевод", "ex": "Ich habe das Buch in Übersetzung gelesen.", "exRu": "Я читал книгу в переводе."},
+    {"de": "das Zitat", "ru": "цитата", "ex": "Beginne den Aufsatz mit einem Zitat.", "exRu": "Начни сочинение с цитаты."},
+    {"de": "der Auszug", "ru": "отрывок", "ex": "Wir lesen einen Auszug aus dem Roman.", "exRu": "Прочитаем отрывок из романа."},
+    {"de": "verschlingen", "ru": "проглотить (книгу)", "ex": "Ich habe das Buch in zwei Tagen verschlungen.", "exRu": "Я проглотил книгу за два дня."},
+    {"de": "der Umschlag", "ru": "обложка", "ex": "Der Umschlag ist wunderschön.", "exRu": "Обложка чудесная."},
+    {"de": "die Kurzgeschichte", "ru": "рассказ", "ex": "Das ist eine Sammlung von Kurzgeschichten.", "exRu": "Это сборник рассказов."},
+    {"de": "der Bildungsroman", "ru": "роман воспитания", "ex": "«Wilhelm Meister» ist ein Bildungsroman.", "exRu": "«Вильгельм Мейстер» — роман воспитания."},
+    {"de": "das Pseudonym", "ru": "псевдоним", "ex": "Sie schreibt unter einem Pseudonym.", "exRu": "Она пишет под псевдонимом."},
+    {"de": "die Lyrik", "ru": "лирика, поэзия", "ex": "Lyrik lese ich am liebsten abends.", "exRu": "Поэзию я больше всего люблю читать вечером."},
+    {"de": "die Lesung", "ru": "авторское чтение", "ex": "Die Autorin kommt zu einer Lesung.", "exRu": "Писательница приедет на чтения."},
+    {"de": "die Prosa", "ru": "проза", "ex": "Ihre Prosa ist elegant.", "exRu": "Её проза элегантна."},
+    {"de": "der Gedichtband", "ru": "сборник стихов", "ex": "Ich habe einen Gedichtband gekauft.", "exRu": "Я купил сборник стихов."},
+    {"de": "die Rückblende", "ru": "ретроспекция, флешбэк", "ex": "Der Roman arbeitet mit Rückblenden.", "exRu": "В романе много ретроспекций."},
+    {"de": "die Erzählperspektive", "ru": "точка зрения рассказчика", "ex": "Die Erzählperspektive wechselt ständig.", "exRu": "Точка зрения рассказчика постоянно меняется."},
+    {"de": "die Gattung", "ru": "литературный род, жанр", "ex": "Die Novelle ist eine eigene Gattung.", "exRu": "Новелла — отдельный жанр."}
+  ]
+}

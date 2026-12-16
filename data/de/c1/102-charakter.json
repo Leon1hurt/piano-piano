@@ -1,0 +1,63 @@
+{
+  "id": "c1/102-charakter",
+  "title": "Характер и эмоции",
+  "titleDe": "Charakter und Gefühle",
+  "emoji": "🎭",
+  "talk": {"role": "Frau Berger, психолог из Вены", "scene": "Ты на первой консультации и рассказываешь о себе и своих отношениях с людьми.", "tasks": ["опиши свой характер: ich bin ziemlich stur, ein bisschen empfindlich…", "используй прилагательные с предлогами: stolz auf, enttäuscht von, neidisch auf", "расскажи о случае, когда ты был очень зол или очень горд"]},
+  "grammar": {
+    "title": "Stolz auf, enttäuscht von — прилагательные с предлогами",
+    "text": [
+      "Многие прилагательные требуют своего предлога, и его нужно учить вместе со словом. С auf + Akkusativ: stolz auf, neidisch auf, eifersüchtig auf, wütend auf, gespannt auf, angewiesen auf. С über + Akkusativ: froh über, traurig über, glücklich über, verärgert über.",
+      "С von + Dativ: enttäuscht von, abhängig von, überzeugt von, begeistert von. С an + Dativ: interessiert an, schuld an, beteiligt an. С für: dankbar für, verantwortlich für, bekannt für. С mit: zufrieden mit, verheiratet mit.",
+      "Вопросы и местоимения строятся как у глаголов с предлогами: Worauf bist du stolz? — Darauf, dass ich es geschafft habe. Auf wen bist du wütend? — Auf meinen Bruder."
+    ],
+    "table": {
+      "head": ["Предлог", "Прилагательные", "Пример"],
+      "rows": [
+        ["auf + Akk.", "stolz, neidisch, wütend, gespannt", "Ich bin stolz auf dich."],
+        ["über + Akk.", "froh, traurig, verärgert", "Sie ist traurig über die Nachricht."],
+        ["von + Dat.", "enttäuscht, abhängig, überzeugt", "Ich bin enttäuscht von dem Film."],
+        ["an + Dat.", "interessiert, schuld", "Er ist schuld an dem Unfall."],
+        ["für / mit", "dankbar für, zufrieden mit", "Ich bin dankbar für deine Hilfe."]
+      ]
+    },
+    "drills": [
+      {"q": "Ich bin sehr stolz ___ dich.", "a": "auf", "opts": ["auf", "über", "von", "für"], "ru": "Я очень тобой горжусь.", "hint": "stolz …"},
+      {"q": "Sie war enttäuscht ___ dem Ergebnis.", "a": "von", "opts": ["von", "über", "mit", "auf"], "ru": "Она была разочарована результатом.", "hint": "+ Dativ"},
+      {"q": "Wir sind dankbar ___ eure Hilfe.", "a": "für", "opts": ["für", "auf", "über", "an"], "ru": "Мы благодарны за вашу помощь.", "hint": "dankbar …"},
+      {"q": "Er ist eifersüchtig ___ seinen Bruder.", "a": "auf", "opts": ["auf", "an", "von", "mit"], "ru": "Он ревнует к брату.", "hint": "+ Akkusativ"},
+      {"q": "Bist du zufrieden ___ deiner neuen Arbeit?", "a": "mit", "opts": ["mit", "über", "von", "für"], "ru": "Ты доволен новой работой?", "hint": "zufrieden …"},
+      {"q": "___ bist du so wütend? — Auf meinen Chef.", "a": "Auf wen", "opts": ["Auf wen", "Worauf", "Wem", "Über wen"], "ru": "На кого ты так злишься? — На начальника.", "hint": "о человеке"}
+    ]
+  },
+  "words": [
+    {"de": "der Charakter", "ru": "характер", "ex": "Sie hat einen starken Charakter.", "exRu": "У неё сильный характер."},
+    {"de": "stur", "ru": "упрямый", "ex": "Du bist stur wie ein Esel.", "exRu": "Ты упрям как осёл."},
+    {"de": "empfindlich", "ru": "обидчивый, чувствительный", "ex": "Er ist sehr empfindlich, was Kritik angeht.", "exRu": "Он очень болезненно воспринимает критику."},
+    {"de": "launisch", "ru": "капризный, с переменчивым настроением", "ex": "Der Chef ist heute launisch.", "exRu": "У начальника сегодня плохое настроение."},
+    {"de": "eingebildet", "ru": "самовлюблённый, зазнавшийся", "ex": "Er ist begabt, aber eingebildet.", "exRu": "Он талантлив, но зазнаётся."},
+    {"de": "bescheiden", "ru": "скромный", "ex": "Trotz des Erfolgs ist sie bescheiden geblieben.", "exRu": "Несмотря на успех, она осталась скромной."},
+    {"de": "selbstlos", "ru": "бескорыстный", "ex": "Meine Mutter ist selbstlos.", "exRu": "Моя мама бескорыстна."},
+    {"de": "großzügig", "ru": "щедрый", "ex": "Er ist zu allen großzügig.", "exRu": "Он щедр со всеми."},
+    {"de": "pingelig", "ru": "дотошный, придирчивый", "ex": "Der Lehrer ist sehr pingelig.", "exRu": "Учитель очень придирчив."},
+    {"de": "unbeschwert", "ru": "беззаботный", "ex": "Er war ein unbeschwerter Junge.", "exRu": "Он был беззаботным парнем."},
+    {"de": "introvertiert", "ru": "замкнутый, интроверт", "ex": "Ich bin introvertiert, aber nicht schüchtern.", "exRu": "Я интроверт, но не застенчивый."},
+    {"de": "extrovertiert", "ru": "общительный, экстраверт", "ex": "Meine Schwester ist extrovertiert.", "exRu": "Моя сестра — экстраверт."},
+    {"de": "der Neid", "ru": "зависть", "ex": "Neid zerstört Freundschaften.", "exRu": "Зависть разрушает дружбу."},
+    {"de": "neidisch", "ru": "завистливый", "ex": "Sei nicht neidisch auf seinen Erfolg!", "exRu": "Не завидуй его успеху!"},
+    {"de": "eifersüchtig", "ru": "ревнивый", "ex": "Er ist eifersüchtig auf seine Schwester.", "exRu": "Он ревнует к сестре."},
+    {"de": "der Groll", "ru": "обида, злоба", "ex": "Ich hege keinen Groll gegen dich.", "exRu": "Я не держу на тебя зла."},
+    {"de": "die Reue", "ru": "раскаяние", "ex": "Er zeigte keine Reue.", "exRu": "Он не выказал раскаяния."},
+    {"de": "die Erleichterung", "ru": "облегчение", "ex": "Was für eine Erleichterung!", "exRu": "Какое облегчение!"},
+    {"de": "die Verlegenheit", "ru": "смущение, неловкость", "ex": "Er wurde rot vor Verlegenheit.", "exRu": "Он покраснел от смущения."},
+    {"de": "die Enttäuschung", "ru": "разочарование", "ex": "Der Film war eine Enttäuschung.", "exRu": "Фильм оказался разочарованием."},
+    {"de": "gespannt", "ru": "в ожидании, с любопытством", "ex": "Ich bin gespannt auf das Ergebnis.", "exRu": "Мне очень интересно, какой будет результат."},
+    {"de": "dankbar", "ru": "благодарный", "ex": "Ich bin dir sehr dankbar.", "exRu": "Я тебе очень благодарен."},
+    {"de": "abhängig", "ru": "зависимый", "ex": "Er ist von seinen Eltern abhängig.", "exRu": "Он зависит от родителей."},
+    {"de": "gekränkt", "ru": "обиженный, задетый", "ex": "Sie war gekränkt über die Kritik.", "exRu": "Она была задета критикой."},
+    {"de": "die Geduld verlieren", "ru": "терять терпение", "ex": "Irgendwann habe ich die Geduld verloren.", "exRu": "В какой-то момент я потерял терпение."},
+    {"de": "das Einfühlungsvermögen", "ru": "эмпатия, умение сопереживать", "ex": "Sie hat viel Einfühlungsvermögen.", "exRu": "Она умеет сопереживать."},
+    {"de": "jähzornig", "ru": "вспыльчивый", "ex": "Der Nachbar ist jähzornig.", "exRu": "Сосед вспыльчив."},
+    {"de": "gesellig", "ru": "общительный, компанейский", "ex": "Er ist ein geselliger Mensch.", "exRu": "Он компанейский человек."}
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "c1/100-giornali",
+  "title": "Пресса и заголовки",
+  "titleIt": "La lingua dei giornali",
+  "emoji": "📰",
+  "talk": {"role": "Лаура, редактор газеты в Турине", "scene": "Ты стажёр в редакции, и вы вместе готовите утренний выпуск.", "tasks": ["перескажи новость языком заголовка: Aumento dei prezzi, rinvio delle elezioni", "преврати заголовок в обычную фразу: I prezzi sono aumentati…", "обсудите, чем отличаются газета, сайт и соцсети"]},
+  "grammar": {
+    "title": "L'aumento dei prezzi — существительные вместо глаголов",
+    "text": [
+      "В газетах, отчётах и эссе действие часто называют существительным: aumentare → l'aumento, rinviare → il rinvio, arrestare → l'arresto. Вместо I prezzi sono aumentati пишут Aumento dei prezzi. Это делает текст коротким и «официальным».",
+      "Суффиксы помогают образовать существительное: -zione (approvare → l'approvazione), -mento (cambiare → il cambiamento), -ura (chiudere → la chiusura), -enza (partire → la partenza). Бывает и без суффикса: il calo, il rinvio, il crollo.",
+      "Тот, кто действует, и то, над чем действуют, присоединяются через di или da parte di: la chiusura della fabbrica (закрытие завода), l'approvazione della legge da parte del Senato (одобрение закона Сенатом)."
+    ],
+    "table": {
+      "head": ["Глагол", "Существительное", "Заголовок"],
+      "rows": [
+        ["aumentare", "l'aumento", "Aumento delle tasse"],
+        ["chiudere", "la chiusura", "Chiusura delle scuole"],
+        ["approvare", "l'approvazione", "Approvazione della riforma"],
+        ["crollare", "il crollo", "Crollo della Borsa"],
+        ["dimettersi", "le dimissioni", "Dimissioni del ministro"]
+      ]
+    },
+    "drills": [
+      {"q": "I prezzi sono aumentati → ___ dei prezzi.", "a": "Aumento", "opts": ["Aumento", "Aumentato", "Aumentare", "Aumentazione"], "ru": "Цены выросли → Рост цен.", "hint": "без суффикса"},
+      {"q": "Hanno chiuso le scuole → ___ delle scuole.", "a": "Chiusura", "opts": ["Chiusura", "Chiusa", "Chiudimento", "Chiusione"], "ru": "Школы закрыли → Закрытие школ.", "hint": "-ura"},
+      {"q": "Il Senato ha approvato la legge → ___ della legge.", "a": "Approvazione", "opts": ["Approvazione", "Approvamento", "Approvata", "Approvo"], "ru": "Сенат одобрил закон → Одобрение закона.", "hint": "-zione"},
+      {"q": "Le elezioni sono state rinviate → ___ delle elezioni.", "a": "Rinvio", "opts": ["Rinvio", "Rinviamento", "Rinviazione", "Rinviata"], "ru": "Выборы перенесли → Перенос выборов.", "hint": "без суффикса"},
+      {"q": "Il ministro si è dimesso → ___ del ministro.", "a": "Dimissioni", "opts": ["Dimissioni", "Dimesso", "Dimissione", "Dimettimento"], "ru": "Министр ушёл в отставку → Отставка министра.", "hint": "всегда мн. ч."},
+      {"q": "La situazione è cambiata → ___ della situazione.", "a": "Cambiamento", "opts": ["Cambiamento", "Cambiazione", "Cambiatura", "Cambiata"], "ru": "Ситуация изменилась → Изменение ситуации.", "hint": "-mento"}
+    ]
+  },
+  "words": [
+    {"it": "la testata", "ru": "издание (газета, журнал)", "ex": "È una testata molto autorevole.", "exRu": "Это очень авторитетное издание."},
+    {"it": "il caporedattore", "ru": "главный редактор", "ex": "Il caporedattore ha scelto il titolo.", "exRu": "Главный редактор выбрал заголовок."},
+    {"it": "l'inviato", "ru": "специальный корреспондент", "ex": "L'inviato è a Bruxelles.", "exRu": "Спецкор находится в Брюсселе."},
+    {"it": "il corrispondente", "ru": "корреспондент", "ex": "Il corrispondente da Mosca ha scritto un pezzo.", "exRu": "Корреспондент из Москвы написал материал."},
+    {"it": "l'occhiello", "ru": "надзаголовок", "ex": "L'occhiello spiega il contesto.", "exRu": "Надзаголовок объясняет контекст."},
+    {"it": "il sommario", "ru": "подзаголовок, лид", "ex": "Leggi almeno il sommario.", "exRu": "Прочитай хотя бы лид."},
+    {"it": "l'editoriale", "ru": "редакционная статья", "ex": "L'editoriale critica il governo.", "exRu": "Редакционная статья критикует правительство."},
+    {"it": "l'inchiesta", "ru": "журналистское расследование", "ex": "L'inchiesta ha svelato la corruzione.", "exRu": "Расследование раскрыло коррупцию."},
+    {"it": "la tiratura", "ru": "тираж", "ex": "La tiratura è in calo.", "exRu": "Тираж падает."},
+    {"it": "l'abbonamento", "ru": "подписка", "ex": "Ho fatto l'abbonamento digitale.", "exRu": "Я оформил цифровую подписку."},
+    {"it": "l'edicola", "ru": "газетный киоск", "ex": "L'edicola sotto casa ha chiuso.", "exRu": "Киоск у дома закрылся."},
+    {"it": "la rassegna stampa", "ru": "обзор прессы", "ex": "Ascolto la rassegna stampa alla radio.", "exRu": "Слушаю обзор прессы по радио."},
+    {"it": "l'intervista", "ru": "интервью", "ex": "Ha rilasciato un'intervista esclusiva.", "exRu": "Он дал эксклюзивное интервью."},
+    {"it": "il crollo", "ru": "обвал", "ex": "Crollo della Borsa di Milano.", "exRu": "Обвал Миланской биржи."},
+    {"it": "il rinvio", "ru": "перенос, отсрочка", "ex": "Rinvio del processo a marzo.", "exRu": "Процесс перенесён на март."},
+    {"it": "la chiusura", "ru": "закрытие", "ex": "Chiusura del ponte per lavori.", "exRu": "Мост закрыт на ремонт."},
+    {"it": "l'approvazione", "ru": "одобрение, принятие", "ex": "L'approvazione della legge è attesa oggi.", "exRu": "Принятие закона ожидается сегодня."},
+    {"it": "il retroscena", "ru": "закулисье, подоплёка", "ex": "Il giornale racconta i retroscena.", "exRu": "Газета рассказывает подоплёку событий."},
+    {"it": "il cronista", "ru": "репортёр", "ex": "Il cronista è arrivato per primo.", "exRu": "Репортёр приехал первым."},
+    {"it": "sfogliare", "ru": "листать", "ex": "Sfoglio il giornale al bar.", "exRu": "Я листаю газету в баре."},
+    {"it": "la notizia bomba", "ru": "сенсационная новость", "ex": "È una notizia bomba!", "exRu": "Это сенсация!"},
+    {"it": "l'articolo di fondo", "ru": "передовица", "ex": "L'articolo di fondo parla di economia.", "exRu": "Передовица посвящена экономике."},
+    {"it": "la rubrica", "ru": "рубрика, колонка", "ex": "Tiene una rubrica sul giornale.", "exRu": "Он ведёт колонку в газете."},
+    {"it": "l'opinionista", "ru": "колумнист, обозреватель", "ex": "L'opinionista ha criticato la riforma.", "exRu": "Обозреватель раскритиковал реформу."},
+    {"it": "la querela", "ru": "иск о клевете", "ex": "Il politico ha sporto querela.", "exRu": "Политик подал иск о клевете."},
+    {"it": "la diffamazione", "ru": "клевета", "ex": "È stato condannato per diffamazione.", "exRu": "Его осудили за клевету."},
+    {"it": "il lettore assiduo", "ru": "постоянный читатель", "ex": "Sono un lettore assiduo di questo quotidiano.", "exRu": "Я постоянный читатель этой газеты."},
+    {"it": "andare in stampa", "ru": "уйти в печать", "ex": "Il giornale va in stampa a mezzanotte.", "exRu": "Газета уходит в печать в полночь."}
+  ]
+}

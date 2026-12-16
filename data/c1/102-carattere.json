@@ -1,0 +1,63 @@
+{
+  "id": "c1/102-carattere",
+  "title": "Характер и эмоции",
+  "titleIt": "Carattere ed emozioni",
+  "emoji": "🎭",
+  "talk": {"role": "Элена, психолог из Флоренции", "scene": "Ты на первой консультации и рассказываешь о себе и своих отношениях с людьми.", "tasks": ["опиши свой характер: sono testardo, un po' permaloso…", "используй прилагательные с предлогами: deluso da, abituato a, geloso di", "расскажи о случае, когда ты был очень зол или очень горд"]},
+  "grammar": {
+    "title": "Contento di, deluso da, arrabbiato con — прилагательные с предлогами",
+    "text": [
+      "Многие прилагательные требуют определённого предлога, и его нужно учить вместе со словом. С di: contento di, fiero di, geloso di, stanco di, pieno di, capace di. С a: abituato a, pronto a, attento a, disposto a, sensibile a.",
+      "С da: deluso da (разочарован кем-то), diverso da, lontano da, dipendente da. С con: arrabbiato con (злой на кого-то), gentile con, severo con. С per: preoccupato per, famoso per, adatto per.",
+      "Перед инфинитивом предлог тот же: Sono stanco di aspettare. Sei pronto a partire? Сравни с русским: «злиться на» — arrabbiarsi con, «зависеть от» — dipendere da: предлоги часто не совпадают."
+    ],
+    "table": {
+      "head": ["Предлог", "Прилагательные", "Пример"],
+      "rows": [
+        ["di", "contento, fiero, geloso, stanco", "Sono fiero di te."],
+        ["a", "abituato, pronto, disposto, sensibile", "Non sono abituato al freddo."],
+        ["da", "deluso, diverso, dipendente", "Sono deluso dal film."],
+        ["con", "arrabbiato, gentile, severo", "È arrabbiata con me."],
+        ["per", "preoccupato, famoso", "Sono preoccupato per lui."]
+      ]
+    },
+    "drills": [
+      {"q": "Sono molto fiero ___ te.", "a": "di", "opts": ["di", "da", "per", "a"], "ru": "Я очень тобой горжусь.", "hint": "fiero …"},
+      {"q": "Non sono abituato ___ alzarmi presto.", "a": "ad", "opts": ["ad", "di", "da", "per"], "ru": "Я не привык рано вставать.", "hint": "abituato … (перед гласной)"},
+      {"q": "Sono rimasta delusa ___ suo comportamento.", "a": "dal", "opts": ["dal", "del", "al", "col"], "ru": "Я разочарована его поведением.", "hint": "deluso + il"},
+      {"q": "Perché sei arrabbiato ___ me?", "a": "con", "opts": ["con", "su", "a", "di"], "ru": "Почему ты на меня злишься?", "hint": "злиться на — …"},
+      {"q": "La mamma è preoccupata ___ il tuo esame.", "a": "per", "opts": ["per", "di", "da", "con"], "ru": "Мама волнуется из-за твоего экзамена.", "hint": "preoccupato …"},
+      {"q": "Sei disposto ___ cambiare idea?", "a": "a", "opts": ["a", "di", "da", "per"], "ru": "Ты готов изменить мнение?", "hint": "disposto …"}
+    ]
+  },
+  "words": [
+    {"it": "permaloso", "ru": "обидчивый", "ex": "Non scherzare con lui, è permaloso.", "exRu": "Не шути с ним, он обидчивый."},
+    {"it": "suscettibile", "ru": "ранимый, мнительный", "ex": "È molto suscettibile alle critiche.", "exRu": "Она очень болезненно воспринимает критику."},
+    {"it": "lunatico", "ru": "переменчивый (о настроении)", "ex": "Il capo è lunatico.", "exRu": "У начальника переменчивое настроение."},
+    {"it": "sfacciato", "ru": "наглый, бесцеремонный", "ex": "Che ragazzo sfacciato!", "exRu": "Какой наглый парень!"},
+    {"it": "presuntuoso", "ru": "самонадеянный", "ex": "È bravo, ma presuntuoso.", "exRu": "Он способный, но самонадеянный."},
+    {"it": "modesto", "ru": "скромный", "ex": "Nonostante il successo, è rimasto modesto.", "exRu": "Несмотря на успех, он остался скромным."},
+    {"it": "altruista", "ru": "альтруист, бескорыстный", "ex": "Mia madre è altruista.", "exRu": "Моя мама бескорыстна."},
+    {"it": "avaro", "ru": "скупой", "ex": "Lo zio è un po' avaro.", "exRu": "Дядя немного скуповат."},
+    {"it": "pignolo", "ru": "дотошный, придирчивый", "ex": "Il professore è pignolo.", "exRu": "Профессор придирчив."},
+    {"it": "spensierato", "ru": "беззаботный", "ex": "Era un ragazzo spensierato.", "exRu": "Он был беззаботным парнем."},
+    {"it": "introverso", "ru": "замкнутый, интроверт", "ex": "Sono introverso, ma non timido.", "exRu": "Я интроверт, но не застенчивый."},
+    {"it": "estroverso", "ru": "общительный, экстраверт", "ex": "Mia sorella è estroversa.", "exRu": "Моя сестра — экстраверт."},
+    {"it": "l'invidia", "ru": "зависть", "ex": "L'invidia rovina le amicizie.", "exRu": "Зависть разрушает дружбу."},
+    {"it": "invidioso", "ru": "завистливый", "ex": "Non essere invidioso del suo successo.", "exRu": "Не завидуй его успеху."},
+    {"it": "il rancore", "ru": "обида, злоба", "ex": "Non porto rancore.", "exRu": "Я не держу зла."},
+    {"it": "il sollievo", "ru": "облегчение", "ex": "Che sollievo!", "exRu": "Какое облегчение!"},
+    {"it": "l'imbarazzo", "ru": "неловкость, смущение", "ex": "Ho provato un grande imbarazzo.", "exRu": "Мне было очень неловко."},
+    {"it": "la delusione", "ru": "разочарование", "ex": "Il film è stato una delusione.", "exRu": "Фильм оказался разочарованием."},
+    {"it": "fiero", "ru": "гордый (кем-то)", "ex": "Sono fiero di mio figlio.", "exRu": "Я горжусь сыном."},
+    {"it": "abituato", "ru": "привыкший", "ex": "Sono abituato al rumore.", "exRu": "Я привык к шуму."},
+    {"it": "disposto", "ru": "готовый, согласный", "ex": "Sono disposto ad aiutarti.", "exRu": "Я готов тебе помочь."},
+    {"it": "perdere la pazienza", "ru": "терять терпение", "ex": "Alla fine ho perso la pazienza.", "exRu": "В конце концов я потерял терпение."},
+    {"it": "l'empatia", "ru": "эмпатия, сопереживание", "ex": "L'empatia si può imparare.", "exRu": "Эмпатии можно научиться."},
+    {"it": "il temperamento", "ru": "темперамент", "ex": "Ha un temperamento focoso.", "exRu": "У него горячий темперамент."},
+    {"it": "la stima", "ru": "уважение", "ex": "Ho grande stima di lei.", "exRu": "Я её очень уважаю."},
+    {"it": "la vergogna", "ru": "стыд", "ex": "Che vergogna!", "exRu": "Какой стыд!"},
+    {"it": "la noia", "ru": "скука", "ex": "Che noia questa riunione!", "exRu": "Какое скучное собрание!"},
+    {"it": "risentito", "ru": "обиженный, задетый", "ex": "Era risentito per le critiche.", "exRu": "Он был задет критикой."}
+  ]
+}

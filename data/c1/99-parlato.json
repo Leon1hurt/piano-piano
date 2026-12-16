@@ -1,0 +1,63 @@
+{
+  "id": "c1/99-parlato",
+  "title": "Живая разговорная речь",
+  "titleIt": "L'italiano parlato",
+  "emoji": "💬",
+  "talk": {"role": "Франческо, твой приятель из Рима", "scene": "Вы сидите в баре и болтаете о прошедших выходных.", "tasks": ["расскажи о выходных, вынося главное вперёд: Il film, l'ho visto sabato", "выдели, кто что сделал: È stato Marco che ha organizzato tutto", "используй разговорные слова: tipo, cioè, insomma, dai, boh"]},
+  "grammar": {
+    "title": "Il caffè, lo prendo amaro — вынос и выделение слова",
+    "text": [
+      "В живой речи итальянцы часто выносят тему в начало фразы, а потом повторяют её местоимением: Il caffè lo prendo amaro (кофе я пью без сахара). Di soldi non ne ho. A Marco gli ho già detto (разговорно). Это называется dislocazione.",
+      "Можно вынести и в конец, после запятой: L'hai visto, il film? Ce l'hai, il biglietto? Местоимение ставится всё равно: без него фраза звучит неестественно.",
+      "Чтобы выделить, кто или что, используют È … che (frase scissa): È Marco che ha chiamato, non Luca (это Марко звонил). È per questo che sono venuto (именно поэтому я пришёл). Глагол essere согласуется: Sono loro che hanno vinto."
+    ],
+    "table": {
+      "head": ["Приём", "Как", "Пример"],
+      "rows": [
+        ["вынос вперёд", "тема + местоимение", "Il libro l'ho letto."],
+        ["с ne", "di + сущ. … ne", "Di tempo non ne ho."],
+        ["вынос в конец", "местоимение + , тема", "Lo conosci, Paolo?"],
+        ["выделение", "è / sono … che", "È lei che ha deciso."],
+        ["причина", "è per questo che", "È per questo che rido."]
+      ]
+    },
+    "drills": [
+      {"q": "Il caffè ___ prendo sempre amaro.", "a": "lo", "opts": ["lo", "la", "ne", "gli"], "ru": "Кофе я всегда пью без сахара.", "hint": "il caffè → ?"},
+      {"q": "Di soldi non ___ ho più.", "a": "ne", "opts": ["ne", "li", "ci", "lo"], "ru": "Денег у меня больше нет.", "hint": "di + существительное"},
+      {"q": "Le pizze ___ abbiamo ordinate alle nove.", "a": "le", "opts": ["le", "ne", "li", "la"], "ru": "Пиццы мы заказали в девять.", "hint": "le pizze → ?"},
+      {"q": "___ Marco che ha chiamato, non Luca.", "a": "È", "opts": ["È", "C'è", "Ha", "Sta"], "ru": "Это Марко звонил, а не Лука.", "hint": "выделение"},
+      {"q": "Sono loro che ___ vinto la partita.", "a": "hanno", "opts": ["hanno", "ha", "è", "sono"], "ru": "Это они выиграли матч.", "hint": "согласование с loro"},
+      {"q": "___ conosci, Paolo?", "a": "Lo", "opts": ["Lo", "Gli", "Ne", "Ci"], "ru": "Паоло-то ты знаешь?", "hint": "вынос в конец: Paolo → ?"}
+    ]
+  },
+  "words": [
+    {"it": "colloquiale", "ru": "разговорный", "ex": "È un'espressione colloquiale.", "exRu": "Это разговорное выражение."},
+    {"it": "l'intercalare", "ru": "словечко-паразит", "ex": "Il suo intercalare è «tipo».", "exRu": "Его словечко-паразит — «типа»."},
+    {"it": "tipo", "ru": "типа, вроде", "ex": "C'erano tipo cento persone.", "exRu": "Там было человек сто, типа."},
+    {"it": "boh", "ru": "не знаю (пожимая плечами)", "ex": "Dove è andato? Boh!", "exRu": "Куда он пошёл? А кто его знает!"},
+    {"it": "dai", "ru": "да ладно, давай", "ex": "Dai, vieni con noi!", "exRu": "Да ладно, пошли с нами!"},
+    {"it": "figurati", "ru": "да что ты, не за что", "ex": "Grazie! — Figurati!", "exRu": "Спасибо! — Да не за что!"},
+    {"it": "mica", "ru": "вовсе не", "ex": "Non è mica facile.", "exRu": "Это вовсе не просто."},
+    {"it": "pure", "ru": "тоже; пожалуйста", "ex": "Entra pure!", "exRu": "Входи, пожалуйста!"},
+    {"it": "la chiacchierata", "ru": "болтовня, беседа", "ex": "Facciamo una chiacchierata?", "exRu": "Поболтаем?"},
+    {"it": "scherzare", "ru": "шутить", "ex": "Dai, stavo scherzando!", "exRu": "Да ладно, я шутил!"},
+    {"it": "prendere in giro", "ru": "подшучивать, дразнить", "ex": "Smettila di prendermi in giro.", "exRu": "Хватит надо мной подшучивать."},
+    {"it": "la battuta", "ru": "шутка, реплика", "ex": "Non ho capito la battuta.", "exRu": "Я не понял шутку."},
+    {"it": "interrompere", "ru": "перебивать", "ex": "Scusa se ti interrompo.", "exRu": "Извини, что перебиваю."},
+    {"it": "riprendere il discorso", "ru": "вернуться к теме", "ex": "Riprendiamo il discorso di ieri.", "exRu": "Вернёмся к вчерашнему разговору."},
+    {"it": "divagare", "ru": "отвлекаться от темы", "ex": "Scusate, sto divagando.", "exRu": "Простите, я отвлёкся от темы."},
+    {"it": "il tono", "ru": "тон", "ex": "Non usare quel tono con me!", "exRu": "Не говори со мной таким тоном!"},
+    {"it": "l'accento", "ru": "акцент", "ex": "Ha un forte accento napoletano.", "exRu": "У него сильный неаполитанский акцент."},
+    {"it": "la parolaccia", "ru": "ругательство", "ex": "Non dire parolacce davanti ai bambini.", "exRu": "Не ругайся при детях."},
+    {"it": "alla mano", "ru": "простой, без церемоний", "ex": "Il direttore è una persona alla mano.", "exRu": "Директор — простой в общении человек."},
+    {"it": "sbottare", "ru": "вспылить", "ex": "Alla fine è sbottato.", "exRu": "В конце концов он вспылил."},
+    {"it": "borbottare", "ru": "бормотать, ворчать", "ex": "Il nonno borbotta sempre.", "exRu": "Дедушка вечно ворчит."},
+    {"it": "sussurrare", "ru": "шептать", "ex": "Mi ha sussurrato un segreto.", "exRu": "Он прошептал мне секрет."},
+    {"it": "balbettare", "ru": "запинаться", "ex": "Per l'emozione balbettava.", "exRu": "От волнения он запинался."},
+    {"it": "il pettegolezzo", "ru": "сплетня", "ex": "Non credere ai pettegolezzi.", "exRu": "Не верь сплетням."},
+    {"it": "spettegolare", "ru": "сплетничать", "ex": "Le vicine spettegolano sulle scale.", "exRu": "Соседки сплетничают на лестнице."},
+    {"it": "fare due chiacchiere", "ru": "перекинуться парой слов", "ex": "Passo da te per fare due chiacchiere.", "exRu": "Зайду к тебе поболтать."},
+    {"it": "la lingua parlata", "ru": "разговорный язык", "ex": "La lingua parlata cambia in fretta.", "exRu": "Разговорный язык быстро меняется."},
+    {"it": "tagliare corto", "ru": "говорить коротко, не тянуть", "ex": "Taglio corto: non vengo.", "exRu": "Короче говоря: я не приду."}
+  ]
+}

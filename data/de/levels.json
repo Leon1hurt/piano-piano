@@ -34,6 +34,6 @@
       "topics": ["b1/51-meinungen", "b1/52-erinnerungen", "b1/53-sitten", "b1/54-wenn-ich", "b1/55-beruf", "b1/56-umwelt", "b1/57-beziehungen", "b1/58-medien", "b1/59-beschwerden", "b1/60-wissenschaft", "b1/61-kunst", "b1/62-gesund-leben", "b1/63-reisepannen", "b1/64-stadtleben", "b1/65-geld", "b1/66-nachbarn", "b1/67-studium", "b1/68-kueche", "b1/69-ehrenamt", "b1/70-ausland", "b1/71-mode", "b1/72-politik", "b1/73-psychologie", "b1/74-meine-geschichte"]
     },
     { "id": "B2", "title": "Выше среднего", "topics": ["b2/75-karriere", "b2/76-technik", "b2/77-gesundheitssystem", "b2/78-bildung", "b2/79-migration", "b2/80-film-literatur", "b2/81-justiz", "b2/82-wirtschaft", "b2/83-tourismus", "b2/84-stadt-zukunft", "b2/85-familie-heute", "b2/86-werbung", "b2/87-fake-news", "b2/88-tierschutz", "b2/89-sport-gesellschaft", "b2/90-sprachen-dialekte", "b2/91-energie-klima", "b2/92-digital-detox", "b2/93-musik", "b2/94-europa", "b2/95-weltraum", "b2/96-kulturerbe", "b2/97-ernaehrung", "b2/98-argumentieren"] },
-    { "id": "C1", "title": "Продвинутый", "topics": [] }
+    { "id": "C1", "title": "Продвинутый", "topics": ["c1/99-umgangssprache", "c1/100-presse", "c1/101-literatur", "c1/102-charakter"] }
   ]
 }

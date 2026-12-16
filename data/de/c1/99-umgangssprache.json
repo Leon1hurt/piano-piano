@@ -1,0 +1,63 @@
+{
+  "id": "c1/99-umgangssprache",
+  "title": "Живая разговорная речь",
+  "titleDe": "Gesprochenes Deutsch",
+  "emoji": "💬",
+  "talk": {"role": "Jonas, твой приятель из Гамбурга", "scene": "Вы сидите в кафе и болтаете о прошедших выходных.", "tasks": ["расскажи о выходных, вынося главное вперёд: Den Film habe ich am Samstag gesehen", "выдели главное: Was mich genervt hat, war…", "используй разговорные слова: halt, eben, quasi, krass, na ja"]},
+  "grammar": {
+    "title": "Den Film kenne ich schon / Was mich stört, ist… — выделение в предложении",
+    "text": [
+      "В немецком на первое место можно поставить почти любую часть предложения, чтобы её выделить — глагол всё равно остаётся вторым: Den Film kenne ich schon. Gestern war ich müde. Mit ihm rede ich nicht mehr. Подлежащее тогда идёт после глагола.",
+      "Чтобы выделить целую мысль, используют конструкцию «Was …, ist / war …»: Was mich stört, ist der Lärm (что меня раздражает — так это шум). Was ich sagen wollte, war Folgendes. Глагол в придаточной части — в конце.",
+      "Ещё два приёма: Das Problem ist, dass… (проблема в том, что…) и Es war Paul, der angerufen hat (это Пауль звонил). В разговоре часто: Der Paul, der hat angerufen — подлежащее повторяется местоимением der / die / das."
+    ],
+    "table": {
+      "head": ["Приём", "Как", "Пример"],
+      "rows": [
+        ["на первое место", "часть + глагол + подлежащее", "Den Film kenne ich."],
+        ["Was …, ist …", "придаточное + ist", "Was mich stört, ist der Lärm."],
+        ["Das Problem ist, dass", "главное в придаточном", "Das Problem ist, dass er lügt."],
+        ["Es war …, der", "выделение лица", "Es war Paul, der angerufen hat."],
+        ["разговорное", "имя + der / die", "Die Anna, die kommt später."]
+      ]
+    },
+    "drills": [
+      {"q": "Den Film ___ ich schon gesehen.", "a": "habe", "opts": ["habe", "ich habe", "hat", "haben"], "ru": "Этот фильм я уже видел.", "hint": "глагол — на втором месте"},
+      {"q": "Was mich stört, ___ der Lärm.", "a": "ist", "opts": ["ist", "das", "es", "sind"], "ru": "Что меня раздражает — так это шум.", "hint": "Was …, …"},
+      {"q": "Was ich sagen ___, war Folgendes.", "a": "wollte", "opts": ["wollte", "will", "wollen", "gewollt"], "ru": "Я хотел сказать вот что.", "hint": "глагол в конце придаточного"},
+      {"q": "Es war Paul, ___ angerufen hat.", "a": "der", "opts": ["der", "den", "wer", "das"], "ru": "Это Пауль звонил.", "hint": "относится к Paul"},
+      {"q": "Das Problem ist, ___ niemand zuhört.", "a": "dass", "opts": ["dass", "was", "das", "ob"], "ru": "Проблема в том, что никто не слушает.", "hint": "Das Problem ist, …"},
+      {"q": "Mit ihm ___ ich nicht mehr.", "a": "rede", "opts": ["rede", "ich rede", "redet", "reden"], "ru": "С ним я больше не разговариваю.", "hint": "глагол — второй"}
+    ]
+  },
+  "words": [
+    {"de": "das Füllwort", "ru": "слово-паразит", "ex": "«Halt» ist sein Lieblingsfüllwort.", "exRu": "«Halt» — его любимое слово-паразит."},
+    {"de": "quasi", "ru": "как бы, практически", "ex": "Ich bin quasi fertig.", "exRu": "Я практически закончил."},
+    {"de": "eben", "ru": "просто, ну (так уж)", "ex": "Das ist eben so.", "exRu": "Ну вот так уж оно есть."},
+    {"de": "krass", "ru": "жесть, круто (разг.)", "ex": "Das ist ja krass!", "exRu": "Вот это жесть!"},
+    {"de": "na ja", "ru": "ну, в общем", "ex": "Na ja, es war nicht so schlimm.", "exRu": "Ну, в общем, всё было не так страшно."},
+    {"de": "na und?", "ru": "ну и что?", "ex": "Ich bin zu spät. — Na und?", "exRu": "Я опоздал. — Ну и что?"},
+    {"de": "ach so", "ru": "а, понятно", "ex": "Ach so, jetzt verstehe ich.", "exRu": "А, теперь понял."},
+    {"de": "Quatsch!", "ru": "чепуха!", "ex": "So ein Quatsch!", "exRu": "Что за чепуха!"},
+    {"de": "plaudern", "ru": "болтать", "ex": "Wir haben stundenlang geplaudert.", "exRu": "Мы болтали часами."},
+    {"de": "der Plausch", "ru": "болтовня, беседа", "ex": "Komm doch auf einen Plausch vorbei.", "exRu": "Заходи поболтать."},
+    {"de": "scherzen", "ru": "шутить", "ex": "Ich habe nur gescherzt.", "exRu": "Я просто пошутил."},
+    {"de": "jemanden auf den Arm nehmen", "ru": "разыгрывать кого-то", "ex": "Willst du mich auf den Arm nehmen?", "exRu": "Ты меня разыгрываешь?"},
+    {"de": "unterbrechen", "ru": "перебивать", "ex": "Entschuldige, dass ich dich unterbreche.", "exRu": "Извини, что перебиваю."},
+    {"de": "abschweifen", "ru": "отвлекаться от темы", "ex": "Entschuldigung, ich schweife ab.", "exRu": "Простите, я отвлёкся от темы."},
+    {"de": "auf den Punkt kommen", "ru": "перейти к сути", "ex": "Komm bitte auf den Punkt.", "exRu": "Переходи, пожалуйста, к сути."},
+    {"de": "um den heißen Brei herumreden", "ru": "ходить вокруг да около", "ex": "Red nicht um den heißen Brei herum!", "exRu": "Не ходи вокруг да около!"},
+    {"de": "der Tonfall", "ru": "тон", "ex": "Nicht in diesem Tonfall, bitte!", "exRu": "Не таким тоном, пожалуйста!"},
+    {"de": "der Akzent", "ru": "акцент", "ex": "Sie hat einen leichten bayerischen Akzent.", "exRu": "У неё лёгкий баварский акцент."},
+    {"de": "das Schimpfwort", "ru": "ругательство", "ex": "Keine Schimpfwörter vor den Kindern!", "exRu": "Никаких ругательств при детях!"},
+    {"de": "die Redewendung", "ru": "оборот речи, выражение", "ex": "Das ist eine typisch Berliner Redewendung.", "exRu": "Это типично берлинское выражение."},
+    {"de": "locker", "ru": "непринуждённый, расслабленный", "ex": "Der Chef ist ganz locker.", "exRu": "Начальник очень простой в общении."},
+    {"de": "ausrasten", "ru": "сорваться, взбеситься (разг.)", "ex": "Er ist total ausgerastet.", "exRu": "Он совершенно сорвался."},
+    {"de": "murmeln", "ru": "бормотать", "ex": "Er murmelte etwas Unverständliches.", "exRu": "Он пробормотал что-то невнятное."},
+    {"de": "flüstern", "ru": "шептать", "ex": "Sie flüsterte mir ein Geheimnis zu.", "exRu": "Она прошептала мне секрет."},
+    {"de": "stottern", "ru": "заикаться, запинаться", "ex": "Vor Aufregung stotterte er.", "exRu": "От волнения он запинался."},
+    {"de": "der Klatsch", "ru": "сплетни", "ex": "Ich interessiere mich nicht für Klatsch.", "exRu": "Сплетни меня не интересуют."},
+    {"de": "tratschen", "ru": "сплетничать", "ex": "Die Nachbarinnen tratschen im Treppenhaus.", "exRu": "Соседки сплетничают на лестнице."},
+    {"de": "der Small Talk", "ru": "светская беседа", "ex": "Ich bin nicht gut im Small Talk.", "exRu": "Я не силён в светской болтовне."}
+  ]
+}

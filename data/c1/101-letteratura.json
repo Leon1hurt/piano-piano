@@ -1,0 +1,63 @@
+{
+  "id": "c1/101-letteratura",
+  "title": "Литература",
+  "titleIt": "La letteratura",
+  "emoji": "📚",
+  "talk": {"role": "Профессор Мартини, преподаватель литературы в Болонье", "scene": "Ты пришёл на консультацию обсудить роман, который читаешь.", "tasks": ["перескажи начало романа в passato remoto: Il protagonista partì…", "используй trapassato remoto: Dopo che ebbe letto la lettera, …", "объясни, что тебе понравилось в стиле автора"]},
+  "grammar": {
+    "title": "Quando ebbe finito… — trapassato remoto в книгах",
+    "text": [
+      "В литературе основное прошедшее — passato remoto: Arrivò, guardò, partì. Если нужно сказать, что одно действие закончилось прямо перед другим, используют trapassato remoto: ebbi / ebbe / ebbero + participio или fui / fu / furono + participio.",
+      "Trapassato remoto стоит только после dopo che, quando, appena, non appena — и только если в главной части passato remoto: Dopo che ebbe letto la lettera, la bruciò (прочитав письмо, он его сжёг). Appena fu uscito, cominciò a piovere.",
+      "С глаголами движения и возвратными — essere, и причастие согласуется: Appena furono arrivati, si sedettero. В разговоре вместо него говорят dopo aver letto или passato prossimo, но в книгах эта форма встречается постоянно."
+    ],
+    "table": {
+      "head": ["Лицо", "avere", "essere"],
+      "rows": [
+        ["io", "ebbi finito", "fui partito / -a"],
+        ["lui, lei", "ebbe finito", "fu partito / -a"],
+        ["noi", "avemmo finito", "fummo partiti / -e"],
+        ["loro", "ebbero finito", "furono partiti / -e"],
+        ["пример", "Quando ebbe finito, uscì.", "Appena fu arrivata, telefonò."]
+      ]
+    },
+    "drills": [
+      {"q": "Dopo che ___ letto la lettera, la bruciò.", "a": "ebbe", "opts": ["ebbe", "aveva", "ha", "fu"], "ru": "Прочитав письмо, он его сжёг.", "hint": "avere, trapassato remoto"},
+      {"q": "Appena fu ___, cominciò a piovere.", "a": "uscito", "opts": ["uscito", "uscì", "uscendo", "uscire"], "ru": "Едва он вышел, начался дождь.", "hint": "participio"},
+      {"q": "Quando ___ finito di mangiare, uscirono.", "a": "ebbero", "opts": ["ebbero", "furono", "avevano", "ebbe"], "ru": "Когда они закончили есть, они вышли.", "hint": "loro + avere"},
+      {"q": "Non appena ___ arrivati, si sedettero.", "a": "furono", "opts": ["furono", "ebbero", "erano", "fu"], "ru": "Как только они пришли, они сели.", "hint": "arrivare + essere"},
+      {"q": "Dopo che la regina fu ___, il re pianse.", "a": "partita", "opts": ["partita", "partito", "partì", "partiti"], "ru": "После того как королева уехала, король заплакал.", "hint": "согласование: la regina"},
+      {"q": "Quando ebbi capito la verità, ___ la città.", "a": "lasciai", "opts": ["lasciai", "ho lasciato", "lasciavo", "avevo lasciato"], "ru": "Когда я понял правду, я покинул город.", "hint": "главная часть — passato remoto"}
+    ]
+  },
+  "words": [
+    {"it": "il romanzo", "ru": "роман", "ex": "È un romanzo di ottocento pagine.", "exRu": "Это роман на восемьсот страниц."},
+    {"it": "il romanziere", "ru": "романист", "ex": "Calvino è un grande romanziere.", "exRu": "Кальвино — великий романист."},
+    {"it": "la saggistica", "ru": "нон-фикшн, публицистика", "ex": "Lavora nella saggistica.", "exRu": "Он работает в жанре нон-фикшн."},
+    {"it": "la poesia", "ru": "поэзия; стихотворение", "ex": "Questa poesia mi commuove.", "exRu": "Это стихотворение меня трогает."},
+    {"it": "la rima", "ru": "рифма", "ex": "Questi versi non hanno rima.", "exRu": "У этих стихов нет рифмы."},
+    {"it": "il protagonista", "ru": "главный герой", "ex": "Il protagonista è un medico.", "exRu": "Главный герой — врач."},
+    {"it": "l'intreccio", "ru": "интрига, сюжетные линии", "ex": "L'intreccio è costruito con abilità.", "exRu": "Интрига выстроена мастерски."},
+    {"it": "l'epilogo", "ru": "эпилог, развязка", "ex": "L'epilogo è aperto.", "exRu": "Развязка открытая."},
+    {"it": "lo stile", "ru": "стиль", "ex": "Ha uno stile asciutto.", "exRu": "У него сухой, сдержанный стиль."},
+    {"it": "il simbolo", "ru": "символ", "ex": "La rosa è un simbolo dell'amore.", "exRu": "Роза — символ любви."},
+    {"it": "l'ironia", "ru": "ирония", "ex": "Il libro è pieno di ironia.", "exRu": "Книга полна иронии."},
+    {"it": "il classico", "ru": "классика", "ex": "Rileggo spesso i classici.", "exRu": "Я часто перечитываю классику."},
+    {"it": "l'opera prima", "ru": "дебютная книга", "ex": "La sua opera prima ha vinto un premio.", "exRu": "Его дебютная книга получила премию."},
+    {"it": "il premio letterario", "ru": "литературная премия", "ex": "Ha vinto il premio Strega.", "exRu": "Он получил премию «Стрега»."},
+    {"it": "il manoscritto", "ru": "рукопись", "ex": "Il manoscritto è stato ritrovato.", "exRu": "Рукопись нашли."},
+    {"it": "la traduzione", "ru": "перевод", "ex": "Ho letto il libro in traduzione.", "exRu": "Я читал книгу в переводе."},
+    {"it": "la citazione", "ru": "цитата", "ex": "Inizia il tema con una citazione.", "exRu": "Начни сочинение с цитаты."},
+    {"it": "il brano", "ru": "отрывок", "ex": "Leggiamo un brano del romanzo.", "exRu": "Прочитаем отрывок из романа."},
+    {"it": "divorare", "ru": "проглотить (книгу)", "ex": "Ho divorato il libro in due giorni.", "exRu": "Я проглотил книгу за два дня."},
+    {"it": "la copertina", "ru": "обложка", "ex": "Ho scelto il libro per la copertina.", "exRu": "Я выбрал книгу из-за обложки."},
+    {"it": "la letteratura", "ru": "литература", "ex": "Studio letteratura italiana.", "exRu": "Я изучаю итальянскую литературу."},
+    {"it": "il romanzo di formazione", "ru": "роман воспитания", "ex": "«Il giovane Holden» è un romanzo di formazione.", "exRu": "«Над пропастью во ржи» — роман воспитания."},
+    {"it": "la voce narrante", "ru": "голос рассказчика", "ex": "La voce narrante cambia in ogni capitolo.", "exRu": "Голос рассказчика меняется в каждой главе."},
+    {"it": "il flashback", "ru": "флешбэк, ретроспекция", "ex": "Il film è pieno di flashback.", "exRu": "В фильме много флешбэков."},
+    {"it": "il personaggio secondario", "ru": "второстепенный персонаж", "ex": "Il personaggio secondario è il più riuscito.", "exRu": "Второстепенный персонаж удался лучше всех."},
+    {"it": "il genere letterario", "ru": "литературный жанр", "ex": "Il giallo è un genere letterario popolare.", "exRu": "Детектив — популярный литературный жанр."},
+    {"it": "la prosa", "ru": "проза", "ex": "La sua prosa è elegante.", "exRu": "Его проза элегантна."},
+    {"it": "la raccolta", "ru": "сборник", "ex": "Ho comprato una raccolta di poesie.", "exRu": "Я купил сборник стихов."}
+  ]
+}
