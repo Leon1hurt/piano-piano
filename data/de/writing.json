@@ -296,6 +296,285 @@
         {"label": "Сильные стороны: zuverlässig, flexibel, pünktlich…", "any": ["zuverlassig", "flexibel", "punktlich", "selbststandig", "freundlich", "team"]},
         {"label": "Официальное прощание", "any": ["mit freundlichen grussen", "freue mich auf"]}
       ]
+    },
+    {
+      "id": "write/b1-01-meinung",
+      "level": "B1",
+      "after": "b1/51-meinungen",
+      "emoji": "💬",
+      "title": "Моё мнение",
+      "task": "Напиши, что ты думаешь об удалённой работе: плюсы, минусы и твой вывод. Используй придаточные с dass и weil.",
+      "plan": [
+        "Твоё мнение одной фразой",
+        "Плюсы удалённой работы",
+        "Минусы",
+        "Вывод: что ты бы выбрал"
+      ],
+      "phrases": [
+        {
+          "de": "Meiner Meinung nach…",
+          "ru": "По-моему…"
+        },
+        {
+          "de": "Ich finde, dass…",
+          "ru": "Я считаю, что…"
+        },
+        {
+          "de": "Einerseits… andererseits…",
+          "ru": "С одной стороны… с другой…"
+        },
+        {
+          "de": "Zusammenfassend…",
+          "ru": "В итоге…"
+        }
+      ],
+      "words": [
+        90,
+        160
+      ],
+      "check": [
+        {
+          "label": "Мнение: meiner Meinung nach, ich finde, ich glaube",
+          "any": [
+            "meiner meinung nach",
+            "ich finde",
+            "ich glaube",
+            "ich denke"
+          ]
+        },
+        {
+          "label": "Придаточные: dass, weil, obwohl",
+          "any": [
+            "dass",
+            "weil",
+            "obwohl"
+          ]
+        },
+        {
+          "label": "Связки: einerseits, andererseits, außerdem, deshalb",
+          "any": [
+            "einerseits",
+            "andererseits",
+            "ausserdem",
+            "deshalb",
+            "trotzdem",
+            "aber"
+          ]
+        },
+        {
+          "label": "Вывод: zusammenfassend, insgesamt",
+          "any": [
+            "zusammenfassend",
+            "insgesamt",
+            "zum schluss",
+            "deshalb"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b1-02-millionen",
+      "level": "B1",
+      "after": "b1/54-wenn-ich",
+      "emoji": "🎰",
+      "title": "Если бы я выиграл миллион",
+      "task": "Напиши, что бы ты сделал, если бы выиграл в лотерею миллион евро. Используй Konjunktiv II: wenn ich … hätte / wäre, würde ich …",
+      "plan": [
+        "Что бы ты купил",
+        "Куда бы поехал",
+        "Кому бы помог",
+        "Изменилась бы твоя жизнь?"
+      ],
+      "phrases": [
+        {
+          "de": "Wenn ich eine Million gewinnen würde, …",
+          "ru": "Если бы я выиграл миллион…"
+        },
+        {
+          "de": "Ich würde … kaufen.",
+          "ru": "Я бы купил…"
+        },
+        {
+          "de": "Ich hätte mehr Zeit für…",
+          "ru": "У меня было бы больше времени на…"
+        },
+        {
+          "de": "Ich würde nicht aufhören, …",
+          "ru": "Я бы не перестал…"
+        }
+      ],
+      "words": [
+        80,
+        150
+      ],
+      "check": [
+        {
+          "label": "Wenn-Satz: wenn ich … hätte / wäre / würde",
+          "any": [
+            "wenn ich"
+          ]
+        },
+        {
+          "label": "Konjunktiv II: würde, hätte, wäre, könnte",
+          "any": [
+            "wurde",
+            "hatte",
+            "ware",
+            "konnte"
+          ]
+        },
+        {
+          "label": "Кому поможешь: Familie, Freunde, Eltern",
+          "any": [
+            "familie",
+            "freunde",
+            "eltern",
+            "spenden"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b1-03-beschwerde",
+      "level": "B1",
+      "after": "b1/59-beschwerden",
+      "emoji": "📧",
+      "title": "Письмо-жалоба",
+      "task": "Ты купил на сайте вещь, и она пришла сломанной. Напиши официальное письмо в магазин: что случилось и чего ты хочешь.",
+      "plan": [
+        "Официальное обращение",
+        "Что и когда ты заказал",
+        "В чём проблема",
+        "Чего ты просишь: замена или возврат денег",
+        "Официальное прощание"
+      ],
+      "phrases": [
+        {
+          "de": "Sehr geehrte Damen und Herren,",
+          "ru": "Уважаемые дамы и господа,"
+        },
+        {
+          "de": "Ich schreibe Ihnen, weil…",
+          "ru": "Я пишу вам, потому что…"
+        },
+        {
+          "de": "Ich bitte Sie, …",
+          "ru": "Прошу вас…"
+        },
+        {
+          "de": "Mit freundlichen Grüßen",
+          "ru": "С уважением"
+        }
+      ],
+      "words": [
+        80,
+        150
+      ],
+      "check": [
+        {
+          "label": "Официальное обращение: Sehr geehrte…",
+          "any": [
+            "sehr geehrte"
+          ]
+        },
+        {
+          "label": "Что случилось в Perfekt: habe bestellt, ist angekommen…",
+          "any": [
+            "habe bestellt",
+            "habe gekauft",
+            "angekommen",
+            "geliefert",
+            "habe erhalten",
+            "bekommen"
+          ]
+        },
+        {
+          "label": "Просьба: Geld zurück, Ersatz, umtauschen",
+          "any": [
+            "geld zuruck",
+            "ersatz",
+            "umtauschen",
+            "erstatten",
+            "zuruckschicken"
+          ]
+        },
+        {
+          "label": "Официальное прощание: Mit freundlichen Grüßen",
+          "any": [
+            "mit freundlichen grussen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b1-04-meine-geschichte",
+      "level": "B1",
+      "after": "b1/74-meine-geschichte",
+      "emoji": "📖",
+      "title": "Моя история",
+      "task": "Расскажи о важном повороте в твоей жизни: что было раньше, что случилось и что изменилось. Используй Präteritum, Perfekt и Plusquamperfekt.",
+      "plan": [
+        "Как ты жил раньше (Präteritum: war, hatte)",
+        "Что случилось (Perfekt)",
+        "Что ты успел сделать до этого (Plusquamperfekt)",
+        "Как твоя жизнь сейчас"
+      ],
+      "phrases": [
+        {
+          "de": "Vor ein paar Jahren…",
+          "ru": "Несколько лет назад…"
+        },
+        {
+          "de": "Plötzlich…",
+          "ru": "Вдруг…"
+        },
+        {
+          "de": "Ich hatte noch nie…",
+          "ru": "Я никогда раньше не…"
+        },
+        {
+          "de": "Seitdem…",
+          "ru": "С тех пор…"
+        }
+      ],
+      "words": [
+        100,
+        180
+      ],
+      "check": [
+        {
+          "label": "Präteritum: war, hatte, wohnte…",
+          "any": [
+            "war",
+            "hatte",
+            "wohnte",
+            "arbeitete",
+            "lebte",
+            "musste",
+            "konnte"
+          ]
+        },
+        {
+          "label": "Plusquamperfekt: hatte … gemacht, war … gewesen",
+          "any": [
+            "hatte noch nie",
+            "hatte schon",
+            "war schon",
+            "nachdem"
+          ]
+        },
+        {
+          "label": "Связки: außerdem, allerdings, daher, seitdem",
+          "any": [
+            "ausserdem",
+            "allerdings",
+            "daher",
+            "seitdem",
+            "deshalb",
+            "trotzdem"
+          ]
+        }
+      ]
     }
   ]
 }

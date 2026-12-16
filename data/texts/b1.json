@@ -1,0 +1,1229 @@
+{
+ "level": "B1",
+ "texts": [
+  {
+   "id": "text/b1-01-casa-al-mare",
+   "title": "Дом у моря",
+   "titleIt": "La casa al mare",
+   "emoji": "🏖️",
+   "after": "b1/52-ricordi",
+   "paragraphs": [
+    [
+     {
+      "it": "Quando ero piccola, passavo tutte le estati nella casa dei nonni, in un paesino della Calabria.",
+      "ru": "Когда я была маленькой, я проводила каждое лето в доме бабушки и дедушки, в деревушке в Калабрии."
+     },
+     {
+      "it": "La casa era vecchia e un po' scomoda, ma era a due passi dal mare.",
+      "ru": "Дом был старым и немного неудобным, зато стоял в двух шагах от моря."
+     }
+    ],
+    [
+     {
+      "it": "Ogni mattina il nonno mi svegliava presto, perché era già uscito in barca e voleva mostrarmi i pesci.",
+      "ru": "Каждое утро дедушка будил меня рано: он уже успевал выйти в море на лодке и хотел показать мне рыбу."
+     },
+     {
+      "it": "La nonna invece cucinava tutto il giorno e cantava vecchie canzoni che aveva imparato da sua madre.",
+      "ru": "А бабушка готовила весь день и пела старые песни, которые выучила у своей мамы."
+     }
+    ],
+    [
+     {
+      "it": "Un'estate, quando avevo dodici anni, i miei genitori mi hanno detto che i nonni avevano venduto la casa.",
+      "ru": "Однажды летом, когда мне было двенадцать, родители сказали мне, что бабушка с дедушкой продали дом."
+     },
+     {
+      "it": "Ho pianto per giorni: non avevo mai pensato che potesse finire.",
+      "ru": "Я плакала много дней: я никогда не думала, что это может закончиться."
+     }
+    ],
+    [
+     {
+      "it": "Adesso ho quarant'anni e vivo a Milano, ma ogni tanto torno in quel paese.",
+      "ru": "Сейчас мне сорок, я живу в Милане, но иногда возвращаюсь в ту деревню."
+     },
+     {
+      "it": "La casa è stata ristrutturata e non la riconosco più, eppure il profumo del mare è sempre lo stesso.",
+      "ru": "Дом отремонтировали, и я его больше не узнаю, и всё же запах моря всё тот же."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Где рассказчица проводила лето?",
+     "opts": [
+      "В доме бабушки и дедушки в Калабрии",
+      "У родителей в Милане",
+      "В лагере у моря"
+     ]
+    },
+    {
+     "q": "Почему дедушка будил её рано?",
+     "opts": [
+      "Хотел показать рыбу, которую поймал",
+      "Нужно было помогать бабушке",
+      "Они ехали в город"
+     ]
+    },
+    {
+     "q": "Что случилось, когда ей было двенадцать?",
+     "opts": [
+      "Бабушка с дедушкой продали дом",
+      "Дом сгорел",
+      "Семья переехала в Калабрию"
+     ]
+    },
+    {
+     "q": "Что осталось прежним?",
+     "opts": [
+      "Запах моря",
+      "Сам дом",
+      "Бабушкины песни"
+     ]
+    }
+   ],
+   "gloss": {
+    "passavo": {
+     "l": "passare",
+     "ru": "проводить (время)",
+     "f": "imperfetto: я проводила"
+    },
+    "tutte": {
+     "l": "tutto",
+     "ru": "все",
+     "f": "ж. р. мн. ч."
+    },
+    "estati": {
+     "l": "l'estate",
+     "ru": "лето",
+     "f": "мн. ч."
+    },
+    "nonni": {
+     "l": "nonno",
+     "ru": "дедушка",
+     "f": "i nonni — бабушка и дедушка"
+    },
+    "paesino": {
+     "l": "il paese",
+     "ru": "деревушка",
+     "f": "-ino — маленький"
+    },
+    "calabria": {
+     "ru": "Калабрия (регион)"
+    },
+    "vecchia": {
+     "l": "vecchio",
+     "ru": "старый",
+     "f": "ж. р."
+    },
+    "scomoda": {
+     "l": "scomodo",
+     "ru": "неудобный",
+     "f": "ж. р."
+    },
+    "passi": {
+     "l": "il passo",
+     "ru": "шаг",
+     "f": "a due passi — в двух шагах"
+    },
+    "mare": {
+     "l": "il mare",
+     "ru": "море"
+    },
+    "nonno": {
+     "l": "il nonno",
+     "ru": "дедушка"
+    },
+    "svegliava": {
+     "l": "svegliare",
+     "ru": "будить",
+     "f": "imperfetto: будил"
+    },
+    "uscito": {
+     "l": "uscire",
+     "ru": "выходить",
+     "f": "era già uscito — уже вышел (trapassato)"
+    },
+    "barca": {
+     "l": "la barca",
+     "ru": "лодка"
+    },
+    "voleva": {
+     "l": "volere",
+     "ru": "хотеть",
+     "f": "imperfetto: хотела"
+    },
+    "mostrarmi": {
+     "l": "mostrare + mi",
+     "ru": "показать мне"
+    },
+    "pesci": {
+     "l": "il pesce",
+     "ru": "рыба",
+     "f": "мн. ч."
+    },
+    "nonna": {
+     "l": "la nonna",
+     "ru": "бабушка"
+    },
+    "cucinava": {
+     "l": "cucinare",
+     "ru": "готовить",
+     "f": "imperfetto: готовила"
+    },
+    "cantava": {
+     "l": "cantare",
+     "ru": "петь",
+     "f": "imperfetto: пела"
+    },
+    "vecchie": {
+     "l": "vecchio",
+     "ru": "старый",
+     "f": "ж. р. мн. ч."
+    },
+    "canzoni": {
+     "l": "la canzone",
+     "ru": "песня",
+     "f": "мн. ч."
+    },
+    "imparato": {
+     "l": "imparare",
+     "ru": "выучить",
+     "f": "aveva imparato — выучила (раньше)"
+    },
+    "madre": {
+     "ru": "мать"
+    },
+    "estate": {
+     "l": "l'estate",
+     "ru": "лето; d'estate — летом"
+    },
+    "avevo": {
+     "l": "avere",
+     "ru": "иметь",
+     "f": "imperfetto: у меня было"
+    },
+    "dodici": {
+     "ru": "двенадцать"
+    },
+    "genitori": {
+     "l": "i genitori",
+     "ru": "родители"
+    },
+    "detto": {
+     "l": "dire",
+     "ru": "сказать",
+     "f": "причастие: сказал"
+    },
+    "avevano": {
+     "l": "avere",
+     "ru": "иметь",
+     "f": "avevano venduto — продали (раньше)"
+    },
+    "venduto": {
+     "l": "vendere",
+     "ru": "продать",
+     "f": "причастие"
+    },
+    "pianto": {
+     "l": "piangere",
+     "ru": "плакать",
+     "f": "ho pianto — я плакала"
+    },
+    "pensato": {
+     "l": "pensare",
+     "ru": "думать",
+     "f": "причастие"
+    },
+    "potesse": {
+     "l": "potere",
+     "ru": "мочь",
+     "f": "congiuntivo imperfetto: может (бы)"
+    },
+    "finire": {
+     "ru": "заканчивать"
+    },
+    "quarant'": {
+     "l": "quaranta",
+     "ru": "сорок",
+     "f": "quarant'anni — сорок лет"
+    },
+    "vivo": {
+     "l": "vivere",
+     "ru": "жить",
+     "f": "я живу"
+    },
+    "milano": {
+     "ru": "Милан (город)"
+    },
+    "tanto": {
+     "ru": "так много",
+     "f": "ogni tanto — иногда"
+    },
+    "torno": {
+     "l": "tornare",
+     "ru": "возвращаться",
+     "f": "я возвращаюсь"
+    },
+    "quel": {
+     "l": "quello",
+     "ru": "тот",
+     "f": "quel — тот"
+    },
+    "paese": {
+     "l": "il paese",
+     "ru": "деревня, городок; страна"
+    },
+    "ristrutturata": {
+     "l": "ristrutturare",
+     "ru": "отремонтированный",
+     "f": "è stata ristrutturata — отремонтировали"
+    },
+    "riconosco": {
+     "l": "riconoscere",
+     "ru": "узнавать",
+     "f": "я узнаю"
+    },
+    "eppure": {
+     "ru": "и всё же"
+    },
+    "profumo": {
+     "l": "il profumo",
+     "ru": "духи; аромат"
+    },
+    "stesso": {
+     "ru": "тот же самый",
+     "f": "lo stesso — тот же"
+    }
+   }
+  },
+  {
+   "id": "text/b1-02-paese-senza-plastica",
+   "title": "Деревня без пластика",
+   "titleIt": "Un paese senza plastica",
+   "emoji": "🌿",
+   "after": "b1/56-ambiente",
+   "paragraphs": [
+    [
+     {
+      "it": "Montebello è un piccolo paese di montagna con meno di mille abitanti.",
+      "ru": "Монтебелло — маленькая горная деревня, где живёт меньше тысячи человек."
+     },
+     {
+      "it": "Tre anni fa il sindaco ha deciso che il paese sarebbe diventato il primo in Italia senza plastica.",
+      "ru": "Три года назад мэр решил, что деревня станет первой в Италии без пластика."
+     }
+    ],
+    [
+     {
+      "it": "All'inizio molti abitanti erano contrari: pensavano che fosse un'idea impossibile e costosa.",
+      "ru": "Сначала многие жители были против: они думали, что это невозможная и дорогая затея."
+     },
+     {
+      "it": "Poi il comune ha regalato a ogni famiglia una borraccia e una borsa di stoffa.",
+      "ru": "Потом мэрия подарила каждой семье бутылку для воды и тканевую сумку."
+     }
+    ],
+    [
+     {
+      "it": "Nei negozi i prodotti vengono venduti sfusi, e al bar il caffè si beve solo in tazzina.",
+      "ru": "В магазинах товары продают на развес, а в баре кофе пьют только из чашки."
+     },
+     {
+      "it": "Anche la festa del paese è diventata sostenibile: piatti e bicchieri di plastica sono stati sostituiti da quelli di ceramica.",
+      "ru": "Даже деревенский праздник стал экологичным: пластиковые тарелки и стаканы заменили керамическими."
+     }
+    ],
+    [
+     {
+      "it": "Oggi la spazzatura è diminuita del sessanta per cento, e altri comuni vogliono seguire l'esempio.",
+      "ru": "Сегодня мусора стало на шестьдесят процентов меньше, и другие города хотят последовать примеру."
+     },
+     {
+      "it": "«Quando avremo convinto tutta la valle, saremo davvero contenti», dice il sindaco.",
+      "ru": "«Когда мы убедим всю долину, мы будем по-настоящему довольны», — говорит мэр."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Что решил мэр три года назад?",
+     "opts": [
+      "Сделать деревню без пластика",
+      "Построить новую дорогу",
+      "Закрыть все магазины"
+     ]
+    },
+    {
+     "q": "Что подарили каждой семье?",
+     "opts": [
+      "Бутылку для воды и тканевую сумку",
+      "Солнечные панели",
+      "Велосипед"
+     ]
+    },
+    {
+     "q": "На сколько стало меньше мусора?",
+     "opts": [
+      "На 60 %",
+      "На 6 %",
+      "На 16 %"
+     ]
+    }
+   ],
+   "gloss": {
+    "montebello": {
+     "ru": "Монтебелло (название деревни)"
+    },
+    "paese": {
+     "l": "il paese",
+     "ru": "деревня, городок; страна"
+    },
+    "montagna": {
+     "l": "la montagna",
+     "ru": "гора, горы"
+    },
+    "abitanti": {
+     "l": "l'abitante",
+     "ru": "житель",
+     "f": "мн. ч."
+    },
+    "sindaco": {
+     "l": "il sindaco",
+     "ru": "мэр"
+    },
+    "deciso": {
+     "l": "decidere",
+     "ru": "решить",
+     "f": "ha deciso — решил"
+    },
+    "sarebbe": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "condizionale: был бы; sarebbe diventato — станет (будущее в прошлом)"
+    },
+    "diventato": {
+     "l": "diventare",
+     "ru": "стать",
+     "f": "причастие"
+    },
+    "primo": {
+     "ru": "первый"
+    },
+    "italia": {
+     "l": "l'Italia",
+     "ru": "Италия"
+    },
+    "plastica": {
+     "l": "la plastica",
+     "ru": "пластик"
+    },
+    "inizio": {
+     "l": "l'inizio",
+     "ru": "начало",
+     "f": "all'inizio — сначала"
+    },
+    "molti": {
+     "l": "molto",
+     "ru": "много",
+     "f": "molti — многие"
+    },
+    "erano": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "imperfetto: были"
+    },
+    "contrari": {
+     "l": "contrario",
+     "ru": "против",
+     "f": "мн. ч."
+    },
+    "pensavano": {
+     "l": "pensare",
+     "ru": "думать",
+     "f": "imperfetto: думали"
+    },
+    "fosse": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "congiuntivo imperfetto"
+    },
+    "idea": {
+     "ru": "идея"
+    },
+    "impossibile": {
+     "ru": "невозможный"
+    },
+    "costosa": {
+     "l": "costoso",
+     "ru": "дорогой",
+     "f": "ж. р."
+    },
+    "comune": {
+     "l": "il comune",
+     "ru": "мэрия; муниципалитет"
+    },
+    "regalato": {
+     "l": "regalare",
+     "ru": "подарить",
+     "f": "ha regalato — подарил"
+    },
+    "famiglia": {
+     "l": "la famiglia",
+     "ru": "семья"
+    },
+    "borraccia": {
+     "l": "la borraccia",
+     "ru": "многоразовая бутылка"
+    },
+    "borsa": {
+     "l": "la borsa",
+     "ru": "сумка"
+    },
+    "stoffa": {
+     "l": "la stoffa",
+     "ru": "ткань",
+     "f": "di stoffa — тканевый"
+    },
+    "negozi": {
+     "l": "il negozio",
+     "ru": "магазин",
+     "f": "мн. ч."
+    },
+    "prodotti": {
+     "l": "il prodotto",
+     "ru": "продукт, товар",
+     "f": "мн. ч."
+    },
+    "vengono": {
+     "l": "venire",
+     "ru": "приходить; (пассив) быть …-ным",
+     "f": "vengono venduti — продаются"
+    },
+    "venduti": {
+     "l": "vendere",
+     "ru": "продать",
+     "f": "причастие мн. ч."
+    },
+    "sfusi": {
+     "l": "sfuso",
+     "ru": "на развес, без упаковки",
+     "f": "мн. ч."
+    },
+    "bar": {
+     "l": "il bar",
+     "ru": "бар, кафе"
+    },
+    "caffè": {
+     "l": "il caffè",
+     "ru": "кофе"
+    },
+    "beve": {
+     "l": "bere",
+     "ru": "пить",
+     "f": "beve — пьёт"
+    },
+    "tazzina": {
+     "l": "la tazza",
+     "ru": "чашечка (для кофе)",
+     "f": "-ina — маленькая"
+    },
+    "festa": {
+     "l": "la festa",
+     "ru": "праздник, вечеринка"
+    },
+    "diventata": {
+     "l": "diventare",
+     "ru": "стать",
+     "f": "è diventata — стала"
+    },
+    "sostenibile": {
+     "ru": "устойчивый, экологичный"
+    },
+    "piatti": {
+     "l": "il piatto",
+     "ru": "тарелка",
+     "f": "мн. ч."
+    },
+    "bicchieri": {
+     "l": "il bicchiere",
+     "ru": "стакан",
+     "f": "мн. ч."
+    },
+    "stati": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "sono stati sostituiti — были заменены"
+    },
+    "sostituiti": {
+     "l": "sostituire",
+     "ru": "заменить",
+     "f": "причастие мн. ч."
+    },
+    "quelli": {
+     "l": "quello",
+     "ru": "те",
+     "f": "мн. ч."
+    },
+    "ceramica": {
+     "l": "la ceramica",
+     "ru": "керамика"
+    },
+    "spazzatura": {
+     "l": "la spazzatura",
+     "ru": "мусор"
+    },
+    "diminuita": {
+     "l": "diminuire",
+     "ru": "уменьшиться",
+     "f": "è diminuita — уменьшилась"
+    },
+    "comuni": {
+     "l": "il comune",
+     "ru": "город, коммуна",
+     "f": "мн. ч."
+    },
+    "vogliono": {
+     "l": "volere",
+     "ru": "хотеть",
+     "f": "они хотят"
+    },
+    "seguire": {
+     "ru": "следовать; следить"
+    },
+    "esempio": {
+     "ru": "пример; per esempio — например"
+    },
+    "avremo": {
+     "l": "avere",
+     "ru": "иметь",
+     "f": "futuro: avremo convinto — убедим (futuro anteriore)"
+    },
+    "convinto": {
+     "l": "convincere",
+     "ru": "убедить",
+     "f": "avremo convinto — убедим"
+    },
+    "tutta": {
+     "l": "tutto",
+     "ru": "весь",
+     "f": "ж. р."
+    },
+    "valle": {
+     "l": "la valle",
+     "ru": "долина"
+    },
+    "saremo": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "futuro: будем"
+    },
+    "davvero": {
+     "ru": "правда, действительно"
+    },
+    "contenti": {
+     "l": "contento",
+     "ru": "довольный",
+     "f": "contenti — довольны"
+    }
+   }
+  },
+  {
+   "id": "text/b1-03-tutto-storto",
+   "title": "Поездка, где всё пошло не так",
+   "titleIt": "Tutto storto",
+   "emoji": "✈️",
+   "after": "b1/63-imprevisti",
+   "paragraphs": [
+    [
+     {
+      "it": "L'anno scorso io e mio marito avevamo organizzato un viaggio perfetto in Sicilia.",
+      "ru": "В прошлом году мы с мужем спланировали идеальную поездку на Сицилию."
+     },
+     {
+      "it": "Purtroppo il giorno della partenza c'era uno sciopero e il nostro volo è stato cancellato.",
+      "ru": "К сожалению, в день отъезда была забастовка, и наш рейс отменили."
+     }
+    ],
+    [
+     {
+      "it": "Siamo rimasti bloccati in aeroporto per otto ore, finché la compagnia ci ha trovato posto su un altro volo.",
+      "ru": "Мы застряли в аэропорту на восемь часов, пока авиакомпания не нашла нам места на другом рейсе."
+     },
+     {
+      "it": "Quando finalmente siamo arrivati a Palermo, abbiamo scoperto che la mia valigia era stata smarrita.",
+      "ru": "Когда мы наконец прилетели в Палермо, оказалось, что мой чемодан потерялся."
+     }
+    ],
+    [
+     {
+      "it": "Il giorno dopo abbiamo noleggiato una macchina, ma sulla strada per Cefalù abbiamo bucato una gomma.",
+      "ru": "На следующий день мы взяли машину напрокат, но по дороге в Чефалу прокололи колесо."
+     },
+     {
+      "it": "Per fortuna un contadino si è fermato, ci ha aiutato e ci ha invitato a pranzo a casa sua.",
+      "ru": "К счастью, остановился крестьянин, помог нам и пригласил к себе домой на обед."
+     }
+    ],
+    [
+     {
+      "it": "Abbiamo mangiato la pasta più buona della nostra vita e siamo diventati amici di tutta la famiglia.",
+      "ru": "Мы съели самую вкусную пасту в жизни и подружились со всей семьёй."
+     },
+     {
+      "it": "Penso che sia stato il viaggio più strano che abbiamo mai fatto, ma anche il più bello.",
+      "ru": "Думаю, это была самая странная поездка в нашей жизни, но и самая прекрасная."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Почему отменили рейс?",
+     "opts": [
+      "Из-за забастовки",
+      "Из-за плохой погоды",
+      "Из-за поломки самолёта"
+     ]
+    },
+    {
+     "q": "Что случилось в Палермо?",
+     "opts": [
+      "Потерялся чемодан",
+      "Украли паспорт",
+      "В гостинице не было мест"
+     ]
+    },
+    {
+     "q": "Кто помог на дороге?",
+     "opts": [
+      "Крестьянин",
+      "Полицейский",
+      "Сотрудник проката"
+     ]
+    },
+    {
+     "q": "Какой получилась поездка?",
+     "opts": [
+      "Странной, но самой прекрасной",
+      "Скучной",
+      "Слишком дорогой"
+     ]
+    }
+   ],
+   "gloss": {
+    "scorso": {
+     "ru": "прошлый"
+    },
+    "marito": {
+     "ru": "муж"
+    },
+    "organizzato": {
+     "l": "organizzare",
+     "ru": "организовать",
+     "f": "avevamo organizzato — спланировали"
+    },
+    "viaggio": {
+     "l": "il viaggio",
+     "ru": "путешествие, поездка"
+    },
+    "sicilia": {
+     "l": "la Sicilia",
+     "ru": "Сицилия"
+    },
+    "partenza": {
+     "l": "la partenza",
+     "ru": "отъезд, отправление"
+    },
+    "sciopero": {
+     "l": "lo sciopero",
+     "ru": "забастовка"
+    },
+    "volo": {
+     "l": "il volo",
+     "ru": "рейс, перелёт"
+    },
+    "cancellato": {
+     "ru": "отменённый"
+    },
+    "rimasti": {
+     "l": "rimanere",
+     "ru": "остаться",
+     "f": "siamo rimasti — мы остались"
+    },
+    "bloccati": {
+     "l": "bloccato",
+     "ru": "застрявший",
+     "f": "мн. ч."
+    },
+    "aeroporto": {
+     "l": "l'aeroporto",
+     "ru": "аэропорт"
+    },
+    "ore": {
+     "l": "l'ora",
+     "ru": "час",
+     "f": "мн. ч."
+    },
+    "finché": {
+     "ru": "пока (не)"
+    },
+    "compagnia": {
+     "l": "la compagnia",
+     "ru": "компания; авиакомпания"
+    },
+    "trovato": {
+     "l": "trovare",
+     "ru": "найти",
+     "f": "причастие"
+    },
+    "posto": {
+     "l": "il posto",
+     "ru": "место"
+    },
+    "finalmente": {
+     "ru": "наконец"
+    },
+    "arrivati": {
+     "l": "arrivare",
+     "ru": "прибыть",
+     "f": "siamo arrivati — мы прибыли"
+    },
+    "palermo": {
+     "ru": "Палермо (город)"
+    },
+    "scoperto": {
+     "l": "scoprire",
+     "ru": "обнаружить",
+     "f": "abbiamo scoperto — обнаружили"
+    },
+    "valigia": {
+     "l": "la valigia",
+     "ru": "чемодан"
+    },
+    "smarrita": {
+     "l": "smarrito",
+     "ru": "потерянный",
+     "f": "ж. р."
+    },
+    "noleggiato": {
+     "l": "noleggiare",
+     "ru": "взять напрокат",
+     "f": "причастие"
+    },
+    "macchina": {
+     "l": "la macchina",
+     "ru": "машина"
+    },
+    "strada": {
+     "l": "la strada",
+     "ru": "дорога"
+    },
+    "cefalù": {
+     "ru": "Чефалу (город)"
+    },
+    "bucato": {
+     "l": "bucare",
+     "ru": "проколоть",
+     "f": "abbiamo bucato una gomma — прокололи колесо"
+    },
+    "gomma": {
+     "l": "la gomma",
+     "ru": "шина",
+     "f": "bucare una gomma — проколоть колесо"
+    },
+    "fortuna": {
+     "l": "la fortuna",
+     "ru": "удача",
+     "f": "per fortuna — к счастью"
+    },
+    "contadino": {
+     "l": "il contadino",
+     "ru": "крестьянин"
+    },
+    "fermato": {
+     "l": "fermarsi",
+     "ru": "остановиться",
+     "f": "si è fermato — остановился"
+    },
+    "aiutato": {
+     "l": "aiutare",
+     "ru": "помочь",
+     "f": "причастие"
+    },
+    "invitato": {
+     "l": "invitare",
+     "ru": "пригласить",
+     "f": "причастие"
+    },
+    "pranzo": {
+     "ru": "обед"
+    },
+    "mangiato": {
+     "l": "mangiare",
+     "ru": "есть",
+     "f": "причастие"
+    },
+    "pasta": {
+     "ru": "паста, макароны"
+    },
+    "vita": {
+     "l": "la vita",
+     "ru": "жизнь"
+    },
+    "diventati": {
+     "l": "diventare",
+     "ru": "стать",
+     "f": "siamo diventati — мы стали"
+    },
+    "amici": {
+     "l": "l'amico",
+     "ru": "друг",
+     "f": "мн. ч.: друзья"
+    },
+    "tutta": {
+     "l": "tutto",
+     "ru": "весь",
+     "f": "ж. р."
+    },
+    "famiglia": {
+     "l": "la famiglia",
+     "ru": "семья"
+    },
+    "penso": {
+     "l": "pensare",
+     "ru": "думать",
+     "f": "я думаю"
+    },
+    "sia": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "congiuntivo; sia stato — был (congiuntivo passato)"
+    },
+    "strano": {
+     "ru": "странный"
+    },
+    "bello": {
+     "ru": "красивый"
+    }
+   }
+  },
+  {
+   "id": "text/b1-04-olga",
+   "title": "Новая жизнь Ольги",
+   "titleIt": "La nuova vita di Olga",
+   "emoji": "🧳",
+   "after": "b1/70-estero",
+   "paragraphs": [
+    [
+     {
+      "it": "Mi chiamo Olga, sono nata a Kazan e da sei anni vivo a Torino.",
+      "ru": "Меня зовут Ольга, я родилась в Казани и уже шесть лет живу в Турине."
+     },
+     {
+      "it": "Mi sono trasferita qui per amore: avevo conosciuto Davide durante un viaggio a San Pietroburgo.",
+      "ru": "Я переехала сюда из-за любви: я познакомилась с Давиде во время поездки в Санкт-Петербург."
+     }
+    ],
+    [
+     {
+      "it": "I primi mesi sono stati difficili: non conoscevo nessuno e capivo solo qualche parola.",
+      "ru": "Первые месяцы были трудными: я никого не знала и понимала только отдельные слова."
+     },
+     {
+      "it": "Inoltre la burocrazia mi faceva impazzire: per il permesso di soggiorno ho dovuto aspettare quasi un anno.",
+      "ru": "Кроме того, бюрократия сводила меня с ума: вид на жительство пришлось ждать почти год."
+     }
+    ],
+    [
+     {
+      "it": "Per integrarmi mi sono iscritta a un corso di italiano e ho cominciato a fare volontariato in una biblioteca.",
+      "ru": "Чтобы освоиться, я записалась на курс итальянского и стала волонтёром в библиотеке."
+     },
+     {
+      "it": "Lì ho trovato amiche vere, alcune italiane e alcune straniere come me.",
+      "ru": "Там я нашла настоящих подруг — и итальянок, и иностранок, как я."
+     }
+    ],
+    [
+     {
+      "it": "Oggi lavoro come traduttrice e mi sento a casa, anche se ogni tanto ho nostalgia della neve e dei pelmeni di mia madre.",
+      "ru": "Сегодня я работаю переводчицей и чувствую себя как дома, хотя иногда скучаю по снегу и маминым пельменям."
+     },
+     {
+      "it": "Se qualcuno mi chiedesse se rifarei tutto, risponderei di sì, senza dubbio.",
+      "ru": "Если бы кто-то спросил, сделала бы я всё заново, я бы ответила «да» без сомнений."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Почему Ольга переехала в Турин?",
+     "opts": [
+      "Из-за любви",
+      "Из-за работы",
+      "Чтобы учиться"
+     ]
+    },
+    {
+     "q": "Сколько она ждала вид на жительство?",
+     "opts": [
+      "Почти год",
+      "Шесть лет",
+      "Месяц"
+     ]
+    },
+    {
+     "q": "Где Ольга нашла подруг?",
+     "opts": [
+      "В библиотеке, где была волонтёром",
+      "На работе",
+      "В консульстве"
+     ]
+    },
+    {
+     "q": "Кем она работает сейчас?",
+     "opts": [
+      "Переводчицей",
+      "Библиотекарем",
+      "Учительницей"
+     ]
+    }
+   ],
+   "gloss": {
+    "olga": {
+     "ru": "Ольга (имя)"
+    },
+    "nata": {
+     "l": "nascere",
+     "ru": "родиться",
+     "f": "sono nata — я родилась"
+    },
+    "kazan": {
+     "ru": "Казань (город)"
+    },
+    "vivo": {
+     "l": "vivere",
+     "ru": "жить",
+     "f": "я живу"
+    },
+    "torino": {
+     "ru": "Турин (город)"
+    },
+    "trasferita": {
+     "l": "trasferirsi",
+     "ru": "переехать",
+     "f": "mi sono trasferita — я переехала"
+    },
+    "amore": {
+     "l": "l'amore",
+     "ru": "любовь"
+    },
+    "avevo": {
+     "l": "avere",
+     "ru": "иметь",
+     "f": "imperfetto: у меня было"
+    },
+    "conosciuto": {
+     "l": "conoscere",
+     "ru": "познакомиться, узнать",
+     "f": "avevo conosciuto — я познакомилась (раньше)"
+    },
+    "davide": {
+     "ru": "Давиде (имя)"
+    },
+    "durante": {
+     "ru": "во время"
+    },
+    "viaggio": {
+     "l": "il viaggio",
+     "ru": "путешествие, поездка"
+    },
+    "san": {
+     "l": "santo",
+     "ru": "святой",
+     "f": "San Pietroburgo — Санкт-Петербург"
+    },
+    "pietroburgo": {
+     "ru": "Петербург"
+    },
+    "primi": {
+     "l": "primo",
+     "ru": "первый",
+     "f": "мн. ч."
+    },
+    "stati": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "sono stati — были"
+    },
+    "difficili": {
+     "l": "difficile",
+     "ru": "трудный",
+     "f": "мн. ч."
+    },
+    "conoscevo": {
+     "l": "conoscere",
+     "ru": "знать (кого-то)",
+     "f": "imperfetto: я знала"
+    },
+    "nessuno": {
+     "ru": "никто"
+    },
+    "capivo": {
+     "l": "capire",
+     "ru": "понимать",
+     "f": "imperfetto: я понимала"
+    },
+    "parola": {
+     "l": "la parola",
+     "ru": "слово"
+    },
+    "inoltre": {
+     "ru": "кроме того"
+    },
+    "burocrazia": {
+     "l": "la burocrazia",
+     "ru": "бюрократия"
+    },
+    "faceva": {
+     "l": "fare",
+     "ru": "делать",
+     "f": "mi faceva impazzire — сводила меня с ума"
+    },
+    "impazzire": {
+     "ru": "сходить с ума"
+    },
+    "permesso": {
+     "l": "il permesso",
+     "ru": "разрешение",
+     "f": "permesso di soggiorno — вид на жительство"
+    },
+    "soggiorno": {
+     "l": "il soggiorno",
+     "ru": "пребывание",
+     "f": "permesso di soggiorno — вид на жительство"
+    },
+    "dovuto": {
+     "l": "dovere",
+     "ru": "быть должным",
+     "f": "ho dovuto — мне пришлось"
+    },
+    "aspettare": {
+     "ru": "ждать"
+    },
+    "quasi": {
+     "ru": "почти"
+    },
+    "integrarmi": {
+     "l": "integrarsi",
+     "ru": "интегрироваться, освоиться"
+    },
+    "iscritta": {
+     "l": "iscriversi",
+     "ru": "записаться",
+     "f": "mi sono iscritta — я записалась"
+    },
+    "corso": {
+     "l": "il corso",
+     "ru": "курс, курсы"
+    },
+    "cominciato": {
+     "l": "cominciare",
+     "ru": "начать",
+     "f": "причастие"
+    },
+    "fare": {
+     "ru": "делать"
+    },
+    "volontariato": {
+     "l": "il volontariato",
+     "ru": "волонтёрство"
+    },
+    "biblioteca": {
+     "l": "la biblioteca",
+     "ru": "библиотека"
+    },
+    "trovato": {
+     "l": "trovare",
+     "ru": "найти",
+     "f": "причастие"
+    },
+    "amiche": {
+     "l": "amica",
+     "ru": "подруга",
+     "f": "amiche — подруги"
+    },
+    "vere": {
+     "l": "vero",
+     "ru": "настоящий",
+     "f": "ж. р. мн. ч."
+    },
+    "alcune": {
+     "l": "alcuno",
+     "ru": "некоторые",
+     "f": "ж. р. мн. ч."
+    },
+    "italiane": {
+     "l": "italiano",
+     "ru": "итальянка",
+     "f": "ж. р. мн. ч."
+    },
+    "straniere": {
+     "l": "straniero",
+     "ru": "иностранка",
+     "f": "ж. р. мн. ч."
+    },
+    "traduttrice": {
+     "l": "il traduttore",
+     "ru": "переводчица"
+    },
+    "sento": {
+     "l": "sentire",
+     "ru": "слышать",
+     "f": "я слышу"
+    },
+    "tanto": {
+     "ru": "так много",
+     "f": "ogni tanto — иногда"
+    },
+    "nostalgia": {
+     "l": "la nostalgia",
+     "ru": "тоска по прошлому, ностальгия"
+    },
+    "neve": {
+     "l": "la neve",
+     "ru": "снег"
+    },
+    "pelmeni": {
+     "ru": "пельмени"
+    },
+    "madre": {
+     "ru": "мать"
+    },
+    "qualcuno": {
+     "ru": "кто-то"
+    },
+    "chiedesse": {
+     "l": "chiedere",
+     "ru": "спросить",
+     "f": "congiuntivo imperfetto: если бы спросил"
+    },
+    "rifarei": {
+     "l": "rifare",
+     "ru": "сделать заново",
+     "f": "condizionale: сделала бы заново"
+    },
+    "risponderei": {
+     "l": "rispondere",
+     "ru": "ответить",
+     "f": "condizionale: ответила бы"
+    },
+    "dubbio": {
+     "l": "il dubbio",
+     "ru": "сомнение"
+    }
+   }
+  }
+ ]
+}

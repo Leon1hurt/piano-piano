@@ -147,6 +147,392 @@
         {"q": "Was würdest du machen, wenn du viel Geld hättest?", "ru": "Что бы ты сделал, если бы у тебя было много денег?"},
         {"q": "Was sind deine Pläne für das nächste Jahr?", "ru": "Какие у тебя планы на следующий год?"}
       ]
+    },
+    {
+      "level": "B1",
+      "title": "Итоговая работа B1",
+      "covers": "Темы B1: Konjunktiv II (настоящее и прошедшее), Plusquamperfekt, Präteritum, пассив (настоящее и прошедшее), Relativsätze, глаголы с предлогами (darauf/worauf), Genitiv, n-склонение, um … zu / damit, je … desto, двойные союзы, придаточные времени, лексика работы, экологии, денег, СМИ и общества.",
+      "grammar": [
+        {
+          "q": "Wenn ich mehr Zeit ___, würde ich Chinesisch lernen.",
+          "opts": [
+            "hätte",
+            "habe",
+            "hatte"
+          ]
+        },
+        {
+          "q": "Wenn ich du ___, würde ich das Angebot annehmen.",
+          "opts": [
+            "wäre",
+            "bin",
+            "war"
+          ]
+        },
+        {
+          "q": "Wenn ich gelernt hätte, ___ ich die Prüfung bestanden.",
+          "opts": [
+            "hätte",
+            "habe",
+            "würde"
+          ]
+        },
+        {
+          "q": "Ich ___ gern ein Glas Wasser.",
+          "opts": [
+            "hätte",
+            "habe gehabt",
+            "hatte"
+          ]
+        },
+        {
+          "q": "Als ich am Bahnhof ankam, ___ der Zug schon abgefahren.",
+          "opts": [
+            "war",
+            "ist",
+            "hat"
+          ]
+        },
+        {
+          "q": "Nachdem er gegessen ___, ging er spazieren.",
+          "opts": [
+            "hatte",
+            "hat",
+            "war"
+          ]
+        },
+        {
+          "q": "Früher ___ wir in einem kleinen Dorf.",
+          "opts": [
+            "wohnten",
+            "wohnen",
+            "gewohnt"
+          ]
+        },
+        {
+          "q": "Das Haus ___ 1900 gebaut.",
+          "opts": [
+            "wurde",
+            "wird",
+            "hat"
+          ]
+        },
+        {
+          "q": "In Deutschland ___ viel Müll getrennt.",
+          "opts": [
+            "wird",
+            "ist",
+            "hat"
+          ]
+        },
+        {
+          "q": "Das ist der Mann, ___ ich gestern geholfen habe.",
+          "opts": [
+            "dem",
+            "den",
+            "der"
+          ]
+        },
+        {
+          "q": "Die Kollegen, mit ___ ich arbeite, sind sehr nett.",
+          "opts": [
+            "denen",
+            "die",
+            "den"
+          ]
+        },
+        {
+          "q": "Ich freue mich ___ den Urlaub.",
+          "opts": [
+            "auf",
+            "über",
+            "für"
+          ]
+        },
+        {
+          "q": "___ wartest du? — Auf den Bus.",
+          "opts": [
+            "Worauf",
+            "Wofür",
+            "Woran"
+          ]
+        },
+        {
+          "q": "Das ist das Auto ___ Nachbarn.",
+          "opts": [
+            "meines",
+            "meinem",
+            "meinen"
+          ]
+        },
+        {
+          "q": "Ich habe mit dem ___ gesprochen.",
+          "opts": [
+            "Kollegen",
+            "Kollege",
+            "Kollegens"
+          ]
+        },
+        {
+          "q": "Ich lerne Deutsch, ___ in Berlin zu arbeiten.",
+          "opts": [
+            "um",
+            "damit",
+            "dass"
+          ]
+        },
+        {
+          "q": "Ich spreche langsam, ___ alle mich verstehen.",
+          "opts": [
+            "damit",
+            "um",
+            "zu"
+          ]
+        },
+        {
+          "q": "Je mehr ich übe, ___ besser spreche ich.",
+          "opts": [
+            "desto",
+            "als",
+            "wie"
+          ]
+        },
+        {
+          "q": "Ich trinke ___ Kaffee noch Tee.",
+          "opts": [
+            "weder",
+            "entweder",
+            "sowohl"
+          ]
+        },
+        {
+          "q": "Ich weiß nicht, ___ er heute kommt.",
+          "opts": [
+            "ob",
+            "wenn",
+            "dass"
+          ]
+        },
+        {
+          "q": "___ ich ein Kind war, wohnte ich in Kasan.",
+          "opts": [
+            "Als",
+            "Wenn",
+            "Wann"
+          ]
+        },
+        {
+          "q": "Wir trinken Wasser mit ___ Zitrone.",
+          "opts": [
+            "frischer",
+            "frische",
+            "frisch"
+          ]
+        },
+        {
+          "q": "Ich hätte früher aufstehen ___.",
+          "opts": [
+            "sollen",
+            "gesollt",
+            "soll"
+          ]
+        },
+        {
+          "q": "Der Film war langweilig; ___ sind wir bis zum Ende geblieben.",
+          "opts": [
+            "trotzdem",
+            "deshalb",
+            "denn"
+          ]
+        },
+        {
+          "q": "Как вежливо спросить мнение?",
+          "opts": [
+            "Was hältst du davon?",
+            "Was machst du davon?",
+            "Wovon hältst du nicht?"
+          ]
+        }
+      ],
+      "reading": {
+        "title": "Das Dorf, das wieder lebt",
+        "text": "Noch vor zehn Jahren war Hohenfeld, ein kleines Dorf in Thüringen, fast leer. Die jungen Leute waren in die Städte gezogen, um Arbeit zu finden, die Schule war geschlossen worden und auf den Straßen sah man nur noch alte Menschen. Der Bürgermeister hatte alles versucht, aber ohne Erfolg.\nDann kam eine einfache Idee: Leere Häuser wurden für einen Euro verkauft, unter der Bedingung, dass die neuen Besitzer sie innerhalb von drei Jahren renovieren. Eine amerikanische Zeitung berichtete darüber, und in wenigen Tagen bekam die Gemeinde mehr als fünftausend E-Mails aus der ganzen Welt.\nHeute leben in Hohenfeld Familien aus Italien, Brasilien und Japan. Einige arbeiten dank des Internets von zu Hause aus, andere haben ein Café, eine Töpferei und ein kleines Hotel eröffnet. Die Schule wurde letztes Jahr wieder geöffnet, mit fünfzehn Kindern aus sechs Ländern.\nAber nicht alle sind zufrieden. «Die Hauspreise sind gestiegen, und unsere Kinder können sich keine Wohnung mehr leisten», sagt eine Bewohnerin. Der Bürgermeister antwortet, dass es das Dorf ohne diese Veränderung heute nicht mehr gäbe.",
+        "questions": [
+          {
+            "q": "Почему Хоэнфельд почти опустел?",
+            "opts": [
+              "Молодёжь уехала в города, школу закрыли",
+              "Было наводнение",
+              "Туристов стало слишком много"
+            ]
+          },
+          {
+            "q": "На каком условии продавали дома за евро?",
+            "opts": [
+              "Отремонтировать их за три года",
+              "Жить в них круглый год",
+              "Открыть там магазин"
+            ]
+          },
+          {
+            "q": "Как о проекте узнали в мире?",
+            "opts": [
+              "Из статьи в американской газете",
+              "Из телепередачи",
+              "От туристов"
+            ]
+          },
+          {
+            "q": "Что изменилось в прошлом году?",
+            "opts": [
+              "Снова открылась школа",
+              "Закрылось кафе",
+              "Сменился бургомистр"
+            ]
+          },
+          {
+            "q": "Чем недовольны некоторые жители?",
+            "opts": [
+              "Жильё подорожало для их детей",
+              "Шумом от туристов",
+              "Новыми законами"
+            ]
+          }
+        ]
+      },
+      "listening": {
+        "title": "Рассказ о новой работе",
+        "intro": "Юлия рассказывает подруге о своей новой работе. Можно прослушать до 3 раз.",
+        "text": "Also, ich erzähle dir alles! Bis März habe ich in einer Werbeagentur in Frankfurt gearbeitet. Das Gehalt war gut, aber ich musste jeden Abend Überstunden machen und hatte nie Zeit für mich. Dann hat mir eine Freundin erzählt, dass eine Firma in Freiburg jemanden sucht, der Englisch und Italienisch spricht und sich um nachhaltigen Tourismus kümmert. Ich habe meinen Lebenslauf fast aus Spaß geschickt, und nach zwei Vorstellungsgesprächen haben sie mich genommen! Jetzt verdiene ich etwas weniger, das stimmt, aber ich arbeite drei Tage pro Woche im Homeoffice und organisiere Fahrradreisen im Schwarzwald. Das Schönste? Meine Kollegen: Sie sind jung, haben viele Ideen, und niemand schaut dich komisch an, wenn du um sechs nach Hause gehst. Wenn man mir das vor zwei Jahren gesagt hätte, hätte ich es nicht geglaubt. Nächsten Monat begleite ich übrigens die erste Gruppe japanischer Touristen!",
+        "questions": [
+          {
+            "q": "Что не нравилось Юлии на старой работе?",
+            "opts": [
+              "Постоянные переработки",
+              "Маленькая зарплата",
+              "Строгий начальник"
+            ]
+          },
+          {
+            "q": "Кого искала фирма во Фрайбурге?",
+            "opts": [
+              "Человека, говорящего по-английски и по-итальянски",
+              "Дизайнера",
+              "Водителя"
+            ]
+          },
+          {
+            "q": "Сколько дней Юлия работает из дома?",
+            "opts": [
+              "Три дня в неделю",
+              "Каждый день",
+              "Ни одного"
+            ]
+          },
+          {
+            "q": "Что Юлии нравится больше всего?",
+            "opts": [
+              "Коллеги",
+              "Зарплата",
+              "Офис"
+            ]
+          },
+          {
+            "q": "Что будет в следующем месяце?",
+            "opts": [
+              "Она проведёт первую группу японских туристов",
+              "Она переедет во Франкфурт",
+              "Она уволится"
+            ]
+          }
+        ]
+      },
+      "writing": {
+        "task": "Напиши статью для блога (или письмо другу) на тему «Город или деревня: где лучше жить?». Выскажи своё мнение, приведи аргументы за и против и расскажи, где бы ты жил, если бы мог выбирать.",
+        "plan": [
+          "Вступление: о чём спор",
+          "Плюсы жизни в городе",
+          "Плюсы жизни в деревне",
+          "Твоё мнение (ich finde, dass…)",
+          "Где бы ты жил, если бы мог (wenn ich … könnte, würde ich …)"
+        ],
+        "words": [
+          120,
+          200
+        ],
+        "check": [
+          {
+            "label": "Мнение: meiner Meinung nach, ich finde, dass…",
+            "any": [
+              "meiner meinung nach",
+              "ich finde",
+              "ich glaube",
+              "ich denke"
+            ]
+          },
+          {
+            "label": "Придаточные: dass, weil, obwohl, wenn",
+            "any": [
+              "dass",
+              "weil",
+              "obwohl"
+            ]
+          },
+          {
+            "label": "Konjunktiv II: würde, hätte, wäre, könnte",
+            "any": [
+              "wurde",
+              "hatte",
+              "ware",
+              "konnte"
+            ]
+          },
+          {
+            "label": "Сравнение: besser, ruhiger, teurer … als",
+            "any": [
+              "als",
+              "besser",
+              "ruhiger",
+              "teurer",
+              "billiger",
+              "lauter"
+            ]
+          },
+          {
+            "label": "Связки: einerseits, andererseits, außerdem, deshalb",
+            "any": [
+              "einerseits",
+              "andererseits",
+              "ausserdem",
+              "deshalb",
+              "trotzdem",
+              "allerdings"
+            ]
+          }
+        ]
+      },
+      "oral": [
+        {
+          "q": "Was hältst du vom Homeoffice? Gibt es mehr Vorteile oder Nachteile?",
+          "ru": "Что ты думаешь об удалённой работе? Больше плюсов или минусов?"
+        },
+        {
+          "q": "Was würdest du machen, wenn du ein Jahr im Ausland leben könntest?",
+          "ru": "Что бы ты делал, если бы мог прожить год за границей?"
+        },
+        {
+          "q": "Erzähl mir von einem Moment in deinem Leben, der dich verändert hat.",
+          "ru": "Расскажи о моменте в жизни, который тебя изменил."
+        },
+        {
+          "q": "Was tust du für die Umwelt? Reicht das deiner Meinung nach?",
+          "ru": "Что ты делаешь для экологии? По-твоему, этого достаточно?"
+        },
+        {
+          "q": "Wie informierst du dich über Nachrichten? Vertraust du sozialen Medien?",
+          "ru": "Как ты узнаёшь новости? Ты доверяешь соцсетям?"
+        }
+      ]
     }
   ]
 }

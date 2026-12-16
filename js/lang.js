@@ -28,7 +28,7 @@ export const LANGS = {
     storageKey: 'piano-piano-progress',
     appId: 'piano-piano',
     syncSalt: 'piano-piano',
-    packs: ['a1', 'a2'],        // data/texts/<имя>.json и data/dialogues/<имя>.json
+    packs: ['a1', 'a2', 'b1'],        // data/texts/<имя>.json и data/dialogues/<имя>.json
     accents: ['à', 'è', 'é', 'ì', 'ò', 'ù', "'"],
     accentWord: 'ударение',      // «Обрати внимание на ударение»
     article: /^(il|lo|la|i|gli|le|un|uno|una) |^(l'|un')/,
@@ -77,7 +77,7 @@ export const LANGS = {
     storageKey: 'piano-piano-progress-de',
     appId: 'piano-piano-de',
     syncSalt: 'piano-piano-de',
-    packs: ['a1', 'a2'],
+    packs: ['a1', 'a2', 'b1'],
     accents: ['ä', 'ö', 'ü', 'ß', 'Ä', 'Ö', 'Ü'],
     accentWord: 'умлаут и ß',
     // der/die/das, ein/eine и формы, которые чаще всего встречаются в словаре и ответах

@@ -1,0 +1,995 @@
+{
+ "level": "B1",
+ "texts": [
+  {
+   "id": "text/b1-01-ostsee",
+   "title": "Лето на Балтике",
+   "titleDe": "Sommer an der Ostsee",
+   "emoji": "🏖️",
+   "after": "b1/52-erinnerungen",
+   "paragraphs": [
+    [
+     {
+      "de": "Als ich klein war, verbrachte ich jeden Sommer bei meinen Großeltern in einem Dorf an der Ostsee.",
+      "ru": "Когда я была маленькой, я каждое лето проводила у бабушки с дедушкой в деревне на Балтийском море."
+     },
+     {
+      "de": "Das Haus war alt und ziemlich unbequem, aber es lag direkt am Strand.",
+      "ru": "Дом был старым и довольно неудобным, зато стоял прямо у пляжа."
+     }
+    ],
+    [
+     {
+      "de": "Jeden Morgen weckte mich mein Großvater sehr früh, weil er schon mit dem Boot draußen gewesen war.",
+      "ru": "Каждое утро дедушка будил меня очень рано, потому что уже успевал выйти в море на лодке."
+     },
+     {
+      "de": "Meine Großmutter backte den ganzen Tag Kuchen und sang alte Lieder, die sie von ihrer Mutter gelernt hatte.",
+      "ru": "Бабушка весь день пекла пироги и пела старые песни, которые выучила у своей мамы."
+     }
+    ],
+    [
+     {
+      "de": "Als ich zwölf war, erzählten mir meine Eltern, dass die Großeltern das Haus verkauft hatten.",
+      "ru": "Когда мне было двенадцать, родители рассказали, что бабушка с дедушкой продали дом."
+     },
+     {
+      "de": "Ich weinte tagelang, denn ich hatte nie gedacht, dass das einmal zu Ende gehen könnte.",
+      "ru": "Я плакала много дней: я никогда не думала, что это когда-нибудь может закончиться."
+     }
+    ],
+    [
+     {
+      "de": "Heute bin ich vierzig und wohne in München, aber manchmal fahre ich noch in das Dorf.",
+      "ru": "Сегодня мне сорок, я живу в Мюнхене, но иногда ещё приезжаю в ту деревню."
+     },
+     {
+      "de": "Das Haus wurde renoviert und ich erkenne es nicht wieder, trotzdem riecht das Meer immer noch genauso.",
+      "ru": "Дом отремонтировали, и я его больше не узнаю, и всё же море пахнет всё так же."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Где рассказчица проводила лето?",
+     "opts": [
+      "У бабушки с дедушкой на Балтийском море",
+      "В Мюнхене",
+      "В лагере в горах"
+     ]
+    },
+    {
+     "q": "Что делала бабушка?",
+     "opts": [
+      "Пекла пироги и пела песни",
+      "Ловила рыбу",
+      "Работала в магазине"
+     ]
+    },
+    {
+     "q": "Что случилось, когда ей было двенадцать?",
+     "opts": [
+      "Дом продали",
+      "Дом сгорел",
+      "Семья переехала к морю"
+     ]
+    },
+    {
+     "q": "Что осталось прежним?",
+     "opts": [
+      "Запах моря",
+      "Сам дом",
+      "Бабушкины песни"
+     ]
+    }
+   ],
+   "gloss": {
+    "verbrachte": {
+     "l": "verbringen",
+     "ru": "проводить (время)",
+     "f": "Präteritum: проводила"
+    },
+    "sommer": {
+     "l": "der Sommer",
+     "ru": "лето"
+    },
+    "großeltern": {
+     "l": "die Großeltern",
+     "ru": "бабушка и дедушка (мн. ч.)"
+    },
+    "ostsee": {
+     "l": "die Ostsee",
+     "ru": "Балтийское море"
+    },
+    "ziemlich": {
+     "ru": "довольно"
+    },
+    "unbequem": {
+     "ru": "неудобный"
+    },
+    "lag": {
+     "l": "liegen",
+     "ru": "лежать, находиться",
+     "f": "Präteritum: находился"
+    },
+    "strand": {
+     "l": "der Strand",
+     "ru": "пляж"
+    },
+    "weckte": {
+     "l": "wecken",
+     "ru": "будить",
+     "f": "Präteritum: будил"
+    },
+    "großvater": {
+     "l": "der Großvater",
+     "ru": "дедушка"
+    },
+    "draußen": {
+     "ru": "снаружи; в море"
+    },
+    "gewesen": {
+     "l": "sein",
+     "ru": "быть",
+     "f": "war gewesen — побывал (Plusquamperfekt)"
+    },
+    "großmutter": {
+     "l": "die Großmutter",
+     "ru": "бабушка"
+    },
+    "backte": {
+     "l": "backen",
+     "ru": "печь",
+     "f": "Präteritum: пекла"
+    },
+    "sang": {
+     "l": "singen",
+     "ru": "петь",
+     "f": "Präteritum: пела"
+    },
+    "alte": {
+     "l": "alt",
+     "ru": "старый"
+    },
+    "lieder": {
+     "l": "das Lied",
+     "ru": "песня",
+     "f": "мн. ч."
+    },
+    "gelernt": {
+     "l": "lernen",
+     "ru": "учить, выучить",
+     "f": "hatte gelernt — выучила (раньше)"
+    },
+    "erzählten": {
+     "l": "erzählen",
+     "ru": "рассказывать",
+     "f": "Präteritum: рассказали"
+    },
+    "verkauft": {
+     "l": "verkaufen",
+     "ru": "продать",
+     "f": "hatten verkauft — продали (раньше)"
+    },
+    "weinte": {
+     "l": "weinen",
+     "ru": "плакать",
+     "f": "Präteritum: плакала"
+    },
+    "tagelang": {
+     "ru": "целыми днями"
+    },
+    "gedacht": {
+     "l": "denken",
+     "ru": "думать",
+     "f": "hatte gedacht — думала"
+    },
+    "einmal": {
+     "ru": "однажды; один раз",
+     "f": "noch einmal — ещё раз; schon einmal — уже когда-нибудь"
+    },
+    "ende": {
+     "l": "das Ende",
+     "ru": "конец"
+    },
+    "könnte": {
+     "ru": "мог бы"
+    },
+    "vierzig": {
+     "ru": "сорок"
+    },
+    "münchen": {
+     "ru": "Мюнхен"
+    },
+    "wurde": {
+     "l": "werden",
+     "ru": "становиться; (пассив) был …-н",
+     "f": "wurde renoviert — отремонтировали"
+    },
+    "renoviert": {
+     "l": "renovieren",
+     "ru": "ремонтировать",
+     "f": "причастие"
+    },
+    "erkenne": {
+     "l": "erkennen",
+     "ru": "узнавать",
+     "f": "erkenne es nicht wieder — не узнаю его"
+    },
+    "riecht": {
+     "l": "riechen",
+     "ru": "пахнуть"
+    },
+    "genauso": {
+     "ru": "точно так же"
+    }
+   }
+  },
+  {
+   "id": "text/b1-02-dorf-ohne-plastik",
+   "title": "Деревня без пластика",
+   "titleDe": "Ein Dorf ohne Plastik",
+   "emoji": "🌿",
+   "after": "b1/56-umwelt",
+   "paragraphs": [
+    [
+     {
+      "de": "Bergheim ist ein kleines Dorf in den Alpen mit weniger als tausend Einwohnern.",
+      "ru": "Бергхайм — маленькая деревня в Альпах, где живёт меньше тысячи человек."
+     },
+     {
+      "de": "Vor drei Jahren hat der Bürgermeister beschlossen, dass Bergheim das erste Dorf ohne Plastik werden soll.",
+      "ru": "Три года назад бургомистр решил, что Бергхайм станет первой деревней без пластика."
+     }
+    ],
+    [
+     {
+      "de": "Am Anfang waren viele Bewohner dagegen, weil sie die Idee für unmöglich und zu teuer hielten.",
+      "ru": "Сначала многие жители были против: они считали идею невозможной и слишком дорогой."
+     },
+     {
+      "de": "Dann hat die Gemeinde jeder Familie eine Trinkflasche und eine Stofftasche geschenkt.",
+      "ru": "Потом община подарила каждой семье бутылку для воды и тканевую сумку."
+     }
+    ],
+    [
+     {
+      "de": "In den Geschäften werden die Waren jetzt lose verkauft, und im Café wird der Kaffee nur noch in Tassen serviert.",
+      "ru": "В магазинах товары теперь продают на развес, а в кафе кофе подают только в чашках."
+     },
+     {
+      "de": "Sogar beim Dorffest wurden die Plastikteller durch Teller aus Porzellan ersetzt.",
+      "ru": "Даже на деревенском празднике пластиковые тарелки заменили фарфоровыми."
+     }
+    ],
+    [
+     {
+      "de": "Heute gibt es sechzig Prozent weniger Müll, und andere Gemeinden wollen dem Beispiel folgen.",
+      "ru": "Сегодня мусора на шестьдесят процентов меньше, и другие общины хотят последовать примеру."
+     },
+     {
+      "de": "«Je mehr Dörfer mitmachen, desto besser für unsere Berge», sagt der Bürgermeister.",
+      "ru": "«Чем больше деревень присоединится, тем лучше для наших гор», — говорит бургомистр."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Что решил бургомистр?",
+     "opts": [
+      "Сделать деревню без пластика",
+      "Построить новую дорогу",
+      "Закрыть все магазины"
+     ]
+    },
+    {
+     "q": "Что подарили каждой семье?",
+     "opts": [
+      "Бутылку для воды и тканевую сумку",
+      "Солнечные панели",
+      "Велосипед"
+     ]
+    },
+    {
+     "q": "На сколько стало меньше мусора?",
+     "opts": [
+      "На 60 %",
+      "На 6 %",
+      "На 16 %"
+     ]
+    }
+   ],
+   "gloss": {
+    "bergheim": {
+     "ru": "Бергхайм (название деревни)"
+    },
+    "weniger": {
+     "l": "wenig",
+     "ru": "меньше"
+    },
+    "tausend": {
+     "ru": "тысяча"
+    },
+    "einwohnern": {
+     "l": "der Einwohner",
+     "ru": "житель",
+     "f": "Dativ мн. ч."
+    },
+    "jahren": {
+     "l": "das Jahr",
+     "ru": "год",
+     "f": "vor drei Jahren — три года назад"
+    },
+    "bürgermeister": {
+     "l": "der Bürgermeister",
+     "ru": "бургомистр, мэр"
+    },
+    "beschlossen": {
+     "l": "beschließen",
+     "ru": "решить",
+     "f": "hat beschlossen — решил"
+    },
+    "erste": {
+     "ru": "первый"
+    },
+    "plastik": {
+     "l": "das Plastik",
+     "ru": "пластик"
+    },
+    "werden": {
+     "ru": "становиться"
+    },
+    "bewohner": {
+     "l": "der Bewohner",
+     "ru": "житель",
+     "f": "мн. ч."
+    },
+    "dagegen": {
+     "ru": "против (этого)"
+    },
+    "idee": {
+     "l": "die Idee",
+     "ru": "идея"
+    },
+    "unmöglich": {
+     "ru": "невозможный"
+    },
+    "teuer": {
+     "ru": "дорогой"
+    },
+    "hielten": {
+     "l": "halten",
+     "ru": "считать",
+     "f": "für … halten — считать чем-то; Präteritum"
+    },
+    "gemeinde": {
+     "l": "die Gemeinde",
+     "ru": "община, муниципалитет"
+    },
+    "jeder": {
+     "ru": "каждый"
+    },
+    "trinkflasche": {
+     "l": "die Trinkflasche",
+     "ru": "бутылка для воды"
+    },
+    "stofftasche": {
+     "l": "die Stofftasche",
+     "ru": "тканевая сумка"
+    },
+    "geschäften": {
+     "l": "das Geschäft",
+     "ru": "магазин",
+     "f": "Dativ мн. ч."
+    },
+    "lose": {
+     "ru": "на развес, без упаковки"
+    },
+    "verkauft": {
+     "l": "verkaufen",
+     "ru": "продавать",
+     "f": "werden verkauft — продаются"
+    },
+    "wird": {
+     "l": "werden",
+     "ru": "становиться; (пассив)",
+     "f": "wird serviert — подаётся"
+    },
+    "tassen": {
+     "l": "die Tasse",
+     "ru": "чашка",
+     "f": "мн. ч."
+    },
+    "serviert": {
+     "l": "servieren",
+     "ru": "подавать",
+     "f": "причастие"
+    },
+    "beim": {
+     "ru": "при, у, на",
+     "f": "bei + dem"
+    },
+    "dorffest": {
+     "l": "das Dorffest",
+     "ru": "деревенский праздник"
+    },
+    "wurden": {
+     "l": "werden",
+     "ru": "становиться; (пассив)",
+     "f": "wurden ersetzt — были заменены"
+    },
+    "plastikteller": {
+     "l": "der Plastikteller",
+     "ru": "пластиковая тарелка",
+     "f": "мн. ч."
+    },
+    "teller": {
+     "l": "der Teller",
+     "ru": "тарелка"
+    },
+    "porzellan": {
+     "l": "das Porzellan",
+     "ru": "фарфор"
+    },
+    "ersetzt": {
+     "l": "ersetzen",
+     "ru": "заменить",
+     "f": "причастие"
+    },
+    "sechzig": {
+     "ru": "шестьдесят"
+    },
+    "prozent": {
+     "l": "das Prozent",
+     "ru": "процент"
+    },
+    "müll": {
+     "l": "der Müll",
+     "ru": "мусор"
+    },
+    "andere": {
+     "l": "ander-",
+     "ru": "другой"
+    },
+    "gemeinden": {
+     "l": "die Gemeinde",
+     "ru": "община",
+     "f": "мн. ч."
+    },
+    "wollen": {
+     "ru": "хотеть"
+    },
+    "beispiel": {
+     "l": "das Beispiel",
+     "ru": "пример"
+    },
+    "folgen": {
+     "ru": "следовать",
+     "f": "+ Dativ: dem Beispiel folgen"
+    },
+    "je": {
+     "ru": "когда-либо; чем (je … desto)"
+    },
+    "mehr": {
+     "ru": "больше"
+    },
+    "dörfer": {
+     "l": "das Dorf",
+     "ru": "деревня",
+     "f": "мн. ч."
+    },
+    "mitmachen": {
+     "ru": "участвовать, присоединяться"
+    },
+    "desto": {
+     "ru": "тем (je … desto — чем … тем)"
+    },
+    "unsere": {
+     "l": "unser",
+     "ru": "наш"
+    },
+    "berge": {
+     "l": "die Berge",
+     "ru": "горы (мн. ч.)"
+    }
+   }
+  },
+  {
+   "id": "text/b1-03-pannenreise",
+   "title": "Поездка, где всё пошло не так",
+   "titleDe": "Alles ging schief",
+   "emoji": "✈️",
+   "after": "b1/63-reisepannen",
+   "paragraphs": [
+    [
+     {
+      "de": "Letztes Jahr hatten mein Mann und ich eine perfekte Reise nach Portugal geplant.",
+      "ru": "В прошлом году мы с мужем спланировали идеальную поездку в Португалию."
+     },
+     {
+      "de": "Leider gab es am Abflugtag einen Streik, und unser Flug wurde gestrichen.",
+      "ru": "К сожалению, в день вылета была забастовка, и наш рейс отменили."
+     }
+    ],
+    [
+     {
+      "de": "Wir saßen acht Stunden am Flughafen fest, bis die Fluggesellschaft uns auf einen anderen Flug gebucht hat.",
+      "ru": "Мы восемь часов просидели в аэропорту, пока авиакомпания не пересадила нас на другой рейс."
+     },
+     {
+      "de": "Als wir endlich in Lissabon ankamen, stellten wir fest, dass mein Koffer verloren gegangen war.",
+      "ru": "Когда мы наконец прилетели в Лиссабон, оказалось, что мой чемодан потерялся."
+     }
+    ],
+    [
+     {
+      "de": "Am nächsten Tag haben wir ein Auto gemietet, aber auf dem Weg zur Küste hatten wir eine Reifenpanne.",
+      "ru": "На следующий день мы взяли машину напрокат, но по дороге к побережью у нас спустило колесо."
+     },
+     {
+      "de": "Zum Glück hielt ein Bauer an, half uns und lud uns zum Mittagessen zu sich nach Hause ein.",
+      "ru": "К счастью, остановился крестьянин, помог нам и пригласил к себе домой на обед."
+     }
+    ],
+    [
+     {
+      "de": "Wir haben den besten Fisch unseres Lebens gegessen und uns mit der ganzen Familie angefreundet.",
+      "ru": "Мы съели самую вкусную рыбу в жизни и подружились со всей семьёй."
+     },
+     {
+      "de": "Eigentlich hätten wir den Urlaub absagen sollen, aber es war die schönste Reise, die wir je gemacht haben.",
+      "ru": "Вообще-то нам стоило отменить отпуск, но это была самая прекрасная поездка в нашей жизни."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Почему отменили рейс?",
+     "opts": [
+      "Из-за забастовки",
+      "Из-за плохой погоды",
+      "Из-за поломки самолёта"
+     ]
+    },
+    {
+     "q": "Что случилось в Лиссабоне?",
+     "opts": [
+      "Потерялся чемодан",
+      "Украли паспорт",
+      "В гостинице не было мест"
+     ]
+    },
+    {
+     "q": "Кто помог на дороге?",
+     "opts": [
+      "Крестьянин",
+      "Полицейский",
+      "Сотрудник проката"
+     ]
+    },
+    {
+     "q": "Какой получилась поездка?",
+     "opts": [
+      "Самой прекрасной",
+      "Скучной",
+      "Слишком дорогой"
+     ]
+    }
+   ],
+   "gloss": {
+    "letztes": {
+     "l": "letzt-",
+     "ru": "прошлый, последний",
+     "f": "letztes Jahr — в прошлом году"
+    },
+    "mann": {
+     "l": "der Mann",
+     "ru": "мужчина; муж"
+    },
+    "perfekte": {
+     "l": "perfekt",
+     "ru": "идеальный",
+     "f": "der perfekte Tag — идеальный день"
+    },
+    "portugal": {
+     "ru": "Португалия"
+    },
+    "geplant": {
+     "l": "planen",
+     "ru": "планировать",
+     "f": "hatten geplant — спланировали"
+    },
+    "gab": {
+     "l": "geben",
+     "ru": "давать",
+     "f": "es gab — было, имелось (Präteritum)"
+    },
+    "abflugtag": {
+     "l": "der Abflugtag",
+     "ru": "день вылета"
+    },
+    "streik": {
+     "l": "der Streik",
+     "ru": "забастовка"
+    },
+    "unser": {
+     "ru": "наш"
+    },
+    "flug": {
+     "l": "der Flug",
+     "ru": "рейс, полёт"
+    },
+    "wurde": {
+     "l": "werden",
+     "ru": "становиться; (пассив)",
+     "f": "wurde gestrichen — отменили"
+    },
+    "gestrichen": {
+     "ru": "отменённый (о рейсе)"
+    },
+    "saßen": {
+     "l": "sitzen",
+     "ru": "сидеть",
+     "f": "saßen fest — застряли"
+    },
+    "flughafen": {
+     "l": "der Flughafen",
+     "ru": "аэропорт"
+    },
+    "fest": {
+     "l": "festsitzen",
+     "ru": "застрять",
+     "f": "saßen fest — застряли"
+    },
+    "fluggesellschaft": {
+     "l": "die Fluggesellschaft",
+     "ru": "авиакомпания"
+    },
+    "anderen": {
+     "l": "ander-",
+     "ru": "другой"
+    },
+    "gebucht": {
+     "l": "buchen",
+     "ru": "бронировать",
+     "f": "причастие"
+    },
+    "lissabon": {
+     "ru": "Лиссабон"
+    },
+    "ankamen": {
+     "l": "ankommen",
+     "ru": "прибывать",
+     "f": "Präteritum: прибыли"
+    },
+    "stellten": {
+     "l": "feststellen",
+     "ru": "устанавливать",
+     "f": "stellten fest — обнаружили"
+    },
+    "koffer": {
+     "l": "der Koffer",
+     "ru": "чемодан"
+    },
+    "verloren": {
+     "l": "verlieren",
+     "ru": "потерять",
+     "f": "verloren gehen — потеряться"
+    },
+    "nächsten": {
+     "l": "nächst-",
+     "ru": "следующий"
+    },
+    "küste": {
+     "l": "die Küste",
+     "ru": "побережье"
+    },
+    "reifenpanne": {
+     "l": "die Reifenpanne",
+     "ru": "прокол шины"
+    },
+    "glück": {
+     "l": "das Glück",
+     "ru": "счастье; удача"
+    },
+    "hielt": {
+     "l": "anhalten",
+     "ru": "остановиться",
+     "f": "hielt an — остановился"
+    },
+    "bauer": {
+     "l": "der Bauer",
+     "ru": "крестьянин"
+    },
+    "half": {
+     "l": "helfen",
+     "ru": "помогать",
+     "f": "Präteritum: помог"
+    },
+    "lud": {
+     "l": "einladen",
+     "ru": "приглашать",
+     "f": "lud ein — пригласил"
+    },
+    "mittagessen": {
+     "l": "das Mittagessen",
+     "ru": "обед"
+    },
+    "besten": {
+     "l": "gut → best-",
+     "ru": "лучший"
+    },
+    "unseres": {
+     "l": "unser",
+     "ru": "наш",
+     "f": "Genitiv"
+    },
+    "lebens": {
+     "l": "das Leben",
+     "ru": "жизнь",
+     "f": "Genitiv: unseres Lebens — нашей жизни"
+    },
+    "angefreundet": {
+     "l": "sich anfreunden",
+     "ru": "подружиться"
+    },
+    "eigentlich": {
+     "ru": "вообще-то, собственно"
+    },
+    "hätten": {
+     "l": "haben",
+     "ru": "иметь",
+     "f": "hätten … sollen — следовало бы"
+    },
+    "absagen": {
+     "ru": "отменять, отказываться"
+    },
+    "sollen": {
+     "ru": "следует, должен (по чужой воле)"
+    },
+    "schönste": {
+     "l": "schön",
+     "ru": "самый красивый, прекрасный"
+    },
+    "je": {
+     "ru": "когда-либо; чем (je … desto)"
+    }
+   }
+  },
+  {
+   "id": "text/b1-04-olga",
+   "title": "Новая жизнь Ольги",
+   "titleDe": "Olgas neues Leben",
+   "emoji": "🧳",
+   "after": "b1/70-ausland",
+   "paragraphs": [
+    [
+     {
+      "de": "Ich heiße Olga, ich bin in Kasan geboren und lebe seit sechs Jahren in Hamburg.",
+      "ru": "Меня зовут Ольга, я родилась в Казани и уже шесть лет живу в Гамбурге."
+     },
+     {
+      "de": "Ich bin der Liebe wegen hierher gezogen: Ich hatte Jan auf einer Reise nach Sankt Petersburg kennengelernt.",
+      "ru": "Я переехала сюда из-за любви: я познакомилась с Яном во время поездки в Санкт-Петербург."
+     }
+    ],
+    [
+     {
+      "de": "Die ersten Monate waren schwer, denn ich kannte niemanden und verstand nur wenige Wörter.",
+      "ru": "Первые месяцы были трудными: я никого не знала и понимала лишь несколько слов."
+     },
+     {
+      "de": "Außerdem hat mich die Bürokratie verrückt gemacht: Auf meine Aufenthaltserlaubnis musste ich fast ein Jahr warten.",
+      "ru": "Кроме того, бюрократия сводила меня с ума: вид на жительство пришлось ждать почти год."
+     }
+    ],
+    [
+     {
+      "de": "Um mich zu integrieren, habe ich einen Deutschkurs besucht und ehrenamtlich in einer Bibliothek gearbeitet.",
+      "ru": "Чтобы освоиться, я ходила на курс немецкого и работала волонтёром в библиотеке."
+     },
+     {
+      "de": "Dort habe ich echte Freundinnen gefunden, einige Deutsche und einige Ausländerinnen wie ich.",
+      "ru": "Там я нашла настоящих подруг — и немок, и иностранок, как я."
+     }
+    ],
+    [
+     {
+      "de": "Heute arbeite ich als Übersetzerin und fühle mich zu Hause, obwohl ich manchmal Heimweh nach dem Schnee und den Pelmeni meiner Mutter habe.",
+      "ru": "Сегодня я работаю переводчицей и чувствую себя как дома, хотя иногда скучаю по снегу и маминым пельменям."
+     },
+     {
+      "de": "Wenn mich jemand fragen würde, ob ich alles noch einmal machen würde, würde ich ohne Zweifel ja sagen.",
+      "ru": "Если бы кто-то спросил, сделала бы я всё заново, я бы без сомнений сказала «да»."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Почему Ольга переехала в Гамбург?",
+     "opts": [
+      "Из-за любви",
+      "Из-за работы",
+      "Чтобы учиться"
+     ]
+    },
+    {
+     "q": "Сколько она ждала вид на жительство?",
+     "opts": [
+      "Почти год",
+      "Шесть лет",
+      "Месяц"
+     ]
+    },
+    {
+     "q": "Где Ольга нашла подруг?",
+     "opts": [
+      "В библиотеке, где была волонтёром",
+      "На работе",
+      "В консульстве"
+     ]
+    },
+    {
+     "q": "Кем она работает сейчас?",
+     "opts": [
+      "Переводчицей",
+      "Библиотекарем",
+      "Учительницей"
+     ]
+    }
+   ],
+   "gloss": {
+    "olga": {
+     "ru": "Ольга (имя)"
+    },
+    "kasan": {
+     "ru": "Казань"
+    },
+    "geboren": {
+     "ru": "рождён(а)"
+    },
+    "lebe": {
+     "l": "leben",
+     "ru": "жить"
+    },
+    "jahren": {
+     "l": "das Jahr",
+     "ru": "год",
+     "f": "seit sechs Jahren — уже шесть лет"
+    },
+    "wegen": {
+     "ru": "из-за",
+     "f": "der Liebe wegen — из-за любви"
+    },
+    "hierher": {
+     "ru": "сюда"
+    },
+    "jan": {
+     "ru": "Ян (имя)"
+    },
+    "sankt": {
+     "ru": "святой",
+     "f": "Sankt Petersburg — Санкт-Петербург"
+    },
+    "petersburg": {
+     "ru": "Петербург"
+    },
+    "monate": {
+     "l": "der Monat",
+     "ru": "месяц",
+     "f": "мн. ч."
+    },
+    "schwer": {
+     "ru": "тяжёлый; трудный"
+    },
+    "kannte": {
+     "l": "kennen",
+     "ru": "знать (кого-то)",
+     "f": "Präteritum: знала"
+    },
+    "niemanden": {
+     "l": "niemand",
+     "ru": "никого"
+    },
+    "verstand": {
+     "l": "verstehen",
+     "ru": "понимать",
+     "f": "Präteritum: понимала"
+    },
+    "wenige": {
+     "l": "wenig",
+     "ru": "немногие"
+    },
+    "wörter": {
+     "l": "das Wort",
+     "ru": "слово",
+     "f": "мн. ч."
+    },
+    "außerdem": {
+     "ru": "кроме того"
+    },
+    "bürokratie": {
+     "l": "die Bürokratie",
+     "ru": "бюрократия"
+    },
+    "verrückt": {
+     "ru": "сумасшедший",
+     "f": "verrückt machen — сводить с ума"
+    },
+    "aufenthaltserlaubnis": {
+     "l": "die Aufenthaltserlaubnis",
+     "ru": "вид на жительство"
+    },
+    "fast": {
+     "ru": "почти"
+    },
+    "integrieren": {
+     "l": "sich integrieren",
+     "ru": "интегрироваться"
+    },
+    "besucht": {
+     "l": "besuchen",
+     "ru": "посещать",
+     "f": "habe besucht — посещала"
+    },
+    "ehrenamtlich": {
+     "ru": "на общественных началах"
+    },
+    "bibliothek": {
+     "l": "die Bibliothek",
+     "ru": "библиотека"
+    },
+    "echte": {
+     "l": "echt",
+     "ru": "настоящий"
+    },
+    "freundinnen": {
+     "l": "die Freundin",
+     "ru": "подруга",
+     "f": "мн. ч."
+    },
+    "einige": {
+     "l": "einig-",
+     "ru": "некоторые"
+    },
+    "ausländerinnen": {
+     "l": "die Ausländerin",
+     "ru": "иностранка",
+     "f": "мн. ч."
+    },
+    "arbeite": {
+     "l": "arbeiten",
+     "ru": "работать"
+    },
+    "übersetzerin": {
+     "l": "die Übersetzerin",
+     "ru": "переводчица"
+    },
+    "obwohl": {
+     "ru": "хотя"
+    },
+    "schnee": {
+     "l": "der Schnee",
+     "ru": "снег"
+    },
+    "pelmeni": {
+     "ru": "пельмени"
+    },
+    "jemand": {
+     "ru": "кто-то"
+    },
+    "ob": {
+     "ru": "ли"
+    },
+    "einmal": {
+     "ru": "однажды; один раз",
+     "f": "noch einmal — ещё раз; schon einmal — уже когда-нибудь"
+    },
+    "zweifel": {
+     "l": "der Zweifel",
+     "ru": "сомнение"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,901 @@
+{
+ "level": "B1",
+ "dialogues": [
+  {
+   "id": "dlg/b1-01-vorstellungsgespraech",
+   "title": "Собеседование",
+   "titleDe": "Das Vorstellungsgespräch",
+   "emoji": "💼",
+   "after": "b1/55-beruf",
+   "situation": "Кандидат на втором собеседовании в берлинской фирме.",
+   "speakers": {
+    "A": {
+     "name": "Personalchefin",
+     "emoji": "👩‍💼"
+    },
+    "B": {
+     "name": "Bewerber",
+     "emoji": "🧑"
+    }
+   },
+   "me": "B",
+   "lines": [
+    {
+     "who": "A",
+     "de": "Guten Tag, nehmen Sie bitte Platz. Erzählen Sie mir etwas über Ihre Erfahrung.",
+     "ru": "Добрый день, присаживайтесь. Расскажите немного о своём опыте."
+    },
+    {
+     "who": "B",
+     "de": "Ich habe fünf Jahre bei einer Firma gearbeitet, die Gruppenreisen organisiert.",
+     "ru": "Я пять лет работал в фирме, которая организует групповые поездки."
+    },
+    {
+     "who": "A",
+     "de": "Und warum möchten Sie die Stelle wechseln?",
+     "ru": "А почему вы хотите сменить место работы?"
+    },
+    {
+     "who": "B",
+     "de": "Ich suche eine Stelle, bei der ich meine Sprachkenntnisse nutzen und mehr Verantwortung übernehmen kann.",
+     "ru": "Я ищу работу, где смогу использовать знание языков и брать на себя больше ответственности."
+    },
+    {
+     "who": "A",
+     "de": "Verstehe. Haben Sie schon einmal ein Team geleitet?",
+     "ru": "Понимаю. Вы когда-нибудь руководили командой?"
+    },
+    {
+     "who": "B",
+     "de": "Ja, im letzten Jahr war ich für vier Kollegen zuständig.",
+     "ru": "Да, в прошлом году я отвечал за четырёх коллег."
+    },
+    {
+     "who": "A",
+     "de": "Gut. Der Vertrag ist unbefristet, und Sie können zwei Tage pro Woche im Homeoffice arbeiten.",
+     "ru": "Хорошо. Договор бессрочный, и вы сможете два дня в неделю работать из дома."
+    },
+    {
+     "who": "B",
+     "de": "Das klingt gut. Darf ich fragen, wann die Arbeit beginnen würde?",
+     "ru": "Звучит хорошо. Можно спросить, когда начнётся работа?"
+    },
+    {
+     "who": "A",
+     "de": "Wenn alles klappt, ab dem ersten März. Wir melden uns bis Freitag bei Ihnen.",
+     "ru": "Если всё получится, с первого марта. Мы свяжемся с вами до пятницы."
+    },
+    {
+     "who": "B",
+     "de": "Vielen Dank. Ich freue mich auf Ihre Antwort.",
+     "ru": "Большое спасибо. Буду ждать вашего ответа."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Где раньше работал кандидат?",
+     "opts": [
+      "В фирме, которая организует поездки",
+      "В банке",
+      "В школе"
+     ]
+    },
+    {
+     "q": "Сколько дней можно работать из дома?",
+     "opts": [
+      "Два дня в неделю",
+      "Каждый день",
+      "Ни одного"
+     ]
+    },
+    {
+     "q": "Когда кандидату сообщат ответ?",
+     "opts": [
+      "До пятницы",
+      "Первого марта",
+      "Через месяц"
+     ]
+    }
+   ],
+   "gloss": {
+    "erfahrung": {
+     "l": "die Erfahrung",
+     "ru": "опыт"
+    },
+    "gruppenreisen": {
+     "l": "die Gruppenreise",
+     "ru": "групповая поездка",
+     "f": "мн. ч."
+    },
+    "organisiert": {
+     "l": "organisieren",
+     "ru": "организовывать"
+    },
+    "wechseln": {
+     "ru": "менять"
+    },
+    "sprachkenntnisse": {
+     "l": "die Sprachkenntnisse",
+     "ru": "знание языков"
+    },
+    "nutzen": {
+     "ru": "использовать"
+    },
+    "mehr": {
+     "ru": "больше"
+    },
+    "verantwortung": {
+     "l": "die Verantwortung",
+     "ru": "ответственность"
+    },
+    "übernehmen": {
+     "ru": "брать на себя"
+    },
+    "verstehe": {
+     "l": "verstehen",
+     "ru": "понимать"
+    },
+    "einmal": {
+     "ru": "однажды; один раз",
+     "f": "noch einmal — ещё раз; schon einmal — уже когда-нибудь"
+    },
+    "geleitet": {
+     "l": "leiten",
+     "ru": "руководить",
+     "f": "причастие"
+    },
+    "kollegen": {
+     "l": "der Kollege",
+     "ru": "коллега",
+     "f": "мн. ч."
+    },
+    "zuständig": {
+     "ru": "ответственный (за что-то)"
+    },
+    "vertrag": {
+     "l": "der Vertrag",
+     "ru": "договор"
+    },
+    "unbefristet": {
+     "ru": "бессрочный"
+    },
+    "homeoffice": {
+     "l": "das Homeoffice",
+     "ru": "работа из дома"
+    },
+    "darf": {
+     "l": "dürfen",
+     "ru": "мочь (иметь разрешение)",
+     "f": "Was darf es sein? — Что желаете?"
+    },
+    "beginnen": {
+     "ru": "начинаться, начинать"
+    },
+    "klappt": {
+     "l": "klappen",
+     "ru": "получаться"
+    },
+    "märz": {
+     "l": "der März",
+     "ru": "март"
+    }
+   }
+  },
+  {
+   "id": "dlg/b1-02-reklamation",
+   "title": "Жалоба по телефону",
+   "titleDe": "Das Paket ist nie angekommen",
+   "emoji": "📦",
+   "after": "b1/59-beschwerden",
+   "situation": "Клиент звонит в службу поддержки: посылка так и не пришла.",
+   "speakers": {
+    "A": {
+     "name": "Mitarbeiterin",
+     "emoji": "🎧"
+    },
+    "B": {
+     "name": "Kunde",
+     "emoji": "🙋"
+    }
+   },
+   "me": "B",
+   "lines": [
+    {
+     "who": "A",
+     "de": "Kundenservice, guten Tag. Mein Name ist Weber, wie kann ich Ihnen helfen?",
+     "ru": "Служба поддержки, добрый день. Меня зовут Вебер, чем могу помочь?"
+    },
+    {
+     "who": "B",
+     "de": "Guten Tag. Ich habe vor zwei Wochen eine Kaffeemaschine bestellt, aber sie ist nie angekommen.",
+     "ru": "Добрый день. Две недели назад я заказал кофемашину, но она так и не пришла."
+    },
+    {
+     "who": "A",
+     "de": "Das tut mir leid. Können Sie mir bitte die Bestellnummer nennen?",
+     "ru": "Мне жаль. Назовите, пожалуйста, номер заказа."
+    },
+    {
+     "who": "B",
+     "de": "Natürlich, sie lautet 45821. Der Bote hat geschrieben, dass er da war, aber ich war den ganzen Tag zu Hause.",
+     "ru": "Конечно, номер 45821. Курьер написал, что приходил, но я весь день был дома."
+    },
+    {
+     "who": "A",
+     "de": "Ich sehe, dass das Paket bei einem Nachbarn im dritten Stock abgegeben wurde.",
+     "ru": "Вижу, что посылку оставили у соседа на четвёртом этаже."
+    },
+    {
+     "who": "B",
+     "de": "Aber ich wohne im Erdgeschoss und kenne niemanden im dritten Stock!",
+     "ru": "Но я живу на первом этаже и никого не знаю на четвёртом!"
+    },
+    {
+     "who": "A",
+     "de": "Sie haben recht, das ist ein Fehler des Boten. Wir entschuldigen uns dafür.",
+     "ru": "Вы правы, это ошибка курьера. Приносим извинения."
+    },
+    {
+     "who": "B",
+     "de": "Und was kann ich jetzt machen? Ich möchte entweder mein Geld zurück oder eine neue Maschine.",
+     "ru": "И что мне теперь делать? Я хочу либо вернуть деньги, либо получить новую машину."
+    },
+    {
+     "who": "A",
+     "de": "Wir schicken Ihnen sofort ein neues Gerät, und der Versand ist kostenlos.",
+     "ru": "Мы сразу отправим вам новый прибор, доставка бесплатная."
+    },
+    {
+     "who": "B",
+     "de": "Gut, danke. Ich hoffe, dass es diesmal wirklich ankommt!",
+     "ru": "Хорошо, спасибо. Надеюсь, на этот раз он действительно придёт!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Что заказал клиент?",
+     "opts": [
+      "Кофемашину",
+      "Телефон",
+      "Стиральную машину"
+     ]
+    },
+    {
+     "q": "Где оставили посылку?",
+     "opts": [
+      "У соседа на четвёртом этаже",
+      "У консьержа",
+      "На почте"
+     ]
+    },
+    {
+     "q": "Что предложила фирма?",
+     "opts": [
+      "Бесплатно отправить новый прибор",
+      "Вернуть половину денег",
+      "Подождать ещё неделю"
+     ]
+    }
+   ],
+   "gloss": {
+    "kundenservice": {
+     "l": "der Kundenservice",
+     "ru": "служба поддержки"
+    },
+    "name": {
+     "l": "der Name",
+     "ru": "имя; фамилия"
+    },
+    "weber": {
+     "ru": "Вебер (фамилия)"
+    },
+    "kaffeemaschine": {
+     "l": "die Kaffeemaschine",
+     "ru": "кофемашина"
+    },
+    "angekommen": {
+     "l": "ankommen",
+     "ru": "прибыть",
+     "f": "ist angekommen — пришла"
+    },
+    "leid": {
+     "ru": "жаль",
+     "f": "es tut mir leid — мне жаль"
+    },
+    "bestellnummer": {
+     "l": "die Bestellnummer",
+     "ru": "номер заказа"
+    },
+    "nennen": {
+     "ru": "называть"
+    },
+    "lautet": {
+     "l": "lauten",
+     "ru": "звучать, гласить",
+     "f": "sie lautet — он такой"
+    },
+    "bote": {
+     "l": "der Bote",
+     "ru": "курьер"
+    },
+    "geschrieben": {
+     "l": "schreiben",
+     "ru": "писать",
+     "f": "причастие"
+    },
+    "sehe": {
+     "l": "sehen",
+     "ru": "видеть"
+    },
+    "paket": {
+     "l": "das Paket",
+     "ru": "посылка"
+    },
+    "dritten": {
+     "l": "dritt-",
+     "ru": "третий",
+     "f": "im dritten Stock — на 4-м этаже (по-русски)"
+    },
+    "abgegeben": {
+     "l": "abgeben",
+     "ru": "отдать, оставить",
+     "f": "причастие"
+    },
+    "wurde": {
+     "l": "werden",
+     "ru": "становиться; (пассив)",
+     "f": "wurde abgegeben — оставили"
+    },
+    "erdgeschoss": {
+     "l": "das Erdgeschoss",
+     "ru": "первый этаж"
+    },
+    "kenne": {
+     "l": "kennen",
+     "ru": "знать (кого-то)"
+    },
+    "niemanden": {
+     "l": "niemand",
+     "ru": "никого"
+    },
+    "recht": {
+     "ru": "правота",
+     "f": "recht haben — быть правым"
+    },
+    "fehler": {
+     "l": "der Fehler",
+     "ru": "ошибка"
+    },
+    "des": {
+     "l": "der",
+     "ru": "артикль Genitiv"
+    },
+    "boten": {
+     "l": "der Bote",
+     "ru": "курьер",
+     "f": "Genitiv (n-склонение)"
+    },
+    "entschuldigen": {
+     "ru": "извинять(ся)",
+     "f": "Wir entschuldigen uns — приносим извинения"
+    },
+    "dafür": {
+     "ru": "за это"
+    },
+    "möchte": {
+     "l": "mögen",
+     "ru": "хотел бы"
+    },
+    "entweder": {
+     "ru": "либо (entweder … oder)"
+    },
+    "zurück": {
+     "ru": "назад, обратно"
+    },
+    "maschine": {
+     "l": "die Maschine",
+     "ru": "машина, аппарат"
+    },
+    "schicken": {
+     "ru": "посылать"
+    },
+    "neues": {
+     "l": "neu",
+     "ru": "новый"
+    },
+    "gerät": {
+     "l": "das Gerät",
+     "ru": "прибор, устройство"
+    },
+    "versand": {
+     "l": "der Versand",
+     "ru": "доставка, отправка"
+    },
+    "kostenlos": {
+     "ru": "бесплатный"
+    },
+    "hoffe": {
+     "l": "hoffen",
+     "ru": "надеяться"
+    },
+    "diesmal": {
+     "ru": "на этот раз"
+    },
+    "wirklich": {
+     "ru": "действительно, правда"
+    },
+    "ankommt": {
+     "l": "ankommen",
+     "ru": "прибывать"
+    }
+   }
+  },
+  {
+   "id": "dlg/b1-03-bank",
+   "title": "В банке",
+   "titleDe": "Bei der Bank",
+   "emoji": "🏦",
+   "after": "b1/65-geld",
+   "situation": "Клиентка открывает счёт и спрашивает о кредите.",
+   "speakers": {
+    "A": {
+     "name": "Berater",
+     "emoji": "👨‍💼"
+    },
+    "B": {
+     "name": "Kundin",
+     "emoji": "🙋‍♀️"
+    }
+   },
+   "me": "B",
+   "lines": [
+    {
+     "who": "A",
+     "de": "Guten Tag, setzen Sie sich bitte. Was kann ich für Sie tun?",
+     "ru": "Добрый день, садитесь, пожалуйста. Чем могу помочь?"
+    },
+    {
+     "who": "B",
+     "de": "Ich möchte ein Girokonto eröffnen. Ich bin gerade nach Deutschland gezogen.",
+     "ru": "Я хотела бы открыть текущий счёт. Я только что переехала в Германию."
+    },
+    {
+     "who": "A",
+     "de": "Sehr gern. Haben Sie Ihren Pass und eine Meldebescheinigung dabei?",
+     "ru": "С удовольствием. У вас с собой паспорт и справка о регистрации?"
+    },
+    {
+     "who": "B",
+     "de": "Ja, hier sind beide. Kostet das Konto etwas?",
+     "ru": "Да, вот оба. Счёт что-нибудь стоит?"
+    },
+    {
+     "who": "A",
+     "de": "Das Onlinekonto ist kostenlos, nur für Überweisungen ins Ausland gibt es eine kleine Gebühr.",
+     "ru": "Онлайн-счёт бесплатный, только за переводы за границу есть небольшая комиссия."
+    },
+    {
+     "who": "B",
+     "de": "In Ordnung. Ich würde auch gern einen Kredit für ein gebrauchtes Auto beantragen.",
+     "ru": "Хорошо. Я бы ещё хотела оформить кредит на подержанную машину."
+    },
+    {
+     "who": "A",
+     "de": "Wie viel bräuchten Sie denn?",
+     "ru": "А сколько вам нужно?"
+    },
+    {
+     "who": "B",
+     "de": "Ungefähr achttausend Euro. Könnte ich in Raten zahlen?",
+     "ru": "Около восьми тысяч евро. Можно платить в рассрочку?"
+    },
+    {
+     "who": "A",
+     "de": "Natürlich. Bei sechs Prozent Zinsen wären das etwa hundertfünfzig Euro im Monat, fünf Jahre lang.",
+     "ru": "Конечно. Под шесть процентов это будет около ста пятидесяти евро в месяц в течение пяти лет."
+    },
+    {
+     "who": "B",
+     "de": "Darüber muss ich noch nachdenken. Danke für die Informationen!",
+     "ru": "Мне нужно ещё подумать. Спасибо за информацию!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Зачем клиентка пришла в банк?",
+     "opts": [
+      "Открыть счёт и узнать о кредите",
+      "Снять деньги",
+      "Поменять валюту"
+     ]
+    },
+    {
+     "q": "За что берут комиссию?",
+     "opts": [
+      "За переводы за границу",
+      "За сам счёт",
+      "За снятие наличных"
+     ]
+    },
+    {
+     "q": "Каким будет ежемесячный платёж?",
+     "opts": [
+      "Около 150 евро",
+      "Около 800 евро",
+      "6 евро"
+     ]
+    }
+   ],
+   "gloss": {
+    "setzen": {
+     "l": "sich setzen",
+     "ru": "садиться",
+     "f": "setzen Sie sich — садитесь"
+    },
+    "möchte": {
+     "l": "mögen",
+     "ru": "хотела бы"
+    },
+    "girokonto": {
+     "l": "das Girokonto",
+     "ru": "текущий счёт"
+    },
+    "eröffnen": {
+     "ru": "открывать (счёт)"
+    },
+    "gerade": {
+     "ru": "только что"
+    },
+    "pass": {
+     "l": "der Pass",
+     "ru": "паспорт"
+    },
+    "meldebescheinigung": {
+     "l": "die Meldebescheinigung",
+     "ru": "справка о регистрации"
+    },
+    "dabei": {
+     "ru": "с собой"
+    },
+    "beide": {
+     "ru": "оба"
+    },
+    "konto": {
+     "l": "das Konto",
+     "ru": "счёт"
+    },
+    "onlinekonto": {
+     "l": "das Onlinekonto",
+     "ru": "онлайн-счёт"
+    },
+    "kostenlos": {
+     "ru": "бесплатный"
+    },
+    "überweisungen": {
+     "l": "die Überweisung",
+     "ru": "перевод (банковский)",
+     "f": "мн. ч."
+    },
+    "ausland": {
+     "l": "das Ausland",
+     "ru": "заграница"
+    },
+    "gebühr": {
+     "l": "die Gebühr",
+     "ru": "комиссия, сбор"
+    },
+    "ordnung": {
+     "l": "die Ordnung",
+     "ru": "порядок",
+     "f": "in Ordnung — хорошо, ладно"
+    },
+    "kredit": {
+     "l": "der Kredit",
+     "ru": "кредит"
+    },
+    "gebrauchtes": {
+     "l": "gebraucht",
+     "ru": "подержанный"
+    },
+    "beantragen": {
+     "ru": "подать заявку, оформить"
+    },
+    "bräuchten": {
+     "l": "brauchen",
+     "ru": "нуждаться",
+     "f": "Konjunktiv II: понадобилось бы"
+    },
+    "ungefähr": {
+     "ru": "примерно"
+    },
+    "achttausend": {
+     "ru": "восемь тысяч"
+    },
+    "könnte": {
+     "ru": "мог бы"
+    },
+    "raten": {
+     "l": "die Rate",
+     "ru": "взнос",
+     "f": "in Raten zahlen — платить в рассрочку"
+    },
+    "prozent": {
+     "l": "das Prozent",
+     "ru": "процент"
+    },
+    "zinsen": {
+     "l": "die Zinsen",
+     "ru": "проценты"
+    },
+    "wären": {
+     "l": "sein",
+     "ru": "быть",
+     "f": "Konjunktiv II: было бы"
+    },
+    "etwa": {
+     "ru": "примерно"
+    },
+    "hundertfünfzig": {
+     "ru": "сто пятьдесят"
+    },
+    "nachdenken": {
+     "ru": "обдумывать",
+     "f": "über … nachdenken"
+    },
+    "informationen": {
+     "l": "die Information",
+     "ru": "информация",
+     "f": "мн. ч."
+    }
+   }
+  },
+  {
+   "id": "dlg/b1-04-nachbarin",
+   "title": "Соседка сверху",
+   "titleDe": "Die Nachbarin von oben",
+   "emoji": "🏢",
+   "after": "b1/66-nachbarn",
+   "situation": "Жилец вежливо просит соседку сверху не шуметь по ночам.",
+   "speakers": {
+    "A": {
+     "name": "Mieter",
+     "emoji": "🧑"
+    },
+    "B": {
+     "name": "Frau Krause",
+     "emoji": "👵"
+    }
+   },
+   "me": "A",
+   "lines": [
+    {
+     "who": "A",
+     "de": "Guten Abend, Frau Krause. Entschuldigen Sie die Störung so spät.",
+     "ru": "Добрый вечер, фрау Краузе. Извините, что беспокою так поздно."
+    },
+    {
+     "who": "B",
+     "de": "Guten Abend! Kein Problem. Ist etwas passiert?",
+     "ru": "Добрый вечер! Ничего страшного. Что-то случилось?"
+    },
+    {
+     "who": "A",
+     "de": "Na ja, jede Nacht gegen zwei höre ich laute Geräusche, als ob jemand Möbel verschieben würde.",
+     "ru": "Видите ли, каждую ночь около двух я слышу громкий шум, как будто кто-то двигает мебель."
+    },
+    {
+     "who": "B",
+     "de": "Oh, das tut mir leid! Mein Enkel wohnt seit Kurzem bei mir und arbeitet nachts.",
+     "ru": "Ой, простите! Ко мне недавно переехал внук, и он работает по ночам."
+    },
+    {
+     "who": "A",
+     "de": "Ich verstehe, aber ich stehe morgens um sechs auf und kann nicht schlafen.",
+     "ru": "Понимаю, но я встаю в шесть утра и не могу уснуть."
+    },
+    {
+     "who": "B",
+     "de": "Sie haben völlig recht. Ich sage ihm, dass er die Schuhe ausziehen soll, bevor er reinkommt.",
+     "ru": "Вы совершенно правы. Скажу ему, чтобы снимал обувь, прежде чем входить."
+    },
+    {
+     "who": "A",
+     "de": "Vielen Dank. Und wenn Sie Hilfe beim Einkaufen brauchen, sagen Sie einfach Bescheid.",
+     "ru": "Большое спасибо. А если вам нужна помощь с покупками, просто скажите."
+    },
+    {
+     "who": "B",
+     "de": "Wie nett! Dann bringe ich Ihnen morgen ein Stück von meinem Apfelkuchen.",
+     "ru": "Как мило! Тогда завтра принесу вам кусочек моего яблочного пирога."
+    },
+    {
+     "who": "A",
+     "de": "Das ist doch nicht nötig! Gute Nacht, Frau Krause.",
+     "ru": "Да не стоит! Спокойной ночи, фрау Краузе."
+    },
+    {
+     "who": "B",
+     "de": "Gute Nacht, und entschuldigen Sie noch einmal den Lärm.",
+     "ru": "Спокойной ночи, и ещё раз простите за шум."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Когда сосед слышит шум?",
+     "opts": [
+      "Ночью около двух",
+      "Утром в шесть",
+      "Днём"
+     ]
+    },
+    {
+     "q": "Кто шумит?",
+     "opts": [
+      "Внук фрау Краузе",
+      "Сама фрау Краузе",
+      "Её собака"
+     ]
+    },
+    {
+     "q": "Что пообещала соседка?",
+     "opts": [
+      "Принести кусочек пирога",
+      "Переехать",
+      "Вызвать мастера"
+     ]
+    }
+   ],
+   "gloss": {
+    "krause": {
+     "ru": "Краузе (фамилия)"
+    },
+    "entschuldigen": {
+     "ru": "извинять",
+     "f": "Entschuldigen Sie — извините"
+    },
+    "störung": {
+     "l": "die Störung",
+     "ru": "беспокойство, помеха"
+    },
+    "spät": {
+     "ru": "поздно"
+    },
+    "problem": {
+     "l": "das Problem",
+     "ru": "проблема"
+    },
+    "passiert": {
+     "l": "passieren",
+     "ru": "случиться",
+     "f": "ist passiert — случилось"
+    },
+    "na": {
+     "ru": "ну",
+     "f": "na ja — ну, видите ли"
+    },
+    "jede": {
+     "l": "jeder",
+     "ru": "каждый",
+     "f": "jede Woche — каждую неделю"
+    },
+    "nacht": {
+     "l": "die Nacht",
+     "ru": "ночь"
+    },
+    "gegen": {
+     "ru": "против; около (о времени)"
+    },
+    "höre": {
+     "l": "hören",
+     "ru": "слышать"
+    },
+    "laute": {
+     "l": "laut",
+     "ru": "громкий"
+    },
+    "geräusche": {
+     "l": "das Geräusch",
+     "ru": "шум, звук",
+     "f": "мн. ч."
+    },
+    "ob": {
+     "ru": "ли",
+     "f": "als ob — как будто"
+    },
+    "jemand": {
+     "ru": "кто-то"
+    },
+    "leid": {
+     "ru": "жаль",
+     "f": "das tut mir leid — мне жаль"
+    },
+    "enkel": {
+     "l": "der Enkel",
+     "ru": "внук"
+    },
+    "kurzem": {
+     "ru": "недавно",
+     "f": "seit Kurzem — с недавних пор"
+    },
+    "nachts": {
+     "ru": "ночью"
+    },
+    "verstehe": {
+     "l": "verstehen",
+     "ru": "понимать"
+    },
+    "stehe": {
+     "l": "aufstehen",
+     "ru": "вставать",
+     "f": "stehe … auf — встаю"
+    },
+    "morgens": {
+     "ru": "утром, по утрам"
+    },
+    "völlig": {
+     "ru": "полностью, совершенно"
+    },
+    "recht": {
+     "ru": "правота",
+     "f": "Sie haben recht — Вы правы"
+    },
+    "schuhe": {
+     "l": "die Schuhe",
+     "ru": "обувь, туфли (мн. ч.)"
+    },
+    "ausziehen": {
+     "ru": "снимать (одежду, обувь)",
+     "f": "die Schuhe ausziehen — снять обувь"
+    },
+    "bevor": {
+     "ru": "прежде чем"
+    },
+    "reinkommt": {
+     "l": "reinkommen",
+     "ru": "входить"
+    },
+    "hilfe": {
+     "l": "die Hilfe",
+     "ru": "помощь"
+    },
+    "beim": {
+     "ru": "при",
+     "f": "bei + dem: beim Einkaufen — с покупками"
+    },
+    "einkaufen": {
+     "ru": "делать покупки"
+    },
+    "brauchen": {
+     "ru": "нуждаться; нужно"
+    },
+    "einfach": {
+     "ru": "просто"
+    },
+    "bescheid": {
+     "l": "der Bescheid",
+     "ru": "извещение",
+     "f": "Bescheid sagen — сообщить"
+    },
+    "bringe": {
+     "l": "bringen",
+     "ru": "приносить"
+    },
+    "apfelkuchen": {
+     "l": "der Apfelkuchen",
+     "ru": "яблочный пирог"
+    },
+    "nötig": {
+     "ru": "нужный, необходимый"
+    },
+    "einmal": {
+     "ru": "однажды; один раз",
+     "f": "noch einmal — ещё раз; schon einmal — уже когда-нибудь"
+    },
+    "lärm": {
+     "l": "der Lärm",
+     "ru": "шум"
+    }
+   }
+  }
+ ]
+}

@@ -295,6 +295,301 @@
         { "label": "Когда: prossimo, tra…", "any": ["prossimo", "prossima", "tra", "fra"] },
         { "label": "Мечта или надежда: sogno, spero", "any": ["sogno", "spero", "vorrei"] }
       ]
+    },
+    {
+      "id": "write/b1-01-opinione",
+      "level": "B1",
+      "after": "b1/51-opinioni",
+      "emoji": "💬",
+      "title": "Моё мнение",
+      "task": "Напиши, что ты думаешь об удалённой работе: плюсы, минусы и твой вывод. Используй congiuntivo после penso che / credo che.",
+      "plan": [
+        "Твоё мнение одной фразой",
+        "Плюсы удалённой работы",
+        "Минусы",
+        "Вывод: что ты бы выбрал"
+      ],
+      "phrases": [
+        {
+          "it": "Secondo me…",
+          "ru": "По-моему…"
+        },
+        {
+          "it": "Penso che sia…",
+          "ru": "Думаю, что это…"
+        },
+        {
+          "it": "Da un lato… dall'altro…",
+          "ru": "С одной стороны… с другой…"
+        },
+        {
+          "it": "In conclusione…",
+          "ru": "В заключение…"
+        }
+      ],
+      "words": [
+        90,
+        160
+      ],
+      "check": [
+        {
+          "label": "Мнение: secondo me, penso che, credo che",
+          "any": [
+            "secondo me",
+            "penso che",
+            "credo che",
+            "mi sembra che"
+          ]
+        },
+        {
+          "label": "Congiuntivo: sia, abbia, possa…",
+          "any": [
+            "sia",
+            "siano",
+            "abbia",
+            "abbiano",
+            "possa",
+            "possano",
+            "faccia",
+            "debba"
+          ]
+        },
+        {
+          "label": "Связки: però, invece, inoltre, quindi",
+          "any": [
+            "pero",
+            "invece",
+            "inoltre",
+            "quindi",
+            "comunque",
+            "dall'altro"
+          ]
+        },
+        {
+          "label": "Вывод: in conclusione, insomma",
+          "any": [
+            "in conclusione",
+            "insomma",
+            "alla fine",
+            "per concludere"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b1-02-se-vincessi",
+      "level": "B1",
+      "after": "b1/54-se",
+      "emoji": "🎰",
+      "title": "Если бы я выиграл миллион",
+      "task": "Напиши, что бы ты сделал, если бы выиграл в лотерею миллион евро. Используй se + congiuntivo imperfetto + condizionale.",
+      "plan": [
+        "Что бы ты купил",
+        "Куда бы поехал",
+        "Кому бы помог",
+        "Изменилась бы твоя жизнь?"
+      ],
+      "phrases": [
+        {
+          "it": "Se vincessi un milione…",
+          "ru": "Если бы я выиграл миллион…"
+        },
+        {
+          "it": "Comprerei…",
+          "ru": "Я бы купил…"
+        },
+        {
+          "it": "Aiuterei…",
+          "ru": "Я бы помог…"
+        },
+        {
+          "it": "Non smetterei di…",
+          "ru": "Я бы не перестал…"
+        }
+      ],
+      "words": [
+        80,
+        150
+      ],
+      "check": [
+        {
+          "label": "Se + congiuntivo: se vincessi, se avessi…",
+          "any": [
+            "se vincessi",
+            "se avessi",
+            "se fossi",
+            "se potessi"
+          ]
+        },
+        {
+          "label": "Condizionale: comprerei, andrei, farei…",
+          "any": [
+            "comprerei",
+            "andrei",
+            "farei",
+            "aiuterei",
+            "viaggerei",
+            "darei",
+            "smetterei",
+            "vorrei",
+            "sarei",
+            "avrei"
+          ]
+        },
+        {
+          "label": "Кому поможешь: famiglia, amici, genitori",
+          "any": [
+            "famiglia",
+            "amici",
+            "genitori",
+            "beneficenza"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b1-03-reclamo",
+      "level": "B1",
+      "after": "b1/59-reclami",
+      "emoji": "📧",
+      "title": "Письмо-жалоба",
+      "task": "Ты купил на сайте вещь, и она пришла сломанной. Напиши официальное письмо в магазин: что случилось и чего ты хочешь.",
+      "plan": [
+        "Официальное обращение",
+        "Что и когда ты заказал",
+        "В чём проблема",
+        "Чего ты просишь: замена или возврат денег",
+        "Официальное прощание"
+      ],
+      "phrases": [
+        {
+          "it": "Gentili signori,",
+          "ru": "Уважаемые господа,"
+        },
+        {
+          "it": "Vi scrivo per segnalare…",
+          "ru": "Пишу вам, чтобы сообщить о…"
+        },
+        {
+          "it": "Vi chiedo gentilmente di…",
+          "ru": "Прошу вас…"
+        },
+        {
+          "it": "Distinti saluti",
+          "ru": "С уважением"
+        }
+      ],
+      "words": [
+        80,
+        150
+      ],
+      "check": [
+        {
+          "label": "Официальное обращение: Gentili signori, Spettabile…",
+          "any": [
+            "gentili",
+            "spettabile",
+            "egregi"
+          ]
+        },
+        {
+          "label": "Что случилось в passato prossimo: ho ordinato, è arrivato…",
+          "any": [
+            "ho ordinato",
+            "ho comprato",
+            "e arrivato",
+            "e arrivata",
+            "ho ricevuto"
+          ]
+        },
+        {
+          "label": "Просьба: rimborso, sostituzione",
+          "any": [
+            "rimborso",
+            "sostituzione",
+            "sostituire",
+            "restituire"
+          ]
+        },
+        {
+          "label": "Официальное прощание: Distinti saluti, Cordiali saluti",
+          "any": [
+            "distinti saluti",
+            "cordiali saluti",
+            "in attesa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b1-04-la-mia-storia",
+      "level": "B1",
+      "after": "b1/74-la-mia-storia",
+      "emoji": "📖",
+      "title": "Моя история",
+      "task": "Расскажи о важном повороте в твоей жизни: что было раньше, что случилось и что изменилось. Используй imperfetto, passato prossimo и trapassato.",
+      "plan": [
+        "Как ты жил раньше (imperfetto)",
+        "Что случилось (passato prossimo)",
+        "Что ты уже успел сделать до этого (trapassato)",
+        "Как твоя жизнь сейчас"
+      ],
+      "phrases": [
+        {
+          "it": "Qualche anno fa…",
+          "ru": "Несколько лет назад…"
+        },
+        {
+          "it": "All'improvviso…",
+          "ru": "Вдруг…"
+        },
+        {
+          "it": "Non avevo mai…",
+          "ru": "Я никогда раньше не…"
+        },
+        {
+          "it": "Da allora…",
+          "ru": "С тех пор…"
+        }
+      ],
+      "words": [
+        100,
+        180
+      ],
+      "check": [
+        {
+          "label": "Imperfetto: ero, avevo, vivevo…",
+          "any": [
+            "ero",
+            "avevo",
+            "vivevo",
+            "lavoravo",
+            "abitavo",
+            "studiavo"
+          ]
+        },
+        {
+          "label": "Trapassato: avevo già…, non avevo mai…",
+          "any": [
+            "avevo gia",
+            "non avevo mai",
+            "ero gia",
+            "avevo deciso",
+            "avevo conosciuto"
+          ]
+        },
+        {
+          "label": "Связки: inoltre, eppure, perciò, da allora",
+          "any": [
+            "inoltre",
+            "eppure",
+            "percio",
+            "da allora",
+            "quindi",
+            "invece"
+          ]
+        }
+      ]
     }
   ]
 }

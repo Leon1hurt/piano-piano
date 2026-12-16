@@ -147,6 +147,399 @@
         { "q": "Quali sono i tuoi progetti per il prossimo anno?", "ru": "Какие у тебя планы на следующий год?" },
         { "q": "Preferisci vivere in città o in campagna? Perché?", "ru": "Где ты предпочитаешь жить — в городе или за городом? Почему?" }
       ]
+    },
+    {
+      "level": "B1",
+      "title": "Итоговая работа B1",
+      "covers": "Темы B1: congiuntivo (presente, imperfetto, passato), периоды с se, condizionale passato, futuro anteriore, trapassato, относительные местоимения (che, cui, il quale), двойные местоимения (glielo, me lo), пассив, gerundio, косвенная речь, связки, лексика работы, экологии, денег, СМИ и общества.",
+      "grammar": [
+        {
+          "q": "Penso che Marco ___ ragione.",
+          "opts": [
+            "abbia",
+            "ha",
+            "avrà"
+          ]
+        },
+        {
+          "q": "Credo che loro ___ già partiti.",
+          "opts": [
+            "siano",
+            "sono",
+            "erano"
+          ]
+        },
+        {
+          "q": "Se ___ più tempo, studierei il cinese.",
+          "opts": [
+            "avessi",
+            "avrei",
+            "ho"
+          ]
+        },
+        {
+          "q": "Se fossi in te, ___ subito.",
+          "opts": [
+            "accetterei",
+            "accetto",
+            "accettassi"
+          ]
+        },
+        {
+          "q": "Se avessi studiato, ___ l'esame.",
+          "opts": [
+            "avrei superato",
+            "superei",
+            "superavo"
+          ]
+        },
+        {
+          "q": "Pensavo che tu ___ in vacanza.",
+          "opts": [
+            "fossi",
+            "sei",
+            "sarai"
+          ]
+        },
+        {
+          "q": "È importante che tutti ___ la raccolta differenziata.",
+          "opts": [
+            "facciano",
+            "fanno",
+            "faranno"
+          ]
+        },
+        {
+          "q": "Benché ___ stanco, è uscito con gli amici.",
+          "opts": [
+            "fosse",
+            "era",
+            "è"
+          ]
+        },
+        {
+          "q": "Quando ___ finito il lavoro, ti chiamerò.",
+          "opts": [
+            "avrò",
+            "ho",
+            "avevo"
+          ]
+        },
+        {
+          "q": "Quando sono arrivato alla stazione, il treno ___ già partito.",
+          "opts": [
+            "era",
+            "è",
+            "sarà"
+          ]
+        },
+        {
+          "q": "Ha detto che ___ il giorno dopo.",
+          "opts": [
+            "sarebbe venuto",
+            "verrà",
+            "viene"
+          ]
+        },
+        {
+          "q": "La ragazza con ___ lavoro è molto simpatica.",
+          "opts": [
+            "cui",
+            "che",
+            "quale"
+          ]
+        },
+        {
+          "q": "Il libro ___ ti ho parlato è finito.",
+          "opts": [
+            "di cui",
+            "che",
+            "il quale"
+          ]
+        },
+        {
+          "q": "Hai dato il regalo a Luca? — Sì, ___ ho dato ieri.",
+          "opts": [
+            "gliel'",
+            "glielo",
+            "lo gli"
+          ]
+        },
+        {
+          "q": "Mi presti la macchina? — Sì, ___ presto volentieri.",
+          "opts": [
+            "te la",
+            "ti la",
+            "la ti"
+          ]
+        },
+        {
+          "q": "La casa ___ costruita nel 1900.",
+          "opts": [
+            "è stata",
+            "ha stato",
+            "è stato"
+          ]
+        },
+        {
+          "q": "Questo modulo ___ compilato in stampatello.",
+          "opts": [
+            "va",
+            "viene da",
+            "sta"
+          ]
+        },
+        {
+          "q": "___ ogni giorno, ho imparato l'italiano in un anno.",
+          "opts": [
+            "Studiando",
+            "Studiato",
+            "Studiare"
+          ]
+        },
+        {
+          "q": "Ieri ___ quando mi hai chiamato.",
+          "opts": [
+            "stavo cucinando",
+            "sto cucinando",
+            "cucinerò"
+          ]
+        },
+        {
+          "q": "Prima di ___, chiudi la finestra.",
+          "opts": [
+            "uscire",
+            "uscendo",
+            "uscito"
+          ]
+        },
+        {
+          "q": "Mi sono iscritto al corso ___ trovare lavoro.",
+          "opts": [
+            "per",
+            "di",
+            "da"
+          ]
+        },
+        {
+          "q": "Non ce la ___ più: sono troppo stanco!",
+          "opts": [
+            "faccio",
+            "metto",
+            "vuole"
+          ]
+        },
+        {
+          "q": "Per arrivare a Roma ___ tre ore.",
+          "opts": [
+            "ci vogliono",
+            "ci vuole",
+            "ci sono voluto"
+          ]
+        },
+        {
+          "q": "Il film era noioso; ___, siamo rimasti fino alla fine.",
+          "opts": [
+            "eppure",
+            "perciò",
+            "infatti"
+          ]
+        },
+        {
+          "q": "Come chiedere educatamente un'opinione?",
+          "opts": [
+            "Che ne pensi?",
+            "Che ne fai?",
+            "Che pensi di no?"
+          ]
+        }
+      ],
+      "reading": {
+        "title": "Il paese che rinasce",
+        "text": "Fino a dieci anni fa Sambuco, un piccolo paese dell'Appennino, stava morendo. I giovani se n'erano andati in città per cercare lavoro, la scuola era stata chiusa e nelle strade si vedevano soltanto anziani. Il sindaco aveva provato di tutto, ma senza risultati.\nPoi è arrivata un'idea semplice: vendere le case abbandonate a un euro, a condizione che i nuovi proprietari le ristrutturassero entro tre anni. La notizia è stata pubblicata da un giornale americano e in pochi giorni il comune ha ricevuto più di cinquemila email da tutto il mondo.\nOggi a Sambuco vivono famiglie arrivate dalla Germania, dal Brasile e dal Giappone. Alcuni lavorano a distanza grazie a internet, altri hanno aperto un bar, un laboratorio di ceramica e un piccolo albergo. La scuola è stata riaperta l'anno scorso, con quindici bambini di sei nazionalità diverse.\nNon tutti però sono contenti. «I prezzi delle case sono saliti e i nostri figli non possono più permettersele», dice un abitante. Il sindaco risponde che, se il paese non avesse cambiato, oggi non esisterebbe più.",
+        "questions": [
+          {
+            "q": "Почему Самбуко «умирал»?",
+            "opts": [
+              "Молодёжь уехала в города, школу закрыли",
+              "Было землетрясение",
+              "Туристов стало слишком много"
+            ]
+          },
+          {
+            "q": "На каком условии продавали дома за евро?",
+            "opts": [
+              "Отремонтировать их за три года",
+              "Жить в них круглый год",
+              "Открыть там магазин"
+            ]
+          },
+          {
+            "q": "Как о проекте узнали в мире?",
+            "opts": [
+              "Из статьи в американской газете",
+              "Из телепередачи",
+              "От туристов"
+            ]
+          },
+          {
+            "q": "Что изменилось в прошлом году?",
+            "opts": [
+              "Снова открылась школа",
+              "Закрылся бар",
+              "Сменился мэр"
+            ]
+          },
+          {
+            "q": "Чем недовольны некоторые жители?",
+            "opts": [
+              "Дома подорожали для их детей",
+              "Шумом от туристов",
+              "Новыми законами"
+            ]
+          }
+        ]
+      },
+      "listening": {
+        "title": "Рассказ о новой работе",
+        "intro": "Кьяра рассказывает подруге о своей новой работе. Можно прослушать до 3 раз.",
+        "text": "Allora, ti racconto! Fino a marzo lavoravo in un'agenzia di pubblicità a Milano: lo stipendio era buono, ma facevo straordinari tutte le sere e non avevo mai tempo per me. Poi un'amica mi ha detto che una cooperativa di Bologna cercava qualcuno che parlasse inglese e tedesco per occuparsi del turismo sostenibile. Ho mandato il curriculum quasi per gioco, e dopo due colloqui mi hanno presa! Adesso guadagno un po' meno, è vero, ma lavoro da casa tre giorni a settimana e organizzo viaggi in bicicletta sulle colline. La cosa più bella? I miei colleghi: sono giovani, pieni di idee, e nessuno ti guarda male se esci alle sei. Se me l'avessero detto due anni fa, non ci avrei creduto. Il prossimo mese, tra l'altro, accompagnerò il primo gruppo di turisti giapponesi!",
+        "questions": [
+          {
+            "q": "Что не нравилось Кьяре на старой работе?",
+            "opts": [
+              "Постоянные переработки",
+              "Маленькая зарплата",
+              "Строгий начальник"
+            ]
+          },
+          {
+            "q": "Кого искала кооперативная компания?",
+            "opts": [
+              "Человека, говорящего по-английски и по-немецки",
+              "Дизайнера",
+              "Водителя"
+            ]
+          },
+          {
+            "q": "Сколько дней Кьяра работает из дома?",
+            "opts": [
+              "Три дня в неделю",
+              "Каждый день",
+              "Ни одного"
+            ]
+          },
+          {
+            "q": "Что Кьяре нравится больше всего?",
+            "opts": [
+              "Коллеги",
+              "Зарплата",
+              "Офис"
+            ]
+          },
+          {
+            "q": "Что будет в следующем месяце?",
+            "opts": [
+              "Она проведёт первую группу японских туристов",
+              "Она переедет в Милан",
+              "Она уволится"
+            ]
+          }
+        ]
+      },
+      "writing": {
+        "task": "Напиши статью для блога (или письмо другу) на тему «Город или деревня: где лучше жить?». Выскажи своё мнение, приведи аргументы за и против и расскажи, где бы ты жил, если бы мог выбирать.",
+        "plan": [
+          "Вступление: о чём спор",
+          "Плюсы жизни в городе",
+          "Плюсы жизни в деревне",
+          "Твоё мнение (penso che + congiuntivo)",
+          "Где бы ты жил, если бы мог (se + congiuntivo + condizionale)"
+        ],
+        "words": [
+          120,
+          200
+        ],
+        "check": [
+          {
+            "label": "Мнение с congiuntivo: penso che sia…",
+            "any": [
+              "penso che",
+              "credo che",
+              "mi sembra che",
+              "secondo me"
+            ]
+          },
+          {
+            "label": "Congiuntivo: sia, abbia, possa, siano…",
+            "any": [
+              "sia",
+              "siano",
+              "abbia",
+              "abbiano",
+              "possa",
+              "possano",
+              "fosse",
+              "avessi"
+            ]
+          },
+          {
+            "label": "Период с se: se potessi, se avessi…",
+            "any": [
+              "se potessi",
+              "se avessi",
+              "se fossi",
+              "se vivessi"
+            ]
+          },
+          {
+            "label": "Condizionale: vivrei, sceglierei, andrei…",
+            "any": [
+              "vivrei",
+              "sceglierei",
+              "andrei",
+              "preferirei",
+              "comprerei",
+              "sarebbe",
+              "vorrei"
+            ]
+          },
+          {
+            "label": "Связки: inoltre, però, invece, quindi",
+            "any": [
+              "inoltre",
+              "pero",
+              "invece",
+              "quindi",
+              "eppure",
+              "percio",
+              "comunque"
+            ]
+          }
+        ]
+      },
+      "oral": [
+        {
+          "q": "Che cosa pensi del lavoro da casa? Ci sono più vantaggi o svantaggi?",
+          "ru": "Что ты думаешь об удалённой работе? Больше плюсов или минусов?"
+        },
+        {
+          "q": "Che cosa faresti se potessi vivere un anno in un altro paese?",
+          "ru": "Что бы ты делал, если бы мог прожить год в другой стране?"
+        },
+        {
+          "q": "Raccontami un momento della tua vita che ti ha cambiato.",
+          "ru": "Расскажи о моменте в жизни, который тебя изменил."
+        },
+        {
+          "q": "Che cosa fai tu per l'ambiente? Secondo te, basta?",
+          "ru": "Что ты делаешь для экологии? По-твоему, этого достаточно?"
+        },
+        {
+          "q": "Come ti informi sulle notizie? Ti fidi dei social?",
+          "ru": "Как ты узнаёшь новости? Ты доверяешь соцсетям?"
+        }
+      ]
     }
   ]
 }
