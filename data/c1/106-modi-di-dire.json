@@ -1,0 +1,63 @@
+{
+  "id": "c1/106-modi-di-dire",
+  "title": "Идиомы и словообразование",
+  "titleIt": "Modi di dire e parole",
+  "emoji": "🧩",
+  "talk": {"role": "Нонна Пина, бабушка твоего друга из Неаполя", "scene": "Ты в гостях, и она рассыпает поговорки — ты пытаешься их понять.", "tasks": ["спроси, что значит выражение: Cosa vuol dire «in bocca al lupo»?", "используй слова с приставками: scontento, rifare, disfare, impossibile", "расскажи о похожих поговорках в русском"]},
+  "grammar": {
+    "title": "Scontento, rifare, disfare — приставки меняют смысл",
+    "text": [
+      "Ri- значит «снова»: fare → rifare (переделать), leggere → rileggere, aprire → riaprire. S- и dis- обычно значат «противоположное» или «отмену»: contento → scontento, piacere → dispiacere, fare → disfare (распаковать, разобрать), cucire → scucire, onesto → disonesto.",
+      "In- значит «не»: possibile → impossibile, utile → inutile, credibile → incredibile. Перед p, b, m — im-, перед l — il-, перед r — ir-: impaziente, illegale, irregolare, irresponsabile.",
+      "Пре- и над-: pre- (заранее): prevedere, prenotare; sovra- / sopra- (сверх): sovraffollato, sopravvalutare; sotto- (под-, недо-): sottovalutare (недооценивать). Зная приставки, ты понимаешь сотни новых слов без словаря."
+    ],
+    "table": {
+      "head": ["Приставка", "Значение", "Примеры"],
+      "rows": [
+        ["ri-", "снова", "rifare, rileggere, ripartire"],
+        ["s-, dis-", "противоположное, отмена", "scontento, disfare, disonesto"],
+        ["in- / im- / il- / ir-", "не-", "inutile, impossibile, illegale, irregolare"],
+        ["pre-", "заранее", "prevedere, preavviso"],
+        ["sovra- / sotto-", "пере- / недо-", "sopravvalutare, sottovalutare"]
+      ]
+    },
+    "drills": [
+      {"q": "Il compito è pieno di errori: devi ___.", "a": "rifarlo", "opts": ["rifarlo", "sfarlo", "disfarlo", "prefarlo"], "ru": "В задании полно ошибок — его надо переделать.", "hint": "снова"},
+      {"q": "Questa legge non è legale, è ___.", "a": "illegale", "opts": ["illegale", "inlegale", "dislegale", "slegale"], "ru": "Этот закон не законный, он незаконный.", "hint": "in- перед l"},
+      {"q": "Appena arrivato in albergo, ho ___ la valigia.", "a": "disfatto", "opts": ["disfatto", "rifatto", "sfatto", "prefatto"], "ru": "Едва приехав в гостиницу, я распаковал чемодан.", "hint": "отмена «сложить»"},
+      {"q": "Non è contento, anzi è molto ___.", "a": "scontento", "opts": ["scontento", "incontento", "discontento", "ricontento"], "ru": "Он не доволен, наоборот, очень недоволен.", "hint": "s-"},
+      {"q": "Non ___ il tuo avversario: è più forte di quanto sembri.", "a": "sottovalutare", "opts": ["sottovalutare", "sopravvalutare", "rivalutare", "prevalutare"], "ru": "Не недооценивай соперника: он сильнее, чем кажется.", "hint": "недо-"},
+      {"q": "È un ragazzo ___: non pensa mai alle conseguenze.", "a": "irresponsabile", "opts": ["irresponsabile", "inresponsabile", "disresponsabile", "sresponsabile"], "ru": "Он безответственный парень: никогда не думает о последствиях.", "hint": "in- перед r"}
+    ]
+  },
+  "words": [
+    {"it": "in bocca al lupo", "ru": "ни пуха ни пера", "ex": "In bocca al lupo per l'esame! — Crepi!", "exRu": "Ни пуха ни пера на экзамене! — К чёрту!"},
+    {"it": "costare un occhio della testa", "ru": "стоить целое состояние", "ex": "Quella macchina costa un occhio della testa.", "exRu": "Эта машина стоит целое состояние."},
+    {"it": "avere le mani bucate", "ru": "быть транжирой", "ex": "Mio fratello ha le mani bucate.", "exRu": "Мой брат — транжира."},
+    {"it": "essere al verde", "ru": "быть на мели", "ex": "A fine mese sono sempre al verde.", "exRu": "В конце месяца я всегда на мели."},
+    {"it": "prendere due piccioni con una fava", "ru": "убить двух зайцев", "ex": "Così prendiamo due piccioni con una fava.", "exRu": "Так мы убьём двух зайцев."},
+    {"it": "non vedere l'ora", "ru": "не дождаться", "ex": "Non vedo l'ora di partire.", "exRu": "Не могу дождаться отъезда."},
+    {"it": "avere un diavolo per capello", "ru": "быть в ярости", "ex": "Oggi il capo ha un diavolo per capello.", "exRu": "Сегодня начальник в ярости."},
+    {"it": "fare orecchie da mercante", "ru": "пропускать мимо ушей", "ex": "Gli ho chiesto i soldi, ma fa orecchie da mercante.", "exRu": "Я попросил у него деньги, но он пропускает мимо ушей."},
+    {"it": "essere una buona forchetta", "ru": "любить поесть", "ex": "Mio zio è una buona forchetta.", "exRu": "Мой дядя любит поесть."},
+    {"it": "acqua in bocca", "ru": "молчок, никому ни слова", "ex": "Acqua in bocca, è un segreto!", "exRu": "Никому ни слова, это секрет!"},
+    {"it": "tagliare la corda", "ru": "смыться", "ex": "Quando è arrivato il capo, ho tagliato la corda.", "exRu": "Когда пришёл начальник, я смылся."},
+    {"it": "non avere peli sulla lingua", "ru": "говорить без обиняков", "ex": "La nonna non ha peli sulla lingua.", "exRu": "Бабушка говорит прямо, без обиняков."},
+    {"it": "piovere a catinelle", "ru": "лить как из ведра", "ex": "Piove a catinelle da stamattina.", "exRu": "С утра льёт как из ведра."},
+    {"it": "essere al settimo cielo", "ru": "быть на седьмом небе", "ex": "Dopo la notizia ero al settimo cielo.", "exRu": "После этой новости я был на седьмом небе."},
+    {"it": "rompere il ghiaccio", "ru": "растопить лёд", "ex": "Una battuta ha rotto il ghiaccio.", "exRu": "Шутка растопила лёд."},
+    {"it": "fare il passo più lungo della gamba", "ru": "замахнуться не по силам", "ex": "Non fare il passo più lungo della gamba.", "exRu": "Не замахивайся на то, что не потянешь."},
+    {"it": "chi dorme non piglia pesci", "ru": "кто рано встаёт, тому бог подаёт", "ex": "Alzati, chi dorme non piglia pesci!", "exRu": "Вставай, кто спит, тот рыбы не поймает!"},
+    {"it": "rifare", "ru": "переделать", "ex": "Devo rifare tutto da capo.", "exRu": "Мне надо всё переделать с начала."},
+    {"it": "rileggere", "ru": "перечитать", "ex": "Rileggi la mail prima di inviarla.", "exRu": "Перечитай письмо перед отправкой."},
+    {"it": "disfare", "ru": "распаковать, разобрать", "ex": "Non ho ancora disfatto le valigie.", "exRu": "Я ещё не распаковал чемоданы."},
+    {"it": "scontento", "ru": "недовольный", "ex": "I clienti sono scontenti.", "exRu": "Клиенты недовольны."},
+    {"it": "disonesto", "ru": "нечестный", "ex": "È un commerciante disonesto.", "exRu": "Это нечестный торговец."},
+    {"it": "inutile", "ru": "бесполезный", "ex": "È inutile insistere.", "exRu": "Бесполезно настаивать."},
+    {"it": "illegale", "ru": "незаконный", "ex": "Parcheggiare qui è illegale.", "exRu": "Парковаться здесь незаконно."},
+    {"it": "irregolare", "ru": "неправильный, нерегулярный", "ex": "«Andare» è un verbo irregolare.", "exRu": "«Andare» — неправильный глагол."},
+    {"it": "irresponsabile", "ru": "безответственный", "ex": "È stato un gesto irresponsabile.", "exRu": "Это был безответственный поступок."},
+    {"it": "prevedere", "ru": "предвидеть, предусматривать", "ex": "Nessuno poteva prevederlo.", "exRu": "Никто не мог это предвидеть."},
+    {"it": "sottovalutare", "ru": "недооценивать", "ex": "Non sottovalutare il problema.", "exRu": "Не недооценивай проблему."}
+  ]
+}

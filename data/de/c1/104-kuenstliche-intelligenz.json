@@ -1,0 +1,63 @@
+{
+  "id": "c1/104-kuenstliche-intelligenz",
+  "title": "Искусственный интеллект и этика",
+  "titleDe": "Künstliche Intelligenz und Ethik",
+  "emoji": "🤖",
+  "talk": {"role": "Mia, программистка из стартапа в Берлине", "scene": "Вы спорите на конференции: можно ли доверять искусственному интеллекту?", "tasks": ["назови задачи, которые надо решить: die zu klärenden Fragen, die zu lösenden Probleme", "скажи, что нужно сделать: Das Problem ist schnell zu lösen / nicht zu unterschätzen", "обсудите, какие профессии изменятся и что делать государству"]},
+  "grammar": {
+    "title": "Die zu lösende Aufgabe — причастие с zu",
+    "text": [
+      "В официальном и научном языке есть особое определение: zu + Partizip I (смысл: «которое нужно / можно сделать»). Die Aufgabe muss gelöst werden → die zu lösende Aufgabe (задача, которую нужно решить). Die Fragen müssen geklärt werden → die zu klärenden Fragen.",
+      "Оно склоняется как обычное прилагательное и стоит между артиклем и существительным: ein nicht zu unterschätzendes Risiko (риск, который нельзя недооценивать), mit den zu erwartenden Folgen (с ожидаемыми последствиями).",
+      "Это сжатая форма конструкции sein + zu + инфинитив (тема B2): Das Risiko ist nicht zu unterschätzen → ein nicht zu unterschätzendes Risiko. У отделяемых глаголов zu стоит внутри: einhalten → die einzuhaltenden Regeln."
+    ],
+    "table": {
+      "head": ["Полная фраза", "Сжатая форма", "Перевод"],
+      "rows": [
+        ["Die Aufgabe ist zu lösen.", "die zu lösende Aufgabe", "задача, которую нужно решить"],
+        ["Die Fragen sind zu klären.", "die zu klärenden Fragen", "вопросы, которые нужно прояснить"],
+        ["Das Risiko ist nicht zu unterschätzen.", "ein nicht zu unterschätzendes Risiko", "риск, который нельзя недооценивать"],
+        ["Die Regeln sind einzuhalten.", "die einzuhaltenden Regeln", "правила, которые нужно соблюдать"],
+        ["Die Folgen sind zu erwarten.", "die zu erwartenden Folgen", "ожидаемые последствия"]
+      ]
+    },
+    "drills": [
+      {"q": "Das ist die zu ___ Aufgabe.", "a": "lösende", "opts": ["lösende", "lösen", "gelöste", "lösenden"], "ru": "Это задача, которую нужно решить.", "hint": "die … Aufgabe (Nom.)"},
+      {"q": "Wir sprechen über die zu ___ Fragen.", "a": "klärenden", "opts": ["klärenden", "klärende", "klären", "geklärten"], "ru": "Мы говорим о вопросах, которые нужно прояснить.", "hint": "мн. ч. после die"},
+      {"q": "Das ist ein nicht zu ___ Risiko.", "a": "unterschätzendes", "opts": ["unterschätzendes", "unterschätzende", "unterschätzen", "unterschätztes"], "ru": "Это риск, который нельзя недооценивать.", "hint": "ein … Risiko (средний род)"},
+      {"q": "Bitte beachten Sie die ___ Regeln.", "a": "einzuhaltenden", "opts": ["einzuhaltenden", "zu einhaltenden", "einhaltenden", "eingehaltenen"], "ru": "Пожалуйста, учитывайте правила, которые нужно соблюдать.", "hint": "zu внутри отделяемого глагола"},
+      {"q": "Mit den zu ___ Folgen haben wir nicht gerechnet.", "a": "erwartenden", "opts": ["erwartenden", "erwartende", "erwarten", "erwarteten"], "ru": "Ожидаемых последствий мы не учли.", "hint": "Dativ мн. ч."},
+      {"q": "Das Problem ist leicht zu ___.", "a": "lösen", "opts": ["lösen", "lösende", "gelöst", "löst"], "ru": "Проблему легко решить.", "hint": "sein + zu + инфинитив"}
+    ]
+  },
+  "words": [
+    {"de": "das neuronale Netz", "ru": "нейросеть", "ex": "Das neuronale Netz erkennt Gesichter.", "exRu": "Нейросеть распознаёт лица."},
+    {"de": "die Ethik", "ru": "этика", "ex": "Ethik muss die Technik leiten.", "exRu": "Этика должна направлять технику."},
+    {"de": "ethisch vertretbar", "ru": "этически допустимый", "ex": "Ist das ethisch vertretbar?", "exRu": "Это этически допустимо?"},
+    {"de": "die Transparenz", "ru": "прозрачность", "ex": "Wir fordern mehr Transparenz.", "exRu": "Мы требуем больше прозрачности."},
+    {"de": "die Überwachung", "ru": "слежка, наблюдение", "ex": "Massenüberwachung ist gefährlich.", "exRu": "Массовая слежка опасна."},
+    {"de": "die Gesichtserkennung", "ru": "распознавание лиц", "ex": "Gesichtserkennung ist hier verboten.", "exRu": "Распознавание лиц здесь запрещено."},
+    {"de": "die Regulierung", "ru": "регулирование", "ex": "Die EU hat eine Regulierung beschlossen.", "exRu": "ЕС принял регулирование."},
+    {"de": "regulieren", "ru": "регулировать", "ex": "Man muss KI regulieren.", "exRu": "ИИ нужно регулировать."},
+    {"de": "der Mensch", "ru": "человек", "ex": "Die letzte Entscheidung trifft der Mensch.", "exRu": "Окончательное решение принимает человек."},
+    {"de": "das Bewusstsein", "ru": "сознание", "ex": "Kann eine Maschine Bewusstsein haben?", "exRu": "Может ли машина обладать сознанием?"},
+    {"de": "halluzinieren", "ru": "галлюцинировать (об ИИ)", "ex": "Das Modell halluziniert manchmal.", "exRu": "Модель иногда выдумывает."},
+    {"de": "die Umschulung", "ru": "переобучение", "ex": "Umschulung ist für viele notwendig.", "exRu": "Многим необходимо переобучение."},
+    {"de": "die Rechenleistung", "ru": "вычислительная мощность", "ex": "Man braucht enorme Rechenleistung.", "exRu": "Нужна огромная вычислительная мощность."},
+    {"de": "das Dilemma", "ru": "дилемма", "ex": "Das ist ein ethisches Dilemma.", "exRu": "Это этическая дилемма."},
+    {"de": "unberechenbar", "ru": "непредсказуемый", "ex": "Das System ist unberechenbar.", "exRu": "Система непредсказуема."},
+    {"de": "erzeugen", "ru": "создавать, генерировать", "ex": "Das Programm erzeugt Bilder.", "exRu": "Программа создаёт изображения."},
+    {"de": "der Prompt", "ru": "запрос (к ИИ)", "ex": "Schreib einen genaueren Prompt.", "exRu": "Напиши запрос поточнее."},
+    {"de": "der Sprachassistent", "ru": "голосовой помощник", "ex": "Der Sprachassistent bestellt Pizza.", "exRu": "Голосовой помощник заказывает пиццу."},
+    {"de": "das Sprachmodell", "ru": "языковая модель", "ex": "Das Sprachmodell schreibt Texte.", "exRu": "Языковая модель пишет тексты."},
+    {"de": "der Arbeitsplatz", "ru": "рабочее место", "ex": "Wie viele Arbeitsplätze fallen weg?", "exRu": "Сколько рабочих мест исчезнет?"},
+    {"de": "die Maschine", "ru": "машина, механизм", "ex": "Kann eine Maschine denken?", "exRu": "Может ли машина думать?"},
+    {"de": "die Privatsphäre", "ru": "частная жизнь", "ex": "Die Privatsphäre der Nutzer ist in Gefahr.", "exRu": "Частная жизнь пользователей под угрозой."},
+    {"de": "der Quellcode", "ru": "исходный код", "ex": "Der Quellcode ist offen.", "exRu": "Исходный код открыт."},
+    {"de": "der Hacker", "ru": "хакер", "ex": "Ein Hacker hat die Daten gestohlen.", "exRu": "Хакер украл данные."},
+    {"de": "die Vorhersage", "ru": "прогноз", "ex": "Die KI macht Vorhersagen zum Verkehr.", "exRu": "ИИ делает прогнозы о движении."},
+    {"de": "die Kreativität", "ru": "творчество, креативность", "ex": "Kann eine Maschine Kreativität haben?", "exRu": "Может ли машина быть творческой?"},
+    {"de": "die Superintelligenz", "ru": "сверхинтеллект", "ex": "Manche fürchten eine Superintelligenz.", "exRu": "Некоторые боятся сверхинтеллекта."},
+    {"de": "die Schnittstelle", "ru": "интерфейс", "ex": "Die Schnittstelle ist einfach.", "exRu": "Интерфейс простой."}
+  ]
+}

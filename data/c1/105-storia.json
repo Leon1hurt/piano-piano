@@ -1,0 +1,63 @@
+{
+  "id": "c1/105-storia",
+  "title": "История",
+  "titleIt": "La storia",
+  "emoji": "🏰",
+  "talk": {"role": "Синьор Галли, гид по историческому центру Рима", "scene": "Ты на экскурсии и задаёшь вопросы об истории Италии.", "tasks": ["расскажи о событии в настоящем историческом: Nel 1861 nasce il Regno d'Italia", "спроси о причинах и последствиях: Perché crollò l'impero?", "сравни историю Италии и твоей страны"]},
+  "grammar": {
+    "title": "Nel 1861 nasce l'Italia — настоящее время в рассказе об истории",
+    "text": [
+      "В учебниках, документальных фильмах и на экскурсиях о прошлом часто говорят в настоящем времени (presente storico): Nel 1861 nasce il Regno d'Italia. Garibaldi sbarca in Sicilia con mille uomini. Это делает рассказ живым, как будто события происходят сейчас.",
+      "Если рассказ ведётся в presente, то более раннее действие — в passato prossimo, а будущее «из прошлого» — в futuro: Nel 1946 gli italiani votano: la monarchia, che ha sostenuto il fascismo, perde. L'Italia diventerà una delle grandi economie d'Europa.",
+      "Не смешивай в одном абзаце presente storico и passato remoto: выбери одно время для основной линии рассказа. Полезные выражения: nel corso del secolo (в течение века), all'epoca (в то время), da quel momento in poi (с того момента)."
+    ],
+    "table": {
+      "head": ["Роль в рассказе", "Время", "Пример"],
+      "rows": [
+        ["основное событие", "presente", "Nel 1492 Colombo arriva in America."],
+        ["то, что было раньше", "passato prossimo", "…dopo che ha convinto i re di Spagna."],
+        ["то, что будет потом", "futuro", "Il viaggio cambierà il mondo."],
+        ["фон, описание", "presente", "L'Europa è divisa."],
+        ["в книге (вариант)", "passato remoto", "Colombo arrivò in America."]
+      ]
+    },
+    "drills": [
+      {"q": "Nel 1861 ___ il Regno d'Italia.", "a": "nasce", "opts": ["nasce", "nascerà", "nasceva", "è nato"], "ru": "В 1861 году рождается Итальянское королевство.", "hint": "presente storico"},
+      {"q": "Nel 1860 Garibaldi ___ in Sicilia con mille uomini.", "a": "sbarca", "opts": ["sbarca", "sbarcherà", "sbarcava", "sbarcasse"], "ru": "В 1860 году Гарибальди высаживается на Сицилии с тысячей человек.", "hint": "основное событие"},
+      {"q": "Il viaggio di Colombo ___ il mondo per sempre.", "a": "cambierà", "opts": ["cambierà", "cambia", "ha cambiato", "cambiava"], "ru": "Путешествие Колумба навсегда изменит мир.", "hint": "будущее из прошлого"},
+      {"q": "Nel 1946 la monarchia, che ___ il fascismo, perde il referendum.", "a": "ha sostenuto", "opts": ["ha sostenuto", "sosterrà", "sostiene", "sostenga"], "ru": "В 1946 году монархия, которая поддерживала фашизм, проигрывает референдум.", "hint": "то, что было раньше"},
+      {"q": "All'___ l'Italia era divisa in molti stati.", "a": "epoca", "opts": ["epoca", "età", "ora", "tempo"], "ru": "В то время Италия была разделена на много государств.", "hint": "в то время"},
+      {"q": "Da quel momento in ___ niente fu più come prima.", "a": "poi", "opts": ["poi", "dopo", "avanti", "più"], "ru": "С того момента ничто не было как прежде.", "hint": "da quel momento in …"}
+    ]
+  },
+  "words": [
+    {"it": "lo storico", "ru": "историк", "ex": "Lo storico ha studiato i documenti.", "exRu": "Историк изучил документы."},
+    {"it": "l'impero", "ru": "империя", "ex": "L'Impero romano durò secoli.", "exRu": "Римская империя просуществовала века."},
+    {"it": "l'imperatore", "ru": "император", "ex": "L'imperatore Augusto governò quarant'anni.", "exRu": "Император Август правил сорок лет."},
+    {"it": "il regno", "ru": "королевство", "ex": "Il Regno di Napoli era molto ricco.", "exRu": "Неаполитанское королевство было очень богатым."},
+    {"it": "la repubblica", "ru": "республика", "ex": "L'Italia è una repubblica dal 1946.", "exRu": "Италия — республика с 1946 года."},
+    {"it": "la monarchia", "ru": "монархия", "ex": "La monarchia fu abolita.", "exRu": "Монархию упразднили."},
+    {"it": "l'unità", "ru": "объединение, единство", "ex": "L'Unità d'Italia è del 1861.", "exRu": "Объединение Италии произошло в 1861 году."},
+    {"it": "il Risorgimento", "ru": "Рисорджименто", "ex": "Garibaldi è l'eroe del Risorgimento.", "exRu": "Гарибальди — герой Рисорджименто."},
+    {"it": "il Medioevo", "ru": "Средневековье", "ex": "Nel Medioevo le città erano piccole.", "exRu": "В Средние века города были маленькими."},
+    {"it": "l'antichità", "ru": "античность", "ex": "Studio la storia dell'antichità.", "exRu": "Я изучаю историю античности."},
+    {"it": "la guerra mondiale", "ru": "мировая война", "ex": "La seconda guerra mondiale finì nel 1945.", "exRu": "Вторая мировая война закончилась в 1945 году."},
+    {"it": "la Resistenza", "ru": "Движение сопротивления", "ex": "Il nonno ha fatto la Resistenza.", "exRu": "Дедушка был в Сопротивлении."},
+    {"it": "il fascismo", "ru": "фашизм", "ex": "Il fascismo durò vent'anni.", "exRu": "Фашизм продержался двадцать лет."},
+    {"it": "la dittatura", "ru": "диктатура", "ex": "La dittatura limitava ogni libertà.", "exRu": "Диктатура ограничивала все свободы."},
+    {"it": "il dittatore", "ru": "диктатор", "ex": "Il dittatore fu deposto.", "exRu": "Диктатора свергли."},
+    {"it": "la liberazione", "ru": "освобождение", "ex": "Il 25 aprile si festeggia la Liberazione.", "exRu": "25 апреля празднуют Освобождение."},
+    {"it": "la rivoluzione", "ru": "революция", "ex": "La rivoluzione cambiò tutto.", "exRu": "Революция всё изменила."},
+    {"it": "la battaglia", "ru": "битва", "ex": "La battaglia durò tre giorni.", "exRu": "Битва длилась три дня."},
+    {"it": "la conquista", "ru": "завоевание", "ex": "La conquista della Gallia fu opera di Cesare.", "exRu": "Завоевание Галлии — дело Цезаря."},
+    {"it": "conquistare", "ru": "завоёвывать", "ex": "I Romani conquistarono il Mediterraneo.", "exRu": "Римляне завоевали Средиземноморье."},
+    {"it": "l'alleanza", "ru": "союз, альянс", "ex": "L'alleanza durò poco.", "exRu": "Союз продержался недолго."},
+    {"it": "la colonia", "ru": "колония", "ex": "L'Italia ebbe colonie in Africa.", "exRu": "У Италии были колонии в Африке."},
+    {"it": "il boom economico", "ru": "экономический бум", "ex": "Il boom economico arrivò negli anni Sessanta.", "exRu": "Экономический бум пришёл в шестидесятые."},
+    {"it": "il secolo", "ru": "век", "ex": "Nel corso del secolo tutto cambiò.", "exRu": "В течение века всё изменилось."},
+    {"it": "la fonte storica", "ru": "исторический источник", "ex": "La lettera è un'importante fonte storica.", "exRu": "Письмо — важный исторический источник."},
+    {"it": "l'archivio", "ru": "архив", "ex": "Ho passato mesi in archivio.", "exRu": "Я провёл месяцы в архиве."},
+    {"it": "la svolta storica", "ru": "исторический поворот", "ex": "Il 1989 fu una svolta storica.", "exRu": "1989 год стал историческим поворотом."},
+    {"it": "l'eredità", "ru": "наследие", "ex": "L'eredità di Roma è ovunque.", "exRu": "Наследие Рима повсюду."}
+  ]
+}

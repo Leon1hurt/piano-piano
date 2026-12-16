@@ -1,0 +1,63 @@
+{
+  "id": "c1/103-buerokratie",
+  "title": "Бюрократия и право",
+  "titleDe": "Bürokratie und Recht",
+  "emoji": "🗂️",
+  "talk": {"role": "Herr Lehmann, сотрудник ведомства по делам иностранцев (Ausländerbehörde) в Кёльне", "scene": "Ты пришёл продлить вид на жительство, но тебе не хватает одного документа.", "tasks": ["объясни, почему документа нет: Da das Bürgeramt noch nicht geantwortet hat…", "уточни, какие документы нужны и в какие сроки", "вежливо настаивай на своём: zumal ich die Gebühr schon bezahlt habe"]},
+  "grammar": {
+    "title": "Da, zumal, nämlich, infolge — причина в официальной речи",
+    "text": [
+      "Weil — самое обычное «потому что». В официальных письмах часто используют da (так как): Da die Frist abgelaufen ist, wird der Antrag abgelehnt. Da-предложение обычно стоит в начале и сообщает уже известную причину. Глагол — в конце.",
+      "Zumal значит «тем более что» — добавляет ещё одну, особенно весомую причину: Ich verstehe das Problem nicht, zumal ich schon bezahlt habe. Nämlich — «дело в том, что», стоит после глагола в главном предложении: Ich kann nicht kommen, ich habe nämlich einen Termin.",
+      "Причину можно выразить и предлогом с Genitiv: aufgrund, infolge (вследствие), wegen: Infolge des Streiks bleiben die Ämter geschlossen. Mangels (за неимением): Mangels Beweisen wurde er freigesprochen."
+    ],
+    "table": {
+      "head": ["Слово", "Порядок слов", "Пример"],
+      "rows": [
+        ["da", "глагол в конце, обычно в начале фразы", "Da es spät war, ging ich."],
+        ["zumal", "глагол в конце", "…, zumal ich bezahlt habe."],
+        ["nämlich", "после глагола, не в начале", "Ich habe nämlich keine Zeit."],
+        ["infolge + Gen.", "предлог", "Infolge des Streiks…"],
+        ["mangels + Gen.", "за неимением", "Mangels Beweisen…"]
+      ]
+    },
+    "drills": [
+      {"q": "___ die Frist abgelaufen ist, wird der Antrag abgelehnt.", "a": "Da", "opts": ["Da", "Denn", "Nämlich", "Zumal"], "ru": "Так как срок истёк, заявление отклоняется.", "hint": "в начале, глагол в конце"},
+      {"q": "Ich verstehe das nicht, ___ ich schon alles bezahlt habe.", "a": "zumal", "opts": ["zumal", "nämlich", "denn", "infolge"], "ru": "Не понимаю, тем более что я уже всё оплатил.", "hint": "тем более что"},
+      {"q": "Ich kann morgen nicht kommen, ich habe ___ einen Termin beim Amt.", "a": "nämlich", "opts": ["nämlich", "zumal", "da", "weil"], "ru": "Я не смогу прийти завтра — дело в том, что у меня приём в ведомстве.", "hint": "после глагола"},
+      {"q": "___ des Streiks bleiben die Ämter heute geschlossen.", "a": "Infolge", "opts": ["Infolge", "Da", "Zumal", "Weil"], "ru": "Вследствие забастовки учреждения сегодня закрыты.", "hint": "+ Genitiv"},
+      {"q": "___ Beweisen wurde der Angeklagte freigesprochen.", "a": "Mangels", "opts": ["Mangels", "Infolge", "Trotz", "Statt"], "ru": "За отсутствием доказательств обвиняемого оправдали.", "hint": "за неимением"},
+      {"q": "Da ich krank ___, konnte ich den Termin nicht wahrnehmen.", "a": "war", "opts": ["war", "bin gewesen", "wäre", "werde"], "ru": "Так как я был болен, я не смог прийти на приём.", "hint": "глагол в конце"}
+    ]
+  },
+  "words": [
+    {"de": "bürokratisch", "ru": "бюрократический", "ex": "Das ist ein rein bürokratisches Problem.", "exRu": "Это чисто бюрократическая проблема."},
+    {"de": "die Behörde", "ru": "ведомство", "ex": "Welche Behörde ist zuständig?", "exRu": "Какое ведомство за это отвечает?"},
+    {"de": "die Meldebescheinigung", "ru": "справка о регистрации", "ex": "Bringen Sie die Meldebescheinigung mit.", "exRu": "Принесите справку о регистрации."},
+    {"de": "sich anmelden", "ru": "регистрироваться (по месту жительства)", "ex": "Ich habe mich in Köln angemeldet.", "exRu": "Я зарегистрировался в Кёльне."},
+    {"de": "der Antrag", "ru": "заявление", "ex": "Der Antrag wurde abgelehnt.", "exRu": "Заявление отклонили."},
+    {"de": "einen Antrag stellen", "ru": "подать заявление", "ex": "Ich habe einen Antrag auf Verlängerung gestellt.", "exRu": "Я подал заявление на продление."},
+    {"de": "die Unterschrift", "ru": "подпись", "ex": "Hier fehlt Ihre Unterschrift.", "exRu": "Здесь не хватает Вашей подписи."},
+    {"de": "der Stempel", "ru": "печать, штамп", "ex": "Es fehlt der Stempel der Behörde.", "exRu": "Не хватает печати ведомства."},
+    {"de": "der Bescheid", "ru": "официальное решение (письмом)", "ex": "Ich habe den Bescheid noch nicht bekommen.", "exRu": "Я ещё не получил решение."},
+    {"de": "Widerspruch einlegen", "ru": "обжаловать (решение)", "ex": "Gegen den Bescheid können Sie Widerspruch einlegen.", "exRu": "Это решение Вы можете обжаловать."},
+    {"de": "das Recht", "ru": "право", "ex": "Das ist mein gutes Recht.", "exRu": "Это моё законное право."},
+    {"de": "der Beamte", "ru": "чиновник, госслужащий", "ex": "Der Beamte war sehr freundlich.", "exRu": "Чиновник был очень любезен."},
+    {"de": "der Sachbearbeiter", "ru": "сотрудник, ведущий дело", "ex": "Mein Sachbearbeiter ist im Urlaub.", "exRu": "Сотрудник, ведущий моё дело, в отпуске."},
+    {"de": "die Wartenummer", "ru": "номерок в очереди", "ex": "Ziehen Sie bitte eine Wartenummer.", "exRu": "Возьмите, пожалуйста, номерок."},
+    {"de": "die Bescheinigung", "ru": "справка", "ex": "Ich brauche eine Bescheinigung vom Arbeitgeber.", "exRu": "Мне нужна справка от работодателя."},
+    {"de": "die Vollmacht", "ru": "доверенность", "ex": "Meine Frau hat eine Vollmacht.", "exRu": "У моей жены есть доверенность."},
+    {"de": "beglaubigen", "ru": "заверять", "ex": "Die Kopie muss beglaubigt sein.", "exRu": "Копия должна быть заверена."},
+    {"de": "die Übersetzung beglaubigen lassen", "ru": "заверить перевод", "ex": "Ich lasse die Übersetzung beglaubigen.", "exRu": "Я заверяю перевод."},
+    {"de": "der Amtsschimmel", "ru": "бюрократическая волокита", "ex": "Der Amtsschimmel wiehert wieder!", "exRu": "Опять бюрократическая волокита!"},
+    {"de": "der Papierkram", "ru": "бумажная возня", "ex": "Ich hasse den Papierkram.", "exRu": "Ненавижу возиться с бумагами."},
+    {"de": "die Bearbeitungszeit", "ru": "срок рассмотрения", "ex": "Die Bearbeitungszeit beträgt acht Wochen.", "exRu": "Срок рассмотрения — восемь недель."},
+    {"de": "die Unterlagen", "ru": "документы", "ex": "Bitte reichen Sie alle Unterlagen ein.", "exRu": "Пожалуйста, подайте все документы."},
+    {"de": "einreichen", "ru": "подавать (документы)", "ex": "Ich habe die Unterlagen per Post eingereicht.", "exRu": "Я подал документы по почте."},
+    {"de": "vorschriftsmäßig", "ru": "по правилам", "ex": "Alles ist vorschriftsmäßig ausgefüllt.", "exRu": "Всё заполнено по правилам."},
+    {"de": "der Termin beim Amt", "ru": "приём в ведомстве", "ex": "Einen Termin beim Amt zu bekommen ist schwer.", "exRu": "Записаться на приём в ведомство трудно."},
+    {"de": "die Zuständigkeit", "ru": "компетенция, ведение", "ex": "Das liegt nicht in meiner Zuständigkeit.", "exRu": "Это не в моей компетенции."},
+    {"de": "die Genehmigung", "ru": "разрешение", "ex": "Für den Umbau braucht man eine Genehmigung.", "exRu": "Для перестройки нужно разрешение."},
+    {"de": "beantragen", "ru": "подавать заявку (на что-то)", "ex": "Ich habe einen neuen Pass beantragt.", "exRu": "Я подал заявку на новый паспорт."}
+  ]
+}

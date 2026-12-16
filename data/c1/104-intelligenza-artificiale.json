@@ -1,0 +1,63 @@
+{
+  "id": "c1/104-intelligenza-artificiale",
+  "title": "Искусственный интеллект и этика",
+  "titleIt": "Intelligenza artificiale ed etica",
+  "emoji": "🤖",
+  "talk": {"role": "Давиде, программист из стартапа в Турине", "scene": "Вы спорите на конференции: можно ли доверять искусственному интеллекту?", "tasks": ["скажи, какой ИИ тебе нужен: Vorrei un'IA che sia trasparente…", "используй «нет никого, кто бы…»: Non c'è nessuno che possa controllarla", "обсудите, какие профессии изменятся и что делать государству"]},
+  "grammar": {
+    "title": "Cerco qualcuno che sappia… — congiuntivo в относительном придаточном",
+    "text": [
+      "После che в относительном придаточном обычно индикатив: Ho un'app che traduce bene (она есть и переводит). Но если предмет ещё ищут, желают или он может не существовать — нужен congiuntivo: Cerco un'app che traduca bene (ищу такое приложение, которое бы переводило).",
+      "Congiuntivo нужен и после отрицания: Non c'è nessuno che sappia rispondere (нет никого, кто мог бы ответить). Non conosco un programma che funzioni senza errori. А также после превосходной степени и слов unico, solo, primo: È il miglior libro che io abbia letto. È l'unica persona che mi capisca.",
+      "Сравни: Conosco un ingegnere che lavora con l'IA (реальный человек) — Cerco un ingegnere che lavori con l'IA (пока не нашёл). Эта тонкость — признак уровня C1."
+    ],
+    "table": {
+      "head": ["Когда", "Форма", "Пример"],
+      "rows": [
+        ["предмет есть", "indicativo", "Ho un'app che traduce."],
+        ["ищу, хочу", "congiuntivo", "Cerco un'app che traduca."],
+        ["нет никого / ничего", "congiuntivo", "Non c'è nessuno che sappia."],
+        ["превосходная степень", "congiuntivo", "Il film più bello che abbia visto."],
+        ["unico, solo, primo", "congiuntivo", "L'unico che mi capisca."]
+      ]
+    },
+    "drills": [
+      {"q": "Cerchiamo un programmatore che ___ l'inglese.", "a": "parli", "opts": ["parli", "parla", "parlerà", "parlava"], "ru": "Ищем программиста, который говорил бы по-английски.", "hint": "ещё ищем"},
+      {"q": "Non c'è nessuno che ___ spiegare come funziona.", "a": "sappia", "opts": ["sappia", "sa", "sapeva", "saprà"], "ru": "Нет никого, кто мог бы объяснить, как это работает.", "hint": "после отрицания"},
+      {"q": "Ho un collega che ___ con l'intelligenza artificiale.", "a": "lavora", "opts": ["lavora", "lavori", "lavorasse", "lavorerebbe"], "ru": "У меня есть коллега, который работает с ИИ.", "hint": "реальный человек"},
+      {"q": "È il miglior libro che io ___ mai letto.", "a": "abbia", "opts": ["abbia", "ho", "avevo", "avrei"], "ru": "Это лучшая книга, которую я когда-либо читал.", "hint": "после превосходной степени"},
+      {"q": "Vorrei un'IA che ___ trasparente.", "a": "sia", "opts": ["sia", "è", "era", "sarà"], "ru": "Я хотел бы ИИ, который был бы прозрачным.", "hint": "желаемое"},
+      {"q": "Sei l'unica persona che mi ___ davvero.", "a": "capisca", "opts": ["capisca", "capisce", "capiva", "capirà"], "ru": "Ты единственный человек, который меня по-настоящему понимает.", "hint": "после unico"}
+    ]
+  },
+  "words": [
+    {"it": "la rete neurale", "ru": "нейросеть", "ex": "La rete neurale riconosce i volti.", "exRu": "Нейросеть распознаёт лица."},
+    {"it": "addestrare", "ru": "обучать (модель)", "ex": "Hanno addestrato il modello su milioni di testi.", "exRu": "Модель обучили на миллионах текстов."},
+    {"it": "automatizzare", "ru": "автоматизировать", "ex": "Si può automatizzare tutto?", "exRu": "Можно ли всё автоматизировать?"},
+    {"it": "l'etica", "ru": "этика", "ex": "L'etica deve guidare la tecnologia.", "exRu": "Этика должна направлять технологии."},
+    {"it": "etico", "ru": "этичный", "ex": "È etico usare questi dati?", "exRu": "Этично ли использовать эти данные?"},
+    {"it": "la trasparenza", "ru": "прозрачность", "ex": "Chiediamo più trasparenza.", "exRu": "Мы требуем больше прозрачности."},
+    {"it": "la sorveglianza", "ru": "слежка, наблюдение", "ex": "La sorveglianza di massa è pericolosa.", "exRu": "Массовая слежка опасна."},
+    {"it": "il riconoscimento facciale", "ru": "распознавание лиц", "ex": "Il riconoscimento facciale è vietato qui.", "exRu": "Распознавание лиц здесь запрещено."},
+    {"it": "la regolamentazione", "ru": "регулирование", "ex": "L'Europa ha approvato una regolamentazione.", "exRu": "Европа приняла регулирование."},
+    {"it": "regolamentare", "ru": "регулировать", "ex": "Bisogna regolamentare l'IA.", "exRu": "ИИ нужно регулировать."},
+    {"it": "l'essere umano", "ru": "человек", "ex": "La decisione finale spetta all'essere umano.", "exRu": "Окончательное решение за человеком."},
+    {"it": "la coscienza", "ru": "сознание", "ex": "Una macchina può avere coscienza?", "exRu": "Может ли машина обладать сознанием?"},
+    {"it": "l'errore", "ru": "ошибка", "ex": "Anche l'IA commette errori.", "exRu": "ИИ тоже ошибается."},
+    {"it": "l'allucinazione", "ru": "галлюцинация (у ИИ)", "ex": "Il modello ha avuto un'allucinazione.", "exRu": "Модель выдала выдуманный ответ."},
+    {"it": "l'interfaccia", "ru": "интерфейс", "ex": "L'interfaccia è semplice.", "exRu": "Интерфейс простой."},
+    {"it": "la potenza di calcolo", "ru": "вычислительная мощность", "ex": "Serve un'enorme potenza di calcolo.", "exRu": "Нужна огромная вычислительная мощность."},
+    {"it": "il dilemma", "ru": "дилемма", "ex": "È un dilemma etico.", "exRu": "Это этическая дилемма."},
+    {"it": "imprevedibile", "ru": "непредсказуемый", "ex": "Il comportamento del sistema è imprevedibile.", "exRu": "Поведение системы непредсказуемо."},
+    {"it": "l'innovazione", "ru": "инновация", "ex": "L'innovazione non si ferma.", "exRu": "Инновации не останавливаются."},
+    {"it": "generare", "ru": "генерировать, создавать", "ex": "Il programma genera immagini.", "exRu": "Программа создаёт изображения."},
+    {"it": "il prompt", "ru": "запрос (к ИИ)", "ex": "Scrivi un prompt più preciso.", "exRu": "Напиши запрос поточнее."},
+    {"it": "la macchina pensante", "ru": "мыслящая машина", "ex": "Una macchina pensante fa paura?", "exRu": "Пугает ли мыслящая машина?"},
+    {"it": "l'assistente virtuale", "ru": "виртуальный помощник", "ex": "L'assistente virtuale prenota il ristorante.", "exRu": "Виртуальный помощник бронирует ресторан."},
+    {"it": "il modello linguistico", "ru": "языковая модель", "ex": "Il modello linguistico scrive testi.", "exRu": "Языковая модель пишет тексты."},
+    {"it": "il codice sorgente", "ru": "исходный код", "ex": "Il codice sorgente è aperto.", "exRu": "Исходный код открыт."},
+    {"it": "la superintelligenza", "ru": "сверхинтеллект", "ex": "Alcuni temono la superintelligenza.", "exRu": "Некоторые боятся сверхинтеллекта."},
+    {"it": "il posto di lavoro", "ru": "рабочее место", "ex": "Quanti posti di lavoro spariranno?", "exRu": "Сколько рабочих мест исчезнет?"},
+    {"it": "l'hacker", "ru": "хакер", "ex": "Un hacker ha rubato i dati.", "exRu": "Хакер украл данные."}
+  ]
+}

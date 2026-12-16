@@ -1,0 +1,63 @@
+{
+  "id": "c1/106-redewendungen",
+  "title": "Идиомы и словообразование",
+  "titleDe": "Redewendungen und Wortbildung",
+  "emoji": "🧩",
+  "talk": {"role": "Oma Hilde, бабушка твоего друга из Мюнхена", "scene": "Ты в гостях, и она сыплет поговорками — ты пытаешься их понять.", "tasks": ["спроси, что значит выражение: Was bedeutet «Hals- und Beinbruch»?", "используй слова с приставками и суффиксами: unmöglich, Missverständnis, hilflos, essbar", "расскажи о похожих поговорках в русском"]},
+  "grammar": {
+    "title": "Unmöglich, hilflos, essbar — приставки и суффиксы",
+    "text": [
+      "Un- значит «не»: möglich → unmöglich, freundlich → unfreundlich, das Glück → das Unglück. Miss- — «неправильно, плохо»: verstehen → missverstehen, das Vertrauen → das Misstrauen, der Erfolg → der Misserfolg.",
+      "Суффиксы прилагательных: -los = «без» (hilflos — беспомощный, arbeitslos, sinnlos); -bar = «можно сделать» (essbar — съедобный, machbar — выполнимый, lesbar); -haft = «похожий, с качеством» (kindhaft, fehlerhaft — с ошибками); -sam = «склонный к» (sparsam — бережливый, langsam).",
+      "Существительные: -ung из глагола (die Lösung, die Wohnung) — всегда die; -heit / -keit из прилагательного (die Freiheit, die Möglichkeit) — тоже die; -er для того, кто делает (der Leser, der Fahrer). Зная эти правила, ты угадываешь и смысл, и род новых слов."
+    ],
+    "table": {
+      "head": ["Часть слова", "Значение", "Примеры"],
+      "rows": [
+        ["un-", "не-", "unmöglich, unklar, das Unglück"],
+        ["miss-", "неправильно", "missverstehen, der Misserfolg"],
+        ["-los", "без", "hilflos, sinnlos, arbeitslos"],
+        ["-bar", "можно сделать", "essbar, machbar, unvermeidbar"],
+        ["-heit / -keit / -ung", "существительное, род die", "die Freiheit, die Möglichkeit, die Lösung"]
+      ]
+    },
+    "drills": [
+      {"q": "Diesen Pilz kann man essen, er ist ___.", "a": "essbar", "opts": ["essbar", "esslos", "unessbar", "esshaft"], "ru": "Этот гриб можно есть, он съедобный.", "hint": "можно сделать"},
+      {"q": "Ohne Hilfe war er völlig ___.", "a": "hilflos", "opts": ["hilflos", "hilfbar", "unhilf", "hilfsam"], "ru": "Без помощи он был совершенно беспомощен.", "hint": "без"},
+      {"q": "Ich habe dich falsch verstanden — ein ___!", "a": "Missverständnis", "opts": ["Missverständnis", "Unverständnis", "Verständnislos", "Fehlverstehen"], "ru": "Я тебя неправильно понял — недоразумение!", "hint": "неправильно + verstehen"},
+      {"q": "Das ist nicht möglich, das ist ___.", "a": "unmöglich", "opts": ["unmöglich", "missmöglich", "möglichlos", "nichtmöglich"], "ru": "Это невозможно.", "hint": "не-"},
+      {"q": "Das Projekt ist schwierig, aber ___.", "a": "machbar", "opts": ["machbar", "machlos", "machsam", "machhaft"], "ru": "Проект трудный, но выполнимый.", "hint": "можно сделать"},
+      {"q": "Wir brauchen eine schnelle ___ des Problems.", "a": "Lösung", "opts": ["Lösung", "Lösheit", "Lösekeit", "Löser"], "ru": "Нам нужно быстрое решение проблемы.", "hint": "из глагола lösen"}
+    ]
+  },
+  "words": [
+    {"de": "Hals- und Beinbruch!", "ru": "ни пуха ни пера!", "ex": "Morgen ist deine Prüfung? Hals- und Beinbruch!", "exRu": "Завтра экзамен? Ни пуха ни пера!"},
+    {"de": "ein Vermögen kosten", "ru": "стоить целое состояние", "ex": "Das Auto kostet ein Vermögen.", "exRu": "Машина стоит целое состояние."},
+    {"de": "pleite sein", "ru": "быть на мели", "ex": "Am Monatsende bin ich immer pleite.", "exRu": "В конце месяца я всегда на мели."},
+    {"de": "zwei Fliegen mit einer Klappe schlagen", "ru": "убить двух зайцев", "ex": "So schlagen wir zwei Fliegen mit einer Klappe.", "exRu": "Так мы убьём двух зайцев."},
+    {"de": "auf die Palme bringen", "ru": "вывести из себя", "ex": "Sein Verhalten bringt mich auf die Palme.", "exRu": "Его поведение выводит меня из себя."},
+    {"de": "auf Durchzug schalten", "ru": "пропускать мимо ушей", "ex": "Wenn ich rede, schaltet er auf Durchzug.", "exRu": "Когда я говорю, он пропускает всё мимо ушей."},
+    {"de": "die Daumen drücken", "ru": "держать кулаки", "ex": "Ich drücke dir die Daumen!", "exRu": "Держу за тебя кулаки!"},
+    {"de": "Tomaten auf den Augen haben", "ru": "не замечать очевидного", "ex": "Hast du Tomaten auf den Augen?", "exRu": "Ты что, ослеп?"},
+    {"de": "sich aus dem Staub machen", "ru": "смыться", "ex": "Als der Chef kam, hat er sich aus dem Staub gemacht.", "exRu": "Когда пришёл начальник, он смылся."},
+    {"de": "kein Blatt vor den Mund nehmen", "ru": "говорить без обиняков", "ex": "Oma nimmt kein Blatt vor den Mund.", "exRu": "Бабушка говорит без обиняков."},
+    {"de": "es regnet in Strömen", "ru": "льёт как из ведра", "ex": "Seit heute früh regnet es in Strömen.", "exRu": "С утра льёт как из ведра."},
+    {"de": "im siebten Himmel sein", "ru": "быть на седьмом небе", "ex": "Nach der Nachricht war ich im siebten Himmel.", "exRu": "После этой новости я был на седьмом небе."},
+    {"de": "das Eis brechen", "ru": "растопить лёд", "ex": "Ein Witz hat das Eis gebrochen.", "exRu": "Шутка растопила лёд."},
+    {"de": "Morgenstund hat Gold im Mund", "ru": "кто рано встаёт, тому бог подаёт", "ex": "Steh auf, Morgenstund hat Gold im Mund!", "exRu": "Вставай, кто рано встаёт, тому бог подаёт!"},
+    {"de": "den Nagel auf den Kopf treffen", "ru": "попасть в точку", "ex": "Mit dieser Bemerkung hast du den Nagel auf den Kopf getroffen.", "exRu": "Этим замечанием ты попал в точку."},
+    {"de": "ich verstehe nur Bahnhof", "ru": "ничего не понимаю", "ex": "Physik? Da verstehe ich nur Bahnhof.", "exRu": "Физика? Я там ничего не понимаю."},
+    {"de": "Schwein haben", "ru": "повезти", "ex": "Da hast du aber Schwein gehabt!", "exRu": "Ну тебе и повезло!"},
+    {"de": "unmöglich", "ru": "невозможный", "ex": "Das ist doch unmöglich!", "exRu": "Да это же невозможно!"},
+    {"de": "unfreundlich", "ru": "неприветливый", "ex": "Die Verkäuferin war unfreundlich.", "exRu": "Продавщица была неприветливой."},
+    {"de": "das Misstrauen", "ru": "недоверие", "ex": "Zwischen ihnen herrscht Misstrauen.", "exRu": "Между ними царит недоверие."},
+    {"de": "der Misserfolg", "ru": "неудача", "ex": "Aus Misserfolgen lernt man.", "exRu": "На неудачах учатся."},
+    {"de": "hilflos", "ru": "беспомощный", "ex": "Ich fühlte mich hilflos.", "exRu": "Я чувствовал себя беспомощным."},
+    {"de": "sinnlos", "ru": "бессмысленный", "ex": "Es ist sinnlos, weiterzustreiten.", "exRu": "Спорить дальше бессмысленно."},
+    {"de": "essbar", "ru": "съедобный", "ex": "Ist dieser Pilz essbar?", "exRu": "Этот гриб съедобный?"},
+    {"de": "machbar", "ru": "выполнимый", "ex": "Das Projekt ist machbar.", "exRu": "Проект выполним."},
+    {"de": "unvermeidbar", "ru": "неизбежный", "ex": "Der Konflikt war unvermeidbar.", "exRu": "Конфликт был неизбежен."},
+    {"de": "fehlerhaft", "ru": "с ошибками, неисправный", "ex": "Die Lieferung war fehlerhaft.", "exRu": "Поставка была с браком."},
+    {"de": "sparsam", "ru": "бережливый, экономный", "ex": "Meine Großmutter ist sehr sparsam.", "exRu": "Моя бабушка очень бережлива."}
+  ]
+}

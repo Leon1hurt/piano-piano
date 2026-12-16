@@ -1,0 +1,63 @@
+{
+  "id": "c1/103-burocrazia",
+  "title": "Бюрократия и право",
+  "titleIt": "Burocrazia e diritti",
+  "emoji": "🗂️",
+  "talk": {"role": "Синьора Рицци, сотрудница миграционного отдела (Questura) в Милане", "scene": "Ты пришёл продлить вид на жительство, но тебе не хватает одного документа.", "tasks": ["объясни, почему ты пришёл без справки: Poiché il comune non mi ha ancora risposto…", "уточни, какие документы нужны и в какие сроки", "вежливо настаивай на своём праве: Dal momento che ho già pagato…"]},
+  "grammar": {
+    "title": "Poiché, dato che, dal momento che — причина в официальной речи",
+    "text": [
+      "Perché — самое простое «потому что». В официальных письмах и спорах используют более «весомые» связки: poiché, dato che, visto che, dal momento che (поскольку, так как). Они могут стоять и в начале, и в середине фразы: Dato che il termine è scaduto, la domanda è respinta.",
+      "Siccome тоже значит «так как», но ставится только в начале фразы: Siccome pioveva, siamo rimasti a casa. Нельзя: Siamo rimasti a casa siccome pioveva. In quanto — очень официальное «так как, поскольку»: La domanda non è valida in quanto manca la firma.",
+      "Причину можно выразить и предлогом с существительным: a causa di (из-за, о плохом), grazie a (благодаря, о хорошем), per via di (из-за, разговорно), in seguito a (вследствие): In seguito al ricorso, la multa è stata annullata."
+    ],
+    "table": {
+      "head": ["Связка", "Где стоит", "Пример"],
+      "rows": [
+        ["poiché, dato che, visto che", "в начале или в середине", "Visto che sei qui, firma."],
+        ["dal momento che", "в начале или в середине", "Dal momento che ho pagato, pretendo…"],
+        ["siccome", "только в начале", "Siccome era tardi, sono andato."],
+        ["in quanto", "в середине, официально", "È nullo in quanto manca la firma."],
+        ["a causa di / grazie a", "+ существительное", "A causa dello sciopero…"]
+      ]
+    },
+    "drills": [
+      {"q": "___ era tardi, l'ufficio era già chiuso.", "a": "Siccome", "opts": ["Siccome", "Perché", "In quanto", "Grazie a"], "ru": "Так как было поздно, офис уже закрылся.", "hint": "только в начале фразы"},
+      {"q": "La domanda non è valida ___ manca la firma.", "a": "in quanto", "opts": ["in quanto", "siccome", "a causa di", "grazie a"], "ru": "Заявление недействительно, так как нет подписи.", "hint": "официально, в середине"},
+      {"q": "___ dello sciopero, gli uffici sono chiusi.", "a": "A causa", "opts": ["A causa", "Grazie", "Poiché", "Dato"], "ru": "Из-за забастовки учреждения закрыты.", "hint": "+ di, о плохом"},
+      {"q": "___ al tuo aiuto, ho ottenuto il permesso.", "a": "Grazie", "opts": ["Grazie", "A causa", "Siccome", "Visto"], "ru": "Благодаря твоей помощи я получил разрешение.", "hint": "о хорошем"},
+      {"q": "Dal momento ___ ho già pagato, non capisco il problema.", "a": "che", "opts": ["che", "di", "in cui", "quando"], "ru": "Поскольку я уже заплатил, не понимаю, в чём проблема.", "hint": "dal momento …"},
+      {"q": "In seguito ___ ricorso, la multa è stata annullata.", "a": "al", "opts": ["al", "del", "dal", "il"], "ru": "Вследствие жалобы штраф отменили.", "hint": "in seguito a + il"}
+    ]
+  },
+  "words": [
+    {"it": "burocratico", "ru": "бюрократический", "ex": "È solo un problema burocratico.", "exRu": "Это чисто бюрократическая проблема."},
+    {"it": "la questura", "ru": "полицейское управление (миграционный отдел)", "ex": "Domani ho un appuntamento in questura.", "exRu": "Завтра у меня запись в квестуру."},
+    {"it": "l'autocertificazione", "ru": "заявление под свою ответственность", "ex": "Basta un'autocertificazione.", "exRu": "Достаточно заявления под свою ответственность."},
+    {"it": "la marca da bollo", "ru": "гербовая марка", "ex": "Serve una marca da bollo da sedici euro.", "exRu": "Нужна гербовая марка на шестнадцать евро."},
+    {"it": "il timbro", "ru": "печать, штамп", "ex": "Manca il timbro dell'ufficio.", "exRu": "Не хватает печати учреждения."},
+    {"it": "la firma", "ru": "подпись", "ex": "Metta la firma qui, per favore.", "exRu": "Поставьте подпись здесь, пожалуйста."},
+    {"it": "firmare", "ru": "подписывать", "ex": "Non firmare senza leggere.", "exRu": "Не подписывай, не прочитав."},
+    {"it": "la proroga", "ru": "продление, отсрочка", "ex": "Ho chiesto una proroga di un mese.", "exRu": "Я попросил отсрочку на месяц."},
+    {"it": "il modulo", "ru": "бланк, форма", "ex": "Compili questo modulo.", "exRu": "Заполните этот бланк."},
+    {"it": "compilare", "ru": "заполнять (бланк)", "ex": "Ho compilato il modulo online.", "exRu": "Я заполнил форму онлайн."},
+    {"it": "respingere", "ru": "отклонять", "ex": "Hanno respinto la mia domanda.", "exRu": "Моё заявление отклонили."},
+    {"it": "il diritto", "ru": "право", "ex": "È un mio diritto.", "exRu": "Это моё право."},
+    {"it": "il dovere", "ru": "обязанность", "ex": "Pagare le tasse è un dovere.", "exRu": "Платить налоги — обязанность."},
+    {"it": "la normativa", "ru": "нормативные акты", "ex": "La normativa è cambiata di nuovo.", "exRu": "Нормативы снова изменились."},
+    {"it": "il decreto", "ru": "указ, декрет", "ex": "Il decreto entra in vigore domani.", "exRu": "Указ вступает в силу завтра."},
+    {"it": "entrare in vigore", "ru": "вступать в силу", "ex": "La legge entrerà in vigore a gennaio.", "exRu": "Закон вступит в силу в январе."},
+    {"it": "il funzionario", "ru": "чиновник", "ex": "Il funzionario era gentilissimo.", "exRu": "Чиновник был очень любезен."},
+    {"it": "l'impiegato", "ru": "служащий", "ex": "L'impiegato mi ha dato un numero.", "exRu": "Служащий дал мне номерок."},
+    {"it": "lo sportello unico", "ru": "единое окно", "ex": "Vada allo sportello unico.", "exRu": "Идите в единое окно."},
+    {"it": "la ricevuta", "ru": "квитанция", "ex": "Conservi la ricevuta.", "exRu": "Сохраните квитанцию."},
+    {"it": "il certificato", "ru": "справка, свидетельство", "ex": "Mi serve il certificato di nascita.", "exRu": "Мне нужно свидетельство о рождении."},
+    {"it": "la delega", "ru": "доверенность", "ex": "Mia moglie ha una delega.", "exRu": "У моей жены есть доверенность."},
+    {"it": "il cavillo", "ru": "юридическая уловка, крючкотворство", "ex": "Hanno trovato un cavillo.", "exRu": "Нашли юридическую зацепку."},
+    {"it": "lo SPID", "ru": "цифровая личность (госуслуги)", "ex": "Con lo SPID fai tutto online.", "exRu": "Со SPID всё делается онлайн."},
+    {"it": "il patronato", "ru": "бесплатная консультация (по документам)", "ex": "Al patronato mi hanno aiutato.", "exRu": "В консультационном центре мне помогли."},
+    {"it": "la PEC", "ru": "официальная электронная почта", "ex": "Invii la richiesta via PEC.", "exRu": "Отправьте запрос официальной электронной почтой."},
+    {"it": "in regola", "ru": "в порядке (о документах)", "ex": "Tutti i documenti sono in regola.", "exRu": "Все документы в порядке."},
+    {"it": "la trafila", "ru": "волокита, все инстанции", "ex": "Ho fatto tutta la trafila per il visto.", "exRu": "Я прошёл всю волокиту с визой."}
+  ]
+}

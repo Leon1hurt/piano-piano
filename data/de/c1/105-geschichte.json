@@ -1,0 +1,63 @@
+{
+  "id": "c1/105-geschichte",
+  "title": "История",
+  "titleDe": "Geschichte",
+  "emoji": "🏰",
+  "talk": {"role": "Herr Brandt, экскурсовод в Берлине", "scene": "Ты на экскурсии по центру Берлина и задаёшь вопросы об истории Германии.", "tasks": ["спроси о событиях: Was geschah anlässlich des Mauerfalls?", "используй предлоги с Genitiv: infolge des Krieges, angesichts der Krise, innerhalb weniger Jahre", "сравни историю Германии и твоей страны"]},
+  "grammar": {
+    "title": "Angesichts, infolge, anlässlich — предлоги с Genitiv",
+    "text": [
+      "В книгах, газетах и на экскурсиях часто используют предлоги с родительным падежом. Infolge (вследствие): Infolge des Krieges flohen Millionen. Angesichts (ввиду, перед лицом): Angesichts der Krise handelte die Regierung schnell. Anlässlich (по случаю): Anlässlich des Jubiläums gab es ein Fest.",
+      "Со временем и местом: innerhalb (в течение, внутри): innerhalb weniger Jahre; außerhalb (вне): außerhalb der Stadt; zeit (в течение всей): zeit seines Lebens. Для пользы и вреда: zugunsten (в пользу), zulasten (за счёт): zugunsten der Opfer.",
+      "Ещё: hinsichtlich (относительно), bezüglich (касательно), mithilfe (с помощью), anstelle (вместо): Mithilfe der Alliierten wurde die Stadt versorgt. В разговорной речи вместо них говорят проще: wegen, mit, statt."
+    ],
+    "table": {
+      "head": ["Предлог", "Значение", "Пример"],
+      "rows": [
+        ["infolge", "вследствие", "infolge des Krieges"],
+        ["angesichts", "ввиду, перед лицом", "angesichts der Krise"],
+        ["anlässlich", "по случаю", "anlässlich des Jahrestages"],
+        ["innerhalb / außerhalb", "в течение, внутри / вне", "innerhalb eines Jahres"],
+        ["zugunsten / mithilfe", "в пользу / с помощью", "zugunsten der Opfer"]
+      ]
+    },
+    "drills": [
+      {"q": "___ des Krieges flohen Millionen Menschen.", "a": "Infolge", "opts": ["Infolge", "Anlässlich", "Zugunsten", "Außerhalb"], "ru": "Вследствие войны бежали миллионы людей.", "hint": "вследствие"},
+      {"q": "___ des Jahrestages gab es ein großes Konzert.", "a": "Anlässlich", "opts": ["Anlässlich", "Infolge", "Angesichts", "Innerhalb"], "ru": "По случаю годовщины был большой концерт.", "hint": "по случаю"},
+      {"q": "Die Stadt wurde innerhalb weniger ___ wieder aufgebaut.", "a": "Jahre", "opts": ["Jahre", "Jahren", "Jahres", "Jahr"], "ru": "Город восстановили за несколько лет.", "hint": "Genitiv мн. ч."},
+      {"q": "Angesichts ___ Krise handelte die Regierung schnell.", "a": "der", "opts": ["der", "die", "den", "dem"], "ru": "Ввиду кризиса правительство действовало быстро.", "hint": "die Krise → Genitiv"},
+      {"q": "Das Geld wurde ___ der Opfer gesammelt.", "a": "zugunsten", "opts": ["zugunsten", "infolge", "anlässlich", "außerhalb"], "ru": "Деньги собрали в пользу пострадавших.", "hint": "в пользу"},
+      {"q": "Die Burg liegt außerhalb ___ Stadt.", "a": "der", "opts": ["der", "die", "dem", "den"], "ru": "Крепость находится за городом.", "hint": "Genitiv"}
+    ]
+  },
+  "words": [
+    {"de": "der Historiker", "ru": "историк", "ex": "Der Historiker hat die Akten studiert.", "exRu": "Историк изучил документы."},
+    {"de": "das Kaiserreich", "ru": "империя", "ex": "Das Kaiserreich wurde 1871 gegründet.", "exRu": "Империя была основана в 1871 году."},
+    {"de": "der Kaiser", "ru": "император, кайзер", "ex": "Der Kaiser dankte 1918 ab.", "exRu": "Кайзер отрёкся в 1918 году."},
+    {"de": "die Monarchie", "ru": "монархия", "ex": "Die Monarchie wurde abgeschafft.", "exRu": "Монархию упразднили."},
+    {"de": "die Weimarer Republik", "ru": "Веймарская республика", "ex": "Die Weimarer Republik war die erste Demokratie.", "exRu": "Веймарская республика была первой демократией."},
+    {"de": "die Reichsgründung", "ru": "основание империи", "ex": "Die Reichsgründung war 1871.", "exRu": "Империя была основана в 1871 году."},
+    {"de": "das Mittelalter", "ru": "Средневековье", "ex": "Im Mittelalter waren die Städte klein.", "exRu": "В Средние века города были маленькими."},
+    {"de": "die Antike", "ru": "античность", "ex": "Ich studiere die Geschichte der Antike.", "exRu": "Я изучаю историю античности."},
+    {"de": "der Weltkrieg", "ru": "мировая война", "ex": "Der Zweite Weltkrieg endete 1945.", "exRu": "Вторая мировая война закончилась в 1945 году."},
+    {"de": "der Widerstand", "ru": "сопротивление", "ex": "Sie leistete Widerstand gegen das Regime.", "exRu": "Она участвовала в сопротивлении режиму."},
+    {"de": "der Nationalsozialismus", "ru": "национал-социализм", "ex": "Der Nationalsozialismus brachte Krieg und Leid.", "exRu": "Национал-социализм принёс войну и страдания."},
+    {"de": "die Diktatur", "ru": "диктатура", "ex": "Die Diktatur unterdrückte jede Freiheit.", "exRu": "Диктатура подавляла всякую свободу."},
+    {"de": "die Befreiung", "ru": "освобождение", "ex": "Der 8. Mai ist der Tag der Befreiung.", "exRu": "8 мая — день освобождения."},
+    {"de": "die Teilung", "ru": "раздел, разделение", "ex": "Die Teilung Deutschlands dauerte 40 Jahre.", "exRu": "Разделение Германии длилось 40 лет."},
+    {"de": "der Mauerfall", "ru": "падение Берлинской стены", "ex": "Den Mauerfall habe ich im Fernsehen gesehen.", "exRu": "Падение стены я видел по телевизору."},
+    {"de": "die Wiedervereinigung", "ru": "воссоединение", "ex": "Die Wiedervereinigung war 1990.", "exRu": "Воссоединение произошло в 1990 году."},
+    {"de": "die DDR", "ru": "ГДР", "ex": "Meine Eltern sind in der DDR aufgewachsen.", "exRu": "Мои родители выросли в ГДР."},
+    {"de": "die Revolution", "ru": "революция", "ex": "Die friedliche Revolution veränderte alles.", "exRu": "Мирная революция всё изменила."},
+    {"de": "die Schlacht", "ru": "битва", "ex": "Die Schlacht dauerte drei Tage.", "exRu": "Битва длилась три дня."},
+    {"de": "erobern", "ru": "завоёвывать", "ex": "Die Römer eroberten große Gebiete.", "exRu": "Римляне завоевали большие территории."},
+    {"de": "das Bündnis", "ru": "союз", "ex": "Das Bündnis hielt nicht lange.", "exRu": "Союз продержался недолго."},
+    {"de": "die Kolonie", "ru": "колония", "ex": "Deutschland hatte Kolonien in Afrika.", "exRu": "У Германии были колонии в Африке."},
+    {"de": "das Wirtschaftswunder", "ru": "экономическое чудо", "ex": "In den Fünfzigern kam das Wirtschaftswunder.", "exRu": "В пятидесятые наступило экономическое чудо."},
+    {"de": "das Jahrhundert", "ru": "век", "ex": "Im Laufe des Jahrhunderts änderte sich alles.", "exRu": "В течение века всё изменилось."},
+    {"de": "das Archiv", "ru": "архив", "ex": "Ich habe Monate im Archiv verbracht.", "exRu": "Я провёл месяцы в архиве."},
+    {"de": "die Erinnerungskultur", "ru": "культура памяти", "ex": "Deutschland hat eine starke Erinnerungskultur.", "exRu": "В Германии сильная культура памяти."},
+    {"de": "das Mahnmal", "ru": "мемориал (в память о трагедии)", "ex": "Das Mahnmal erinnert an die Opfer.", "exRu": "Мемориал напоминает о жертвах."},
+    {"de": "der Stolperstein", "ru": "«камень преткновения» (табличка памяти)", "ex": "Vor dem Haus liegen zwei Stolpersteine.", "exRu": "Перед домом лежат два «камня преткновения»."}
+  ]
+}
