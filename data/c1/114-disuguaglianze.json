@@ -1,0 +1,63 @@
+{
+  "id": "c1/114-disuguaglianze",
+  "title": "Неравенство и справедливость",
+  "titleIt": "Disuguaglianze e giustizia sociale",
+  "emoji": "⚖️",
+  "talk": {"role": "Франческа, сотрудница благотворительной организации в Неаполе", "scene": "Ты пишешь статью о бедности и берёшь у неё интервью.", "tasks": ["спроси о главных проблемах: povertà, precariato, divario Nord-Sud", "используй книжные условия: Qualora lo Stato intervenisse…", "обсудите: что важнее — равенство или свобода?"]},
+  "grammar": {
+    "title": "Qualora, ove, laddove — книжное «если»",
+    "text": [
+      "В законах, договорах, статьях и эссе вместо se часто пишут qualora (в случае если) — и после него всегда congiuntivo: Qualora il pagamento non arrivasse, il contratto sarà annullato. Qualora lo Stato intervenisse, la povertà diminuirebbe.",
+      "Ove — тоже «если, в случае если», ещё более официальное: Ove necessario, contattare l'ufficio. Laddove — «там, где» или «тогда как»: Laddove mancano i servizi, cresce la povertà. Il Nord è ricco, laddove il Sud soffre.",
+      "Похожие: nel caso in cui, a patto che, purché (уже знакомы) — тоже с congiuntivo. В обычной речи всё это заменяет простое se."
+    ],
+    "table": {
+      "head": ["Слово", "Значение", "Пример"],
+      "rows": [
+        ["qualora + congiuntivo", "в случае если", "Qualora piovesse, rinviamo."],
+        ["ove", "если, где (официально)", "Ove necessario, firmare."],
+        ["laddove", "там, где; тогда как", "Laddove c'è lavoro, c'è speranza."],
+        ["nel caso in cui", "в случае, если", "Nel caso in cui tu venga…"],
+        ["se (разговорно)", "если", "Se piove, restiamo."]
+      ]
+    },
+    "drills": [
+      {"q": "Qualora il governo ___ le tasse, i consumi calerebbero.", "a": "aumentasse", "opts": ["aumentasse", "aumenta", "aumenterà", "aumenterebbe"], "ru": "В случае если правительство повысило бы налоги, потребление упало бы.", "hint": "qualora + congiuntivo"},
+      {"q": "___ necessario, allegare il certificato.", "a": "Ove", "opts": ["Ove", "Dove", "Siccome", "Mentre"], "ru": "При необходимости приложить справку.", "hint": "официально: «если»"},
+      {"q": "___ mancano i servizi, cresce la povertà.", "a": "Laddove", "opts": ["Laddove", "Qualora", "Purché", "Affinché"], "ru": "Там, где не хватает услуг, растёт бедность.", "hint": "там, где"},
+      {"q": "Qualora ___ problemi, contatti il nostro ufficio.", "a": "sorgessero", "opts": ["sorgessero", "sorgono", "sorgeranno", "sorti"], "ru": "Если возникнут проблемы, свяжитесь с нашим офисом.", "hint": "congiuntivo imperfetto"},
+      {"q": "Il Nord cresce, ___ il Sud resta indietro.", "a": "laddove", "opts": ["laddove", "qualora", "ove", "affinché"], "ru": "Север растёт, тогда как Юг отстаёт.", "hint": "тогда как"},
+      {"q": "Nel caso in cui tu ___ aiuto, chiamami.", "a": "abbia bisogno di", "opts": ["abbia bisogno di", "hai bisogno di", "avrai bisogno di", "avendo bisogno di"], "ru": "Если тебе понадобится помощь, позвони мне.", "hint": "nel caso in cui + congiuntivo"}
+    ]
+  },
+  "words": [
+    {"it": "la giustizia sociale", "ru": "социальная справедливость", "ex": "Lotta per la giustizia sociale.", "exRu": "Она борется за социальную справедливость."},
+    {"it": "la povertà assoluta", "ru": "крайняя бедность", "ex": "Milioni di persone vivono in povertà assoluta.", "exRu": "Миллионы людей живут в крайней бедности."},
+    {"it": "il divario", "ru": "разрыв", "ex": "Il divario tra Nord e Sud è enorme.", "exRu": "Разрыв между Севером и Югом огромен."},
+    {"it": "il ceto medio", "ru": "средний класс", "ex": "Il ceto medio si sta impoverendo.", "exRu": "Средний класс беднеет."},
+    {"it": "impoverirsi", "ru": "беднеть", "ex": "Molte famiglie si sono impoverite.", "exRu": "Многие семьи обеднели."},
+    {"it": "la ricchezza", "ru": "богатство", "ex": "La ricchezza è concentrata in poche mani.", "exRu": "Богатство сосредоточено в немногих руках."},
+    {"it": "il precariato", "ru": "работа без гарантий (прекариат)", "ex": "Il precariato tocca soprattutto i giovani.", "exRu": "Нестабильная работа касается прежде всего молодёжи."},
+    {"it": "precario", "ru": "временный, без гарантий", "ex": "Ho un lavoro precario.", "exRu": "У меня работа без гарантий."},
+    {"it": "il lavoro nero", "ru": "работа без оформления", "ex": "Il lavoro nero è ancora diffuso.", "exRu": "Работа без оформления всё ещё распространена."},
+    {"it": "lo sfruttamento", "ru": "эксплуатация", "ex": "Lo sfruttamento dei braccianti è un crimine.", "exRu": "Эксплуатация батраков — преступление."},
+    {"it": "il welfare", "ru": "система соцобеспечения", "ex": "Il welfare italiano si basa sulla famiglia.", "exRu": "Итальянское соцобеспечение держится на семье."},
+    {"it": "il sussidio", "ru": "пособие", "ex": "Riceve un sussidio di disoccupazione.", "exRu": "Он получает пособие по безработице."},
+    {"it": "le pari opportunità", "ru": "равные возможности", "ex": "Servono pari opportunità per tutti.", "exRu": "Всем нужны равные возможности."},
+    {"it": "l'ascensore sociale", "ru": "социальный лифт", "ex": "L'ascensore sociale si è fermato.", "exRu": "Социальный лифт остановился."},
+    {"it": "emarginato", "ru": "отверженный, на обочине", "ex": "Aiutiamo le persone emarginate.", "exRu": "Мы помогаем людям на обочине общества."},
+    {"it": "la Caritas", "ru": "Каритас (благотворительность)", "ex": "La Caritas distribuisce pacchi alimentari.", "exRu": "Каритас раздаёт продуктовые наборы."},
+    {"it": "l'assistenza sociale", "ru": "социальная помощь", "ex": "Si è rivolta all'assistenza sociale.", "exRu": "Она обратилась в соцслужбу."},
+    {"it": "l'assistente sociale", "ru": "социальный работник", "ex": "L'assistente sociale visita le famiglie.", "exRu": "Социальный работник навещает семьи."},
+    {"it": "la ridistribuzione", "ru": "перераспределение", "ex": "Serve una ridistribuzione della ricchezza.", "exRu": "Нужно перераспределение богатства."},
+    {"it": "la tassa patrimoniale", "ru": "налог на имущество (на богатство)", "ex": "Si discute di una tassa patrimoniale.", "exRu": "Обсуждают налог на богатство."},
+    {"it": "il privilegio", "ru": "привилегия", "ex": "Studiare all'estero è un privilegio.", "exRu": "Учиться за границей — привилегия."},
+    {"it": "svantaggiato", "ru": "находящийся в неблагоприятном положении", "ex": "Le zone svantaggiate ricevono fondi.", "exRu": "Неблагополучные районы получают средства."},
+    {"it": "la periferia", "ru": "окраина", "ex": "Nelle periferie mancano i servizi.", "exRu": "На окраинах не хватает услуг."},
+    {"it": "il Mezzogiorno", "ru": "Юг Италии", "ex": "Il Mezzogiorno ha bisogno di investimenti.", "exRu": "Югу Италии нужны инвестиции."},
+    {"it": "la questione meridionale", "ru": "«южный вопрос»", "ex": "La questione meridionale è antica.", "exRu": "«Южный вопрос» давний."},
+    {"it": "l'equità", "ru": "справедливость, равенство", "ex": "Il sistema fiscale deve garantire equità.", "exRu": "Налоговая система должна обеспечивать справедливость."},
+    {"it": "equo", "ru": "справедливый", "ex": "Chiediamo un compenso equo.", "exRu": "Мы требуем справедливой оплаты."},
+    {"it": "la solidarietà sociale", "ru": "социальная солидарность", "ex": "La solidarietà sociale tiene unita la comunità.", "exRu": "Социальная солидарность сплачивает общество."}
+  ]
+}

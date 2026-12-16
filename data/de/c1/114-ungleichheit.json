@@ -1,0 +1,63 @@
+{
+  "id": "c1/114-ungleichheit",
+  "title": "Неравенство и справедливость",
+  "titleDe": "Ungleichheit und soziale Gerechtigkeit",
+  "emoji": "⚖️",
+  "talk": {"role": "Katrin, сотрудница благотворительной организации в Лейпциге", "scene": "Ты пишешь статью о бедности и берёшь у неё интервью.", "tasks": ["спроси о главных проблемах: Armut, Niedriglohn, Ost-West-Gefälle", "используй es как заместитель: Ich finde es ungerecht, dass… / Es lohnt sich, …", "обсудите: что важнее — равенство или свобода?"]},
+  "grammar": {
+    "title": "Ich finde es ungerecht, dass… — es как заместитель",
+    "text": [
+      "Es часто «забегает вперёд» и указывает на придаточное или инфинитив, которые идут дальше: Ich finde es ungerecht, dass Frauen weniger verdienen. Es ist wichtig, früh anzufangen. Es freut mich, dass du da bist.",
+      "Если придаточное стоит в начале, es исчезает: Dass Frauen weniger verdienen, finde ich ungerecht. Früh anzufangen ist wichtig. В середине предложения es обязательно с finden, halten für, es schaffen, es leid sein: Ich halte es für falsch, … Ich bin es leid, zu warten.",
+      "С предлогами вместо es — da(r)+предлог: Ich bestehe darauf, dass… Es kommt darauf an, ob… (зависит от того, …). Es geht darum, … (речь о том, чтобы …)."
+    ],
+    "table": {
+      "head": ["Конструкция", "Значение", "Пример"],
+      "rows": [
+        ["Ich finde es …, dass", "считаю …, что", "Ich finde es gut, dass du hilfst."],
+        ["Ich halte es für …", "считаю (чем-то)", "Ich halte es für falsch, zu schweigen."],
+        ["Es ist …, zu + Inf.", "… (делать что-то)", "Es ist schwer, Arbeit zu finden."],
+        ["Es geht darum, …", "речь о том, чтобы", "Es geht darum, Armut zu bekämpfen."],
+        ["Es kommt darauf an, ob", "зависит от того, …", "Es kommt darauf an, ob es klappt."]
+      ]
+    },
+    "drills": [
+      {"q": "Ich finde ___ ungerecht, dass Frauen weniger verdienen.", "a": "es", "opts": ["es", "das", "dass", "—"], "ru": "Я считаю несправедливым, что женщины зарабатывают меньше.", "hint": "заместитель"},
+      {"q": "Dass Frauen weniger verdienen, finde ___ ungerecht.", "a": "ich", "opts": ["ich", "ich es", "es ich", "es"], "ru": "То, что женщины зарабатывают меньше, я считаю несправедливым.", "hint": "придаточное впереди — es не нужно"},
+      {"q": "Es geht ___, Armut zu bekämpfen.", "a": "darum", "opts": ["darum", "es", "dafür", "um"], "ru": "Речь идёт о том, чтобы бороться с бедностью.", "hint": "es geht um → …"},
+      {"q": "Es kommt ___ an, ob der Staat hilft.", "a": "darauf", "opts": ["darauf", "darum", "es", "dafür"], "ru": "Зависит от того, поможет ли государство.", "hint": "ankommen auf"},
+      {"q": "Ich halte es ___ falsch, die Augen zu verschließen.", "a": "für", "opts": ["für", "als", "zu", "an"], "ru": "Я считаю неправильным закрывать глаза.", "hint": "halten …"},
+      {"q": "Ich bin ___ leid, immer zu warten.", "a": "es", "opts": ["es", "das", "dafür", "—"], "ru": "Мне надоело всё время ждать.", "hint": "es leid sein"}
+    ]
+  },
+  "words": [
+    {"de": "die soziale Gerechtigkeit", "ru": "социальная справедливость", "ex": "Sie kämpft für soziale Gerechtigkeit.", "exRu": "Она борется за социальную справедливость."},
+    {"de": "die Kinderarmut", "ru": "детская бедность", "ex": "Kinderarmut ist ein Skandal.", "exRu": "Детская бедность — позор."},
+    {"de": "das Gefälle", "ru": "разрыв, перепад", "ex": "Das Ost-West-Gefälle ist noch spürbar.", "exRu": "Разрыв между востоком и западом всё ещё ощутим."},
+    {"de": "die Mittelschicht", "ru": "средний класс", "ex": "Die Mittelschicht schrumpft.", "exRu": "Средний класс сокращается."},
+    {"de": "verarmen", "ru": "беднеть", "ex": "Viele Familien sind verarmt.", "exRu": "Многие семьи обеднели."},
+    {"de": "der Reichtum", "ru": "богатство", "ex": "Der Reichtum ist ungleich verteilt.", "exRu": "Богатство распределено неравномерно."},
+    {"de": "der Niedriglohn", "ru": "низкая зарплата", "ex": "Viele arbeiten im Niedriglohnsektor.", "exRu": "Многие работают в секторе низких зарплат."},
+    {"de": "prekär", "ru": "нестабильный, без гарантий", "ex": "Sie hat einen prekären Job.", "exRu": "У неё работа без гарантий."},
+    {"de": "die Schwarzarbeit", "ru": "нелегальная работа", "ex": "Schwarzarbeit ist verbreitet.", "exRu": "Нелегальная работа распространена."},
+    {"de": "der Sozialstaat", "ru": "социальное государство", "ex": "Der Sozialstaat hilft Bedürftigen.", "exRu": "Социальное государство помогает нуждающимся."},
+    {"de": "das Bürgergeld", "ru": "базовое пособие", "ex": "Er bezieht Bürgergeld.", "exRu": "Он получает базовое пособие."},
+    {"de": "der soziale Aufstieg", "ru": "социальный подъём", "ex": "Der soziale Aufstieg ist schwieriger geworden.", "exRu": "Подняться по социальной лестнице стало труднее."},
+    {"de": "die Ausgrenzung", "ru": "исключение, маргинализация", "ex": "Armut führt zu Ausgrenzung.", "exRu": "Бедность ведёт к социальной изоляции."},
+    {"de": "die Wohlfahrtsverbände", "ru": "благотворительные объединения", "ex": "Die Wohlfahrtsverbände fordern mehr Geld.", "exRu": "Благотворительные объединения требуют больше денег."},
+    {"de": "der Sozialarbeiter", "ru": "социальный работник", "ex": "Die Sozialarbeiterin besucht die Familien.", "exRu": "Социальная работница навещает семьи."},
+    {"de": "die Umverteilung", "ru": "перераспределение", "ex": "Wir brauchen eine Umverteilung des Vermögens.", "exRu": "Нам нужно перераспределение богатства."},
+    {"de": "die Vermögenssteuer", "ru": "налог на имущество (на богатство)", "ex": "Über eine Vermögenssteuer wird gestritten.", "exRu": "О налоге на богатство спорят."},
+    {"de": "das Privileg", "ru": "привилегия", "ex": "Ein Studium im Ausland ist ein Privileg.", "exRu": "Учёба за границей — привилегия."},
+    {"de": "benachteiligt", "ru": "в невыгодном положении", "ex": "Benachteiligte Stadtteile bekommen Fördergeld.", "exRu": "Неблагополучные районы получают субсидии."},
+    {"de": "der Brennpunkt", "ru": "проблемный район", "ex": "Die Schule liegt in einem sozialen Brennpunkt.", "exRu": "Школа находится в проблемном районе."},
+    {"de": "die Altersarmut", "ru": "бедность в старости", "ex": "Altersarmut betrifft vor allem Frauen.", "exRu": "Бедность в старости касается прежде всего женщин."},
+    {"de": "die Gerechtigkeit", "ru": "справедливость", "ex": "Gerechtigkeit ist ein hohes Gut.", "exRu": "Справедливость — высшая ценность."},
+    {"de": "gerecht", "ru": "справедливый", "ex": "Ist das System gerecht?", "exRu": "Справедлива ли система?"},
+    {"de": "die Würde", "ru": "достоинство", "ex": "Die Würde des Menschen ist unantastbar.", "exRu": "Достоинство человека неприкосновенно."},
+    {"de": "es leid sein", "ru": "устать от, надоесть", "ex": "Ich bin es leid, immer zu warten.", "exRu": "Мне надоело всё время ждать."},
+    {"de": "es kommt darauf an", "ru": "зависит от того", "ex": "Es kommt darauf an, wie man es sieht.", "exRu": "Зависит от того, как посмотреть."},
+    {"de": "die Spaltung der Gesellschaft", "ru": "раскол общества", "ex": "Die Spaltung der Gesellschaft nimmt zu.", "exRu": "Раскол общества усиливается."},
+    {"de": "die Lohnlücke", "ru": "разрыв в оплате труда", "ex": "Die Lohnlücke zwischen Männern und Frauen schließt sich langsam.", "exRu": "Разрыв в оплате между мужчинами и женщинами медленно сокращается."}
+  ]
+}

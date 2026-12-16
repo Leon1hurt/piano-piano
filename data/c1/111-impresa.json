@@ -1,0 +1,63 @@
+{
+  "id": "c1/111-impresa",
+  "title": "Стартапы и своё дело",
+  "titleIt": "Fare impresa",
+  "emoji": "💡",
+  "talk": {"role": "Джулия, основательница стартапа в Болонье", "scene": "Ты берёшь у неё интервью для подкаста о предпринимателях.", "tasks": ["спроси, чего она ожидала вначале: Pensava che sarebbe stato più facile?", "расскажи о своей идее и попроси совета", "обсудите риск, провал и инвесторов"]},
+  "grammar": {
+    "title": "Pensavo che sarebbe andata bene — будущее в прошлом",
+    "text": [
+      "Если главная часть в прошедшем времени, а действие придаточной было тогда «в будущем», в итальянском ставится condizionale passato, а не простой condizionale: Pensavo che sarebbe andata bene (я думал, что всё пройдёт хорошо). Ha detto che sarebbe venuto (он сказал, что придёт).",
+      "Это отличается от русского: мы говорим «сказал, что придёт» — будущее. В итальянском: Mi ha promesso che mi avrebbe chiamato. Ошибка: Mi ha promesso che mi chiamerebbe — так говорят в разговоре, но правильно и на экзамене — condizionale passato.",
+      "Если главная часть в настоящем, всё просто: Penso che andrà bene. Dice che verrà. Сравни: Sono sicuro che ce la faremo → Ero sicuro che ce l'avremmo fatta."
+    ],
+    "table": {
+      "head": ["Главная часть", "Будущее после неё", "Пример"],
+      "rows": [
+        ["presente", "futuro", "Dice che verrà."],
+        ["passato (ha detto, pensavo)", "condizionale passato", "Ha detto che sarebbe venuto."],
+        ["с avere", "avrebbe + participio", "Ha promesso che avrebbe pagato."],
+        ["с essere", "sarebbe + participio", "Pensavo che sarebbe stato facile."],
+        ["ce la faremo", "ce l'avremmo fatta", "Ero sicuro che ce l'avremmo fatta."]
+      ]
+    },
+    "drills": [
+      {"q": "Pensavo che l'idea ___ un successo.", "a": "sarebbe stata", "opts": ["sarebbe stata", "sarà", "sarebbe", "fosse"], "ru": "Я думал, что идея будет успешной.", "hint": "будущее в прошлом"},
+      {"q": "L'investitore ha promesso che ___ entro marzo.", "a": "avrebbe pagato", "opts": ["avrebbe pagato", "pagherà", "pagherebbe", "aveva pagato"], "ru": "Инвестор обещал, что заплатит до марта.", "hint": "avere + participio"},
+      {"q": "Dice che il prodotto ___ pronto a giugno.", "a": "sarà", "opts": ["sarà", "sarebbe stato", "fosse", "era"], "ru": "Он говорит, что продукт будет готов в июне.", "hint": "главная часть в настоящем"},
+      {"q": "Ero sicuro che ce l'___ fatta.", "a": "avremmo", "opts": ["avremmo", "avremo", "avessimo", "abbiamo"], "ru": "Я был уверен, что мы справимся.", "hint": "condizionale passato"},
+      {"q": "Mi hanno detto che mi ___ il giorno dopo.", "a": "avrebbero chiamato", "opts": ["avrebbero chiamato", "chiameranno", "chiamassero", "hanno chiamato"], "ru": "Мне сказали, что позвонят на следующий день.", "hint": "будущее в прошлом"},
+      {"q": "Nessuno immaginava che la startup ___ così in fretta.", "a": "sarebbe cresciuta", "opts": ["sarebbe cresciuta", "crescerà", "cresce", "cresceva"], "ru": "Никто не представлял, что стартап так быстро вырастет.", "hint": "crescere + essere"}
+    ]
+  },
+  "words": [
+    {"it": "l'imprenditoria", "ru": "предпринимательство", "ex": "L'imprenditoria femminile è in crescita.", "exRu": "Женское предпринимательство растёт."},
+    {"it": "la startup", "ru": "стартап", "ex": "La startup ha trovato nuovi investitori.", "exRu": "Стартап нашёл новых инвесторов."},
+    {"it": "fondare", "ru": "основывать", "ex": "Abbiamo fondato l'azienda nel 2020.", "exRu": "Мы основали компанию в 2020 году."},
+    {"it": "il socio", "ru": "партнёр, совладелец", "ex": "Il mio socio si occupa dei conti.", "exRu": "Мой партнёр отвечает за финансы."},
+    {"it": "il business plan", "ru": "бизнес-план", "ex": "Il business plan deve essere realistico.", "exRu": "Бизнес-план должен быть реалистичным."},
+    {"it": "l'investitore", "ru": "инвестор", "ex": "L'investitore vuole vedere i numeri.", "exRu": "Инвестор хочет видеть цифры."},
+    {"it": "il finanziamento", "ru": "финансирование", "ex": "Abbiamo ottenuto un finanziamento europeo.", "exRu": "Мы получили европейское финансирование."},
+    {"it": "il capitale", "ru": "капитал", "ex": "Ci serve più capitale.", "exRu": "Нам нужно больше капитала."},
+    {"it": "il rischio d'impresa", "ru": "предпринимательский риск", "ex": "Il rischio d'impresa è alto.", "exRu": "Предпринимательский риск высок."},
+    {"it": "il concorrente", "ru": "конкурент", "ex": "Il nostro concorrente ha abbassato i prezzi.", "exRu": "Наш конкурент снизил цены."},
+    {"it": "lanciare un prodotto", "ru": "запустить продукт", "ex": "Lanciamo il prodotto a settembre.", "exRu": "Мы запускаем продукт в сентябре."},
+    {"it": "la partita IVA", "ru": "ИП, номер плательщика НДС", "ex": "Ho aperto la partita IVA.", "exRu": "Я открыл ИП."},
+    {"it": "il commercialista", "ru": "бухгалтер-консультант", "ex": "Il commercialista prepara il bilancio.", "exRu": "Бухгалтер готовит баланс."},
+    {"it": "l'incubatore", "ru": "бизнес-инкубатор", "ex": "La startup è nata in un incubatore.", "exRu": "Стартап родился в бизнес-инкубаторе."},
+    {"it": "il pitch", "ru": "питч, презентация", "ex": "Ho tre minuti per il pitch.", "exRu": "У меня три минуты на питч."},
+    {"it": "la nicchia", "ru": "ниша", "ex": "Abbiamo trovato una nicchia di mercato.", "exRu": "Мы нашли рыночную нишу."},
+    {"it": "redditizio", "ru": "прибыльный", "ex": "È un'attività redditizia.", "exRu": "Это прибыльное дело."},
+    {"it": "mettersi in proprio", "ru": "открыть своё дело", "ex": "A trent'anni mi sono messo in proprio.", "exRu": "В тридцать я открыл своё дело."},
+    {"it": "il crowdfunding", "ru": "краудфандинг", "ex": "Abbiamo raccolto i soldi con il crowdfunding.", "exRu": "Мы собрали деньги через краудфандинг."},
+    {"it": "la scommessa", "ru": "пари; рискованная ставка", "ex": "Questa azienda è stata una scommessa.", "exRu": "Эта компания была рискованной ставкой."},
+    {"it": "il made in Italy", "ru": "итальянское производство (бренд)", "ex": "Puntiamo sul made in Italy.", "exRu": "Мы делаем ставку на итальянское производство."},
+    {"it": "l'amministratore delegato", "ru": "генеральный директор", "ex": "L'amministratore delegato ha presentato il piano.", "exRu": "Генеральный директор представил план."},
+    {"it": "la quota di mercato", "ru": "доля рынка", "ex": "Abbiamo il dieci per cento della quota di mercato.", "exRu": "У нас десять процентов рынка."},
+    {"it": "il margine", "ru": "маржа", "ex": "I margini sono bassi.", "exRu": "Маржа низкая."},
+    {"it": "la fiera", "ru": "выставка, ярмарка", "ex": "Presentiamo il prodotto alla fiera.", "exRu": "Мы представим продукт на выставке."},
+    {"it": "scalare", "ru": "масштабировать", "ex": "Il modello è difficile da scalare.", "exRu": "Модель трудно масштабировать."},
+    {"it": "il venture capital", "ru": "венчурный капитал", "ex": "Cerchiamo fondi di venture capital.", "exRu": "Мы ищем венчурные фонды."},
+    {"it": "la sede legale", "ru": "юридический адрес", "ex": "La sede legale è a Milano.", "exRu": "Юридический адрес — в Милане."}
+  ]
+}

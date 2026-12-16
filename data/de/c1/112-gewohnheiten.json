@@ -1,0 +1,63 @@
+{
+  "id": "c1/112-gewohnheiten",
+  "title": "Привычки и перемены",
+  "titleDe": "Gewohnheiten und Veränderungen",
+  "emoji": "🔁",
+  "talk": {"role": "Tobias, лайф-коуч из Кёльна", "scene": "Ты на первой сессии и хочешь изменить свои привычки.", "tasks": ["расскажи о привычках: Ich pflege abends zu lesen… / Ich habe aufgehört zu rauchen", "скажи, что грозит сорваться: Mein Plan droht zu scheitern", "составьте вместе план на месяц"]},
+  "grammar": {
+    "title": "Er pflegte zu sagen, der Plan droht zu scheitern — глаголы с zu",
+    "text": [
+      "Некоторые глаголы с zu + инфинитив меняют значение и работают почти как модальные. Pflegen zu — «иметь обыкновение» (книжно): Mein Opa pflegte zu sagen: … (дедушка любил говорить). Er pflegt um sechs aufzustehen.",
+      "Drohen zu — «грозить, рисковать (о плохом)», обычно о вещах и ситуациях: Das Haus droht einzustürzen (дом грозит обрушиться). Der Plan droht zu scheitern. Versprechen zu — «обещать (стать)»: Der Abend verspricht interessant zu werden (вечер обещает быть интересным).",
+      "Фазовые глаголы: anfangen / beginnen zu, aufhören zu (перестать), es schaffen zu (суметь), sich angewöhnen / sich abgewöhnen, etwas zu tun (привыкнуть / отвыкнуть): Ich habe mir abgewöhnt, abends zu naschen."
+    ],
+    "table": {
+      "head": ["Глагол", "Значение", "Пример"],
+      "rows": [
+        ["pflegen zu", "иметь обыкновение", "Er pflegte zu sagen: …"],
+        ["drohen zu", "грозить (о плохом)", "Das Projekt droht zu scheitern."],
+        ["versprechen zu", "обещать (стать)", "Es verspricht spannend zu werden."],
+        ["aufhören zu", "перестать", "Ich habe aufgehört zu rauchen."],
+        ["sich abgewöhnen, … zu", "отучиться", "Ich gewöhne mir ab, zu naschen."]
+      ]
+    },
+    "drills": [
+      {"q": "Mein Großvater ___ zu sagen: Morgenstund hat Gold im Mund.", "a": "pflegte", "opts": ["pflegte", "drohte", "versprach", "hörte"], "ru": "Мой дедушка любил говорить: кто рано встаёт, тому бог подаёт.", "hint": "иметь обыкновение"},
+      {"q": "Ohne Disziplin droht der Plan ___ scheitern.", "a": "zu", "opts": ["zu", "um", "—", "für"], "ru": "Без дисциплины план грозит провалиться.", "hint": "drohen + … + инфинитив"},
+      {"q": "Der Abend ___ interessant zu werden.", "a": "verspricht", "opts": ["verspricht", "droht", "pflegt", "hört auf"], "ru": "Вечер обещает быть интересным.", "hint": "обещает (о хорошем)"},
+      {"q": "Vor zwei Jahren habe ich aufgehört ___ rauchen.", "a": "zu", "opts": ["zu", "mit", "um", "—"], "ru": "Два года назад я бросил курить.", "hint": "aufhören …"},
+      {"q": "Ich habe mir ___, abends Süßes zu essen.", "a": "abgewöhnt", "opts": ["abgewöhnt", "angewöhnt", "aufgehört", "gepflegt"], "ru": "Я отучился есть сладкое по вечерам.", "hint": "отучиться"},
+      {"q": "Das alte Haus droht ___.", "a": "einzustürzen", "opts": ["einzustürzen", "zu einstürzen", "einstürzen", "eingestürzt"], "ru": "Старый дом грозит обрушиться.", "hint": "zu внутри отделяемого глагола"}
+    ]
+  },
+  "words": [
+    {"de": "die Gewohnheit", "ru": "привычка", "ex": "Gewohnheiten zu ändern ist schwer.", "exRu": "Менять привычки трудно."},
+    {"de": "sich angewöhnen", "ru": "привыкнуть, завести привычку", "ex": "Ich habe mir angewöhnt, früh aufzustehen.", "exRu": "Я завёл привычку рано вставать."},
+    {"de": "sich abgewöhnen", "ru": "отвыкнуть, бросить", "ex": "Ich will mir das Rauchen abgewöhnen.", "exRu": "Я хочу бросить курить."},
+    {"de": "die Routine", "ru": "распорядок", "ex": "Morgens habe ich eine feste Routine.", "exRu": "По утрам у меня чёткий распорядок."},
+    {"de": "das Laster", "ru": "порок, вредная привычка", "ex": "Rauchen ist mein einziges Laster.", "exRu": "Курение — моя единственная вредная привычка."},
+    {"de": "pflegen zu", "ru": "иметь обыкновение", "ex": "Er pflegt sonntags zu wandern.", "exRu": "По воскресеньям он обычно ходит в походы."},
+    {"de": "drohen zu", "ru": "грозить", "ex": "Das Projekt droht zu scheitern.", "exRu": "Проект грозит провалиться."},
+    {"de": "aufschieben", "ru": "откладывать", "ex": "Ich schiebe alles auf.", "exRu": "Я всё откладываю."},
+    {"de": "die Aufschieberitis", "ru": "прокрастинация (разг.)", "ex": "Ich leide an Aufschieberitis.", "exRu": "Я страдаю прокрастинацией."},
+    {"de": "die Willenskraft", "ru": "сила воли", "ex": "Dafür braucht man Willenskraft.", "exRu": "Для этого нужна сила воли."},
+    {"de": "der innere Schweinehund", "ru": "внутренний лентяй", "ex": "Ich muss meinen inneren Schweinehund überwinden.", "exRu": "Мне нужно победить внутреннего лентяя."},
+    {"de": "der gute Vorsatz", "ru": "благое намерение", "ex": "Gute Vorsätze für das neue Jahr.", "exRu": "Благие намерения на новый год."},
+    {"de": "der Rückfall", "ru": "срыв, рецидив", "ex": "Nach einem Monat hatte ich einen Rückfall.", "exRu": "Через месяц я сорвался."},
+    {"de": "die Selbstdisziplin", "ru": "самодисциплина", "ex": "Selbstdisziplin schlägt Talent.", "exRu": "Самодисциплина побеждает талант."},
+    {"de": "sich gönnen", "ru": "позволить себе", "ex": "Samstags gönne ich mir ein Stück Kuchen.", "exRu": "По субботам я позволяю себе кусок торта."},
+    {"de": "verzichten auf", "ru": "отказываться от", "ex": "Auf Kaffee verzichte ich nicht.", "exRu": "От кофе я не откажусь."},
+    {"de": "der Automatismus", "ru": "автоматизм", "ex": "Nach drei Monaten wird es zum Automatismus.", "exRu": "Через три месяца это становится автоматизмом."},
+    {"de": "die Veränderung", "ru": "перемена", "ex": "Veränderung macht Angst.", "exRu": "Перемены пугают."},
+    {"de": "lustlos", "ru": "без желания, вялый", "ex": "Heute bin ich total lustlos.", "exRu": "Сегодня мне совсем ничего не хочется."},
+    {"de": "die Frühaufsteherin", "ru": "жаворонок (о женщине)", "ex": "Ich bin eine Frühaufsteherin.", "exRu": "Я жаворонок."},
+    {"de": "die Nachteule", "ru": "сова (о человеке)", "ex": "Mein Bruder ist eine Nachteule.", "exRu": "Мой брат — сова."},
+    {"de": "Schritt für Schritt", "ru": "шаг за шагом", "ex": "Man ändert sich Schritt für Schritt.", "exRu": "Меняются шаг за шагом."},
+    {"de": "das Tagebuch", "ru": "дневник", "ex": "Ich führe ein Gewohnheitstagebuch.", "exRu": "Я веду дневник привычек."},
+    {"de": "naschen", "ru": "лакомиться, таскать сладкое", "ex": "Abends nasche ich gern.", "exRu": "Вечером я люблю сладенькое."},
+    {"de": "rückfällig werden", "ru": "сорваться (снова начать)", "ex": "Bei der Party wurde ich rückfällig.", "exRu": "На вечеринке я сорвался."},
+    {"de": "es schaffen", "ru": "суметь, справиться", "ex": "Ich habe es geschafft, jeden Tag zu laufen.", "exRu": "Я сумел бегать каждый день."},
+    {"de": "der Trott", "ru": "рутина, колея", "ex": "Ich will raus aus dem alten Trott.", "exRu": "Хочу вырваться из старой колеи."},
+    {"de": "antriebslos", "ru": "без энергии, апатичный", "ex": "Im Winter bin ich oft antriebslos.", "exRu": "Зимой я часто апатичен."}
+  ]
+}

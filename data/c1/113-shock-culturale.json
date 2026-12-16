@@ -1,0 +1,63 @@
+{
+  "id": "c1/113-shock-culturale",
+  "title": "Культурный шок",
+  "titleIt": "Lo shock culturale",
+  "emoji": "🧳",
+  "talk": {"role": "Ахмед, студент по обмену, живёт в Италии полгода", "scene": "Вы обмениваетесь впечатлениями о жизни в чужой стране.", "tasks": ["расскажи, что тебя удивило в Италии: Qui il caffè viene bevuto in piedi…", "используй venire и essere в пассиве: Il pranzo viene servito alle 13", "дайте друг другу советы, как привыкнуть"]},
+  "grammar": {
+    "title": "Viene servito / è servito — venire и essere в пассиве",
+    "text": [
+      "Пассив можно строить с essere и с venire. Venire подчёркивает процесс, действие: Il pranzo viene servito alle 13 (обед подают в 13). Essere — часто результат, состояние: Il pranzo è servito! (обед подан!). Venire используется только в простых временах: viene, veniva, verrà, venisse.",
+      "В сложных временах — только essere: Il caffè è stato servito (не «è venuto servito»). Venire помогает избежать двусмысленности: La porta è chiusa (закрыта — состояние) — La porta viene chiusa alle dieci (её закрывают в десять).",
+      "Есть и третий вариант — andare + participio (нужно): Il conto va pagato alla cassa. А в описании обычаев очень часто si passivante: Qui si mangia tardi, si salutano tutti con due baci."
+    ],
+    "table": {
+      "head": ["Пассив", "Значение", "Пример"],
+      "rows": [
+        ["venire + participio", "процесс, регулярность", "La cena viene servita alle 21."],
+        ["essere + participio", "результат, состояние", "Il negozio è chiuso."],
+        ["essere stato", "сложные времена", "Il museo è stato riaperto."],
+        ["andare + participio", "нужно", "Il biglietto va timbrato."],
+        ["si passivante", "обычаи, «здесь так»", "Qui si cena tardi."]
+      ]
+    },
+    "drills": [
+      {"q": "In Italia il caffè ___ bevuto spesso al banco.", "a": "viene", "opts": ["viene", "va", "ha", "sta"], "ru": "В Италии кофе часто пьют у стойки.", "hint": "процесс, обычай"},
+      {"q": "Il museo ___ stato riaperto l'anno scorso.", "a": "è", "opts": ["è", "viene", "va", "ha"], "ru": "Музей вновь открыли в прошлом году.", "hint": "сложное время — только essere"},
+      {"q": "Il biglietto ___ timbrato prima di salire.", "a": "va", "opts": ["va", "viene", "è", "sta"], "ru": "Билет нужно прокомпостировать перед посадкой.", "hint": "нужно"},
+      {"q": "La porta ___ chiusa ogni sera alle dieci.", "a": "viene", "opts": ["viene", "è stata", "va", "ha"], "ru": "Дверь закрывают каждый вечер в десять.", "hint": "регулярное действие"},
+      {"q": "Qui ___ cena molto tardi.", "a": "si", "opts": ["si", "ci", "ne", "lo"], "ru": "Здесь ужинают очень поздно.", "hint": "безличное"},
+      {"q": "Quando siamo arrivati, il negozio ___ già chiuso.", "a": "era", "opts": ["era", "veniva", "andava", "aveva"], "ru": "Когда мы пришли, магазин был уже закрыт.", "hint": "состояние"}
+    ]
+  },
+  "words": [
+    {"it": "lo studente Erasmus", "ru": "студент по обмену", "ex": "Gli studenti Erasmus fanno amicizia subito.", "exRu": "Студенты по обмену сразу заводят друзей."},
+    {"it": "lo stereotipo", "ru": "стереотип", "ex": "Non tutti gli italiani gesticolano: è uno stereotipo.", "exRu": "Не все итальянцы жестикулируют — это стереотип."},
+    {"it": "il pregiudizio culturale", "ru": "культурное предубеждение", "ex": "Ho superato i miei pregiudizi culturali.", "exRu": "Я преодолел свои культурные предубеждения."},
+    {"it": "le usanze", "ru": "обычаи", "ex": "Rispetto le usanze locali.", "exRu": "Я уважаю местные обычаи."},
+    {"it": "la gaffe", "ru": "оплошность", "ex": "Ho fatto una gaffe chiedendo il cappuccino alle otto di sera.", "exRu": "Я оплошал, заказав капучино в восемь вечера."},
+    {"it": "gesticolare", "ru": "жестикулировать", "ex": "Gli italiani gesticolano molto.", "exRu": "Итальянцы много жестикулируют."},
+    {"it": "il quarto d'ora accademico", "ru": "«академические» 15 минут опоздания", "ex": "Il professore arriva col quarto d'ora accademico.", "exRu": "Профессор приходит с опозданием на 15 минут."},
+    {"it": "la stretta di mano", "ru": "рукопожатие", "ex": "Con il capo basta una stretta di mano.", "exRu": "С начальником достаточно рукопожатия."},
+    {"it": "lo spazio personale", "ru": "личное пространство", "ex": "Qui lo spazio personale è più piccolo.", "exRu": "Здесь личное пространство меньше."},
+    {"it": "la mentalità", "ru": "менталитет", "ex": "La mentalità del Sud è diversa.", "exRu": "Менталитет юга другой."},
+    {"it": "il malinteso culturale", "ru": "культурное недоразумение", "ex": "È nato un malinteso culturale.", "exRu": "Возникло культурное недоразумение."},
+    {"it": "spaesato", "ru": "растерянный (в новом месте)", "ex": "I primi giorni ero spaesato.", "exRu": "Первые дни я был растерян."},
+    {"it": "estraneo", "ru": "чуждый, посторонний", "ex": "Mi sentivo estraneo a tutto.", "exRu": "Я чувствовал себя чужим всему."},
+    {"it": "l'ospitalità", "ru": "гостеприимство", "ex": "L'ospitalità del Sud è famosa.", "exRu": "Южное гостеприимство знаменито."},
+    {"it": "il coinquilino", "ru": "сосед по квартире", "ex": "Il mio coinquilino è spagnolo.", "exRu": "Мой сосед по квартире — испанец."},
+    {"it": "il permesso di studio", "ru": "студенческая виза", "ex": "Ho ottenuto il permesso di studio.", "exRu": "Я получил студенческую визу."},
+    {"it": "lo sportello stranieri", "ru": "отдел для иностранцев", "ex": "Allo sportello stranieri mi hanno aiutato.", "exRu": "В отделе для иностранцев мне помогли."},
+    {"it": "la luna di miele", "ru": "медовый месяц (первый этап)", "ex": "All'inizio è come una luna di miele.", "exRu": "Вначале — как медовый месяц."},
+    {"it": "il disagio", "ru": "дискомфорт", "ex": "Ho provato un forte disagio.", "exRu": "Я испытывал сильный дискомфорт."},
+    {"it": "lo scambio culturale", "ru": "культурный обмен", "ex": "Lo scambio culturale arricchisce.", "exRu": "Культурный обмен обогащает."},
+    {"it": "arricchire", "ru": "обогащать", "ex": "Vivere all'estero mi ha arricchito.", "exRu": "Жизнь за границей меня обогатила."},
+    {"it": "l'apertura mentale", "ru": "открытость ума", "ex": "Ci vuole apertura mentale.", "exRu": "Нужна открытость ума."},
+    {"it": "la tolleranza", "ru": "терпимость", "ex": "La tolleranza si impara.", "exRu": "Терпимости учатся."},
+    {"it": "il riposino", "ru": "дневной сон, тихий час", "ex": "Dopo pranzo tutti fanno il riposino.", "exRu": "После обеда все отдыхают."},
+    {"it": "timbrare", "ru": "компостировать", "ex": "Ricordati di timbrare il biglietto.", "exRu": "Не забудь прокомпостировать билет."},
+    {"it": "servire", "ru": "подавать (еду)", "ex": "La cena viene servita alle nove.", "exRu": "Ужин подают в девять."},
+    {"it": "la distanza culturale", "ru": "культурная дистанция", "ex": "La distanza culturale è minore di quanto pensassi.", "exRu": "Культурная дистанция меньше, чем я думал."},
+    {"it": "il tabù", "ru": "табу", "ex": "Parlare di soldi è un tabù.", "exRu": "Говорить о деньгах — табу."}
+  ]
+}

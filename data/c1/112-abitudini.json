@@ -1,0 +1,63 @@
+{
+  "id": "c1/112-abitudini",
+  "title": "Привычки и перемены",
+  "titleIt": "Abitudini e cambiamenti",
+  "emoji": "🔁",
+  "talk": {"role": "Себастьяно, лайф-коуч из Флоренции", "scene": "Ты на первой сессии и хочешь изменить свои привычки.", "tasks": ["расскажи, что ты бросил и что начал: Ho smesso di fumare, mi sono messo a correre", "используй finire per и tornare a: Finisco sempre per rimandare", "составьте вместе план на месяц"]},
+  "grammar": {
+    "title": "Mettersi a, smettere di, finire per — начало, конец, итог",
+    "text": [
+      "В итальянском фазу действия выражают глаголы с инфинитивом, и у каждого — свой предлог. Начало: cominciare a / iniziare a, mettersi a (взяться, вдруг начать): Si è messo a piangere. Конец: smettere di / finire di: Ho smesso di fumare. Ho finito di lavorare.",
+      "Повтор: tornare a / riprendere a (снова начать): Sono tornato a correre. Продолжение: continuare a: Continuo a rimandare. Привычка: essere solito + infinito (иметь обыкновение): Sono solito alzarmi alle sei.",
+      "Итог: finire per / finire col + infinito (в итоге, кончить тем, что): Finisco sempre per rimandare (в итоге я всегда откладываю). Stare per (вот-вот) ты уже знаешь. Запоминай глагол вместе с предлогом!"
+    ],
+    "table": {
+      "head": ["Фаза", "Глагол + предлог", "Пример"],
+      "rows": [
+        ["начало", "cominciare a, mettersi a", "Si è messa a ridere."],
+        ["конец", "smettere di, finire di", "Ho smesso di bere caffè."],
+        ["снова", "tornare a, riprendere a", "Sono tornato a nuotare."],
+        ["продолжение", "continuare a", "Continuo a dimenticare."],
+        ["итог", "finire per / col", "Finisco per cedere."]
+      ]
+    },
+    "drills": [
+      {"q": "Due anni fa ho smesso ___ fumare.", "a": "di", "opts": ["di", "a", "per", "da"], "ru": "Два года назад я бросил курить.", "hint": "smettere …"},
+      {"q": "Appena ha sentito la notizia, si è messa ___ piangere.", "a": "a", "opts": ["a", "di", "per", "da"], "ru": "Едва услышав новость, она расплакалась.", "hint": "mettersi …"},
+      {"q": "Dopo l'infortunio sono tornato ___ correre.", "a": "a", "opts": ["a", "di", "per", "da"], "ru": "После травмы я снова начал бегать.", "hint": "tornare …"},
+      {"q": "Prometto di studiare, ma finisco sempre ___ guardare serie.", "a": "per", "opts": ["per", "di", "a", "da"], "ru": "Обещаю учиться, но в итоге всегда смотрю сериалы.", "hint": "в итоге"},
+      {"q": "Sono ___ alzarmi alle sei, anche la domenica.", "a": "solito", "opts": ["solito", "abituale", "sempre", "usato"], "ru": "Я обычно встаю в шесть, даже по воскресеньям.", "hint": "иметь обыкновение"},
+      {"q": "Nonostante i consigli, continua ___ mangiare male.", "a": "a", "opts": ["a", "di", "per", "con"], "ru": "Несмотря на советы, он продолжает плохо питаться.", "hint": "continuare …"}
+    ]
+  },
+  "words": [
+    {"it": "l'abitudine", "ru": "привычка", "ex": "È difficile cambiare abitudini.", "exRu": "Трудно менять привычки."},
+    {"it": "la routine", "ru": "распорядок, рутина", "ex": "La mattina ho una routine fissa.", "exRu": "По утрам у меня чёткий распорядок."},
+    {"it": "il vizio", "ru": "вредная привычка, порок", "ex": "Il fumo è il mio unico vizio.", "exRu": "Курение — моя единственная вредная привычка."},
+    {"it": "smettere di", "ru": "перестать, бросить", "ex": "Ho smesso di mangiare zucchero.", "exRu": "Я перестал есть сахар."},
+    {"it": "mettersi a", "ru": "взяться, начать", "ex": "Si è messo a studiare il cinese.", "exRu": "Он взялся учить китайский."},
+    {"it": "tornare a", "ru": "снова начать", "ex": "Sono tornata a dipingere.", "exRu": "Я снова начала рисовать."},
+    {"it": "finire per", "ru": "в итоге (сделать)", "ex": "Finisco sempre per arrivare tardi.", "exRu": "В итоге я всегда опаздываю."},
+    {"it": "essere solito", "ru": "иметь обыкновение", "ex": "Ero solito leggere prima di dormire.", "exRu": "Я обычно читал перед сном."},
+    {"it": "rimandare", "ru": "откладывать", "ex": "Smetti di rimandare!", "exRu": "Хватит откладывать!"},
+    {"it": "la procrastinazione", "ru": "прокрастинация", "ex": "La procrastinazione è il mio nemico.", "exRu": "Прокрастинация — мой враг."},
+    {"it": "la forza di volontà", "ru": "сила воли", "ex": "Ci vuole forza di volontà.", "exRu": "Нужна сила воли."},
+    {"it": "la costanza", "ru": "постоянство, упорство", "ex": "La costanza dà risultati.", "exRu": "Упорство даёт результаты."},
+    {"it": "costante", "ru": "постоянный", "ex": "Serve un impegno costante.", "exRu": "Нужны постоянные усилия."},
+    {"it": "il proposito", "ru": "намерение, зарок", "ex": "I buoni propositi per l'anno nuovo.", "exRu": "Добрые намерения на новый год."},
+    {"it": "la ricaduta", "ru": "срыв, рецидив", "ex": "Dopo un mese ho avuto una ricaduta.", "exRu": "Через месяц у меня был срыв."},
+    {"it": "disintossicarsi", "ru": "избавиться от зависимости", "ex": "Voglio disintossicarmi dai social.", "exRu": "Хочу избавиться от зависимости от соцсетей."},
+    {"it": "la disciplina", "ru": "дисциплина", "ex": "La disciplina batte il talento.", "exRu": "Дисциплина побеждает талант."},
+    {"it": "lo sgarro", "ru": "поблажка (нарушение режима)", "ex": "Il sabato mi concedo uno sgarro.", "exRu": "По субботам я позволяю себе поблажку."},
+    {"it": "concedersi", "ru": "позволять себе", "ex": "Mi concedo un dolce a settimana.", "exRu": "Я позволяю себе один десерт в неделю."},
+    {"it": "rinunciare a", "ru": "отказываться от", "ex": "Non rinuncio al caffè.", "exRu": "От кофе я не откажусь."},
+    {"it": "il diario", "ru": "дневник", "ex": "Scrivo un diario delle abitudini.", "exRu": "Я веду дневник привычек."},
+    {"it": "passo dopo passo", "ru": "шаг за шагом", "ex": "Si cambia passo dopo passo.", "exRu": "Меняются шаг за шагом."},
+    {"it": "la ricompensa", "ru": "награда", "ex": "Dopo l'allenamento c'è una ricompensa.", "exRu": "После тренировки — награда."},
+    {"it": "l'automatismo", "ru": "автоматизм", "ex": "Dopo tre mesi diventa un automatismo.", "exRu": "Через три месяца это становится автоматизмом."},
+    {"it": "il cambiamento", "ru": "перемена", "ex": "Il cambiamento fa paura.", "exRu": "Перемены пугают."},
+    {"it": "sgarrare", "ru": "нарушить режим", "ex": "Ieri ho sgarrato con la pizza.", "exRu": "Вчера я сорвался на пиццу."},
+    {"it": "il buon proposito", "ru": "благое намерение", "ex": "I buoni propositi durano poco.", "exRu": "Благие намерения недолговечны."},
+    {"it": "svogliato", "ru": "без желания, вялый", "ex": "Oggi mi sento svogliato.", "exRu": "Сегодня мне ничего не хочется."}
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "c1/111-gruenden",
+  "title": "Стартапы и своё дело",
+  "titleDe": "Ein Unternehmen gründen",
+  "emoji": "💡",
+  "talk": {"role": "Sophie, основательница стартапа в Мюнхене", "scene": "Ты берёшь у неё интервью для подкаста о предпринимателях.", "tasks": ["спроси, чего она ожидала вначале: Dachten Sie, es würde leichter sein?", "расскажи о своей идее и попроси совета", "обсудите риск, провал и инвесторов"]},
+  "grammar": {
+    "title": "Ich dachte, es würde klappen — будущее в прошлом",
+    "text": [
+      "Если мы рассказываем о прошлом, а действие тогда было ещё в будущем, в немецком используют würde + инфинитив: Ich dachte, es würde klappen (я думал, что получится). Sie versprach, dass sie anrufen würde (она обещала, что позвонит).",
+      "Это не «бы» — здесь würde значит будущее с точки зрения прошлого. В русском мы говорим «думал, что получится» — будущее время. Ошибка: Ich dachte, es wird klappen — в разговоре встречается, но в письменной речи лучше würde.",
+      "Если главная часть в настоящем, ставим обычное будущее или настоящее: Ich glaube, es wird klappen. В книгах вместо würde иногда стоит sollte: Damals wusste er noch nicht, dass er reich werden sollte (что ему суждено разбогатеть)."
+    ],
+    "table": {
+      "head": ["Главная часть", "Будущее после неё", "Пример"],
+      "rows": [
+        ["Präsens", "Futur / Präsens", "Ich glaube, es wird klappen."],
+        ["Präteritum / Perfekt", "würde + Infinitiv", "Ich dachte, es würde klappen."],
+        ["обещание", "versprach, dass … würde", "Er versprach, dass er zahlen würde."],
+        ["книжно: судьба", "sollte + Infinitiv", "…, dass er berühmt werden sollte."],
+        ["разговорно", "wird (допустимо)", "Ich dachte, das wird schwer."]
+      ]
+    },
+    "drills": [
+      {"q": "Ich dachte, die Idee ___ ein Erfolg werden.", "a": "würde", "opts": ["würde", "wird", "wurde", "werde"], "ru": "Я думал, что идея будет успешной.", "hint": "будущее в прошлом"},
+      {"q": "Der Investor versprach, dass er bis März zahlen ___.", "a": "würde", "opts": ["würde", "wird", "hat", "wurde"], "ru": "Инвестор пообещал, что заплатит до марта.", "hint": "глагол в конце"},
+      {"q": "Ich glaube, das Produkt ___ im Juni fertig sein.", "a": "wird", "opts": ["wird", "würde", "wurde", "hätte"], "ru": "Думаю, продукт будет готов в июне.", "hint": "главная часть в настоящем"},
+      {"q": "Niemand ahnte, dass das Start-up so schnell wachsen ___.", "a": "würde", "opts": ["würde", "wird", "wächst", "wuchs"], "ru": "Никто не подозревал, что стартап так быстро вырастет.", "hint": "würde + инфинитив"},
+      {"q": "Damals wusste sie nicht, dass sie einmal Millionärin werden ___.", "a": "sollte", "opts": ["sollte", "soll", "würde gewesen", "wurde"], "ru": "Тогда она не знала, что ей суждено стать миллионершей.", "hint": "книжно: судьба"},
+      {"q": "Sie sagten mir, sie ___ mich am nächsten Tag anrufen.", "a": "würden", "opts": ["würden", "werden", "wurden", "würde"], "ru": "Мне сказали, что позвонят на следующий день.", "hint": "sie (они) + würde-"}
+    ]
+  },
+  "words": [
+    {"de": "das Unternehmen", "ru": "предприятие, компания", "ex": "Sie hat mit zwanzig ein Unternehmen gegründet.", "exRu": "Она основала компанию в двадцать лет."},
+    {"de": "das Unternehmertum", "ru": "предпринимательство", "ex": "Unternehmertum sollte in der Schule gelehrt werden.", "exRu": "Предпринимательству следовало бы учить в школе."},
+    {"de": "das Start-up", "ru": "стартап", "ex": "Das Start-up hat neue Investoren gefunden.", "exRu": "Стартап нашёл новых инвесторов."},
+    {"de": "gründen", "ru": "основывать", "ex": "Wir haben die Firma 2020 gegründet.", "exRu": "Мы основали фирму в 2020 году."},
+    {"de": "der Gründer", "ru": "основатель", "ex": "Die Gründer sind erst 25.", "exRu": "Основателям всего 25."},
+    {"de": "der Mitgründer", "ru": "сооснователь", "ex": "Mein Mitgründer kümmert sich um die Finanzen.", "exRu": "Мой сооснователь отвечает за финансы."},
+    {"de": "der Businessplan", "ru": "бизнес-план", "ex": "Der Businessplan muss realistisch sein.", "exRu": "Бизнес-план должен быть реалистичным."},
+    {"de": "der Investor", "ru": "инвестор", "ex": "Der Investor will Zahlen sehen.", "exRu": "Инвестор хочет видеть цифры."},
+    {"de": "die Finanzierung", "ru": "финансирование", "ex": "Wir haben eine EU-Finanzierung bekommen.", "exRu": "Мы получили финансирование ЕС."},
+    {"de": "das Startkapital", "ru": "стартовый капитал", "ex": "Uns fehlt das Startkapital.", "exRu": "Нам не хватает стартового капитала."},
+    {"de": "die Pleite", "ru": "банкротство, провал", "ex": "Nach zwei Jahren kam die Pleite.", "exRu": "Через два года фирма разорилась."},
+    {"de": "das Risiko eingehen", "ru": "идти на риск", "ex": "Wer kein Risiko eingeht, gewinnt nicht.", "exRu": "Кто не рискует, тот не выигрывает."},
+    {"de": "der Kunde", "ru": "клиент", "ex": "Der Kunde ist König.", "exRu": "Клиент — король."},
+    {"de": "auf den Markt bringen", "ru": "вывести на рынок", "ex": "Im September bringen wir das Produkt auf den Markt.", "exRu": "В сентябре мы выведем продукт на рынок."},
+    {"de": "sich selbstständig machen", "ru": "открыть своё дело", "ex": "Mit dreißig habe ich mich selbstständig gemacht.", "exRu": "В тридцать я открыл своё дело."},
+    {"de": "der Steuerberater", "ru": "налоговый консультант", "ex": "Der Steuerberater macht die Bilanz.", "exRu": "Налоговый консультант составляет баланс."},
+    {"de": "der Gründerzuschuss", "ru": "субсидия для начинающих", "ex": "Ich habe einen Gründerzuschuss beantragt.", "exRu": "Я подал заявку на субсидию для начинающих."},
+    {"de": "die Nische", "ru": "ниша", "ex": "Wir haben eine Marktnische gefunden.", "exRu": "Мы нашли рыночную нишу."},
+    {"de": "rentabel", "ru": "рентабельный", "ex": "Das Geschäft ist rentabel.", "exRu": "Бизнес рентабелен."},
+    {"de": "das Geschäftsmodell", "ru": "бизнес-модель", "ex": "Das Geschäftsmodell ist nachhaltig.", "exRu": "Бизнес-модель устойчивая."},
+    {"de": "das Wagniskapital", "ru": "венчурный капитал", "ex": "Wir suchen Wagniskapital.", "exRu": "Мы ищем венчурный капитал."},
+    {"de": "die Schwarze Null", "ru": "безубыточность", "ex": "Nächstes Jahr schreiben wir eine schwarze Null.", "exRu": "В следующем году выйдем в ноль."},
+    {"de": "die Messe", "ru": "выставка, ярмарка", "ex": "Wir stellen das Produkt auf der Messe vor.", "exRu": "Мы представим продукт на выставке."},
+    {"de": "skalieren", "ru": "масштабировать", "ex": "Das Modell lässt sich schwer skalieren.", "exRu": "Модель трудно масштабировать."},
+    {"de": "der Geschäftsführer", "ru": "директор (фирмы)", "ex": "Der Geschäftsführer hat den Plan vorgestellt.", "exRu": "Директор представил план."},
+    {"de": "der Marktanteil", "ru": "доля рынка", "ex": "Wir haben zehn Prozent Marktanteil.", "exRu": "У нас десять процентов рынка."},
+    {"de": "die Bewertung", "ru": "оценка (стоимости)", "ex": "Die Bewertung des Start-ups liegt bei zehn Millionen.", "exRu": "Стартап оценивается в десять миллионов."},
+    {"de": "die Gewinnspanne", "ru": "маржа", "ex": "Die Gewinnspanne ist gering.", "exRu": "Маржа небольшая."}
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "c1/113-kulturschock",
+  "title": "Культурный шок",
+  "titleDe": "Kulturschock",
+  "emoji": "🧳",
+  "talk": {"role": "Amir, студент по обмену, живёт в Германии полгода", "scene": "Вы обмениваетесь впечатлениями о жизни в чужой стране.", "tasks": ["расскажи, как всё было: In Berlin angekommen, fühlte ich mich verloren…", "назови, что тебя удивило: Mülltrennung, Pünktlichkeit, Sonntagsruhe", "дайте друг другу советы, как привыкнуть"]},
+  "grammar": {
+    "title": "In Berlin angekommen, … — причастные обороты",
+    "text": [
+      "В книжной и письменной речи придаточное можно сократить до причастного оборота. Partizip II — завершённое действие: Nachdem ich in Berlin angekommen war, … → In Berlin angekommen, rief ich meine Mutter an (приехав в Берлин, я позвонил маме).",
+      "Partizip I — одновременное действие: Während er im Zug saß, las er → Im Zug sitzend, las er (сидя в поезде, он читал). Оборот отделяется запятой, а главное предложение начинается с глагола: Vom Lärm geweckt, stand ich auf.",
+      "Подлежащее оборота и главного предложения должно совпадать! Устойчивые обороты: genau genommen (строго говоря), ehrlich gesagt (честно говоря), abgesehen davon (не считая этого), verglichen mit (по сравнению с)."
+    ],
+    "table": {
+      "head": ["Придаточное", "Оборот", "Перевод"],
+      "rows": [
+        ["Nachdem ich angekommen war, …", "Angekommen, …", "приехав, …"],
+        ["Während er im Zug saß, …", "Im Zug sitzend, …", "сидя в поезде, …"],
+        ["Weil ich vom Lärm geweckt wurde, …", "Vom Lärm geweckt, …", "разбуженный шумом, …"],
+        ["Wenn man es ehrlich sagt, …", "Ehrlich gesagt, …", "честно говоря, …"],
+        ["Wenn man es mit X vergleicht, …", "Verglichen mit X, …", "по сравнению с X"]
+      ]
+    },
+    "drills": [
+      {"q": "In Berlin ___, rief ich sofort meine Mutter an.", "a": "angekommen", "opts": ["angekommen", "ankommend", "ankommen", "angekommt"], "ru": "Приехав в Берлин, я сразу позвонил маме.", "hint": "завершённое действие"},
+      {"q": "Im Zug ___, las sie einen Reiseführer.", "a": "sitzend", "opts": ["sitzend", "gesessen", "sitzen", "gesetzt"], "ru": "Сидя в поезде, она читала путеводитель.", "hint": "одновременно — Partizip I"},
+      {"q": "Vom Lärm ___, stand ich um fünf Uhr auf.", "a": "geweckt", "opts": ["geweckt", "weckend", "wecken", "geweckend"], "ru": "Разбуженный шумом, я встал в пять утра.", "hint": "пассивный смысл"},
+      {"q": "___ gesagt, vermisse ich das Essen meiner Mutter.", "a": "Ehrlich", "opts": ["Ehrlich", "Ehrlichkeit", "Ehrlichen", "Ehrlicher"], "ru": "Честно говоря, я скучаю по маминой еде.", "hint": "устойчивый оборот"},
+      {"q": "___ mit Italien, ist Deutschland sehr pünktlich.", "a": "Verglichen", "opts": ["Verglichen", "Vergleichend", "Vergleich", "Verglich"], "ru": "По сравнению с Италией Германия очень пунктуальна.", "hint": "по сравнению с"},
+      {"q": "Laut lachend ___ die Kinder aus der Schule.", "a": "kamen", "opts": ["kamen", "die Kinder kamen", "kommend", "gekommen"], "ru": "Громко смеясь, дети вышли из школы.", "hint": "после оборота — сразу глагол"}
+    ]
+  },
+  "words": [
+    {"de": "der Austauschstudent", "ru": "студент по обмену", "ex": "Austauschstudenten finden schnell Freunde.", "exRu": "Студенты по обмену быстро находят друзей."},
+    {"de": "der Ausländer", "ru": "иностранец", "ex": "Ich fühlte mich als Ausländer.", "exRu": "Я чувствовал себя иностранцем."},
+    {"de": "das Heimweh", "ru": "тоска по дому", "ex": "An Weihnachten habe ich Heimweh.", "exRu": "На Рождество я скучаю по дому."},
+    {"de": "die Sonntagsruhe", "ru": "воскресный покой", "ex": "Sonntags ist Ruhe: Man darf nicht bohren.", "exRu": "В воскресенье тишина: сверлить нельзя."},
+    {"de": "das akademische Viertel", "ru": "«академические» 15 минут", "ex": "Die Vorlesung beginnt mit dem akademischen Viertel.", "exRu": "Лекция начинается на 15 минут позже."},
+    {"de": "die Direktheit", "ru": "прямота", "ex": "Die deutsche Direktheit hat mich überrascht.", "exRu": "Немецкая прямота меня удивила."},
+    {"de": "direkt", "ru": "прямой", "ex": "Die Leute hier sind sehr direkt.", "exRu": "Люди здесь очень прямые."},
+    {"de": "der Smalltalk", "ru": "светская беседа", "ex": "Smalltalk ist hier weniger üblich.", "exRu": "Светская болтовня здесь менее принята."},
+    {"de": "die Distanz", "ru": "дистанция", "ex": "Am Anfang spürte ich eine gewisse Distanz.", "exRu": "Вначале я ощущал некоторую дистанцию."},
+    {"de": "die Mentalität", "ru": "менталитет", "ex": "Die Mentalität im Norden ist anders.", "exRu": "Менталитет на севере другой."},
+    {"de": "orientierungslos", "ru": "растерянный", "ex": "Die ersten Tage war ich orientierungslos.", "exRu": "Первые дни я был растерян."},
+    {"de": "fremd", "ru": "чужой", "ex": "Ich fühlte mich fremd.", "exRu": "Я чувствовал себя чужим."},
+    {"de": "die Gastfreundschaft", "ru": "гостеприимство", "ex": "Die Gastfreundschaft hat mich berührt.", "exRu": "Гостеприимство меня тронуло."},
+    {"de": "die WG", "ru": "квартира на несколько жильцов", "ex": "Ich wohne in einer WG.", "exRu": "Я живу в общей квартире."},
+    {"de": "der Putzplan", "ru": "график уборки", "ex": "In der WG gibt es einen Putzplan.", "exRu": "В общей квартире есть график уборки."},
+    {"de": "die Phase", "ru": "фаза, этап", "ex": "Das Unbehagen ist eine normale Phase.", "exRu": "Дискомфорт — нормальный этап."},
+    {"de": "die Flitterwochen", "ru": "медовый месяц", "ex": "Am Anfang ist es wie Flitterwochen.", "exRu": "Вначале — как медовый месяц."},
+    {"de": "das Unbehagen", "ru": "дискомфорт", "ex": "Ich spürte ein starkes Unbehagen.", "exRu": "Я ощущал сильный дискомфорт."},
+    {"de": "der Kulturaustausch", "ru": "культурный обмен", "ex": "Kulturaustausch bereichert.", "exRu": "Культурный обмен обогащает."},
+    {"de": "bereichern", "ru": "обогащать", "ex": "Das Leben im Ausland hat mich bereichert.", "exRu": "Жизнь за границей меня обогатила."},
+    {"de": "die Offenheit", "ru": "открытость", "ex": "Man braucht Offenheit.", "exRu": "Нужна открытость."},
+    {"de": "die Toleranz", "ru": "терпимость", "ex": "Toleranz kann man lernen.", "exRu": "Терпимости можно научиться."},
+    {"de": "genau genommen", "ru": "строго говоря", "ex": "Genau genommen ist das kein Problem.", "exRu": "Строго говоря, это не проблема."},
+    {"de": "verglichen mit", "ru": "по сравнению с", "ex": "Verglichen mit Rom ist Berlin ruhig.", "exRu": "По сравнению с Римом Берлин спокойный."},
+    {"de": "abgesehen davon", "ru": "не считая этого", "ex": "Abgesehen davon gefällt mir alles.", "exRu": "Не считая этого, мне всё нравится."},
+    {"de": "sich heimisch fühlen", "ru": "чувствовать себя как дома", "ex": "Nach einem Jahr fühle ich mich heimisch.", "exRu": "Через год я чувствую себя как дома."},
+    {"de": "das Fettnäpfchen", "ru": "оплошность", "ex": "Ich bin in jedes Fettnäpfchen getreten.", "exRu": "Я попадал впросак на каждом шагу."},
+    {"de": "die Umgangsformen", "ru": "манеры", "ex": "Die Umgangsformen sind hier förmlicher.", "exRu": "Манеры здесь более формальные."}
+  ]
+}
