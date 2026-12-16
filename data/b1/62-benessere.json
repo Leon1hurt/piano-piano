@@ -1,0 +1,63 @@
+{
+  "id": "b1/62-benessere",
+  "title": "Здоровый образ жизни",
+  "titleIt": "Salute e benessere",
+  "emoji": "🧘",
+  "talk": {"role": "доктор Бьянки, твой семейный врач", "scene": "Ты пришёл на ежегодный осмотр, и врач расспрашивает о твоём образе жизни.", "tasks": ["опиши свой образ жизни: сон, еда, спорт, стресс", "переспроси инструкции: Questa medicina va presa …?", "спроси, как делаются анализы: Come vengono fatte le analisi?"]},
+  "grammar": {
+    "title": "Пассив: è stato scoperto, va presa",
+    "text": [
+      "Пассив — essere + причастие; причастие согласуется с подлежащим: La penicillina è stata scoperta da Fleming. Кто делает — da: Il paziente è stato visitato dal medico.",
+      "Вместо essere можно сказать venire, но только в простых временах (presente, imperfetto, futuro), не в passato prossimo: Le analisi vengono fatte la mattina. venire подчёркивает процесс.",
+      "andare + причастие — «нужно, следует»: Questa medicina va presa dopo i pasti. — Это лекарство нужно принимать после еды. Il modulo va firmato. — Бланк нужно подписать."
+    ],
+    "table": {
+      "head": ["Время", "Пример", "Перевод"],
+      "rows": [
+        ["presente", "Il pane viene fatto ogni mattina.", "Хлеб пекут каждое утро."],
+        ["passato prossimo", "La legge è stata approvata.", "Закон был принят."],
+        ["futuro", "I risultati saranno pubblicati domani.", "Результаты опубликуют завтра."],
+        ["andare + причастие", "La medicina va presa a stomaco pieno.", "Лекарство нужно принимать после еды."],
+        ["da + кто", "È stato operato da un chirurgo famoso.", "Его оперировал известный хирург."]
+      ]
+    },
+    "drills": [
+      {"q": "La penicillina è stata ___ da Fleming.", "a": "scoperta", "opts": ["scoperta", "scoperto", "scoperti", "scoprire"], "ru": "Пенициллин открыл Флеминг.", "hint": "la penicillina — ж. р."},
+      {"q": "Questa medicina ___ presa dopo i pasti.", "a": "va", "opts": ["va", "ha", "fa", "sta"], "ru": "Это лекарство нужно принимать после еды.", "hint": "«нужно»"},
+      {"q": "Le analisi ___ fatte ogni anno.", "a": "vengono", "opts": ["vengono", "viene", "hanno", "fanno"], "ru": "Анализы делают каждый год.", "hint": "venire, мн. ч."},
+      {"q": "Il paziente è stato operato ___ un chirurgo famoso.", "a": "da", "opts": ["da", "di", "per", "con"], "ru": "Пациента оперировал известный хирург.", "hint": "кто делает"},
+      {"q": "I risultati saranno ___ domani.", "a": "pubblicati", "opts": ["pubblicati", "pubblicato", "pubblicata", "pubblicare"], "ru": "Результаты опубликуют завтра.", "hint": "i risultati — м. р., мн. ч."},
+      {"q": "La legge contro il fumo è ___ approvata nel 2005.", "a": "stata", "opts": ["stata", "stato", "venuta", "avuta"], "ru": "Закон против курения был принят в 2005 году.", "hint": "passato prossimo — только essere"}
+    ]
+  },
+  "words": [
+    {"it": "lo stile di vita", "ru": "образ жизни", "ex": "Ha cambiato stile di vita.", "exRu": "Он изменил образ жизни."},
+    {"it": "il benessere", "ru": "благополучие, хорошее самочувствие", "ex": "Lo sport aiuta il benessere.", "exRu": "Спорт помогает хорошо себя чувствовать."},
+    {"it": "l'alimentazione", "ru": "питание", "ex": "Un'alimentazione sana è importante.", "exRu": "Здоровое питание важно."},
+    {"it": "equilibrato", "ru": "сбалансированный", "ex": "Segue una dieta equilibrata.", "exRu": "Он придерживается сбалансированной диеты."},
+    {"it": "il sovrappeso", "ru": "лишний вес", "ex": "Il sovrappeso è un problema diffuso.", "exRu": "Лишний вес — распространённая проблема."},
+    {"it": "dimagrire", "ru": "худеть", "ex": "È dimagrito cinque chili.", "exRu": "Он похудел на пять килограммов."},
+    {"it": "ingrassare", "ru": "толстеть, полнеть", "ex": "D'inverno ingrasso sempre un po'.", "exRu": "Зимой я всегда немного полнею."},
+    {"it": "il sonno", "ru": "сон", "ex": "Il sonno è fondamentale per la salute.", "exRu": "Сон — основа здоровья."},
+    {"it": "l'insonnia", "ru": "бессонница", "ex": "Soffro d'insonnia.", "exRu": "Я страдаю бессонницей."},
+    {"it": "la prevenzione", "ru": "профилактика", "ex": "La prevenzione è la miglior cura.", "exRu": "Профилактика — лучшее лечение."},
+    {"it": "il controllo", "ru": "осмотр, проверка", "ex": "Faccio un controllo ogni anno.", "exRu": "Я прохожу осмотр каждый год."},
+    {"it": "le analisi del sangue", "ru": "анализ крови", "ex": "Domani faccio le analisi del sangue.", "exRu": "Завтра сдаю кровь на анализ."},
+    {"it": "il medico di base", "ru": "семейный врач", "ex": "Prenoto una visita dal medico di base.", "exRu": "Записываюсь к семейному врачу."},
+    {"it": "lo screening", "ru": "обследование (массовое)", "ex": "Lo screening è gratuito dopo i cinquant'anni.", "exRu": "После пятидесяти обследование бесплатное."},
+    {"it": "ricoverare", "ru": "госпитализировать", "ex": "L'hanno ricoverato per una notte.", "exRu": "Его госпитализировали на одну ночь."},
+    {"it": "la vaccinazione", "ru": "вакцинация", "ex": "La vaccinazione è gratuita.", "exRu": "Вакцинация бесплатная."},
+    {"it": "smettere di fumare", "ru": "бросить курить", "ex": "Ho smesso di fumare due anni fa.", "exRu": "Я бросил курить два года назад."},
+    {"it": "la dipendenza", "ru": "зависимость", "ex": "Il telefono può creare dipendenza.", "exRu": "Телефон может вызвать зависимость."},
+    {"it": "la meditazione", "ru": "медитация", "ex": "Faccio meditazione ogni mattina.", "exRu": "Я медитирую каждое утро."},
+    {"it": "la salute mentale", "ru": "психическое здоровье", "ex": "Anche la salute mentale è importante.", "exRu": "Психическое здоровье тоже важно."},
+    {"it": "il battito cardiaco", "ru": "пульс, сердцебиение", "ex": "Lo smartwatch misura il battito cardiaco.", "exRu": "Смарт-часы измеряют пульс."},
+    {"it": "il colesterolo", "ru": "холестерин", "ex": "Ho il colesterolo un po' alto.", "exRu": "У меня немного повышен холестерин."},
+    {"it": "la terapia", "ru": "терапия, лечение", "ex": "La terapia dura un mese.", "exRu": "Лечение длится месяц."},
+    {"it": "a stomaco vuoto", "ru": "натощак", "ex": "Le analisi si fanno a stomaco vuoto.", "exRu": "Анализы сдают натощак."},
+    {"it": "il chirurgo", "ru": "хирург", "ex": "Il chirurgo l'ha operato ieri.", "exRu": "Хирург прооперировал его вчера."},
+    {"it": "l'intervento", "ru": "операция", "ex": "L'intervento è andato bene.", "exRu": "Операция прошла хорошо."},
+    {"it": "la convalescenza", "ru": "выздоровление (период)", "ex": "La convalescenza durerà due settimane.", "exRu": "Восстановление займёт две недели."},
+    {"it": "la sedentarietà", "ru": "малоподвижный образ жизни", "ex": "La sedentarietà fa male alla salute.", "exRu": "Малоподвижность вредит здоровью."}
+  ]
+}

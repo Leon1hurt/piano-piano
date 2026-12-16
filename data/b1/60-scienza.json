@@ -1,0 +1,64 @@
+{
+  "id": "b1/60-scienza",
+  "title": "Наука и изобретения",
+  "titleIt": "Scienza e invenzioni",
+  "emoji": "🔬",
+  "talk": {"role": "Дарио, гид в Музее науки и техники имени Леонардо да Винчи в Милане", "scene": "Ты на экскурсии, и гид спрашивает, какие изобретения важны для тебя.", "tasks": ["назови изобретение, без которого не можешь жить, и объясни почему", "расскажи, как ты учишься новому: Imparo guardando … / leggendo …", "спроси, что изменит искусственный интеллект"]},
+  "grammar": {
+    "title": "Gerundio: imparando, avendo finito",
+    "text": [
+      "Gerundio — как русское деепричастие («читая», «сделав»): -are → -ando, -ere и -ire → -endo (parlando, leggendo, partendo). Неправильные: fare — facendo, dire — dicendo, bere — bevendo. Studiando ogni giorno, ho imparato l'italiano.",
+      "Обычно у gerundio то же подлежащее, что и в главной части. Местоимения пишутся слитно: Guardandolo, ho capito. Pur + gerundio — «хотя»: Pur essendo stanco, è uscito.",
+      "Gerundio passato — avendo / essendo + причастие, действие случилось раньше: Avendo finito il lavoro, sono uscito. — Закончив работу, я вышел. С essere причастие согласуется: Essendo arrivata tardi, …"
+    ],
+    "table": {
+      "head": ["Инфинитив", "Gerundio", "Gerundio passato"],
+      "rows": [
+        ["parlare", "parlando", "avendo parlato"],
+        ["leggere", "leggendo", "avendo letto"],
+        ["partire", "partendo", "essendo partito / -a"],
+        ["fare", "facendo", "avendo fatto"],
+        ["dire", "dicendo", "avendo detto"],
+        ["bere", "bevendo", "avendo bevuto"]
+      ]
+    },
+    "drills": [
+      {"q": "___ ogni giorno, ho imparato l'italiano.", "a": "Studiando", "opts": ["Studiando", "Studiato", "Studiare", "Studio"], "ru": "Занимаясь каждый день, я выучил итальянский.", "hint": "-are → -ando"},
+      {"q": "Ho imparato molto ___ articoli scientifici.", "a": "leggendo", "opts": ["leggendo", "leggando", "letto", "leggere"], "ru": "Я многое узнал, читая научные статьи.", "hint": "-ere → -endo"},
+      {"q": "___ finito il lavoro, siamo andati al cinema.", "a": "Avendo", "opts": ["Avendo", "Essendo", "Avuto", "Avere"], "ru": "Закончив работу, мы пошли в кино.", "hint": "finire — с avere"},
+      {"q": "___ arrivata tardi, ha perso l'inizio della lezione.", "a": "Essendo", "opts": ["Essendo", "Avendo", "Stata", "Essere"], "ru": "Придя поздно, она пропустила начало урока.", "hint": "arrivare — с essere"},
+      {"q": "Pur ___ stanco, ha continuato a lavorare.", "a": "essendo", "opts": ["essendo", "stato", "essere", "è"], "ru": "Хотя он устал, он продолжал работать.", "hint": "pur + gerundio"},
+      {"q": "Mi rilasso ___ musica classica.", "a": "ascoltando", "opts": ["ascoltando", "ascoltato", "ascoltare", "ascolto"], "ru": "Я расслабляюсь, слушая классическую музыку.", "hint": "-are → -ando"}
+    ]
+  },
+  "words": [
+    {"it": "lo scienziato", "ru": "учёный", "ex": "È uno scienziato famoso.", "exRu": "Он известный учёный."},
+    {"it": "la ricerca", "ru": "исследование", "ex": "Lavora nella ricerca medica.", "exRu": "Она занимается медицинскими исследованиями."},
+    {"it": "il ricercatore", "ru": "исследователь", "ex": "I ricercatori hanno trovato una soluzione.", "exRu": "Исследователи нашли решение."},
+    {"it": "l'esperimento", "ru": "эксперимент", "ex": "L'esperimento è riuscito.", "exRu": "Эксперимент удался."},
+    {"it": "il laboratorio", "ru": "лаборатория", "ex": "Passa tutto il giorno in laboratorio.", "exRu": "Он весь день проводит в лаборатории."},
+    {"it": "la scoperta", "ru": "открытие", "ex": "È una scoperta importante.", "exRu": "Это важное открытие."},
+    {"it": "l'invenzione", "ru": "изобретение", "ex": "La ruota è un'invenzione antica.", "exRu": "Колесо — древнее изобретение."},
+    {"it": "inventare", "ru": "изобретать", "ex": "Chi ha inventato il telefono?", "exRu": "Кто изобрёл телефон?"},
+    {"it": "l'inventore", "ru": "изобретатель", "ex": "Leonardo era anche un inventore.", "exRu": "Леонардо был ещё и изобретателем."},
+    {"it": "il brevetto", "ru": "патент", "ex": "Ha ottenuto il brevetto.", "exRu": "Он получил патент."},
+    {"it": "la teoria", "ru": "теория", "ex": "È solo una teoria.", "exRu": "Это только теория."},
+    {"it": "dimostrare", "ru": "доказывать", "ex": "Bisogna dimostrare che funziona.", "exRu": "Нужно доказать, что это работает."},
+    {"it": "l'intelligenza artificiale", "ru": "искусственный интеллект", "ex": "L'intelligenza artificiale cambia il lavoro.", "exRu": "Искусственный интеллект меняет работу."},
+    {"it": "il robot", "ru": "робот", "ex": "Questo robot pulisce la casa.", "exRu": "Этот робот убирает дом."},
+    {"it": "lo sviluppo", "ru": "развитие", "ex": "Lo sviluppo della tecnologia è veloce.", "exRu": "Технологии развиваются быстро."},
+    {"it": "sviluppare", "ru": "развивать, разрабатывать", "ex": "Sviluppano un nuovo farmaco.", "exRu": "Они разрабатывают новое лекарство."},
+    {"it": "il progresso", "ru": "прогресс", "ex": "Il progresso non si ferma.", "exRu": "Прогресс не остановить."},
+    {"it": "innovativo", "ru": "инновационный", "ex": "È un'idea innovativa.", "exRu": "Это инновационная идея."},
+    {"it": "i dati", "ru": "данные", "ex": "Analizziamo i dati.", "exRu": "Анализируем данные."},
+    {"it": "analizzare", "ru": "анализировать", "ex": "Il computer analizza milioni di immagini.", "exRu": "Компьютер анализирует миллионы изображений."},
+    {"it": "il vaccino", "ru": "вакцина", "ex": "Il vaccino protegge dalla malattia.", "exRu": "Вакцина защищает от болезни."},
+    {"it": "lo spazio", "ru": "космос", "ex": "Vorrei andare nello spazio.", "exRu": "Я бы хотел полететь в космос."},
+    {"it": "l'astronauta", "ru": "космонавт, астронавт", "ex": "Samantha Cristoforetti è un'astronauta italiana.", "exRu": "Саманта Кристофоретти — итальянская астронавтка."},
+    {"it": "il pianeta", "ru": "планета", "ex": "Marte è il pianeta rosso.", "exRu": "Марс — красная планета."},
+    {"it": "il microscopio", "ru": "микроскоп", "ex": "Guardiamo le cellule al microscopio.", "exRu": "Посмотрим на клетки в микроскоп."},
+    {"it": "la lampadina", "ru": "лампочка", "ex": "Edison ha migliorato la lampadina.", "exRu": "Эдисон усовершенствовал лампочку."},
+    {"it": "l'ipotesi scientifica", "ru": "научная гипотеза", "ex": "Bisogna verificare l'ipotesi scientifica.", "exRu": "Нужно проверить научную гипотезу."},
+    {"it": "scientifico", "ru": "научный", "ex": "È un articolo scientifico.", "exRu": "Это научная статья."}
+  ]
+}

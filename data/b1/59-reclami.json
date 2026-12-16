@@ -1,0 +1,64 @@
+{
+  "id": "b1/59-reclami",
+  "title": "Жалобы и сервис",
+  "titleIt": "Vorrei fare un reclamo",
+  "emoji": "📦",
+  "talk": {"role": "Алессандра, оператор службы поддержки курьерской компании", "scene": "Твоя посылка не пришла, а курьер сказал по телефону странные вещи. Ты звонишь в поддержку.", "tasks": ["опиши проблему: Il pacco doveva arrivare …, ma …", "перескажи слова курьера: Il corriere mi ha detto che … / mi ha chiesto se …", "потребуй решение: Vorrei un rimborso / la sostituzione"]},
+  "grammar": {
+    "title": "Косвенная речь: Ha detto che era stanco",
+    "text": [
+      "Когда пересказываем чужие слова в прошлом (ha detto che…, mi ha chiesto se…), время сдвигается назад: presente → imperfetto, passato prossimo → trapassato, futuro → condizionale passato. «Sono stanco» → Ha detto che era stanco.",
+      "Меняются и лица и слова места-времени: io → lui/lei, qui → lì, oggi → quel giorno, domani → il giorno dopo, ieri → il giorno prima, questo → quello.",
+      "Вопрос без вопросительного слова — через se: «Vieni?» → Mi ha chiesto se venivo. Повелительное — через di + инфинитив: «Aspetta!» → Mi ha detto di aspettare."
+    ],
+    "table": {
+      "head": ["Прямая речь", "Ha detto / ha chiesto…"],
+      "rows": [
+        ["«Sono stanco.»", "…che era stanco."],
+        ["«Ho perso il treno.»", "…che aveva perso il treno."],
+        ["«Verrò domani.»", "…che sarebbe venuto il giorno dopo."],
+        ["«Abito qui.»", "…che abitava lì."],
+        ["«Vieni?»", "…se venivo."],
+        ["«Aspetta!»", "…di aspettare."]
+      ]
+    },
+    "drills": [
+      {"q": "Marco: «Sono stanco». — Marco ha detto che ___ stanco.", "a": "era", "opts": ["era", "sono", "sarei", "eri"], "ru": "Марко сказал, что устал.", "hint": "presente → imperfetto"},
+      {"q": "«Ho perso le chiavi». — Ha detto che ___ perso le chiavi.", "a": "aveva", "opts": ["aveva", "avevo", "avrei", "avesti"], "ru": "Он сказал, что потерял ключи.", "hint": "passato prossimo → trapassato"},
+      {"q": "«Ti chiamerò». — Ha promesso che mi ___.", "a": "avrebbe chiamato", "opts": ["avrebbe chiamato", "avrei chiamato", "chiamava", "chiamerei"], "ru": "Он обещал, что позвонит мне.", "hint": "futuro → condizionale passato"},
+      {"q": "«Vieni alla festa?» — Mi ha chiesto ___ andavo alla festa.", "a": "se", "opts": ["se", "che", "di", "cosa"], "ru": "Он спросил, пойду ли я на праздник.", "hint": "вопрос «да/нет»"},
+      {"q": "«Chiudi la porta!» — Mi ha detto ___ chiudere la porta.", "a": "di", "opts": ["di", "che", "a", "per"], "ru": "Он сказал мне закрыть дверь.", "hint": "повелительное → di + инфинитив"},
+      {"q": "«Abito qui da due anni». — Ha detto che abitava ___ da due anni.", "a": "lì", "opts": ["lì", "qui", "qua", "questo"], "ru": "Он сказал, что живёт там два года.", "hint": "qui → …"}
+    ]
+  },
+  "words": [
+    {"it": "il reclamo", "ru": "жалоба, претензия", "ex": "Vorrei fare un reclamo.", "exRu": "Я хотел бы подать жалобу."},
+    {"it": "lamentarsi", "ru": "жаловаться", "ex": "I clienti si lamentano del servizio.", "exRu": "Клиенты жалуются на обслуживание."},
+    {"it": "il rimborso", "ru": "возврат денег", "ex": "Ho chiesto il rimborso del biglietto.", "exRu": "Я попросил вернуть деньги за билет."},
+    {"it": "rimborsare", "ru": "возмещать, возвращать деньги", "ex": "Ci hanno rimborsato tutto.", "exRu": "Нам всё вернули."},
+    {"it": "il guasto", "ru": "поломка", "ex": "C'è un guasto alla lavatrice.", "exRu": "Стиральная машина сломалась."},
+    {"it": "difettoso", "ru": "бракованный", "ex": "Il telefono è difettoso.", "exRu": "Телефон бракованный."},
+    {"it": "la garanzia", "ru": "гарантия", "ex": "È ancora in garanzia?", "exRu": "Он ещё на гарантии?"},
+    {"it": "sostituire", "ru": "заменить", "ex": "Ce lo sostituiscono gratis.", "exRu": "Нам его бесплатно заменят."},
+    {"it": "la sostituzione", "ru": "замена", "ex": "Chiedo la sostituzione del prodotto.", "exRu": "Я прошу заменить товар."},
+    {"it": "il risarcimento", "ru": "компенсация ущерба", "ex": "Ho diritto a un risarcimento.", "exRu": "Мне положена компенсация."},
+    {"it": "il servizio clienti", "ru": "служба поддержки", "ex": "Ho chiamato il servizio clienti tre volte.", "exRu": "Я звонил в поддержку три раза."},
+    {"it": "l'assistenza", "ru": "сервис, техподдержка", "ex": "Il centro di assistenza è chiuso.", "exRu": "Сервисный центр закрыт."},
+    {"it": "l'addebito", "ru": "списание (денег)", "ex": "Ho trovato un addebito sbagliato.", "exRu": "Я обнаружил ошибочное списание."},
+    {"it": "la consegna", "ru": "доставка", "ex": "La consegna è prevista per lunedì.", "exRu": "Доставка ожидается в понедельник."},
+    {"it": "il corriere", "ru": "курьер; курьерская служба", "ex": "Il corriere non è passato.", "exRu": "Курьер не приходил."},
+    {"it": "danneggiato", "ru": "повреждённый", "ex": "Il pacco è arrivato danneggiato.", "exRu": "Посылка пришла повреждённой."},
+    {"it": "smarrito", "ru": "потерянный", "ex": "Il mio bagaglio è stato smarrito.", "exRu": "Мой багаж потеряли."},
+    {"it": "segnalare", "ru": "сообщать (о проблеме)", "ex": "Ho segnalato il problema via email.", "exRu": "Я сообщил о проблеме по почте."},
+    {"it": "la segnalazione", "ru": "заявка, сообщение", "ex": "Abbiamo ricevuto la sua segnalazione.", "exRu": "Мы получили Ваше сообщение."},
+    {"it": "protestare", "ru": "протестовать, возмущаться", "ex": "Tutti i passeggeri hanno protestato.", "exRu": "Все пассажиры возмущались."},
+    {"it": "insoddisfatto", "ru": "недовольный", "ex": "Sono molto insoddisfatto del servizio.", "exRu": "Я очень недоволен обслуживанием."},
+    {"it": "inaccettabile", "ru": "недопустимый", "ex": "È un ritardo inaccettabile!", "exRu": "Это недопустимая задержка!"},
+    {"it": "l'inconveniente", "ru": "неудобство", "ex": "Ci scusiamo per l'inconveniente.", "exRu": "Приносим извинения за неудобство."},
+    {"it": "la pratica", "ru": "дело, заявка (в учреждении)", "ex": "La sua pratica è in corso.", "exRu": "Ваша заявка рассматривается."},
+    {"it": "l'operatore", "ru": "оператор", "ex": "Attenda in linea, un operatore risponderà.", "exRu": "Оставайтесь на линии, оператор ответит."},
+    {"it": "in attesa", "ru": "в ожидании", "ex": "Sono in attesa da mezz'ora.", "exRu": "Я жду уже полчаса."},
+    {"it": "risolvere", "ru": "решить (risolto)", "ex": "Il problema è stato risolto.", "exRu": "Проблема решена."},
+    {"it": "il numero d'ordine", "ru": "номер заказа", "ex": "Mi può dare il numero d'ordine?", "exRu": "Можете назвать номер заказа?"}
+  ]
+}

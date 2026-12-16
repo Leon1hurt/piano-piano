@@ -1,0 +1,62 @@
+{
+  "id": "b1/60-wissenschaft",
+  "title": "Наука и изобретения",
+  "titleDe": "Wissenschaft und Erfindungen",
+  "emoji": "🔬",
+  "talk": {"role": "Jonas, гид в Немецком музее в Мюнхене", "scene": "Ты на экскурсии, и гид спрашивает, какие изобретения важны для тебя.", "tasks": ["назови изобретение, без которого не можешь жить, и зачем оно: um … zu …", "объясни, зачем учишь немецкий: Ich lerne Deutsch, damit / um …", "спроси, что изменит künstliche Intelligenz"]},
+  "grammar": {
+    "title": "Цель: um … zu и damit",
+    "text": [
+      "um … zu + инфинитив — «чтобы», когда подлежащее одно и то же: Ich lerne Deutsch, um in Berlin zu arbeiten. Инфинитив с zu стоит в конце.",
+      "damit — когда подлежащие разные: Ich erkläre es dir, damit du es verstehst. После damit глагол в конце. При одном подлежащем damit тоже возможен, но um … zu звучит естественнее.",
+      "С отделяемой приставкой zu встаёт внутрь слова: um früh aufzustehen. Вопрос о цели — wozu? «зачем?»: Wozu brauchst du das? — Um Videos zu schneiden."
+    ],
+    "table": {
+      "head": ["Когда", "Союз", "Пример"],
+      "rows": [
+        ["подлежащее одно", "um … zu", "Ich spare, um ein Auto zu kaufen."],
+        ["подлежащие разные", "damit", "Ich spare, damit meine Kinder studieren können."],
+        ["с приставкой", "um … an|zu|kommen", "Wir fahren früh los, um pünktlich anzukommen."],
+        ["вопрос", "wozu?", "Wozu ist das gut? — Um Energie zu sparen."]
+      ]
+    },
+    "drills": [
+      {"q": "Ich lerne Deutsch, ___ in Berlin zu arbeiten.", "a": "um", "opts": ["um", "damit", "dass", "für"], "ru": "Я учу немецкий, чтобы работать в Берлине.", "hint": "одно подлежащее + zu"},
+      {"q": "Ich erkläre es dir noch einmal, ___ du es verstehst.", "a": "damit", "opts": ["damit", "um", "dass", "ob"], "ru": "Объясню тебе ещё раз, чтобы ты понял.", "hint": "разные подлежащие"},
+      {"q": "Wir stehen früh auf, um rechtzeitig ___.", "a": "anzukommen", "opts": ["anzukommen", "zu ankommen", "ankommen", "angekommen"], "ru": "Мы встаём рано, чтобы приехать вовремя.", "hint": "zu внутри приставки"},
+      {"q": "Die Forscher arbeiten Tag und Nacht, um einen Impfstoff zu ___.", "a": "entwickeln", "opts": ["entwickeln", "entwickelt", "entwickelte", "entwickle"], "ru": "Исследователи работают день и ночь, чтобы создать вакцину.", "hint": "инфинитив"},
+      {"q": "___ brauchst du einen neuen Computer? — Um Videos zu schneiden.", "a": "Wozu", "opts": ["Wozu", "Wo", "Wann", "Wer"], "ru": "Зачем тебе новый компьютер? — Чтобы монтировать видео.", "hint": "вопрос о цели"},
+      {"q": "Die Lehrerin spricht langsam, damit die Schüler sie ___.", "a": "verstehen", "opts": ["verstehen", "zu verstehen", "versteht", "verstanden"], "ru": "Учительница говорит медленно, чтобы ученики её понимали.", "hint": "после damit — обычный глагол в конце"}
+    ]
+  },
+  "words": [
+    {"de": "die Wissenschaft", "ru": "наука", "ex": "Die Wissenschaft macht große Fortschritte.", "exRu": "Наука делает большие успехи."},
+    {"de": "der Wissenschaftler", "ru": "учёный", "ex": "Er ist ein bekannter Wissenschaftler.", "exRu": "Он известный учёный."},
+    {"de": "die Forschung", "ru": "исследования", "ex": "Sie arbeitet in der Forschung.", "exRu": "Она занимается исследованиями."},
+    {"de": "forschen", "ru": "исследовать", "ex": "Er forscht über Krebs.", "exRu": "Он изучает рак."},
+    {"de": "das Experiment", "ru": "эксперимент", "ex": "Das Experiment ist gelungen.", "exRu": "Эксперимент удался."},
+    {"de": "das Labor", "ru": "лаборатория", "ex": "Sie verbringt den ganzen Tag im Labor.", "exRu": "Она весь день проводит в лаборатории."},
+    {"de": "die Entdeckung", "ru": "открытие", "ex": "Das ist eine wichtige Entdeckung.", "exRu": "Это важное открытие."},
+    {"de": "die Erfindung", "ru": "изобретение", "ex": "Das Rad ist eine alte Erfindung.", "exRu": "Колесо — древнее изобретение."},
+    {"de": "erfinden", "ru": "изобретать", "ex": "Wer hat das Telefon erfunden?", "exRu": "Кто изобрёл телефон?"},
+    {"de": "der Erfinder", "ru": "изобретатель", "ex": "Gutenberg war ein großer Erfinder.", "exRu": "Гутенберг был великим изобретателем."},
+    {"de": "das Patent", "ru": "патент", "ex": "Er hat ein Patent angemeldet.", "exRu": "Он подал заявку на патент."},
+    {"de": "die Theorie", "ru": "теория", "ex": "Das ist nur eine Theorie.", "exRu": "Это только теория."},
+    {"de": "beweisen", "ru": "доказывать", "ex": "Das kann man nicht beweisen.", "exRu": "Этого нельзя доказать."},
+    {"de": "die künstliche Intelligenz", "ru": "искусственный интеллект", "ex": "Künstliche Intelligenz verändert die Arbeit.", "exRu": "Искусственный интеллект меняет работу."},
+    {"de": "der Roboter", "ru": "робот", "ex": "Der Roboter putzt die Wohnung.", "exRu": "Робот убирает квартиру."},
+    {"de": "die Entwicklung", "ru": "развитие; разработка", "ex": "Die Entwicklung geht sehr schnell.", "exRu": "Развитие идёт очень быстро."},
+    {"de": "entwickeln", "ru": "разрабатывать", "ex": "Sie entwickeln ein neues Medikament.", "exRu": "Они разрабатывают новое лекарство."},
+    {"de": "der Fortschritt", "ru": "прогресс", "ex": "Den Fortschritt kann man nicht aufhalten.", "exRu": "Прогресс не остановить."},
+    {"de": "innovativ", "ru": "инновационный", "ex": "Das ist eine innovative Idee.", "exRu": "Это инновационная идея."},
+    {"de": "die Daten", "ru": "данные", "ex": "Wir analysieren die Daten.", "exRu": "Мы анализируем данные."},
+    {"de": "analysieren", "ru": "анализировать", "ex": "Der Computer analysiert Millionen Bilder.", "exRu": "Компьютер анализирует миллионы изображений."},
+    {"de": "der Impfstoff", "ru": "вакцина", "ex": "Der Impfstoff schützt vor der Krankheit.", "exRu": "Вакцина защищает от болезни."},
+    {"de": "der Weltraum", "ru": "космос", "ex": "Ich möchte in den Weltraum fliegen.", "exRu": "Я хотел бы полететь в космос."},
+    {"de": "der Astronaut", "ru": "космонавт, астронавт", "ex": "Alexander Gerst ist ein deutscher Astronaut.", "exRu": "Александр Герст — немецкий астронавт."},
+    {"de": "der Planet", "ru": "планета", "ex": "Der Mars ist der rote Planet.", "exRu": "Марс — красная планета."},
+    {"de": "das Mikroskop", "ru": "микроскоп", "ex": "Wir sehen uns die Zellen unter dem Mikroskop an.", "exRu": "Посмотрим на клетки под микроскопом."},
+    {"de": "die Glühbirne", "ru": "лампочка", "ex": "Edison hat die Glühbirne verbessert.", "exRu": "Эдисон усовершенствовал лампочку."},
+    {"de": "wissenschaftlich", "ru": "научный", "ex": "Das ist wissenschaftlich bewiesen.", "exRu": "Это научно доказано."}
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "b1/61-arte",
+  "title": "Искусство",
+  "titleIt": "L'arte e la cultura",
+  "emoji": "🎨",
+  "talk": {"role": "Беатриче, экскурсовод галереи Уффици во Флоренции", "scene": "Ты на экскурсии перед «Рождением Венеры» Боттичелли.", "tasks": ["спроси об истории картины: Chi la dipinse? Quando?", "скажи, какое искусство тебе нравится и почему", "коротко расскажи о знаменитом русском писателе или художнике: nacque …, scrisse …"]},
+  "grammar": {
+    "title": "Passato remoto — время истории и книг",
+    "text": [
+      "Passato remoto — прошедшее время книг, истории и сказок: Dante nacque a Firenze nel 1265. На севере Италии в разговоре его почти не используют, на юге — часто. Главное — узнавать его при чтении.",
+      "Правильные глаголы: -are → parlai, parlasti, parlò…; -ere → credei (credetti), credé…; -ire → partii, partì… Ударение в форме lui всегда на конце: parlò, partì.",
+      "Много неправильных, но меняются в основном io, lui и loro: essere — fui, fu, furono; avere — ebbi, ebbe, ebbero; fare — feci, fece, fecero; nascere — nacque; vivere — visse; scrivere — scrisse; dipingere — dipinse; morire — morì."
+    ],
+    "table": {
+      "head": ["Кто", "parlare", "partire", "essere", "avere"],
+      "rows": [
+        ["io", "parlai", "partii", "fui", "ebbi"],
+        ["tu", "parlasti", "partisti", "fosti", "avesti"],
+        ["lui / lei", "parlò", "partì", "fu", "ebbe"],
+        ["noi", "parlammo", "partimmo", "fummo", "avemmo"],
+        ["voi", "parlaste", "partiste", "foste", "aveste"],
+        ["loro", "parlarono", "partirono", "furono", "ebbero"]
+      ]
+    },
+    "drills": [
+      {"q": "Dante ___ a Firenze nel 1265.", "a": "nacque", "opts": ["nacque", "nacqui", "nato", "nasceva"], "ru": "Данте родился во Флоренции в 1265 году.", "hint": "nascere, lui"},
+      {"q": "Leonardo ___ la Gioconda all'inizio del Cinquecento.", "a": "dipinse", "opts": ["dipinse", "dipingé", "dipinto", "dipinsi"], "ru": "Леонардо написал «Джоконду» в начале XVI века.", "hint": "dipingere, lui"},
+      {"q": "Michelangelo ___ a Roma nel 1564.", "a": "morì", "opts": ["morì", "morii", "morto", "morirono"], "ru": "Микеланджело умер в Риме в 1564 году.", "hint": "morire, lui"},
+      {"q": "Colombo ___ in America nel 1492.", "a": "arrivò", "opts": ["arrivò", "arrivai", "arrivato", "arrivarono"], "ru": "Колумб прибыл в Америку в 1492 году.", "hint": "-are, lui"},
+      {"q": "I Romani ___ il Colosseo nel primo secolo.", "a": "costruirono", "opts": ["costruirono", "costruì", "costruito", "costruimmo"], "ru": "Римляне построили Колизей в I веке.", "hint": "-ire, loro"},
+      {"q": "Manzoni ___ «I promessi sposi».", "a": "scrisse", "opts": ["scrisse", "scrivé", "scritto", "scrissi"], "ru": "Мандзони написал «Обручённых».", "hint": "scrivere, lui"}
+    ]
+  },
+  "words": [
+    {"it": "l'opera d'arte", "ru": "произведение искусства", "ex": "Questa statua è un'opera d'arte.", "exRu": "Эта статуя — произведение искусства."},
+    {"it": "il capolavoro", "ru": "шедевр", "ex": "La Divina Commedia è un capolavoro.", "exRu": "«Божественная комедия» — шедевр."},
+    {"it": "il dipinto", "ru": "картина", "ex": "È un dipinto del Seicento.", "exRu": "Это картина XVII века."},
+    {"it": "dipingere", "ru": "писать красками (dipinto)", "ex": "Dipinge paesaggi.", "exRu": "Он пишет пейзажи."},
+    {"it": "lo scultore", "ru": "скульптор", "ex": "Michelangelo era pittore e scultore.", "exRu": "Микеланджело был художником и скульптором."},
+    {"it": "la scultura", "ru": "скульптура", "ex": "Nel museo ci sono sculture greche.", "exRu": "В музее есть греческие скульптуры."},
+    {"it": "l'affresco", "ru": "фреска", "ex": "Gli affreschi della Cappella Sistina sono famosi.", "exRu": "Фрески Сикстинской капеллы знамениты."},
+    {"it": "il Rinascimento", "ru": "Возрождение", "ex": "Firenze è la culla del Rinascimento.", "exRu": "Флоренция — колыбель Возрождения."},
+    {"it": "l'architettura", "ru": "архитектура", "ex": "Mi piace l'architettura moderna.", "exRu": "Мне нравится современная архитектура."},
+    {"it": "il restauro", "ru": "реставрация", "ex": "La chiesa è chiusa per restauro.", "exRu": "Церковь закрыта на реставрацию."},
+    {"it": "restaurare", "ru": "реставрировать", "ex": "Hanno restaurato l'affresco.", "exRu": "Фреску отреставрировали."},
+    {"it": "la galleria", "ru": "галерея", "ex": "Gli Uffizi sono una galleria famosa.", "exRu": "Уффици — знаменитая галерея."},
+    {"it": "il critico", "ru": "критик", "ex": "Il critico ha lodato il film.", "exRu": "Критик похвалил фильм."},
+    {"it": "l'autore", "ru": "автор", "ex": "Chi è l'autore di questo libro?", "exRu": "Кто автор этой книги?"},
+    {"it": "il poeta", "ru": "поэт", "ex": "Leopardi è un grande poeta.", "exRu": "Леопарди — великий поэт."},
+    {"it": "la trama", "ru": "сюжет", "ex": "La trama è complicata.", "exRu": "Сюжет запутанный."},
+    {"it": "il personaggio", "ru": "персонаж", "ex": "Il personaggio principale è un bambino.", "exRu": "Главный герой — ребёнок."},
+    {"it": "il regista", "ru": "режиссёр", "ex": "Fellini è un regista famoso.", "exRu": "Феллини — знаменитый режиссёр."},
+    {"it": "ambientato", "ru": "действие происходит в…", "ex": "Il film è ambientato a Roma.", "exRu": "Действие фильма происходит в Риме."},
+    {"it": "il mecenate", "ru": "меценат", "ex": "I Medici furono grandi mecenati.", "exRu": "Медичи были великими меценатами."},
+    {"it": "l'opera lirica", "ru": "опера", "ex": "Stasera andiamo all'opera lirica.", "exRu": "Сегодня вечером идём в оперу."},
+    {"it": "il palcoscenico", "ru": "сцена", "ex": "Gli attori salgono sul palcoscenico.", "exRu": "Актёры выходят на сцену."},
+    {"it": "lo scrittore", "ru": "писатель", "ex": "Calvino è uno scrittore italiano.", "exRu": "Кальвино — итальянский писатель."},
+    {"it": "l'opera", "ru": "произведение; опера", "ex": "È la sua opera più famosa.", "exRu": "Это его самое известное произведение."},
+    {"it": "l'ispirazione", "ru": "вдохновение", "ex": "Cerca l'ispirazione nella natura.", "exRu": "Он ищет вдохновение в природе."},
+    {"it": "ispirarsi a", "ru": "вдохновляться", "ex": "Il pittore si ispirò alla mitologia.", "exRu": "Художник вдохновлялся мифологией."},
+    {"it": "il pubblico", "ru": "публика", "ex": "Il pubblico ha applaudito a lungo.", "exRu": "Публика долго аплодировала."},
+    {"it": "la tela", "ru": "холст", "ex": "È un olio su tela.", "exRu": "Это масло на холсте."}
+  ]
+}

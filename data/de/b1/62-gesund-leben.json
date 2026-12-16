@@ -1,0 +1,64 @@
+{
+  "id": "b1/62-gesund-leben",
+  "title": "Здоровый образ жизни",
+  "titleDe": "Gesund leben",
+  "emoji": "🧘",
+  "talk": {"role": "Dr. Becker, твой семейный врач", "scene": "Ты пришёл на ежегодный осмотр, и врач расспрашивает о твоём образе жизни.", "tasks": ["опиши свой образ жизни: сон, еда, спорт, стресс", "расскажи о травме: Ich habe mir … verletzt / gebrochen", "спроси, что нужно делать: Was soll ich mir merken?"]},
+  "grammar": {
+    "title": "sich + Dativ: Ich habe mir das Bein gebrochen",
+    "text": [
+      "Если у возвратного глагола есть ещё дополнение в Akkusativ, возвратное местоимение ставится в Dativ: Ich wasche mich — но Ich wasche mir die Hände.",
+      "Разница видна только у ich и du: mir, dir вместо mich, dich. Остальные одинаковые: sich, uns, euch, sich. О частях тела говорят с артиклем, а не с «мой»: Ich putze mir die Zähne.",
+      "Частые глаголы: sich etwas brechen / verletzen / verstauchen, sich die Zähne putzen, sich etwas ansehen, sich etwas merken, sich etwas wünschen. Perfekt — с haben: Er hat sich den Arm gebrochen."
+    ],
+    "table": {
+      "head": ["Лицо", "Akkusativ", "Dativ", "Пример с Dativ"],
+      "rows": [
+        ["ich", "mich", "mir", "Ich wasche mir die Hände."],
+        ["du", "dich", "dir", "Hast du dir wehgetan?"],
+        ["er / sie / es", "sich", "sich", "Er hat sich das Bein gebrochen."],
+        ["wir", "uns", "uns", "Wir sehen uns den Film an."],
+        ["ihr", "euch", "euch", "Merkt euch das!"],
+        ["sie / Sie", "sich", "sich", "Sie putzen sich die Zähne."]
+      ]
+    },
+    "drills": [
+      {"q": "Ich habe ___ beim Skifahren das Bein gebrochen.", "a": "mir", "opts": ["mir", "mich", "mein", "dir"], "ru": "Я сломал ногу, катаясь на лыжах.", "hint": "есть ещё das Bein → Dativ"},
+      {"q": "Hast du ___ die Hände gewaschen?", "a": "dir", "opts": ["dir", "dich", "dein", "mir"], "ru": "Ты помыл руки?", "hint": "есть ещё die Hände → Dativ"},
+      {"q": "Ich wasche ___ jeden Morgen mit kaltem Wasser.", "a": "mich", "opts": ["mich", "mir", "mein", "dich"], "ru": "Я каждое утро умываюсь холодной водой.", "hint": "другого дополнения нет → Akkusativ"},
+      {"q": "Er hat sich beim Sport den Fuß ___.", "a": "verletzt", "opts": ["verletzt", "verletzen", "verletzte", "verletzend"], "ru": "Он повредил ногу на тренировке.", "hint": "Partizip II"},
+      {"q": "Kannst du ___ das merken?", "a": "dir", "opts": ["dir", "dich", "du", "deine"], "ru": "Ты можешь это запомнить?", "hint": "sich etwas merken"},
+      {"q": "Wir ___ uns heute Abend einen Film an.", "a": "sehen", "opts": ["sehen", "sieht", "seht", "sehe"], "ru": "Сегодня вечером мы посмотрим фильм.", "hint": "wir"}
+    ]
+  },
+  "words": [
+    {"de": "der Lebensstil", "ru": "образ жизни", "ex": "Er hat seinen Lebensstil geändert.", "exRu": "Он изменил образ жизни."},
+    {"de": "das Wohlbefinden", "ru": "хорошее самочувствие", "ex": "Sport ist gut für das Wohlbefinden.", "exRu": "Спорт полезен для самочувствия."},
+    {"de": "die Ernährung", "ru": "питание", "ex": "Gesunde Ernährung ist wichtig.", "exRu": "Здоровое питание важно."},
+    {"de": "ausgewogen", "ru": "сбалансированный", "ex": "Sie isst ausgewogen.", "exRu": "Она питается сбалансированно."},
+    {"de": "das Übergewicht", "ru": "лишний вес", "ex": "Übergewicht ist ein großes Problem.", "exRu": "Лишний вес — большая проблема."},
+    {"de": "zunehmen", "ru": "поправляться", "ex": "Im Winter nehme ich immer zu.", "exRu": "Зимой я всегда поправляюсь."},
+    {"de": "der Schlaf", "ru": "сон", "ex": "Schlaf ist wichtig für die Gesundheit.", "exRu": "Сон важен для здоровья."},
+    {"de": "die Schlaflosigkeit", "ru": "бессонница", "ex": "Ich leide unter Schlaflosigkeit.", "exRu": "Я страдаю бессонницей."},
+    {"de": "die Vorsorge", "ru": "профилактика", "ex": "Vorsorge ist besser als Heilen.", "exRu": "Профилактика лучше лечения."},
+    {"de": "die Vorsorgeuntersuchung", "ru": "профилактический осмотр", "ex": "Ich gehe einmal im Jahr zur Vorsorgeuntersuchung.", "exRu": "Раз в год я прохожу профилактический осмотр."},
+    {"de": "die Blutuntersuchung", "ru": "анализ крови", "ex": "Morgen habe ich eine Blutuntersuchung.", "exRu": "Завтра у меня анализ крови."},
+    {"de": "das Screening", "ru": "обследование (массовое)", "ex": "Ab fünfzig ist das Screening kostenlos.", "exRu": "После пятидесяти обследование бесплатное."},
+    {"de": "der Puls", "ru": "пульс", "ex": "Die Smartwatch misst den Puls.", "exRu": "Смарт-часы измеряют пульс."},
+    {"de": "die Notaufnahme", "ru": "приёмное отделение", "ex": "Wir mussten in die Notaufnahme.", "exRu": "Нам пришлось ехать в приёмное отделение."},
+    {"de": "die Impfung", "ru": "прививка", "ex": "Die Impfung ist kostenlos.", "exRu": "Прививка бесплатная."},
+    {"de": "mit dem Rauchen aufhören", "ru": "бросить курить", "ex": "Ich habe vor zwei Jahren mit dem Rauchen aufgehört.", "exRu": "Я бросил курить два года назад."},
+    {"de": "die Sucht", "ru": "зависимость", "ex": "Handysucht ist ein echtes Problem.", "exRu": "Зависимость от телефона — настоящая проблема."},
+    {"de": "die Meditation", "ru": "медитация", "ex": "Meditation hilft gegen Stress.", "exRu": "Медитация помогает от стресса."},
+    {"de": "die psychische Gesundheit", "ru": "психическое здоровье", "ex": "Auch die psychische Gesundheit ist wichtig.", "exRu": "Психическое здоровье тоже важно."},
+    {"de": "der Blutdruck", "ru": "давление", "ex": "Der Arzt hat meinen Blutdruck gemessen.", "exRu": "Врач измерил мне давление."},
+    {"de": "sich verletzen", "ru": "пораниться, травмироваться", "ex": "Ich habe mich beim Fußball verletzt.", "exRu": "Я получил травму на футболе."},
+    {"de": "sich etwas brechen", "ru": "сломать (себе)", "ex": "Sie hat sich den Arm gebrochen.", "exRu": "Она сломала руку."},
+    {"de": "sich etwas verstauchen", "ru": "растянуть (связки)", "ex": "Ich habe mir den Fuß verstaucht.", "exRu": "Я подвернул ногу."},
+    {"de": "die Genesung", "ru": "выздоровление", "ex": "Ich wünsche Ihnen eine schnelle Genesung!", "exRu": "Желаю Вам скорейшего выздоровления!"},
+    {"de": "nüchtern", "ru": "натощак; трезвый", "ex": "Zur Blutabnahme müssen Sie nüchtern kommen.", "exRu": "На анализ крови нужно приходить натощак."},
+    {"de": "der Muskelkater", "ru": "боль в мышцах после спорта", "ex": "Nach dem Training habe ich Muskelkater.", "exRu": "После тренировки у меня болят мышцы."},
+    {"de": "sich erholen", "ru": "восстанавливаться, отдыхать", "ex": "Im Urlaub habe ich mich gut erholt.", "exRu": "В отпуске я хорошо отдохнул."},
+    {"de": "der Bewegungsmangel", "ru": "недостаток движения", "ex": "Bewegungsmangel schadet der Gesundheit.", "exRu": "Недостаток движения вредит здоровью."}
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "b1/61-kunst",
+  "title": "Искусство",
+  "titleDe": "Kunst und Kultur",
+  "emoji": "🎨",
+  "talk": {"role": "Frau Hoffmann, экскурсовод Старой пинакотеки в Мюнхене", "scene": "Ты на экскурсии перед автопортретом Дюрера.", "tasks": ["спроси об истории картины: Wer hat es gemalt? Wann?", "скажи, какое искусство тебе нравится и почему", "расскажи о знаменитом русском писателе с Genitiv: eines der bekanntesten Bücher …"]},
+  "grammar": {
+    "title": "Genitiv: das Bild des Malers",
+    "text": [
+      "Genitiv отвечает на вопрос «чей?»: das Haus meines Vaters, die Werke des Künstlers. Мужской и средний род — des / eines, и слово получает -s или -es; женский род и множественное число — der.",
+      "Genitiv нужен после предлогов wegen (из-за), trotz (несмотря на), während (во время), statt (вместо), innerhalb (в течение): während des Konzerts, wegen des Regens, trotz der Kälte.",
+      "С именами — просто -s без апострофа: Goethes Faust, Dürers Bilder. В разговоре Genitiv часто заменяют на von + Dativ: das Auto von meinem Bruder."
+    ],
+    "table": {
+      "head": ["Род", "Артикль", "Пример"],
+      "rows": [
+        ["м. р.", "des / eines + -s", "das Bild des Malers"],
+        ["ср. р.", "des / eines + -s", "das Ende des Films"],
+        ["ж. р.", "der / einer", "die Geschichte der Stadt"],
+        ["мн. ч.", "der", "die Werke der Künstler"],
+        ["имя", "+ -s", "Goethes Gedichte"]
+      ]
+    },
+    "drills": [
+      {"q": "Das ist das berühmteste Bild ___ Malers.", "a": "des", "opts": ["des", "der", "dem", "den"], "ru": "Это самая знаменитая картина художника.", "hint": "der Maler — м. р."},
+      {"q": "Während ___ Konzerts darf man nicht fotografieren.", "a": "des", "opts": ["des", "dem", "der", "den"], "ru": "Во время концерта фотографировать нельзя.", "hint": "das Konzert — ср. р."},
+      {"q": "Trotz ___ Kälte kamen viele Besucher.", "a": "der", "opts": ["der", "die", "dem", "des"], "ru": "Несмотря на холод, пришло много посетителей.", "hint": "die Kälte — ж. р."},
+      {"q": "Wegen des schlechten ___ wurde das Fest abgesagt.", "a": "Wetters", "opts": ["Wetters", "Wetter", "Wettern", "Wettere"], "ru": "Из-за плохой погоды праздник отменили.", "hint": "ср. р. — слово получает -s"},
+      {"q": "Die Geschichte ___ Stadt ist sehr interessant.", "a": "der", "opts": ["der", "die", "des", "den"], "ru": "История города очень интересная.", "hint": "die Stadt — ж. р."},
+      {"q": "___ «Faust» ist ein berühmtes Drama.", "a": "Goethes", "opts": ["Goethes", "Goethe", "Goethen", "Goethe's"], "ru": "«Фауст» Гёте — знаменитая драма.", "hint": "имя + -s, без апострофа"}
+    ]
+  },
+  "words": [
+    {"de": "das Kunstwerk", "ru": "произведение искусства", "ex": "Diese Statue ist ein Kunstwerk.", "exRu": "Эта статуя — произведение искусства."},
+    {"de": "das Meisterwerk", "ru": "шедевр", "ex": "Das Bild ist ein Meisterwerk.", "exRu": "Эта картина — шедевр."},
+    {"de": "das Gemälde", "ru": "картина", "ex": "Das Gemälde stammt aus dem 16. Jahrhundert.", "exRu": "Картина относится к XVI веку."},
+    {"de": "der Bildhauer", "ru": "скульптор", "ex": "Der Bildhauer arbeitet mit Marmor.", "exRu": "Скульптор работает с мрамором."},
+    {"de": "die Skulptur", "ru": "скульптура", "ex": "Im Museum stehen griechische Skulpturen.", "exRu": "В музее стоят греческие скульптуры."},
+    {"de": "die Renaissance", "ru": "Возрождение", "ex": "Dürer ist ein Maler der Renaissance.", "exRu": "Дюрер — художник эпохи Возрождения."},
+    {"de": "die Architektur", "ru": "архитектура", "ex": "Ich mag moderne Architektur.", "exRu": "Мне нравится современная архитектура."},
+    {"de": "die Restaurierung", "ru": "реставрация", "ex": "Die Kirche ist wegen Restaurierung geschlossen.", "exRu": "Церковь закрыта на реставрацию."},
+    {"de": "restaurieren", "ru": "реставрировать", "ex": "Das Fresko wurde restauriert.", "exRu": "Фреску отреставрировали."},
+    {"de": "die Galerie", "ru": "галерея", "ex": "Die Galerie zeigt junge Künstler.", "exRu": "Галерея показывает молодых художников."},
+    {"de": "der Kritiker", "ru": "критик", "ex": "Der Kritiker hat den Film gelobt.", "exRu": "Критик похвалил фильм."},
+    {"de": "der Autor", "ru": "автор", "ex": "Wer ist der Autor dieses Buches?", "exRu": "Кто автор этой книги?"},
+    {"de": "der Dichter", "ru": "поэт", "ex": "Schiller war ein großer Dichter.", "exRu": "Шиллер был великим поэтом."},
+    {"de": "das Gedicht", "ru": "стихотворение", "ex": "Ich kann das Gedicht auswendig.", "exRu": "Я знаю это стихотворение наизусть."},
+    {"de": "die Handlung", "ru": "сюжет", "ex": "Die Handlung ist kompliziert.", "exRu": "Сюжет запутанный."},
+    {"de": "die Figur", "ru": "персонаж; фигура", "ex": "Die Hauptfigur ist ein Kind.", "exRu": "Главный герой — ребёнок."},
+    {"de": "der Regisseur", "ru": "режиссёр", "ex": "Der Regisseur hat einen Preis gewonnen.", "exRu": "Режиссёр получил премию."},
+    {"de": "spielen in", "ru": "происходить (о действии)", "ex": "Der Film spielt in Berlin.", "exRu": "Действие фильма происходит в Берлине."},
+    {"de": "das Kulturerbe", "ru": "культурное наследие", "ex": "Die Altstadt gehört zum Weltkulturerbe.", "exRu": "Старый город входит в список всемирного наследия."},
+    {"de": "die Oper", "ru": "опера", "ex": "Heute Abend gehen wir in die Oper.", "exRu": "Сегодня вечером идём в оперу."},
+    {"de": "die Bühne", "ru": "сцена", "ex": "Die Schauspieler kommen auf die Bühne.", "exRu": "Актёры выходят на сцену."},
+    {"de": "der Schriftsteller", "ru": "писатель", "ex": "Thomas Mann ist ein berühmter Schriftsteller.", "exRu": "Томас Манн — знаменитый писатель."},
+    {"de": "das Werk", "ru": "произведение", "ex": "Das ist sein bekanntestes Werk.", "exRu": "Это его самое известное произведение."},
+    {"de": "die Inspiration", "ru": "вдохновение", "ex": "Er sucht Inspiration in der Natur.", "exRu": "Он ищет вдохновение в природе."},
+    {"de": "das Publikum", "ru": "публика", "ex": "Das Publikum hat lange geklatscht.", "exRu": "Публика долго аплодировала."},
+    {"de": "das Ölbild", "ru": "картина маслом", "ex": "Das ist ein Ölbild auf Leinwand.", "exRu": "Это картина маслом на холсте."},
+    {"de": "das Selbstporträt", "ru": "автопортрет", "ex": "Dürer hat viele Selbstporträts gemalt.", "exRu": "Дюрер написал много автопортретов."},
+    {"de": "das Theaterstück", "ru": "пьеса", "ex": "Wir sehen ein Theaterstück von Brecht.", "exRu": "Мы смотрим пьесу Брехта."}
+  ]
+}

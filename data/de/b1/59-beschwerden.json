@@ -1,0 +1,63 @@
+{
+  "id": "b1/59-beschwerden",
+  "title": "Жалобы и сервис",
+  "titleDe": "Ich möchte mich beschweren",
+  "emoji": "📦",
+  "talk": {"role": "Herr Wagner, оператор службы поддержки интернет-магазина", "scene": "Ты заказал кофемашину, а она пришла сломанной. Ты звонишь в поддержку.", "tasks": ["опиши проблему: Ich habe … bestellt, aber …", "задай вежливые вопросы: Können Sie mir sagen, wann …? / Ich möchte wissen, ob …", "потребуй решение: Ich möchte das Gerät umtauschen / mein Geld zurück"]},
+  "grammar": {
+    "title": "Вежливые вопросы: Können Sie mir sagen, wo …?",
+    "text": [
+      "Чтобы спросить вежливо, вопрос прячут в придаточное: Wo ist der Bahnhof? → Können Sie mir sagen, wo der Bahnhof ist? Вопросительное слово остаётся, а глагол уходит в конец.",
+      "Если вопрос без вопросительного слова (ответ «да» или «нет»), нужен ob — «ли»: Kommt der Techniker heute? → Wissen Sie, ob der Techniker heute kommt?",
+      "Удобные начала: Können Sie mir sagen, … / Wissen Sie, … / Ich möchte wissen, … / Ich frage mich, … Вопросительный знак в конце — только если вся фраза вопрос."
+    ],
+    "table": {
+      "head": ["Прямой вопрос", "Вежливый вопрос"],
+      "rows": [
+        ["Wann kommt das Paket?", "Können Sie mir sagen, wann das Paket kommt?"],
+        ["Wie viel kostet die Reparatur?", "Ich möchte wissen, wie viel die Reparatur kostet."],
+        ["Warum ist das kaputt?", "Wissen Sie, warum das kaputt ist?"],
+        ["Bekomme ich mein Geld zurück?", "Ich möchte wissen, ob ich mein Geld zurückbekomme."],
+        ["Wo kann ich mich beschweren?", "Können Sie mir sagen, wo ich mich beschweren kann?"]
+      ]
+    },
+    "drills": [
+      {"q": "Können Sie mir sagen, wann das Paket ___?", "a": "kommt", "opts": ["kommt", "kommen", "komme", "gekommen"], "ru": "Можете сказать, когда придёт посылка?", "hint": "глагол в конце, das Paket"},
+      {"q": "Ich möchte wissen, ___ ich mein Geld zurückbekomme.", "a": "ob", "opts": ["ob", "dass", "wenn", "was"], "ru": "Я хотел бы знать, верну ли я свои деньги.", "hint": "вопрос «да/нет»"},
+      {"q": "Wissen Sie, warum der Zug Verspätung ___?", "a": "hat", "opts": ["hat", "haben", "ist", "habt"], "ru": "Вы знаете, почему поезд опаздывает?", "hint": "Verspätung haben, der Zug"},
+      {"q": "Können Sie mir sagen, wo ich mich beschweren ___?", "a": "kann", "opts": ["kann", "können", "kannst", "könnt"], "ru": "Можете сказать, где я могу пожаловаться?", "hint": "ich, глагол в конце"},
+      {"q": "Ich frage mich, ___ die Reparatur kostet.", "a": "wie viel", "opts": ["wie viel", "dass", "wann", "wo"], "ru": "Интересно, сколько стоит ремонт.", "hint": "«сколько»"},
+      {"q": "Wissen Sie, ___ der Techniker heute noch kommt?", "a": "ob", "opts": ["ob", "dass", "wenn", "was"], "ru": "Вы не знаете, придёт ли мастер сегодня?", "hint": "вопрос «да/нет»"}
+    ]
+  },
+  "words": [
+    {"de": "die Beschwerde", "ru": "жалоба", "ex": "Ich habe eine Beschwerde.", "exRu": "У меня есть жалоба."},
+    {"de": "die Reklamation", "ru": "рекламация, претензия", "ex": "Ihre Reklamation ist angekommen.", "exRu": "Ваша претензия получена."},
+    {"de": "reklamieren", "ru": "предъявлять претензию", "ex": "Ich möchte diese Jacke reklamieren.", "exRu": "Я хочу вернуть эту куртку по претензии."},
+    {"de": "die Rückerstattung", "ru": "возврат денег", "ex": "Wann bekomme ich die Rückerstattung?", "exRu": "Когда мне вернут деньги?"},
+    {"de": "erstatten", "ru": "возмещать", "ex": "Wir erstatten Ihnen den Betrag.", "exRu": "Мы возместим Вам сумму."},
+    {"de": "defekt", "ru": "неисправный", "ex": "Das Gerät ist defekt.", "exRu": "Прибор неисправен."},
+    {"de": "der Mangel", "ru": "недостаток, дефект", "ex": "Die Wohnung hat mehrere Mängel.", "exRu": "В квартире несколько недостатков."},
+    {"de": "die Garantie", "ru": "гарантия", "ex": "Das Handy hat zwei Jahre Garantie.", "exRu": "На телефон гарантия два года."},
+    {"de": "ersetzen", "ru": "заменять", "ex": "Wir ersetzen das Gerät kostenlos.", "exRu": "Мы бесплатно заменим прибор."},
+    {"de": "die Entschädigung", "ru": "компенсация", "ex": "Die Passagiere bekommen eine Entschädigung.", "exRu": "Пассажиры получат компенсацию."},
+    {"de": "der Kundendienst", "ru": "служба поддержки", "ex": "Ich rufe den Kundendienst an.", "exRu": "Я позвоню в службу поддержки."},
+    {"de": "die Warteschleife", "ru": "ожидание на линии", "ex": "Ich hänge seit zwanzig Minuten in der Warteschleife.", "exRu": "Я двадцать минут жду на линии."},
+    {"de": "die Lieferung", "ru": "доставка", "ex": "Die Lieferung dauert drei Tage.", "exRu": "Доставка занимает три дня."},
+    {"de": "der Zusteller", "ru": "курьер, почтальон", "ex": "Der Zusteller hat mich nicht angetroffen.", "exRu": "Курьер меня не застал."},
+    {"de": "beschädigt", "ru": "повреждённый", "ex": "Das Paket kam beschädigt an.", "exRu": "Посылка пришла повреждённой."},
+    {"de": "der Techniker", "ru": "техник, мастер", "ex": "Der Techniker kommt morgen.", "exRu": "Мастер придёт завтра."},
+    {"de": "die Panne", "ru": "поломка, неполадка", "ex": "Wir hatten eine Panne auf der Autobahn.", "exRu": "У нас была поломка на автобане."},
+    {"de": "der Ärger", "ru": "неприятности; досада", "ex": "Mit dieser Firma hatte ich nur Ärger.", "exRu": "С этой фирмой у меня были одни неприятности."},
+    {"de": "unzufrieden", "ru": "недовольный", "ex": "Ich bin mit dem Service unzufrieden.", "exRu": "Я недоволен обслуживанием."},
+    {"de": "inakzeptabel", "ru": "недопустимый", "ex": "Diese Verspätung ist inakzeptabel!", "exRu": "Такая задержка недопустима!"},
+    {"de": "zuständig", "ru": "ответственный (за что-то)", "ex": "Wer ist dafür zuständig?", "exRu": "Кто за это отвечает?"},
+    {"de": "weiterleiten", "ru": "переадресовать, передать", "ex": "Ich leite Ihre Anfrage weiter.", "exRu": "Я передам Ваш запрос."},
+    {"de": "die Bestellnummer", "ru": "номер заказа", "ex": "Wie lautet Ihre Bestellnummer?", "exRu": "Какой у Вас номер заказа?"},
+    {"de": "die Kundennummer", "ru": "номер клиента", "ex": "Bitte nennen Sie Ihre Kundennummer.", "exRu": "Назовите, пожалуйста, Ваш номер клиента."},
+    {"de": "die Anfrage", "ru": "запрос", "ex": "Vielen Dank für Ihre Anfrage.", "exRu": "Спасибо за Ваш запрос."},
+    {"de": "das Problem lösen", "ru": "решить проблему", "ex": "Wir lösen das Problem sofort.", "exRu": "Мы сразу решим проблему."},
+    {"de": "die Unannehmlichkeit", "ru": "неудобство", "ex": "Entschuldigen Sie die Unannehmlichkeiten.", "exRu": "Извините за неудобства."},
+    {"de": "der Betrag", "ru": "сумма", "ex": "Der Betrag wurde zweimal abgebucht.", "exRu": "Сумму списали дважды."}
+  ]
+}
