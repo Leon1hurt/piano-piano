@@ -1953,6 +1953,93 @@
       ]
     },
     {
+      "id": "write/c1-05-ritratto",
+      "level": "C1",
+      "after": "c1/102-carattere",
+      "emoji": "🎭",
+      "title": "Портрет человека",
+      "task": "Напиши психологический портрет человека, который сильно на тебя повлиял. Опиши его характер через поступки и используй прилагательные с предлогами: deluso da, orgoglioso di, arrabbiato con.",
+      "plan": [
+        "Кто этот человек и как вы связаны",
+        "Его главные черты — через конкретные случаи",
+        "Чем он гордился, что его разочаровывало",
+        "Что ты взял(а) от него"
+      ],
+      "phrases": [
+        {
+          "it": "Era una persona fiera di…, ma insofferente verso…",
+          "ru": "Это был человек, гордившийся…, но нетерпимый к…"
+        },
+        {
+          "it": "Non l'ho mai visto arrabbiato con nessuno.",
+          "ru": "Я никогда не видел(а), чтобы он на кого-то злился."
+        },
+        {
+          "it": "Era capace di…",
+          "ru": "Он умел…"
+        },
+        {
+          "it": "Da lui ho imparato a…",
+          "ru": "У него я научился(-ась)…"
+        }
+      ],
+      "words": [
+        180,
+        300
+      ],
+      "check": [
+        {
+          "label": "Прилагательное + предлог: deluso da, fiero di, arrabbiato con…",
+          "any": [
+            "deluso da",
+            "delusa da",
+            "orgoglioso di",
+            "orgogliosa di",
+            "fiero di",
+            "fiera di",
+            "arrabbiato con",
+            "arrabbiata con",
+            "contento di",
+            "contenta di",
+            "capace di",
+            "sensibile a",
+            "geloso di",
+            "gelosa di"
+          ]
+        },
+        {
+          "label": "Черты характера: generoso, testardo, ironico…",
+          "any": [
+            "generoso",
+            "generosa",
+            "testardo",
+            "testarda",
+            "ironico",
+            "ironica",
+            "severo",
+            "severa",
+            "paziente",
+            "coraggioso",
+            "coraggiosa",
+            "curioso",
+            "curiosa",
+            "timido",
+            "timida"
+          ]
+        },
+        {
+          "label": "Связки: eppure, tuttavia, anzi",
+          "any": [
+            "eppure",
+            "tuttavia",
+            "anzi",
+            "nonostante",
+            "pero"
+          ]
+        }
+      ]
+    },
+    {
       "id": "write/c1-02-reclamo-formale",
       "level": "C1",
       "after": "c1/103-burocrazia",
@@ -2033,6 +2120,370 @@
             "distinti saluti",
             "cordiali saluti",
             "in attesa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/c1-06-ia-ideale",
+      "level": "C1",
+      "after": "c1/104-intelligenza-artificiale",
+      "emoji": "🤖",
+      "title": "Каким должен быть ИИ",
+      "task": "Опиши, каким должен быть искусственный интеллект, которому ты бы доверил(а) работу, здоровье или учёбу. Используй congiuntivo в относительных придаточных: cerco un sistema che sappia…",
+      "plan": [
+        "Где ты сталкиваешься с ИИ",
+        "Каким он должен быть: требования",
+        "Чего ты боишься",
+        "Какие правила нужны обществу"
+      ],
+      "phrases": [
+        {
+          "it": "Vorrei un sistema che sappia spiegare le proprie scelte.",
+          "ru": "Мне нужна система, которая умела бы объяснять свои решения."
+        },
+        {
+          "it": "Non esiste ancora un'IA che possa…",
+          "ru": "Пока нет ИИ, который мог бы…"
+        },
+        {
+          "it": "Il rischio è che…",
+          "ru": "Опасность в том, что…"
+        },
+        {
+          "it": "Servono regole che garantiscano…",
+          "ru": "Нужны правила, которые гарантировали бы…"
+        }
+      ],
+      "words": [
+        220,
+        350
+      ],
+      "check": [
+        {
+          "label": "Congiuntivo после che: sappia, possa, rispetti…",
+          "any": [
+            "sappia",
+            "possa",
+            "rispetti",
+            "garantisca",
+            "garantiscano",
+            "sia",
+            "siano",
+            "abbia",
+            "protegga",
+            "capisca",
+            "spieghi"
+          ]
+        },
+        {
+          "label": "Тема: intelligenza artificiale, algoritmo, dati",
+          "any": [
+            "artificiale",
+            "algoritmo",
+            "algoritmi",
+            "dati",
+            "sistema",
+            "ia"
+          ]
+        },
+        {
+          "label": "Аргументация: innanzitutto, tuttavia, pertanto",
+          "any": [
+            "innanzitutto",
+            "tuttavia",
+            "pertanto",
+            "d'altra parte",
+            "in conclusione",
+            "inoltre"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/c1-07-cambiamenti",
+      "level": "C1",
+      "after": "c1/107-mente",
+      "emoji": "🧠",
+      "title": "Что во мне меняется",
+      "task": "Напиши, как постепенно меняются твоя память, привычки или итальянский язык. Используй andare + gerundio: il mio italiano va migliorando, la memoria va peggiorando.",
+      "plan": [
+        "Что именно меняется",
+        "Как ты это замечаешь — примеры",
+        "Почему, по-твоему, это происходит",
+        "Что ты с этим делаешь"
+      ],
+      "phrases": [
+        {
+          "it": "Il mio italiano va migliorando giorno dopo giorno.",
+          "ru": "Мой итальянский понемногу улучшается."
+        },
+        {
+          "it": "Mi accorgo che…",
+          "ru": "Я замечаю, что…"
+        },
+        {
+          "it": "Col passare del tempo…",
+          "ru": "С течением времени…"
+        },
+        {
+          "it": "Per non dimenticare, mi sono messo/a a…",
+          "ru": "Чтобы не забывать, я начал(а)…"
+        }
+      ],
+      "words": [
+        180,
+        300
+      ],
+      "check": [
+        {
+          "label": "Andare + gerundio: va migliorando, vanno aumentando…",
+          "any": [
+            "va migliorando",
+            "va peggiorando",
+            "va crescendo",
+            "va diminuendo",
+            "vanno aumentando",
+            "vanno migliorando",
+            "va cambiando",
+            "vanno cambiando",
+            "va aumentando",
+            "vanno diminuendo"
+          ]
+        },
+        {
+          "label": "Наблюдение: mi accorgo, noto, mi rendo conto",
+          "any": [
+            "mi accorgo",
+            "noto",
+            "mi rendo conto",
+            "mi sono accorto",
+            "mi sono accorta"
+          ]
+        },
+        {
+          "label": "Время: col tempo, sempre più, a poco a poco",
+          "any": [
+            "col tempo",
+            "col passare",
+            "sempre piu",
+            "a poco a poco",
+            "piano piano",
+            "giorno dopo giorno"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/c1-08-vivere-bene",
+      "level": "C1",
+      "after": "c1/110-filosofia",
+      "emoji": "🦉",
+      "title": "Что значит жить хорошо",
+      "task": "Порассуждай, что для тебя значит «жить хорошо». Используй инфинитив как существительное: il vivere, il sapere, il fare.",
+      "plan": [
+        "Как на этот вопрос отвечают обычно",
+        "Твоя позиция",
+        "Пример из жизни или книги",
+        "Вывод"
+      ],
+      "phrases": [
+        {
+          "it": "Il vivere bene non coincide con l'avere molto.",
+          "ru": "Жить хорошо — не то же самое, что много иметь."
+        },
+        {
+          "it": "Il sapere ascoltare è…",
+          "ru": "Умение слушать — это…"
+        },
+        {
+          "it": "Secondo alcuni filosofi…",
+          "ru": "По мнению некоторых философов…"
+        },
+        {
+          "it": "In definitiva…",
+          "ru": "В конечном счёте…"
+        }
+      ],
+      "words": [
+        220,
+        350
+      ],
+      "check": [
+        {
+          "label": "Инфинитив-существительное: il vivere, il sapere, l'avere…",
+          "any": [
+            "il vivere",
+            "il sapere",
+            "il fare",
+            "l'avere",
+            "il pensare",
+            "il viaggiare",
+            "il leggere",
+            "il lavorare",
+            "il dare",
+            "il ricevere",
+            "l'essere"
+          ]
+        },
+        {
+          "label": "Абстрактные слова: felicità, senso, libertà",
+          "any": [
+            "felicita",
+            "senso",
+            "liberta",
+            "valori",
+            "significato",
+            "serenita"
+          ]
+        },
+        {
+          "label": "Вывод: in definitiva, dunque, pertanto",
+          "any": [
+            "in definitiva",
+            "dunque",
+            "pertanto",
+            "in conclusione",
+            "insomma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/c1-09-abitudine",
+      "level": "C1",
+      "after": "c1/112-abitudini",
+      "emoji": "🔄",
+      "title": "Привычка, которую я изменил(а)",
+      "task": "Расскажи, как ты избавился(-ась) от вредной привычки или завёл(а) полезную. Используй mettersi a, smettere di, finire per, riuscire a.",
+      "plan": [
+        "Какая была привычка и как она появилась",
+        "Что стало толчком к переменам",
+        "Как проходил процесс, срывы",
+        "Что изменилось в итоге"
+      ],
+      "phrases": [
+        {
+          "it": "Un giorno mi sono messo/a a…",
+          "ru": "Однажды я взялся(-лась)…"
+        },
+        {
+          "it": "Ho smesso di… da un giorno all'altro.",
+          "ru": "Я бросил(а)… в один день."
+        },
+        {
+          "it": "Ho finito per…",
+          "ru": "В итоге я…"
+        },
+        {
+          "it": "Non sono ancora riuscito/a a…",
+          "ru": "Мне ещё не удалось…"
+        }
+      ],
+      "words": [
+        180,
+        300
+      ],
+      "check": [
+        {
+          "label": "Начало и конец: mi sono messo a, ho smesso di",
+          "any": [
+            "messo a",
+            "messa a",
+            "smesso di",
+            "smettere di",
+            "cominciato a",
+            "iniziato a"
+          ]
+        },
+        {
+          "label": "Итог: ho finito per, sono riuscito a",
+          "any": [
+            "finito per",
+            "finita per",
+            "riuscito a",
+            "riuscita a",
+            "riuscire a"
+          ]
+        },
+        {
+          "label": "Привычка: abitudine, ogni giorno, di solito",
+          "any": [
+            "abitudine",
+            "abitudini",
+            "ogni giorno",
+            "di solito",
+            "ogni mattina",
+            "ogni sera"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/c1-10-proposta",
+      "level": "C1",
+      "after": "c1/114-disuguaglianze",
+      "emoji": "⚖️",
+      "title": "Предложение мэру",
+      "task": "Напиши официальное письмо мэру с предложением, как уменьшить неравенство в твоём районе (жильё, транспорт, образование). Используй книжное «если»: qualora, ove, laddove.",
+      "plan": [
+        "Представься и обозначь проблему",
+        "Цифры или примеры",
+        "Твоё предложение и как его осуществить",
+        "Что будет, если его принять или не принять"
+      ],
+      "phrases": [
+        {
+          "it": "Egregio Sindaco, mi permetto di scriverLe in merito a…",
+          "ru": "Уважаемый мэр, позволю себе написать Вам по поводу…"
+        },
+        {
+          "it": "Qualora il Comune decidesse di…",
+          "ru": "Если муниципалитет решит…"
+        },
+        {
+          "it": "Laddove mancano i servizi…",
+          "ru": "Там, где не хватает услуг…"
+        },
+        {
+          "it": "Confidando in un Suo riscontro, porgo distinti saluti.",
+          "ru": "Надеясь на Ваш ответ, с уважением…"
+        }
+      ],
+      "words": [
+        220,
+        350
+      ],
+      "check": [
+        {
+          "label": "Книжное «если»: qualora, ove, laddove",
+          "any": [
+            "qualora",
+            "ove",
+            "laddove",
+            "nel caso in cui"
+          ]
+        },
+        {
+          "label": "Официальный стиль: egregio, distinti saluti",
+          "any": [
+            "egregio",
+            "gentile",
+            "distinti saluti",
+            "cordiali saluti",
+            "in merito"
+          ]
+        },
+        {
+          "label": "Тема: disuguaglianza, servizi, quartiere",
+          "any": [
+            "disuguaglianza",
+            "disuguaglianze",
+            "servizi",
+            "quartiere",
+            "periferia",
+            "famiglie",
+            "giustizia"
           ]
         }
       ]
