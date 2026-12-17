@@ -58,6 +58,25 @@
     {"de": "die Obdachlosenhilfe", "ru": "помощь бездомным", "ex": "Ich arbeite in der Obdachlosenhilfe.", "exRu": "Я работаю в помощи бездомным."},
     {"de": "etwas zurückgeben", "ru": "отдать что-то (обществу)", "ex": "Ich möchte der Gesellschaft etwas zurückgeben.", "exRu": "Я хочу что-то отдать обществу."},
     {"de": "der Helfer", "ru": "помощник", "ex": "Wir suchen noch Helfer.", "exRu": "Мы ещё ищем помощников."},
-    {"de": "die Hilfsbereitschaft", "ru": "готовность помочь", "ex": "Die Hilfsbereitschaft war riesig.", "exRu": "Готовность помочь была огромной."}
+    {"de": "die Hilfsbereitschaft", "ru": "готовность помочь", "ex": "Die Hilfsbereitschaft war riesig.", "exRu": "Готовность помочь была огромной."},
+    {"de": "die Freiwilligenarbeit", "ru": "добровольная работа", "ex": "Freiwilligenarbeit im Ausland ist beliebt.", "exRu": "Добровольная работа за границей популярна."},
+    {"de": "sammeln", "ru": "собирать", "ex": "Wir sammeln Kleidung für Flüchtlinge.", "exRu": "Мы собираем одежду для беженцев."},
+    {"de": "die Kleiderspende", "ru": "пожертвование одежды", "ex": "Die Kleiderspende bringe ich zum Container.", "exRu": "Одежду для пожертвования я отношу в контейнер."},
+    {"de": "verteilen", "ru": "раздавать", "ex": "Wir verteilen warmes Essen.", "exRu": "Мы раздаём горячую еду."},
+    {"de": "die Hausaufgabenhilfe", "ru": "помощь с домашними заданиями", "ex": "Ich mache Hausaufgabenhilfe für Kinder.", "exRu": "Я помогаю детям с уроками."},
+    {"de": "der Pate", "ru": "крёстный; наставник", "ex": "Ich bin Pate für einen Jungen aus Syrien.", "exRu": "Я наставник мальчика из Сирии."},
+    {"de": "die Freiwillige Feuerwehr", "ru": "добровольная пожарная команда", "ex": "Mein Vater ist bei der Freiwilligen Feuerwehr.", "exRu": "Мой отец в добровольной пожарной команде."},
+    {"de": "Blut spenden", "ru": "сдавать кровь", "ex": "Ich spende zweimal im Jahr Blut.", "exRu": "Я сдаю кровь два раза в год."},
+    {"de": "die Kirchengemeinde", "ru": "церковная община", "ex": "Die Kirchengemeinde organisiert das Essen.", "exRu": "Церковная община организует еду."},
+    {"de": "erfüllend", "ru": "приносящий удовлетворение", "ex": "Das Ehrenamt ist sehr erfüllend.", "exRu": "Волонтёрство приносит большое удовлетворение."},
+    {"de": "etwas bewirken", "ru": "добиться перемен", "ex": "Auch kleine Gesten können etwas bewirken.", "exRu": "Даже маленькие поступки могут что-то изменить."},
+    {"de": "das Freiwillige Soziale Jahr", "ru": "добровольный социальный год", "ex": "Nach dem Abi mache ich ein Freiwilliges Soziales Jahr.", "exRu": "После школы я пройду добровольный социальный год."},
+    {"de": "das Gemeinwohl", "ru": "общее благо", "ex": "Wir arbeiten für das Gemeinwohl.", "exRu": "Мы работаем ради общего блага."},
+    {"de": "die Nächstenliebe", "ru": "любовь к ближнему", "ex": "Nächstenliebe ist ein christlicher Wert.", "exRu": "Любовь к ближнему — христианская ценность."},
+    {"de": "sich kümmern", "ru": "заботиться", "ex": "Sie kümmert sich um die Senioren im Dorf.", "exRu": "Она заботится о пожилых в деревне."},
+    {"de": "der Besuchsdienst", "ru": "служба посещений (одиноких)", "ex": "Beim Besuchsdienst besuche ich einsame Menschen.", "exRu": "В службе посещений я навещаю одиноких людей."},
+    {"de": "die Bahnhofsmission", "ru": "вокзальная миссия", "ex": "Die Bahnhofsmission hilft Reisenden in Not.", "exRu": "Вокзальная миссия помогает путникам в беде."},
+    {"de": "die Mitgliedschaft", "ru": "членство", "ex": "Die Mitgliedschaft kostet 20 Euro im Jahr.", "exRu": "Членство стоит 20 евро в год."},
+    {"de": "der Sammelpunkt", "ru": "пункт сбора", "ex": "Der Sammelpunkt ist vor der Schule.", "exRu": "Пункт сбора перед школой."}
   ]
 }

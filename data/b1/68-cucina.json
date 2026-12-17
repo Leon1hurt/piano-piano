@@ -59,6 +59,20 @@
     {"it": "tramandare", "ru": "передавать (из поколения в поколение)", "ex": "La nonna ci ha tramandato la ricetta.", "exRu": "Бабушка передала нам рецепт."},
     {"it": "genuino", "ru": "натуральный, настоящий", "ex": "Qui il cibo è genuino.", "exRu": "Здесь еда натуральная."},
     {"it": "la piadina", "ru": "пьядина (лепёшка)", "ex": "A Rimini ho mangiato la piadina.", "exRu": "В Римини я ел пьядину."},
-    {"it": "il tortellino", "ru": "тортеллино", "ex": "I tortellini si mangiano in brodo.", "exRu": "Тортеллини едят в бульоне."}
+    {"it": "il tortellino", "ru": "тортеллино", "ex": "I tortellini si mangiano in brodo.", "exRu": "Тортеллини едят в бульоне."},
+    {"it": "la ricetta della nonna", "ru": "бабушкин рецепт", "ex": "Questa è la ricetta della nonna.", "exRu": "Это бабушкин рецепт."},
+    {"it": "il pesto", "ru": "песто", "ex": "Il pesto si fa con il basilico.", "exRu": "Песто делают из базилика."},
+    {"it": "il risotto", "ru": "ризотто", "ex": "Il risotto alla milanese è giallo.", "exRu": "Ризотто по-милански жёлтое."},
+    {"it": "la polenta", "ru": "полента", "ex": "In montagna mangiamo polenta.", "exRu": "В горах мы едим поленту."},
+    {"it": "la cotoletta", "ru": "котлета (отбивная в панировке)", "ex": "La cotoletta alla milanese è famosa.", "exRu": "Миланская котлета знаменита."},
+    {"it": "i cannoli", "ru": "канноли", "ex": "I cannoli siciliani sono ripieni di ricotta.", "exRu": "Сицилийские канноли с рикоттой."},
+    {"it": "la burrata", "ru": "буррата", "ex": "La burrata viene dalla Puglia.", "exRu": "Буррата родом из Апулии."},
+    {"it": "il pecorino", "ru": "пекорино (овечий сыр)", "ex": "Grattugia un po' di pecorino.", "exRu": "Натри немного пекорино."},
+    {"it": "il guanciale", "ru": "гуанчале (свиные щёки)", "ex": "La carbonara vera si fa con il guanciale.", "exRu": "Настоящую карбонару делают с гуанчале."},
+    {"it": "tritare", "ru": "мелко рубить", "ex": "Trita la cipolla.", "exRu": "Мелко нарежь лук."},
+    {"it": "l'olio extravergine", "ru": "оливковое масло первого отжима", "ex": "Un filo d'olio extravergine.", "exRu": "Немного оливкового масла."},
+    {"it": "il filo d'olio", "ru": "капля масла (струйкой)", "ex": "Aggiungi un filo d'olio.", "exRu": "Добавь немного масла."},
+    {"it": "il pizzico di sale", "ru": "щепотка соли", "ex": "Basta un pizzico di sale.", "exRu": "Достаточно щепотки соли."},
+    {"it": "l'osteria", "ru": "остерия, трактир", "ex": "Mangiamo in un'osteria in centro.", "exRu": "Поедим в остерии в центре."}
   ]
 }

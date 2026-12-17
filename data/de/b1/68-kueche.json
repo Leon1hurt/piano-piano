@@ -56,6 +56,25 @@
     {"de": "das Rezept weitergeben", "ru": "передавать рецепт", "ex": "Meine Oma hat mir das Rezept weitergegeben.", "exRu": "Бабушка передала мне рецепт."},
     {"de": "die Zubereitung", "ru": "приготовление", "ex": "Die Zubereitung dauert eine Stunde.", "exRu": "Приготовление занимает час."},
     {"de": "das Weinfest", "ru": "праздник вина", "ex": "Im September gibt es ein Weinfest.", "exRu": "В сентябре праздник вина."},
-    {"de": "der Kloß", "ru": "клёцка", "ex": "In Thüringen isst man Klöße.", "exRu": "В Тюрингии едят клёцки."}
+    {"de": "der Kloß", "ru": "клёцка", "ex": "In Thüringen isst man Klöße.", "exRu": "В Тюрингии едят клёцки."},
+    {"de": "Omas Rezept", "ru": "бабушкин рецепт", "ex": "Das ist Omas Rezept.", "exRu": "Это бабушкин рецепт."},
+    {"de": "die Bratwurst", "ru": "жареная колбаска", "ex": "Auf dem Markt gibt es Bratwurst.", "exRu": "На рынке продают жареные колбаски."},
+    {"de": "die Maultaschen", "ru": "маульташен (швабские пельмени)", "ex": "Maultaschen kommen aus Schwaben.", "exRu": "Маульташен родом из Швабии."},
+    {"de": "der Sauerbraten", "ru": "зауэрбратен (маринованное жаркое)", "ex": "Zum Sauerbraten gibt es Rotkohl.", "exRu": "К зауэрбратену подают красную капусту."},
+    {"de": "der Rotkohl", "ru": "красная капуста", "ex": "Rotkohl passt gut zu Gans.", "exRu": "Красная капуста хорошо идёт к гусю."},
+    {"de": "der Kartoffelsalat", "ru": "картофельный салат", "ex": "In Bayern macht man Kartoffelsalat mit Essig.", "exRu": "В Баварии картофельный салат делают с уксусом."},
+    {"de": "die Schwarzwälder Kirschtorte", "ru": "шварцвальдский вишнёвый торт", "ex": "Die Schwarzwälder Kirschtorte hat Kirschwasser.", "exRu": "В шварцвальдском торте есть вишнёвая водка."},
+    {"de": "der Stollen", "ru": "штоллен", "ex": "Zu Weihnachten backen wir Stollen.", "exRu": "На Рождество мы печём штоллен."},
+    {"de": "der Lebkuchen", "ru": "пряник", "ex": "Nürnberger Lebkuchen sind berühmt.", "exRu": "Нюрнбергские пряники знамениты."},
+    {"de": "reiben", "ru": "тереть (на тёрке)", "ex": "Reib den Käse.", "exRu": "Натри сыр."},
+    {"de": "umrühren", "ru": "помешивать", "ex": "Rühr die Soße ab und zu um.", "exRu": "Иногда помешивай соус."},
+    {"de": "abgießen", "ru": "сливать (воду)", "ex": "Gieß die Kartoffeln ab.", "exRu": "Слей воду с картошки."},
+    {"de": "eine Prise Salz", "ru": "щепотка соли", "ex": "Eine Prise Salz reicht.", "exRu": "Хватит щепотки соли."},
+    {"de": "der Schuss", "ru": "немного (жидкости)", "ex": "Gib einen Schuss Essig dazu.", "exRu": "Добавь немного уксуса."},
+    {"de": "der Biergarten", "ru": "пивной сад", "ex": "Im Biergarten darf man Essen mitbringen.", "exRu": "В пивной сад можно приносить свою еду."},
+    {"de": "die Brotzeit", "ru": "перекус (бавар.)", "ex": "Um zehn machen wir Brotzeit.", "exRu": "В десять у нас перекус."},
+    {"de": "das Abendbrot", "ru": "ужин (с хлебом)", "ex": "Zum Abendbrot gibt es Brot und Käse.", "exRu": "На ужин хлеб и сыр."},
+    {"de": "der Spargel", "ru": "спаржа", "ex": "Im Mai ist Spargelzeit.", "exRu": "В мае сезон спаржи."},
+    {"de": "die Spargelzeit", "ru": "сезон спаржи", "ex": "In der Spargelzeit essen wir fast jeden Tag Spargel.", "exRu": "В сезон спаржи мы едим её почти каждый день."}
   ]
 }

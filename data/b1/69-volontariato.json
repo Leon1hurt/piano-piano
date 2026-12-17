@@ -58,6 +58,20 @@
     {"it": "la Croce Rossa", "ru": "Красный Крест", "ex": "Faccio corsi con la Croce Rossa.", "exRu": "Я прохожу курсы в Красном Кресте."},
     {"it": "il turno di volontariato", "ru": "смена волонтёра", "ex": "Il mio turno di volontariato è il giovedì.", "exRu": "Моя смена волонтёра по четвергам."},
     {"it": "la comunità", "ru": "сообщество", "ex": "La comunità ci ha aiutato.", "exRu": "Сообщество нам помогло."},
-    {"it": "il senso civico", "ru": "гражданская ответственность", "ex": "Il volontariato sviluppa il senso civico.", "exRu": "Волонтёрство развивает гражданскую ответственность."}
+    {"it": "il senso civico", "ru": "гражданская ответственность", "ex": "Il volontariato sviluppa il senso civico.", "exRu": "Волонтёрство развивает гражданскую ответственность."},
+    {"it": "il volontariato", "ru": "волонтёрство", "ex": "Faccio volontariato il sabato.", "exRu": "По субботам я волонтёрю."},
+    {"it": "il banco alimentare", "ru": "продовольственный банк", "ex": "Raccogliamo cibo per il banco alimentare.", "exRu": "Мы собираем еду для продовольственного банка."},
+    {"it": "la colletta", "ru": "сбор денег", "ex": "Abbiamo fatto una colletta per lei.", "exRu": "Мы скинулись для неё."},
+    {"it": "distribuire", "ru": "раздавать", "ex": "Distribuiamo pasti caldi.", "exRu": "Мы раздаём горячую еду."},
+    {"it": "il doposcuola", "ru": "продлёнка, помощь с уроками", "ex": "Aiuto i bambini al doposcuola.", "exRu": "Я помогаю детям с уроками."},
+    {"it": "il tutor", "ru": "наставник", "ex": "Faccio da tutor a un ragazzo.", "exRu": "Я наставник у одного парня."},
+    {"it": "pulire la spiaggia", "ru": "убирать пляж", "ex": "Domenica puliamo la spiaggia.", "exRu": "В воскресенье убираем пляж."},
+    {"it": "l'emergenza", "ru": "чрезвычайная ситуация", "ex": "In caso di emergenza servono volontari.", "exRu": "В ЧС нужны добровольцы."},
+    {"it": "donare il sangue", "ru": "сдавать кровь", "ex": "Dono il sangue due volte l'anno.", "exRu": "Я сдаю кровь два раза в год."},
+    {"it": "il 5 per mille", "ru": "5 промилле (налог на благотворительность)", "ex": "Ho dato il 5 per mille a un'associazione.", "exRu": "Я отдал 5 промилле налога организации."},
+    {"it": "la parrocchia", "ru": "приход", "ex": "La parrocchia organizza la mensa.", "exRu": "Приход организует столовую."},
+    {"it": "gratificante", "ru": "приносящий удовлетворение", "ex": "Il volontariato è molto gratificante.", "exRu": "Волонтёрство очень вдохновляет."},
+    {"it": "fare la differenza", "ru": "менять ситуацию к лучшему", "ex": "Anche un piccolo gesto fa la differenza.", "exRu": "Даже маленький поступок меняет многое."},
+    {"it": "il servizio civile", "ru": "гражданская служба", "ex": "Ho fatto un anno di servizio civile.", "exRu": "Я год проходил гражданскую службу."}
   ]
 }

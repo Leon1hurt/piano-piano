@@ -59,6 +59,20 @@
     {"it": "rifarsi una vita", "ru": "начать жизнь заново", "ex": "Si è rifatto una vita in Italia.", "exRu": "Он начал жизнь заново в Италии."},
     {"it": "il connazionale", "ru": "соотечественник", "ex": "Ho incontrato un connazionale al mercato.", "exRu": "Я встретил соотечественника на рынке."},
     {"it": "il paese ospitante", "ru": "принимающая страна", "ex": "Rispetto le regole del paese ospitante.", "exRu": "Я соблюдаю правила принимающей страны."},
-    {"it": "tornare in patria", "ru": "вернуться на родину", "ex": "Un giorno tornerò in patria.", "exRu": "Однажды я вернусь на родину."}
+    {"it": "tornare in patria", "ru": "вернуться на родину", "ex": "Un giorno tornerò in patria.", "exRu": "Однажды я вернусь на родину."},
+    {"it": "all'estero", "ru": "за границей", "ex": "Vivo all'estero da cinque anni.", "exRu": "Я живу за границей пять лет."},
+    {"it": "il visto", "ru": "виза", "ex": "Ho chiesto il visto di studio.", "exRu": "Я подал на студенческую визу."},
+    {"it": "la traduzione giurata", "ru": "заверенный перевод", "ex": "Serve la traduzione giurata del diploma.", "exRu": "Нужен заверенный перевод диплома."},
+    {"it": "il riconoscimento del titolo", "ru": "признание диплома", "ex": "Il riconoscimento del titolo richiede mesi.", "exRu": "Признание диплома занимает месяцы."},
+    {"it": "il corso di lingua", "ru": "языковые курсы", "ex": "Frequento un corso di lingua serale.", "exRu": "Я хожу на вечерние языковые курсы."},
+    {"it": "le abitudini", "ru": "привычки", "ex": "Ho cambiato le mie abitudini.", "exRu": "Я поменял свои привычки."},
+    {"it": "mancare", "ru": "не хватать (скучать)", "ex": "Mi manca la mia famiglia.", "exRu": "Я скучаю по семье."},
+    {"it": "l'accento straniero", "ru": "иностранный акцент", "ex": "Ho ancora un accento straniero.", "exRu": "У меня ещё иностранный акцент."},
+    {"it": "il contratto d'affitto", "ru": "договор аренды", "ex": "Senza contratto d'affitto non hai la residenza.", "exRu": "Без договора аренды не будет прописки."},
+    {"it": "il pacco da casa", "ru": "посылка из дома", "ex": "Mia madre mi manda un pacco da casa.", "exRu": "Мама присылает мне посылку из дома."},
+    {"it": "la seconda casa", "ru": "второй дом", "ex": "L'Italia è ormai la mia seconda casa.", "exRu": "Италия теперь мой второй дом."},
+    {"it": "l'expat", "ru": "экспат", "ex": "In azienda lavorano molti expat.", "exRu": "В компании работает много экспатов."},
+    {"it": "la ricerca della casa", "ru": "поиск жилья", "ex": "La ricerca della casa a Milano è un incubo.", "exRu": "Поиск жилья в Милане — кошмар."},
+    {"it": "le differenze culturali", "ru": "культурные различия", "ex": "Le differenze culturali all'inizio mi sorprendevano.", "exRu": "Культурные различия поначалу меня удивляли."}
   ]
 }

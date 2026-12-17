@@ -57,6 +57,20 @@
     {"it": "i crediti", "ru": "кредиты, баллы (ECTS)", "ex": "Mi mancano dieci crediti.", "exRu": "Мне не хватает десяти кредитов."},
     {"it": "il ricevimento", "ru": "приёмные часы преподавателя", "ex": "Il ricevimento è il martedì.", "exRu": "Приёмные часы по вторникам."},
     {"it": "la lezione frontale", "ru": "лекция", "ex": "Le lezioni frontali sono noiose.", "exRu": "Лекции скучные."},
-    {"it": "il compagno di corso", "ru": "однокурсник", "ex": "Studio con un compagno di corso.", "exRu": "Я занимаюсь с однокурсником."}
+    {"it": "il compagno di corso", "ru": "однокурсник", "ex": "Studio con un compagno di corso.", "exRu": "Я занимаюсь с однокурсником."},
+    {"it": "lo studente universitario", "ru": "студент вуза", "ex": "Gli studenti universitari pagano meno al museo.", "exRu": "Студенты платят в музее меньше."},
+    {"it": "il professore ordinario", "ru": "профессор (штатный)", "ex": "Il professore ordinario tiene il corso.", "exRu": "Курс ведёт штатный профессор."},
+    {"it": "l'esame orale", "ru": "устный экзамен", "ex": "L'esame orale è domani.", "exRu": "Устный экзамен завтра."},
+    {"it": "l'esame scritto", "ru": "письменный экзамен", "ex": "L'esame scritto dura tre ore.", "exRu": "Письменный экзамен длится три часа."},
+    {"it": "la media", "ru": "средний балл", "ex": "Ho la media del ventotto.", "exRu": "У меня средний балл 28."},
+    {"it": "la discussione della tesi", "ru": "защита диплома", "ex": "La discussione della tesi è a luglio.", "exRu": "Защита диплома в июле."},
+    {"it": "la corona d'alloro", "ru": "лавровый венок", "ex": "Il giorno della laurea si porta la corona d'alloro.", "exRu": "В день выпуска надевают лавровый венок."},
+    {"it": "la biblioteca universitaria", "ru": "университетская библиотека", "ex": "Studio in biblioteca universitaria.", "exRu": "Я занимаюсь в университетской библиотеке."},
+    {"it": "la mensa universitaria", "ru": "студенческая столовая", "ex": "Pranzo alla mensa universitaria.", "exRu": "Я обедаю в студенческой столовой."},
+    {"it": "lo studentato", "ru": "студенческое общежитие", "ex": "Abito in uno studentato.", "exRu": "Я живу в студенческом общежитии."},
+    {"it": "il piano di studi", "ru": "учебный план", "ex": "Devo presentare il piano di studi.", "exRu": "Мне нужно сдать учебный план."},
+    {"it": "la frequenza obbligatoria", "ru": "обязательное посещение", "ex": "Il laboratorio ha la frequenza obbligatoria.", "exRu": "На практикум ходить обязательно."},
+    {"it": "il semestre", "ru": "семестр", "ex": "Il semestre finisce a gennaio.", "exRu": "Семестр заканчивается в январе."},
+    {"it": "la sessione d'esami", "ru": "сессия", "ex": "Durante la sessione d'esami non esco mai.", "exRu": "Во время сессии я никуда не хожу."}
   ]
 }

@@ -59,6 +59,25 @@
     {"de": "die Gemeinschaft", "ru": "община, сообщество", "ex": "Die russische Gemeinschaft in Leipzig ist groß.", "exRu": "Русская община в Лейпциге большая."},
     {"de": "neu anfangen", "ru": "начать заново", "ex": "Mit vierzig habe ich neu angefangen.", "exRu": "В сорок лет я начал всё заново."},
     {"de": "der Landsmann", "ru": "соотечественник", "ex": "Ich habe auf dem Markt einen Landsmann getroffen.", "exRu": "Я встретил на рынке соотечественника."},
-    {"de": "die Ausländerbehörde", "ru": "ведомство по делам иностранцев", "ex": "Ich muss zur Ausländerbehörde.", "exRu": "Мне нужно в ведомство по делам иностранцев."}
+    {"de": "die Ausländerbehörde", "ru": "ведомство по делам иностранцев", "ex": "Ich muss zur Ausländerbehörde.", "exRu": "Мне нужно в ведомство по делам иностранцев."},
+    {"de": "im Ausland", "ru": "за границей", "ex": "Ich lebe seit fünf Jahren im Ausland.", "exRu": "Я живу за границей пять лет."},
+    {"de": "das Visum", "ru": "виза", "ex": "Ich habe ein Studentenvisum beantragt.", "exRu": "Я подал на студенческую визу."},
+    {"de": "die beglaubigte Übersetzung", "ru": "заверенный перевод", "ex": "Ich brauche eine beglaubigte Übersetzung des Diploms.", "exRu": "Мне нужен заверенный перевод диплома."},
+    {"de": "der Sprachkurs", "ru": "языковые курсы", "ex": "Ich besuche einen Sprachkurs am Abend.", "exRu": "Я хожу на вечерние языковые курсы."},
+    {"de": "vermissen", "ru": "скучать", "ex": "Ich vermisse meine Familie.", "exRu": "Я скучаю по семье."},
+    {"de": "der Videoanruf", "ru": "видеозвонок", "ex": "Jeden Sonntag mache ich einen Videoanruf mit meiner Mutter.", "exRu": "Каждое воскресенье созваниваюсь с мамой по видео."},
+    {"de": "das Paket von zu Hause", "ru": "посылка из дома", "ex": "Meine Mutter schickt mir ein Paket von zu Hause.", "exRu": "Мама присылает мне посылку из дома."},
+    {"de": "die zweite Heimat", "ru": "вторая родина", "ex": "Deutschland ist meine zweite Heimat geworden.", "exRu": "Германия стала моей второй родиной."},
+    {"de": "multikulturell", "ru": "многокультурный", "ex": "Berlin ist eine multikulturelle Stadt.", "exRu": "Берлин — многокультурный город."},
+    {"de": "die Wohnungssuche", "ru": "поиск жилья", "ex": "Die Wohnungssuche in München ist ein Albtraum.", "exRu": "Поиск жилья в Мюнхене — кошмар."},
+    {"de": "die Schufa-Auskunft", "ru": "кредитная справка (Schufa)", "ex": "Der Vermieter will eine Schufa-Auskunft.", "exRu": "Арендодатель хочет справку из Шуфы."},
+    {"de": "die Wohnungsgeberbestätigung", "ru": "подтверждение от арендодателя", "ex": "Für die Anmeldung braucht man die Wohnungsgeberbestätigung.", "exRu": "Для прописки нужно подтверждение от арендодателя."},
+    {"de": "der Expat", "ru": "экспат", "ex": "In der Firma arbeiten viele Expats.", "exRu": "В фирме работает много экспатов."},
+    {"de": "die Ausländerin", "ru": "иностранка", "ex": "Als Ausländerin musste ich viel lernen.", "exRu": "Как иностранке мне пришлось многому учиться."},
+    {"de": "die kulturellen Unterschiede", "ru": "культурные различия", "ex": "Die kulturellen Unterschiede haben mich überrascht.", "exRu": "Культурные различия меня удивили."},
+    {"de": "die Entfernung", "ru": "расстояние", "ex": "Die Entfernung zur Familie ist schwer.", "exRu": "Расстояние до семьи даётся тяжело."},
+    {"de": "von null anfangen", "ru": "начать с нуля", "ex": "Im Ausland habe ich von null angefangen.", "exRu": "За границей я начал с нуля."},
+    {"de": "die Diaspora", "ru": "диаспора", "ex": "Die russische Diaspora in Berlin ist groß.", "exRu": "Русская диаспора в Берлине большая."},
+    {"de": "das Einbürgerungsverfahren", "ru": "процедура получения гражданства", "ex": "Das Einbürgerungsverfahren dauert ein Jahr.", "exRu": "Получение гражданства длится год."}
   ]
 }

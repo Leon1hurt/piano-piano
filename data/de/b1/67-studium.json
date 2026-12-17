@@ -59,6 +59,25 @@
     {"de": "der Kommilitone", "ru": "однокурсник", "ex": "Ich lerne mit einem Kommilitonen.", "exRu": "Я занимаюсь с однокурсником."},
     {"de": "die Prüfungsphase", "ru": "сессия", "ex": "In der Prüfungsphase schlafe ich kaum.", "exRu": "Во время сессии я почти не сплю."},
     {"de": "das Studentenwohnheim", "ru": "студенческое общежитие", "ex": "Ich wohne im Studentenwohnheim.", "exRu": "Я живу в студенческом общежитии."},
-    {"de": "der Rektor", "ru": "ректор", "ex": "Der Rektor hat das Semester eröffnet.", "exRu": "Ректор открыл семестр."}
+    {"de": "der Rektor", "ru": "ректор", "ex": "Der Rektor hat das Semester eröffnet.", "exRu": "Ректор открыл семестр."},
+    {"de": "der Professor", "ru": "профессор", "ex": "Der Professor hat die Klausur verschoben.", "exRu": "Профессор перенёс экзамен."},
+    {"de": "die mündliche Prüfung", "ru": "устный экзамен", "ex": "Die mündliche Prüfung ist morgen.", "exRu": "Устный экзамен завтра."},
+    {"de": "der Notendurchschnitt", "ru": "средний балл", "ex": "Mein Notendurchschnitt ist 1,8.", "exRu": "Мой средний балл 1,8."},
+    {"de": "das Studium abschließen", "ru": "окончить учёбу", "ex": "Ich habe mein Studium abgeschlossen.", "exRu": "Я окончил учёбу."},
+    {"de": "die Verteidigung", "ru": "защита (диссертации)", "ex": "Die Verteidigung ist im Juli.", "exRu": "Защита в июле."},
+    {"de": "die Unibibliothek", "ru": "университетская библиотека", "ex": "Ich lerne in der Unibibliothek.", "exRu": "Я занимаюсь в университетской библиотеке."},
+    {"de": "die Mensa", "ru": "студенческая столовая", "ex": "Mittags esse ich in der Mensa.", "exRu": "В обед я ем в студенческой столовой."},
+    {"de": "der Stundenplan", "ru": "расписание", "ex": "Mein Stundenplan ist voll.", "exRu": "Моё расписание забито."},
+    {"de": "die Anwesenheitspflicht", "ru": "обязательное посещение", "ex": "Im Seminar gibt es Anwesenheitspflicht.", "exRu": "На семинаре посещение обязательно."},
+    {"de": "die Semesterferien", "ru": "каникулы", "ex": "In den Semesterferien arbeite ich.", "exRu": "На каникулах я работаю."},
+    {"de": "die Prüfung verschieben", "ru": "перенести экзамен", "ex": "Ich habe die Prüfung verschoben.", "exRu": "Я перенёс экзамен."},
+    {"de": "der Numerus clausus", "ru": "проходной балл (ограниченный набор)", "ex": "Medizin hat einen hohen Numerus clausus.", "exRu": "На медицину высокий проходной балл."},
+    {"de": "der Werkstudent", "ru": "работающий студент", "ex": "Ich arbeite als Werkstudent bei Siemens.", "exRu": "Я работаю студентом в «Сименсе»."},
+    {"de": "das BAföG", "ru": "государственная стипендия-заём", "ex": "Ohne BAföG könnte ich nicht studieren.", "exRu": "Без БАфёГ я не смог бы учиться."},
+    {"de": "das Semesterticket", "ru": "студенческий проездной", "ex": "Mit dem Semesterticket fahre ich kostenlos.", "exRu": "Со студенческим проездным езжу бесплатно."},
+    {"de": "das Referat", "ru": "доклад", "ex": "Nächste Woche halte ich ein Referat.", "exRu": "На следующей неделе я делаю доклад."},
+    {"de": "die Uni", "ru": "универ", "ex": "Ich fahre mit dem Rad zur Uni.", "exRu": "Я езжу в универ на велосипеде."},
+    {"de": "das Studienfach", "ru": "специальность, предмет", "ex": "Welches Studienfach hast du gewählt?", "exRu": "Какую специальность ты выбрал?"},
+    {"de": "die Immatrikulation", "ru": "зачисление", "ex": "Die Immatrikulation ist bis September möglich.", "exRu": "Зачислиться можно до сентября."}
   ]
 }
