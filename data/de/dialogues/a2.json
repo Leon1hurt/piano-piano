@@ -33,6 +33,47 @@
       ]
     },
     {
+      "id": "dlg/a2-33-umtausch",
+      "title": "Обмен в магазине",
+      "titleDe": "Kann ich das umtauschen?",
+      "emoji": "👕",
+      "after": "a2/33-einkaufen",
+      "situation": "Ты купил рубашку, но она не подошла. Ты возвращаешься в магазин.",
+      "speakers": { "A": { "name": "Ich", "emoji": "🧑" }, "B": { "name": "Verkäufer", "emoji": "🧔" } },
+      "me": "A",
+      "lines": [
+        { "who": "A", "de": "Guten Tag! Ich habe gestern dieses Hemd gekauft. Kann ich es umtauschen?", "ru": "Добрый день! Я вчера купил эту рубашку. Можно её обменять?" },
+        { "who": "B", "de": "Natürlich. Was ist das Problem?", "ru": "Конечно. В чём проблема?" },
+        { "who": "A", "de": "Es ist zu klein. Ich brauche Größe L.", "ru": "Она слишком маленькая. Мне нужен размер L." },
+        { "who": "B", "de": "Haben Sie den Kassenbon dabei?", "ru": "Чек у вас с собой?" },
+        { "who": "A", "de": "Ja, hier ist er.", "ru": "Да, вот он." },
+        { "who": "B", "de": "Danke. In Größe L haben wir das Hemd leider nur in Blau.", "ru": "Спасибо. В размере L эта рубашка, к сожалению, есть только синяя." },
+        { "who": "A", "de": "Hm. Blau gefällt mir nicht so gut. Kann ich auch das Geld zurückbekommen?", "ru": "Хм. Синий мне не очень нравится. А можно получить деньги обратно?" },
+        { "who": "B", "de": "Ja, das geht. Sie bekommen neunundzwanzig Euro zurück.", "ru": "Да, можно. Вам вернут двадцать девять евро." },
+        { "who": "A", "de": "Super, vielen Dank für Ihre Hilfe!", "ru": "Отлично, большое спасибо за помощь!" },
+        { "who": "B", "de": "Gern geschehen. Einen schönen Tag noch!", "ru": "Не за что. Хорошего дня!" }
+      ],
+      "gloss": {
+        "dieses": { "l": "dieser", "ru": "этот", "f": "dieses Hemd — эту рубашку" },
+        "hemd": { "l": "das Hemd", "ru": "рубашка" },
+        "problem": { "l": "das Problem", "ru": "проблема" },
+        "l": { "ru": "L (размер)" },
+        "kassenbon": { "l": "der Kassenbon", "ru": "кассовый чек" },
+        "dabei": { "ru": "с собой" },
+        "hm": { "ru": "хм" },
+        "zurückbekommen": { "l": "zurückbekommen", "ru": "получить обратно" },
+        "neunundzwanzig": { "ru": "двадцать девять" },
+        "zurück": { "ru": "назад, обратно" },
+        "hilfe": { "l": "die Hilfe", "ru": "помощь" },
+        "schönen": { "l": "schön", "ru": "хороший, красивый", "f": "Schönen Tag noch! — Хорошего дня!" }
+      },
+      "questions": [
+        { "q": "Почему покупатель вернулся?", "opts": ["Рубашка слишком маленькая", "Рубашка порвалась", "Не понравился цвет"] },
+        { "q": "Что нужно было показать?", "opts": ["Чек", "Паспорт", "Карту магазина"] },
+        { "q": "Чем всё закончилось?", "opts": ["Ему вернули деньги", "Он взял синюю рубашку", "Он купил брюки"] }
+      ]
+    },
+    {
       "id": "dlg/a2-34-geschenk",
       "title": "Подарок для мамы",
       "titleDe": "Ein Geschenk für Mama",
@@ -93,6 +134,54 @@
       ]
     },
     {
+      "id": "dlg/a2-38-umzug",
+      "title": "Помощь с переездом",
+      "titleDe": "Hilfst du mir beim Umzug?",
+      "emoji": "📦",
+      "after": "a2/38-umzug",
+      "situation": "Друг переезжает и просит тебя помочь расставить вещи.",
+      "speakers": { "A": { "name": "Ich", "emoji": "🧑" }, "B": { "name": "Paul", "emoji": "👱" } },
+      "me": "A",
+      "lines": [
+        { "who": "B", "de": "Danke, dass du gekommen bist! Die Kartons stehen noch im Flur.", "ru": "Спасибо, что пришёл! Коробки ещё стоят в коридоре." },
+        { "who": "A", "de": "Kein Problem. Wohin soll ich diesen Karton bringen?", "ru": "Без проблем. Куда отнести эту коробку?" },
+        { "who": "B", "de": "Das sind Bücher. Stell ihn bitte ins Wohnzimmer, neben das Regal.", "ru": "Там книги. Поставь её, пожалуйста, в гостиную, рядом с полкой." },
+        { "who": "A", "de": "Okay. Und die Lampe?", "ru": "Хорошо. А лампу?" },
+        { "who": "B", "de": "Die Lampe kommt auf den Schreibtisch im Arbeitszimmer.", "ru": "Лампа пойдёт на письменный стол в кабинете." },
+        { "who": "A", "de": "Wo ist denn der Schreibtisch?", "ru": "А где письменный стол?" },
+        { "who": "B", "de": "Er steht schon am Fenster. Ich habe ihn gestern aufgebaut.", "ru": "Он уже стоит у окна. Я его вчера собрал." },
+        { "who": "A", "de": "Und was machen wir mit dem Spiegel?", "ru": "А что делаем с зеркалом?" },
+        { "who": "B", "de": "Den hängen wir ins Bad, über das Waschbecken.", "ru": "Его повесим в ванную, над раковиной." },
+        { "who": "A", "de": "Gut. Danach machen wir aber eine Pause, oder?", "ru": "Хорошо. Но потом сделаем перерыв, да?" },
+        { "who": "B", "de": "Klar! Ich habe Pizza bestellt.", "ru": "Конечно! Я заказал пиццу." }
+      ],
+      "gloss": {
+        "kartons": { "l": "der Karton", "ru": "коробка", "f": "Kartons — мн. ч." },
+        "stehen": { "ru": "стоять" },
+        "problem": { "l": "das Problem", "ru": "проблема" },
+        "diesen": { "l": "dieser", "ru": "этот", "f": "diesen Karton — эту коробку (вин. п.)" },
+        "karton": { "l": "der Karton", "ru": "коробка" },
+        "bringen": { "ru": "приносить, относить" },
+        "bücher": { "l": "das Buch", "ru": "книга", "f": "Bücher — мн. ч." },
+        "stell": { "l": "stellen", "ru": "ставить", "f": "Stell ihn… — Поставь её…" },
+        "ihn": { "ru": "его (вин. п., м. р.)" },
+        "lampe": { "l": "die Lampe", "ru": "лампа" },
+        "schreibtisch": { "l": "der Schreibtisch", "ru": "письменный стол" },
+        "arbeitszimmer": { "l": "das Arbeitszimmer", "ru": "кабинет" },
+        "aufgebaut": { "l": "aufbauen", "ru": "собирать (мебель)", "f": "habe aufgebaut — собрал" },
+        "spiegel": { "l": "der Spiegel", "ru": "зеркало" },
+        "hängen": { "l": "hängen", "ru": "вешать; висеть", "f": "wir hängen — повесим" },
+        "waschbecken": { "l": "das Waschbecken", "ru": "раковина" },
+        "klar": { "ru": "конечно; ясно" },
+        "pizza": { "l": "die Pizza", "ru": "пицца" }
+      },
+      "questions": [
+        { "q": "Что в коробке?", "opts": ["Книги", "Посуда", "Одежда"] },
+        { "q": "Куда ставят лампу?", "opts": ["На письменный стол", "На полку", "На подоконник"] },
+        { "q": "Куда повесят зеркало?", "opts": ["В ванную", "В коридор", "В спальню"] }
+      ]
+    },
+    {
       "id": "dlg/a2-40-lotto",
       "title": "Если бы я выиграл в лотерею",
       "titleDe": "Wenn ich im Lotto gewinnen würde",
@@ -122,6 +211,59 @@
         { "q": "Что Давид сделал бы сначала?", "opts": ["Отправился бы в кругосветку", "Купил бы дом", "Ушёл бы с работы"] },
         { "q": "Что хотел бы Том?", "opts": ["Дом у моря и большую собаку", "Новую машину", "Поехать в Японию"] },
         { "q": "Кому Давид дал бы денег?", "opts": ["Родителям", "Тому", "Друзьям с работы"] }
+      ]
+    },
+    {
+      "id": "dlg/a2-41-handy",
+      "title": "Какой телефон лучше?",
+      "titleDe": "Welches Handy ist besser?",
+      "emoji": "📱",
+      "after": "a2/41-vergleiche",
+      "situation": "Ты выбираешь новый телефон в магазине электроники.",
+      "speakers": { "A": { "name": "Ich", "emoji": "🧑" }, "B": { "name": "Verkäuferin", "emoji": "👩‍💼" } },
+      "me": "A",
+      "lines": [
+        { "who": "A", "de": "Entschuldigung, können Sie mir helfen? Ich suche ein neues Handy.", "ru": "Извините, вы можете мне помочь? Я ищу новый телефон." },
+        { "who": "B", "de": "Gern. Wie viel möchten Sie ausgeben?", "ru": "Конечно. Сколько вы хотите потратить?" },
+        { "who": "A", "de": "Nicht mehr als dreihundert Euro.", "ru": "Не больше трёхсот евро." },
+        { "who": "B", "de": "Dann empfehle ich diese zwei Modelle. Das schwarze kostet zweihundertfünfzig Euro, das weiße zweihundertneunzig.", "ru": "Тогда советую эти две модели. Чёрная стоит двести пятьдесят евро, белая — двести девяносто." },
+        { "who": "A", "de": "Was ist der Unterschied?", "ru": "В чём разница?" },
+        { "who": "B", "de": "Das weiße hat eine bessere Kamera, und der Akku hält länger.", "ru": "У белой камера лучше, и батарея держит дольше." },
+        { "who": "A", "de": "Ist es auch schneller?", "ru": "А она ещё и быстрее?" },
+        { "who": "B", "de": "Nein, beide sind gleich schnell. Aber das schwarze ist leichter.", "ru": "Нет, обе одинаково быстрые. Зато чёрная легче." },
+        { "who": "A", "de": "Ich fotografiere viel, deshalb nehme ich das weiße.", "ru": "Я много фотографирую, поэтому беру белую." },
+        { "who": "B", "de": "Eine gute Wahl!", "ru": "Хороший выбор!" }
+      ],
+      "gloss": {
+        "neues": { "l": "neu", "ru": "новый" },
+        "ausgeben": { "l": "ausgeben", "ru": "тратить (деньги)" },
+        "mehr": { "ru": "больше" },
+        "dreihundert": { "ru": "триста" },
+        "empfehle": { "l": "empfehlen", "ru": "советовать", "f": "ich empfehle — советую" },
+        "diese": { "l": "dieser", "ru": "этот, эти" },
+        "modelle": { "l": "das Modell", "ru": "модель", "f": "Modelle — мн. ч." },
+        "schwarze": { "l": "schwarz", "ru": "чёрный", "f": "das schwarze — чёрный (телефон)" },
+        "zweihundertfünfzig": { "ru": "двести пятьдесят" },
+        "weiße": { "l": "weiß", "ru": "белый", "f": "das weiße — белый (телефон)" },
+        "zweihundertneunzig": { "ru": "двести девяносто" },
+        "unterschied": { "l": "der Unterschied", "ru": "разница" },
+        "bessere": { "l": "besser", "ru": "лучше", "f": "eine bessere Kamera — камера получше" },
+        "kamera": { "l": "die Kamera", "ru": "камера" },
+        "akku": { "l": "der Akku", "ru": "аккумулятор, батарея" },
+        "hält": { "l": "halten", "ru": "держать", "f": "der Akku hält länger — батарея держит дольше" },
+        "länger": { "l": "lang", "ru": "долгий", "f": "länger — дольше" },
+        "schneller": { "l": "schnell", "ru": "быстрый", "f": "schneller — быстрее" },
+        "beide": { "ru": "оба" },
+        "gleich": { "ru": "сразу; прямо (gleich hier — прямо здесь)" },
+        "leichter": { "l": "leicht", "ru": "легче" },
+        "fotografiere": { "l": "fotografieren", "ru": "фотографировать", "f": "ich fotografiere — я фотографирую" },
+        "deshalb": { "ru": "поэтому" },
+        "wahl": { "l": "die Wahl", "ru": "выбор" }
+      },
+      "questions": [
+        { "q": "Сколько покупатель готов потратить?", "opts": ["Не больше 300 евро", "500 евро", "250 евро"] },
+        { "q": "Чем белая модель лучше?", "opts": ["Камерой и батареей", "Скоростью", "Весом"] },
+        { "q": "Почему покупатель выбрал белую?", "opts": ["Он много фотографирует", "Она дешевле", "Она легче"] }
       ]
     },
     {
@@ -196,6 +338,155 @@
         { "q": "Кем работал Давид?", "opts": ["Программистом", "Учителем", "Продавцом"] },
         { "q": "Какие сильные стороны он называет?", "opts": ["Надёжный и быстро учится", "Пунктуальный и весёлый", "Много опыта в Германии"] },
         { "q": "Сколько дней в неделю можно работать из дома?", "opts": ["Два", "Пять", "Ни одного"] }
+      ]
+    },
+    {
+      "id": "dlg/a2-47-wanderung",
+      "title": "В походе",
+      "titleDe": "Wie weit ist es noch?",
+      "emoji": "🥾",
+      "after": "a2/47-natur",
+      "situation": "Вы с подругой идёте в горы. Подруга устала.",
+      "speakers": { "A": { "name": "Ich", "emoji": "🧑" }, "B": { "name": "Sophie", "emoji": "👩" } },
+      "me": "A",
+      "lines": [
+        { "who": "B", "de": "Puh, ich bin müde. Wie weit ist es noch bis zur Hütte?", "ru": "Уф, я устала. Сколько ещё до хижины?" },
+        { "who": "A", "de": "Noch ungefähr eine Stunde. Wir haben schon die Hälfte geschafft.", "ru": "Ещё примерно час. Мы уже прошли половину." },
+        { "who": "B", "de": "Lass uns eine kleine Pause machen. Hier ist ein schöner Platz.", "ru": "Давай сделаем небольшой перерыв. Тут красивое место." },
+        { "who": "A", "de": "Gute Idee. Schau mal, ein kleiner See!", "ru": "Хорошая идея. Смотри, маленькое озеро!" },
+        { "who": "B", "de": "Wunderschön! Und das Wasser ist ganz klar.", "ru": "Чудесно! И вода совсем прозрачная." },
+        { "who": "A", "de": "Möchtest du einen Apfel? Ich habe noch zwei im Rucksack.", "ru": "Хочешь яблоко? У меня в рюкзаке ещё два." },
+        { "who": "B", "de": "Ja, gern. Hast du auch die Wetter-App gecheckt?", "ru": "Да, с удовольствием. А ты проверил прогноз погоды?" },
+        { "who": "A", "de": "Ja. Am Nachmittag gibt es vielleicht ein Gewitter.", "ru": "Да. Во второй половине дня, может быть, будет гроза." },
+        { "who": "B", "de": "Oh nein! Dann gehen wir lieber gleich weiter.", "ru": "О нет! Тогда лучше сразу пойдём дальше." },
+        { "who": "A", "de": "Genau. In der Hütte gibt es warme Suppe und einen trockenen Platz.", "ru": "Точно. В хижине есть горячий суп и сухое место." }
+      ],
+      "gloss": {
+        "puh": { "ru": "уф!" },
+        "hütte": { "l": "die Hütte", "ru": "хижина (в горах)" },
+        "ungefähr": { "ru": "примерно" },
+        "hälfte": { "l": "die Hälfte", "ru": "половина" },
+        "geschafft": { "l": "schaffen", "ru": "справиться, осилить", "f": "haben geschafft — прошли, осилили" },
+        "lass": { "l": "lassen", "ru": "позволять", "f": "Lass uns… — Давай…" },
+        "schöner": { "ru": "красивый (schöner — красивый, перед сущ. м. р.)" },
+        "idee": { "l": "die Idee", "ru": "идея" },
+        "wunderschön": { "ru": "чудесный, прекрасный" },
+        "klar": { "ru": "конечно; ясно" },
+        "möchtest": { "l": "mögen", "ru": "хотеть (вежливо)", "f": "möchtest du — хочешь" },
+        "apfel": { "l": "der Apfel", "ru": "яблоко" },
+        "rucksack": { "l": "der Rucksack", "ru": "рюкзак" },
+        "app": { "l": "die App", "ru": "приложение", "f": "die Wetter-App — приложение погоды" },
+        "gecheckt": { "l": "checken", "ru": "проверять", "f": "hast du gecheckt — ты проверил" },
+        "gewitter": { "l": "das Gewitter", "ru": "гроза" },
+        "lieber": { "ru": "лучше, охотнее" },
+        "gleich": { "ru": "сразу; прямо (gleich hier — прямо здесь)" },
+        "weiter": { "ru": "дальше, по-прежнему" },
+        "genau": { "ru": "точно", "f": "genau dort — именно там" },
+        "warme": { "l": "warm", "ru": "тёплый", "f": "eine warme Jacke — тёплая куртка" },
+        "suppe": { "l": "die Suppe", "ru": "суп" },
+        "trockenen": { "l": "trocken", "ru": "сухой", "f": "einen trockenen Platz — сухое место" }
+      },
+      "questions": [
+        { "q": "Сколько ещё идти до хижины?", "opts": ["Около часа", "Три часа", "Десять минут"] },
+        { "q": "Что они увидели во время перерыва?", "opts": ["Маленькое озеро", "Оленя", "Хижину"] },
+        { "q": "Почему они спешат дальше?", "opts": ["Возможна гроза", "Хижина скоро закроется", "Им холодно"] }
+      ]
+    },
+    {
+      "id": "dlg/a2-48-silvester",
+      "title": "Новогодняя ночь",
+      "titleDe": "Was machst du an Silvester?",
+      "emoji": "🎆",
+      "after": "a2/48-feste",
+      "situation": "Коллега спрашивает, как ты будешь встречать Новый год.",
+      "speakers": { "A": { "name": "Ich", "emoji": "🧑" }, "B": { "name": "Markus", "emoji": "🧔" } },
+      "me": "A",
+      "lines": [
+        { "who": "B", "de": "Was machst du an Silvester?", "ru": "Что ты делаешь в новогоднюю ночь?" },
+        { "who": "A", "de": "Ich weiß noch nicht. In Russland feiern wir Neujahr mit der Familie, aber meine Familie ist weit weg.", "ru": "Ещё не знаю. В России Новый год празднуют с семьёй, но моя семья далеко." },
+        { "who": "B", "de": "Dann komm doch zu uns! Wir machen eine kleine Party.", "ru": "Тогда приходи к нам! Мы устраиваем небольшую вечеринку." },
+        { "who": "A", "de": "Wirklich? Das ist sehr nett. Was macht ihr denn an Silvester?", "ru": "Правда? Это очень мило. А что вы делаете в новогоднюю ночь?" },
+        { "who": "B", "de": "Wir essen Raclette und um Mitternacht gehen wir raus und sehen das Feuerwerk.", "ru": "Едим раклет, а в полночь выходим на улицу и смотрим фейерверк." },
+        { "who": "A", "de": "Ich bin mit dem Auto da, trotzdem bringe ich gern eine Flasche Sekt mit.", "ru": "Я на машине, но всё равно с удовольствием принесу бутылку игристого." },
+        { "who": "B", "de": "Super! Und am ersten Januar schlafen wir alle sehr lange.", "ru": "Супер! А первого января мы все очень долго спим." },
+        { "who": "A", "de": "Und was sagt man in Deutschland um Mitternacht?", "ru": "А что говорят в Германии в полночь?" },
+        { "who": "B", "de": "„Frohes neues Jahr!“ oder einfach „Prost Neujahr!“", "ru": "«С Новым годом!» или просто «Prost Neujahr!» — так говорят, когда чокаются." },
+        { "who": "A", "de": "Das merke ich mir. Bis Silvester!", "ru": "Запомню. До новогодней ночи!" }
+      ],
+      "gloss": {
+        "silvester": { "l": "das Silvester", "ru": "новогодняя ночь (31 декабря)" },
+        "weiß": { "l": "wissen", "ru": "знать", "f": "ich weiß — я знаю" },
+        "feiern": { "ru": "праздновать" },
+        "neujahr": { "l": "das Neujahr", "ru": "Новый год" },
+        "komm": { "l": "kommen", "ru": "приходить", "f": "komm doch zu uns — приходи к нам" },
+        "wirklich": { "ru": "действительно, правда" },
+        "raclette": { "l": "das Raclette", "ru": "раклет (сыр, который плавят на столе)" },
+        "mitternacht": { "l": "die Mitternacht", "ru": "полночь" },
+        "raus": { "ru": "наружу, на улицу" },
+        "feuerwerk": { "l": "das Feuerwerk", "ru": "фейерверк" },
+        "bringe": { "l": "bringen", "ru": "приносить" },
+        "flasche": { "l": "die Flasche", "ru": "бутылка" },
+        "sekt": { "l": "der Sekt", "ru": "игристое вино" },
+        "januar": { "l": "der Januar", "ru": "январь" },
+        "frohes": { "l": "froh", "ru": "радостный", "f": "Frohes neues Jahr! — С Новым годом!" },
+        "neues": { "l": "neu", "ru": "новый" },
+        "einfach": { "ru": "просто" },
+        "prost": { "ru": "за здоровье! (тост)" },
+        "merke": { "l": "sich merken", "ru": "запоминать", "f": "Das merke ich mir. — Запомню." }
+      },
+      "questions": [
+        { "q": "Почему рассказчик не празднует с семьёй?", "opts": ["Семья далеко", "Семья в отпуске", "Он работает"] },
+        { "q": "Что гости делают в полночь?", "opts": ["Смотрят фейерверк", "Едят раклет", "Ложатся спать"] },
+        { "q": "Что принесёт гость?", "opts": ["Бутылку игристого", "Торт", "Салат"] }
+      ]
+    },
+    {
+      "id": "dlg/a2-49-fitness",
+      "title": "В фитнес-клубе",
+      "titleDe": "Im Fitnessstudio",
+      "emoji": "🏋️",
+      "after": "a2/49-sport",
+      "situation": "Ты хочешь записаться в фитнес-клуб и спрашиваешь администратора.",
+      "speakers": { "A": { "name": "Ich", "emoji": "🧑" }, "B": { "name": "Trainer", "emoji": "💪" } },
+      "me": "A",
+      "lines": [
+        { "who": "A", "de": "Hallo! Ich interessiere mich für einen Vertrag. Was kostet das?", "ru": "Привет! Меня интересует абонемент. Сколько он стоит?" },
+        { "who": "B", "de": "Das hängt davon ab. Ein Monat kostet fünfunddreißig Euro, ein Jahr dreihundert.", "ru": "Зависит от варианта. Месяц стоит тридцать пять евро, год — триста." },
+        { "who": "A", "de": "Kann ich zuerst ein Probetraining machen?", "ru": "Можно сначала прийти на пробную тренировку?" },
+        { "who": "B", "de": "Ja, das ist kostenlos. Wann haben Sie Zeit?", "ru": "Да, это бесплатно. Когда у вас есть время?" },
+        { "who": "A", "de": "Am liebsten am Abend, nach der Arbeit.", "ru": "Лучше всего вечером, после работы." },
+        { "who": "B", "de": "Wir haben bis zweiundzwanzig Uhr geöffnet. Treiben Sie schon Sport?", "ru": "Мы работаем до двадцати двух часов. Вы уже занимаетесь спортом?" },
+        { "who": "A", "de": "Nicht viel. Ich fahre manchmal Fahrrad, aber ich möchte fitter werden.", "ru": "Немного. Иногда катаюсь на велосипеде, но хочу быть в лучшей форме." },
+        { "who": "B", "de": "Dann mache ich Ihnen einen Trainingsplan. Gibt es Kurse, für die Sie sich interessieren?", "ru": "Тогда я составлю вам план тренировок. Есть занятия, которые вас интересуют?" },
+        { "who": "A", "de": "Ja, Yoga. Ich habe Probleme mit dem Rücken.", "ru": "Да, йога. У меня проблемы со спиной." },
+        { "who": "B", "de": "Yoga ist jeden Dienstag und Donnerstag um neunzehn Uhr. Bis bald!", "ru": "Йога каждый вторник и четверг в девятнадцать часов. До скорого!" }
+      ],
+      "gloss": {
+        "interessiere": { "l": "sich interessieren für", "ru": "интересоваться", "f": "ich interessiere mich — меня интересует" },
+        "vertrag": { "l": "der Vertrag", "ru": "договор" },
+        "davon": { "ru": "от этого; Das hängt davon ab. — Это зависит (от варианта)." },
+        "fünfunddreißig": { "ru": "тридцать пять" },
+        "dreihundert": { "ru": "триста" },
+        "probetraining": { "l": "das Probetraining", "ru": "пробная тренировка" },
+        "kostenlos": { "ru": "бесплатный" },
+        "zeit": { "l": "die Zeit", "ru": "время" },
+        "zweiundzwanzig": { "ru": "двадцать два" },
+        "geöffnet": { "l": "öffnen", "ru": "открывать", "f": "hat geöffnet — открыла; haben geöffnet — открыты" },
+        "treiben": { "l": "Sport treiben", "ru": "заниматься спортом", "f": "Treiben Sie Sport? — Вы занимаетесь спортом?" },
+        "möchte": { "l": "mögen", "ru": "хотеть (вежливо)", "f": "ich möchte — я хотел бы; er möchte — он хочет" },
+        "fitter": { "l": "fit", "ru": "в хорошей форме", "f": "fitter werden — прийти в лучшую форму" },
+        "werden": { "ru": "становиться" },
+        "trainingsplan": { "l": "der Trainingsplan", "ru": "план тренировок" },
+        "kurse": { "l": "der Kurs", "ru": "курс, занятие", "f": "Kurse — мн. ч." },
+        "interessieren": { "l": "sich interessieren für", "ru": "интересоваться", "f": "für die Sie sich interessieren — которые вас интересуют" },
+        "yoga": { "l": "das Yoga", "ru": "йога" },
+        "probleme": { "l": "das Problem", "ru": "проблема", "f": "Probleme — мн. ч." },
+        "rücken": { "l": "der Rücken", "ru": "спина" }
+      },
+      "questions": [
+        { "q": "Сколько стоит абонемент на месяц?", "opts": ["35 евро", "300 евро", "Бесплатно"] },
+        { "q": "Что бесплатно?", "opts": ["Пробная тренировка", "Абонемент на год", "Йога"] },
+        { "q": "Почему он хочет на йогу?", "opts": ["У него проблемы со спиной", "Йога бесплатная", "Ему посоветовал друг"] }
       ]
     }
   ]

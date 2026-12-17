@@ -74,6 +74,58 @@
       ]
     },
     {
+      "id": "text/a2-32-schluessel",
+      "title": "Ключ",
+      "titleDe": "Der Schlüssel",
+      "emoji": "🔑",
+      "after": "a2/32-geschichten",
+      "paragraphs": [
+        [
+          { "de": "Letzten Freitag bin ich spät von der Arbeit nach Hause gekommen.", "ru": "В прошлую пятницу я поздно вернулся с работы домой." },
+          { "de": "Zuerst habe ich in meiner Tasche nach dem Schlüssel gesucht.", "ru": "Сначала я искал ключ в сумке." },
+          { "de": "Dann habe ich in der Jacke gesucht, aber der Schlüssel war nicht da.", "ru": "Потом искал в куртке, но ключа там не было." }
+        ],
+        [
+          { "de": "Es war schon elf Uhr, und es hat geregnet.", "ru": "Было уже одиннадцать часов, и шёл дождь." },
+          { "de": "Ich habe meine Nachbarin angerufen, aber sie war im Urlaub.", "ru": "Я позвонил соседке, но она была в отпуске." }
+        ],
+        [
+          { "de": "Plötzlich habe ich Musik gehört.", "ru": "Вдруг я услышал музыку." },
+          { "de": "Die Musik kam aus meiner Wohnung!", "ru": "Музыка доносилась из моей квартиры!" },
+          { "de": "Ich habe an die Tür geklopft, und meine Schwester hat geöffnet.", "ru": "Я постучал в дверь, и мне открыла сестра." }
+        ],
+        [
+          { "de": "Sie hatte meinen zweiten Schlüssel und wollte mich überraschen.", "ru": "У неё был мой второй ключ, и она хотела сделать мне сюрприз." },
+          { "de": "Am Ende haben wir zusammen Pizza gegessen und viel gelacht.", "ru": "В конце концов мы вместе ели пиццу и много смеялись." }
+        ]
+      ],
+      "gloss": {
+        "spät": { "ru": "поздно" },
+        "tasche": { "l": "die Tasche", "ru": "сумка" },
+        "schlüssel": { "l": "der Schlüssel", "ru": "ключ" },
+        "gesucht": { "l": "suchen", "ru": "искать", "f": "habe gesucht — искал" },
+        "elf": { "ru": "одиннадцать" },
+        "geregnet": { "l": "regnen", "ru": "идти (о дожде)", "f": "es hat geregnet — шёл дождь" },
+        "nachbarin": { "l": "die Nachbarin", "ru": "соседка" },
+        "angerufen": { "l": "anrufen", "ru": "звонить по телефону", "f": "habe angerufen — позвонил" },
+        "gehört": { "l": "hören", "ru": "слышать", "f": "habe gehört — услышал" },
+        "kam": { "l": "kommen", "ru": "приходить; доноситься", "f": "kam — доносилась (Präteritum)" },
+        "geklopft": { "l": "klopfen", "ru": "стучать", "f": "habe geklopft — постучал" },
+        "schwester": { "l": "die Schwester", "ru": "сестра" },
+        "geöffnet": { "l": "öffnen", "ru": "открывать", "f": "hat geöffnet — открыла; haben geöffnet — открыты" },
+        "zweiten": { "l": "zweiter", "ru": "второй", "f": "meinen zweiten Schlüssel — мой второй ключ" },
+        "wollte": { "l": "wollen", "ru": "хотеть", "f": "wollte — хотела (Präteritum)" },
+        "überraschen": { "l": "überraschen", "ru": "удивлять, делать сюрприз" },
+        "ende": { "l": "das Ende", "ru": "конец" },
+        "pizza": { "l": "die Pizza", "ru": "пицца" }
+      },
+      "questions": [
+        { "q": "Где рассказчик сначала искал ключ?", "opts": ["В сумке", "В куртке", "В машине"] },
+        { "q": "Почему соседка не помогла?", "opts": ["Она была в отпуске", "Она спала", "У неё не было ключа"] },
+        { "q": "Кто был в квартире?", "opts": ["Сестра", "Соседка", "Вор"] }
+      ]
+    },
+    {
       "id": "text/a2-35-restaurant",
       "title": "Отзыв о ресторане",
       "titleDe": "Eine Bewertung",
@@ -106,6 +158,63 @@
         { "q": "Где они сидели?", "opts": ["У окна", "На террасе", "У барной стойки"] },
         { "q": "Что было не так со шницелем?", "opts": ["Он был пересолен", "Он был холодный", "Он был слишком маленький"] },
         { "q": "Что сделал официант?", "opts": ["Подарил им пирог", "Дал скидку 50%", "Принёс новый шницель"] }
+      ]
+    },
+    {
+      "id": "text/a2-36-pfannkuchen",
+      "title": "Блины по-немецки",
+      "titleDe": "Pfannkuchen",
+      "emoji": "🥞",
+      "after": "a2/36-rezepte",
+      "paragraphs": [
+        [
+          { "de": "Pfannkuchen sind einfach und schnell gemacht.", "ru": "Блины готовятся просто и быстро." },
+          { "de": "Für vier Personen braucht man zweihundertfünfzig Gramm Mehl, einen halben Liter Milch, drei Eier und eine Prise Salz.", "ru": "На четверых нужно двести пятьдесят граммов муки, пол-литра молока, три яйца и щепотку соли." }
+        ],
+        [
+          { "de": "Zuerst mischt man das Mehl mit der Milch.", "ru": "Сначала смешивают муку с молоком." },
+          { "de": "Dann gibt man die Eier und das Salz dazu.", "ru": "Потом добавляют яйца и соль." },
+          { "de": "Der Teig soll zwanzig Minuten ruhen.", "ru": "Тесто должно постоять двадцать минут." }
+        ],
+        [
+          { "de": "Man macht ein bisschen Butter in die Pfanne.", "ru": "На сковороду кладут немного масла." },
+          { "de": "Man backt jeden Pfannkuchen zwei Minuten auf jeder Seite.", "ru": "Каждый блин жарят по две минуты с каждой стороны." }
+        ],
+        [
+          { "de": "In Deutschland isst man Pfannkuchen gern mit Apfelmus oder Zucker.", "ru": "В Германии блины любят есть с яблочным пюре или сахаром." },
+          { "de": "Aber man kann sie auch mit Käse und Schinken essen – ganz ohne Zucker.", "ru": "Но можно есть и с сыром и ветчиной — совсем без сахара." }
+        ]
+      ],
+      "gloss": {
+        "pfannkuchen": { "l": "der Pfannkuchen", "ru": "блин" },
+        "einfach": { "ru": "просто" },
+        "personen": { "l": "die Person", "ru": "человек, персона", "f": "für vier Personen — на четверых" },
+        "braucht": { "l": "brauchen", "ru": "нуждаться", "f": "man braucht — нужно" },
+        "zweihundertfünfzig": { "ru": "двести пятьдесят" },
+        "gramm": { "l": "das Gramm", "ru": "грамм" },
+        "mehl": { "l": "das Mehl", "ru": "мука" },
+        "halben": { "l": "halb", "ru": "половина", "f": "einen halben Liter — пол-литра" },
+        "liter": { "l": "der Liter", "ru": "литр" },
+        "eier": { "l": "das Ei", "ru": "яйцо", "f": "Eier — мн. ч." },
+        "prise": { "l": "die Prise", "ru": "щепотка" },
+        "salz": { "l": "das Salz", "ru": "соль" },
+        "mischt": { "l": "mischen", "ru": "смешивать", "f": "man mischt — смешивают" },
+        "dazu": { "ru": "к тому же, к этому" },
+        "teig": { "l": "der Teig", "ru": "тесто" },
+        "ruhen": { "ru": "отдыхать; (о тесте) постоять" },
+        "butter": { "l": "die Butter", "ru": "сливочное масло" },
+        "pfanne": { "l": "die Pfanne", "ru": "сковорода" },
+        "backt": { "l": "backen", "ru": "печь (выпекать)", "f": "backt — печёт" },
+        "jeder": { "ru": "каждый" },
+        "seite": { "l": "die Seite", "ru": "сторона" },
+        "apfelmus": { "l": "das Apfelmus", "ru": "яблочное пюре" },
+        "zucker": { "l": "der Zucker", "ru": "сахар" },
+        "schinken": { "l": "der Schinken", "ru": "ветчина" }
+      },
+      "questions": [
+        { "q": "Сколько яиц нужно на четверых?", "opts": ["Три", "Два", "Шесть"] },
+        { "q": "Сколько тесто должно постоять?", "opts": ["Двадцать минут", "Два часа", "Пять минут"] },
+        { "q": "С чем в Германии любят есть блины?", "opts": ["С яблочным пюре или сахаром", "Со сметаной", "С икрой"] }
       ]
     },
     {
@@ -144,6 +253,55 @@
       ]
     },
     {
+      "id": "text/a2-41-stadt-land",
+      "title": "Город или деревня?",
+      "titleDe": "Stadt oder Land?",
+      "emoji": "🏡",
+      "after": "a2/41-vergleiche",
+      "paragraphs": [
+        [
+          { "de": "Früher habe ich in München gewohnt, jetzt wohne ich in einem Dorf in Bayern.", "ru": "Раньше я жила в Мюнхене, теперь живу в деревне в Баварии." },
+          { "de": "Viele Freunde fragen mich: „Wo ist es besser?“", "ru": "Многие друзья спрашивают: «Где лучше?»" }
+        ],
+        [
+          { "de": "Das Leben im Dorf ist ruhiger als in der Stadt.", "ru": "Жизнь в деревне спокойнее, чем в городе." },
+          { "de": "Die Luft ist sauberer, und die Wohnungen sind billiger.", "ru": "Воздух чище, а жильё дешевле." }
+        ],
+        [
+          { "de": "Aber in der Stadt ist alles näher.", "ru": "Но в городе всё ближе." },
+          { "de": "Im Dorf fährt der Bus nur jede Stunde, deshalb brauche ich ein Auto.", "ru": "В деревне автобус ходит только раз в час, поэтому мне нужна машина." }
+        ],
+        [
+          { "de": "Das Dorf ist nicht so interessant wie München: Es gibt kein Theater und nur ein kleines Café.", "ru": "Деревня не такая интересная, как Мюнхен: там нет театра и только одно маленькое кафе." },
+          { "de": "Trotzdem bin ich hier glücklicher, denn ich habe einen Garten und mehr Zeit.", "ru": "И всё же здесь я счастливее, потому что у меня есть сад и больше времени." }
+        ]
+      ],
+      "gloss": {
+        "früher": { "ru": "раньше" },
+        "münchen": { "ru": "Мюнхен" },
+        "leben": { "l": "das Leben", "ru": "жизнь" },
+        "ruhiger": { "l": "ruhig", "ru": "спокойный", "f": "ruhiger — спокойнее" },
+        "luft": { "l": "die Luft", "ru": "воздух" },
+        "sauberer": { "l": "sauber", "ru": "чистый", "f": "sauberer — чище" },
+        "wohnungen": { "l": "die Wohnung", "ru": "квартира", "f": "Wohnungen — мн. ч." },
+        "billiger": { "l": "billig", "ru": "дешёвый", "f": "billiger — дешевле" },
+        "näher": { "l": "nah", "ru": "близкий", "f": "näher — ближе" },
+        "bus": { "l": "der Bus", "ru": "автобус" },
+        "jede": { "l": "jeder", "ru": "каждый", "f": "jede Woche — каждую неделю" },
+        "deshalb": { "ru": "поэтому" },
+        "interessant": { "ru": "интересный" },
+        "theater": { "l": "das Theater", "ru": "театр" },
+        "glücklicher": { "l": "glücklich", "ru": "счастливый", "f": "glücklicher — счастливее" },
+        "mehr": { "ru": "больше" },
+        "zeit": { "l": "die Zeit", "ru": "время" }
+      },
+      "questions": [
+        { "q": "Где рассказчица жила раньше?", "opts": ["В Мюнхене", "В Берлине", "В деревне"] },
+        { "q": "Что в деревне хуже?", "opts": ["Автобус ходит редко", "Воздух грязнее", "Жильё дороже"] },
+        { "q": "Почему она счастливее в деревне?", "opts": ["У неё сад и больше времени", "Там есть театр", "Там много кафе"] }
+      ]
+    },
+    {
       "id": "text/a2-43-neu",
       "title": "Новенькая в Германии",
       "titleDe": "Neu in Deutschland",
@@ -179,6 +337,171 @@
         { "q": "Как Ольга чувствовала себя вначале?", "opts": ["Одиноко", "Счастливо", "Спокойно"] },
         { "q": "Что её злило в Гамбурге?", "opts": ["Магазины закрыты по воскресеньям", "Высокие цены", "Шумные соседи"] },
         { "q": "Где она познакомилась с Аной?", "opts": ["На курсах немецкого", "На работе", "В кафе"] }
+      ]
+    },
+    {
+      "id": "text/a2-46-handy",
+      "title": "Новый телефон бабушки",
+      "titleDe": "Omas neues Handy",
+      "emoji": "📱",
+      "after": "a2/46-technik",
+      "paragraphs": [
+        [
+          { "de": "Meine Oma ist achtzig Jahre alt und hat jetzt ein neues Handy.", "ru": "Моей бабушке восемьдесят лет, и у неё теперь новый телефон." },
+          { "de": "Das alte Handy war sehr einfach: Man konnte nur telefonieren.", "ru": "Старый телефон был очень простой: можно было только звонить." }
+        ],
+        [
+          { "de": "Das neue Handy hat einen großen Bildschirm und eine gute Kamera.", "ru": "У нового телефона большой экран и хорошая камера." },
+          { "de": "Am Anfang hatte Oma viele Fragen.", "ru": "Поначалу у бабушки было много вопросов." },
+          { "de": "Sie hat mich jeden Tag angerufen: „Wo ist der grüne Knopf?“", "ru": "Она звонила мне каждый день: «Где зелёная кнопка?»" }
+        ],
+        [
+          { "de": "Ich habe ihr alles langsam erklärt.", "ru": "Я ей всё медленно объяснил." },
+          { "de": "Jetzt schreibt sie Nachrichten und macht Fotos von ihrem Garten.", "ru": "Теперь она пишет сообщения и фотографирует свой сад." }
+        ],
+        [
+          { "de": "Gestern hat sie mir ein Video von ihrer Katze geschickt.", "ru": "Вчера она прислала мне видео со своей кошкой." },
+          { "de": "Das kleine Video war lustig, aber es war leider sehr dunkel.", "ru": "Маленькое видео было смешное, но, к сожалению, очень тёмное." }
+        ]
+      ],
+      "gloss": {
+        "neues": { "l": "neu", "ru": "новый" },
+        "alte": { "l": "alt", "ru": "старый" },
+        "einfach": { "ru": "просто" },
+        "bildschirm": { "l": "der Bildschirm", "ru": "экран" },
+        "kamera": { "l": "die Kamera", "ru": "камера" },
+        "angerufen": { "l": "anrufen", "ru": "звонить по телефону", "f": "habe angerufen — позвонил" },
+        "grüne": { "l": "grün", "ru": "зелёный", "f": "der grüne Knopf — зелёная кнопка" },
+        "knopf": { "l": "der Knopf", "ru": "кнопка; пуговица" },
+        "langsam": { "ru": "медленно" },
+        "erklärt": { "l": "erklären", "ru": "объяснять", "f": "habe erklärt — объяснил" },
+        "nachrichten": { "l": "die Nachricht", "ru": "сообщение; новость", "f": "Nachrichten — мн. ч." },
+        "fotos": { "l": "das Foto", "ru": "фото", "f": "Fotos machen — фотографировать" },
+        "ihrem": { "l": "ihr", "ru": "её", "f": "Dativ" },
+        "video": { "l": "das Video", "ru": "видео" },
+        "katze": { "l": "die Katze", "ru": "кошка" },
+        "geschickt": { "l": "schicken", "ru": "посылать", "f": "hat geschickt — прислала" },
+        "lustig": { "ru": "смешной, весёлый" },
+        "dunkel": { "ru": "тёмный" }
+      },
+      "questions": [
+        { "q": "Что можно было делать на старом телефоне?", "opts": ["Только звонить", "Фотографировать", "Писать сообщения"] },
+        { "q": "Что бабушка спрашивала каждый день?", "opts": ["Где зелёная кнопка", "Как сделать фото", "Сколько стоит телефон"] },
+        { "q": "Что прислала бабушка вчера?", "opts": ["Видео с кошкой", "Фото сада", "Длинное сообщение"] }
+      ]
+    },
+    {
+      "id": "text/a2-48-weihnachten",
+      "title": "Рождество в Германии",
+      "titleDe": "Weihnachten in Deutschland",
+      "emoji": "🎄",
+      "after": "a2/48-feste",
+      "paragraphs": [
+        [
+          { "de": "Weihnachten ist in Deutschland das wichtigste Fest.", "ru": "Рождество — самый важный праздник в Германии." },
+          { "de": "Schon im November öffnen in vielen Städten die Weihnachtsmärkte.", "ru": "Уже в ноябре во многих городах открываются рождественские ярмарки." }
+        ],
+        [
+          { "de": "Dort trinken die Leute Glühwein und essen Lebkuchen.", "ru": "Там люди пьют глинтвейн и едят пряники." },
+          { "de": "Es ist oft kalt, trotzdem sind die Märkte immer voll.", "ru": "Часто бывает холодно, но ярмарки всё равно всегда полны." }
+        ],
+        [
+          { "de": "Am vierundzwanzigsten Dezember, am Heiligabend, feiert man mit der Familie.", "ru": "Двадцать четвёртого декабря, в сочельник, празднуют с семьёй." },
+          { "de": "Man schmückt den Weihnachtsbaum und packt die Geschenke aus.", "ru": "Наряжают ёлку и распаковывают подарки." },
+          { "de": "Viele Familien essen an diesem Abend Kartoffelsalat mit Würstchen.", "ru": "Многие семьи едят в этот вечер картофельный салат с сосисками." }
+        ],
+        [
+          { "de": "Der fünfundzwanzigste und der sechsundzwanzigste Dezember sind Feiertage.", "ru": "Двадцать пятое и двадцать шестое декабря — выходные дни." },
+          { "de": "Die Geschäfte sind geschlossen, deshalb besucht man Verwandte und isst sehr viel.", "ru": "Магазины закрыты, поэтому ходят в гости к родственникам и очень много едят." }
+        ]
+      ],
+      "gloss": {
+        "weihnachten": { "ru": "Рождество" },
+        "wichtigste": { "l": "wichtig", "ru": "важный", "f": "das wichtigste — самый важный" },
+        "fest": { "l": "das Fest", "ru": "праздник" },
+        "november": { "l": "der November", "ru": "ноябрь" },
+        "öffnen": { "l": "öffnen", "ru": "открывать(ся)", "f": "öffnen die Märkte — открываются ярмарки" },
+        "städten": { "l": "die Stadt", "ru": "город", "f": "in vielen Städten — во многих городах" },
+        "weihnachtsmärkte": { "l": "der Weihnachtsmarkt", "ru": "рождественская ярмарка", "f": "Weihnachtsmärkte — мн. ч." },
+        "leute": { "l": "die Leute", "ru": "люди (мн. ч.)" },
+        "glühwein": { "l": "der Glühwein", "ru": "глинтвейн" },
+        "lebkuchen": { "l": "der Lebkuchen", "ru": "пряник" },
+        "märkte": { "l": "der Markt", "ru": "рынок; ярмарка", "f": "Märkte — мн. ч." },
+        "voll": { "ru": "полный" },
+        "vierundzwanzigsten": { "ru": "двадцать четвёртое (am vierundzwanzigsten — двадцать четвёртого)" },
+        "dezember": { "l": "der Dezember", "ru": "декабрь" },
+        "heiligabend": { "l": "der Heiligabend", "ru": "сочельник (24 декабря)" },
+        "feiert": { "l": "feiern", "ru": "праздновать", "f": "man feiert — празднуют" },
+        "schmückt": { "l": "schmücken", "ru": "украшать", "f": "man schmückt — наряжают" },
+        "weihnachtsbaum": { "l": "der Weihnachtsbaum", "ru": "рождественская ёлка" },
+        "packt": { "l": "auspacken", "ru": "распаковывать", "f": "packt… aus — распаковывают" },
+        "geschenke": { "l": "das Geschenk", "ru": "подарок", "f": "мн. ч." },
+        "familien": { "l": "die Familie", "ru": "семья", "f": "мн. ч." },
+        "diesem": { "l": "dieser", "ru": "этот", "f": "Dativ" },
+        "kartoffelsalat": { "l": "der Kartoffelsalat", "ru": "картофельный салат" },
+        "würstchen": { "l": "das Würstchen", "ru": "сосиска" },
+        "fünfundzwanzigste": { "ru": "двадцать пятое (число)" },
+        "sechsundzwanzigste": { "ru": "двадцать шестое (число)" },
+        "feiertage": { "l": "der Feiertag", "ru": "праздничный (выходной) день", "f": "Feiertage — мн. ч." },
+        "deshalb": { "ru": "поэтому" },
+        "besucht": { "l": "besuchen", "ru": "навещать", "f": "besucht man — навещают" },
+        "verwandte": { "l": "die Verwandten", "ru": "родственники" }
+      },
+      "questions": [
+        { "q": "Когда открываются рождественские ярмарки?", "opts": ["Уже в ноябре", "24 декабря", "В январе"] },
+        { "q": "Когда дарят подарки?", "opts": ["В сочельник, 24 декабря", "25 декабря", "В новогоднюю ночь"] },
+        { "q": "Что многие едят в сочельник?", "opts": ["Картофельный салат с сосисками", "Гуся", "Пряники"] }
+      ]
+    },
+    {
+      "id": "text/a2-49-marathon",
+      "title": "Мой первый марафон",
+      "titleDe": "Mein erster Marathon",
+      "emoji": "🏃",
+      "after": "a2/49-sport",
+      "paragraphs": [
+        [
+          { "de": "Vor einem Jahr habe ich mich für Laufen interessiert.", "ru": "Год назад я заинтересовался бегом." },
+          { "de": "Am Anfang konnte ich nur zwei Kilometer laufen.", "ru": "Поначалу я мог пробежать только два километра." }
+        ],
+        [
+          { "de": "Ich habe dreimal pro Woche im Park trainiert, auch bei Regen.", "ru": "Я тренировался три раза в неделю в парке, даже в дождь." },
+          { "de": "Mein Freund Ali hat mir geholfen und mit mir trainiert.", "ru": "Мой друг Али помогал мне и тренировался вместе со мной." }
+        ],
+        [
+          { "de": "Im Oktober bin ich in Berlin meinen ersten Marathon gelaufen.", "ru": "В октябре я пробежал свой первый марафон в Берлине." },
+          { "de": "Nach dreißig Kilometern hatte ich keine Kraft mehr.", "ru": "После тридцати километров у меня больше не было сил." },
+          { "de": "Aber die Leute an der Straße haben gerufen: „Weiter, weiter!“", "ru": "Но люди у дороги кричали: «Давай, давай!»" }
+        ],
+        [
+          { "de": "Nach vier Stunden und zehn Minuten war ich im Ziel.", "ru": "Через четыре часа десять минут я был на финише." },
+          { "de": "Ich war sehr müde, aber ich habe mich wahnsinnig gefreut.", "ru": "Я очень устал, но страшно обрадовался." }
+        ]
+      ],
+      "gloss": {
+        "laufen": { "ru": "бегать; идти пешком" },
+        "interessiert": { "l": "sich interessieren für", "ru": "интересоваться", "f": "habe mich interessiert — заинтересовался" },
+        "trainiert": { "l": "trainieren", "ru": "тренироваться", "f": "habe trainiert — тренировался" },
+        "regen": { "l": "der Regen", "ru": "дождь", "f": "bei Regen — в дождь" },
+        "freund": { "l": "der Freund", "ru": "друг; парень", "f": "ihr Freund — её парень" },
+        "ali": { "ru": "Али (имя)" },
+        "oktober": { "l": "der Oktober", "ru": "октябрь" },
+        "marathon": { "l": "der Marathon", "ru": "марафон" },
+        "kilometern": { "l": "der Kilometer", "ru": "километр", "f": "nach dreißig Kilometern — после тридцати километров" },
+        "kraft": { "l": "die Kraft", "ru": "сила", "f": "keine Kraft mehr — больше нет сил" },
+        "mehr": { "ru": "больше" },
+        "leute": { "l": "die Leute", "ru": "люди (мн. ч.)" },
+        "straße": { "l": "die Straße", "ru": "улица; дорога" },
+        "gerufen": { "l": "rufen", "ru": "кричать, звать", "f": "haben gerufen — кричали" },
+        "weiter": { "ru": "дальше, по-прежнему" },
+        "ziel": { "l": "das Ziel", "ru": "цель; финиш", "f": "im Ziel — на финише" },
+        "wahnsinnig": { "ru": "безумно, страшно (очень)" },
+        "gefreut": { "l": "sich freuen", "ru": "радоваться", "f": "habe mich gefreut — обрадовался" }
+      },
+      "questions": [
+        { "q": "Сколько он мог пробежать в начале?", "opts": ["Два километра", "Десять километров", "Пять километров"] },
+        { "q": "Где был его первый марафон?", "opts": ["В Берлине", "В Мюнхене", "В Вене"] },
+        { "q": "За сколько он пробежал марафон?", "opts": ["За 4 часа 10 минут", "За 3 часа", "За 5 часов"] }
       ]
     },
     {

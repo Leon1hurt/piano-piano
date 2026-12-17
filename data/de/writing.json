@@ -340,6 +340,90 @@
       ]
     },
     {
+      "id": "write/a2-07-ausflug",
+      "level": "A2",
+      "after": "a2/28-ausflug",
+      "emoji": "🚲",
+      "title": "Поездка на природу",
+      "task": "Напиши другу сообщение о поездке на природу в прошлые выходные (6–8 предложений, в Perfekt).",
+      "plan": ["Куда и с кем ты ездил", "Как вы туда добрались", "Что вы делали", "Как тебе понравилось"],
+      "phrases": [
+        {"de": "Am Wochenende bin ich mit … an den See gefahren.", "ru": "В выходные я ездил с … на озеро."},
+        {"de": "Wir sind mit dem Zug / mit dem Fahrrad gefahren.", "ru": "Мы ехали на поезде / на велосипеде."},
+        {"de": "Wir haben gegrillt / sind gewandert / sind geschwommen.", "ru": "Мы жарили на гриле / ходили в поход / плавали."},
+        {"de": "Es war toll, aber am Abend war ich sehr müde.", "ru": "Было здорово, но вечером я очень устал."}
+      ],
+      "words": [50, 100],
+      "check": [
+        {"label": "Perfekt с sein: bin … gefahren / gegangen", "any": ["bin", "sind", "bist", "seid"]},
+        {"label": "Partizip II: gefahren, gewandert, gemacht…", "any": ["gefahren", "gewandert", "gegangen", "geschwommen", "gemacht", "gegessen", "gegrillt", "gesehen"]},
+        {"label": "Оценка: es war toll / schön…", "any": ["es war", "war toll", "war schon", "hat spass", "hat mir gefallen"]}
+      ]
+    },
+    {
+      "id": "write/a2-08-vergleich",
+      "level": "A2",
+      "after": "a2/41-vergleiche",
+      "emoji": "⚖️",
+      "title": "Город или деревня",
+      "task": "Где лучше жить — в городе или в деревне? Сравни и напиши свой ответ для форума (6–8 предложений).",
+      "plan": ["Где ты живёшь сейчас", "Что лучше в городе", "Что лучше в деревне", "Где хочешь жить ты и почему"],
+      "phrases": [
+        {"de": "In der Stadt ist das Leben interessanter als auf dem Land.", "ru": "В городе жизнь интереснее, чем в деревне."},
+        {"de": "Auf dem Land ist die Luft sauberer.", "ru": "В деревне воздух чище."},
+        {"de": "Die Wohnungen sind nicht so teuer wie in der Stadt.", "ru": "Квартиры не такие дорогие, как в городе."},
+        {"de": "Ich möchte lieber … wohnen, weil…", "ru": "Я бы лучше жил …, потому что…"}
+      ],
+      "words": [50, 110],
+      "check": [
+        {"label": "Сравнение: … als …", "any": ["als"]},
+        {"label": "Сравнительная степень: besser, größer, ruhiger…", "any": ["besser", "grosser", "ruhiger", "teurer", "billiger", "sauberer", "interessanter", "schoner", "lauter", "kleiner", "mehr", "lieber"]},
+        {"label": "Причина: weil / denn", "any": ["weil", "denn", "deshalb"]}
+      ]
+    },
+    {
+      "id": "write/a2-09-technik",
+      "level": "A2",
+      "after": "a2/46-technik",
+      "emoji": "💻",
+      "title": "Мой любимый гаджет",
+      "task": "Опиши вещь, без которой ты не можешь жить: телефон, ноутбук, наушники… (6–8 предложений).",
+      "plan": ["Что это за вещь", "Какая она (цвет, размер)", "Что ты с ней делаешь", "Почему она тебе так важна"],
+      "phrases": [
+        {"de": "Mein wichtigstes Gerät ist mein Handy.", "ru": "Моё самое важное устройство — телефон."},
+        {"de": "Es ist schwarz und hat einen großen Bildschirm.", "ru": "Он чёрный и с большим экраном."},
+        {"de": "Damit höre ich Musik und schreibe Nachrichten.", "ru": "С ним я слушаю музыку и пишу сообщения."},
+        {"de": "Ohne mein Handy kann ich nicht leben, weil…", "ru": "Без телефона я не могу жить, потому что…"}
+      ],
+      "words": [50, 100],
+      "check": [
+        {"label": "Устройство: Handy, Laptop, Computer…", "any": ["handy", "laptop", "computer", "tablet", "kopfhorer", "smartphone", "fernseher", "kamera", "uhr"]},
+        {"label": "Прилагательные: der neue…, ein großer…", "any": ["neue", "neuen", "neues", "alte", "alten", "altes", "grosse", "grossen", "grosses", "kleine", "kleinen", "kleines", "schwarze", "schwarzen", "guten", "gute", "gutes"]},
+        {"label": "Почему: weil…", "any": ["weil", "denn", "deshalb"]}
+      ]
+    },
+    {
+      "id": "write/a2-10-fest",
+      "level": "A2",
+      "after": "a2/48-feste",
+      "emoji": "🎉",
+      "title": "Мой любимый праздник",
+      "task": "Расскажи немецкому другу о своём любимом празднике (6–8 предложений).",
+      "plan": ["Какой это праздник и когда", "С кем ты его празднуешь", "Что вы едите и делаете", "Почему ты его любишь"],
+      "phrases": [
+        {"de": "Mein Lieblingsfest ist Neujahr. Wir feiern es am einunddreißigsten Dezember.", "ru": "Мой любимый праздник — Новый год. Мы отмечаем его 31 декабря."},
+        {"de": "Ich feiere mit meiner Familie und mit Freunden.", "ru": "Я отмечаю с семьёй и с друзьями."},
+        {"de": "Wir essen Salat Olivier und schenken uns Geschenke.", "ru": "Мы едим оливье и дарим друг другу подарки."},
+        {"de": "Es ist oft kalt, trotzdem gehen wir nach draußen.", "ru": "Часто бывает холодно, но мы всё равно выходим на улицу."}
+      ],
+      "words": [50, 110],
+      "check": [
+        {"label": "Праздновать: feiern", "any": ["feiern", "feiere", "feiert", "gefeiert"]},
+        {"label": "deshalb / trotzdem", "any": ["deshalb", "trotzdem"]},
+        {"label": "Когда: im Dezember, am … , an Neujahr", "any": ["im januar", "im dezember", "im mai", "im marz", "im april", "im juni", "im juli", "im august", "im september", "im oktober", "im november", "im februar", "im fruhling", "im sommer", "im herbst", "im winter"]}
+      ]
+    },
+    {
       "id": "write/b1-01-meinung",
       "level": "B1",
       "after": "b1/51-meinungen",
