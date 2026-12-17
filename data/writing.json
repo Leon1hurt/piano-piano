@@ -234,6 +234,27 @@
       ]
     },
     {
+      "id": "write/a2-05-gita",
+      "level": "A2",
+      "after": "a2/28-gita",
+      "emoji": "🚆",
+      "title": "Письмо о поездке",
+      "task": "Ты недавно съездил(а) куда-то на один день. Напиши письмо другу-итальянцу о поездке.",
+      "plan": ["Куда и с кем ты ездил(а)", "Как добрались (поезд, машина, автобус)", "Что вы видели и делали", "Что было самым интересным или смешным", "Хочешь ли поехать туда снова"],
+      "phrases": [
+        { "it": "Sabato scorso sono andato/a a…", "ru": "В прошлую субботу я съездил(а) в…" },
+        { "it": "Siamo partiti alle… e siamo arrivati…", "ru": "Мы выехали в… и приехали…" },
+        { "it": "Abbiamo visitato…", "ru": "Мы посетили…" },
+        { "it": "La cosa più bella è stata…", "ru": "Самым прекрасным было…" }
+      ],
+      "words": [50, 100],
+      "check": [
+        { "label": "Прошедшее с essere: sono andato/a, siamo partiti…", "any": ["sono andato", "sono andata", "siamo andati", "siamo andate", "siamo partiti", "siamo partite", "sono partito", "sono partita", "siamo arrivati", "siamo arrivate", "sono arrivato", "sono arrivata"] },
+        { "label": "Прошедшее с avere: abbiamo visto, ho mangiato…", "any": ["abbiamo", "ho visto", "ho mangiato", "ho fatto", "ho visitato", "ho preso"] },
+        { "label": "Когда: sabato scorso, ieri, la settimana scorsa…", "any": ["scorso", "scorsa", "ieri", "fa"] }
+      ]
+    },
+    {
       "id": "write/a2-02-infanzia",
       "level": "A2",
       "after": "a2/31-infanzia",
@@ -252,6 +273,27 @@
         { "label": "В детстве: da piccolo / da bambino", "any": ["da piccolo", "da piccola", "da bambino", "da bambina", "quando ero"] },
         { "label": "Imperfetto: ero, avevo, abitavo, giocavo…", "any": ["ero", "avevo", "abitavo", "giocavo", "andavo", "facevo", "era", "aveva", "mi piaceva"] },
         { "label": "Как часто: spesso, sempre, ogni…", "any": ["spesso", "sempre", "ogni", "di solito", "a volte"] }
+      ]
+    },
+    {
+      "id": "write/a2-06-grazie",
+      "level": "A2",
+      "after": "a2/34-regali",
+      "emoji": "💌",
+      "title": "Спасибо за подарок",
+      "task": "Итальянская подруга прислала тебе подарок на день рождения. Напиши ей тёплое письмо-благодарность.",
+      "plan": ["Поблагодари за подарок", "Скажи, что это и почему он тебе понравился", "Расскажи, как ты отметил(а) день рождения", "Пригласи её в гости или предложи встретиться"],
+      "phrases": [
+        { "it": "Grazie mille per il bellissimo regalo!", "ru": "Огромное спасибо за прекрасный подарок!" },
+        { "it": "Mi piace tantissimo perché…", "ru": "Мне очень нравится, потому что…" },
+        { "it": "Per il mio compleanno ho…", "ru": "На день рождения я…" },
+        { "it": "Ti abbraccio forte", "ru": "Крепко обнимаю" }
+      ],
+      "words": [50, 100],
+      "check": [
+        { "label": "Благодарность: grazie, ringraziare", "any": ["grazie", "ringrazio", "ringraziarti"] },
+        { "label": "Местоимения кому: mi, ti, le, gli", "any": ["mi", "ti", "le", "gli"] },
+        { "label": "Прошедшее: ho festeggiato, ho ricevuto…", "any": ["ho festeggiato", "ho ricevuto", "abbiamo", "sono stato", "sono stata", "ho fatto", "ho invitato"] }
       ]
     },
     {
@@ -294,6 +336,90 @@
         { "label": "Futuro: andrò, farò, studierò…", "any": ["andro", "faro", "studiero", "saro", "avro", "visitero", "lavorero", "parlero", "comprero", "imparero", "potro", "vorro"] },
         { "label": "Когда: prossimo, tra…", "any": ["prossimo", "prossima", "tra", "fra"] },
         { "label": "Мечта или надежда: sogno, spero", "any": ["sogno", "spero", "vorrei"] }
+      ]
+    },
+    {
+      "id": "write/a2-07-confronto",
+      "level": "A2",
+      "after": "a2/41-confronti",
+      "emoji": "⚖️",
+      "title": "Москва и итальянский город",
+      "task": "Сравни свой город с любым итальянским городом, который знаешь (или о котором читал(а)).",
+      "plan": ["Какой город больше, старше, современнее", "Где дороже и где удобнее жить", "Транспорт, погода, люди", "Где бы ты хотел(а) жить и почему"],
+      "phrases": [
+        { "it": "Mosca è più grande di…", "ru": "Москва больше, чем…" },
+        { "it": "A Roma la vita è meno cara che…", "ru": "В Риме жизнь дешевле, чем…" },
+        { "it": "Il clima è migliore / peggiore.", "ru": "Климат лучше / хуже." },
+        { "it": "Secondo me… perché…", "ru": "По-моему… потому что…" }
+      ],
+      "words": [50, 100],
+      "check": [
+        { "label": "Сравнение: più … di / meno … di", "any": ["piu", "meno"] },
+        { "label": "Лучше / хуже: migliore, peggiore, meglio, peggio", "any": ["migliore", "peggiore", "meglio", "peggio"] },
+        { "label": "Мнение: secondo me, penso che", "any": ["secondo me", "penso", "credo"] }
+      ]
+    },
+    {
+      "id": "write/a2-08-amico",
+      "level": "A2",
+      "after": "a2/43-emozioni",
+      "emoji": "🤝",
+      "title": "Мой лучший друг",
+      "task": "Опиши характер своего лучшего друга или подруги и расскажи случай, который вас сблизил.",
+      "plan": ["Кто он(а) и сколько лет вы знакомы", "Какой у него/неё характер: черты плюс и минус", "Случай из прошлого, когда он(а) тебе помог(ла)", "Что ты чувствовал(а) тогда"],
+      "phrases": [
+        { "it": "Conosco … da dieci anni.", "ru": "Я знаю … уже десять лет." },
+        { "it": "È una persona generosa e sincera, ma un po' testarda.", "ru": "Это щедрый и искренний человек, но немного упрямый." },
+        { "it": "Una volta mi ha aiutato quando…", "ru": "Однажды он(а) помог(ла) мне, когда…" },
+        { "it": "Mi sono sentito/a…", "ru": "Я почувствовал(а) себя…" }
+      ],
+      "words": [50, 100],
+      "check": [
+        { "label": "Черты характера: generoso, sincero, allegro…", "any": ["generoso", "generosa", "sincero", "sincera", "allegro", "allegra", "calmo", "calma", "testardo", "testarda", "pigro", "pigra", "curioso", "curiosa", "sensibile", "simpatico", "simpatica", "gentile", "ottimista"] },
+        { "label": "Как давно: da … anni", "any": ["da"] },
+        { "label": "Чувства: mi sono sentito/a, ero…", "any": ["mi sono sentito", "mi sono sentita", "ero", "era", "felice", "contento", "contenta"] }
+      ]
+    },
+    {
+      "id": "write/a2-09-capodanno",
+      "level": "A2",
+      "after": "a2/48-feste",
+      "emoji": "🎆",
+      "title": "Как празднуют Новый год",
+      "task": "Итальянский друг спрашивает, как в России празднуют Новый год. Расскажи ему.",
+      "plan": ["Какой праздник самый важный и когда", "Что готовят и едят", "Что делают в полночь", "Как праздновал(а) ты в прошлом году"],
+      "phrases": [
+        { "it": "In Russia la festa più importante è…", "ru": "В России самый важный праздник —…" },
+        { "it": "Prepariamo l'insalata russa e…", "ru": "Мы готовим оливье и…" },
+        { "it": "A mezzanotte brindiamo con lo spumante.", "ru": "В полночь пьём шампанское." },
+        { "it": "L'anno scorso ho festeggiato…", "ru": "В прошлом году я праздновал(а)…" }
+      ],
+      "words": [50, 100],
+      "check": [
+        { "label": "Праздник: Capodanno, festa, festeggiare", "any": ["capodanno", "festa", "festeggiamo", "festeggiare", "festeggiato"] },
+        { "label": "Самый: la più / il più…", "any": ["piu importante", "la piu", "il piu"] },
+        { "label": "В прошлом году: l'anno scorso", "any": ["anno scorso"] }
+      ]
+    },
+    {
+      "id": "write/a2-10-itinerario",
+      "level": "A2",
+      "after": "a2/50-italia",
+      "emoji": "🗺️",
+      "title": "Мой маршрут по Италии",
+      "task": "Спланируй поездку по Италии на 7–10 дней и опиши маршрут.",
+      "plan": ["Когда поедешь и с кем", "Какие города и сколько дней в каждом", "Что хочешь увидеть и попробовать", "Как будешь передвигаться и где жить", "Почему именно такой маршрут"],
+      "phrases": [
+        { "it": "Partirò a maggio con…", "ru": "Я поеду в мае с…" },
+        { "it": "Prima starò tre giorni a…, poi…", "ru": "Сначала я проведу три дня в…, потом…" },
+        { "it": "Vorrei vedere… e assaggiare…", "ru": "Я хотел(а) бы увидеть… и попробовать…" },
+        { "it": "Ho scelto… perché / quindi…", "ru": "Я выбрал(а)… потому что / поэтому…" }
+      ],
+      "words": [60, 120],
+      "check": [
+        { "label": "Будущее: partirò, visiterò, starò…", "any": ["partiro", "visitero", "staro", "andro", "vedro", "prendero", "saro", "faro", "restero", "dormiro"] },
+        { "label": "Связки: quindi, però, anche se, siccome", "any": ["quindi", "pero", "anche se", "siccome", "infatti", "comunque"] },
+        { "label": "Порядок: prima, poi, infine", "any": ["prima", "poi", "infine", "alla fine", "dopo"] }
       ]
     },
     {

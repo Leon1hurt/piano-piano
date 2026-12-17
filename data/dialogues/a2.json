@@ -2,6 +2,206 @@
   "level": "A2",
   "dialogues": [
     {
+      "id": "dlg/a2-05-agenzia",
+      "title": "В турагентстве",
+      "titleIt": "In agenzia di viaggi",
+      "emoji": "✈️",
+      "after": "a2/30-vacanze",
+      "situation": "Клиентка выбирает отпуск в туристическом агентстве.",
+      "speakers": {
+        "A": {
+          "name": "Agente",
+          "emoji": "🧑‍💼"
+        },
+        "B": {
+          "name": "Cliente",
+          "emoji": "👩"
+        }
+      },
+      "me": "B",
+      "lines": [
+        {
+          "who": "A",
+          "it": "Buongiorno! Come posso aiutarla?",
+          "ru": "Добрый день! Чем могу помочь?"
+        },
+        {
+          "who": "B",
+          "it": "Buongiorno. Vorrei prenotare una settimana al mare a luglio.",
+          "ru": "Добрый день. Я хотела бы забронировать неделю на море в июле."
+        },
+        {
+          "who": "A",
+          "it": "È già stata in Puglia? Abbiamo un'offerta molto bella vicino a Lecce.",
+          "ru": "Вы уже были в Апулии? У нас очень хорошее предложение около Лечче."
+        },
+        {
+          "who": "B",
+          "it": "No, non ci sono mai stata. L'albergo è vicino alla spiaggia?",
+          "ru": "Нет, никогда там не была. Отель рядом с пляжем?"
+        },
+        {
+          "who": "A",
+          "it": "Sì, a cento metri. Ombrellone e lettini sono compresi nel prezzo.",
+          "ru": "Да, в ста метрах. Зонтик и шезлонги входят в стоимость."
+        },
+        {
+          "who": "B",
+          "it": "E il volo? Parto da Mosca, ma passo per Roma.",
+          "ru": "А перелёт? Я лечу из Москвы, но через Рим."
+        },
+        {
+          "who": "A",
+          "it": "Allora le prenoto il volo da Roma a Brindisi. Quanti siete?",
+          "ru": "Тогда я забронирую вам рейс из Рима в Бриндизи. Сколько вас?"
+        },
+        {
+          "who": "B",
+          "it": "Siamo in due: io e mio marito. Quanto costa in tutto?",
+          "ru": "Нас двое: я и муж. Сколько стоит всё вместе?"
+        },
+        {
+          "who": "A",
+          "it": "Milleduecento euro per due persone, con la colazione.",
+          "ru": "Тысяча двести евро на двоих, с завтраком."
+        },
+        {
+          "who": "B",
+          "it": "Perfetto, lo prendo! Posso pagare con la carta?",
+          "ru": "Отлично, беру! Можно оплатить картой?"
+        }
+      ],
+      "gloss": {
+        "aiutarla": {
+          "l": "aiutare + la",
+          "ru": "помочь Вам"
+        },
+        "prenotare": {
+          "ru": "бронировать"
+        },
+        "settimana": {
+          "ru": "неделя; il fine settimana — выходные"
+        },
+        "mare": {
+          "l": "il mare",
+          "ru": "море"
+        },
+        "luglio": {
+          "ru": "июль"
+        },
+        "puglia": {
+          "ru": "Апулия (область)"
+        },
+        "offerta": {
+          "l": "l'offerta",
+          "ru": "предложение; in offerta — по акции"
+        },
+        "lecce": {
+          "ru": "Лечче (город)"
+        },
+        "spiaggia": {
+          "ru": "пляж"
+        },
+        "metri": {
+          "l": "metro",
+          "ru": "метр",
+          "f": "metri — метры"
+        },
+        "ombrellone": {
+          "ru": "пляжный зонт"
+        },
+        "lettini": {
+          "l": "lettino",
+          "ru": "шезлонг",
+          "f": "lettini — шезлонги"
+        },
+        "compresi": {
+          "l": "compreso",
+          "ru": "включённый",
+          "f": "compresi — включены"
+        },
+        "prezzo": {
+          "l": "il prezzo",
+          "ru": "цена"
+        },
+        "volo": {
+          "l": "il volo",
+          "ru": "рейс, перелёт"
+        },
+        "parto": {
+          "l": "partire",
+          "ru": "уезжать, вылетать",
+          "f": "parto — (я) уезжаю"
+        },
+        "mosca": {
+          "l": "Mosca",
+          "ru": "Москва"
+        },
+        "passo": {
+          "l": "passare",
+          "ru": "проходить, проезжать",
+          "f": "passo per Roma — лечу через Рим"
+        },
+        "roma": {
+          "l": "Roma",
+          "ru": "Рим"
+        },
+        "prenoto": {
+          "l": "prenotare",
+          "ru": "бронировать",
+          "f": "prenoto — (я) бронирую"
+        },
+        "brindisi": {
+          "ru": "Бриндизи (город); тост"
+        },
+        "marito": {
+          "ru": "муж"
+        },
+        "milleduecento": {
+          "ru": "тысяча двести"
+        },
+        "persone": {
+          "l": "la persona",
+          "ru": "человек",
+          "f": "мн. ч.: люди"
+        },
+        "colazione": {
+          "l": "la colazione",
+          "ru": "завтрак; fare colazione — завтракать"
+        },
+        "carta": {
+          "l": "la carta",
+          "ru": "бумага; карта (банковская)"
+        }
+      },
+      "questions": [
+        {
+          "q": "Куда предлагает поехать агент?",
+          "opts": [
+            "В Апулию, около Лечче",
+            "На Сардинию",
+            "В Рим"
+          ]
+        },
+        {
+          "q": "Что входит в стоимость отеля?",
+          "opts": [
+            "Зонтик и шезлонги",
+            "Ужин",
+            "Экскурсии"
+          ]
+        },
+        {
+          "q": "Сколько стоит поездка на двоих?",
+          "opts": [
+            "1200 евро",
+            "200 евро",
+            "2000 евро"
+          ]
+        }
+      ]
+    },
+    {
       "id": "dlg/a2-01-mercato",
       "title": "На рынке",
       "titleIt": "Al banco della frutta",
@@ -193,6 +393,217 @@
             "2,60 евро",
             "7,40 евро",
             "3 евро"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg/a2-06-regalo",
+      "title": "Подарок для мамы",
+      "titleIt": "Un regalo per la mamma",
+      "emoji": "🎁",
+      "after": "a2/34-regali",
+      "situation": "Покупатель выбирает подарок маме в магазине.",
+      "speakers": {
+        "A": {
+          "name": "Commessa",
+          "emoji": "👩‍💼"
+        },
+        "B": {
+          "name": "Cliente",
+          "emoji": "🧑"
+        }
+      },
+      "me": "B",
+      "lines": [
+        {
+          "who": "A",
+          "it": "Buonasera, cerca qualcosa di particolare?",
+          "ru": "Добрый вечер, ищете что-то особенное?"
+        },
+        {
+          "who": "B",
+          "it": "Sì, devo fare un regalo a mia madre. Domenica è il suo compleanno.",
+          "ru": "Да, мне нужно сделать подарок маме. В воскресенье у неё день рождения."
+        },
+        {
+          "who": "A",
+          "it": "Che cosa le piace? Profumi, gioielli, libri?",
+          "ru": "Что ей нравится? Духи, украшения, книги?"
+        },
+        {
+          "who": "B",
+          "it": "Le piacciono molto i gioielli, ma non voglio spendere troppo.",
+          "ru": "Ей очень нравятся украшения, но я не хочу тратить слишком много."
+        },
+        {
+          "who": "A",
+          "it": "Allora le consiglio questa collana d'argento. È semplice ma elegante.",
+          "ru": "Тогда я посоветую вам это серебряное колье. Простое, но элегантное."
+        },
+        {
+          "who": "B",
+          "it": "È bella! Quanto costa?",
+          "ru": "Красивое! Сколько стоит?"
+        },
+        {
+          "who": "A",
+          "it": "Quarantacinque euro. Se non le piace, sua madre può cambiarla entro un mese.",
+          "ru": "Сорок пять евро. Если ей не понравится, ваша мама может обменять его в течение месяца."
+        },
+        {
+          "who": "B",
+          "it": "Ottimo. Me la può incartare, per favore?",
+          "ru": "Отлично. Можете мне его упаковать, пожалуйста?"
+        },
+        {
+          "who": "A",
+          "it": "Certo. Le metto anche un biglietto d'auguri?",
+          "ru": "Конечно. Положить ещё открытку с поздравлением?"
+        },
+        {
+          "who": "B",
+          "it": "Sì, grazie! Ci scrivo due parole io.",
+          "ru": "Да, спасибо! Я напишу в ней пару слов."
+        }
+      ],
+      "gloss": {
+        "buonasera": {
+          "ru": "добрый вечер"
+        },
+        "cerca": {
+          "l": "cercare",
+          "ru": "искать",
+          "f": "cerca — (Вы) ищете"
+        },
+        "particolare": {
+          "ru": "особенный"
+        },
+        "fare": {
+          "ru": "делать"
+        },
+        "regalo": {
+          "ru": "подарок"
+        },
+        "madre": {
+          "ru": "мать"
+        },
+        "compleanno": {
+          "l": "il compleanno",
+          "ru": "день рождения"
+        },
+        "profumi": {
+          "l": "profumo",
+          "ru": "духи",
+          "f": "profumi — духи"
+        },
+        "gioielli": {
+          "l": "gioiello",
+          "ru": "украшение",
+          "f": "gioielli — украшения"
+        },
+        "libri": {
+          "l": "libro",
+          "ru": "книга",
+          "f": "libri — книги"
+        },
+        "piacciono": {
+          "l": "piacere",
+          "ru": "нравиться",
+          "f": "le piacciono — ей нравятся"
+        },
+        "voglio": {
+          "l": "volere",
+          "ru": "хотеть",
+          "f": "voglio — (я) хочу"
+        },
+        "spendere": {
+          "ru": "тратить"
+        },
+        "troppo": {
+          "ru": "слишком"
+        },
+        "consiglio": {
+          "l": "consigliare",
+          "ru": "советовать",
+          "f": "le consiglio — советую Вам"
+        },
+        "collana": {
+          "ru": "колье, ожерелье"
+        },
+        "argento": {
+          "ru": "серебро; d'argento — серебряный"
+        },
+        "semplice": {
+          "ru": "простой"
+        },
+        "elegante": {
+          "ru": "элегантный"
+        },
+        "quarantacinque": {
+          "ru": "сорок пять"
+        },
+        "cambiarla": {
+          "l": "cambiare",
+          "ru": "менять",
+          "f": "cambiarla — обменять её"
+        },
+        "entro": {
+          "ru": "в течение, не позднее"
+        },
+        "ottimo": {
+          "ru": "отлично; отличный"
+        },
+        "incartare": {
+          "ru": "упаковывать (в бумагу)"
+        },
+        "metto": {
+          "l": "mettere",
+          "ru": "класть, ставить",
+          "f": "я кладу; mettere da parte — откладывать"
+        },
+        "biglietto": {
+          "l": "il biglietto",
+          "ru": "билет; открытка",
+          "f": "il biglietto d'auguri — поздравительная открытка"
+        },
+        "auguri": {
+          "ru": "поздравления; il biglietto d'auguri — открытка"
+        },
+        "scrivo": {
+          "l": "scrivere",
+          "ru": "писать",
+          "f": "я пишу"
+        },
+        "parole": {
+          "l": "la parola",
+          "ru": "слово",
+          "f": "gioco di parole — игра слов"
+        }
+      },
+      "questions": [
+        {
+          "q": "Для кого подарок?",
+          "opts": [
+            "Для мамы",
+            "Для жены",
+            "Для сестры"
+          ]
+        },
+        {
+          "q": "Что советует продавщица?",
+          "opts": [
+            "Серебряное колье",
+            "Духи",
+            "Книгу"
+          ]
+        },
+        {
+          "q": "Что ещё просит покупатель?",
+          "opts": [
+            "Упаковать подарок",
+            "Скидку",
+            "Доставку"
           ]
         }
       ]
@@ -412,6 +823,673 @@
             "Лучше остаться дома",
             "Да, сразу",
             "Только после обеда"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg/a2-07-appartamento",
+      "title": "Смотрим квартиру",
+      "titleIt": "Visitiamo l'appartamento",
+      "emoji": "🔑",
+      "after": "a2/38-casa-nuova",
+      "situation": "Студентка смотрит квартиру, которую сдаёт хозяин.",
+      "speakers": {
+        "A": {
+          "name": "Proprietario",
+          "emoji": "👴"
+        },
+        "B": {
+          "name": "Giulia",
+          "emoji": "👩‍🎓"
+        }
+      },
+      "me": "B",
+      "lines": [
+        {
+          "who": "A",
+          "it": "Ecco, questo è l'appartamento. Prego, entri pure.",
+          "ru": "Вот, это квартира. Пожалуйста, проходите."
+        },
+        {
+          "who": "B",
+          "it": "Grazie. È arredato?",
+          "ru": "Спасибо. Она с мебелью?"
+        },
+        {
+          "who": "A",
+          "it": "Sì, c'è tutto: letto, armadio, tavolo, e in cucina ci sono la lavatrice e il forno.",
+          "ru": "Да, всё есть: кровать, шкаф, стол, а на кухне — стиральная машина и духовка."
+        },
+        {
+          "who": "B",
+          "it": "Quanto è l'affitto al mese?",
+          "ru": "Сколько аренда в месяц?"
+        },
+        {
+          "who": "A",
+          "it": "Cinquecento euro, più le bollette.",
+          "ru": "Пятьсот евро, плюс коммунальные."
+        },
+        {
+          "who": "B",
+          "it": "Il riscaldamento è autonomo? D'inverno qui fa freddo.",
+          "ru": "Отопление автономное? Зимой здесь холодно."
+        },
+        {
+          "who": "A",
+          "it": "Sì, è autonomo, quindi lo accende quando vuole.",
+          "ru": "Да, автономное, так что включаете, когда хотите."
+        },
+        {
+          "who": "B",
+          "it": "E per arrivare all'università quanto ci vuole?",
+          "ru": "А сколько добираться до университета?"
+        },
+        {
+          "who": "A",
+          "it": "Ci vogliono dieci minuti a piedi. C'è anche la fermata dell'autobus qui sotto.",
+          "ru": "Десять минут пешком. И прямо внизу есть остановка автобуса."
+        },
+        {
+          "who": "B",
+          "it": "Mi piace molto. Quando posso firmare il contratto?",
+          "ru": "Мне очень нравится. Когда можно подписать договор?"
+        },
+        {
+          "who": "A",
+          "it": "Anche domani, se vuole. Mi serve solo un mese di caparra.",
+          "ru": "Хоть завтра, если хотите. Мне нужен только залог за месяц."
+        }
+      ],
+      "gloss": {
+        "appartamento": {
+          "ru": "квартира"
+        },
+        "entri": {
+          "l": "entrare",
+          "ru": "входить",
+          "f": "entri pure — проходите (вежливо)"
+        },
+        "arredato": {
+          "ru": "с мебелью, меблированный"
+        },
+        "letto": {
+          "l": "il letto",
+          "ru": "кровать",
+          "f": "la camera da letto — спальня"
+        },
+        "armadio": {
+          "ru": "шкаф"
+        },
+        "tavolo": {
+          "l": "il tavolo",
+          "ru": "стол, столик"
+        },
+        "cucina": {
+          "l": "la cucina",
+          "ru": "кухня"
+        },
+        "lavatrice": {
+          "ru": "стиральная машина"
+        },
+        "forno": {
+          "l": "il forno",
+          "ru": "духовка; al forno — запечённый"
+        },
+        "affitto": {
+          "l": "l'affitto",
+          "ru": "аренда; in affitto — в аренду"
+        },
+        "cinquecento": {
+          "ru": "пятьсот"
+        },
+        "bollette": {
+          "l": "bolletta",
+          "ru": "счёт за коммунальные услуги",
+          "f": "bollette — коммунальные счета"
+        },
+        "riscaldamento": {
+          "ru": "отопление"
+        },
+        "autonomo": {
+          "ru": "автономный"
+        },
+        "inverno": {
+          "l": "l'inverno",
+          "ru": "зима; d'inverno — зимой"
+        },
+        "freddo": {
+          "ru": "холодный; fa freddo — холодно"
+        },
+        "quindi": {
+          "ru": "поэтому"
+        },
+        "accende": {
+          "l": "accendere",
+          "ru": "включать",
+          "f": "lo accende — (Вы) его включаете"
+        },
+        "arrivare": {
+          "ru": "добраться, приехать"
+        },
+        "vogliono": {
+          "l": "volere",
+          "ru": "хотеть",
+          "f": "ci vogliono — нужно (о времени)"
+        },
+        "fermata": {
+          "l": "la fermata",
+          "ru": "остановка"
+        },
+        "autobus": {
+          "l": "l'autobus",
+          "ru": "автобус"
+        },
+        "sotto": {
+          "ru": "под"
+        },
+        "firmare": {
+          "ru": "подписывать"
+        },
+        "contratto": {
+          "l": "il contratto",
+          "ru": "договор"
+        },
+        "serve": {
+          "l": "servire",
+          "ru": "быть нужным",
+          "f": "mi serve — мне нужно"
+        },
+        "caparra": {
+          "ru": "залог"
+        }
+      },
+      "questions": [
+        {
+          "q": "Сколько стоит аренда?",
+          "opts": [
+            "500 евро плюс коммунальные",
+            "500 евро со всем",
+            "1000 евро"
+          ]
+        },
+        {
+          "q": "Какое там отопление?",
+          "opts": [
+            "Автономное",
+            "Центральное",
+            "Его нет"
+          ]
+        },
+        {
+          "q": "Сколько идти до университета?",
+          "opts": [
+            "Десять минут пешком",
+            "Час на автобусе",
+            "Полчаса"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg/a2-08-favore",
+      "title": "Можешь сделать одолжение?",
+      "titleIt": "Mi faresti un favore?",
+      "emoji": "🙏",
+      "after": "a2/40-desideri",
+      "situation": "Соседи по лестничной площадке разговаривают перед отпуском.",
+      "speakers": {
+        "A": {
+          "name": "Chiara",
+          "emoji": "👩"
+        },
+        "B": {
+          "name": "Matteo",
+          "emoji": "🧔"
+        }
+      },
+      "me": "B",
+      "lines": [
+        {
+          "who": "A",
+          "it": "Ciao Matteo, scusa se ti disturbo. Mi faresti un favore?",
+          "ru": "Привет, Маттео, извини, что беспокою. Сделаешь мне одолжение?"
+        },
+        {
+          "who": "B",
+          "it": "Ma certo, dimmi pure!",
+          "ru": "Конечно, говори!"
+        },
+        {
+          "who": "A",
+          "it": "La settimana prossima parto per Londra. Potresti dare da mangiare al mio gatto?",
+          "ru": "На следующей неделе я уезжаю в Лондон. Мог бы ты кормить моего кота?"
+        },
+        {
+          "who": "B",
+          "it": "Volentieri! Quante volte al giorno mangia?",
+          "ru": "С удовольствием! Сколько раз в день он ест?"
+        },
+        {
+          "who": "A",
+          "it": "Due volte, la mattina e la sera. E ti chiederei anche di bagnare le piante.",
+          "ru": "Два раза, утром и вечером. И я бы ещё попросила тебя поливать цветы."
+        },
+        {
+          "who": "B",
+          "it": "Nessun problema. Mi lasci le chiavi?",
+          "ru": "Без проблем. Оставишь мне ключи?"
+        },
+        {
+          "who": "A",
+          "it": "Sì, te le porto domani. Sei gentilissimo, grazie!",
+          "ru": "Да, принесу их тебе завтра. Ты очень любезен, спасибо!"
+        },
+        {
+          "who": "B",
+          "it": "Figurati. Al tuo posto anch'io chiederei aiuto a un vicino.",
+          "ru": "Да не за что. На твоём месте я тоже попросил бы соседа."
+        },
+        {
+          "who": "A",
+          "it": "Ti porterei qualcosa da Londra. Cosa ti piacerebbe?",
+          "ru": "Я бы тебе что-нибудь привезла из Лондона. Что бы тебе хотелось?"
+        },
+        {
+          "who": "B",
+          "it": "Mi piacerebbe un buon tè inglese!",
+          "ru": "Я бы хотел хороший английский чай!"
+        }
+      ],
+      "gloss": {
+        "matteo": {
+          "ru": "Маттео (имя)"
+        },
+        "disturbo": {
+          "l": "disturbare",
+          "ru": "беспокоить; беспокойство",
+          "f": "la disturbo — беспокою Вас; il disturbo"
+        },
+        "faresti": {
+          "l": "fare",
+          "ru": "делать",
+          "f": "condizionale: mi faresti un favore? — сделаешь одолжение?"
+        },
+        "dimmi": {
+          "l": "dire",
+          "ru": "говорить",
+          "f": "dimmi! — скажи мне!"
+        },
+        "settimana": {
+          "ru": "неделя; il fine settimana — выходные"
+        },
+        "prossima": {
+          "l": "prossimo",
+          "ru": "следующий",
+          "f": "ж. р.; alla prossima — до следующего раза"
+        },
+        "parto": {
+          "l": "partire",
+          "ru": "уезжать, вылетать",
+          "f": "parto — (я) уезжаю"
+        },
+        "londra": {
+          "ru": "Лондон"
+        },
+        "potresti": {
+          "l": "potere",
+          "ru": "мочь",
+          "f": "condizionale: potresti — ты мог бы"
+        },
+        "dare": {
+          "ru": "давать (do, dai, dà…)"
+        },
+        "mangiare": {
+          "ru": "есть (кушать)"
+        },
+        "gatto": {
+          "l": "il gatto",
+          "ru": "кот, кошка"
+        },
+        "volentieri": {
+          "ru": "с удовольствием"
+        },
+        "quante": {
+          "l": "quanto",
+          "ru": "сколько",
+          "f": "quante — сколько (ж. р. мн. ч.)"
+        },
+        "volte": {
+          "l": "la volta",
+          "ru": "раз",
+          "f": "мн. ч.; due volte al giorno — два раза в день"
+        },
+        "mangia": {
+          "l": "mangiare",
+          "ru": "есть, кушать",
+          "f": "он ест"
+        },
+        "chiederei": {
+          "l": "chiedere",
+          "ru": "просить",
+          "f": "condizionale: chiederei — я бы попросила"
+        },
+        "bagnare": {
+          "ru": "поливать, мочить"
+        },
+        "piante": {
+          "l": "pianta",
+          "ru": "растение",
+          "f": "piante — растения"
+        },
+        "nessun": {
+          "l": "nessuno",
+          "ru": "никакой"
+        },
+        "problema": {
+          "l": "il problema",
+          "ru": "проблема (м.р.!)"
+        },
+        "lasci": {
+          "l": "lasciare",
+          "ru": "оставлять",
+          "f": "mi lasci — оставишь мне"
+        },
+        "chiavi": {
+          "l": "chiave",
+          "ru": "ключ",
+          "f": "chiavi — ключи"
+        },
+        "porto": {
+          "l": "portare",
+          "ru": "нести, приносить",
+          "f": "porto — (я) принесу"
+        },
+        "gentilissimo": {
+          "l": "gentile",
+          "ru": "любезный",
+          "f": "gentilissimo — очень любезный"
+        },
+        "figurati": {
+          "ru": "да не за что; ещё бы"
+        },
+        "posto": {
+          "l": "il posto",
+          "ru": "место"
+        },
+        "anch'": {
+          "l": "anche",
+          "ru": "тоже",
+          "f": "anch'io — я тоже"
+        },
+        "aiuto": {
+          "l": "l'aiuto",
+          "ru": "помощь"
+        },
+        "porterei": {
+          "l": "portare",
+          "ru": "приносить, привозить",
+          "f": "condizionale: porterei — я бы привезла"
+        },
+        "piacerebbe": {
+          "l": "piacere",
+          "ru": "нравиться",
+          "f": "condizionale: ti piacerebbe — тебе хотелось бы"
+        },
+        "buon": {
+          "l": "buono",
+          "ru": "хороший"
+        },
+        "tè": {
+          "ru": "чай"
+        },
+        "inglese": {
+          "ru": "английский; английский язык"
+        }
+      },
+      "questions": [
+        {
+          "q": "Что просит Кьяра?",
+          "opts": [
+            "Кормить кота и поливать цветы",
+            "Встретить её в аэропорту",
+            "Забрать почту"
+          ]
+        },
+        {
+          "q": "Сколько раз в день ест кот?",
+          "opts": [
+            "Два раза",
+            "Один раз",
+            "Три раза"
+          ]
+        },
+        {
+          "q": "Что хочет Маттео из Лондона?",
+          "opts": [
+            "Английский чай",
+            "Футболку",
+            "Ничего"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg/a2-09-albergo",
+      "title": "Какой отель выбрать?",
+      "titleIt": "Quale albergo scegliamo?",
+      "emoji": "🏨",
+      "after": "a2/41-confronti",
+      "situation": "Пара выбирает отель для поездки в Неаполь.",
+      "speakers": {
+        "A": {
+          "name": "Luca",
+          "emoji": "🧑"
+        },
+        "B": {
+          "name": "Silvia",
+          "emoji": "👩"
+        }
+      },
+      "me": "B",
+      "lines": [
+        {
+          "who": "A",
+          "it": "Allora, quale albergo scegliamo per Napoli? Ne ho trovati due.",
+          "ru": "Ну что, какой отель выберем для Неаполя? Я нашёл два."
+        },
+        {
+          "who": "B",
+          "it": "Fammi vedere. Il primo è più economico del secondo, vero?",
+          "ru": "Покажи. Первый дешевле второго, да?"
+        },
+        {
+          "who": "A",
+          "it": "Sì, costa sessanta euro a notte, il secondo novanta.",
+          "ru": "Да, стоит шестьдесят евро за ночь, второй — девяносто."
+        },
+        {
+          "who": "B",
+          "it": "Ma il secondo è in centro, il primo è lontanissimo!",
+          "ru": "Но второй в центре, а первый — очень далеко!"
+        },
+        {
+          "who": "A",
+          "it": "È vero, però il primo ha una terrazza con vista sul golfo.",
+          "ru": "Это правда, зато у первого терраса с видом на залив."
+        },
+        {
+          "who": "B",
+          "it": "E le recensioni? Quale è più pulito?",
+          "ru": "А отзывы? Какой чище?"
+        },
+        {
+          "who": "A",
+          "it": "Il secondo ha recensioni migliori. Dicono che è più silenzioso.",
+          "ru": "У второго отзывы лучше. Пишут, что там тише."
+        },
+        {
+          "who": "B",
+          "it": "Allora secondo me è meglio il secondo. Possiamo andare a piedi dappertutto.",
+          "ru": "Тогда, по-моему, лучше второй. Сможем везде ходить пешком."
+        },
+        {
+          "who": "A",
+          "it": "D'accordo, è un po' più caro, ma risparmiamo sui taxi.",
+          "ru": "Ладно, он немного дороже, но сэкономим на такси."
+        },
+        {
+          "who": "B",
+          "it": "Esatto! Prenotalo subito, così non perdiamo la camera.",
+          "ru": "Именно! Бронируй сразу, чтобы не упустить номер."
+        }
+      ],
+      "gloss": {
+        "scegliamo": {
+          "l": "scegliere",
+          "ru": "выбирать",
+          "f": "scegliamo — (мы) выберем"
+        },
+        "napoli": {
+          "l": "Napoli",
+          "ru": "Неаполь"
+        },
+        "trovati": {
+          "l": "trovare",
+          "ru": "находить",
+          "f": "ne ho trovati due — я нашёл два"
+        },
+        "fammi": {
+          "l": "fare",
+          "ru": "делать",
+          "f": "fammi vedere — покажи мне"
+        },
+        "vedere": {
+          "ru": "видеть, смотреть"
+        },
+        "primo": {
+          "ru": "первый; il primo (piatto) — первое блюдо"
+        },
+        "economico": {
+          "ru": "дешёвый"
+        },
+        "secondo": {
+          "ru": "второй; secondo me — по-моему"
+        },
+        "vero": {
+          "ru": "правда, настоящий"
+        },
+        "notte": {
+          "l": "la notte",
+          "ru": "ночь"
+        },
+        "centro": {
+          "l": "il centro",
+          "ru": "центр"
+        },
+        "lontanissimo": {
+          "l": "lontano",
+          "ru": "далёкий",
+          "f": "lontanissimo — очень далеко"
+        },
+        "terrazza": {
+          "ru": "терраса"
+        },
+        "vista": {
+          "ru": "вид"
+        },
+        "golfo": {
+          "ru": "залив"
+        },
+        "recensioni": {
+          "l": "recensione",
+          "ru": "отзыв",
+          "f": "recensioni — отзывы"
+        },
+        "pulito": {
+          "ru": "чистый"
+        },
+        "migliori": {
+          "l": "migliore",
+          "ru": "лучший",
+          "f": "migliori — лучшие"
+        },
+        "dicono": {
+          "l": "dire",
+          "ru": "говорить",
+          "f": "говорят"
+        },
+        "silenzioso": {
+          "ru": "тихий"
+        },
+        "meglio": {
+          "ru": "лучше"
+        },
+        "possiamo": {
+          "l": "potere",
+          "ru": "мочь",
+          "f": "possiamo — (мы) можем"
+        },
+        "dappertutto": {
+          "ru": "везде"
+        },
+        "accordo": {
+          "ru": "согласие; d'accordo — договорились, согласен"
+        },
+        "caro": {
+          "ru": "дорогой"
+        },
+        "risparmiamo": {
+          "l": "risparmiare",
+          "ru": "экономить",
+          "f": "risparmiamo — сэкономим"
+        },
+        "sui": {
+          "l": "su",
+          "ru": "на",
+          "f": "sui = su + i"
+        },
+        "taxi": {
+          "ru": "такси"
+        },
+        "esatto": {
+          "ru": "именно, точно"
+        },
+        "prenotalo": {
+          "l": "prenotare",
+          "ru": "бронировать",
+          "f": "prenotalo! — забронируй его!"
+        },
+        "perdiamo": {
+          "l": "perdere",
+          "ru": "терять, упускать",
+          "f": "non perdiamo — не упустим"
+        }
+      },
+      "questions": [
+        {
+          "q": "Сколько стоит первый отель?",
+          "opts": [
+            "60 евро за ночь",
+            "90 евро за ночь",
+            "30 евро за ночь"
+          ]
+        },
+        {
+          "q": "Чем хорош первый отель?",
+          "opts": [
+            "Терраса с видом на залив",
+            "Он в центре",
+            "Хорошие отзывы"
+          ]
+        },
+        {
+          "q": "Почему выбирают второй?",
+          "opts": [
+            "Он в центре и тише",
+            "Он дешевле",
+            "У него бассейн"
           ]
         }
       ]
@@ -837,6 +1915,749 @@
             "До пятницы",
             "Сегодня вечером",
             "Через месяц"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg/a2-10-computer",
+      "title": "Компьютер не работает",
+      "titleIt": "Il computer non funziona",
+      "emoji": "💻",
+      "after": "a2/46-tecnologia",
+      "situation": "Бабушка звонит внучке: у неё проблема с компьютером.",
+      "speakers": {
+        "A": {
+          "name": "Nonna",
+          "emoji": "👵"
+        },
+        "B": {
+          "name": "Alessia",
+          "emoji": "👩‍💻"
+        }
+      },
+      "me": "B",
+      "lines": [
+        {
+          "who": "A",
+          "it": "Alessia, mi aiuti? Il computer non funziona più!",
+          "ru": "Алессия, поможешь? Компьютер больше не работает!"
+        },
+        {
+          "who": "B",
+          "it": "Calma, nonna. Cosa è successo esattamente?",
+          "ru": "Спокойно, бабушка. Что именно случилось?"
+        },
+        {
+          "who": "A",
+          "it": "Volevo leggere la posta, ma lo schermo si è bloccato.",
+          "ru": "Я хотела почитать почту, но экран завис."
+        },
+        {
+          "who": "B",
+          "it": "Hai provato a spegnerlo e riaccenderlo?",
+          "ru": "Ты пробовала выключить и снова включить?"
+        },
+        {
+          "who": "A",
+          "it": "No… Come si fa?",
+          "ru": "Нет… А как это делается?"
+        },
+        {
+          "who": "B",
+          "it": "Tieni premuto il pulsante di accensione per qualche secondo.",
+          "ru": "Подержи кнопку включения несколько секунд."
+        },
+        {
+          "who": "A",
+          "it": "Ecco, adesso funziona! Ma non c'è internet.",
+          "ru": "Вот, теперь работает! Но интернета нет."
+        },
+        {
+          "who": "B",
+          "it": "Controlla il wifi in alto a destra. Si deve collegare alla rete di casa.",
+          "ru": "Проверь вайфай справа вверху. Нужно подключиться к домашней сети."
+        },
+        {
+          "who": "A",
+          "it": "Fatto! Ma la password qual è?",
+          "ru": "Готово! А какой пароль?"
+        },
+        {
+          "who": "B",
+          "it": "È scritta sotto il modem. Domenica vengo e ti installo anche l'aggiornamento.",
+          "ru": "Он написан под модемом. В воскресенье приеду и ещё установлю тебе обновление."
+        },
+        {
+          "who": "A",
+          "it": "Sei un tesoro! Ti preparo le lasagne.",
+          "ru": "Ты золото! Приготовлю тебе лазанью."
+        }
+      ],
+      "gloss": {
+        "alessia": {
+          "ru": "Алессия (имя)"
+        },
+        "aiuti": {
+          "l": "aiutare",
+          "ru": "помогать",
+          "f": "mi aiuti? — поможешь мне?"
+        },
+        "computer": {
+          "ru": "компьютер"
+        },
+        "funziona": {
+          "l": "funzionare",
+          "ru": "работать (о технике)",
+          "f": "funziona — работает"
+        },
+        "calma": {
+          "l": "la calma",
+          "ru": "спокойствие; con calma — не спеша"
+        },
+        "nonna": {
+          "l": "la nonna",
+          "ru": "бабушка"
+        },
+        "successo": {
+          "l": "succedere",
+          "ru": "случиться",
+          "f": "è successo — случилось"
+        },
+        "esattamente": {
+          "ru": "точно, именно"
+        },
+        "volevo": {
+          "l": "volere",
+          "ru": "хотеть",
+          "f": "imperfetto: volevo — я хотела"
+        },
+        "leggere": {
+          "ru": "читать"
+        },
+        "posta": {
+          "ru": "почта"
+        },
+        "schermo": {
+          "ru": "экран"
+        },
+        "bloccato": {
+          "l": "bloccarsi",
+          "ru": "зависнуть",
+          "f": "si è bloccato — завис"
+        },
+        "provato": {
+          "l": "provare",
+          "ru": "пробовать",
+          "f": "hai provato — ты пробовала"
+        },
+        "spegnerlo": {
+          "l": "spegnere",
+          "ru": "выключать",
+          "f": "spegnerlo — выключить его"
+        },
+        "riaccenderlo": {
+          "l": "riaccendere",
+          "ru": "снова включать",
+          "f": "riaccenderlo — снова включить его"
+        },
+        "tieni": {
+          "l": "tenere",
+          "ru": "держать",
+          "f": "tieni premuto — держи нажатой"
+        },
+        "premuto": {
+          "l": "premere",
+          "ru": "нажимать",
+          "f": "premuto — нажатый"
+        },
+        "pulsante": {
+          "ru": "кнопка"
+        },
+        "accensione": {
+          "ru": "включение; il pulsante di accensione — кнопка включения"
+        },
+        "secondo": {
+          "l": "il secondo",
+          "ru": "секунда",
+          "f": "per qualche secondo — несколько секунд"
+        },
+        "internet": {
+          "ru": "интернет"
+        },
+        "controlla": {
+          "l": "controllare",
+          "ru": "проверять",
+          "f": "controlla! — проверь!"
+        },
+        "wifi": {
+          "ru": "вайфай"
+        },
+        "alto": {
+          "ru": "высокий; in alto — вверху"
+        },
+        "deve": {
+          "l": "dovere",
+          "ru": "быть должным",
+          "f": "deve — должен, должна"
+        },
+        "collegare": {
+          "ru": "подключать; si deve collegare — нужно подключиться"
+        },
+        "rete": {
+          "ru": "сеть"
+        },
+        "password": {
+          "ru": "пароль"
+        },
+        "qual": {
+          "l": "quale",
+          "ru": "какой; qual è — какой (есть)"
+        },
+        "scritta": {
+          "l": "scrivere",
+          "ru": "писать",
+          "f": "è scritta — написан"
+        },
+        "sotto": {
+          "ru": "под"
+        },
+        "modem": {
+          "ru": "модем"
+        },
+        "vengo": {
+          "l": "venire",
+          "ru": "приходить, приезжать",
+          "f": "vengo — (я) приеду"
+        },
+        "installo": {
+          "l": "installare",
+          "ru": "устанавливать",
+          "f": "installo — (я) установлю"
+        },
+        "aggiornamento": {
+          "ru": "обновление"
+        },
+        "tesoro": {
+          "ru": "сокровище; золотце"
+        },
+        "preparo": {
+          "l": "preparare",
+          "ru": "готовить",
+          "f": "preparo — (я) приготовлю"
+        },
+        "lasagne": {
+          "ru": "лазанья"
+        }
+      },
+      "questions": [
+        {
+          "q": "Что случилось с компьютером?",
+          "opts": [
+            "Экран завис",
+            "Сломалась клавиатура",
+            "Пропал звук"
+          ]
+        },
+        {
+          "q": "Где написан пароль от вайфая?",
+          "opts": [
+            "Под модемом",
+            "На экране",
+            "В тетради"
+          ]
+        },
+        {
+          "q": "Что сделает Алессия в воскресенье?",
+          "opts": [
+            "Приедет и установит обновление",
+            "Купит новый компьютер",
+            "Позвонит мастеру"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg/a2-11-cenone",
+      "title": "Приглашение на Новый год",
+      "titleIt": "Cosa fai a Capodanno?",
+      "emoji": "🥂",
+      "after": "a2/48-feste",
+      "situation": "Два коллеги обсуждают праздники в конце декабря.",
+      "speakers": {
+        "A": {
+          "name": "Federico",
+          "emoji": "🧑‍💼"
+        },
+        "B": {
+          "name": "Olga",
+          "emoji": "👩‍💼"
+        }
+      },
+      "me": "B",
+      "lines": [
+        {
+          "who": "A",
+          "it": "Olga, cosa fai a Natale? Torni in Russia?",
+          "ru": "Ольга, что делаешь на Рождество? Возвращаешься в Россию?"
+        },
+        {
+          "who": "B",
+          "it": "No, quest'anno resto in Italia. In Russia festeggiamo soprattutto il Capodanno.",
+          "ru": "Нет, в этом году остаюсь в Италии. В России мы празднуем в основном Новый год."
+        },
+        {
+          "who": "A",
+          "it": "Davvero? E il Natale?",
+          "ru": "Правда? А Рождество?"
+        },
+        {
+          "who": "B",
+          "it": "Il Natale ortodosso è il sette gennaio, ma è una festa più tranquilla.",
+          "ru": "Православное Рождество седьмого января, но это более спокойный праздник."
+        },
+        {
+          "who": "A",
+          "it": "Allora perché non vieni da noi per il cenone della Vigilia? Mia madre cucina per venti persone!",
+          "ru": "Тогда почему бы тебе не прийти к нам на ужин в сочельник? Моя мама готовит на двадцать человек!"
+        },
+        {
+          "who": "B",
+          "it": "Che gentile! Volentieri. Cosa posso portare?",
+          "ru": "Как мило! С удовольствием. Что мне принести?"
+        },
+        {
+          "who": "A",
+          "it": "Niente, solo la tua allegria. Ma se vuoi, porta un dolce russo.",
+          "ru": "Ничего, только хорошее настроение. Но если хочешь, принеси русский десерт."
+        },
+        {
+          "who": "B",
+          "it": "Porterò il medovik, una torta al miele. Piace a tutti!",
+          "ru": "Принесу медовик, торт с мёдом. Он всем нравится!"
+        },
+        {
+          "who": "A",
+          "it": "Perfetto. E a Capodanno brindiamo tutti insieme in piazza!",
+          "ru": "Отлично. А на Новый год все вместе поднимем бокалы на площади!"
+        },
+        {
+          "who": "B",
+          "it": "Cin cin! Allora buone feste!",
+          "ru": "Чин-чин! Тогда с праздниками!"
+        }
+      ],
+      "gloss": {
+        "olga": {
+          "ru": "Ольга (имя)"
+        },
+        "fai": {
+          "l": "fare",
+          "ru": "делать",
+          "f": "fai — (ты) делаешь"
+        },
+        "natale": {
+          "l": "il Natale",
+          "ru": "Рождество"
+        },
+        "torni": {
+          "l": "tornare",
+          "ru": "возвращаться",
+          "f": "torni — (ты) возвращаешься"
+        },
+        "russia": {
+          "ru": "Россия"
+        },
+        "quest'": {
+          "l": "questo",
+          "ru": "этот",
+          "f": "a quest'ora — в такой час"
+        },
+        "resto": {
+          "l": "restare",
+          "ru": "оставаться",
+          "f": "resto — (я) остаюсь"
+        },
+        "italia": {
+          "l": "l'Italia",
+          "ru": "Италия"
+        },
+        "festeggiamo": {
+          "l": "festeggiare",
+          "ru": "праздновать",
+          "f": "festeggiamo — (мы) празднуем"
+        },
+        "soprattutto": {
+          "ru": "особенно"
+        },
+        "capodanno": {
+          "ru": "Новый год"
+        },
+        "davvero": {
+          "ru": "правда, действительно"
+        },
+        "ortodosso": {
+          "ru": "православный"
+        },
+        "gennaio": {
+          "ru": "январь"
+        },
+        "festa": {
+          "l": "la festa",
+          "ru": "праздник, вечеринка"
+        },
+        "tranquilla": {
+          "l": "tranquillo",
+          "ru": "тихий, спокойный",
+          "f": "ж. р."
+        },
+        "vieni": {
+          "l": "venire",
+          "ru": "приходить",
+          "f": "vieni — (ты) придёшь"
+        },
+        "cenone": {
+          "ru": "праздничный ужин"
+        },
+        "vigilia": {
+          "ru": "канун; la Vigilia — сочельник"
+        },
+        "madre": {
+          "ru": "мать"
+        },
+        "cucina": {
+          "l": "cucinare",
+          "ru": "готовить",
+          "f": "mia madre cucina — моя мама готовит"
+        },
+        "persone": {
+          "l": "la persona",
+          "ru": "человек",
+          "f": "мн. ч.: люди"
+        },
+        "gentile": {
+          "ru": "вежливый, любезный"
+        },
+        "volentieri": {
+          "ru": "с удовольствием"
+        },
+        "portare": {
+          "ru": "нести, приносить; da portare via — с собой"
+        },
+        "niente": {
+          "ru": "ничего; per niente — совсем (не)"
+        },
+        "allegria": {
+          "ru": "веселье, хорошее настроение"
+        },
+        "vuoi": {
+          "l": "volere",
+          "ru": "хотеть",
+          "f": "vuoi — (ты) хочешь"
+        },
+        "porta": {
+          "l": "portare",
+          "ru": "приносить",
+          "f": "porta! — принеси!"
+        },
+        "dolce": {
+          "ru": "сладкий; десерт"
+        },
+        "porterò": {
+          "l": "portare",
+          "ru": "приносить",
+          "f": "futuro: porterò — принесу"
+        },
+        "medovik": {
+          "ru": "медовик (торт)"
+        },
+        "torta": {
+          "l": "la torta",
+          "ru": "торт, пирог"
+        },
+        "miele": {
+          "ru": "мёд"
+        },
+        "brindiamo": {
+          "l": "brindare",
+          "ru": "поднимать бокалы",
+          "f": "brindiamo — выпьем за…"
+        },
+        "piazza": {
+          "l": "la piazza",
+          "ru": "площадь"
+        },
+        "cin": {
+          "ru": "cin cin! — чин-чин! (тост)"
+        },
+        "buone": {
+          "l": "buono",
+          "ru": "хороший",
+          "f": "buone feste! — с праздниками!"
+        },
+        "feste": {
+          "l": "festa",
+          "ru": "праздник",
+          "f": "le feste — праздники"
+        }
+      },
+      "questions": [
+        {
+          "q": "Где Ольга проведёт праздники?",
+          "opts": [
+            "В Италии",
+            "В России",
+            "В Лондоне"
+          ]
+        },
+        {
+          "q": "Куда её приглашает Федерико?",
+          "opts": [
+            "На ужин в сочельник",
+            "На концерт",
+            "На работу"
+          ]
+        },
+        {
+          "q": "Что принесёт Ольга?",
+          "opts": [
+            "Медовик",
+            "Шампанское",
+            "Цветы"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg/a2-12-partita",
+      "title": "После матча",
+      "titleIt": "Hai visto la partita?",
+      "emoji": "⚽",
+      "after": "a2/49-sport",
+      "situation": "Друзья обсуждают вчерашний футбольный матч.",
+      "speakers": {
+        "A": {
+          "name": "Paolo",
+          "emoji": "🧑"
+        },
+        "B": {
+          "name": "Nikita",
+          "emoji": "🙋‍♂️"
+        }
+      },
+      "me": "B",
+      "lines": [
+        {
+          "who": "A",
+          "it": "Hai visto la partita ieri sera?",
+          "ru": "Ты видел вчера вечером матч?"
+        },
+        {
+          "who": "B",
+          "it": "Sì, l'ho vista al bar con dei colleghi. Che gol all'ultimo minuto!",
+          "ru": "Да, смотрел в баре с коллегами. Какой гол на последней минуте!"
+        },
+        {
+          "who": "A",
+          "it": "Incredibile! Ma secondo me l'arbitro ha sbagliato nel primo tempo.",
+          "ru": "Невероятно! Но, по-моему, судья ошибся в первом тайме."
+        },
+        {
+          "who": "B",
+          "it": "Sì, quel rigore non c'era. Per chi tifi tu?",
+          "ru": "Да, того пенальти не было. А ты за кого болеешь?"
+        },
+        {
+          "who": "A",
+          "it": "Per la Fiorentina, da sempre. E tu?",
+          "ru": "За «Фиорентину», всегда. А ты?"
+        },
+        {
+          "who": "B",
+          "it": "Io non tifo per nessuno, ma mi piace guardare il calcio italiano.",
+          "ru": "Я ни за кого не болею, но мне нравится смотреть итальянский футбол."
+        },
+        {
+          "who": "A",
+          "it": "E tu fai sport?",
+          "ru": "А ты занимаешься спортом?"
+        },
+        {
+          "who": "B",
+          "it": "Vado a correre tre volte alla settimana. Mi tiene in forma.",
+          "ru": "Бегаю три раза в неделю. Это держит меня в форме."
+        },
+        {
+          "who": "A",
+          "it": "Bravo! Domenica giochiamo a calcetto con gli amici. Vieni con noi?",
+          "ru": "Молодец! В воскресенье мы с друзьями играем в мини-футбол. Пойдёшь с нами?"
+        },
+        {
+          "who": "B",
+          "it": "Volentieri, ma ti avverto: non sono un campione!",
+          "ru": "С удовольствием, но предупреждаю: я не чемпион!"
+        }
+      ],
+      "gloss": {
+        "visto": {
+          "l": "vedere",
+          "ru": "видеть",
+          "f": "hai visto? — ты видел?"
+        },
+        "partita": {
+          "ru": "матч, игра"
+        },
+        "vista": {
+          "ru": "вид"
+        },
+        "bar": {
+          "l": "il bar",
+          "ru": "бар, кафе"
+        },
+        "colleghi": {
+          "l": "collega",
+          "ru": "коллега",
+          "f": "colleghi — коллеги"
+        },
+        "gol": {
+          "ru": "гол"
+        },
+        "ultimo": {
+          "ru": "последний"
+        },
+        "minuto": {
+          "ru": "минута"
+        },
+        "incredibile": {
+          "ru": "невероятный"
+        },
+        "secondo": {
+          "ru": "второй; secondo me — по-моему"
+        },
+        "arbitro": {
+          "ru": "судья (в спорте)"
+        },
+        "sbagliato": {
+          "l": "sbagliare",
+          "ru": "ошибаться",
+          "f": "ha sbagliato — ошибся"
+        },
+        "primo": {
+          "ru": "первый; il primo tempo — первый тайм"
+        },
+        "quel": {
+          "l": "quello",
+          "ru": "тот",
+          "f": "quel — тот"
+        },
+        "rigore": {
+          "ru": "пенальти"
+        },
+        "tifi": {
+          "l": "tifare",
+          "ru": "болеть (за команду)",
+          "f": "per chi tifi? — за кого болеешь?"
+        },
+        "fiorentina": {
+          "ru": "«Фиорентина» (футбольный клуб)"
+        },
+        "tifo": {
+          "l": "tifare",
+          "ru": "болеть (за команду)",
+          "f": "non tifo — не болею"
+        },
+        "nessuno": {
+          "ru": "никто"
+        },
+        "guardare": {
+          "ru": "смотреть"
+        },
+        "calcio": {
+          "ru": "футбол"
+        },
+        "fai": {
+          "l": "fare",
+          "ru": "делать",
+          "f": "fai — (ты) делаешь"
+        },
+        "sport": {
+          "ru": "спорт"
+        },
+        "correre": {
+          "ru": "бегать"
+        },
+        "volte": {
+          "l": "la volta",
+          "ru": "раз",
+          "f": "мн. ч.; due volte al giorno — два раза в день"
+        },
+        "settimana": {
+          "ru": "неделя; il fine settimana — выходные"
+        },
+        "tiene": {
+          "l": "tenere",
+          "ru": "держать",
+          "f": "mi tiene in forma — держит меня в форме"
+        },
+        "forma": {
+          "ru": "форма; in forma — в форме"
+        },
+        "bravo": {
+          "ru": "молодец; умелый"
+        },
+        "giochiamo": {
+          "l": "giocare",
+          "ru": "играть",
+          "f": "giochiamo — (мы) играем"
+        },
+        "calcetto": {
+          "ru": "мини-футбол"
+        },
+        "amici": {
+          "l": "l'amico",
+          "ru": "друг",
+          "f": "мн. ч.: друзья"
+        },
+        "vieni": {
+          "l": "venire",
+          "ru": "приходить",
+          "f": "vieni — (ты) придёшь"
+        },
+        "volentieri": {
+          "ru": "с удовольствием"
+        },
+        "avverto": {
+          "l": "avvertire",
+          "ru": "предупреждать",
+          "f": "ti avverto — предупреждаю тебя"
+        },
+        "campione": {
+          "ru": "чемпион"
+        }
+      },
+      "questions": [
+        {
+          "q": "Где Никита смотрел матч?",
+          "opts": [
+            "В баре с коллегами",
+            "Дома",
+            "На стадионе"
+          ]
+        },
+        {
+          "q": "За кого болеет Паоло?",
+          "opts": [
+            "За «Фиорентину»",
+            "Ни за кого",
+            "За «Ювентус»"
+          ]
+        },
+        {
+          "q": "Каким спортом занимается Никита?",
+          "opts": [
+            "Бегом",
+            "Плаванием",
+            "Теннисом"
           ]
         }
       ]

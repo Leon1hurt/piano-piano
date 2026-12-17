@@ -68,6 +68,147 @@
       ]
     },
     {
+      "id": "text/a2-05-gita",
+      "title": "Поездка в Чинкве-Терре",
+      "titleIt": "Una gita alle Cinque Terre",
+      "emoji": "🚆",
+      "after": "a2/28-gita",
+      "paragraphs": [
+        [
+          { "it": "Sabato scorso io e la mia amica Elisa siamo andate alle Cinque Terre.", "ru": "В прошлую субботу мы с подругой Элизой съездили в Чинкве-Терре." },
+          { "it": "Siamo partite da Milano alle sette di mattina e siamo arrivate a La Spezia verso le dieci.", "ru": "Мы выехали из Милана в семь утра и приехали в Специю около десяти." },
+          { "it": "Lì abbiamo preso un treno locale.", "ru": "Там мы сели на местный поезд." }
+        ],
+        [
+          { "it": "Prima siamo scese a Riomaggiore, un paese piccolo con le case colorate sopra il mare.", "ru": "Сначала мы вышли в Риомаджоре — маленьком городке с разноцветными домами над морем." },
+          { "it": "Poi abbiamo fatto un'escursione sul sentiero fino a Manarola.", "ru": "Потом мы прошли по тропе до Манаролы." },
+          { "it": "Il sentiero è stato faticoso, ma il panorama è stato bellissimo!", "ru": "Тропа была тяжёлой, но вид был потрясающий!" }
+        ],
+        [
+          { "it": "A pranzo abbiamo mangiato le trofie al pesto, una specialità della Liguria.", "ru": "На обед мы ели трофие с песто — фирменное блюдо Лигурии." },
+          { "it": "Il pomeriggio siamo rimaste sulla spiaggia e abbiamo fatto il bagno.", "ru": "Днём мы остались на пляже и искупались." },
+          { "it": "Purtroppo la sera abbiamo perso l'ultimo treno per Milano!", "ru": "К сожалению, вечером мы опоздали на последний поезд в Милан!" },
+          { "it": "Così siamo restate a dormire in un piccolo albergo: una bella avventura.", "ru": "Так что мы остались ночевать в маленькой гостинице — отличное приключение." }
+        ]
+      ],
+      "gloss": {
+        "scorso": { "ru": "прошлый" },
+        "amica": { "l": "l'amica", "ru": "подруга" },
+        "elisa": { "ru": "Элиза (имя)" },
+        "andate": { "l": "andare", "ru": "идти, ехать", "f": "siamo andate — мы (ж.) съездили" },
+        "terre": { "l": "terra", "ru": "земля", "f": "le Cinque Terre — Чинкве-Терре (пять деревень на побережье)" },
+        "partite": { "l": "partire", "ru": "уезжать", "f": "siamo partite — мы (ж.) уехали" },
+        "milano": { "ru": "Милан (город)" },
+        "arrivate": { "l": "arrivare", "ru": "приезжать", "f": "siamo arrivate — мы (ж.) приехали" },
+        "spezia": { "ru": "La Spezia — Специя (город)" },
+        "verso": { "ru": "около, к (о времени)" },
+        "preso": { "l": "prendere", "ru": "брать", "f": "причастие: взял(а)" },
+        "treno": { "l": "il treno", "ru": "поезд" },
+        "locale": { "ru": "местный" },
+        "scese": { "l": "scendere", "ru": "выходить, спускаться", "f": "siamo scese — мы (ж.) вышли" },
+        "riomaggiore": { "ru": "Риомаджоре (деревня)" },
+        "paese": { "l": "il paese", "ru": "деревня, городок; страна" },
+        "case": { "l": "la casa", "ru": "дом", "f": "мн. ч." },
+        "colorate": { "l": "colorato", "ru": "разноцветный", "f": "colorate — разноцветные" },
+        "sopra": { "ru": "над, на" },
+        "mare": { "l": "il mare", "ru": "море" },
+        "escursione": { "ru": "поход, экскурсия" },
+        "sentiero": { "ru": "тропа" },
+        "fino": { "ru": "fino a — до; fino a tardi — допоздна" },
+        "manarola": { "ru": "Манарола (деревня)" },
+        "faticoso": { "ru": "утомительный, тяжёлый" },
+        "panorama": { "ru": "вид, панорама" },
+        "bellissimo": { "ru": "прекрасный, очень красивый" },
+        "pranzo": { "ru": "обед" },
+        "mangiato": { "l": "mangiare", "ru": "есть", "f": "причастие" },
+        "trofie": { "ru": "трофие (лигурская паста)" },
+        "pesto": { "ru": "песто (соус из базилика)" },
+        "specialità": { "ru": "фирменное блюдо" },
+        "liguria": { "ru": "Лигурия (область)" },
+        "rimaste": { "l": "rimanere", "ru": "оставаться", "f": "siamo rimaste — мы (ж.) остались" },
+        "spiaggia": { "ru": "пляж" },
+        "bagno": { "ru": "ванная; fare il bagno — купаться" },
+        "perso": { "l": "perdere", "ru": "терять; опаздывать", "f": "abbiamo perso il treno — опоздали на поезд" },
+        "ultimo": { "ru": "последний" },
+        "restate": { "l": "restare", "ru": "оставаться", "f": "siamo restate — мы (ж.) остались" },
+        "dormire": { "ru": "спать" },
+        "avventura": { "ru": "приключение" }
+      },
+      "questions": [
+        { "q": "Как подруги ехали от Специи?", "opts": ["На местном поезде", "На машине", "На автобусе"] },
+        { "q": "Что они ели на обед?", "opts": ["Трофие с песто", "Пиццу", "Рыбу"] },
+        { "q": "Что случилось вечером?", "opts": ["Опоздали на последний поезд", "Потеряли сумку", "Пошёл дождь"] }
+      ]
+    },
+    {
+      "id": "text/a2-06-sardegna",
+      "title": "Отпуск на Сардинии",
+      "titleIt": "Le vacanze in Sardegna",
+      "emoji": "🏝️",
+      "after": "a2/30-vacanze",
+      "paragraphs": [
+        [
+          { "it": "Due anni fa Davide è andato in vacanza in Sardegna per la prima volta.", "ru": "Два года назад Давиде впервые поехал в отпуск на Сардинию." },
+          { "it": "Ha prenotato il volo e l'albergo un mese prima, perché ad agosto è tutto pieno.", "ru": "Он забронировал билет и отель за месяц, потому что в августе всё занято." }
+        ],
+        [
+          { "it": "Il mare era incredibile: l'acqua azzurra, la sabbia bianca e le onde piccole.", "ru": "Море было невероятное: голубая вода, белый песок и небольшие волны." },
+          { "it": "Ogni giorno Davide faceva il bagno, prendeva il sole sotto l'ombrellone e leggeva un libro.", "ru": "Каждый день Давиде купался, загорал под зонтиком и читал книгу." },
+          { "it": "Una volta ha preso il traghetto ed è andato su una piccola isola vicina.", "ru": "Однажды он сел на паром и поплыл на маленький соседний остров." }
+        ],
+        [
+          { "it": "Il primo giorno ha dimenticato la crema solare e si è scottato!", "ru": "В первый день он забыл солнцезащитный крем и обгорел!" },
+          { "it": "Da allora la porta sempre con sé.", "ru": "С тех пор он всегда носит его с собой." },
+          { "it": "Quest'anno non è ancora andato in vacanza, ma ha già deciso: torna in Sardegna!", "ru": "В этом году он ещё не был в отпуске, но уже решил: возвращается на Сардинию!" }
+        ]
+      ],
+      "gloss": {
+        "davide": { "ru": "Давиде (имя)" },
+        "andato": { "l": "andare", "ru": "идти, ехать", "f": "è andato — поехал" },
+        "vacanza": { "ru": "отпуск, каникулы; in vacanza — в отпуск" },
+        "sardegna": { "ru": "Сардиния" },
+        "volta": { "l": "la volta", "ru": "раз", "f": "per la prima volta — впервые; una volta — однажды" },
+        "prenotato": { "l": "prenotare", "ru": "бронировать", "f": "ha prenotato — забронировал" },
+        "volo": { "l": "il volo", "ru": "рейс, перелёт" },
+        "agosto": { "ru": "август" },
+        "pieno": { "ru": "полный; a tempo pieno — на полный день" },
+        "mare": { "l": "il mare", "ru": "море" },
+        "incredibile": { "ru": "невероятный" },
+        "azzurra": { "l": "azzurro", "ru": "голубой", "f": "azzurra — голубая" },
+        "sabbia": { "ru": "песок" },
+        "bianca": { "l": "bianco", "ru": "белый", "f": "bianca — белая" },
+        "onde": { "l": "onda", "ru": "волна", "f": "onde — волны" },
+        "piccole": { "l": "piccolo", "ru": "маленький", "f": "piccole — маленькие" },
+        "faceva": { "l": "fare", "ru": "делать", "f": "imperfetto: faceva il bagno — купался" },
+        "bagno": { "ru": "ванная; fare il bagno — купаться" },
+        "prendeva": { "l": "prendere", "ru": "брать", "f": "брал" },
+        "sole": { "ru": "солнце; c'è il sole — солнечно" },
+        "sotto": { "ru": "под" },
+        "ombrellone": { "ru": "пляжный зонт" },
+        "leggeva": { "l": "leggere", "ru": "читать", "f": "imperfetto: leggeva — читал (обычно)" },
+        "libro": { "l": "il libro", "ru": "книга" },
+        "preso": { "l": "prendere", "ru": "брать", "f": "причастие: взял(а)" },
+        "traghetto": { "ru": "паром" },
+        "isola": { "ru": "остров" },
+        "vicina": { "l": "vicino", "ru": "соседний, близкий", "f": "vicina — соседняя" },
+        "primo": { "ru": "первый; il primo (piatto) — первое блюдо" },
+        "dimenticato": { "l": "dimenticare", "ru": "забывать", "f": "ha dimenticato — забыл" },
+        "crema": { "ru": "крем; la crema solare — солнцезащитный крем" },
+        "solare": { "ru": "солнечный" },
+        "scottato": { "l": "scottarsi", "ru": "обгореть", "f": "si è scottato — он обгорел" },
+        "porta": { "l": "portare", "ru": "носить", "f": "la porta con sé — носит его с собой" },
+        "sé": { "l": "sé", "ru": "себя", "f": "va da sé — само собой" },
+        "quest'": { "l": "questo", "ru": "этот", "f": "a quest'ora — в такой час" },
+        "deciso": { "l": "decidere", "ru": "решить", "f": "ha deciso — решил" },
+        "torna": { "l": "tornare", "ru": "возвращаться", "f": "он возвращается" }
+      },
+      "questions": [
+        { "q": "Почему Давиде бронировал заранее?", "opts": ["В августе всё занято", "Так дешевле", "Так посоветовал друг"] },
+        { "q": "Куда он поехал на пароме?", "opts": ["На маленький соседний остров", "В Рим", "На Сицилию"] },
+        { "q": "Что случилось в первый день?", "opts": ["Он обгорел", "Он потерял билет", "Был шторм"] }
+      ]
+    },
+    {
       "id": "text/a2-02-infanzia",
       "title": "Когда я был маленьким",
       "titleIt": "Quando ero piccolo",
@@ -134,6 +275,76 @@
         { "q": "Где жил рассказчик в детстве?", "opts": ["В горной деревне", "В большом городе", "У моря"] },
         { "q": "Как он ходил в школу?", "opts": ["Пешком с братом", "На автобусе", "На велосипеде"] },
         { "q": "Почему бабушка рассказывала сказки после ужина?", "opts": ["Не было телевизора", "Он плохо спал", "Так просила учительница"] }
+      ]
+    },
+    {
+      "id": "text/a2-07-portafoglio",
+      "title": "Потерянный кошелёк",
+      "titleIt": "Il portafoglio perso",
+      "emoji": "👛",
+      "after": "a2/32-racconti",
+      "paragraphs": [
+        [
+          { "it": "Era un lunedì mattina e pioveva.", "ru": "Было утро понедельника, шёл дождь." },
+          { "it": "Marco aspettava l'autobus e pensava alla riunione delle nove.", "ru": "Марко ждал автобус и думал о совещании в девять." },
+          { "it": "Quando è arrivato l'autobus, è salito di corsa.", "ru": "Когда пришёл автобус, он вбежал в него." }
+        ],
+        [
+          { "it": "In ufficio ha cercato il portafoglio nella giacca, ma non c'era!", "ru": "В офисе он поискал кошелёк в пиджаке, но его там не было!" },
+          { "it": "Dentro c'erano i documenti, la carta di credito e cinquanta euro.", "ru": "Внутри были документы, банковская карта и пятьдесят евро." },
+          { "it": "Marco era disperato e non riusciva a lavorare.", "ru": "Марко был в отчаянии и не мог работать." }
+        ],
+        [
+          { "it": "All'improvviso, verso mezzogiorno, ha squillato il telefono.", "ru": "Вдруг, около полудня, зазвонил телефон." },
+          { "it": "Era una signora anziana: «Ho trovato il suo portafoglio alla fermata dell'autobus».", "ru": "Это была пожилая женщина: «Я нашла ваш кошелёк на остановке»." },
+          { "it": "Per fortuna c'era tutto, anche i soldi.", "ru": "К счастью, всё было на месте, даже деньги." },
+          { "it": "Il giorno dopo Marco le ha portato un mazzo di fiori per ringraziarla.", "ru": "На следующий день Марко принёс ей букет цветов, чтобы поблагодарить." }
+        ]
+      ],
+      "gloss": {
+        "lunedì": { "ru": "понедельник; il lunedì — по понедельникам" },
+        "pioveva": { "l": "piovere", "ru": "идти (о дожде)", "f": "imperfetto: pioveva — шёл дождь" },
+        "marco": { "ru": "Марко (имя)" },
+        "aspettava": { "l": "aspettare", "ru": "ждать", "f": "imperfetto: aspettava — ждал" },
+        "autobus": { "l": "l'autobus", "ru": "автобус" },
+        "pensava": { "l": "pensare", "ru": "думать", "f": "imperfetto: pensava — думал" },
+        "riunione": { "ru": "совещание" },
+        "nove": { "ru": "девять" },
+        "arrivato": { "l": "arrivare", "ru": "приезжать, прибывать", "f": "è arrivato — прибыл" },
+        "salito": { "l": "salire", "ru": "подниматься, садиться (в транспорт)", "f": "è salito — сел" },
+        "corsa": { "ru": "бег; di corsa — бегом" },
+        "ufficio": { "l": "l'ufficio", "ru": "офис, контора" },
+        "cercato": { "l": "cercare", "ru": "искать", "f": "ha cercato — поискал" },
+        "portafoglio": { "ru": "кошелёк" },
+        "giacca": { "l": "la giacca", "ru": "куртка, пиджак" },
+        "dentro": { "ru": "внутри" },
+        "erano": { "l": "essere", "ru": "быть", "f": "imperfetto: были" },
+        "documenti": { "l": "documento", "ru": "документ", "f": "documenti — документы" },
+        "carta": { "l": "la carta", "ru": "бумага; карта (банковская)" },
+        "credito": { "ru": "кредит; la carta di credito — банковская карта" },
+        "cinquanta": { "ru": "пятьдесят" },
+        "disperato": { "ru": "в отчаянии" },
+        "riusciva": { "l": "riuscire", "ru": "мочь, удаваться", "f": "non riusciva — не мог" },
+        "improvviso": { "ru": "внезапный; all'improvviso — вдруг" },
+        "verso": { "ru": "около, к (о времени)" },
+        "mezzogiorno": { "ru": "полдень" },
+        "squillato": { "l": "squillare", "ru": "звонить (о телефоне)", "f": "ha squillato — зазвонил" },
+        "telefono": { "ru": "телефон; al telefono — по телефону" },
+        "signora": { "l": "la signora", "ru": "синьора, госпожа" },
+        "anziana": { "l": "anziano", "ru": "пожилой", "f": "anziana — пожилая" },
+        "trovato": { "l": "trovare", "ru": "найти", "f": "причастие" },
+        "fermata": { "l": "la fermata", "ru": "остановка" },
+        "fortuna": { "l": "la fortuna", "ru": "удача", "f": "per fortuna — к счастью" },
+        "soldi": { "l": "i soldi", "ru": "деньги" },
+        "portato": { "l": "portare", "ru": "приносить", "f": "причастие: принёс" },
+        "mazzo": { "ru": "букет; un mazzo di fiori — букет цветов" },
+        "fiori": { "l": "il fiore", "ru": "цветок", "f": "мн. ч.: цветы" },
+        "ringraziarla": { "l": "ringraziare", "ru": "благодарить", "f": "ringraziarla — поблагодарить её" }
+      },
+      "questions": [
+        { "q": "Какая была погода?", "opts": ["Шёл дождь", "Светило солнце", "Шёл снег"] },
+        { "q": "Где нашли кошелёк?", "opts": ["На остановке автобуса", "В автобусе", "В офисе"] },
+        { "q": "Как Марко поблагодарил женщину?", "opts": ["Принёс цветы", "Дал ей деньги", "Пригласил на ужин"] }
       ]
     },
     {
@@ -212,6 +423,152 @@
       ]
     },
     {
+      "id": "text/a2-08-ricetta",
+      "title": "Паста с помидорами по рецепту бабушки",
+      "titleIt": "La pasta al pomodoro della nonna",
+      "emoji": "🍅",
+      "after": "a2/36-ricette",
+      "paragraphs": [
+        [
+          { "it": "Questa è la ricetta della pasta al pomodoro di mia nonna: è semplice, ma buonissima.", "ru": "Это рецепт пасты с помидорами моей бабушки: простой, но очень вкусный." },
+          { "it": "Ingredienti per quattro persone: quattrocento grammi di spaghetti, un barattolo di pomodori, uno spicchio d'aglio, olio, sale e basilico.", "ru": "Ингредиенты на четверых: четыреста граммов спагетти, банка помидоров, зубчик чеснока, масло, соль и базилик." }
+        ],
+        [
+          { "it": "Prima scalda un po' d'olio in una padella e aggiungi l'aglio.", "ru": "Сначала разогрей немного масла на сковороде и добавь чеснок." },
+          { "it": "Dopo un minuto versa i pomodori, aggiungi un pizzico di sale e mescola.", "ru": "Через минуту вылей помидоры, добавь щепотку соли и перемешай." },
+          { "it": "Lascia cuocere il sugo a fuoco basso per venti minuti.", "ru": "Оставь соус тушиться на медленном огне двадцать минут." }
+        ],
+        [
+          { "it": "Intanto fai bollire l'acqua in una pentola grande, salala e butta la pasta.", "ru": "Тем временем вскипяти воду в большой кастрюле, посоли её и брось пасту." },
+          { "it": "Cuoci la pasta al dente, scolala e mettila nella padella con il sugo.", "ru": "Свари пасту аль денте, слей воду и положи её в сковороду с соусом." },
+          { "it": "Alla fine aggiungi qualche foglia di basilico fresco.", "ru": "В конце добавь несколько листиков свежего базилика." },
+          { "it": "E ricorda il consiglio della nonna: niente parmigiano sulla pasta con il pesce, ma su questa sì!", "ru": "И помни совет бабушки: никакого пармезана на пасту с рыбой, а на эту — да!" }
+        ]
+      ],
+      "gloss": {
+        "ricetta": { "l": "la ricetta", "ru": "рецепт" },
+        "pasta": { "ru": "паста, макароны" },
+        "pomodoro": { "ru": "помидор; al pomodoro — с томатным соусом" },
+        "nonna": { "l": "la nonna", "ru": "бабушка" },
+        "semplice": { "ru": "простой" },
+        "buonissima": { "l": "buono", "ru": "вкусный", "f": "buonissima — очень вкусная" },
+        "ingredienti": { "l": "ingrediente", "ru": "ингредиент", "f": "ingredienti — ингредиенты" },
+        "persone": { "l": "la persona", "ru": "человек", "f": "мн. ч.: люди" },
+        "quattrocento": { "ru": "четыреста" },
+        "grammi": { "l": "grammo", "ru": "грамм", "f": "grammi — граммы" },
+        "spaghetti": { "ru": "спагетти" },
+        "barattolo": { "ru": "банка" },
+        "pomodori": { "l": "il pomodoro", "ru": "помидор", "f": "мн. ч." },
+        "spicchio": { "ru": "зубчик; uno spicchio d'aglio — зубчик чеснока" },
+        "aglio": { "l": "l'aglio", "ru": "чеснок" },
+        "olio": { "ru": "масло (растительное)" },
+        "sale": { "ru": "соль" },
+        "basilico": { "ru": "базилик" },
+        "scalda": { "l": "scaldare", "ru": "греть", "f": "scalda! — разогрей!" },
+        "padella": { "ru": "сковорода" },
+        "aggiungi": { "l": "aggiungere", "ru": "добавлять", "f": "aggiungi! — добавь!" },
+        "minuto": { "ru": "минута" },
+        "versa": { "l": "versare", "ru": "наливать, выливать", "f": "versa! — вылей!" },
+        "pizzico": { "ru": "щепотка" },
+        "mescola": { "l": "mescolare", "ru": "мешать", "f": "mescola! — перемешай!" },
+        "lascia": { "l": "lasciare", "ru": "оставлять", "f": "lascia cuocere — дай потушиться" },
+        "cuocere": { "ru": "готовить(ся), варить(ся)" },
+        "sugo": { "ru": "соус" },
+        "fuoco": { "ru": "огонь; a fuoco basso — на медленном огне" },
+        "basso": { "ru": "низкий" },
+        "intanto": { "ru": "тем временем" },
+        "fai": { "l": "fare", "ru": "делать", "f": "fai — (ты) делаешь" },
+        "bollire": { "ru": "кипеть; fai bollire — вскипяти" },
+        "pentola": { "ru": "кастрюля" },
+        "salala": { "l": "salare", "ru": "солить", "f": "salala! — посоли её!" },
+        "butta": { "l": "buttare", "ru": "бросать", "f": "butta! — брось!" },
+        "cuoci": { "l": "cuocere", "ru": "варить", "f": "cuoci! — вари!" },
+        "dente": { "ru": "зуб; al dente — слегка твёрдая (о пасте)" },
+        "scolala": { "l": "scolare", "ru": "сливать воду", "f": "scolala! — слей с неё воду!" },
+        "mettila": { "l": "mettere", "ru": "класть", "f": "mettila! — положи её!" },
+        "fine": { "l": "la fine", "ru": "конец; alla fine — в конце" },
+        "foglia": { "ru": "лист; qualche foglia — несколько листиков" },
+        "fresco": { "ru": "свежий" },
+        "ricorda": { "l": "ricordare", "ru": "помнить", "f": "ricorda! — помни!" },
+        "consiglio": { "ru": "совет" },
+        "niente": { "ru": "ничего; per niente — совсем (не)" },
+        "parmigiano": { "ru": "пармезан" },
+        "pesce": { "ru": "рыба" }
+      },
+      "questions": [
+        { "q": "Сколько варить соус?", "opts": ["Двадцать минут", "Пять минут", "Час"] },
+        { "q": "Что добавить в конце?", "opts": ["Свежий базилик", "Сливки", "Перец"] },
+        { "q": "Что говорит бабушка о пармезане?", "opts": ["На эту пасту — можно", "Никогда не класть", "Только на пасту с рыбой"] }
+      ]
+    },
+    {
+      "id": "text/a2-09-trasloco",
+      "title": "Переезд",
+      "titleIt": "Il trasloco",
+      "emoji": "📦",
+      "after": "a2/38-casa-nuova",
+      "paragraphs": [
+        [
+          { "it": "Il mese scorso Irene si è trasferita da Bari a Bologna per lavoro.", "ru": "В прошлом месяце Ирене переехала из Бари в Болонью по работе." },
+          { "it": "Trovare una casa in affitto non è stato facile: a Bologna ci sono tanti studenti e gli affitti sono cari.", "ru": "Найти квартиру в аренду было непросто: в Болонье много студентов, и аренда дорогая." }
+        ],
+        [
+          { "it": "Alla fine ha trovato un bilocale arredato vicino alla stazione.", "ru": "В конце концов она нашла меблированную двухкомнатную квартиру рядом с вокзалом." },
+          { "it": "Il proprietario è gentile, ma ha chiesto due mesi di caparra.", "ru": "Хозяин вежливый, но попросил залог за два месяца." },
+          { "it": "Le bollette non sono comprese nell'affitto.", "ru": "Коммунальные платежи в аренду не входят." }
+        ],
+        [
+          { "it": "Il giorno del trasloco è stato lunghissimo: trenta scatoloni e un solo ascensore piccolo!", "ru": "День переезда был очень длинным: тридцать коробок и всего один маленький лифт!" },
+          { "it": "Per fortuna i nuovi vicini l'hanno aiutata a portarli su.", "ru": "К счастью, новые соседи помогли ей занести их наверх." },
+          { "it": "Ci vuole tempo per sentirsi a casa in una città nuova, ma Irene è contenta.", "ru": "Нужно время, чтобы почувствовать себя дома в новом городе, но Ирене довольна." },
+          { "it": "Bologna le piace molto, e ci resterà almeno tre anni.", "ru": "Болонья ей очень нравится, и она останется там как минимум на три года." }
+        ]
+      ],
+      "gloss": {
+        "scorso": { "ru": "прошлый" },
+        "irene": { "ru": "Ирене (имя)" },
+        "trasferita": { "l": "trasferirsi", "ru": "переехать", "f": "mi sono trasferita — я переехала" },
+        "bari": { "ru": "Бари (город)" },
+        "bologna": { "ru": "Болонья (город)" },
+        "trovare": { "ru": "находить" },
+        "affitto": { "l": "l'affitto", "ru": "аренда; in affitto — в аренду" },
+        "facile": { "ru": "лёгкий, простой" },
+        "studenti": { "l": "lo studente", "ru": "ученик, студент", "f": "мн. ч." },
+        "affitti": { "l": "l'affitto", "ru": "аренда, квартплата", "f": "мн. ч." },
+        "cari": { "l": "caro", "ru": "дорогой", "f": "мн. ч." },
+        "fine": { "l": "la fine", "ru": "конец; alla fine — в конце" },
+        "trovato": { "l": "trovare", "ru": "найти", "f": "причастие" },
+        "bilocale": { "ru": "двухкомнатная квартира" },
+        "arredato": { "ru": "с мебелью, меблированный" },
+        "proprietario": { "ru": "хозяин, владелец" },
+        "gentile": { "ru": "вежливый, любезный" },
+        "chiesto": { "l": "chiedere", "ru": "просить, спрашивать", "f": "ha chiesto — попросил" },
+        "caparra": { "ru": "залог" },
+        "bollette": { "l": "bolletta", "ru": "счёт за коммунальные услуги", "f": "bollette — коммунальные счета" },
+        "comprese": { "l": "compreso", "ru": "включённый", "f": "comprese — включены" },
+        "trasloco": { "ru": "переезд" },
+        "lunghissimo": { "l": "lungo", "ru": "длинный", "f": "lunghissimo — очень длинный" },
+        "scatoloni": { "l": "scatolone", "ru": "большая коробка", "f": "scatoloni — коробки" },
+        "ascensore": { "ru": "лифт" },
+        "fortuna": { "l": "la fortuna", "ru": "удача", "f": "per fortuna — к счастью" },
+        "nuovi": { "l": "nuovo", "ru": "новый", "f": "мн. ч." },
+        "vicini": { "l": "vicino", "ru": "сосед", "f": "i vicini — соседи" },
+        "aiutata": { "l": "aiutare", "ru": "помогать", "f": "l'hanno aiutata — помогли ей" },
+        "portarli": { "l": "portare", "ru": "нести", "f": "portarli su — занести их наверх" },
+        "sentirsi": { "ru": "чувствовать себя" },
+        "città": { "l": "la città", "ru": "город" },
+        "nuova": { "l": "nuovo", "ru": "новый", "f": "ж. р." },
+        "contenta": { "l": "contento", "ru": "довольный", "f": "contenta — довольна" },
+        "resterà": { "l": "restare", "ru": "оставаться", "f": "futuro: resterà — останется" },
+        "almeno": { "ru": "по крайней мере, как минимум" }
+      },
+      "questions": [
+        { "q": "Почему Ирене переехала?", "opts": ["По работе", "Учиться", "К жениху"] },
+        { "q": "Что попросил хозяин?", "opts": ["Залог за два месяца", "Оплатить ремонт", "Не заводить животных"] },
+        { "q": "Кто помог с коробками?", "opts": ["Новые соседи", "Хозяин квартиры", "Брат Ирене"] }
+      ]
+    },
+    {
       "id": "text/a2-04-sofia",
       "title": "Планы Софии",
       "titleIt": "I progetti di Sofia",
@@ -276,6 +633,229 @@
         { "q": "Где работает София?", "opts": ["В офисе в Турине", "В фотостудии", "В школе на Сицилии"] },
         { "q": "Что она сделает в следующем году?", "opts": ["Запишется на курс фотографии", "Переедет к морю", "Сменит работу"] },
         { "q": "Куда София поедет летом?", "opts": ["На Сицилию", "В Турин", "В горы"] }
+      ]
+    },
+    {
+      "id": "text/a2-10-geografia",
+      "title": "Италия — страна рекордов",
+      "titleIt": "L'Italia dei record",
+      "emoji": "🗺️",
+      "after": "a2/42-superlativi",
+      "paragraphs": [
+        [
+          { "it": "L'Italia è una penisola nel sud dell'Europa ed è divisa in venti regioni.", "ru": "Италия — полуостров на юге Европы, она разделена на двадцать областей." },
+          { "it": "La capitale è Roma, la città più grande del paese.", "ru": "Столица — Рим, самый большой город страны." }
+        ],
+        [
+          { "it": "Il fiume più lungo d'Italia è il Po: attraversa tutta la pianura del nord.", "ru": "Самая длинная река Италии — По: она пересекает всю северную равнину." },
+          { "it": "Il monte più alto è il Monte Bianco, sul confine con la Francia.", "ru": "Самая высокая гора — Монблан, на границе с Францией." },
+          { "it": "In Sicilia c'è l'Etna, il vulcano attivo più alto d'Europa.", "ru": "На Сицилии находится Этна — самый высокий действующий вулкан Европы." }
+        ],
+        [
+          { "it": "L'Italia ha più monumenti del patrimonio UNESCO di quasi tutti gli altri paesi del mondo.", "ru": "В Италии больше памятников наследия ЮНЕСКО, чем почти в любой другой стране мира." },
+          { "it": "La Sardegna e la Sicilia sono le isole più grandi.", "ru": "Сардиния и Сицилия — самые большие острова." },
+          { "it": "E la regione più piccola? È la Valle d'Aosta, famosissima per le sue montagne.", "ru": "А самая маленькая область? Валле-д'Аоста, знаменитая своими горами." }
+        ]
+      ],
+      "gloss": {
+        "italia": { "l": "l'Italia", "ru": "Италия" },
+        "penisola": { "ru": "полуостров" },
+        "sud": { "ru": "юг" },
+        "europa": { "ru": "Европа" },
+        "divisa": { "l": "diviso", "ru": "разделённый", "f": "divisa — разделена" },
+        "regioni": { "l": "regione", "ru": "область, регион", "f": "regioni — области" },
+        "capitale": { "ru": "столица" },
+        "roma": { "l": "Roma", "ru": "Рим" },
+        "città": { "l": "la città", "ru": "город" },
+        "paese": { "l": "il paese", "ru": "деревня, городок; страна" },
+        "fiume": { "ru": "река" },
+        "lungo": { "ru": "длинный" },
+        "po": { "ru": "По (река)" },
+        "attraversa": { "l": "attraversare", "ru": "пересекать", "f": "attraversa — пересекает" },
+        "tutta": { "l": "tutto", "ru": "весь", "f": "ж. р." },
+        "pianura": { "ru": "равнина" },
+        "nord": { "l": "il nord", "ru": "север" },
+        "monte": { "ru": "гора; il Monte Bianco — Монблан" },
+        "alto": { "ru": "высокий; in alto — вверху" },
+        "bianco": { "ru": "белый" },
+        "confine": { "ru": "граница" },
+        "francia": { "ru": "Франция" },
+        "sicilia": { "l": "la Sicilia", "ru": "Сицилия" },
+        "etna": { "ru": "Этна (вулкан)" },
+        "vulcano": { "ru": "вулкан" },
+        "attivo": { "ru": "действующий, активный" },
+        "monumenti": { "l": "monumento", "ru": "памятник", "f": "monumenti — памятники" },
+        "patrimonio": { "ru": "наследие" },
+        "unesco": { "ru": "ЮНЕСКО" },
+        "quasi": { "ru": "почти" },
+        "paesi": { "l": "il paese", "ru": "деревня, городок; страна", "f": "мн. ч." },
+        "mondo": { "ru": "мир; di tutto il mondo — со всего мира" },
+        "sardegna": { "ru": "Сардиния" },
+        "isole": { "l": "isola", "ru": "остров", "f": "isole — острова" },
+        "grandi": { "l": "grande", "ru": "большой", "f": "grandi — большие" },
+        "regione": { "ru": "область, регион" },
+        "valle": { "l": "la valle", "ru": "долина" },
+        "aosta": { "ru": "Аоста; Valle d'Aosta — Валле-д'Аоста (область)" },
+        "famosissima": { "l": "famoso", "ru": "знаменитый", "f": "famosissima — очень знаменитая" },
+        "sue": { "l": "suo", "ru": "его, её", "f": "le sue — её (ж. р. мн. ч.)" },
+        "montagne": { "l": "montagna", "ru": "гора", "f": "montagne — горы" }
+      },
+      "questions": [
+        { "q": "Сколько областей в Италии?", "opts": ["Двадцать", "Десять", "Пятнадцать"] },
+        { "q": "Какая река самая длинная?", "opts": ["По", "Тибр", "Арно"] },
+        { "q": "Где находится Этна?", "opts": ["На Сицилии", "На Сардинии", "На границе с Францией"] }
+      ]
+    },
+    {
+      "id": "text/a2-11-natale",
+      "title": "Рождество в Италии",
+      "titleIt": "Il Natale in Italia",
+      "emoji": "🎄",
+      "after": "a2/48-feste",
+      "paragraphs": [
+        [
+          { "it": "Il Natale è la festa più importante dell'anno per molte famiglie italiane.", "ru": "Рождество — самый важный праздник года для многих итальянских семей." },
+          { "it": "All'inizio di dicembre si fanno l'albero e il presepe.", "ru": "В начале декабря наряжают ёлку и ставят вертеп." }
+        ],
+        [
+          { "it": "La sera della Vigilia, il ventiquattro dicembre, c'è il cenone: in molte regioni si mangia pesce.", "ru": "Вечером в сочельник, двадцать четвёртого декабря, большой ужин: во многих областях едят рыбу." },
+          { "it": "Il giorno di Natale tutta la famiglia pranza insieme per ore.", "ru": "В день Рождества вся семья часами обедает вместе." },
+          { "it": "Sulla tavola non mancano mai il panettone e il pandoro.", "ru": "На столе всегда есть панеттоне и пандоро." }
+        ],
+        [
+          { "it": "A Capodanno si festeggia con gli amici: a mezzanotte si brinda con lo spumante e si guardano i fuochi d'artificio.", "ru": "Новый год празднуют с друзьями: в полночь поднимают бокалы с игристым и смотрят фейерверк." },
+          { "it": "Le feste finiscono il sei gennaio con la Befana.", "ru": "Праздники заканчиваются шестого января с Бефаной." },
+          { "it": "È una vecchietta che porta i dolci ai bambini buoni e il carbone a quelli cattivi!", "ru": "Это старушка, которая приносит сладости хорошим детям и уголь — плохим!" }
+        ]
+      ],
+      "gloss": {
+        "natale": { "l": "il Natale", "ru": "Рождество" },
+        "festa": { "l": "la festa", "ru": "праздник, вечеринка" },
+        "importante": { "ru": "важный" },
+        "molte": { "l": "molto", "ru": "много", "f": "molte — многие (ж. р.)" },
+        "famiglie": { "l": "famiglia", "ru": "семья", "f": "famiglie — семьи" },
+        "italiane": { "l": "italiano", "ru": "итальянка", "f": "ж. р. мн. ч." },
+        "inizio": { "l": "l'inizio", "ru": "начало", "f": "all'inizio — сначала" },
+        "dicembre": { "ru": "декабрь" },
+        "fanno": { "l": "fare", "ru": "делать", "f": "fanno — (они) делают; fare colazione — завтракать" },
+        "albero": { "ru": "дерево; l'albero (di Natale) — ёлка" },
+        "presepe": { "ru": "вертеп (рождественская сценка)" },
+        "vigilia": { "ru": "канун; la Vigilia — сочельник" },
+        "ventiquattro": { "ru": "двадцать четыре" },
+        "cenone": { "ru": "праздничный ужин" },
+        "regioni": { "l": "regione", "ru": "область, регион", "f": "regioni — области" },
+        "mangia": { "l": "mangiare", "ru": "есть, кушать", "f": "он ест" },
+        "pesce": { "ru": "рыба" },
+        "tutta": { "l": "tutto", "ru": "весь", "f": "ж. р." },
+        "famiglia": { "l": "la famiglia", "ru": "семья" },
+        "pranza": { "l": "pranzare", "ru": "обедать", "f": "pranza — обедает" },
+        "ore": { "l": "l'ora", "ru": "час", "f": "мн. ч." },
+        "tavola": { "ru": "(накрытый) стол" },
+        "mancano": { "l": "mancare", "ru": "не хватать", "f": "non mancano mai — всегда есть" },
+        "panettone": { "ru": "панеттоне (рождественский кекс)" },
+        "pandoro": { "ru": "пандоро (рождественский кекс)" },
+        "capodanno": { "ru": "Новый год" },
+        "festeggia": { "l": "festeggiare", "ru": "праздновать", "f": "si festeggia — празднуют" },
+        "amici": { "l": "l'amico", "ru": "друг", "f": "мн. ч.: друзья" },
+        "mezzanotte": { "ru": "полночь" },
+        "brinda": { "l": "brindare", "ru": "поднимать бокалы", "f": "si brinda — пьют за…" },
+        "spumante": { "ru": "игристое вино" },
+        "guardano": { "l": "guardare", "ru": "смотреть", "f": "si guardano — смотрят" },
+        "fuochi": { "l": "fuoco", "ru": "огонь", "f": "i fuochi d'artificio — фейерверк" },
+        "artificio": { "ru": "искусство, ухищрение; fuochi d'artificio — фейерверк" },
+        "feste": { "l": "festa", "ru": "праздник", "f": "le feste — праздники" },
+        "finiscono": { "l": "finire", "ru": "заканчиваться", "f": "finiscono — заканчиваются" },
+        "gennaio": { "ru": "январь" },
+        "befana": { "ru": "Бефана (добрая ведьма, 6 января)" },
+        "vecchietta": { "ru": "старушка" },
+        "porta": { "l": "portare", "ru": "приносить", "f": "porta — приносит" },
+        "dolci": { "l": "dolce", "ru": "сладкий", "f": "мн. ч." },
+        "bambini": { "l": "il bambino", "ru": "ребёнок", "f": "мн. ч.: дети" },
+        "buoni": { "l": "buono", "ru": "хороший; послушный", "f": "buoni — хорошим, послушным" },
+        "carbone": { "ru": "уголь" },
+        "quelli": { "l": "quello", "ru": "те", "f": "мн. ч." },
+        "cattivi": { "l": "cattivo", "ru": "плохой; непослушный", "f": "cattivi — плохим" }
+      },
+      "questions": [
+        { "q": "Что часто едят в сочельник?", "opts": ["Рыбу", "Мясо", "Пасту с сыром"] },
+        { "q": "Когда заканчиваются праздники?", "opts": ["Шестого января", "Первого января", "Двадцать шестого декабря"] },
+        { "q": "Что Бефана приносит плохим детям?", "opts": ["Уголь", "Ничего", "Игрушки"] }
+      ]
+    },
+    {
+      "id": "text/a2-12-viaggio",
+      "title": "Неделя по Италии",
+      "titleIt": "Una settimana in giro per l'Italia",
+      "emoji": "🧳",
+      "after": "a2/50-italia",
+      "paragraphs": [
+        [
+          { "it": "L'anno prossimo Katia vuole visitare l'Italia, però ha solo una settimana.", "ru": "В следующем году Катя хочет посетить Италию, но у неё есть только неделя." },
+          { "it": "Siccome non le piacciono i viaggi troppo stancanti, ha scelto tre città.", "ru": "Так как она не любит слишком утомительные поездки, она выбрала три города." }
+        ],
+        [
+          { "it": "Prima starà tre giorni a Roma: vedrà il Colosseo, le rovine del Foro e la fontana di Trevi.", "ru": "Сначала она проведёт три дня в Риме: увидит Колизей, развалины Форума и фонтан Треви." },
+          { "it": "Poi prenderà il treno per Firenze, dove salirà sul campanile di Giotto.", "ru": "Потом сядет на поезд до Флоренции, где поднимется на колокольню Джотто." },
+          { "it": "Infine andrà a Venezia, anche se tutti dicono che è carissima.", "ru": "И наконец, поедет в Венецию, хотя все говорят, что там очень дорого." }
+        ],
+        [
+          { "it": "A Venezia vuole perdersi nei vicoli e fare un giro in gondola sul Canal Grande.", "ru": "В Венеции она хочет заблудиться в переулках и покататься на гондоле по Большому каналу." },
+          { "it": "Comunque, il suo itinerario non è rigido: se una città le piace di più, ci resterà più a lungo.", "ru": "Впрочем, её маршрут не строгий: если какой-то город понравится больше, она останется там подольше." },
+          { "it": "Il viaggio è un sogno, quindi da ora risparmia un po' ogni mese.", "ru": "Поездка — её мечта, поэтому она уже сейчас каждый месяц немного откладывает." }
+        ]
+      ],
+      "gloss": {
+        "prossimo": { "ru": "следующий" },
+        "katia": { "ru": "Катя (имя)" },
+        "visitare": { "ru": "посещать" },
+        "italia": { "l": "l'Italia", "ru": "Италия" },
+        "settimana": { "ru": "неделя; il fine settimana — выходные" },
+        "siccome": { "ru": "так как" },
+        "piacciono": { "l": "piacere", "ru": "нравиться", "f": "le piacciono — ей нравятся" },
+        "viaggi": { "l": "il viaggio", "ru": "путешествие, поездка", "f": "мн. ч." },
+        "troppo": { "ru": "слишком" },
+        "stancanti": { "l": "stancante", "ru": "утомительный", "f": "stancanti — утомительные" },
+        "scelto": { "l": "scegliere", "ru": "выбирать", "f": "ha scelto — выбрала" },
+        "città": { "l": "la città", "ru": "город" },
+        "starà": { "l": "stare", "ru": "быть, находиться", "f": "futuro: starà — пробудет" },
+        "roma": { "l": "Roma", "ru": "Рим" },
+        "vedrà": { "l": "vedere", "ru": "видеть", "f": "futuro: vedrà — увидит" },
+        "colosseo": { "ru": "Колизей" },
+        "rovine": { "l": "rovina", "ru": "развалина", "f": "le rovine — развалины" },
+        "foro": { "ru": "форум; il Foro — Римский форум" },
+        "fontana": { "ru": "фонтан" },
+        "trevi": { "ru": "Треви (фонтан в Риме)" },
+        "prenderà": { "l": "prendere", "ru": "брать, садиться (на транспорт)", "f": "futuro: prenderà — сядет" },
+        "treno": { "l": "il treno", "ru": "поезд" },
+        "firenze": { "l": "Firenze", "ru": "Флоренция" },
+        "salirà": { "l": "salire", "ru": "подниматься", "f": "futuro: salirà — поднимется" },
+        "campanile": { "ru": "колокольня" },
+        "giotto": { "ru": "Джотто (художник)" },
+        "infine": { "ru": "наконец" },
+        "andrà": { "l": "andare", "ru": "ехать", "f": "futuro: andrà — поедет" },
+        "venezia": { "ru": "Венеция" },
+        "dicono": { "l": "dire", "ru": "говорить", "f": "говорят" },
+        "carissima": { "l": "caro", "ru": "дорогой", "f": "carissima — очень дорогая" },
+        "perdersi": { "ru": "заблудиться" },
+        "vicoli": { "l": "vicolo", "ru": "переулок", "f": "vicoli — переулки" },
+        "fare": { "ru": "делать" },
+        "giro": { "ru": "поездка, прогулка; fare un giro — прокатиться" },
+        "gondola": { "ru": "гондола" },
+        "canal": { "ru": "канал; il Canal Grande — Большой канал" },
+        "comunque": { "ru": "впрочем, всё равно" },
+        "itinerario": { "ru": "маршрут" },
+        "rigido": { "ru": "строгий, жёсткий" },
+        "resterà": { "l": "restare", "ru": "оставаться", "f": "futuro: resterà — останется" },
+        "lungo": { "ru": "длинный" },
+        "viaggio": { "l": "il viaggio", "ru": "путешествие, поездка" },
+        "sogno": { "ru": "мечта; сон" },
+        "quindi": { "ru": "поэтому" },
+        "risparmia": { "l": "risparmiare", "ru": "копить, экономить", "f": "risparmia — откладывает" }
+      },
+      "questions": [
+        { "q": "Сколько дней Катя будет в Риме?", "opts": ["Три", "Один", "Неделю"] },
+        { "q": "Что она хочет сделать во Флоренции?", "opts": ["Подняться на колокольню Джотто", "Покататься на гондоле", "Увидеть Колизей"] },
+        { "q": "Почему она откладывает деньги?", "opts": ["Поездка — её мечта", "Она копит на квартиру", "Венеция бесплатная"] }
       ]
     }
   ]
