@@ -2,6 +2,239 @@
  "level": "B1",
  "dialogues": [
   {
+   "id": "dlg/b1-05-homeoffice",
+   "title": "Работать из дома?",
+   "titleDe": "Homeoffice – ja oder nein?",
+   "emoji": "🏠",
+   "after": "b1/51-meinungen",
+   "situation": "Двое коллег обсуждают, хорошо ли работать из дома.",
+   "speakers": {
+    "A": {
+     "name": "Ich",
+     "emoji": "🧑"
+    },
+    "B": {
+     "name": "Kollegin",
+     "emoji": "👩‍💻"
+    }
+   },
+   "me": "A",
+   "lines": [
+    {
+     "who": "B",
+     "de": "Hast du gehört? Die Firma will das Homeoffice wieder abschaffen.",
+     "ru": "Слышал? Фирма хочет снова отменить удалёнку."
+    },
+    {
+     "who": "A",
+     "de": "Ja. Ich finde, dass das ein Fehler ist. Zu Hause kann ich mich besser konzentrieren.",
+     "ru": "Да. Я считаю, что это ошибка. Дома я могу лучше сосредоточиться."
+    },
+    {
+     "who": "B",
+     "de": "Ich bin nicht sicher, ob das für alle stimmt. Mir fehlen die Gespräche mit den Kollegen.",
+     "ru": "Не уверена, что это верно для всех. Мне не хватает разговоров с коллегами."
+    },
+    {
+     "who": "A",
+     "de": "Das verstehe ich. Obwohl ich gern zu Hause arbeite, komme ich auch gern ab und zu ins Büro.",
+     "ru": "Понимаю. Хотя я люблю работать дома, в офис я тоже иногда прихожу с удовольствием."
+    },
+    {
+     "who": "B",
+     "de": "Und was ist mit dem Arbeitsweg? Du brauchst doch fast eine Stunde.",
+     "ru": "А как же дорога на работу? Ты ведь тратишь почти час."
+    },
+    {
+     "who": "A",
+     "de": "Genau. Ich glaube, dass ich im Homeoffice jeden Tag zwei Stunden spare.",
+     "ru": "Именно. Думаю, на удалёнке я каждый день экономлю два часа."
+    },
+    {
+     "who": "B",
+     "de": "Vielleicht wäre eine Mischung die beste Lösung: zwei Tage zu Hause, drei im Büro.",
+     "ru": "Может, лучшим решением был бы смешанный вариант: два дня дома, три в офисе."
+    },
+    {
+     "who": "A",
+     "de": "Das ist ein guter Kompromiss. Weißt du, ob der Betriebsrat schon darüber spricht?",
+     "ru": "Это хороший компромисс. Ты не знаешь, обсуждает ли это уже совет работников?"
+    },
+    {
+     "who": "B",
+     "de": "Ich frage morgen nach. Wir sollten unseren Vorschlag zusammen aufschreiben.",
+     "ru": "Завтра спрошу. Нам стоит вместе записать наше предложение."
+    },
+    {
+     "who": "A",
+     "de": "Gute Idee. Je mehr Kollegen unterschreiben, desto besser.",
+     "ru": "Хорошая идея. Чем больше коллег подпишут, тем лучше."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Почему рассказчику нравится удалёнка?",
+     "opts": [
+      "Дома он лучше сосредотачивается",
+      "Дома он больше спит",
+      "Дома меньше работы"
+     ]
+    },
+    {
+     "q": "Чего не хватает коллеге дома?",
+     "opts": [
+      "Разговоров с коллегами",
+      "Хорошего компьютера",
+      "Тишины"
+     ]
+    },
+    {
+     "q": "Какой компромисс они предлагают?",
+     "opts": [
+      "Два дня дома, три в офисе",
+      "Только удалёнка",
+      "Только офис"
+     ]
+    }
+   ],
+   "gloss": {
+    "gehört": {
+     "l": "hören",
+     "ru": "слышать",
+     "f": "habe gehört — услышал"
+    },
+    "homeoffice": {
+     "l": "das Homeoffice",
+     "ru": "работа из дома"
+    },
+    "abschaffen": {
+     "l": "abschaffen",
+     "ru": "отменять, упразднять"
+    },
+    "finde": {
+     "l": "finden",
+     "ru": "находить; считать",
+     "f": "ich finde — я считаю"
+    },
+    "fehler": {
+     "l": "der Fehler",
+     "ru": "ошибка"
+    },
+    "konzentrieren": {
+     "l": "sich konzentrieren",
+     "ru": "сосредоточиться"
+    },
+    "sicher": {
+     "ru": "уверенный; надёжный"
+    },
+    "ob": {
+     "ru": "ли (ob … — ли …)"
+    },
+    "fehlen": {
+     "l": "fehlen",
+     "ru": "не хватать",
+     "f": "mir fehlen — мне не хватает"
+    },
+    "gespräche": {
+     "l": "das Gespräch",
+     "ru": "разговор",
+     "f": "Gespräche — мн. ч."
+    },
+    "kollegen": {
+     "l": "der Kollege",
+     "ru": "коллега",
+     "f": "мн. ч."
+    },
+    "verstehe": {
+     "l": "verstehen",
+     "ru": "понимать"
+    },
+    "obwohl": {
+     "ru": "хотя"
+    },
+    "arbeite": {
+     "l": "arbeiten",
+     "ru": "работать"
+    },
+    "arbeitsweg": {
+     "l": "der Arbeitsweg",
+     "ru": "дорога на работу"
+    },
+    "brauchst": {
+     "l": "brauchen",
+     "ru": "нуждаться; тратить (время)",
+     "f": "du brauchst — тебе нужно"
+    },
+    "fast": {
+     "ru": "почти"
+    },
+    "genau": {
+     "ru": "точно",
+     "f": "genau dort — именно там"
+    },
+    "spare": {
+     "l": "sparen",
+     "ru": "экономить",
+     "f": "ich spare — я экономлю"
+    },
+    "mischung": {
+     "l": "die Mischung",
+     "ru": "смесь; смешанный вариант"
+    },
+    "lösung": {
+     "l": "die Lösung",
+     "ru": "решение"
+    },
+    "guter": {
+     "l": "gut",
+     "ru": "хороший",
+     "f": "ein guter Kompromiss — хороший компромисс"
+    },
+    "kompromiss": {
+     "l": "der Kompromiss",
+     "ru": "компромисс"
+    },
+    "weißt": {
+     "l": "wissen",
+     "ru": "знать",
+     "f": "weißt du — ты знаешь"
+    },
+    "betriebsrat": {
+     "l": "der Betriebsrat",
+     "ru": "совет работников (на предприятии)"
+    },
+    "unseren": {
+     "l": "unser",
+     "ru": "наш",
+     "f": "unseren Vorschlag — наше предложение"
+    },
+    "vorschlag": {
+     "l": "der Vorschlag",
+     "ru": "предложение"
+    },
+    "aufschreiben": {
+     "l": "aufschreiben",
+     "ru": "записывать"
+    },
+    "idee": {
+     "l": "die Idee",
+     "ru": "идея"
+    },
+    "je": {
+     "ru": "когда-либо; чем (je … desto)"
+    },
+    "mehr": {
+     "ru": "больше"
+    },
+    "unterschreiben": {
+     "ru": "подписывать"
+    },
+    "desto": {
+     "ru": "тем (je … desto — чем … тем)"
+    }
+   }
+  },
+  {
    "id": "dlg/b1-01-vorstellungsgespraech",
    "title": "Собеседование",
    "titleDe": "Das Vorstellungsgespräch",
@@ -178,6 +411,227 @@
     "märz": {
      "l": "der März",
      "ru": "март"
+    }
+   }
+  },
+  {
+   "id": "dlg/b1-06-streit",
+   "title": "Ссора из-за отпуска",
+   "titleDe": "Wohin fahren wir im Sommer?",
+   "emoji": "💬",
+   "after": "b1/57-beziehungen",
+   "situation": "Ты и твоя девушка не можете договориться, куда поехать в отпуск.",
+   "speakers": {
+    "A": {
+     "name": "Ich",
+     "emoji": "🧑"
+    },
+    "B": {
+     "name": "Laura",
+     "emoji": "👩"
+    }
+   },
+   "me": "A",
+   "lines": [
+    {
+     "who": "B",
+     "de": "Ich habe mich schon so auf den Urlaub gefreut! Hast du die Hotels am Meer angeschaut?",
+     "ru": "Я так ждала отпуска! Ты посмотрел отели у моря?"
+    },
+    {
+     "who": "A",
+     "de": "Ehrlich gesagt nicht. Ich habe eher an eine Wanderung in den Alpen gedacht.",
+     "ru": "Честно говоря, нет. Я скорее думал о походе в Альпах."
+    },
+    {
+     "who": "B",
+     "de": "Schon wieder Berge? Darüber haben wir doch letztes Jahr gesprochen!",
+     "ru": "Опять горы? Мы же говорили об этом в прошлом году!"
+    },
+    {
+     "who": "A",
+     "de": "Ich weiß. Aber am Strand langweile ich mich nach zwei Tagen.",
+     "ru": "Знаю. Но на пляже мне через два дня становится скучно."
+    },
+    {
+     "who": "B",
+     "de": "Und ich ärgere mich, wenn ich jeden Tag zehn Kilometer laufen muss.",
+     "ru": "А я злюсь, когда мне каждый день приходится проходить по десять километров."
+    },
+    {
+     "who": "A",
+     "de": "Okay, worauf hast du denn am meisten Lust?",
+     "ru": "Хорошо, а чего тебе хочется больше всего?"
+    },
+    {
+     "who": "B",
+     "de": "Auf Sonne, warmes Wasser und gutes Essen.",
+     "ru": "Солнца, тёплой воды и вкусной еды."
+    },
+    {
+     "who": "A",
+     "de": "Wie wäre es mit dem Gardasee? Dort gibt es sowohl Strände als auch Berge.",
+     "ru": "Как насчёт озера Гарда? Там есть и пляжи, и горы."
+    },
+    {
+     "who": "B",
+     "de": "Hm, das klingt gar nicht schlecht. Dann wandern wir an zwei Tagen, und den Rest liegen wir am Wasser.",
+     "ru": "Хм, звучит неплохо. Тогда два дня ходим в походы, а остальное время лежим у воды."
+    },
+    {
+     "who": "A",
+     "de": "Abgemacht! Ich kümmere mich heute Abend um die Unterkunft.",
+     "ru": "Договорились! Сегодня вечером я займусь жильём."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Куда хочет поехать Лаура?",
+     "opts": [
+      "К морю",
+      "В горы",
+      "В большой город"
+     ]
+    },
+    {
+     "q": "Почему рассказчик не любит пляж?",
+     "opts": [
+      "Через два дня ему скучно",
+      "Ему слишком жарко",
+      "Он не умеет плавать"
+     ]
+    },
+    {
+     "q": "На чём они сошлись?",
+     "opts": [
+      "Озеро Гарда: и пляж, и горы",
+      "Альпы",
+      "Остаться дома"
+     ]
+    }
+   ],
+   "gloss": {
+    "gefreut": {
+     "l": "sich freuen",
+     "ru": "радоваться",
+     "f": "habe mich gefreut — обрадовался"
+    },
+    "hotels": {
+     "l": "das Hotel",
+     "ru": "отель",
+     "f": "Hotels — мн. ч."
+    },
+    "angeschaut": {
+     "l": "anschauen",
+     "ru": "смотреть, рассматривать",
+     "f": "hast du angeschaut — ты посмотрел"
+    },
+    "ehrlich": {
+     "ru": "честный; ehrlich gesagt — честно говоря"
+    },
+    "eher": {
+     "ru": "скорее"
+    },
+    "wanderung": {
+     "l": "die Wanderung",
+     "ru": "поход"
+    },
+    "gedacht": {
+     "l": "denken",
+     "ru": "думать",
+     "f": "hat gedacht — думала; habe gedacht — думал"
+    },
+    "berge": {
+     "l": "die Berge",
+     "ru": "горы (мн. ч.)"
+    },
+    "letztes": {
+     "l": "letzt-",
+     "ru": "прошлый, последний",
+     "f": "letztes Jahr — в прошлом году"
+    },
+    "gesprochen": {
+     "l": "sprechen",
+     "ru": "говорить",
+     "f": "haben gesprochen — говорили"
+    },
+    "weiß": {
+     "l": "wissen",
+     "ru": "знать",
+     "f": "ich weiß — я знаю; weiß man — известно"
+    },
+    "strand": {
+     "l": "der Strand",
+     "ru": "пляж"
+    },
+    "langweile": {
+     "l": "sich langweilen",
+     "ru": "скучать",
+     "f": "ich langweile mich — мне скучно"
+    },
+    "ärgere": {
+     "l": "sich ärgern",
+     "ru": "злиться",
+     "f": "ich ärgere mich — я злюсь"
+    },
+    "laufen": {
+     "ru": "бегать; идти пешком"
+    },
+    "worauf": {
+     "ru": "на что (worauf hast du Lust — чего тебе хочется)"
+    },
+    "meisten": {
+     "l": "meist-",
+     "ru": "большинство",
+     "f": "die meisten — большинство"
+    },
+    "lust": {
+     "l": "die Lust",
+     "ru": "желание",
+     "f": "Lust haben auf — хотеть чего-то"
+    },
+    "warmes": {
+     "l": "warm",
+     "ru": "тёплый",
+     "f": "warmes Wasser — тёплая вода"
+    },
+    "gardasee": {
+     "l": "der Gardasee",
+     "ru": "озеро Гарда (Италия)"
+    },
+    "sowohl": {
+     "ru": "как … так и",
+     "f": "sowohl … als auch — и … и"
+    },
+    "strände": {
+     "l": "der Strand",
+     "ru": "пляж",
+     "f": "Strände — мн. ч."
+    },
+    "hm": {
+     "ru": "хм"
+    },
+    "gar": {
+     "ru": "совсем; gar nicht — совсем не"
+    },
+    "wandern": {
+     "ru": "ходить в походы"
+    },
+    "rest": {
+     "l": "der Rest",
+     "ru": "остаток, остальное"
+    },
+    "liegen": {
+     "ru": "лежать"
+    },
+    "kümmere": {
+     "l": "sich kümmern um",
+     "ru": "заботиться, заниматься",
+     "f": "ich kümmere mich — я займусь"
+    },
+    "unterkunft": {
+     "l": "die Unterkunft",
+     "ru": "жильё (на время поездки)"
     }
    }
   },
@@ -427,6 +881,427 @@
     "ankommt": {
      "l": "ankommen",
      "ru": "прибывать"
+    }
+   }
+  },
+  {
+   "id": "dlg/b1-07-unfall",
+   "title": "Сломанная нога",
+   "titleDe": "Ich habe mir das Bein gebrochen",
+   "emoji": "🩼",
+   "after": "b1/62-gesund-leben",
+   "situation": "Коллега пришёл на работу на костылях. Ты спрашиваешь, что случилось.",
+   "speakers": {
+    "A": {
+     "name": "Ich",
+     "emoji": "🧑"
+    },
+    "B": {
+     "name": "Jonas",
+     "emoji": "🧔"
+    }
+   },
+   "me": "A",
+   "lines": [
+    {
+     "who": "A",
+     "de": "Jonas! Was ist denn mit dir passiert?",
+     "ru": "Йонас! Что с тобой случилось?"
+    },
+    {
+     "who": "B",
+     "de": "Ich habe mir beim Skifahren das Bein gebrochen.",
+     "ru": "Я сломал ногу, катаясь на лыжах."
+    },
+    {
+     "who": "A",
+     "de": "Oh nein! Tut es noch sehr weh?",
+     "ru": "О нет! Ещё сильно болит?"
+    },
+    {
+     "who": "B",
+     "de": "Nicht mehr so schlimm. Aber ich muss sechs Wochen einen Gips tragen.",
+     "ru": "Уже не так сильно. Но шесть недель придётся носить гипс."
+    },
+    {
+     "who": "A",
+     "de": "Wie ist das passiert?",
+     "ru": "Как это произошло?"
+    },
+    {
+     "who": "B",
+     "de": "Am letzten Tag war ich müde und bin zu schnell gefahren. Ich hätte eine Pause machen sollen.",
+     "ru": "В последний день я устал и ехал слишком быстро. Надо было сделать перерыв."
+    },
+    {
+     "who": "A",
+     "de": "Kann ich dir irgendwie helfen? Soll ich dir das Mittagessen holen?",
+     "ru": "Могу я тебе чем-нибудь помочь? Принести тебе обед?"
+    },
+    {
+     "who": "B",
+     "de": "Das wäre super, danke. Ich kann mir nicht mal selbst die Schuhe anziehen.",
+     "ru": "Было бы здорово, спасибо. Я даже не могу сам надеть обувь."
+    },
+    {
+     "who": "A",
+     "de": "Dann pass gut auf dich auf. Und nächstes Jahr fährst du langsamer!",
+     "ru": "Тогда береги себя. А в следующем году катайся медленнее!"
+    },
+    {
+     "who": "B",
+     "de": "Versprochen. Oder ich bleibe einfach in der Hütte und trinke Tee.",
+     "ru": "Обещаю. Или просто останусь в домике и буду пить чай."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Что случилось с Йонасом?",
+     "opts": [
+      "Он сломал ногу на лыжах",
+      "Он упал с велосипеда",
+      "Он заболел гриппом"
+     ]
+    },
+    {
+     "q": "Сколько ему носить гипс?",
+     "opts": [
+      "Шесть недель",
+      "Две недели",
+      "Три месяца"
+     ]
+    },
+    {
+     "q": "Чем рассказчик предлагает помочь?",
+     "opts": [
+      "Принести обед",
+      "Отвезти к врачу",
+      "Купить костыли"
+     ]
+    }
+   ],
+   "gloss": {
+    "jonas": {
+     "ru": "Йонас (имя)"
+    },
+    "dir": {
+     "ru": "тебе"
+    },
+    "passiert": {
+     "l": "passieren",
+     "ru": "случиться",
+     "f": "ist passiert — случилось"
+    },
+    "beim": {
+     "l": "bei",
+     "ru": "при, у",
+     "f": "bei + dem: beim Skifahren — катаясь на лыжах"
+    },
+    "skifahren": {
+     "l": "das Skifahren",
+     "ru": "катание на лыжах",
+     "f": "beim Skifahren — катаясь на лыжах"
+    },
+    "bein": {
+     "l": "das Bein",
+     "ru": "нога"
+    },
+    "gebrochen": {
+     "l": "brechen",
+     "ru": "ломать",
+     "f": "habe mir gebrochen — я сломал себе"
+    },
+    "mehr": {
+     "ru": "больше"
+    },
+    "gips": {
+     "l": "der Gips",
+     "ru": "гипс"
+    },
+    "tragen": {
+     "ru": "носить; нести"
+    },
+    "sollen": {
+     "l": "sollen",
+     "ru": "быть должным",
+     "f": "ich hätte … sollen — мне надо было"
+    },
+    "irgendwie": {
+     "ru": "как-нибудь, как-то"
+    },
+    "mittagessen": {
+     "l": "das Mittagessen",
+     "ru": "обед"
+    },
+    "holen": {
+     "ru": "принести, сходить за"
+    },
+    "schuhe": {
+     "l": "die Schuhe",
+     "ru": "обувь, туфли (мн. ч.)"
+    },
+    "anziehen": {
+     "l": "anziehen",
+     "ru": "надевать"
+    },
+    "pass": {
+     "l": "der Pass",
+     "ru": "паспорт"
+    },
+    "dich": {
+     "ru": "тебя"
+    },
+    "nächstes": {
+     "l": "nächst-",
+     "ru": "следующий",
+     "f": "nächstes Mal — в следующий раз"
+    },
+    "fährst": {
+     "l": "fahren",
+     "ru": "ехать; кататься",
+     "f": "du fährst — ты катаешься"
+    },
+    "langsamer": {
+     "l": "langsam",
+     "ru": "медленный",
+     "f": "langsamer — медленнее"
+    },
+    "versprochen": {
+     "l": "versprechen",
+     "ru": "обещать",
+     "f": "Versprochen! — Обещаю!"
+    },
+    "bleibe": {
+     "l": "bleiben",
+     "ru": "оставаться",
+     "f": "ich bleibe — я останусь"
+    },
+    "einfach": {
+     "ru": "просто"
+    },
+    "hütte": {
+     "l": "die Hütte",
+     "ru": "хижина (в горах)"
+    }
+   }
+  },
+  {
+   "id": "dlg/b1-08-zug-verpasst",
+   "title": "Опоздал на поезд",
+   "titleDe": "Ich hätte früher losfahren sollen",
+   "emoji": "🚆",
+   "after": "b1/63-reisepannen",
+   "situation": "Ты опоздал на поезд и пытаешься выяснить, как теперь доехать.",
+   "speakers": {
+    "A": {
+     "name": "Ich",
+     "emoji": "🧑"
+    },
+    "B": {
+     "name": "Bahnmitarbeiterin",
+     "emoji": "👩‍✈️"
+    }
+   },
+   "me": "A",
+   "lines": [
+    {
+     "who": "A",
+     "de": "Entschuldigung, mein Zug nach Hamburg ist gerade abgefahren. Was kann ich jetzt machen?",
+     "ru": "Извините, мой поезд в Гамбург только что ушёл. Что мне теперь делать?"
+    },
+    {
+     "who": "B",
+     "de": "Darf ich Ihr Ticket sehen? Ah, Sie haben einen Sparpreis mit Zugbindung.",
+     "ru": "Можно ваш билет? А, у вас льготный билет с привязкой к поезду."
+    },
+    {
+     "who": "A",
+     "de": "Was bedeutet das?",
+     "ru": "Что это значит?"
+    },
+    {
+     "who": "B",
+     "de": "Sie dürfen nur diesen einen Zug nehmen. Für einen anderen Zug brauchen Sie leider ein neues Ticket.",
+     "ru": "Вы можете ехать только этим поездом. Для другого поезда, к сожалению, нужен новый билет."
+    },
+    {
+     "who": "A",
+     "de": "Oh nein. Ich hätte früher losfahren sollen, aber die U-Bahn hatte Verspätung.",
+     "ru": "О нет. Надо было выезжать раньше, но метро опоздало."
+    },
+    {
+     "who": "B",
+     "de": "Haben Sie dafür einen Nachweis? Wenn die Verspätung nicht Ihre Schuld war, kann ich vielleicht etwas machen.",
+     "ru": "У вас есть этому подтверждение? Если опоздание было не по вашей вине, может быть, я смогу что-то сделать."
+    },
+    {
+     "who": "A",
+     "de": "Leider nicht. Wann fährt der nächste Zug?",
+     "ru": "К сожалению, нет. Когда следующий поезд?"
+    },
+    {
+     "who": "B",
+     "de": "In vierzig Minuten. Ein neues Ticket kostet neunundfünfzig Euro.",
+     "ru": "Через сорок минут. Новый билет стоит пятьдесят девять евро."
+    },
+    {
+     "who": "A",
+     "de": "Das ist teuer, aber ich muss heute noch ankommen. Ich nehme es.",
+     "ru": "Дорого, но мне нужно доехать сегодня. Беру."
+    },
+    {
+     "who": "B",
+     "de": "Hier, bitte. Nächstes Mal würde ich einen flexiblen Preis buchen.",
+     "ru": "Вот, пожалуйста. В следующий раз я бы бронировала гибкий тариф."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Почему пассажир опоздал?",
+     "opts": [
+      "Метро опоздало",
+      "Он проспал",
+      "Он перепутал вокзал"
+     ]
+    },
+    {
+     "q": "Почему нельзя сесть на другой поезд?",
+     "opts": [
+      "Билет привязан к одному поезду",
+      "Все места заняты",
+      "Других поездов нет"
+     ]
+    },
+    {
+     "q": "Что советует сотрудница?",
+     "opts": [
+      "Бронировать гибкий тариф",
+      "Ехать на автобусе",
+      "Писать жалобу"
+     ]
+    }
+   ],
+   "gloss": {
+    "gerade": {
+     "ru": "только что"
+    },
+    "abgefahren": {
+     "l": "abfahren",
+     "ru": "отправляться, уезжать",
+     "f": "ist abgefahren — ушёл"
+    },
+    "darf": {
+     "l": "dürfen",
+     "ru": "мочь (иметь разрешение)",
+     "f": "darf ich…? — можно мне…?"
+    },
+    "ticket": {
+     "l": "das Ticket",
+     "ru": "билет"
+    },
+    "ah": {
+     "ru": "а!"
+    },
+    "sparpreis": {
+     "l": "der Sparpreis",
+     "ru": "льготный (дешёвый) тариф"
+    },
+    "zugbindung": {
+     "l": "die Zugbindung",
+     "ru": "привязка к поезду (в билете)"
+    },
+    "bedeutet": {
+     "l": "bedeuten",
+     "ru": "значить",
+     "f": "Was bedeutet das? — Что это значит?"
+    },
+    "dürfen": {
+     "l": "dürfen",
+     "ru": "мочь (иметь разрешение)",
+     "f": "Sie dürfen — Вам можно"
+    },
+    "diesen": {
+     "l": "dieser",
+     "ru": "этот",
+     "f": "diesen Karton — эту коробку (вин. п.)"
+    },
+    "anderen": {
+     "l": "ander-",
+     "ru": "другой"
+    },
+    "brauchen": {
+     "ru": "нуждаться; нужно"
+    },
+    "neues": {
+     "l": "neu",
+     "ru": "новый"
+    },
+    "früher": {
+     "ru": "раньше"
+    },
+    "losfahren": {
+     "l": "losfahren",
+     "ru": "выезжать"
+    },
+    "sollen": {
+     "l": "sollen",
+     "ru": "быть должным",
+     "f": "ich hätte … sollen — мне надо было"
+    },
+    "u": {
+     "ru": "U (в слове U-Bahn — метро)"
+    },
+    "bahn": {
+     "l": "die Bahn",
+     "ru": "железная дорога",
+     "f": "U-Bahn — метро"
+    },
+    "verspätung": {
+     "l": "die Verspätung",
+     "ru": "опоздание",
+     "f": "Verspätung haben — опаздывать"
+    },
+    "dafür": {
+     "ru": "за это"
+    },
+    "nachweis": {
+     "l": "der Nachweis",
+     "ru": "подтверждение, доказательство"
+    },
+    "schuld": {
+     "l": "die Schuld",
+     "ru": "вина",
+     "f": "Ihre Schuld — ваша вина"
+    },
+    "vierzig": {
+     "ru": "сорок"
+    },
+    "neunundfünfzig": {
+     "ru": "пятьдесят девять"
+    },
+    "teuer": {
+     "ru": "дорогой"
+    },
+    "ankommen": {
+     "l": "ankommen",
+     "ru": "прибывать, доезжать"
+    },
+    "nächstes": {
+     "l": "nächst-",
+     "ru": "следующий",
+     "f": "nächstes Mal — в следующий раз"
+    },
+    "flexiblen": {
+     "l": "flexibel",
+     "ru": "гибкий",
+     "f": "einen flexiblen Preis — гибкий тариф"
+    },
+    "preis": {
+     "l": "der Preis",
+     "ru": "цена"
+    },
+    "buchen": {
+     "ru": "бронировать"
     }
    }
   },
@@ -894,6 +1769,829 @@
     "lärm": {
      "l": "der Lärm",
      "ru": "шум"
+    }
+   }
+  },
+  {
+   "id": "dlg/b1-09-sprechstunde",
+   "title": "У профессора",
+   "titleDe": "In der Sprechstunde",
+   "emoji": "🎓",
+   "after": "b1/67-studium",
+   "situation": "Ты студент и пришёл к профессору на консультацию по поводу курсовой.",
+   "speakers": {
+    "A": {
+     "name": "Ich",
+     "emoji": "🧑‍🎓"
+    },
+    "B": {
+     "name": "Professorin",
+     "emoji": "👩‍🏫"
+    }
+   },
+   "me": "A",
+   "lines": [
+    {
+     "who": "A",
+     "de": "Guten Tag, Frau Professor Klein. Haben Sie kurz Zeit?",
+     "ru": "Добрый день, госпожа профессор Кляйн. У вас есть минутка?"
+    },
+    {
+     "who": "B",
+     "de": "Natürlich, kommen Sie rein. Worum geht es?",
+     "ru": "Конечно, заходите. О чём речь?"
+    },
+    {
+     "who": "A",
+     "de": "Es geht um meine Hausarbeit. Ich habe die Abgabefrist leider nicht geschafft.",
+     "ru": "Речь о моей курсовой. Я, к сожалению, не успел к сроку сдачи."
+    },
+    {
+     "who": "B",
+     "de": "Hm. Was war denn der Grund?",
+     "ru": "Хм. А в чём была причина?"
+    },
+    {
+     "who": "A",
+     "de": "Ich war zwei Wochen krank. Ich habe ein ärztliches Attest dabei.",
+     "ru": "Я две недели болел. У меня с собой справка от врача."
+    },
+    {
+     "who": "B",
+     "de": "Gut, dann ist das kein Problem. Ich gebe Ihnen eine Verlängerung von drei Wochen.",
+     "ru": "Хорошо, тогда это не проблема. Даю вам продление на три недели."
+    },
+    {
+     "who": "A",
+     "de": "Vielen Dank! Darf ich Ihnen noch eine Frage zum Thema stellen?",
+     "ru": "Большое спасибо! Можно задать вам ещё вопрос по теме?"
+    },
+    {
+     "who": "B",
+     "de": "Gern. Was ist unklar?",
+     "ru": "Пожалуйста. Что непонятно?"
+    },
+    {
+     "who": "A",
+     "de": "Ich habe so viele Bücher gefunden, dass ich nicht weiß, welche ich benutzen soll.",
+     "ru": "Я нашёл столько книг, что не знаю, какими пользоваться."
+    },
+    {
+     "who": "B",
+     "de": "Konzentrieren Sie sich auf die drei wichtigsten. Und schicken Sie mir bis Freitag eine kurze Gliederung.",
+     "ru": "Сосредоточьтесь на трёх самых важных. И пришлите мне до пятницы короткий план."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Почему студент не сдал работу вовремя?",
+     "opts": [
+      "Он две недели болел",
+      "Он забыл",
+      "Он был в отпуске"
+     ]
+    },
+    {
+     "q": "Сколько дала профессор на продление?",
+     "opts": [
+      "Три недели",
+      "Неделю",
+      "Месяц"
+     ]
+    },
+    {
+     "q": "Что нужно прислать до пятницы?",
+     "opts": [
+      "Короткий план работы",
+      "Всю работу",
+      "Справку от врача"
+     ]
+    }
+   ],
+   "gloss": {
+    "professor": {
+     "l": "der Professor",
+     "ru": "профессор",
+     "f": "Frau Professor — госпожа профессор"
+    },
+    "kurz": {
+     "ru": "коротко; ненадолго (kurz Zeit — минутка)"
+    },
+    "zeit": {
+     "l": "die Zeit",
+     "ru": "время"
+    },
+    "rein": {
+     "ru": "внутрь; Kommen Sie rein! — Заходите!"
+    },
+    "worum": {
+     "ru": "о чём (Worum geht es? — О чём речь?)"
+    },
+    "hausarbeit": {
+     "l": "die Hausarbeit",
+     "ru": "курсовая работа; работа по дому"
+    },
+    "abgabefrist": {
+     "l": "die Abgabefrist",
+     "ru": "срок сдачи"
+    },
+    "geschafft": {
+     "l": "schaffen",
+     "ru": "справиться, осилить",
+     "f": "haben geschafft — прошли, осилили"
+    },
+    "hm": {
+     "ru": "хм"
+    },
+    "grund": {
+     "l": "der Grund",
+     "ru": "причина"
+    },
+    "krank": {
+     "ru": "больной"
+    },
+    "ärztliches": {
+     "l": "ärztlich",
+     "ru": "врачебный",
+     "f": "ein ärztliches Attest — справка от врача"
+    },
+    "attest": {
+     "l": "das Attest",
+     "ru": "медицинская справка"
+    },
+    "dabei": {
+     "ru": "с собой"
+    },
+    "problem": {
+     "l": "das Problem",
+     "ru": "проблема"
+    },
+    "verlängerung": {
+     "l": "die Verlängerung",
+     "ru": "продление"
+    },
+    "darf": {
+     "l": "dürfen",
+     "ru": "мочь (иметь разрешение)",
+     "f": "darf ich…? — можно мне…?"
+    },
+    "thema": {
+     "l": "das Thema",
+     "ru": "тема"
+    },
+    "stellen": {
+     "ru": "ставить"
+    },
+    "unklar": {
+     "ru": "неясный"
+    },
+    "bücher": {
+     "l": "das Buch",
+     "ru": "книга",
+     "f": "Bücher — мн. ч."
+    },
+    "weiß": {
+     "l": "wissen",
+     "ru": "знать",
+     "f": "ich weiß — я знаю; weiß man — известно"
+    },
+    "benutzen": {
+     "ru": "использовать, пользоваться"
+    },
+    "konzentrieren": {
+     "l": "sich konzentrieren",
+     "ru": "сосредоточиться"
+    },
+    "wichtigsten": {
+     "l": "wichtig",
+     "ru": "важный",
+     "f": "die drei wichtigsten — три самых важных"
+    },
+    "schicken": {
+     "ru": "посылать"
+    },
+    "gliederung": {
+     "l": "die Gliederung",
+     "ru": "план, структура (работы)"
+    }
+   }
+  },
+  {
+   "id": "dlg/b1-10-anmeldung",
+   "title": "В ведомстве по регистрации",
+   "titleDe": "Beim Bürgeramt",
+   "emoji": "🏛️",
+   "after": "b1/70-ausland",
+   "situation": "Ты недавно переехал в Германию и пришёл зарегистрироваться по месту жительства.",
+   "speakers": {
+    "A": {
+     "name": "Ich",
+     "emoji": "🧑"
+    },
+    "B": {
+     "name": "Sachbearbeiter",
+     "emoji": "👨‍💼"
+    }
+   },
+   "me": "A",
+   "lines": [
+    {
+     "who": "B",
+     "de": "Guten Morgen. Haben Sie einen Termin?",
+     "ru": "Доброе утро. Вы записаны?"
+    },
+    {
+     "who": "A",
+     "de": "Ja, um zehn nach neun. Ich möchte meinen Wohnsitz anmelden.",
+     "ru": "Да, на девять десять. Я хочу зарегистрировать место жительства."
+    },
+    {
+     "who": "B",
+     "de": "Haben Sie das Formular schon ausgefüllt?",
+     "ru": "Вы уже заполнили бланк?"
+    },
+    {
+     "who": "A",
+     "de": "Ja, aber bei einer Frage war ich nicht sicher. Irgendwas mit „Wohnungsgeberbestätigung“.",
+     "ru": "Да, но в одном вопросе я не был уверен. Что-то про «подтверждение от арендодателя»."
+    },
+    {
+     "who": "B",
+     "de": "Das ist ein Dokument von Ihrem Vermieter. Er bestätigt damit, dass Sie dort wohnen.",
+     "ru": "Это документ от вашего арендодателя. Им он подтверждает, что вы там живёте."
+    },
+    {
+     "who": "A",
+     "de": "Ach so! Das habe ich dabei. Hier, bitte.",
+     "ru": "Ах вот что! Он у меня с собой. Вот, пожалуйста."
+    },
+    {
+     "who": "B",
+     "de": "Danke. Und Ihren Pass brauche ich auch. Wohnt noch jemand mit Ihnen in der Wohnung?",
+     "ru": "Спасибо. И мне нужен ваш паспорт. С вами в квартире ещё кто-нибудь живёт?"
+    },
+    {
+     "who": "A",
+     "de": "Nein, niemand. Ich wohne allein.",
+     "ru": "Нет, никто. Я живу один."
+    },
+    {
+     "who": "B",
+     "de": "Gut. Hier ist Ihre Meldebescheinigung. Die brauchen Sie für die Bank und für viele andere Ämter.",
+     "ru": "Хорошо. Вот ваша справка о регистрации. Она понадобится вам для банка и для многих других учреждений."
+    },
+    {
+     "who": "A",
+     "de": "Super, das ging schneller, als ich dachte. Vielen Dank!",
+     "ru": "Отлично, это было быстрее, чем я думал. Большое спасибо!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Зачем пришёл рассказчик?",
+     "opts": [
+      "Зарегистрировать место жительства",
+      "Получить визу",
+      "Открыть счёт"
+     ]
+    },
+    {
+     "q": "Кто выдаёт «подтверждение от арендодателя»?",
+     "opts": [
+      "Арендодатель",
+      "Работодатель",
+      "Банк"
+     ]
+    },
+    {
+     "q": "Для чего нужна справка о регистрации?",
+     "opts": [
+      "Для банка и других учреждений",
+      "Только для работы",
+      "Для поездок за границу"
+     ]
+    }
+   ],
+   "gloss": {
+    "neun": {
+     "ru": "девять"
+    },
+    "möchte": {
+     "l": "mögen",
+     "ru": "хотеть (вежливо)",
+     "f": "ich möchte — я хотел бы; er möchte — он хочет"
+    },
+    "wohnsitz": {
+     "l": "der Wohnsitz",
+     "ru": "место жительства"
+    },
+    "anmelden": {
+     "l": "anmelden",
+     "ru": "регистрировать",
+     "f": "den Wohnsitz anmelden — прописаться"
+    },
+    "formular": {
+     "l": "das Formular",
+     "ru": "бланк, анкета"
+    },
+    "ausgefüllt": {
+     "l": "ausfüllen",
+     "ru": "заполнять",
+     "f": "haben ausgefüllt — заполнили"
+    },
+    "sicher": {
+     "ru": "уверенный; надёжный"
+    },
+    "irgendwas": {
+     "ru": "что-то, что-нибудь"
+    },
+    "wohnungsgeberbestätigung": {
+     "l": "die Wohnungsgeberbestätigung",
+     "ru": "подтверждение от арендодателя (для прописки)"
+    },
+    "dokument": {
+     "l": "das Dokument",
+     "ru": "документ"
+    },
+    "ihrem": {
+     "l": "ihr",
+     "ru": "её",
+     "f": "Dativ"
+    },
+    "vermieter": {
+     "l": "der Vermieter",
+     "ru": "арендодатель"
+    },
+    "bestätigt": {
+     "l": "bestätigen",
+     "ru": "подтверждать",
+     "f": "bestätigt — подтверждает"
+    },
+    "damit": {
+     "ru": "чтобы; этим"
+    },
+    "ach": {
+     "ru": "ах"
+    },
+    "dabei": {
+     "ru": "с собой"
+    },
+    "pass": {
+     "l": "der Pass",
+     "ru": "паспорт"
+    },
+    "jemand": {
+     "ru": "кто-то"
+    },
+    "niemand": {
+     "ru": "никто"
+    },
+    "allein": {
+     "ru": "один, одна; в одиночку"
+    },
+    "meldebescheinigung": {
+     "l": "die Meldebescheinigung",
+     "ru": "справка о регистрации"
+    },
+    "brauchen": {
+     "ru": "нуждаться; нужно"
+    },
+    "bank": {
+     "l": "die Bank",
+     "ru": "банк"
+    },
+    "andere": {
+     "l": "ander-",
+     "ru": "другой"
+    },
+    "ämter": {
+     "l": "das Amt",
+     "ru": "ведомство, учреждение",
+     "f": "Ämter — мн. ч."
+    },
+    "ging": {
+     "l": "gehen",
+     "ru": "идти",
+     "f": "das ging schneller — это прошло быстрее"
+    },
+    "schneller": {
+     "l": "schnell",
+     "ru": "быстрый",
+     "f": "schneller — быстрее"
+    },
+    "dachte": {
+     "l": "denken",
+     "ru": "думать",
+     "f": "als ich dachte — чем я думал"
+    }
+   }
+  },
+  {
+   "id": "dlg/b1-11-friseur",
+   "title": "В парикмахерской",
+   "titleDe": "Beim Friseur",
+   "emoji": "💇",
+   "after": "b1/71-mode",
+   "situation": "Ты пришёл подстричься в новую парикмахерскую.",
+   "speakers": {
+    "A": {
+     "name": "Ich",
+     "emoji": "🧑"
+    },
+    "B": {
+     "name": "Friseurin",
+     "emoji": "💇‍♀️"
+    }
+   },
+   "me": "A",
+   "lines": [
+    {
+     "who": "B",
+     "de": "Hallo! Was darf ich heute für Sie machen?",
+     "ru": "Здравствуйте! Что для вас сделать сегодня?"
+    },
+    {
+     "who": "A",
+     "de": "Ich möchte mir die Haare schneiden lassen. Nur ein bisschen kürzer, bitte.",
+     "ru": "Я хочу подстричься. Только немного короче, пожалуйста."
+    },
+    {
+     "who": "B",
+     "de": "Gern. Soll ich auch die Seiten kürzer machen?",
+     "ru": "С удовольствием. Виски тоже сделать короче?"
+    },
+    {
+     "who": "A",
+     "de": "Ja, an den Seiten ruhig kurz, aber oben nicht zu viel.",
+     "ru": "Да, по бокам можно коротко, но сверху не слишком много."
+    },
+    {
+     "who": "B",
+     "de": "Möchten Sie die Haare vorher waschen lassen?",
+     "ru": "Хотите сначала помыть голову?"
+    },
+    {
+     "who": "A",
+     "de": "Ja, gern. Lassen Sie mich raten: Das kostet extra?",
+     "ru": "Да, с удовольствием. Дайте угадаю: это стоит дополнительно?"
+    },
+    {
+     "who": "B",
+     "de": "Ja, fünf Euro. Dafür bekommen Sie eine kleine Kopfmassage.",
+     "ru": "Да, пять евро. Зато вы получите небольшой массаж головы."
+    },
+    {
+     "who": "A",
+     "de": "Dann lohnt es sich. Lassen Sie sich ruhig Zeit.",
+     "ru": "Тогда оно того стоит. Не торопитесь."
+    },
+    {
+     "who": "B",
+     "de": "So, fertig. Wie gefällt es Ihnen?",
+     "ru": "Так, готово. Как вам?"
+    },
+    {
+     "who": "A",
+     "de": "Sehr gut! Ich lasse mir ab jetzt immer hier die Haare schneiden.",
+     "ru": "Очень хорошо! Теперь всегда буду стричься здесь."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Как клиент хочет подстричься?",
+     "opts": [
+      "Немного короче, по бокам коротко",
+      "Очень коротко везде",
+      "Только помыть голову"
+     ]
+    },
+    {
+     "q": "Сколько стоит мытьё головы?",
+     "opts": [
+      "Пять евро",
+      "Бесплатно",
+      "Десять евро"
+     ]
+    },
+    {
+     "q": "Что входит в мытьё?",
+     "opts": [
+      "Небольшой массаж головы",
+      "Укладка",
+      "Покраска"
+     ]
+    }
+   ],
+   "gloss": {
+    "darf": {
+     "l": "dürfen",
+     "ru": "мочь (иметь разрешение)",
+     "f": "darf ich…? — можно мне…?"
+    },
+    "möchte": {
+     "l": "mögen",
+     "ru": "хотеть (вежливо)",
+     "f": "ich möchte — я хотел бы; er möchte — он хочет"
+    },
+    "haare": {
+     "l": "die Haare",
+     "ru": "волосы (мн. ч.)"
+    },
+    "schneiden": {
+     "ru": "резать; стричь"
+    },
+    "lassen": {
+     "l": "lassen",
+     "ru": "позволять; велеть (сделать)",
+     "f": "schneiden lassen — подстричься (у мастера)"
+    },
+    "kürzer": {
+     "l": "kurz",
+     "ru": "короткий",
+     "f": "kürzer — короче"
+    },
+    "seiten": {
+     "l": "die Seite",
+     "ru": "сторона",
+     "f": "an den Seiten — по бокам"
+    },
+    "kurz": {
+     "ru": "коротко; ненадолго (kurz Zeit — минутка)"
+    },
+    "vorher": {
+     "ru": "до этого, сначала"
+    },
+    "waschen": {
+     "ru": "мыть"
+    },
+    "raten": {
+     "l": "raten",
+     "ru": "угадывать",
+     "f": "Lassen Sie mich raten — дайте угадаю"
+    },
+    "extra": {
+     "ru": "дополнительно, отдельно"
+    },
+    "dafür": {
+     "ru": "за это"
+    },
+    "kopfmassage": {
+     "l": "die Kopfmassage",
+     "ru": "массаж головы"
+    },
+    "lohnt": {
+     "l": "sich lohnen",
+     "ru": "стоить того",
+     "f": "es lohnt sich — оно того стоит"
+    },
+    "zeit": {
+     "l": "die Zeit",
+     "ru": "время"
+    },
+    "fertig": {
+     "ru": "готово, готовый"
+    },
+    "lasse": {
+     "l": "lassen",
+     "ru": "позволять; велеть (сделать)",
+     "f": "ich lasse mir die Haare schneiden — я стригусь (у мастера)"
+    }
+   }
+  },
+  {
+   "id": "dlg/b1-12-buergermeister",
+   "title": "Что сказал мэр?",
+   "titleDe": "Was hat der Bürgermeister gesagt?",
+   "emoji": "🗞️",
+   "after": "b1/72-politik",
+   "situation": "Соседка пересказывает тебе выступление мэра на собрании жителей.",
+   "speakers": {
+    "A": {
+     "name": "Ich",
+     "emoji": "🧑"
+    },
+    "B": {
+     "name": "Frau Hoffmann",
+     "emoji": "👵"
+    }
+   },
+   "me": "A",
+   "lines": [
+    {
+     "who": "A",
+     "de": "Waren Sie gestern bei der Bürgerversammlung? Ich konnte leider nicht kommen.",
+     "ru": "Вы вчера были на собрании жителей? Я, к сожалению, не смог прийти."
+    },
+    {
+     "who": "B",
+     "de": "Ja. Der Bürgermeister sagte, die Stadt habe endlich genug Geld für den neuen Spielplatz.",
+     "ru": "Да. Мэр сказал, что у города наконец есть достаточно денег на новую детскую площадку."
+    },
+    {
+     "who": "A",
+     "de": "Super! Und wann soll er gebaut werden?",
+     "ru": "Отлично! А когда его будут строить?"
+    },
+    {
+     "who": "B",
+     "de": "Er meinte, die Bauarbeiten würden im Frühling beginnen.",
+     "ru": "Он сказал, что строительство начнётся весной."
+    },
+    {
+     "who": "A",
+     "de": "Und was ist mit dem Parkplatz an der Schule? Darüber ärgern sich doch alle.",
+     "ru": "А что с парковкой у школы? Ведь все из-за неё злятся."
+    },
+    {
+     "who": "B",
+     "de": "Er sagte, man prüfe gerade, ob dort eine Tiefgarage möglich sei.",
+     "ru": "Он сказал, что сейчас проверяют, возможен ли там подземный гараж."
+    },
+    {
+     "who": "A",
+     "de": "Das hat er schon letztes Jahr versprochen.",
+     "ru": "Это он обещал ещё в прошлом году."
+    },
+    {
+     "who": "B",
+     "de": "Ja, das haben ihm auch einige Leute gesagt. Er antwortete, das Projekt sei sehr kompliziert.",
+     "ru": "Да, ему это тоже сказали несколько человек. Он ответил, что проект очень сложный."
+    },
+    {
+     "who": "A",
+     "de": "Typisch Politik. Na ja, wenigstens kommt der Spielplatz.",
+     "ru": "Типичная политика. Ну что ж, по крайней мере площадка будет."
+    },
+    {
+     "who": "B",
+     "de": "Genau. Und nächstes Mal kommen Sie mit und stellen selbst Fragen!",
+     "ru": "Именно. А в следующий раз приходите со мной и задавайте вопросы сами!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Что будет строить город?",
+     "opts": [
+      "Новую детскую площадку",
+      "Новую школу",
+      "Новый мост"
+     ]
+    },
+    {
+     "q": "Когда начнётся строительство?",
+     "opts": [
+      "Весной",
+      "Осенью",
+      "В следующем году"
+     ]
+    },
+    {
+     "q": "Что мэр сказал о подземном гараже?",
+     "opts": [
+      "Проект очень сложный, его проверяют",
+      "Его откроют весной",
+      "Его не будет никогда"
+     ]
+    }
+   ],
+   "gloss": {
+    "bürgerversammlung": {
+     "l": "die Bürgerversammlung",
+     "ru": "собрание жителей"
+    },
+    "bürgermeister": {
+     "l": "der Bürgermeister",
+     "ru": "бургомистр, мэр"
+    },
+    "sagte": {
+     "l": "sagen",
+     "ru": "говорить",
+     "f": "Präteritum: сказал(а)"
+    },
+    "genug": {
+     "ru": "достаточно"
+    },
+    "spielplatz": {
+     "l": "der Spielplatz",
+     "ru": "детская площадка"
+    },
+    "gebaut": {
+     "l": "bauen",
+     "ru": "строить",
+     "f": "ist gebaut worden — был построен"
+    },
+    "werden": {
+     "ru": "становиться"
+    },
+    "meinte": {
+     "l": "meinen",
+     "ru": "считать; сказать",
+     "f": "Präteritum: сказал"
+    },
+    "bauarbeiten": {
+     "l": "die Bauarbeiten",
+     "ru": "строительные работы (мн. ч.)"
+    },
+    "würden": {
+     "l": "werden",
+     "ru": "бы (Konjunktiv II)",
+     "f": "würden beginnen — начнутся (в пересказе)"
+    },
+    "frühling": {
+     "l": "der Frühling",
+     "ru": "весна",
+     "f": "im Frühling — весной"
+    },
+    "beginnen": {
+     "ru": "начинаться, начинать"
+    },
+    "parkplatz": {
+     "l": "der Parkplatz",
+     "ru": "парковка"
+    },
+    "ärgern": {
+     "l": "sich ärgern",
+     "ru": "злиться",
+     "f": "darüber ärgern sich alle — из-за этого все злятся"
+    },
+    "prüfe": {
+     "l": "prüfen",
+     "ru": "проверять",
+     "f": "man prüfe — проверяют (Konjunktiv I)"
+    },
+    "gerade": {
+     "ru": "только что"
+    },
+    "ob": {
+     "ru": "ли (ob … — ли …)"
+    },
+    "tiefgarage": {
+     "l": "die Tiefgarage",
+     "ru": "подземный гараж"
+    },
+    "möglich": {
+     "ru": "возможный"
+    },
+    "sei": {
+     "l": "sein",
+     "ru": "быть",
+     "f": "Konjunktiv I: sei — (мол) является, возможен"
+    },
+    "letztes": {
+     "l": "letzt-",
+     "ru": "прошлый, последний",
+     "f": "letztes Jahr — в прошлом году"
+    },
+    "versprochen": {
+     "l": "versprechen",
+     "ru": "обещать",
+     "f": "Versprochen! — Обещаю!"
+    },
+    "einige": {
+     "l": "einig-",
+     "ru": "некоторые"
+    },
+    "leute": {
+     "l": "die Leute",
+     "ru": "люди (мн. ч.)"
+    },
+    "antwortete": {
+     "l": "antworten",
+     "ru": "отвечать",
+     "f": "Präteritum: ответил"
+    },
+    "projekt": {
+     "l": "das Projekt",
+     "ru": "проект"
+    },
+    "kompliziert": {
+     "ru": "сложный"
+    },
+    "typisch": {
+     "ru": "типичный"
+    },
+    "politik": {
+     "l": "die Politik",
+     "ru": "политика"
+    },
+    "na": {
+     "ru": "ну",
+     "f": "na ja — ну, видите ли"
+    },
+    "wenigstens": {
+     "ru": "по крайней мере"
+    },
+    "genau": {
+     "ru": "точно",
+     "f": "genau dort — именно там"
+    },
+    "nächstes": {
+     "l": "nächst-",
+     "ru": "следующий",
+     "f": "nächstes Mal — в следующий раз"
+    },
+    "stellen": {
+     "ru": "ставить"
     }
    }
   }

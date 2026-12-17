@@ -226,6 +226,243 @@
    }
   },
   {
+   "id": "text/b1-05-sonntag",
+   "title": "Тихое воскресенье",
+   "titleDe": "Sonntagsruhe",
+   "emoji": "🤫",
+   "after": "b1/53-sitten",
+   "paragraphs": [
+    [
+     {
+      "de": "Als Alina aus Kasachstan nach Stuttgart zog, wusste sie noch nicht viel über deutsche Regeln.",
+      "ru": "Когда Алина переехала из Казахстана в Штутгарт, она ещё мало знала о немецких правилах."
+     },
+     {
+      "de": "Am ersten Sonntag wollte sie ihre Wohnung putzen und Bilder an die Wand hängen.",
+      "ru": "В первое воскресенье она хотела убрать квартиру и повесить картины на стену."
+     }
+    ],
+    [
+     {
+      "de": "Nach zehn Minuten klingelte es an der Tür.",
+      "ru": "Через десять минут в дверь позвонили."
+     },
+     {
+      "de": "Ein älterer Nachbar erklärte ihr freundlich, aber bestimmt: „Am Sonntag wird nicht gebohrt.“",
+      "ru": "Пожилой сосед вежливо, но твёрдо объяснил ей: «В воскресенье не сверлят»."
+     },
+     {
+      "de": "Alina war überrascht, denn in ihrer Heimat wird am Wochenende oft renoviert.",
+      "ru": "Алина удивилась: у неё на родине ремонт часто делают как раз по выходным."
+     }
+    ],
+    [
+     {
+      "de": "Später erfuhr sie, dass in Deutschland am Sonntag vieles anders ist.",
+      "ru": "Позже она узнала, что в Германии в воскресенье многое по-другому."
+     },
+     {
+      "de": "Die meisten Geschäfte sind geschlossen, und es wird nicht laut Musik gehört.",
+      "ru": "Большинство магазинов закрыты, и громко музыку не слушают."
+     },
+     {
+      "de": "Sogar Glasflaschen werden nicht in den Container geworfen, weil das zu laut ist.",
+      "ru": "Даже стеклянные бутылки не выбрасывают в контейнер, потому что это слишком шумно."
+     }
+    ],
+    [
+     {
+      "de": "Heute findet Alina die Sonntagsruhe eigentlich schön.",
+      "ru": "Сегодня Алине воскресная тишина даже нравится."
+     },
+     {
+      "de": "Sie geht spazieren, liest ein Buch oder trifft Freunde zum Kaffee.",
+      "ru": "Она гуляет, читает книгу или встречается с друзьями за кофе."
+     },
+     {
+      "de": "Nur einkaufen muss sie jetzt immer schon am Samstag.",
+      "ru": "Только за покупками ей теперь всегда приходится ходить ещё в субботу."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Что Алина хотела сделать в первое воскресенье?",
+     "opts": [
+      "Убрать квартиру и повесить картины",
+      "Устроить вечеринку",
+      "Пойти в магазин"
+     ]
+    },
+    {
+     "q": "Почему в воскресенье не выбрасывают стеклянные бутылки?",
+     "opts": [
+      "Это слишком шумно",
+      "Контейнеры закрыты",
+      "Это дорого"
+     ]
+    },
+    {
+     "q": "Как Алина относится к воскресной тишине сейчас?",
+     "opts": [
+      "Она ей нравится",
+      "Она её раздражает",
+      "Ей всё равно"
+     ]
+    }
+   ],
+   "gloss": {
+    "alina": {
+     "ru": "Алина (имя)"
+    },
+    "kasachstan": {
+     "ru": "Казахстан"
+    },
+    "stuttgart": {
+     "ru": "Штутгарт (город)"
+    },
+    "zog": {
+     "l": "ziehen",
+     "ru": "переезжать",
+     "f": "Präteritum: переехала"
+    },
+    "wusste": {
+     "l": "wissen",
+     "ru": "знать",
+     "f": "Präteritum: знала"
+    },
+    "regeln": {
+     "l": "die Regel",
+     "ru": "правило",
+     "f": "мн. ч."
+    },
+    "wollte": {
+     "l": "wollen",
+     "ru": "хотеть",
+     "f": "Präteritum: хотела"
+    },
+    "putzen": {
+     "ru": "убирать, чистить"
+    },
+    "bilder": {
+     "l": "das Bild",
+     "ru": "картина",
+     "f": "Bilder — мн. ч."
+    },
+    "wand": {
+     "l": "die Wand",
+     "ru": "стена"
+    },
+    "hängen": {
+     "l": "hängen",
+     "ru": "вешать; висеть",
+     "f": "an die Wand hängen — повесить на стену"
+    },
+    "klingelte": {
+     "l": "klingeln",
+     "ru": "звонить (в дверь)",
+     "f": "Präteritum: es klingelte — позвонили"
+    },
+    "älterer": {
+     "l": "alt",
+     "ru": "старый",
+     "f": "ein älterer Nachbar — пожилой сосед"
+    },
+    "nachbar": {
+     "l": "der Nachbar",
+     "ru": "сосед"
+    },
+    "erklärte": {
+     "l": "erklären",
+     "ru": "объяснять",
+     "f": "Präteritum: объяснил"
+    },
+    "wird": {
+     "l": "werden",
+     "ru": "становиться; (пассив, будущее время)",
+     "f": "wird nicht gebohrt — не сверлят"
+    },
+    "gebohrt": {
+     "l": "bohren",
+     "ru": "сверлить",
+     "f": "wird nicht gebohrt — не сверлят"
+    },
+    "überrascht": {
+     "ru": "удивлённый"
+    },
+    "heimat": {
+     "l": "die Heimat",
+     "ru": "родина"
+    },
+    "renoviert": {
+     "l": "renovieren",
+     "ru": "ремонтировать",
+     "f": "причастие"
+    },
+    "später": {
+     "ru": "позже"
+    },
+    "erfuhr": {
+     "l": "erfahren",
+     "ru": "узнавать",
+     "f": "Präteritum: узнала"
+    },
+    "meisten": {
+     "l": "meist-",
+     "ru": "большинство",
+     "f": "die meisten — большинство"
+    },
+    "laut": {
+     "ru": "громкий, громко"
+    },
+    "gehört": {
+     "l": "hören",
+     "ru": "слышать",
+     "f": "habe gehört — услышал"
+    },
+    "glasflaschen": {
+     "l": "die Glasflasche",
+     "ru": "стеклянная бутылка",
+     "f": "Glasflaschen — мн. ч."
+    },
+    "werden": {
+     "ru": "становиться"
+    },
+    "container": {
+     "l": "der Container",
+     "ru": "контейнер"
+    },
+    "geworfen": {
+     "l": "werfen",
+     "ru": "бросать",
+     "f": "werden geworfen — выбрасывают"
+    },
+    "findet": {
+     "l": "finden",
+     "ru": "находить; считать",
+     "f": "findet schön — нравится"
+    },
+    "sonntagsruhe": {
+     "l": "die Sonntagsruhe",
+     "ru": "воскресная тишина"
+    },
+    "eigentlich": {
+     "ru": "вообще-то, собственно"
+    },
+    "spazieren": {
+     "ru": "гулять (spazieren gehen)"
+    },
+    "trifft": {
+     "l": "treffen",
+     "ru": "встречать",
+     "f": "trifft Freunde — встречается с друзьями"
+    },
+    "einkaufen": {
+     "ru": "делать покупки"
+    }
+   }
+  },
+  {
    "id": "text/b1-02-dorf-ohne-plastik",
    "title": "Деревня без пластика",
    "titleDe": "Ein Dorf ohne Plastik",
@@ -495,6 +732,790 @@
    }
   },
   {
+   "id": "text/b1-06-hochwasser",
+   "title": "Новости: наводнение в деревне",
+   "titleDe": "Hochwasser im Dorf",
+   "emoji": "🌊",
+   "after": "b1/58-medien",
+   "paragraphs": [
+    [
+     {
+      "de": "Nach drei Tagen mit starkem Regen trat am Dienstagabend die Mosel über die Ufer.",
+      "ru": "После трёх дней сильных дождей во вторник вечером Мозель вышел из берегов."
+     },
+     {
+      "de": "Im kleinen Ort Bernkastel stand das Wasser in vielen Straßen fast einen Meter hoch.",
+      "ru": "В маленьком городке Бернкастель вода на многих улицах стояла почти на метр."
+     }
+    ],
+    [
+     {
+      "de": "Die Feuerwehr arbeitete die ganze Nacht.",
+      "ru": "Пожарные работали всю ночь."
+     },
+     {
+      "de": "Sie brachte ältere Menschen mit Booten in Sicherheit und pumpte Wasser aus den Kellern.",
+      "ru": "Они на лодках вывозили пожилых людей в безопасное место и откачивали воду из подвалов."
+     },
+     {
+      "de": "Verletzt wurde zum Glück niemand.",
+      "ru": "К счастью, никто не пострадал."
+     }
+    ],
+    [
+     {
+      "de": "Viele Bewohner halfen einander.",
+      "ru": "Многие жители помогали друг другу."
+     },
+     {
+      "de": "Ein Bäcker verteilte am Mittwochmorgen kostenlos Brot und Kaffee.",
+      "ru": "Один пекарь в среду утром бесплатно раздавал хлеб и кофе."
+     },
+     {
+      "de": "„So etwas habe ich seit zwanzig Jahren nicht erlebt“, sagte eine Rentnerin.",
+      "ru": "«Такого я не видела уже двадцать лет», — сказала одна пенсионерка."
+     }
+    ],
+    [
+     {
+      "de": "Am Donnerstag sank der Wasserstand langsam wieder.",
+      "ru": "В четверг уровень воды начал медленно падать."
+     },
+     {
+      "de": "Jetzt beginnen die Aufräumarbeiten, die wohl mehrere Wochen dauern werden.",
+      "ru": "Теперь начинаются работы по уборке, которые, вероятно, продлятся несколько недель."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Почему река вышла из берегов?",
+     "opts": [
+      "Три дня шёл сильный дождь",
+      "Растаял снег",
+      "Сломалась плотина"
+     ]
+    },
+    {
+     "q": "Что делали пожарные?",
+     "opts": [
+      "Вывозили людей и откачивали воду",
+      "Раздавали хлеб",
+      "Строили дома"
+     ]
+    },
+    {
+     "q": "Сколько продлится уборка?",
+     "opts": [
+      "Несколько недель",
+      "Один день",
+      "Год"
+     ]
+    }
+   ],
+   "gloss": {
+    "starkem": {
+     "l": "stark",
+     "ru": "сильный",
+     "f": "mit starkem Regen — с сильным дождём"
+    },
+    "regen": {
+     "l": "der Regen",
+     "ru": "дождь",
+     "f": "bei Regen — в дождь"
+    },
+    "trat": {
+     "l": "treten",
+     "ru": "ступать",
+     "f": "über die Ufer treten — выйти из берегов"
+    },
+    "dienstagabend": {
+     "l": "der Dienstagabend",
+     "ru": "вечер вторника",
+     "f": "am Dienstagabend — во вторник вечером"
+    },
+    "mosel": {
+     "l": "die Mosel",
+     "ru": "Мозель (река)"
+    },
+    "ort": {
+     "l": "der Ort",
+     "ru": "место; населённый пункт"
+    },
+    "bernkastel": {
+     "ru": "Бернкастель (город на Мозеле)"
+    },
+    "straßen": {
+     "l": "die Straße",
+     "ru": "улица",
+     "f": "Straßen — мн. ч."
+    },
+    "fast": {
+     "ru": "почти"
+    },
+    "meter": {
+     "l": "der Meter",
+     "ru": "метр"
+    },
+    "feuerwehr": {
+     "l": "die Feuerwehr",
+     "ru": "пожарная команда"
+    },
+    "arbeitete": {
+     "l": "arbeiten",
+     "ru": "работать",
+     "f": "Präteritum: работала"
+    },
+    "ganze": {
+     "l": "ganz",
+     "ru": "весь, целый",
+     "f": "die ganze Nacht — всю ночь"
+    },
+    "nacht": {
+     "l": "die Nacht",
+     "ru": "ночь"
+    },
+    "brachte": {
+     "l": "bringen",
+     "ru": "приносить; доставлять",
+     "f": "in Sicherheit bringen — доставить в безопасное место"
+    },
+    "ältere": {
+     "l": "alt",
+     "ru": "старый",
+     "f": "ältere Menschen — пожилые люди"
+    },
+    "booten": {
+     "l": "das Boot",
+     "ru": "лодка",
+     "f": "mit Booten — на лодках"
+    },
+    "sicherheit": {
+     "l": "die Sicherheit",
+     "ru": "безопасность"
+    },
+    "pumpte": {
+     "l": "pumpen",
+     "ru": "качать, откачивать",
+     "f": "Präteritum: откачивала"
+    },
+    "kellern": {
+     "l": "der Keller",
+     "ru": "подвал",
+     "f": "aus den Kellern — из подвалов"
+    },
+    "verletzt": {
+     "l": "verletzen",
+     "ru": "ранить",
+     "f": "wurde verletzt — пострадал"
+    },
+    "wurde": {
+     "l": "werden",
+     "ru": "становиться; (пассив) был …-н",
+     "f": "wurde gekocht — варили; wurde gefunden — нашли"
+    },
+    "glück": {
+     "l": "das Glück",
+     "ru": "счастье; удача"
+    },
+    "niemand": {
+     "ru": "никто"
+    },
+    "bewohner": {
+     "l": "der Bewohner",
+     "ru": "житель",
+     "f": "мн. ч."
+    },
+    "halfen": {
+     "l": "helfen",
+     "ru": "помогать",
+     "f": "Präteritum: помогали"
+    },
+    "einander": {
+     "ru": "друг друга"
+    },
+    "bäcker": {
+     "l": "der Bäcker",
+     "ru": "пекарь"
+    },
+    "verteilte": {
+     "l": "verteilen",
+     "ru": "раздавать",
+     "f": "Präteritum: раздавал"
+    },
+    "mittwochmorgen": {
+     "l": "der Mittwochmorgen",
+     "ru": "утро среды",
+     "f": "am Mittwochmorgen — в среду утром"
+    },
+    "kostenlos": {
+     "ru": "бесплатный"
+    },
+    "brot": {
+     "l": "das Brot",
+     "ru": "хлеб"
+    },
+    "jahren": {
+     "l": "das Jahr",
+     "ru": "год",
+     "f": "vor fünf Jahren — пять лет назад; seit zwanzig Jahren — двадцать лет"
+    },
+    "erlebt": {
+     "l": "erleben",
+     "ru": "пережить, испытать",
+     "f": "habe erlebt — видела, пережила"
+    },
+    "sagte": {
+     "l": "sagen",
+     "ru": "говорить",
+     "f": "Präteritum: сказал(а)"
+    },
+    "rentnerin": {
+     "l": "die Rentnerin",
+     "ru": "пенсионерка"
+    },
+    "sank": {
+     "l": "sinken",
+     "ru": "падать, снижаться",
+     "f": "Präteritum: упал"
+    },
+    "wasserstand": {
+     "l": "der Wasserstand",
+     "ru": "уровень воды"
+    },
+    "langsam": {
+     "ru": "медленно"
+    },
+    "beginnen": {
+     "ru": "начинаться, начинать"
+    },
+    "aufräumarbeiten": {
+     "l": "die Aufräumarbeiten",
+     "ru": "работы по уборке (мн. ч.)"
+    },
+    "wohl": {
+     "ru": "вероятно"
+    },
+    "mehrere": {
+     "ru": "несколько"
+    },
+    "dauern": {
+     "ru": "длиться"
+    },
+    "werden": {
+     "ru": "становиться"
+    }
+   }
+  },
+  {
+   "id": "text/b1-07-melitta",
+   "title": "Как изобрели кофейный фильтр",
+   "titleDe": "Die Erfindung des Kaffeefilters",
+   "emoji": "☕",
+   "after": "b1/60-wissenschaft",
+   "paragraphs": [
+    [
+     {
+      "de": "Melitta Bentz war eine Hausfrau aus Dresden, die jeden Tag Kaffee für ihre Familie kochte.",
+      "ru": "Мелитта Бенц была домохозяйкой из Дрездена, которая каждый день варила кофе для своей семьи."
+     },
+     {
+      "de": "Damals wurde der Kaffee direkt im Wasser gekocht, und im Getränk blieb immer bitterer Kaffeesatz.",
+      "ru": "Тогда кофе варили прямо в воде, и в напитке всегда оставалась горькая гуща."
+     }
+    ],
+    [
+     {
+      "de": "Im Jahr neunzehnhundertacht hatte sie eine Idee.",
+      "ru": "В 1908 году ей пришла в голову идея."
+     },
+     {
+      "de": "Sie nahm ein Blatt Löschpapier aus dem Schulheft ihres Sohnes und machte mit einem Nagel Löcher in einen alten Topf.",
+      "ru": "Она взяла лист промокательной бумаги из школьной тетради сына и гвоздём проделала дырки в старой кастрюле."
+     },
+     {
+      "de": "Um sauberen Kaffee zu bekommen, legte sie das Papier hinein und goss das heiße Wasser darüber.",
+      "ru": "Чтобы получить чистый кофе, она положила туда бумагу и залила её горячей водой."
+     }
+    ],
+    [
+     {
+      "de": "Das Ergebnis war ein klarer Kaffee ohne Reste.",
+      "ru": "В результате получился прозрачный кофе без осадка."
+     },
+     {
+      "de": "Damit auch andere Familien davon profitieren konnten, ließ sie ihre Erfindung patentieren.",
+      "ru": "Чтобы и другие семьи могли этим пользоваться, она запатентовала своё изобретение."
+     }
+    ],
+    [
+     {
+      "de": "Mit nur zweiundsiebzig Pfennig gründete sie eine kleine Firma in ihrer Wohnung.",
+      "ru": "Всего с семьюдесятью двумя пфеннигами она основала маленькую фирму у себя в квартире."
+     },
+     {
+      "de": "Heute ist Melitta ein großes Unternehmen, und Kaffeefilter gibt es auf der ganzen Welt.",
+      "ru": "Сегодня «Мелитта» — большая компания, а кофейные фильтры есть по всему миру."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Какая проблема была с кофе раньше?",
+     "opts": [
+      "В нём оставалась горькая гуща",
+      "Он был слишком дорогим",
+      "Он быстро остывал"
+     ]
+    },
+    {
+     "q": "Откуда Мелитта взяла бумагу?",
+     "opts": [
+      "Из школьной тетради сына",
+      "Из газеты",
+      "Купила в магазине"
+     ]
+    },
+    {
+     "q": "Зачем она запатентовала изобретение?",
+     "opts": [
+      "Чтобы им могли пользоваться и другие семьи",
+      "Чтобы продать его за границу",
+      "Чтобы получить премию"
+     ]
+    }
+   ],
+   "gloss": {
+    "melitta": {
+     "ru": "Мелитта (имя)"
+    },
+    "bentz": {
+     "ru": "Бенц (фамилия)"
+    },
+    "hausfrau": {
+     "l": "die Hausfrau",
+     "ru": "домохозяйка"
+    },
+    "dresden": {
+     "ru": "Дрезден (город)"
+    },
+    "kochte": {
+     "l": "kochen",
+     "ru": "варить",
+     "f": "Präteritum: варила"
+    },
+    "wurde": {
+     "l": "werden",
+     "ru": "становиться; (пассив) был …-н",
+     "f": "wurde gekocht — варили; wurde gefunden — нашли"
+    },
+    "gekocht": {
+     "l": "kochen",
+     "ru": "варить",
+     "f": "wurde gekocht — варили"
+    },
+    "getränk": {
+     "l": "das Getränk",
+     "ru": "напиток"
+    },
+    "blieb": {
+     "l": "bleiben",
+     "ru": "оставаться",
+     "f": "Präteritum: оставалась"
+    },
+    "bitterer": {
+     "l": "bitter",
+     "ru": "горький",
+     "f": "bitterer Kaffeesatz — горькая гуща"
+    },
+    "kaffeesatz": {
+     "l": "der Kaffeesatz",
+     "ru": "кофейная гуща"
+    },
+    "neunzehnhundertacht": {
+     "ru": "тысяча девятьсот восьмой (1908)"
+    },
+    "idee": {
+     "l": "die Idee",
+     "ru": "идея"
+    },
+    "nahm": {
+     "l": "nehmen",
+     "ru": "брать",
+     "f": "Präteritum: взяла"
+    },
+    "blatt": {
+     "l": "das Blatt",
+     "ru": "лист"
+    },
+    "löschpapier": {
+     "l": "das Löschpapier",
+     "ru": "промокательная бумага"
+    },
+    "schulheft": {
+     "l": "das Schulheft",
+     "ru": "школьная тетрадь"
+    },
+    "ihres": {
+     "l": "ihr",
+     "ru": "её",
+     "f": "ihres Sohnes — её сына (Genitiv)"
+    },
+    "sohnes": {
+     "l": "der Sohn",
+     "ru": "сын",
+     "f": "ihres Sohnes — её сына (Genitiv)"
+    },
+    "machte": {
+     "l": "machen",
+     "ru": "делать",
+     "f": "Präteritum: проделала"
+    },
+    "nagel": {
+     "l": "der Nagel",
+     "ru": "гвоздь"
+    },
+    "löcher": {
+     "l": "das Loch",
+     "ru": "дырка",
+     "f": "Löcher — мн. ч."
+    },
+    "alten": {
+     "l": "alt",
+     "ru": "старый",
+     "f": "einen alten Topf — старую кастрюлю"
+    },
+    "topf": {
+     "l": "der Topf",
+     "ru": "кастрюля"
+    },
+    "sauberen": {
+     "l": "sauber",
+     "ru": "чистый",
+     "f": "sauberen Kaffee — чистый кофе"
+    },
+    "legte": {
+     "l": "legen",
+     "ru": "класть",
+     "f": "Präteritum: положила"
+    },
+    "papier": {
+     "l": "das Papier",
+     "ru": "бумага"
+    },
+    "hinein": {
+     "ru": "внутрь, туда"
+    },
+    "goss": {
+     "l": "gießen",
+     "ru": "лить",
+     "f": "Präteritum: залила"
+    },
+    "ergebnis": {
+     "l": "das Ergebnis",
+     "ru": "результат"
+    },
+    "klarer": {
+     "l": "klar",
+     "ru": "прозрачный, ясный",
+     "f": "ein klarer Kaffee — прозрачный кофе"
+    },
+    "reste": {
+     "l": "der Rest",
+     "ru": "остаток",
+     "f": "Reste — остатки, осадок"
+    },
+    "damit": {
+     "ru": "чтобы; этим"
+    },
+    "andere": {
+     "l": "ander-",
+     "ru": "другой"
+    },
+    "familien": {
+     "l": "die Familie",
+     "ru": "семья",
+     "f": "мн. ч."
+    },
+    "davon": {
+     "ru": "от этого; Das hängt davon ab. — Это зависит (от варианта)."
+    },
+    "profitieren": {
+     "ru": "извлекать пользу"
+    },
+    "konnten": {
+     "l": "können",
+     "ru": "мочь",
+     "f": "Präteritum: могли"
+    },
+    "ließ": {
+     "l": "lassen",
+     "ru": "позволять; велеть (сделать)",
+     "f": "ließ patentieren — запатентовала"
+    },
+    "erfindung": {
+     "l": "die Erfindung",
+     "ru": "изобретение"
+    },
+    "patentieren": {
+     "ru": "патентовать"
+    },
+    "zweiundsiebzig": {
+     "ru": "семьдесят два"
+    },
+    "pfennig": {
+     "l": "der Pfennig",
+     "ru": "пфенниг (старая монета)"
+    },
+    "gründete": {
+     "l": "gründen",
+     "ru": "основывать",
+     "f": "Präteritum: основала"
+    },
+    "unternehmen": {
+     "l": "das Unternehmen",
+     "ru": "предприятие, компания"
+    },
+    "kaffeefilter": {
+     "l": "der Kaffeefilter",
+     "ru": "кофейный фильтр"
+    }
+   }
+  },
+  {
+   "id": "text/b1-08-portraet",
+   "title": "Портрет незнакомки",
+   "titleDe": "Das Porträt einer Unbekannten",
+   "emoji": "🖼️",
+   "after": "b1/61-kunst",
+   "paragraphs": [
+    [
+     {
+      "de": "Im Museum meiner Stadt hängt ein kleines Bild, das ich besonders mag.",
+      "ru": "В музее моего города висит небольшая картина, которую я особенно люблю."
+     },
+     {
+      "de": "Es zeigt das Gesicht einer jungen Frau mit einem roten Tuch.",
+      "ru": "На ней изображено лицо молодой женщины в красном платке."
+     }
+    ],
+    [
+     {
+      "de": "Der Name des Malers ist unbekannt.",
+      "ru": "Имя художника неизвестно."
+     },
+     {
+      "de": "Auch über die Geschichte des Bildes weiß man wenig: Es wurde vor hundert Jahren auf einem Dachboden gefunden.",
+      "ru": "Об истории картины тоже мало что известно: её нашли сто лет назад на чердаке."
+     }
+    ],
+    [
+     {
+      "de": "Das Besondere des Porträts sind die Augen der Frau.",
+      "ru": "Особенность портрета — глаза женщины."
+     },
+     {
+      "de": "Egal, wo man im Raum steht, sie scheinen einen immer anzusehen.",
+      "ru": "Где бы ты ни стоял в зале, кажется, что они всегда на тебя смотрят."
+     },
+     {
+      "de": "Die Besucher des Museums bleiben oft lange vor dem Bild stehen.",
+      "ru": "Посетители музея часто подолгу стоят перед картиной."
+     }
+    ],
+    [
+     {
+      "de": "Ich frage mich manchmal, wer diese Frau war und woran sie gedacht hat.",
+      "ru": "Иногда я задаюсь вопросом, кем была эта женщина и о чём она думала."
+     },
+     {
+      "de": "Vielleicht ist gerade das Geheimnis des Bildes der Grund für seinen Erfolg.",
+      "ru": "Может быть, именно тайна картины — причина её успеха."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Что изображено на картине?",
+     "opts": [
+      "Лицо молодой женщины в красном платке",
+      "Пейзаж",
+      "Старый чердак"
+     ]
+    },
+    {
+     "q": "Что известно о художнике?",
+     "opts": [
+      "Ничего, его имя неизвестно",
+      "Он жил в этом городе",
+      "Он был знаменит"
+     ]
+    },
+    {
+     "q": "Что особенного в портрете?",
+     "opts": [
+      "Глаза, которые как будто смотрят на тебя",
+      "Размер",
+      "Яркие цвета"
+     ]
+    }
+   ],
+   "gloss": {
+    "museum": {
+     "l": "das Museum",
+     "ru": "музей"
+    },
+    "besonders": {
+     "ru": "особенно"
+    },
+    "zeigt": {
+     "l": "zeigen",
+     "ru": "показывать",
+     "f": "es zeigt — на ней изображено"
+    },
+    "gesicht": {
+     "l": "das Gesicht",
+     "ru": "лицо"
+    },
+    "jungen": {
+     "l": "jung",
+     "ru": "молодой",
+     "f": "einer jungen Frau — молодой женщины"
+    },
+    "roten": {
+     "l": "rot",
+     "ru": "красный",
+     "f": "mit einem roten Tuch — в красном платке"
+    },
+    "tuch": {
+     "l": "das Tuch",
+     "ru": "платок"
+    },
+    "name": {
+     "l": "der Name",
+     "ru": "имя; фамилия"
+    },
+    "des": {
+     "l": "der",
+     "ru": "артикль Genitiv"
+    },
+    "malers": {
+     "l": "der Maler",
+     "ru": "художник",
+     "f": "des Malers — художника (Genitiv)"
+    },
+    "unbekannt": {
+     "ru": "неизвестный"
+    },
+    "geschichte": {
+     "l": "die Geschichte",
+     "ru": "история; рассказ"
+    },
+    "bildes": {
+     "l": "das Bild",
+     "ru": "картина",
+     "f": "des Bildes — картины (Genitiv)"
+    },
+    "weiß": {
+     "l": "wissen",
+     "ru": "знать",
+     "f": "ich weiß — я знаю; weiß man — известно"
+    },
+    "wurde": {
+     "l": "werden",
+     "ru": "становиться; (пассив) был …-н",
+     "f": "wurde gekocht — варили; wurde gefunden — нашли"
+    },
+    "hundert": {
+     "ru": "сто"
+    },
+    "jahren": {
+     "l": "das Jahr",
+     "ru": "год",
+     "f": "vor fünf Jahren — пять лет назад; seit zwanzig Jahren — двадцать лет"
+    },
+    "dachboden": {
+     "l": "der Dachboden",
+     "ru": "чердак"
+    },
+    "besondere": {
+     "l": "besonders",
+     "ru": "особый",
+     "f": "das Besondere — особенность"
+    },
+    "porträts": {
+     "l": "das Porträt",
+     "ru": "портрет",
+     "f": "des Porträts — портрета (Genitiv)"
+    },
+    "augen": {
+     "l": "das Auge",
+     "ru": "глаз",
+     "f": "Augen — мн. ч."
+    },
+    "egal": {
+     "ru": "всё равно; egal, wo — неважно где"
+    },
+    "raum": {
+     "l": "der Raum",
+     "ru": "помещение, зал"
+    },
+    "scheinen": {
+     "l": "scheinen",
+     "ru": "казаться",
+     "f": "sie scheinen — кажется, что они"
+    },
+    "anzusehen": {
+     "l": "ansehen",
+     "ru": "смотреть (на кого-то)",
+     "f": "einen anzusehen — смотреть на тебя"
+    },
+    "besucher": {
+     "l": "der Besucher",
+     "ru": "посетитель",
+     "f": "мн. ч. тоже Besucher"
+    },
+    "museums": {
+     "l": "das Museum",
+     "ru": "музей",
+     "f": "des Museums — музея (Genitiv)"
+    },
+    "stehen": {
+     "ru": "стоять"
+    },
+    "wer": {
+     "ru": "кто"
+    },
+    "diese": {
+     "l": "dieser",
+     "ru": "этот, эти"
+    },
+    "woran": {
+     "ru": "о чём (woran denken — думать о чём)"
+    },
+    "gedacht": {
+     "l": "denken",
+     "ru": "думать",
+     "f": "hat gedacht — думала; habe gedacht — думал"
+    },
+    "gerade": {
+     "ru": "только что"
+    },
+    "geheimnis": {
+     "l": "das Geheimnis",
+     "ru": "тайна"
+    },
+    "grund": {
+     "l": "der Grund",
+     "ru": "причина"
+    },
+    "erfolg": {
+     "l": "der Erfolg",
+     "ru": "успех"
+    }
+   }
+  },
+  {
    "id": "text/b1-03-pannenreise",
    "title": "Поездка, где всё пошло не так",
    "titleDe": "Alles ging schief",
@@ -757,6 +1778,672 @@
    }
   },
   {
+   "id": "text/b1-09-bruecke",
+   "title": "Новый мост",
+   "titleDe": "Die neue Brücke",
+   "emoji": "🌉",
+   "after": "b1/64-stadtleben",
+   "paragraphs": [
+    [
+     {
+      "de": "Jahrelang gab es in unserer Stadt nur eine Brücke über den Fluss.",
+      "ru": "Много лет в нашем городе был только один мост через реку."
+     },
+     {
+      "de": "Jeden Morgen standen Autos und Busse dort im Stau.",
+      "ru": "Каждое утро машины и автобусы стояли там в пробке."
+     }
+    ],
+    [
+     {
+      "de": "Vor fünf Jahren ist dann beschlossen worden, eine zweite Brücke zu bauen – nur für Fahrräder und Fußgänger.",
+      "ru": "Пять лет назад было решено построить второй мост — только для велосипедов и пешеходов."
+     },
+     {
+      "de": "Viele Bürger waren dagegen, weil das Projekt sehr teuer war.",
+      "ru": "Многие жители были против, потому что проект был очень дорогим."
+     }
+    ],
+    [
+     {
+      "de": "Die Brücke ist in zwei Jahren gebaut worden und im letzten Sommer eröffnet worden.",
+      "ru": "Мост строили два года, а открыли его прошлым летом."
+     },
+     {
+      "de": "Seitdem hat sich viel verändert.",
+      "ru": "С тех пор многое изменилось."
+     },
+     {
+      "de": "Viel mehr Menschen fahren mit dem Fahrrad zur Arbeit, und am Wochenende treffen sich Familien auf der Brücke.",
+      "ru": "Гораздо больше людей ездят на работу на велосипеде, а по выходным на мосту встречаются семьи."
+     }
+    ],
+    [
+     {
+      "de": "Sogar die Kritiker sind inzwischen zufrieden.",
+      "ru": "Даже критики теперь довольны."
+     },
+     {
+      "de": "Die Brücke ist sogar zu einem neuen Symbol der Stadt geworden.",
+      "ru": "Мост даже стал новым символом города."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Для кого построили новый мост?",
+     "opts": [
+      "Для велосипедистов и пешеходов",
+      "Для машин",
+      "Для поездов"
+     ]
+    },
+    {
+     "q": "Почему многие были против?",
+     "opts": [
+      "Проект был очень дорогим",
+      "Мост был некрасивым",
+      "Он мешал кораблям"
+     ]
+    },
+    {
+     "q": "Что изменилось после открытия?",
+     "opts": [
+      "Больше людей ездят на велосипеде",
+      "Пробки стали больше",
+      "Закрыли старый мост"
+     ]
+    }
+   ],
+   "gloss": {
+    "jahrelang": {
+     "ru": "годами"
+    },
+    "gab": {
+     "l": "geben",
+     "ru": "давать",
+     "f": "es gab — был, имелся (Präteritum)"
+    },
+    "unserer": {
+     "l": "unser",
+     "ru": "наш",
+     "f": "in unserer Stadt — в нашем городе"
+    },
+    "brücke": {
+     "l": "die Brücke",
+     "ru": "мост"
+    },
+    "fluss": {
+     "l": "der Fluss",
+     "ru": "река"
+    },
+    "standen": {
+     "l": "stehen",
+     "ru": "стоять",
+     "f": "Präteritum: стояли"
+    },
+    "autos": {
+     "l": "das Auto",
+     "ru": "машина",
+     "f": "Autos — мн. ч."
+    },
+    "busse": {
+     "l": "der Bus",
+     "ru": "автобус",
+     "f": "мн. ч."
+    },
+    "stau": {
+     "l": "der Stau",
+     "ru": "пробка"
+    },
+    "jahren": {
+     "l": "das Jahr",
+     "ru": "год",
+     "f": "vor fünf Jahren — пять лет назад; seit zwanzig Jahren — двадцать лет"
+    },
+    "beschlossen": {
+     "l": "beschließen",
+     "ru": "решить",
+     "f": "hat beschlossen — решил"
+    },
+    "worden": {
+     "l": "werden",
+     "ru": "форма werden в пассиве",
+     "f": "ist gebaut worden — был построен"
+    },
+    "zweite": {
+     "l": "zweit-",
+     "ru": "второй",
+     "f": "eine zweite Brücke — второй мост"
+    },
+    "bauen": {
+     "ru": "строить"
+    },
+    "fahrräder": {
+     "l": "das Fahrrad",
+     "ru": "велосипед",
+     "f": "Fahrräder — мн. ч."
+    },
+    "fußgänger": {
+     "l": "der Fußgänger",
+     "ru": "пешеход",
+     "f": "мн. ч. тоже Fußgänger"
+    },
+    "bürger": {
+     "l": "der Bürger",
+     "ru": "гражданин, житель",
+     "f": "Bürger — мн. ч."
+    },
+    "dagegen": {
+     "ru": "против (этого)"
+    },
+    "projekt": {
+     "l": "das Projekt",
+     "ru": "проект"
+    },
+    "teuer": {
+     "ru": "дорогой"
+    },
+    "gebaut": {
+     "l": "bauen",
+     "ru": "строить",
+     "f": "ist gebaut worden — был построен"
+    },
+    "sommer": {
+     "l": "der Sommer",
+     "ru": "лето"
+    },
+    "eröffnet": {
+     "l": "eröffnen",
+     "ru": "открывать (торжественно)",
+     "f": "ist eröffnet worden — был открыт"
+    },
+    "seitdem": {
+     "ru": "с тех пор"
+    },
+    "verändert": {
+     "l": "verändern",
+     "ru": "изменять(ся)",
+     "f": "hat sich verändert — изменилось; verändert sich — меняется"
+    },
+    "mehr": {
+     "ru": "больше"
+    },
+    "treffen": {
+     "l": "sich treffen",
+     "ru": "встречаться"
+    },
+    "familien": {
+     "l": "die Familie",
+     "ru": "семья",
+     "f": "мн. ч."
+    },
+    "kritiker": {
+     "l": "der Kritiker",
+     "ru": "критик",
+     "f": "мн. ч. тоже Kritiker"
+    },
+    "inzwischen": {
+     "ru": "тем временем, теперь уже"
+    },
+    "symbol": {
+     "l": "das Symbol",
+     "ru": "символ"
+    },
+    "geworden": {
+     "l": "werden",
+     "ru": "становиться",
+     "f": "ist geworden — стал"
+    }
+   }
+  },
+  {
+   "id": "text/b1-10-spaetzle",
+   "title": "Швабская кухня",
+   "titleDe": "Schwäbische Küche",
+   "emoji": "🍝",
+   "after": "b1/68-kueche",
+   "paragraphs": [
+    [
+     {
+      "de": "Wer nach Stuttgart kommt, sollte unbedingt schwäbisches Essen probieren.",
+      "ru": "Тот, кто приезжает в Штутгарт, обязательно должен попробовать швабскую кухню."
+     },
+     {
+      "de": "Die bekannteste Spezialität sind Spätzle: weiche Nudeln aus Mehl, Eiern, Wasser und etwas Salz.",
+      "ru": "Самое известное блюдо — шпецле: мягкая лапша из муки, яиц, воды и щепотки соли."
+     }
+    ],
+    [
+     {
+      "de": "Am liebsten isst man sie als Käsespätzle mit geschmolzenem Käse und gebratenen Zwiebeln.",
+      "ru": "Больше всего их любят есть в виде кезешпецле — с расплавленным сыром и жареным луком."
+     },
+     {
+      "de": "Dazu passt frischer grüner Salat.",
+      "ru": "К ним хорошо подходит свежий зелёный салат."
+     }
+    ],
+    [
+     {
+      "de": "Eine andere Spezialität sind Maultaschen.",
+      "ru": "Ещё одно фирменное блюдо — маульташен."
+     },
+     {
+      "de": "Das sind große Teigtaschen mit einer Füllung aus Fleisch, Spinat und Brot.",
+      "ru": "Это большие пельмени из теста с начинкой из мяса, шпината и хлеба."
+     },
+     {
+      "de": "Man isst sie in heißer Brühe oder in der Pfanne gebraten mit Ei.",
+      "ru": "Их едят в горячем бульоне или обжаренными на сковороде с яйцом."
+     }
+    ],
+    [
+     {
+      "de": "Nach einem schweren Essen trinken die Schwaben gern ein Glas trockenen Wein aus der Region.",
+      "ru": "После сытной еды швабы любят выпить бокал сухого местного вина."
+     },
+     {
+      "de": "Guten Appetit – oder wie man hier sagt: „An Guadn!“",
+      "ru": "Приятного аппетита — или, как здесь говорят: «Ан гуадн!»"
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Из чего делают шпецле?",
+     "opts": [
+      "Из муки, яиц, воды и соли",
+      "Из картофеля",
+      "Из риса"
+     ]
+    },
+    {
+     "q": "Что внутри маульташен?",
+     "opts": [
+      "Мясо, шпинат и хлеб",
+      "Сыр и лук",
+      "Яблоки"
+     ]
+    },
+    {
+     "q": "Что швабы пьют после еды?",
+     "opts": [
+      "Сухое местное вино",
+      "Пиво",
+      "Кофе"
+     ]
+    }
+   ],
+   "gloss": {
+    "wer": {
+     "ru": "кто"
+    },
+    "stuttgart": {
+     "ru": "Штутгарт (город)"
+    },
+    "sollte": {
+     "ru": "следовало бы"
+    },
+    "schwäbisches": {
+     "l": "schwäbisch",
+     "ru": "швабский"
+    },
+    "probieren": {
+     "ru": "пробовать"
+    },
+    "bekannteste": {
+     "l": "bekannt",
+     "ru": "известный",
+     "f": "die bekannteste — самая известная"
+    },
+    "spezialität": {
+     "l": "die Spezialität",
+     "ru": "фирменное блюдо"
+    },
+    "spätzle": {
+     "l": "die Spätzle",
+     "ru": "шпецле (швабская лапша)"
+    },
+    "weiche": {
+     "l": "weich",
+     "ru": "мягкий",
+     "f": "weiche Nudeln — мягкая лапша"
+    },
+    "nudeln": {
+     "l": "die Nudeln",
+     "ru": "лапша (мн. ч.)"
+    },
+    "mehl": {
+     "l": "das Mehl",
+     "ru": "мука"
+    },
+    "eiern": {
+     "l": "das Ei",
+     "ru": "яйцо",
+     "f": "aus Eiern — из яиц"
+    },
+    "salz": {
+     "l": "das Salz",
+     "ru": "соль"
+    },
+    "käsespätzle": {
+     "l": "die Käsespätzle",
+     "ru": "шпецле с сыром"
+    },
+    "geschmolzenem": {
+     "l": "schmelzen",
+     "ru": "плавиться",
+     "f": "mit geschmolzenem Käse — с расплавленным сыром"
+    },
+    "gebratenen": {
+     "l": "braten",
+     "ru": "жарить",
+     "f": "mit gebratenen Zwiebeln — с жареным луком"
+    },
+    "zwiebeln": {
+     "l": "die Zwiebel",
+     "ru": "лук (луковица)",
+     "f": "Zwiebeln — мн. ч."
+    },
+    "dazu": {
+     "ru": "к тому же, к этому"
+    },
+    "frischer": {
+     "l": "frisch",
+     "ru": "свежий",
+     "f": "frischer Salat — свежий салат"
+    },
+    "grüner": {
+     "l": "grün",
+     "ru": "зелёный",
+     "f": "grüner Salat — зелёный салат"
+    },
+    "andere": {
+     "l": "ander-",
+     "ru": "другой"
+    },
+    "maultaschen": {
+     "l": "die Maultasche",
+     "ru": "маульташе (швабские пельмени)",
+     "f": "Maultaschen — мн. ч."
+    },
+    "große": {
+     "l": "groß",
+     "ru": "большой",
+     "f": "eine große Rolle — большую роль"
+    },
+    "teigtaschen": {
+     "l": "die Teigtasche",
+     "ru": "«пирожок» из теста",
+     "f": "Teigtaschen — мн. ч."
+    },
+    "füllung": {
+     "l": "die Füllung",
+     "ru": "начинка"
+    },
+    "fleisch": {
+     "l": "das Fleisch",
+     "ru": "мясо"
+    },
+    "spinat": {
+     "l": "der Spinat",
+     "ru": "шпинат"
+    },
+    "brot": {
+     "l": "das Brot",
+     "ru": "хлеб"
+    },
+    "heißer": {
+     "l": "heiß",
+     "ru": "горячий",
+     "f": "in heißer Brühe — в горячем бульоне"
+    },
+    "brühe": {
+     "l": "die Brühe",
+     "ru": "бульон"
+    },
+    "pfanne": {
+     "l": "die Pfanne",
+     "ru": "сковорода"
+    },
+    "gebraten": {
+     "l": "braten",
+     "ru": "жарить",
+     "f": "in der Pfanne gebraten — обжаренные на сковороде"
+    },
+    "schwaben": {
+     "l": "die Schwaben",
+     "ru": "швабы (жители Швабии)"
+    },
+    "glas": {
+     "l": "das Glas",
+     "ru": "стакан, бокал; стекло"
+    },
+    "trockenen": {
+     "l": "trocken",
+     "ru": "сухой",
+     "f": "trockenen Wein — сухое вино"
+    },
+    "wein": {
+     "l": "der Wein",
+     "ru": "вино"
+    },
+    "region": {
+     "l": "die Region",
+     "ru": "регион"
+    },
+    "appetit": {
+     "l": "der Appetit",
+     "ru": "аппетит",
+     "f": "Guten Appetit! — Приятного аппетита!"
+    },
+    "guadn": {
+     "ru": "по-швабски: An Guadn! — Приятного аппетита!"
+    }
+   }
+  },
+  {
+   "id": "text/b1-11-tafel",
+   "title": "Волонтёр в продуктовом банке",
+   "titleDe": "Ehrenamt bei der Tafel",
+   "emoji": "🍞",
+   "after": "b1/69-ehrenamt",
+   "paragraphs": [
+    [
+     {
+      "de": "Jeden Freitag arbeitet Herr Schulz, ein Rentner aus Bremen, bei der Tafel.",
+      "ru": "Каждую пятницу господин Шульц, пенсионер из Бремена, работает в «Тафель»."
+     },
+     {
+      "de": "Die Tafel sammelt Lebensmittel, die Supermärkte nicht mehr verkaufen können, und gibt sie an arme Menschen weiter.",
+      "ru": "«Тафель» собирает продукты, которые супермаркеты уже не могут продать, и передаёт их бедным людям."
+     }
+    ],
+    [
+     {
+      "de": "Herr Schulz bekommt für seine Arbeit weder Geld noch Geschenke.",
+      "ru": "За свою работу господин Шульц не получает ни денег, ни подарков."
+     },
+     {
+      "de": "Trotzdem sagt er, dass er sowohl viel Freude als auch neue Freunde gefunden hat.",
+      "ru": "Тем не менее он говорит, что нашёл и много радости, и новых друзей."
+     }
+    ],
+    [
+     {
+      "de": "Zu der Tafel kommen sowohl Familien mit Kindern als auch ältere Menschen mit kleiner Rente.",
+      "ru": "В «Тафель» приходят как семьи с детьми, так и пожилые люди с маленькой пенсией."
+     },
+     {
+      "de": "Manche schämen sich am Anfang, aber das Team begrüßt jeden freundlich.",
+      "ru": "Некоторым поначалу стыдно, но команда всех приветливо встречает."
+     }
+    ],
+    [
+     {
+      "de": "„Entweder man sitzt zu Hause vor dem Fernseher, oder man macht etwas Sinnvolles“, sagt Herr Schulz.",
+      "ru": "«Либо сидишь дома перед телевизором, либо делаешь что-то полезное», — говорит господин Шульц."
+     },
+     {
+      "de": "In Deutschland gibt es heute fast tausend Tafeln, und fast alle Helfer arbeiten ehrenamtlich.",
+      "ru": "Сегодня в Германии почти тысяча «Тафелей», и почти все помощники работают бесплатно."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Что делает «Тафель»?",
+     "opts": [
+      "Передаёт непроданные продукты бедным людям",
+      "Продаёт дешёвые продукты",
+      "Готовит обеды в школах"
+     ]
+    },
+    {
+     "q": "Что господин Шульц получает за работу?",
+     "opts": [
+      "Ни денег, ни подарков",
+      "Небольшую зарплату",
+      "Бесплатные продукты"
+     ]
+    },
+    {
+     "q": "Кто приходит в «Тафель»?",
+     "opts": [
+      "И семьи с детьми, и пожилые люди",
+      "Только студенты",
+      "Только туристы"
+     ]
+    }
+   ],
+   "gloss": {
+    "schulz": {
+     "ru": "Шульц (фамилия)"
+    },
+    "rentner": {
+     "l": "der Rentner",
+     "ru": "пенсионер"
+    },
+    "bremen": {
+     "ru": "Бремен (город)"
+    },
+    "tafel": {
+     "l": "die Tafel",
+     "ru": "«Тафель» (продуктовый банк для бедных)"
+    },
+    "sammelt": {
+     "l": "sammeln",
+     "ru": "собирать",
+     "f": "sammelt — собирает"
+    },
+    "lebensmittel": {
+     "l": "die Lebensmittel",
+     "ru": "продукты (мн. ч.)"
+    },
+    "supermärkte": {
+     "l": "der Supermarkt",
+     "ru": "супермаркет",
+     "f": "Supermärkte — мн. ч."
+    },
+    "mehr": {
+     "ru": "больше"
+    },
+    "verkaufen": {
+     "ru": "продавать"
+    },
+    "arme": {
+     "l": "arm",
+     "ru": "бедный",
+     "f": "arme Menschen — бедные люди"
+    },
+    "weiter": {
+     "ru": "дальше, по-прежнему"
+    },
+    "bekommt": {
+     "l": "bekommen",
+     "ru": "получать",
+     "f": "получает"
+    },
+    "weder": {
+     "ru": "ни (weder … noch — ни … ни)"
+    },
+    "geschenke": {
+     "l": "das Geschenk",
+     "ru": "подарок",
+     "f": "мн. ч."
+    },
+    "sowohl": {
+     "ru": "как … так и",
+     "f": "sowohl … als auch — и … и"
+    },
+    "freude": {
+     "l": "die Freude",
+     "ru": "радость"
+    },
+    "familien": {
+     "l": "die Familie",
+     "ru": "семья",
+     "f": "мн. ч."
+    },
+    "kindern": {
+     "l": "das Kind",
+     "ru": "ребёнок",
+     "f": "mit Kindern — с детьми"
+    },
+    "ältere": {
+     "l": "alt",
+     "ru": "старый",
+     "f": "ältere Menschen — пожилые люди"
+    },
+    "manche": {
+     "l": "mancher",
+     "ru": "некоторые"
+    },
+    "schämen": {
+     "l": "sich schämen",
+     "ru": "стыдиться"
+    },
+    "begrüßt": {
+     "l": "begrüßen",
+     "ru": "приветствовать",
+     "f": "begrüßt — встречает"
+    },
+    "entweder": {
+     "ru": "либо (entweder … oder)"
+    },
+    "sitzt": {
+     "l": "sitzen",
+     "ru": "сидеть",
+     "f": "man sitzt — сидишь"
+    },
+    "sinnvolles": {
+     "l": "sinnvoll",
+     "ru": "осмысленный, полезный",
+     "f": "etwas Sinnvolles — что-то полезное"
+    },
+    "fast": {
+     "ru": "почти"
+    },
+    "tausend": {
+     "ru": "тысяча"
+    },
+    "tafeln": {
+     "l": "die Tafel",
+     "ru": "«Тафель» (продуктовый банк)",
+     "f": "Tafeln — мн. ч."
+    },
+    "helfer": {
+     "l": "der Helfer",
+     "ru": "помощник",
+     "f": "мн. ч. тоже Helfer"
+    },
+    "ehrenamtlich": {
+     "ru": "на общественных началах"
+    }
+   }
+  },
+  {
    "id": "text/b1-04-olga",
    "title": "Новая жизнь Ольги",
    "titleDe": "Olgas neues Leben",
@@ -988,6 +2675,257 @@
     "zweifel": {
      "l": "der Zweifel",
      "ru": "сомнение"
+    }
+   }
+  },
+  {
+   "id": "text/b1-12-glueck",
+   "title": "Чем больше, тем счастливее?",
+   "titleDe": "Je mehr, desto glücklicher?",
+   "emoji": "😊",
+   "after": "b1/73-psychologie",
+   "paragraphs": [
+    [
+     {
+      "de": "Viele Menschen glauben: Je mehr Geld man hat, desto glücklicher ist man.",
+      "ru": "Многие думают: чем больше у тебя денег, тем ты счастливее."
+     },
+     {
+      "de": "Psychologen haben herausgefunden, dass das nur zum Teil stimmt.",
+      "ru": "Психологи выяснили, что это верно лишь отчасти."
+     }
+    ],
+    [
+     {
+      "de": "Wer sehr wenig Geld hat, wird tatsächlich glücklicher, wenn er mehr verdient.",
+      "ru": "Тот, у кого денег очень мало, действительно становится счастливее, когда начинает больше зарабатывать."
+     },
+     {
+      "de": "Aber ab einem bestimmten Einkommen verändert sich das Glück kaum noch.",
+      "ru": "Но начиная с определённого дохода счастье почти не меняется."
+     }
+    ],
+    [
+     {
+      "de": "Viel wichtiger sind gute Beziehungen.",
+      "ru": "Гораздо важнее хорошие отношения."
+     },
+     {
+      "de": "Je mehr Zeit man mit Freunden und Familie verbringt, desto zufriedener ist man meistens.",
+      "ru": "Чем больше времени проводишь с друзьями и семьёй, тем ты обычно довольнее."
+     },
+     {
+      "de": "Auch Bewegung, Schlaf und eine sinnvolle Arbeit spielen eine große Rolle.",
+      "ru": "Движение, сон и осмысленная работа тоже играют большую роль."
+     }
+    ],
+    [
+     {
+      "de": "Interessant ist außerdem: Wer sein Geld für Erlebnisse ausgibt, zum Beispiel für eine Reise, ist länger glücklich als jemand, der Dinge kauft.",
+      "ru": "Интересно и вот что: тот, кто тратит деньги на впечатления, например на путешествие, остаётся счастливым дольше, чем тот, кто покупает вещи."
+     },
+     {
+      "de": "Je öfter man sich an schöne Momente erinnert, desto länger hält das gute Gefühl.",
+      "ru": "Чем чаще вспоминаешь хорошие моменты, тем дольше держится хорошее чувство."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Что выяснили психологи о деньгах?",
+     "opts": [
+      "Это верно лишь отчасти",
+      "Деньги не важны вообще",
+      "Чем больше денег, тем всегда счастливее"
+     ]
+    },
+    {
+     "q": "Что гораздо важнее денег?",
+     "opts": [
+      "Хорошие отношения",
+      "Большая квартира",
+      "Дорогая машина"
+     ]
+    },
+    {
+     "q": "На что лучше тратить деньги?",
+     "opts": [
+      "На впечатления, например путешествия",
+      "На одежду",
+      "На технику"
+     ]
+    }
+   ],
+   "gloss": {
+    "glauben": {
+     "ru": "верить; думать, считать"
+    },
+    "je": {
+     "ru": "когда-либо; чем (je … desto)"
+    },
+    "mehr": {
+     "ru": "больше"
+    },
+    "desto": {
+     "ru": "тем (je … desto — чем … тем)"
+    },
+    "glücklicher": {
+     "l": "glücklich",
+     "ru": "счастливый",
+     "f": "glücklicher — счастливее"
+    },
+    "psychologen": {
+     "l": "der Psychologe",
+     "ru": "психолог",
+     "f": "Psychologen — мн. ч."
+    },
+    "herausgefunden": {
+     "l": "herausfinden",
+     "ru": "выяснить",
+     "f": "haben herausgefunden — выяснили"
+    },
+    "teil": {
+     "l": "der Teil",
+     "ru": "часть",
+     "f": "zum Teil — отчасти"
+    },
+    "wer": {
+     "ru": "кто"
+    },
+    "wird": {
+     "l": "werden",
+     "ru": "становиться; (пассив, будущее время)",
+     "f": "wird nicht gebohrt — не сверлят"
+    },
+    "tatsächlich": {
+     "ru": "действительно"
+    },
+    "verdient": {
+     "l": "verdienen",
+     "ru": "зарабатывать",
+     "f": "verdient — зарабатывает"
+    },
+    "bestimmten": {
+     "l": "bestimmt",
+     "ru": "определённый",
+     "f": "ab einem bestimmten Einkommen — начиная с определённого дохода"
+    },
+    "einkommen": {
+     "l": "das Einkommen",
+     "ru": "доход"
+    },
+    "verändert": {
+     "l": "verändern",
+     "ru": "изменять(ся)",
+     "f": "hat sich verändert — изменилось; verändert sich — меняется"
+    },
+    "glück": {
+     "l": "das Glück",
+     "ru": "счастье; удача"
+    },
+    "kaum": {
+     "ru": "едва, почти не"
+    },
+    "wichtiger": {
+     "l": "wichtig",
+     "ru": "важный",
+     "f": "wichtiger — важнее"
+    },
+    "beziehungen": {
+     "l": "die Beziehung",
+     "ru": "отношения",
+     "f": "Beziehungen — мн. ч."
+    },
+    "zeit": {
+     "l": "die Zeit",
+     "ru": "время"
+    },
+    "verbringt": {
+     "l": "verbringen",
+     "ru": "проводить (время)",
+     "f": "проводит"
+    },
+    "zufriedener": {
+     "l": "zufrieden",
+     "ru": "довольный",
+     "f": "zufriedener — довольнее"
+    },
+    "meistens": {
+     "ru": "обычно, чаще всего"
+    },
+    "bewegung": {
+     "l": "die Bewegung",
+     "ru": "движение"
+    },
+    "schlaf": {
+     "l": "der Schlaf",
+     "ru": "сон"
+    },
+    "sinnvolle": {
+     "l": "sinnvoll",
+     "ru": "осмысленный",
+     "f": "eine sinnvolle Arbeit — осмысленная работа"
+    },
+    "große": {
+     "l": "groß",
+     "ru": "большой",
+     "f": "eine große Rolle — большую роль"
+    },
+    "rolle": {
+     "l": "die Rolle",
+     "ru": "роль"
+    },
+    "interessant": {
+     "ru": "интересный"
+    },
+    "außerdem": {
+     "ru": "кроме того"
+    },
+    "erlebnisse": {
+     "l": "das Erlebnis",
+     "ru": "впечатление, переживание",
+     "f": "Erlebnisse — мн. ч."
+    },
+    "ausgibt": {
+     "l": "ausgeben",
+     "ru": "тратить",
+     "f": "wer ausgibt — кто тратит"
+    },
+    "beispiel": {
+     "l": "das Beispiel",
+     "ru": "пример"
+    },
+    "länger": {
+     "l": "lang",
+     "ru": "долгий",
+     "f": "länger — дольше"
+    },
+    "jemand": {
+     "ru": "кто-то"
+    },
+    "dinge": {
+     "l": "das Ding",
+     "ru": "вещь",
+     "f": "Dinge — мн. ч."
+    },
+    "momente": {
+     "l": "der Moment",
+     "ru": "момент",
+     "f": "Momente — мн. ч."
+    },
+    "erinnert": {
+     "l": "sich erinnern an",
+     "ru": "вспоминать",
+     "f": "man erinnert sich — вспоминаешь"
+    },
+    "hält": {
+     "l": "halten",
+     "ru": "держать(ся)",
+     "f": "hält das Gefühl — держится чувство"
+    },
+    "gefühl": {
+     "l": "das Gefühl",
+     "ru": "чувство"
     }
    }
   }

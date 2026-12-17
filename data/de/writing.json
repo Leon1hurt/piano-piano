@@ -703,6 +703,419 @@
       ]
     },
     {
+      "id": "write/b1-05-traumberuf",
+      "level": "B1",
+      "after": "b1/55-beruf",
+      "emoji": "💼",
+      "title": "Работа мечты",
+      "task": "Опиши свою работу мечты для блога о карьере (8–10 предложений). Используй относительные придаточные: der, die, das.",
+      "plan": [
+        "Кем ты хочешь работать",
+        "Что делает человек, который работает на этой должности",
+        "Какая фирма или место тебе подходит",
+        "Почему это твоя мечта"
+      ],
+      "phrases": [
+        {
+          "de": "Mein Traumberuf ist …, weil …",
+          "ru": "Работа моей мечты — …, потому что…"
+        },
+        {
+          "de": "Ich möchte in einer Firma arbeiten, die …",
+          "ru": "Я хочу работать в фирме, которая…"
+        },
+        {
+          "de": "Ein Arzt ist jemand, der …",
+          "ru": "Врач — это тот, кто…"
+        },
+        {
+          "de": "Das Wichtigste für mich ist …",
+          "ru": "Самое важное для меня — …"
+        }
+      ],
+      "words": [
+        90,
+        160
+      ],
+      "check": [
+        {
+          "label": "Работа: Beruf, arbeiten…",
+          "any": [
+            "beruf",
+            "arbeiten",
+            "arbeite",
+            "stelle",
+            "job",
+            "firma"
+          ]
+        },
+        {
+          "label": "Относительное придаточное: der/die/das + глагол в конце",
+          "any": [
+            "die ich",
+            "der ich",
+            "das ich",
+            "den ich",
+            "dem ich",
+            "die man",
+            "der man",
+            "in der",
+            "bei der",
+            "in dem",
+            "mit dem",
+            "bei dem",
+            "die mir",
+            "der mir",
+            "die viel",
+            "der viel"
+          ]
+        },
+        {
+          "label": "Причина: weil / denn / deshalb",
+          "any": [
+            "weil",
+            "denn",
+            "deshalb",
+            "darum"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b1-06-umwelt",
+      "level": "B1",
+      "after": "b1/56-umwelt",
+      "emoji": "🌍",
+      "title": "Что я делаю для природы",
+      "task": "Напиши для школьной газеты, что ты делаешь для окружающей среды и что будет в будущем (8–10 предложений). Используй Futur I.",
+      "plan": [
+        "Что ты уже делаешь (мусор, транспорт, еда)",
+        "Что тебе трудно",
+        "Что ты будешь делать в будущем",
+        "Каким, по-твоему, будет мир через 20 лет"
+      ],
+      "phrases": [
+        {
+          "de": "Ich trenne den Müll und fahre oft mit dem Fahrrad.",
+          "ru": "Я сортирую мусор и часто езжу на велосипеде."
+        },
+        {
+          "de": "Es fällt mir schwer, auf … zu verzichten.",
+          "ru": "Мне трудно отказаться от…"
+        },
+        {
+          "de": "In Zukunft werde ich weniger fliegen.",
+          "ru": "В будущем я буду меньше летать."
+        },
+        {
+          "de": "In zwanzig Jahren wird es heißer sein.",
+          "ru": "Через двадцать лет будет жарче."
+        }
+      ],
+      "words": [
+        90,
+        160
+      ],
+      "check": [
+        {
+          "label": "Futur I: werde / wird + инфинитив",
+          "any": [
+            "werde",
+            "wird",
+            "werden",
+            "wirst"
+          ]
+        },
+        {
+          "label": "Экология: Müll, Plastik, Klima…",
+          "any": [
+            "mull",
+            "plastik",
+            "klima",
+            "umwelt",
+            "energie",
+            "fahrrad",
+            "recycling"
+          ]
+        },
+        {
+          "label": "Мнение: ich finde / ich glaube, dass…",
+          "any": [
+            "ich finde",
+            "ich glaube",
+            "meiner meinung nach",
+            "ich denke",
+            "dass"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b1-07-gesund",
+      "level": "B1",
+      "after": "b1/62-gesund-leben",
+      "emoji": "🥗",
+      "title": "Мой здоровый образ жизни",
+      "task": "Друг из Германии спрашивает, как ты заботишься о здоровье. Ответь ему письмом (8–10 предложений).",
+      "plan": [
+        "Как ты питаешься",
+        "Занимаешься ли ты спортом",
+        "Сколько ты спишь и как отдыхаешь",
+        "Что ты хочешь изменить"
+      ],
+      "phrases": [
+        {
+          "de": "Ich achte darauf, dass ich viel Gemüse esse.",
+          "ru": "Я слежу за тем, чтобы есть много овощей."
+        },
+        {
+          "de": "Ich gehe zweimal pro Woche ins Fitnessstudio.",
+          "ru": "Я хожу в спортзал два раза в неделю."
+        },
+        {
+          "de": "Ich nehme mir jeden Abend Zeit für mich.",
+          "ru": "Каждый вечер я нахожу время для себя."
+        },
+        {
+          "de": "Ich sollte weniger Zucker essen.",
+          "ru": "Мне стоило бы есть меньше сахара."
+        }
+      ],
+      "words": [
+        90,
+        160
+      ],
+      "check": [
+        {
+          "label": "Обращение: Lieber … / Liebe … / Hallo",
+          "any": [
+            "lieber",
+            "liebe",
+            "hallo",
+            "hi"
+          ]
+        },
+        {
+          "label": "Здоровье: Sport, essen, schlafen…",
+          "any": [
+            "sport",
+            "essen",
+            "esse",
+            "schlafe",
+            "schlafen",
+            "gesund",
+            "obst",
+            "gemuse"
+          ]
+        },
+        {
+          "label": "Возвратный с Dativ: ich nehme mir / ich mache mir…",
+          "any": [
+            "mir",
+            "mich"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b1-08-nachbarn",
+      "level": "B1",
+      "after": "b1/66-nachbarn",
+      "emoji": "🏢",
+      "title": "Записка соседям",
+      "task": "Ты устраиваешь вечеринку в субботу. Напиши записку соседям в подъезде (6–8 предложений): предупреди, извинись и пригласи.",
+      "plan": [
+        "Кто ты и в какой квартире живёшь",
+        "Когда и почему будет шумно",
+        "До какого времени",
+        "Приглашение и контакт"
+      ],
+      "phrases": [
+        {
+          "de": "Liebe Nachbarinnen und Nachbarn,",
+          "ru": "Дорогие соседи,"
+        },
+        {
+          "de": "am Samstag feiere ich meinen Geburtstag.",
+          "ru": "в субботу я праздную день рождения."
+        },
+        {
+          "de": "Es kann etwas lauter werden, bis es Mitternacht ist.",
+          "ru": "Может быть шумновато до полуночи."
+        },
+        {
+          "de": "Wenn Sie Lust haben, kommen Sie gern vorbei!",
+          "ru": "Если хотите, заходите!"
+        }
+      ],
+      "words": [
+        60,
+        120
+      ],
+      "check": [
+        {
+          "label": "Обращение к соседям",
+          "any": [
+            "liebe nachbarn",
+            "liebe nachbarinnen",
+            "nachbarn"
+          ]
+        },
+        {
+          "label": "Когда: wenn, während, bevor, bis, nachdem",
+          "any": [
+            "wenn",
+            "wahrend",
+            "bevor",
+            "bis",
+            "nachdem",
+            "als"
+          ]
+        },
+        {
+          "label": "Извинение: Entschuldigung / tut mir leid",
+          "any": [
+            "entschuldigung",
+            "entschuldigen",
+            "tut mir leid",
+            "verstandnis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b1-09-ehrenamt",
+      "level": "B1",
+      "after": "b1/69-ehrenamt",
+      "emoji": "🤝",
+      "title": "Хочу помогать",
+      "task": "Напиши в организацию волонтёров, что хочешь у них помогать (8–10 предложений). Используй sowohl … als auch, weder … noch, entweder … oder.",
+      "plan": [
+        "Кто ты",
+        "Почему хочешь стать волонтёром",
+        "Что умеешь и когда свободен",
+        "Вопросы к организации"
+      ],
+      "phrases": [
+        {
+          "de": "Sehr geehrte Damen und Herren,",
+          "ru": "Уважаемые дамы и господа,"
+        },
+        {
+          "de": "Ich interessiere mich für ein Ehrenamt bei Ihnen.",
+          "ru": "Меня интересует волонтёрская работа у вас."
+        },
+        {
+          "de": "Ich kann sowohl am Wochenende als auch abends helfen.",
+          "ru": "Я могу помогать как по выходным, так и по вечерам."
+        },
+        {
+          "de": "Ich habe weder Erfahrung noch ein Auto, aber viel Zeit.",
+          "ru": "У меня нет ни опыта, ни машины, зато много времени."
+        }
+      ],
+      "words": [
+        90,
+        160
+      ],
+      "check": [
+        {
+          "label": "Официальное обращение",
+          "any": [
+            "sehr geehrte",
+            "liebes team",
+            "hallo"
+          ]
+        },
+        {
+          "label": "Парные союзы: sowohl…als auch / weder…noch / entweder…oder",
+          "any": [
+            "sowohl",
+            "weder",
+            "entweder"
+          ]
+        },
+        {
+          "label": "Прощание: Mit freundlichen Grüßen",
+          "any": [
+            "mit freundlichen grussen",
+            "viele grusse",
+            "beste grusse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b1-10-ausland",
+      "level": "B1",
+      "after": "b1/70-ausland",
+      "emoji": "✈️",
+      "title": "Жизнь за границей",
+      "task": "Хотел бы ты жить в другой стране? Напиши своё мнение для форума (8–10 предложений).",
+      "plan": [
+        "В какой стране ты хотел бы жить (или нет)",
+        "Что было бы проще, что сложнее",
+        "Что бы ты делал, если бы жил там",
+        "Твой вывод"
+      ],
+      "phrases": [
+        {
+          "de": "Wenn ich im Ausland leben würde, würde ich …",
+          "ru": "Если бы я жил за границей, я бы…"
+        },
+        {
+          "de": "Niemand versteht dich am Anfang richtig.",
+          "ru": "Поначалу тебя никто как следует не понимает."
+        },
+        {
+          "de": "Irgendwann gewöhnt man sich an alles.",
+          "ru": "Со временем ко всему привыкаешь."
+        },
+        {
+          "de": "Für mich wäre es schwer, ohne meine Familie zu leben.",
+          "ru": "Мне было бы тяжело жить без семьи."
+        }
+      ],
+      "words": [
+        90,
+        160
+      ],
+      "check": [
+        {
+          "label": "Конъюнктив: würde / wäre / hätte",
+          "any": [
+            "wurde",
+            "ware",
+            "hatte",
+            "konnte"
+          ]
+        },
+        {
+          "label": "jemand, niemand, etwas, irgendwo…",
+          "any": [
+            "jemand",
+            "niemand",
+            "etwas",
+            "irgendwo",
+            "irgendwann",
+            "irgendwas",
+            "nichts"
+          ]
+        },
+        {
+          "label": "Вывод: deshalb / trotzdem / insgesamt",
+          "any": [
+            "deshalb",
+            "trotzdem",
+            "insgesamt",
+            "daher",
+            "am ende",
+            "zum schluss"
+          ]
+        }
+      ]
+    },
+    {
       "id": "write/b2-01-brief-buergermeister",
       "level": "B2",
       "after": "b2/84-stadt-zukunft",
