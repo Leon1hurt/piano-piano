@@ -1143,6 +1143,220 @@
       ]
     },
     {
+      "id": "write/b2-04-lettera-motivazionale",
+      "level": "B2",
+      "after": "b2/75-carriera",
+      "emoji": "💼",
+      "title": "Мотивационное письмо",
+      "task": "Напиши мотивационное письмо на работу или стажировку в Италии: почему тебя интересует это место, какой у тебя опыт и чем ты можешь быть полезен.",
+      "plan": [
+        "Обращение и на какую должность",
+        "Почему именно эта компания",
+        "Твой опыт и навыки",
+        "Чем ты будешь полезен",
+        "Просьба о собеседовании и прощание"
+      ],
+      "phrases": [
+        {
+          "it": "Con la presente desidero candidarmi per…",
+          "ru": "Настоящим хочу предложить свою кандидатуру на…"
+        },
+        {
+          "it": "Ho maturato esperienza nel campo di…",
+          "ru": "У меня есть опыт в области…"
+        },
+        {
+          "it": "Sarei lieto di poter contribuire…",
+          "ru": "Я был бы рад внести вклад…"
+        },
+        {
+          "it": "Resto a disposizione per un colloquio.",
+          "ru": "Готов прийти на собеседование."
+        }
+      ],
+      "words": [
+        150,
+        250
+      ],
+      "check": [
+        {
+          "label": "Должность: candidarmi, posizione, tirocinio",
+          "any": [
+            "candidarmi",
+            "candidatura",
+            "posizione",
+            "tirocinio",
+            "annuncio"
+          ]
+        },
+        {
+          "label": "Опыт: ho lavorato, ho maturato, esperienza",
+          "any": [
+            "ho lavorato",
+            "ho maturato",
+            "esperienza",
+            "competenze",
+            "mi sono occupato"
+          ]
+        },
+        {
+          "label": "Вежливое условное: sarei lieto, vorrei, potrei",
+          "any": [
+            "sarei",
+            "vorrei",
+            "potrei",
+            "mi piacerebbe"
+          ]
+        },
+        {
+          "label": "Собеседование: colloquio, a disposizione",
+          "any": [
+            "colloquio",
+            "a disposizione",
+            "distinti saluti",
+            "cordiali saluti"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b2-05-integrazione",
+      "level": "B2",
+      "after": "b2/79-immigrazione",
+      "emoji": "🌍",
+      "title": "Жизнь на новом месте",
+      "task": "Напиши о человеке (или о себе), который начал жизнь в другом городе или стране. Какие были трудности и как он справился? Используй sebbene, nonostante, pur + gerundio.",
+      "plan": [
+        "Кто этот человек и почему он переехал",
+        "Главные трудности: язык, документы, работа, одиночество",
+        "Как он их преодолел",
+        "Чему учит эта история"
+      ],
+      "phrases": [
+        {
+          "it": "Sebbene non conoscesse nessuno, …",
+          "ru": "Хотя он никого не знал, …"
+        },
+        {
+          "it": "Nonostante le difficoltà, …",
+          "ru": "Несмотря на трудности, …"
+        },
+        {
+          "it": "Pur essendo laureato, ha dovuto…",
+          "ru": "Хотя у него был диплом, ему пришлось…"
+        },
+        {
+          "it": "Per quanto fosse difficile, …",
+          "ru": "Как бы ни было трудно, …"
+        }
+      ],
+      "words": [
+        150,
+        250
+      ],
+      "check": [
+        {
+          "label": "Уступка: sebbene, nonostante, benché, per quanto",
+          "any": [
+            "sebbene",
+            "nonostante",
+            "benche",
+            "per quanto",
+            "malgrado"
+          ]
+        },
+        {
+          "label": "Pur + gerundio: pur essendo, pur avendo",
+          "any": [
+            "pur essendo",
+            "pur avendo",
+            "pur non"
+          ]
+        },
+        {
+          "label": "Congiuntivo imperfetto: fosse, avesse, conoscesse…",
+          "any": [
+            "fosse",
+            "avesse",
+            "conoscesse",
+            "potesse",
+            "sapesse",
+            "parlasse",
+            "avessero",
+            "fossero"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b2-02-recensione-film",
+      "level": "B2",
+      "after": "b2/80-cinema-libri",
+      "emoji": "🎬",
+      "title": "Рецензия на фильм или книгу",
+      "task": "Напиши рецензию на фильм или книгу, которые тебя впечатлили: о чём сюжет (без спойлеров!), что получилось, что нет и кому ты их советуешь.",
+      "plan": [
+        "Название, автор или режиссёр, жанр",
+        "Коротко о сюжете",
+        "Сильные стороны",
+        "Слабые стороны",
+        "Кому советуешь и почему"
+      ],
+      "phrases": [
+        {
+          "it": "Il film racconta la storia di…",
+          "ru": "Фильм рассказывает историю…"
+        },
+        {
+          "it": "Ciò che mi ha colpito di più è…",
+          "ru": "Больше всего меня поразило…"
+        },
+        {
+          "it": "Peccato che…",
+          "ru": "Жаль, что…"
+        },
+        {
+          "it": "Lo consiglierei a chi…",
+          "ru": "Я бы посоветовал его тем, кто…"
+        }
+      ],
+      "words": [
+        150,
+        250
+      ],
+      "check": [
+        {
+          "label": "О сюжете: racconta, la trama, il protagonista",
+          "any": [
+            "racconta",
+            "trama",
+            "protagonista",
+            "personaggio",
+            "ambientato"
+          ]
+        },
+        {
+          "label": "Оценка: mi ha colpito, peccato che, purtroppo",
+          "any": [
+            "mi ha colpito",
+            "peccato che",
+            "purtroppo",
+            "deludente",
+            "riuscito"
+          ]
+        },
+        {
+          "label": "Совет: consiglierei, consiglio, vale la pena",
+          "any": [
+            "consiglierei",
+            "consiglio",
+            "vale la pena",
+            "da non perdere"
+          ]
+        }
+      ]
+    },
+    {
       "id": "write/b2-01-lettera-sindaco",
       "level": "B2",
       "after": "b2/84-citta-futuro",
@@ -1222,35 +1436,34 @@
       ]
     },
     {
-      "id": "write/b2-02-recensione-film",
+      "id": "write/b2-06-spot",
       "level": "B2",
-      "after": "b2/80-cinema-libri",
-      "emoji": "🎬",
-      "title": "Рецензия на фильм или книгу",
-      "task": "Напиши рецензию на фильм или книгу, которые тебя впечатлили: о чём сюжет (без спойлеров!), что получилось, что нет и кому ты их советуешь.",
+      "after": "b2/86-pubblicita",
+      "emoji": "📺",
+      "title": "Разбор рекламы",
+      "task": "Опиши рекламу, которая тебе запомнилась. Порассуждай, сколько она стоила, на кого рассчитана и почему работает. Используй будущее время для догадок: sarà costato, avranno pensato.",
       "plan": [
-        "Название, автор или режиссёр, жанр",
-        "Коротко о сюжете",
-        "Сильные стороны",
-        "Слабые стороны",
-        "Кому советуешь и почему"
+        "Что за реклама и что в ней происходит",
+        "На кого она рассчитана",
+        "Твои догадки: сколько стоила, чего хотели авторы",
+        "Работает ли она на тебе и почему"
       ],
       "phrases": [
         {
-          "it": "Il film racconta la storia di…",
-          "ru": "Фильм рассказывает историю…"
+          "it": "Lo spot sarà costato una fortuna.",
+          "ru": "Ролик, наверное, стоил целое состояние."
         },
         {
-          "it": "Ciò che mi ha colpito di più è…",
-          "ru": "Больше всего меня поразило…"
+          "it": "Gli autori avranno pensato che…",
+          "ru": "Авторы, видимо, решили, что…"
         },
         {
-          "it": "Peccato che…",
-          "ru": "Жаль, что…"
+          "it": "Il messaggio è rivolto a…",
+          "ru": "Послание обращено к…"
         },
         {
-          "it": "Lo consiglierei a chi…",
-          "ru": "Я бы посоветовал его тем, кто…"
+          "it": "Secondo me funziona perché…",
+          "ru": "По-моему, она работает, потому что…"
         }
       ],
       "words": [
@@ -1259,32 +1472,103 @@
       ],
       "check": [
         {
-          "label": "О сюжете: racconta, la trama, il protagonista",
+          "label": "Будущее-догадка: sarà, avrà, saranno, avranno",
           "any": [
-            "racconta",
-            "trama",
-            "protagonista",
-            "personaggio",
-            "ambientato"
+            "sara",
+            "avra",
+            "saranno",
+            "avranno"
           ]
         },
         {
-          "label": "Оценка: mi ha colpito, peccato che, purtroppo",
+          "label": "Реклама: spot, pubblicità, marca, prodotto",
           "any": [
-            "mi ha colpito",
-            "peccato che",
-            "purtroppo",
-            "deludente",
-            "riuscito"
+            "spot",
+            "pubblicita",
+            "marca",
+            "prodotto",
+            "slogan",
+            "clienti"
           ]
         },
         {
-          "label": "Совет: consiglierei, consiglio, vale la pena",
+          "label": "Оценка: secondo me, a mio parere, funziona",
           "any": [
-            "consiglierei",
-            "consiglio",
-            "vale la pena",
-            "da non perdere"
+            "secondo me",
+            "a mio parere",
+            "funziona",
+            "convince",
+            "mi sembra"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b2-07-clima",
+      "level": "B2",
+      "after": "b2/91-energia-clima",
+      "emoji": "🌡️",
+      "title": "Климат: ожидания и факты",
+      "task": "Напиши, что ты узнал(а) об изменении климата или об энергии и что оказалось неожиданным. Используй сравнения: più … di quanto pensassi.",
+      "plan": [
+        "Какую тему ты выбрал(а): жара, ледники, энергия…",
+        "Что ты думал(а) раньше",
+        "Что оказалось на самом деле",
+        "Что можно сделать"
+      ],
+      "phrases": [
+        {
+          "it": "Il problema è più grave di quanto pensassi.",
+          "ru": "Проблема серьёзнее, чем я думал(а)."
+        },
+        {
+          "it": "Costa meno di quanto si creda.",
+          "ru": "Это стоит меньше, чем принято думать."
+        },
+        {
+          "it": "Non immaginavo che…",
+          "ru": "Я не представлял(а), что…"
+        },
+        {
+          "it": "Bisognerebbe…",
+          "ru": "Следовало бы…"
+        }
+      ],
+      "words": [
+        150,
+        250
+      ],
+      "check": [
+        {
+          "label": "Сравнение: di quanto + congiuntivo",
+          "any": [
+            "di quanto"
+          ]
+        },
+        {
+          "label": "Congiuntivo: pensassi, credessi, si creda…",
+          "any": [
+            "pensassi",
+            "credessi",
+            "immaginassi",
+            "si creda",
+            "si pensi",
+            "sembri",
+            "sembrasse"
+          ]
+        },
+        {
+          "label": "Тема: clima, energia, temperature, emissioni",
+          "any": [
+            "clima",
+            "energia",
+            "temperature",
+            "temperatura",
+            "emissioni",
+            "ghiacciai",
+            "rinnovabili",
+            "caldo",
+            "siccita"
           ]
         }
       ]
@@ -1367,35 +1651,34 @@
       ]
     },
     {
-      "id": "write/b2-04-lettera-motivazionale",
+      "id": "write/b2-08-riferire",
       "level": "B2",
-      "after": "b2/75-carriera",
-      "emoji": "💼",
-      "title": "Мотивационное письмо",
-      "task": "Напиши мотивационное письмо на работу или стажировку в Италии: почему тебя интересует это место, какой у тебя опыт и чем ты можешь быть полезен.",
+      "after": "b2/94-europa",
+      "emoji": "🗂️",
+      "title": "Пересказ разговора",
+      "task": "Вспомни важный разговор — с начальником, врачом или чиновником — и перескажи его косвенной речью: кто что спросил и о чём попросил.",
       "plan": [
-        "Обращение и на какую должность",
-        "Почему именно эта компания",
-        "Твой опыт и навыки",
-        "Чем ты будешь полезен",
-        "Просьба о собеседовании и прощание"
+        "С кем и где был разговор",
+        "О чём тебя спросили",
+        "О чём попросили и что ты ответил(а)",
+        "Чем всё закончилось"
       ],
       "phrases": [
         {
-          "it": "Con la presente desidero candidarmi per…",
-          "ru": "Настоящим хочу предложить свою кандидатуру на…"
+          "it": "Mi ha chiesto se avevo…",
+          "ru": "Он(а) спросил(а), есть ли у меня…"
         },
         {
-          "it": "Ho maturato esperienza nel campo di…",
-          "ru": "У меня есть опыт в области…"
+          "it": "Mi ha chiesto di portare…",
+          "ru": "Он(а) попросил(а) меня принести…"
         },
         {
-          "it": "Sarei lieto di poter contribuire…",
-          "ru": "Я был бы рад внести вклад…"
+          "it": "Gli ho risposto che…",
+          "ru": "Я ответил(а) ему, что…"
         },
         {
-          "it": "Resto a disposizione per un colloquio.",
-          "ru": "Готов прийти на собеседование."
+          "it": "Alla fine mi ha detto di…",
+          "ru": "В конце он(а) сказал(а) мне…"
         }
       ],
       "words": [
@@ -1404,41 +1687,182 @@
       ],
       "check": [
         {
-          "label": "Должность: candidarmi, posizione, tirocinio",
+          "label": "Косвенный вопрос: mi ha chiesto se…",
           "any": [
-            "candidarmi",
-            "candidatura",
-            "posizione",
-            "tirocinio",
-            "annuncio"
+            "chiesto se",
+            "domandato se",
+            "chiesto perche",
+            "chiesto quando",
+            "chiesto dove",
+            "chiesto come"
           ]
         },
         {
-          "label": "Опыт: ho lavorato, ho maturato, esperienza",
+          "label": "Просьба: mi ha chiesto di / detto di + инфинитив",
           "any": [
-            "ho lavorato",
-            "ho maturato",
-            "esperienza",
-            "competenze",
-            "mi sono occupato"
+            "chiesto di",
+            "detto di",
+            "pregato di",
+            "consigliato di"
           ]
         },
         {
-          "label": "Вежливое условное: sarei lieto, vorrei, potrei",
+          "label": "Ответ: ho risposto che, gli ho spiegato",
           "any": [
-            "sarei",
-            "vorrei",
-            "potrei",
-            "mi piacerebbe"
+            "risposto che",
+            "spiegato che",
+            "ho risposto",
+            "ho spiegato"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b2-09-luogo",
+      "level": "B2",
+      "after": "b2/96-patrimonio",
+      "emoji": "🏛️",
+      "title": "Место, которое меня поразило",
+      "task": "Расскажи о музее, памятнике или городе, который тебя поразил. Следи за согласованием причастия: l'ho vista, ne ho visitati tre.",
+      "plan": [
+        "Что это за место и когда ты там был(а)",
+        "Что ты увидел(а)",
+        "Что поразило больше всего",
+        "Посоветуешь ли ты его и почему"
+      ],
+      "phrases": [
+        {
+          "it": "L'ho visitata la scorsa estate.",
+          "ru": "Я побывал(а) там прошлым летом."
+        },
+        {
+          "it": "Ne ho visti tanti, ma…",
+          "ru": "Я видел(а) много таких, но…"
+        },
+        {
+          "it": "Le opere che ho visto…",
+          "ru": "Работы, которые я видел(а)…"
+        },
+        {
+          "it": "Ve la consiglio perché…",
+          "ru": "Советую вам его, потому что…"
+        }
+      ],
+      "words": [
+        150,
+        250
+      ],
+      "check": [
+        {
+          "label": "Местоимение + причастие: l'ho vista, li ho visti…",
+          "any": [
+            "l'ho vista",
+            "l'ho visto",
+            "li ho visti",
+            "le ho viste",
+            "l'abbiamo vista",
+            "l'abbiamo visto",
+            "l'ho visitata",
+            "l'ho visitato",
+            "l'ho trovata",
+            "l'ho trovato"
           ]
         },
         {
-          "label": "Собеседование: colloquio, a disposizione",
+          "label": "Ne + количество: ne ho visitati…",
           "any": [
-            "colloquio",
-            "a disposizione",
-            "distinti saluti",
-            "cordiali saluti"
+            "ne ho",
+            "ne abbiamo"
+          ]
+        },
+        {
+          "label": "Впечатление: mi ha colpito, emozionante, indimenticabile",
+          "any": [
+            "colpito",
+            "colpita",
+            "emozionante",
+            "indimenticabile",
+            "incredibile",
+            "meraviglioso",
+            "meravigliosa",
+            "stupendo",
+            "stupenda"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b2-10-alimentazione",
+      "level": "B2",
+      "after": "b2/97-alimentazione",
+      "emoji": "🥦",
+      "title": "Как изменить питание",
+      "task": "Напиши статью-совет для блога: как питаться полезнее и экологичнее. Используй gerundio вместо «если» и «тем, что»: mangiando meno carne…",
+      "plan": [
+        "Какая проблема с питанием сегодня",
+        "Два-три конкретных совета",
+        "Как это помогает здоровью и планете",
+        "Вывод и призыв к читателю"
+      ],
+      "phrases": [
+        {
+          "it": "Mangiando meno carne, si aiuta…",
+          "ru": "Если есть меньше мяса, помогаешь…"
+        },
+        {
+          "it": "Scegliendo prodotti di stagione, …",
+          "ru": "Выбирая сезонные продукты, …"
+        },
+        {
+          "it": "Pur non essendo vegetariano, …",
+          "ru": "Хотя я не вегетарианец, …"
+        },
+        {
+          "it": "Insomma, cambiando poche abitudini…",
+          "ru": "Словом, меняя всего несколько привычек…"
+        }
+      ],
+      "words": [
+        150,
+        250
+      ],
+      "check": [
+        {
+          "label": "Gerundio: mangiando, scegliendo, riducendo…",
+          "any": [
+            "mangiando",
+            "scegliendo",
+            "riducendo",
+            "comprando",
+            "cucinando",
+            "evitando",
+            "cambiando",
+            "usando",
+            "bevendo",
+            "preferendo"
+          ]
+        },
+        {
+          "label": "Еда: carne, legumi, verdura, frutta",
+          "any": [
+            "carne",
+            "legumi",
+            "verdura",
+            "verdure",
+            "frutta",
+            "pesce",
+            "cibo",
+            "prodotti"
+          ]
+        },
+        {
+          "label": "Вывод: insomma, quindi, pertanto",
+          "any": [
+            "insomma",
+            "quindi",
+            "pertanto",
+            "in conclusione",
+            "per questo"
           ]
         }
       ]

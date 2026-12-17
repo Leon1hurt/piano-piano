@@ -29,7 +29,7 @@ export const LANGS = {
     appId: 'piano-piano',
     syncSalt: 'piano-piano',
     packs: ['a1', 'a2', 'b1', 'b2', 'c1'],  // тексты: data/texts/<имя>.json
-    dialogues: ['a1', 'a2', 'b1'],    // диалоги: data/dialogues/<имя>.json (для B2 диалогов нет)
+    dialogues: ['a1', 'a2', 'b1', 'b2'],    // диалоги: data/dialogues/<имя>.json
     accents: ['à', 'è', 'é', 'ì', 'ò', 'ù', "'"],
     accentWord: 'ударение',      // «Обрати внимание на ударение»
     article: /^(il|lo|la|i|gli|le|un|uno|una) |^(l'|un')/,

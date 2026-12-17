@@ -1,0 +1,2475 @@
+{
+ "level": "B2",
+ "dialogues": [
+  {
+   "id": "dlg/b2-01-aumento",
+   "title": "Разговор о повышении",
+   "titleIt": "La richiesta di aumento",
+   "emoji": "💶",
+   "after": "b2/75-carriera",
+   "situation": "Сотрудница просит у директора повысить ей зарплату.",
+   "speakers": {
+    "A": {
+     "name": "Direttore",
+     "emoji": "👨‍💼"
+    },
+    "B": {
+     "name": "Francesca",
+     "emoji": "👩‍💼"
+    }
+   },
+   "me": "B",
+   "lines": [
+    {
+     "who": "A",
+     "it": "Prego, Francesca, si accomodi. Mi ha detto che voleva parlarmi di qualcosa di importante.",
+     "ru": "Пожалуйста, Франческа, садитесь. Вы сказали, что хотели поговорить со мной о чём-то важном."
+    },
+    {
+     "who": "B",
+     "it": "Sì, grazie. Lavoro qui da quattro anni e credo che sia arrivato il momento di parlare del mio stipendio.",
+     "ru": "Да, спасибо. Я работаю здесь четыре года и думаю, что пришло время поговорить о моей зарплате."
+    },
+    {
+     "who": "A",
+     "it": "Capisco. Lei sa che quest'anno i conti dell'azienda non sono brillanti.",
+     "ru": "Понимаю. Вы знаете, что в этом году дела компании идут не блестяще."
+    },
+    {
+     "who": "B",
+     "it": "Lo so, ma nell'ultimo anno ho seguito tre nuovi clienti, che da soli valgono il venti per cento del fatturato.",
+     "ru": "Знаю, но за последний год я вела трёх новых клиентов, которые одни дают двадцать процентов оборота."
+    },
+    {
+     "who": "A",
+     "it": "È vero, il suo lavoro è stato eccellente. Quanto avrebbe in mente?",
+     "ru": "Это правда, ваша работа была отличной. Какую сумму вы имеете в виду?"
+    },
+    {
+     "who": "B",
+     "it": "Pensavo a un aumento del dieci per cento. Ho verificato che è in linea con il mercato.",
+     "ru": "Я думала о повышении на десять процентов. Я проверила: это соответствует рынку."
+    },
+    {
+     "who": "A",
+     "it": "Il dieci per cento adesso è difficile. Potrei offrirle il cinque, più un giorno di smart working in più.",
+     "ru": "Десять процентов сейчас сложно. Я мог бы предложить вам пять плюс ещё один день удалённой работы."
+    },
+    {
+     "who": "B",
+     "it": "Speravo che fosse possibile qualcosa di più. Potremmo fare il sette, con una revisione tra sei mesi?",
+     "ru": "Я надеялась, что возможно чуть больше. Может быть, семь, с пересмотром через полгода?"
+    },
+    {
+     "who": "A",
+     "it": "Mi sembra una proposta ragionevole. Devo parlarne con l'amministrazione, ma credo che si possa fare.",
+     "ru": "Мне кажется, это разумное предложение. Нужно обсудить с бухгалтерией, но думаю, это можно сделать."
+    },
+    {
+     "who": "B",
+     "it": "La ringrazio. Le assicuro che continuerò a dare il massimo.",
+     "ru": "Благодарю вас. Уверяю, я и дальше буду выкладываться на полную."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Сколько лет Франческа работает в компании?",
+     "opts": [
+      "Четыре года",
+      "Десять лет",
+      "Полгода"
+     ]
+    },
+    {
+     "q": "Какой довод она приводит?",
+     "opts": [
+      "Её новые клиенты дают 20% оборота",
+      "Она много работает по выходным",
+      "Ей предложили другую работу"
+     ]
+    },
+    {
+     "q": "О чём они договариваются?",
+     "opts": [
+      "Семь процентов и пересмотр через полгода",
+      "Десять процентов сразу",
+      "Ни о чём"
+     ]
+    }
+   ],
+   "gloss": {
+    "francesca": {
+     "ru": "Франческа (имя)"
+    },
+    "detto": {
+     "l": "dire",
+     "ru": "сказать",
+     "f": "причастие: сказал"
+    },
+    "voleva": {
+     "l": "volere",
+     "ru": "хотеть",
+     "f": "voleva — (Вы) хотели"
+    },
+    "parlarmi": {
+     "l": "parlare",
+     "ru": "говорить",
+     "f": "parlarmi — поговорить со мной"
+    },
+    "importante": {
+     "ru": "важный"
+    },
+    "credo": {
+     "l": "credere",
+     "ru": "верить, думать",
+     "f": "я думаю, кажется"
+    },
+    "sia": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "congiuntivo; sia stato — был (congiuntivo passato)"
+    },
+    "arrivato": {
+     "l": "arrivare",
+     "ru": "приходить, наступать",
+     "f": "sia arrivato il momento — пришло время"
+    },
+    "momento": {
+     "ru": "момент"
+    },
+    "parlare": {
+     "ru": "говорить"
+    },
+    "stipendio": {
+     "ru": "зарплата"
+    },
+    "capisco": {
+     "l": "capire",
+     "ru": "понимать",
+     "f": "я понимаю"
+    },
+    "sa": {
+     "l": "sapere",
+     "ru": "знать",
+     "f": "sa che…? — (Вы) знаете, что…?"
+    },
+    "quest'": {
+     "l": "questo",
+     "ru": "этот",
+     "f": "a quest'ora — в такой час"
+    },
+    "conti": {
+     "l": "conto",
+     "ru": "счёт",
+     "f": "i conti dell'azienda — финансы компании"
+    },
+    "azienda": {
+     "ru": "компания, фирма"
+    },
+    "brillanti": {
+     "l": "brillante",
+     "ru": "блестящий",
+     "f": "brillanti — блестящие"
+    },
+    "ultimo": {
+     "ru": "последний"
+    },
+    "seguito": {
+     "l": "seguire",
+     "ru": "вести (клиента)",
+     "f": "ho seguito — я вела"
+    },
+    "nuovi": {
+     "l": "nuovo",
+     "ru": "новый",
+     "f": "мн. ч."
+    },
+    "clienti": {
+     "l": "il cliente",
+     "ru": "клиент",
+     "f": "мн. ч."
+    },
+    "soli": {
+     "ru": "один, одинокий; da soli — сами по себе"
+    },
+    "valgono": {
+     "l": "valere",
+     "ru": "стоить, приносить",
+     "f": "valgono — дают, приносят"
+    },
+    "fatturato": {
+     "ru": "оборот (компании)"
+    },
+    "vero": {
+     "ru": "правда, настоящий"
+    },
+    "eccellente": {
+     "ru": "отличный"
+    },
+    "avrebbe": {
+     "l": "avere",
+     "ru": "иметь",
+     "f": "condizionale: avrebbe trovato — якобы нашёл; quanto avrebbe in mente? — сколько Вы имеете в виду?"
+    },
+    "mente": {
+     "ru": "ум; avere in mente — иметь в виду"
+    },
+    "pensavo": {
+     "l": "pensare",
+     "ru": "думать",
+     "f": "я думал"
+    },
+    "aumento": {
+     "ru": "повышение, прибавка"
+    },
+    "verificato": {
+     "l": "verificare",
+     "ru": "проверять",
+     "f": "ho verificato — я проверила"
+    },
+    "linea": {
+     "ru": "линия; in linea con — соответствует"
+    },
+    "mercato": {
+     "l": "il mercato",
+     "ru": "рынок"
+    },
+    "difficile": {
+     "ru": "трудный"
+    },
+    "potrei": {
+     "l": "potere",
+     "ru": "мочь",
+     "f": "condizionale: могла бы я"
+    },
+    "offrirle": {
+     "l": "offrire",
+     "ru": "предлагать",
+     "f": "offrirle — предложить Вам"
+    },
+    "smart": {
+     "ru": "smart working — удалёнка"
+    },
+    "working": {
+     "ru": "smart working — удалёнка"
+    },
+    "speravo": {
+     "l": "sperare",
+     "ru": "надеяться",
+     "f": "imperfetto: speravo — я надеялась"
+    },
+    "fosse": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "congiuntivo imperfetto"
+    },
+    "possibile": {
+     "ru": "возможный"
+    },
+    "potremmo": {
+     "l": "potere",
+     "ru": "мочь",
+     "f": "condizionale: potremmo — мы могли бы"
+    },
+    "fare": {
+     "ru": "делать"
+    },
+    "revisione": {
+     "ru": "пересмотр"
+    },
+    "sembra": {
+     "l": "sembrare",
+     "ru": "казаться",
+     "f": "кажется"
+    },
+    "proposta": {
+     "ru": "предложение"
+    },
+    "ragionevole": {
+     "ru": "разумный"
+    },
+    "parlarne": {
+     "l": "parlare",
+     "ru": "говорить",
+     "f": "parlarne — поговорить об этом"
+    },
+    "amministrazione": {
+     "ru": "администрация, бухгалтерия"
+    },
+    "possa": {
+     "l": "potere",
+     "ru": "мочь",
+     "f": "congiuntivo: si possa fare — можно сделать"
+    },
+    "ringrazio": {
+     "l": "ringraziare",
+     "ru": "благодарить",
+     "f": "La ringrazio — благодарю Вас"
+    },
+    "assicuro": {
+     "l": "assicurare",
+     "ru": "уверять",
+     "f": "le assicuro — уверяю Вас"
+    },
+    "continuerò": {
+     "l": "continuare",
+     "ru": "продолжать",
+     "f": "futuro: continuerò — я продолжу"
+    },
+    "dare": {
+     "ru": "давать (do, dai, dà…)"
+    },
+    "massimo": {
+     "ru": "максимум; dare il massimo — выкладываться полностью"
+    }
+   }
+  },
+  {
+   "id": "dlg/b2-02-prenotazione",
+   "title": "Запись к кардиологу",
+   "titleIt": "Prenotare una visita",
+   "emoji": "📞",
+   "after": "b2/77-sanita",
+   "situation": "Пациентка звонит в единый центр записи, чтобы попасть к кардиологу.",
+   "speakers": {
+    "A": {
+     "name": "Operatore",
+     "emoji": "🧑‍💻"
+    },
+    "B": {
+     "name": "Paziente",
+     "emoji": "👩"
+    }
+   },
+   "me": "B",
+   "lines": [
+    {
+     "who": "A",
+     "it": "Centro unico di prenotazione, buongiorno. Come posso aiutarla?",
+     "ru": "Единый центр записи, добрый день. Чем могу помочь?"
+    },
+    {
+     "who": "B",
+     "it": "Buongiorno. Il mio medico mi ha prescritto una visita cardiologica. Come si prenota?",
+     "ru": "Добрый день. Мой врач выписал мне направление к кардиологу. Как записаться?"
+    },
+    {
+     "who": "A",
+     "it": "Mi servono il codice dell'impegnativa e la sua tessera sanitaria.",
+     "ru": "Мне нужны номер направления и ваша медицинская карточка."
+    },
+    {
+     "who": "B",
+     "it": "Un attimo, li ho qui davanti. Glieli leggo subito.",
+     "ru": "Секунду, они у меня перед глазами. Сейчас прочитаю вам."
+    },
+    {
+     "who": "A",
+     "it": "Perfetto. Il primo posto disponibile nella sua zona è fra tre mesi.",
+     "ru": "Отлично. Первое свободное место в вашем районе — через три месяца."
+    },
+    {
+     "who": "B",
+     "it": "Tre mesi? È piuttosto urgente: il medico ha scritto «entro dieci giorni».",
+     "ru": "Три месяца? Это довольно срочно: врач написал «в течение десяти дней»."
+    },
+    {
+     "who": "A",
+     "it": "Ha ragione, in questi casi si cerca in tutta la provincia. Le va bene un altro ospedale?",
+     "ru": "Вы правы, в таких случаях ищут по всей провинции. Вам подойдёт другая больница?"
+    },
+    {
+     "who": "B",
+     "it": "Sì, va bene, se ci si arriva con i mezzi pubblici.",
+     "ru": "Да, подойдёт, если туда можно добраться на общественном транспорте."
+    },
+    {
+     "who": "A",
+     "it": "C'è un posto giovedì prossimo alle otto e mezza, all'ospedale San Camillo. Il ticket si paga allo sportello prima della visita.",
+     "ru": "Есть место в следующий четверг в половине девятого, в больнице Сан-Камилло. Доплату вносят в окошке перед приёмом."
+    },
+    {
+     "who": "B",
+     "it": "Benissimo, lo prendo. Bisogna portare qualcosa?",
+     "ru": "Отлично, беру. Нужно что-нибудь принести?"
+    },
+    {
+     "who": "A",
+     "it": "Gli esami precedenti, se li ha. E si ricordi di presentarsi un quarto d'ora prima.",
+     "ru": "Прежние анализы, если они у вас есть. И не забудьте прийти за четверть часа."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Что нужно оператору?",
+     "opts": [
+      "Номер направления и медицинская карточка",
+      "Паспорт",
+      "Деньги"
+     ]
+    },
+    {
+     "q": "Почему три месяца не подходят?",
+     "opts": [
+      "Врач написал «в течение десяти дней»",
+      "Пациентка уезжает",
+      "Она занята"
+     ]
+    },
+    {
+     "q": "Что нужно сделать перед приёмом?",
+     "opts": [
+      "Внести доплату в окошке",
+      "Позвонить врачу",
+      "Сдать новые анализы"
+     ]
+    }
+   ],
+   "gloss": {
+    "centro": {
+     "l": "il centro",
+     "ru": "центр"
+    },
+    "unico": {
+     "ru": "единственный; figlio unico — единственный ребёнок"
+    },
+    "prenotazione": {
+     "ru": "запись, бронирование"
+    },
+    "aiutarla": {
+     "l": "aiutare + la",
+     "ru": "помочь Вам"
+    },
+    "medico": {
+     "l": "il medico",
+     "ru": "врач"
+    },
+    "prescritto": {
+     "l": "prescrivere",
+     "ru": "прописать (лечение)"
+    },
+    "visita": {
+     "ru": "посещение; приём у врача; экскурсия"
+    },
+    "cardiologica": {
+     "l": "cardiologico",
+     "ru": "кардиологический",
+     "f": "visita cardiologica — приём кардиолога"
+    },
+    "prenota": {
+     "l": "prenotare",
+     "ru": "записываться, бронировать",
+     "f": "come si prenota? — как записаться?"
+    },
+    "servono": {
+     "l": "servire",
+     "ru": "быть нужным",
+     "f": "mi servono — мне нужны"
+    },
+    "codice": {
+     "l": "il codice",
+     "ru": "код, номер",
+     "f": "codice fiscale — налоговый номер"
+    },
+    "impegnativa": {
+     "ru": "направление (от врача)"
+    },
+    "tessera": {
+     "ru": "карточка; la tessera sanitaria — медицинская карточка"
+    },
+    "sanitaria": {
+     "l": "sanitario",
+     "ru": "медицинский",
+     "f": "la tessera sanitaria — медицинская карточка"
+    },
+    "attimo": {
+     "ru": "мгновение; un attimo — секунду"
+    },
+    "davanti": {
+     "ru": "впереди, напротив"
+    },
+    "glieli": {
+     "ru": "их Вам; glieli leggo — прочитаю их Вам"
+    },
+    "leggo": {
+     "l": "leggere",
+     "ru": "читать",
+     "f": "glieli leggo — прочитаю их Вам"
+    },
+    "primo": {
+     "ru": "первый"
+    },
+    "posto": {
+     "l": "il posto",
+     "ru": "место"
+    },
+    "disponibile": {
+     "ru": "свободный, доступный"
+    },
+    "zona": {
+     "ru": "район, зона"
+    },
+    "piuttosto": {
+     "ru": "довольно"
+    },
+    "urgente": {
+     "ru": "срочный"
+    },
+    "scritto": {
+     "l": "scrivere",
+     "ru": "написать",
+     "f": "причастие"
+    },
+    "entro": {
+     "ru": "в течение, не позднее"
+    },
+    "ragione": {
+     "l": "la ragione",
+     "ru": "правота",
+     "f": "avere ragione — быть правым"
+    },
+    "casi": {
+     "l": "caso",
+     "ru": "случай",
+     "f": "in questi casi — в таких случаях"
+    },
+    "cerca": {
+     "l": "cercare",
+     "ru": "искать",
+     "f": "si cerca — ищут"
+    },
+    "tutta": {
+     "l": "tutto",
+     "ru": "весь",
+     "f": "ж. р."
+    },
+    "provincia": {
+     "ru": "провинция"
+    },
+    "ospedale": {
+     "l": "l'ospedale",
+     "ru": "больница"
+    },
+    "arriva": {
+     "l": "arrivare",
+     "ru": "приходить",
+     "f": "arriva — приходит"
+    },
+    "mezzi": {
+     "l": "mezzo",
+     "ru": "средство",
+     "f": "i mezzi pubblici — общественный транспорт"
+    },
+    "pubblici": {
+     "l": "pubblico",
+     "ru": "общественный",
+     "f": "i mezzi pubblici — общественный транспорт"
+    },
+    "giovedì": {
+     "ru": "четверг; il giovedì — по четвергам"
+    },
+    "prossimo": {
+     "ru": "следующий"
+    },
+    "mezza": {
+     "ru": "половина; alle dieci e mezza — в половине одиннадцатого"
+    },
+    "san": {
+     "l": "santo",
+     "ru": "святой",
+     "f": "San Pietroburgo — Санкт-Петербург"
+    },
+    "camillo": {
+     "ru": "San Camillo — Сан-Камилло (больница)"
+    },
+    "ticket": {
+     "ru": "доплата за медицинскую услугу"
+    },
+    "paga": {
+     "l": "pagare",
+     "ru": "платить",
+     "f": "он платит"
+    },
+    "sportello": {
+     "ru": "окошко (кассы)"
+    },
+    "benissimo": {
+     "l": "bene",
+     "ru": "хорошо",
+     "f": "очень хорошо, прекрасно"
+    },
+    "bisogna": {
+     "l": "bisognare",
+     "ru": "быть нужным",
+     "f": "bisogna che… — нужно, чтобы…"
+    },
+    "portare": {
+     "ru": "нести, приносить; da portare via — с собой"
+    },
+    "esami": {
+     "l": "esame",
+     "ru": "анализ; экзамен",
+     "f": "gli esami — анализы"
+    },
+    "precedenti": {
+     "l": "precedente",
+     "ru": "предыдущий",
+     "f": "precedenti — прежние"
+    },
+    "ricordi": {
+     "l": "ricordare",
+     "ru": "помнить",
+     "f": "congiuntivo: non ricordi — не помнит"
+    },
+    "presentarsi": {
+     "ru": "явиться, прийти"
+    },
+    "quarto": {
+     "ru": "четвёртый; четверть (e un quarto — с четвертью)"
+    }
+   }
+  },
+  {
+   "id": "dlg/b2-03-professoressa",
+   "title": "Встреча с учительницей",
+   "titleIt": "Il colloquio con la professoressa",
+   "emoji": "🏫",
+   "after": "b2/78-istruzione",
+   "situation": "Отец пришёл в школу поговорить с учительницей сына.",
+   "speakers": {
+    "A": {
+     "name": "Professoressa",
+     "emoji": "👩‍🏫"
+    },
+    "B": {
+     "name": "Padre",
+     "emoji": "👨"
+    }
+   },
+   "me": "B",
+   "lines": [
+    {
+     "who": "A",
+     "it": "Buonasera, lei è il papà di Matteo, vero? Si sieda pure.",
+     "ru": "Добрый вечер, вы папа Маттео, верно? Садитесь, пожалуйста."
+    },
+    {
+     "who": "B",
+     "it": "Sì, buonasera. Avendo visto i voti dell'ultimo mese, volevo sapere come va mio figlio.",
+     "ru": "Да, добрый вечер. Я видел оценки за последний месяц и хотел узнать, как дела у сына."
+    },
+    {
+     "who": "A",
+     "it": "Matteo è un ragazzo intelligente, ma ultimamente sembra distratto. Spesso arriva senza aver fatto i compiti.",
+     "ru": "Маттео умный мальчик, но в последнее время кажется рассеянным. Часто приходит, не сделав домашнее задание."
+    },
+    {
+     "who": "B",
+     "it": "Lo so. Avendo cominciato a giocare a calcio tre volte a settimana, ha meno tempo per studiare.",
+     "ru": "Знаю. С тех пор как он начал ходить на футбол три раза в неделю, у него меньше времени на учёбу."
+    },
+    {
+     "who": "A",
+     "it": "Lo sport fa bene, ma deve organizzarsi meglio. Finito l'allenamento, potrebbe dedicare un'ora ai compiti.",
+     "ru": "Спорт полезен, но ему нужно лучше организоваться. После тренировки он мог бы уделять час урокам."
+    },
+    {
+     "who": "B",
+     "it": "Ha ragione. Ne parlerò con lui stasera. In quali materie ha più difficoltà?",
+     "ru": "Вы правы. Поговорю с ним сегодня вечером. По каким предметам у него больше трудностей?"
+    },
+    {
+     "who": "A",
+     "it": "In matematica, soprattutto. In italiano invece va molto bene: i suoi temi sono tra i migliori della classe.",
+     "ru": "В основном по математике. А по итальянскому всё отлично: его сочинения среди лучших в классе."
+    },
+    {
+     "who": "B",
+     "it": "Mi fa piacere sentirlo. Pensa che gli servirebbero delle lezioni private?",
+     "ru": "Рад это слышать. Думаете, ему нужны частные уроки?"
+    },
+    {
+     "who": "A",
+     "it": "Per ora no. Proviamo un mese con più regolarità, poi ci risentiamo.",
+     "ru": "Пока нет. Попробуем месяц заниматься регулярнее, а потом снова созвонимся."
+    },
+    {
+     "who": "B",
+     "it": "Perfetto. Grazie per il tempo che mi ha dedicato, professoressa.",
+     "ru": "Отлично. Спасибо, что уделили мне время."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Почему Маттео стал рассеянным?",
+     "opts": [
+      "Начал ходить на футбол, и у него меньше времени",
+      "Он болеет",
+      "Он поссорился с друзьями"
+     ]
+    },
+    {
+     "q": "По какому предмету у него трудности?",
+     "opts": [
+      "По математике",
+      "По итальянскому",
+      "По физкультуре"
+     ]
+    },
+    {
+     "q": "Что решили?",
+     "opts": [
+      "Месяц заниматься регулярнее, потом созвониться",
+      "Нанять репетитора",
+      "Бросить футбол"
+     ]
+    }
+   ],
+   "gloss": {
+    "buonasera": {
+     "ru": "добрый вечер"
+    },
+    "papà": {
+     "l": "il papà",
+     "ru": "папа"
+    },
+    "matteo": {
+     "ru": "Маттео (имя)"
+    },
+    "vero": {
+     "ru": "правда, настоящий"
+    },
+    "sieda": {
+     "l": "sedersi",
+     "ru": "садиться",
+     "f": "Lei: si sieda — садитесь"
+    },
+    "avendo": {
+     "l": "avere",
+     "ru": "иметь",
+     "f": "gerundio: non avendo — не имея"
+    },
+    "visto": {
+     "l": "vedere",
+     "ru": "видеть",
+     "f": "hai visto? — ты видел?"
+    },
+    "voti": {
+     "l": "voto",
+     "ru": "оценка",
+     "f": "voti — оценки"
+    },
+    "ultimo": {
+     "ru": "последний"
+    },
+    "volevo": {
+     "l": "volere",
+     "ru": "хотеть",
+     "f": "imperfetto: volevo — я хотела"
+    },
+    "sapere": {
+     "ru": "знать; far sapere — сообщить"
+    },
+    "figlio": {
+     "ru": "сын"
+    },
+    "ragazzo": {
+     "l": "il ragazzo",
+     "ru": "парень; il mio ragazzo — мой парень"
+    },
+    "intelligente": {
+     "ru": "умный"
+    },
+    "ultimamente": {
+     "ru": "в последнее время"
+    },
+    "sembra": {
+     "l": "sembrare",
+     "ru": "казаться",
+     "f": "кажется"
+    },
+    "distratto": {
+     "ru": "рассеянный"
+    },
+    "arriva": {
+     "l": "arrivare",
+     "ru": "приходить",
+     "f": "arriva — приходит"
+    },
+    "aver": {
+     "l": "avere",
+     "ru": "иметь",
+     "f": "per aver vinto — за то, что победила; senza aver fatto — не сделав"
+    },
+    "compiti": {
+     "l": "compito",
+     "ru": "задание",
+     "f": "i compiti — домашнее задание"
+    },
+    "cominciato": {
+     "l": "cominciare",
+     "ru": "начать",
+     "f": "причастие"
+    },
+    "giocare": {
+     "ru": "играть"
+    },
+    "calcio": {
+     "ru": "футбол"
+    },
+    "volte": {
+     "l": "la volta",
+     "ru": "раз",
+     "f": "мн. ч.; due volte al giorno — два раза в день"
+    },
+    "settimana": {
+     "ru": "неделя; il fine settimana — выходные"
+    },
+    "studiare": {
+     "ru": "учиться, заниматься"
+    },
+    "sport": {
+     "ru": "спорт"
+    },
+    "deve": {
+     "l": "dovere",
+     "ru": "быть должным",
+     "f": "deve — должен, должна"
+    },
+    "organizzarsi": {
+     "ru": "организоваться"
+    },
+    "meglio": {
+     "ru": "лучше"
+    },
+    "finito": {
+     "l": "finire",
+     "ru": "заканчивать",
+     "f": "finito l'allenamento — после тренировки"
+    },
+    "allenamento": {
+     "ru": "тренировка"
+    },
+    "potrebbe": {
+     "l": "potere",
+     "ru": "мочь",
+     "f": "condizionale: potrebbe — мог бы"
+    },
+    "dedicare": {
+     "ru": "посвящать, уделять"
+    },
+    "ragione": {
+     "l": "la ragione",
+     "ru": "правота",
+     "f": "avere ragione — быть правым"
+    },
+    "parlerò": {
+     "l": "parlare",
+     "ru": "говорить",
+     "f": "futuro: ne parlerò — поговорю об этом"
+    },
+    "stasera": {
+     "ru": "сегодня вечером"
+    },
+    "quali": {
+     "l": "quale",
+     "ru": "какой",
+     "f": "мн. ч.: какие"
+    },
+    "materie": {
+     "l": "materia",
+     "ru": "предмет (школьный)",
+     "f": "materie — предметы"
+    },
+    "difficoltà": {
+     "ru": "трудность, трудности"
+    },
+    "matematica": {
+     "ru": "математика"
+    },
+    "soprattutto": {
+     "ru": "особенно"
+    },
+    "suoi": {
+     "l": "suo",
+     "ru": "его, её",
+     "f": "i suoi — его/её (мн. ч.)"
+    },
+    "temi": {
+     "l": "tema",
+     "ru": "сочинение",
+     "f": "i temi — сочинения"
+    },
+    "migliori": {
+     "l": "migliore",
+     "ru": "лучший",
+     "f": "migliori — лучшие"
+    },
+    "classe": {
+     "l": "la classe",
+     "ru": "класс",
+     "f": "in classe — в классе, на уроке"
+    },
+    "sentirlo": {
+     "l": "sentire",
+     "ru": "слышать",
+     "f": "sentirlo — слышать это"
+    },
+    "pensa": {
+     "l": "pensare",
+     "ru": "думать",
+     "f": "pensa che…? — (Вы) думаете, что…?"
+    },
+    "servirebbero": {
+     "l": "servire",
+     "ru": "быть нужным",
+     "f": "condizionale: были бы нужны"
+    },
+    "lezioni": {
+     "l": "lezione",
+     "ru": "урок, занятие",
+     "f": "lezioni — занятия"
+    },
+    "private": {
+     "l": "privato",
+     "ru": "частный",
+     "f": "lezioni private — частные уроки"
+    },
+    "proviamo": {
+     "l": "provare",
+     "ru": "пробовать",
+     "f": "proviamo — давайте попробуем"
+    },
+    "regolarità": {
+     "ru": "регулярность"
+    },
+    "risentiamo": {
+     "l": "risentirsi",
+     "ru": "созвониться снова",
+     "f": "ci risentiamo — созвонимся"
+    },
+    "dedicato": {
+     "l": "dedicare",
+     "ru": "уделять",
+     "f": "mi ha dedicato — уделили мне"
+    },
+    "professoressa": {
+     "ru": "учительница, преподавательница"
+    }
+   }
+  },
+  {
+   "id": "dlg/b2-04-film",
+   "title": "Что посмотрим?",
+   "titleIt": "Che film vediamo?",
+   "emoji": "🎬",
+   "after": "b2/80-cinema-libri",
+   "situation": "Пара выбирает фильм на вечер.",
+   "speakers": {
+    "A": {
+     "name": "Lorenzo",
+     "emoji": "🧔"
+    },
+    "B": {
+     "name": "Anna",
+     "emoji": "👩"
+    }
+   },
+   "me": "B",
+   "lines": [
+    {
+     "who": "A",
+     "it": "Allora, cosa vediamo stasera? Io avrei voglia di un film d'azione.",
+     "ru": "Ну что, что посмотрим сегодня? Я бы посмотрел боевик."
+    },
+    {
+     "who": "B",
+     "it": "Di nuovo? Quello che abbiamo visto sabato era pieno di esplosioni e senza una trama.",
+     "ru": "Опять? Тот, что мы смотрели в субботу, был сплошь из взрывов и без сюжета."
+    },
+    {
+     "who": "A",
+     "it": "Va bene, scegli tu. Ma niente film di tre ore in cui non succede niente.",
+     "ru": "Ладно, выбирай ты. Но никаких трёхчасовых фильмов, где ничего не происходит."
+    },
+    {
+     "who": "B",
+     "it": "Ho letto la recensione di un film italiano nuovo. Chi l'ha visto dice che è bellissimo.",
+     "ru": "Я читала рецензию на новый итальянский фильм. Кто его видел, говорит, что он прекрасный."
+    },
+    {
+     "who": "A",
+     "it": "Di che cosa parla?",
+     "ru": "О чём он?"
+    },
+    {
+     "who": "B",
+     "it": "Di una famiglia del Sud che deve decidere se vendere la casa dei nonni. È tratto da un romanzo.",
+     "ru": "О семье с юга, которая должна решить, продавать ли дом бабушки и дедушки. Он снят по роману."
+    },
+    {
+     "who": "A",
+     "it": "Sembra un po' triste. Ciò che mi serve stasera è ridere.",
+     "ru": "Звучит грустновато. Мне сегодня нужно посмеяться."
+    },
+    {
+     "who": "B",
+     "it": "Non è solo triste: è anche molto ironico. E poi gli attori sono bravissimi.",
+     "ru": "Он не только грустный: он ещё и очень ироничный. И актёры прекрасные."
+    },
+    {
+     "who": "A",
+     "it": "D'accordo, mi fido di te. Ma se mi addormento, la colpa è tua!",
+     "ru": "Ладно, доверяюсь тебе. Но если я усну — виновата будешь ты!"
+    },
+    {
+     "who": "B",
+     "it": "Affare fatto. Io preparo i popcorn, tu spegni la luce.",
+     "ru": "Договорились. Я делаю попкорн, а ты выключаешь свет."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Что хотел посмотреть Лоренцо?",
+     "opts": [
+      "Боевик",
+      "Комедию",
+      "Документальный фильм"
+     ]
+    },
+    {
+     "q": "О чём итальянский фильм?",
+     "opts": [
+      "О семье, которая решает, продавать ли дом",
+      "О войне",
+      "О футболе"
+     ]
+    },
+    {
+     "q": "Что Лоренцо говорит в конце?",
+     "opts": [
+      "Если он уснёт, виновата Анна",
+      "Что не будет смотреть",
+      "Что сам сделает попкорн"
+     ]
+    }
+   ],
+   "gloss": {
+    "vediamo": {
+     "l": "vedere",
+     "ru": "видеть",
+     "f": "посмотрим"
+    },
+    "stasera": {
+     "ru": "сегодня вечером"
+    },
+    "avrei": {
+     "l": "avere",
+     "ru": "иметь",
+     "f": "condizionale: avrei voglia — мне хотелось бы"
+    },
+    "voglia": {
+     "ru": "желание; avere voglia di — хотеть"
+    },
+    "film": {
+     "l": "il film",
+     "ru": "фильм"
+    },
+    "azione": {
+     "ru": "действие; un film d'azione — боевик"
+    },
+    "nuovo": {
+     "ru": "новый; новенький"
+    },
+    "quello": {
+     "ru": "тот"
+    },
+    "visto": {
+     "l": "vedere",
+     "ru": "видеть",
+     "f": "hai visto? — ты видел?"
+    },
+    "pieno": {
+     "ru": "полный; a tempo pieno — на полный день"
+    },
+    "esplosioni": {
+     "l": "esplosione",
+     "ru": "взрыв",
+     "f": "esplosioni — взрывы"
+    },
+    "trama": {
+     "ru": "сюжет"
+    },
+    "scegli": {
+     "l": "scegliere",
+     "ru": "выбирать",
+     "f": "scegli tu — выбирай ты"
+    },
+    "niente": {
+     "ru": "ничего; per niente — совсем (не)"
+    },
+    "ore": {
+     "l": "l'ora",
+     "ru": "час",
+     "f": "мн. ч."
+    },
+    "cui": {
+     "ru": "который (после предлога)",
+     "f": "in cui — в которой"
+    },
+    "succede": {
+     "l": "succedere",
+     "ru": "случаться",
+     "f": "non succede niente — ничего не происходит"
+    },
+    "letto": {
+     "l": "leggere",
+     "ru": "читать",
+     "f": "ho letto — я прочитала; averlo letto — прочитав его"
+    },
+    "recensione": {
+     "ru": "рецензия, отзыв"
+    },
+    "bellissimo": {
+     "ru": "прекрасный, очень красивый"
+    },
+    "parla": {
+     "l": "parlare",
+     "ru": "говорить",
+     "f": "parla — говорит; se ne parla — об этом говорят"
+    },
+    "famiglia": {
+     "l": "la famiglia",
+     "ru": "семья"
+    },
+    "sud": {
+     "ru": "юг"
+    },
+    "deve": {
+     "l": "dovere",
+     "ru": "быть должным",
+     "f": "deve — должен, должна"
+    },
+    "decidere": {
+     "ru": "решать"
+    },
+    "vendere": {
+     "ru": "продавать"
+    },
+    "nonni": {
+     "l": "nonno",
+     "ru": "дедушка",
+     "f": "i nonni — бабушка и дедушка"
+    },
+    "tratto": {
+     "l": "trarre",
+     "ru": "извлекать",
+     "f": "è tratto da un romanzo — снят по роману"
+    },
+    "romanzo": {
+     "ru": "роман"
+    },
+    "sembra": {
+     "l": "sembrare",
+     "ru": "казаться",
+     "f": "кажется"
+    },
+    "triste": {
+     "ru": "грустный"
+    },
+    "ciò": {
+     "ru": "это; ciò che — то, что"
+    },
+    "serve": {
+     "l": "servire",
+     "ru": "быть нужным",
+     "f": "mi serve — мне нужно"
+    },
+    "ridere": {
+     "ru": "смеяться"
+    },
+    "ironico": {
+     "ru": "ироничный"
+    },
+    "attori": {
+     "l": "attore",
+     "ru": "актёр",
+     "f": "attori — актёры"
+    },
+    "bravissimi": {
+     "l": "bravo",
+     "ru": "хороший, талантливый",
+     "f": "bravissimi — прекрасные"
+    },
+    "accordo": {
+     "ru": "согласие; d'accordo — договорились, согласен"
+    },
+    "fido": {
+     "l": "fidarsi",
+     "ru": "доверять",
+     "f": "mi fido di te — доверяю тебе"
+    },
+    "addormento": {
+     "l": "addormentarsi",
+     "ru": "засыпать",
+     "f": "se mi addormento — если я усну"
+    },
+    "colpa": {
+     "l": "la colpa",
+     "ru": "вина",
+     "f": "sentirsi in colpa — чувствовать вину"
+    },
+    "affare": {
+     "ru": "дело, сделка; affare fatto — договорились"
+    },
+    "preparo": {
+     "l": "preparare",
+     "ru": "готовить",
+     "f": "preparo — (я) приготовлю"
+    },
+    "popcorn": {
+     "ru": "попкорн"
+    },
+    "spegni": {
+     "l": "spegnere",
+     "ru": "выключать",
+     "f": "spegni la luce — выключай свет"
+    },
+    "luce": {
+     "ru": "свет"
+    }
+   }
+  },
+  {
+   "id": "dlg/b2-05-contratto",
+   "title": "Новый договор на свет",
+   "titleIt": "Il nuovo contratto della luce",
+   "emoji": "💡",
+   "after": "b2/82-economia",
+   "situation": "Клиент обсуждает с консультантом договор на электричество.",
+   "speakers": {
+    "A": {
+     "name": "Consulente",
+     "emoji": "👩‍💼"
+    },
+    "B": {
+     "name": "Cliente",
+     "emoji": "🧑"
+    }
+   },
+   "me": "B",
+   "lines": [
+    {
+     "who": "A",
+     "it": "Buongiorno! Con la nostra offerta risparmierebbe fino al trenta per cento sulla bolletta.",
+     "ru": "Добрый день! С нашим предложением вы бы сэкономили до тридцати процентов по счёту."
+    },
+    {
+     "who": "B",
+     "it": "Interessante, ma vorrei capire bene. Il prezzo è bloccato?",
+     "ru": "Интересно, но я хотел бы как следует разобраться. Цена фиксированная?"
+    },
+    {
+     "who": "A",
+     "it": "Sì, per due anni, purché lei paghi con addebito automatico sul conto.",
+     "ru": "Да, на два года, при условии, что вы платите автоматическим списанием со счёта."
+    },
+    {
+     "who": "B",
+     "it": "E nel caso in cui volessi cambiare fornitore prima della scadenza?",
+     "ru": "А если я захочу сменить поставщика до окончания срока?"
+    },
+    {
+     "who": "A",
+     "it": "Può farlo in qualsiasi momento, senza penali, a meno che non abbia scelto il pacchetto con lo sconto extra.",
+     "ru": "Можете в любой момент и без штрафов, если только не выбрали пакет с дополнительной скидкой."
+    },
+    {
+     "who": "B",
+     "it": "Quindi con lo sconto extra sarei legato per due anni?",
+     "ru": "То есть со скидкой я был бы привязан на два года?"
+    },
+    {
+     "who": "A",
+     "it": "Esatto. Però lo sconto vale centoventi euro all'anno.",
+     "ru": "Именно. Зато скидка — сто двадцать евро в год."
+    },
+    {
+     "who": "B",
+     "it": "Preferisco restare libero. Posso leggere il contratto a casa prima di firmare?",
+     "ru": "Предпочитаю оставаться свободным. Можно почитать договор дома, прежде чем подписывать?"
+    },
+    {
+     "who": "A",
+     "it": "Certo, a patto che mi faccia sapere entro venerdì: dopo, l'offerta scade.",
+     "ru": "Конечно, при условии, что дадите знать до пятницы: потом предложение истекает."
+    },
+    {
+     "who": "B",
+     "it": "Va bene. Non firmo mai niente senza averlo letto con calma.",
+     "ru": "Хорошо. Я никогда ничего не подписываю, не прочитав спокойно."
+    }
+   ],
+   "questions": [
+    {
+     "q": "При каком условии цена фиксирована?",
+     "opts": [
+      "При автосписании со счёта",
+      "При оплате наличными",
+      "При подписании сегодня"
+     ]
+    },
+    {
+     "q": "Когда нельзя сменить поставщика без штрафа?",
+     "opts": [
+      "Если выбран пакет с доп. скидкой",
+      "Никогда",
+      "В первый месяц"
+     ]
+    },
+    {
+     "q": "Что решает клиент?",
+     "opts": [
+      "Почитать договор дома",
+      "Подписать сразу",
+      "Отказаться"
+     ]
+    }
+   ],
+   "gloss": {
+    "offerta": {
+     "l": "l'offerta",
+     "ru": "предложение; in offerta — по акции"
+    },
+    "risparmierebbe": {
+     "l": "risparmiare",
+     "ru": "экономить",
+     "f": "condizionale: risparmierebbe — (Вы) сэкономили бы"
+    },
+    "fino": {
+     "ru": "fino a — до; fino a tardi — допоздна"
+    },
+    "bolletta": {
+     "ru": "счёт (за свет, газ)"
+    },
+    "interessante": {
+     "ru": "интересный"
+    },
+    "capire": {
+     "ru": "понимать"
+    },
+    "prezzo": {
+     "l": "il prezzo",
+     "ru": "цена"
+    },
+    "bloccato": {
+     "ru": "фиксированный, заблокированный"
+    },
+    "purché": {
+     "ru": "при условии, что (+ congiuntivo)"
+    },
+    "paghi": {
+     "l": "pagare",
+     "ru": "платить",
+     "f": "congiuntivo: purché lei paghi — при условии, что Вы платите"
+    },
+    "addebito": {
+     "ru": "списание; addebito automatico — автосписание"
+    },
+    "automatico": {
+     "ru": "автоматический"
+    },
+    "conto": {
+     "l": "il conto",
+     "ru": "счёт"
+    },
+    "caso": {
+     "ru": "случай; nel caso in cui — в случае, если"
+    },
+    "cui": {
+     "ru": "который (после предлога)",
+     "f": "in cui — в которой"
+    },
+    "volessi": {
+     "l": "volere",
+     "ru": "хотеть",
+     "f": "congiuntivo: nel caso in cui volessi — если бы я захотел"
+    },
+    "cambiare": {
+     "ru": "менять, обменивать"
+    },
+    "fornitore": {
+     "ru": "поставщик"
+    },
+    "scadenza": {
+     "ru": "окончание срока"
+    },
+    "farlo": {
+     "l": "fare + lo",
+     "ru": "делать это"
+    },
+    "qualsiasi": {
+     "ru": "любой"
+    },
+    "momento": {
+     "ru": "момент"
+    },
+    "penali": {
+     "l": "penale",
+     "ru": "штраф (по договору)",
+     "f": "penali — штрафы"
+    },
+    "abbia": {
+     "l": "avere",
+     "ru": "иметь",
+     "f": "congiuntivo: имеет"
+    },
+    "scelto": {
+     "l": "scegliere",
+     "ru": "выбирать",
+     "f": "ha scelto — выбрала"
+    },
+    "pacchetto": {
+     "ru": "пакет (услуг)"
+    },
+    "sconto": {
+     "l": "lo sconto",
+     "ru": "скидка"
+    },
+    "extra": {
+     "ru": "дополнительный"
+    },
+    "quindi": {
+     "ru": "поэтому"
+    },
+    "sarei": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "condizionale: sarei legato — я был бы привязан"
+    },
+    "legato": {
+     "l": "legare",
+     "ru": "связывать",
+     "f": "sarei legato — был бы привязан"
+    },
+    "esatto": {
+     "ru": "именно, точно"
+    },
+    "vale": {
+     "l": "valere",
+     "ru": "стоить",
+     "f": "vale più di — стоит больше, чем"
+    },
+    "centoventi": {
+     "ru": "сто двадцать"
+    },
+    "preferisco": {
+     "l": "preferire",
+     "ru": "предпочитать",
+     "f": "preferisco — предпочитаю"
+    },
+    "restare": {
+     "ru": "оставаться"
+    },
+    "libero": {
+     "ru": "свободный; il tempo libero — свободное время"
+    },
+    "leggere": {
+     "ru": "читать"
+    },
+    "contratto": {
+     "l": "il contratto",
+     "ru": "договор"
+    },
+    "firmare": {
+     "ru": "подписывать"
+    },
+    "patto": {
+     "ru": "договорённость; a patto che — при условии, что"
+    },
+    "faccia": {
+     "l": "fare",
+     "ru": "делать",
+     "f": "congiuntivo: mi faccia sapere — дайте мне знать"
+    },
+    "sapere": {
+     "ru": "знать; far sapere — сообщить"
+    },
+    "entro": {
+     "ru": "в течение, не позднее"
+    },
+    "scade": {
+     "l": "scadere",
+     "ru": "истекать",
+     "f": "scade — истекает"
+    },
+    "firmo": {
+     "l": "firmare",
+     "ru": "подписывать",
+     "f": "non firmo — не подписываю"
+    },
+    "niente": {
+     "ru": "ничего; per niente — совсем (не)"
+    },
+    "averlo": {
+     "l": "avere",
+     "ru": "иметь",
+     "f": "senza averlo letto — не прочитав его"
+    },
+    "letto": {
+     "l": "leggere",
+     "ru": "читать",
+     "f": "ho letto — я прочитала; averlo letto — прочитав его"
+    },
+    "calma": {
+     "l": "la calma",
+     "ru": "спокойствие; con calma — не спеша"
+    }
+   }
+  },
+  {
+   "id": "dlg/b2-06-spot",
+   "title": "Рекламный ролик",
+   "titleIt": "Lo spot",
+   "emoji": "📺",
+   "after": "b2/86-pubblicita",
+   "situation": "Двое друзей обсуждают новую рекламу кофе.",
+   "speakers": {
+    "A": {
+     "name": "Giorgio",
+     "emoji": "👨"
+    },
+    "B": {
+     "name": "Silvia",
+     "emoji": "👩‍🦱"
+    }
+   },
+   "me": "B",
+   "lines": [
+    {
+     "who": "A",
+     "it": "Hai visto il nuovo spot di quella marca di caffè? Quello con l'attore americano.",
+     "ru": "Ты видела новую рекламу той марки кофе? С американским актёром."
+    },
+    {
+     "who": "B",
+     "it": "Sì, l'avranno trasmesso dieci volte stasera! Chissà quanto l'avranno pagato.",
+     "ru": "Да, её сегодня показали, наверное, раз десять! Интересно, сколько ему заплатили."
+    },
+    {
+     "who": "A",
+     "it": "Avrà preso qualche milione, come minimo. E le riprese saranno costate una fortuna.",
+     "ru": "Получил, наверное, пару миллионов как минимум. А съёмки, наверное, стоили целое состояние."
+    },
+    {
+     "who": "B",
+     "it": "Eppure del caffè non si parla quasi: si vedono solo il mare, una villa e lui che sorride.",
+     "ru": "И при этом о кофе почти ни слова: видно только море, виллу и его улыбку."
+    },
+    {
+     "who": "A",
+     "it": "È questo il trucco: non vendono un prodotto, vendono uno stile di vita.",
+     "ru": "В этом и фокус: продают не продукт, а образ жизни."
+    },
+    {
+     "who": "B",
+     "it": "Sarà, ma io continuo a comprare quello del supermercato, che costa la metà.",
+     "ru": "Может быть, но я продолжаю покупать кофе из супермаркета — он вдвое дешевле."
+    },
+    {
+     "who": "A",
+     "it": "E se ti dicessi che quel caffè è prodotto nella stessa fabbrica?",
+     "ru": "А если я скажу тебе, что тот кофе делают на той же фабрике?"
+    },
+    {
+     "who": "B",
+     "it": "Davvero? Sarà una leggenda metropolitana. Dove l'hai letto?",
+     "ru": "Правда? Наверное, городская легенда. Где ты это прочитал?"
+    },
+    {
+     "who": "A",
+     "it": "In un articolo su internet… che a sua volta sarà stato sponsorizzato da qualcuno.",
+     "ru": "В статье в интернете… которую, наверное, тоже кто-то проспонсировал."
+    },
+    {
+     "who": "B",
+     "it": "Appunto! Non ci si può fidare di nessuno, né degli spot né degli articoli.",
+     "ru": "Вот именно! Никому нельзя доверять — ни рекламе, ни статьям."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Кто снимается в рекламе?",
+     "opts": [
+      "Американский актёр",
+      "Футболист",
+      "Певица"
+     ]
+    },
+    {
+     "q": "Что, по словам Джорджо, продаёт реклама?",
+     "opts": [
+      "Образ жизни",
+      "Только кофе",
+      "Путешествия"
+     ]
+    },
+    {
+     "q": "Почему Сильвия покупает кофе в супермаркете?",
+     "opts": [
+      "Он вдвое дешевле",
+      "Он вкуснее",
+      "Он итальянский"
+     ]
+    }
+   ],
+   "gloss": {
+    "visto": {
+     "l": "vedere",
+     "ru": "видеть",
+     "f": "hai visto? — ты видел?"
+    },
+    "nuovo": {
+     "ru": "новый; новенький"
+    },
+    "spot": {
+     "ru": "рекламный ролик"
+    },
+    "quella": {
+     "l": "quello",
+     "ru": "тот",
+     "f": "quella — та"
+    },
+    "marca": {
+     "ru": "марка, бренд"
+    },
+    "caffè": {
+     "l": "il caffè",
+     "ru": "кофе"
+    },
+    "quello": {
+     "ru": "тот"
+    },
+    "attore": {
+     "ru": "актёр"
+    },
+    "americano": {
+     "ru": "американский"
+    },
+    "avranno": {
+     "l": "avere",
+     "ru": "иметь",
+     "f": "futuro-догадка: l'avranno trasmesso — наверное, показали"
+    },
+    "trasmesso": {
+     "l": "trasmettere",
+     "ru": "показывать (по ТВ)",
+     "f": "l'avranno trasmesso — наверное, показали"
+    },
+    "volte": {
+     "l": "la volta",
+     "ru": "раз",
+     "f": "мн. ч.; due volte al giorno — два раза в день"
+    },
+    "stasera": {
+     "ru": "сегодня вечером"
+    },
+    "chissà": {
+     "ru": "кто знает; интересно"
+    },
+    "pagato": {
+     "l": "pagare",
+     "ru": "платить",
+     "f": "причастие: заплатили"
+    },
+    "avrà": {
+     "l": "avere",
+     "ru": "иметь",
+     "f": "futuro-догадка: avrà preso — наверное, получил"
+    },
+    "preso": {
+     "l": "prendere",
+     "ru": "брать",
+     "f": "причастие: взял(а)"
+    },
+    "milione": {
+     "ru": "миллион"
+    },
+    "minimo": {
+     "ru": "минимум; come minimo — как минимум"
+    },
+    "riprese": {
+     "l": "ripresa",
+     "ru": "съёмка",
+     "f": "le riprese — съёмки"
+    },
+    "saranno": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "futuro-догадка: saranno costate — наверное, стоили"
+    },
+    "costate": {
+     "l": "costare",
+     "ru": "стоить",
+     "f": "saranno costate — наверное, стоили"
+    },
+    "fortuna": {
+     "ru": "удача; una fortuna — целое состояние"
+    },
+    "eppure": {
+     "ru": "и всё же"
+    },
+    "parla": {
+     "l": "parlare",
+     "ru": "говорить",
+     "f": "parla — говорит; se ne parla — об этом говорят"
+    },
+    "quasi": {
+     "ru": "почти"
+    },
+    "vedono": {
+     "l": "vedere",
+     "ru": "видеть",
+     "f": "si vedono — видны"
+    },
+    "mare": {
+     "l": "il mare",
+     "ru": "море"
+    },
+    "villa": {
+     "ru": "вилла, загородный дом"
+    },
+    "sorride": {
+     "l": "sorridere",
+     "ru": "улыбаться",
+     "f": "sorride — улыбается"
+    },
+    "trucco": {
+     "ru": "фокус, уловка"
+    },
+    "vendono": {
+     "l": "vendere",
+     "ru": "продавать",
+     "f": "vendono — продают"
+    },
+    "prodotto": {
+     "ru": "продукт; è prodotto — производится"
+    },
+    "stile": {
+     "ru": "стиль; uno stile di vita — образ жизни"
+    },
+    "vita": {
+     "l": "la vita",
+     "ru": "жизнь"
+    },
+    "sarà": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "futuro: будет"
+    },
+    "continuo": {
+     "l": "continuare",
+     "ru": "продолжать",
+     "f": "continuo a — я продолжаю"
+    },
+    "comprare": {
+     "ru": "покупать"
+    },
+    "supermercato": {
+     "l": "il supermercato",
+     "ru": "супермаркет"
+    },
+    "metà": {
+     "l": "la metà",
+     "ru": "половина"
+    },
+    "dicessi": {
+     "l": "dire",
+     "ru": "говорить",
+     "f": "congiuntivo: se ti dicessi — если бы я тебе сказал"
+    },
+    "quel": {
+     "l": "quello",
+     "ru": "тот",
+     "f": "quel — тот"
+    },
+    "stessa": {
+     "l": "stesso",
+     "ru": "тот же самый",
+     "f": "la stessa — та же; stasera stessa — сегодня же вечером"
+    },
+    "fabbrica": {
+     "ru": "фабрика, завод"
+    },
+    "davvero": {
+     "ru": "правда, действительно"
+    },
+    "leggenda": {
+     "ru": "легенда; leggenda metropolitana — городская легенда"
+    },
+    "metropolitana": {
+     "l": "metropolitano",
+     "ru": "городской",
+     "f": "leggenda metropolitana — городская легенда"
+    },
+    "letto": {
+     "l": "leggere",
+     "ru": "читать",
+     "f": "ho letto — я прочитала; averlo letto — прочитав его"
+    },
+    "articolo": {
+     "l": "l'articolo",
+     "ru": "статья"
+    },
+    "internet": {
+     "ru": "интернет"
+    },
+    "volta": {
+     "ru": "раз; a sua volta — в свою очередь"
+    },
+    "sponsorizzato": {
+     "l": "sponsorizzare",
+     "ru": "спонсировать",
+     "f": "sarà stato sponsorizzato — наверное, проспонсировали"
+    },
+    "qualcuno": {
+     "ru": "кто-то"
+    },
+    "appunto": {
+     "ru": "вот именно"
+    },
+    "fidare": {
+     "ru": "ci si può fidare — можно доверять"
+    },
+    "nessuno": {
+     "ru": "никто"
+    },
+    "né": {
+     "ru": "ни; né… né — ни… ни"
+    },
+    "articoli": {
+     "l": "articolo",
+     "ru": "статья",
+     "f": "articoli — статьи"
+    }
+   }
+  },
+  {
+   "id": "dlg/b2-07-canile",
+   "title": "В приюте для собак",
+   "titleIt": "Al canile",
+   "emoji": "🐕",
+   "after": "b2/88-animali",
+   "situation": "Посетитель пришёл в приют, чтобы взять собаку.",
+   "speakers": {
+    "A": {
+     "name": "Volontaria",
+     "emoji": "👩‍🦰"
+    },
+    "B": {
+     "name": "Visitatore",
+     "emoji": "🧑"
+    }
+   },
+   "me": "B",
+   "lines": [
+    {
+     "who": "A",
+     "it": "Benvenuto! Ha già un'idea del cane che vorrebbe adottare?",
+     "ru": "Добро пожаловать! Вы уже представляете, какую собаку хотели бы взять?"
+    },
+    {
+     "who": "B",
+     "it": "Non proprio. Vivo in un appartamento piccolo, quindi pensavo a un cane di taglia media.",
+     "ru": "Не совсем. Я живу в маленькой квартире, поэтому думал о собаке среднего размера."
+    },
+    {
+     "who": "A",
+     "it": "Allora le presento Briciola. È una cagnolina il cui padrone è morto l'anno scorso.",
+     "ru": "Тогда познакомьтесь с Бричолой. Это собачка, чей хозяин умер в прошлом году."
+    },
+    {
+     "who": "B",
+     "it": "Poverina… Sembra molto dolce. Com'è il suo carattere?",
+     "ru": "Бедняжка… Кажется очень ласковой. Какой у неё характер?"
+    },
+    {
+     "who": "A",
+     "it": "È tranquilla e affettuosa, ma ha bisogno di tempo per fidarsi. I suoi occhi tristi commuovono tutti.",
+     "ru": "Спокойная и ласковая, но ей нужно время, чтобы довериться. Её грустные глаза всех трогают."
+    },
+    {
+     "who": "B",
+     "it": "Va d'accordo con i gatti? Ho un gatto anziano, la cui pazienza ha dei limiti.",
+     "ru": "Она ладит с кошками? У меня пожилой кот, чьё терпение не безгранично."
+    },
+    {
+     "who": "A",
+     "it": "Sì, qui al canile vive con due gatti senza problemi.",
+     "ru": "Да, здесь, в приюте, она без проблем живёт с двумя кошками."
+    },
+    {
+     "who": "B",
+     "it": "Perfetto. Quali sono i passi per l'adozione?",
+     "ru": "Отлично. Что нужно сделать, чтобы её взять?"
+    },
+    {
+     "who": "A",
+     "it": "Deve compilare un modulo e fare un colloquio. Poi verremo a vedere la casa, per essere sicuri che si trovi bene.",
+     "ru": "Нужно заполнить анкету и пройти собеседование. Потом мы приедем посмотреть дом, чтобы убедиться, что ей будет хорошо."
+    },
+    {
+     "who": "B",
+     "it": "Benissimo. Posso portarla a fare una passeggiata già oggi?",
+     "ru": "Прекрасно. Можно уже сегодня взять её на прогулку?"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Какую собаку хочет посетитель?",
+     "opts": [
+      "Среднего размера",
+      "Очень большую",
+      "Щенка"
+     ]
+    },
+    {
+     "q": "Что случилось с хозяином Бричолы?",
+     "opts": [
+      "Он умер в прошлом году",
+      "Он уехал",
+      "Он её потерял"
+     ]
+    },
+    {
+     "q": "Что нужно, чтобы взять собаку?",
+     "opts": [
+      "Анкета, собеседование и проверка дома",
+      "Только деньги",
+      "Ничего"
+     ]
+    }
+   ],
+   "gloss": {
+    "benvenuto": {
+     "ru": "добро пожаловать"
+    },
+    "idea": {
+     "ru": "идея"
+    },
+    "cane": {
+     "l": "il cane",
+     "ru": "собака"
+    },
+    "vorrebbe": {
+     "l": "volere",
+     "ru": "хотеть",
+     "f": "vorrebbe — (Вы) хотели бы"
+    },
+    "adottare": {
+     "ru": "взять (животное), усыновить"
+    },
+    "vivo": {
+     "l": "vivere",
+     "ru": "жить",
+     "f": "я живу"
+    },
+    "appartamento": {
+     "ru": "квартира"
+    },
+    "quindi": {
+     "ru": "поэтому"
+    },
+    "pensavo": {
+     "l": "pensare",
+     "ru": "думать",
+     "f": "я думал"
+    },
+    "taglia": {
+     "l": "la taglia",
+     "ru": "размер (одежды)"
+    },
+    "media": {
+     "l": "medio",
+     "ru": "средний",
+     "f": "taglia media — средний размер"
+    },
+    "presento": {
+     "l": "presentare",
+     "ru": "представлять",
+     "f": "le presento — познакомьтесь с"
+    },
+    "briciola": {
+     "ru": "Бричола (кличка; «крошка»)"
+    },
+    "cagnolina": {
+     "ru": "собачка (cagna + -olina)"
+    },
+    "cui": {
+     "ru": "который (после предлога)",
+     "f": "in cui — в которой"
+    },
+    "padrone": {
+     "ru": "хозяин"
+    },
+    "morto": {
+     "l": "morire",
+     "ru": "умирать",
+     "f": "è morto — умер"
+    },
+    "scorso": {
+     "ru": "прошлый"
+    },
+    "poverina": {
+     "ru": "бедняжка"
+    },
+    "sembra": {
+     "l": "sembrare",
+     "ru": "казаться",
+     "f": "кажется"
+    },
+    "dolce": {
+     "ru": "сладкий; десерт"
+    },
+    "carattere": {
+     "ru": "характер"
+    },
+    "tranquilla": {
+     "ru": "спокойный"
+    },
+    "affettuosa": {
+     "l": "affettuoso",
+     "ru": "ласковый",
+     "f": "affettuosa — ласковая"
+    },
+    "bisogno": {
+     "ru": "нужда; avere bisogno di — нуждаться в"
+    },
+    "fidarsi": {
+     "ru": "доверять"
+    },
+    "suoi": {
+     "l": "suo",
+     "ru": "его, её",
+     "f": "i suoi — его/её (мн. ч.)"
+    },
+    "occhi": {
+     "l": "occhio",
+     "ru": "глаз",
+     "f": "occhi — глаза"
+    },
+    "tristi": {
+     "l": "triste",
+     "ru": "грустный",
+     "f": "tristi — грустные"
+    },
+    "commuovono": {
+     "l": "commuovere",
+     "ru": "трогать (до слёз)",
+     "f": "commuovono — трогают"
+    },
+    "accordo": {
+     "ru": "согласие; d'accordo — договорились, согласен"
+    },
+    "gatti": {
+     "l": "gatto",
+     "ru": "кот, кошка",
+     "f": "gatti — кошки"
+    },
+    "gatto": {
+     "l": "il gatto",
+     "ru": "кот, кошка"
+    },
+    "anziano": {
+     "ru": "пожилой"
+    },
+    "pazienza": {
+     "ru": "терпение; pazienza! — ну и ладно!"
+    },
+    "limiti": {
+     "l": "limite",
+     "ru": "предел",
+     "f": "ha dei limiti — небезгранично"
+    },
+    "canile": {
+     "ru": "приют для собак"
+    },
+    "vive": {
+     "l": "vivere",
+     "ru": "жить",
+     "f": "живёт"
+    },
+    "problemi": {
+     "l": "problema",
+     "ru": "проблема",
+     "f": "problemi — проблемы"
+    },
+    "quali": {
+     "l": "quale",
+     "ru": "какой",
+     "f": "мн. ч.: какие"
+    },
+    "passi": {
+     "l": "il passo",
+     "ru": "шаг",
+     "f": "a due passi — в двух шагах"
+    },
+    "adozione": {
+     "ru": "усыновление; здесь: забрать животное домой"
+    },
+    "deve": {
+     "l": "dovere",
+     "ru": "быть должным",
+     "f": "deve — должен, должна"
+    },
+    "compilare": {
+     "ru": "заполнять (анкету)"
+    },
+    "modulo": {
+     "ru": "бланк, анкета"
+    },
+    "fare": {
+     "ru": "делать"
+    },
+    "colloquio": {
+     "ru": "собеседование"
+    },
+    "verremo": {
+     "l": "venire",
+     "ru": "приходить",
+     "f": "futuro: verremo — мы приедем"
+    },
+    "vedere": {
+     "ru": "видеть, смотреть"
+    },
+    "essere": {
+     "ru": "быть"
+    },
+    "sicuri": {
+     "l": "sicuro",
+     "ru": "уверенный",
+     "f": "essere sicuri — убедиться"
+    },
+    "trovi": {
+     "l": "trovarsi",
+     "ru": "чувствовать себя",
+     "f": "congiuntivo: che si trovi bene — что ей будет хорошо"
+    },
+    "benissimo": {
+     "l": "bene",
+     "ru": "хорошо",
+     "f": "очень хорошо, прекрасно"
+    },
+    "portarla": {
+     "l": "portare",
+     "ru": "водить",
+     "f": "portarla a fare una passeggiata — вывести её на прогулку"
+    },
+    "passeggiata": {
+     "ru": "прогулка"
+    }
+   }
+  },
+  {
+   "id": "dlg/b2-08-uffizi",
+   "title": "В галерее Уффици",
+   "titleIt": "Agli Uffizi",
+   "emoji": "🖼️",
+   "after": "b2/96-patrimonio",
+   "situation": "Туристка разговаривает с экскурсоводом в галерее Уффици во Флоренции.",
+   "speakers": {
+    "A": {
+     "name": "Guida",
+     "emoji": "🧑‍🏫"
+    },
+    "B": {
+     "name": "Turista",
+     "emoji": "👩"
+    }
+   },
+   "me": "B",
+   "lines": [
+    {
+     "who": "A",
+     "it": "Questa è la Nascita di Venere di Botticelli. L'aveva già vista dal vivo?",
+     "ru": "Это «Рождение Венеры» Боттичелли. Вы её уже видели вживую?"
+    },
+    {
+     "who": "B",
+     "it": "No, l'avevo vista solo nei libri. Dal vivo è molto più grande di quanto immaginassi!",
+     "ru": "Нет, я видела её только в книгах. Вживую она гораздо больше, чем я представляла!"
+    },
+    {
+     "who": "A",
+     "it": "Lo dicono in tanti. Quanti musei ha visitato a Firenze?",
+     "ru": "Многие так говорят. Сколько музеев вы посетили во Флоренции?"
+    },
+    {
+     "who": "B",
+     "it": "Ne ho visitati tre in due giorni. Ieri sono stata all'Accademia.",
+     "ru": "Посетила три за два дня. Вчера была в Академии."
+    },
+    {
+     "who": "A",
+     "it": "Allora ha visto il David di Michelangelo. Le statue che ha scolpito sono tra le più famose al mondo.",
+     "ru": "Тогда вы видели «Давида» Микеланджело. Статуи, которые он изваял, — одни из самых известных в мире."
+    },
+    {
+     "who": "B",
+     "it": "Sì, l'ho ammirato per mezz'ora. Ma le foto che ho fatto non rendono l'idea.",
+     "ru": "Да, я любовалась им полчаса. Но фотографии, которые я сделала, не передают впечатления."
+    },
+    {
+     "who": "A",
+     "it": "Sa che durante la guerra molte opere degli Uffizi sono state nascoste in campagna per salvarle?",
+     "ru": "Вы знаете, что во время войны многие работы Уффици спрятали за городом, чтобы спасти их?"
+    },
+    {
+     "who": "B",
+     "it": "Non lo sapevo. E sono state ritrovate tutte?",
+     "ru": "Не знала. И их все нашли?"
+    },
+    {
+     "who": "A",
+     "it": "Quasi tutte. Alcune sono tornate solo dopo molti anni.",
+     "ru": "Почти все. Некоторые вернулись только через много лет."
+    },
+    {
+     "who": "B",
+     "it": "Che storia! Grazie, questa visita me la ricorderò a lungo.",
+     "ru": "Какая история! Спасибо, эту экскурсию я запомню надолго."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Где туристка раньше видела «Рождение Венеры»?",
+     "opts": [
+      "Только в книгах",
+      "В Москве",
+      "По телевизору"
+     ]
+    },
+    {
+     "q": "Сколько музеев она посетила?",
+     "opts": [
+      "Три за два дня",
+      "Один",
+      "Десять"
+     ]
+    },
+    {
+     "q": "Что сделали с картинами во время войны?",
+     "opts": [
+      "Спрятали за городом",
+      "Продали",
+      "Отправили в Америку"
+     ]
+    }
+   ],
+   "gloss": {
+    "nascita": {
+     "ru": "рождение; la Nascita di Venere — «Рождение Венеры»"
+    },
+    "venere": {
+     "ru": "Венера"
+    },
+    "botticelli": {
+     "ru": "Боттичелли (художник)"
+    },
+    "vista": {
+     "l": "vedere",
+     "ru": "видеть",
+     "f": "l'aveva vista — Вы её видели"
+    },
+    "vivo": {
+     "l": "vivere",
+     "ru": "жить",
+     "f": "я живу"
+    },
+    "avevo": {
+     "l": "avere",
+     "ru": "иметь",
+     "f": "l'avevo vista — я её видела (раньше)"
+    },
+    "libri": {
+     "l": "libro",
+     "ru": "книга",
+     "f": "libri — книги"
+    },
+    "immaginassi": {
+     "l": "immaginare",
+     "ru": "представлять",
+     "f": "congiuntivo: di quanto immaginassi — чем я представляла"
+    },
+    "dicono": {
+     "l": "dire",
+     "ru": "говорить",
+     "f": "говорят"
+    },
+    "musei": {
+     "l": "museo",
+     "ru": "музей",
+     "f": "musei — музеи"
+    },
+    "visitato": {
+     "l": "visitare",
+     "ru": "посещать",
+     "f": "ha visitato — (Вы) посетили"
+    },
+    "firenze": {
+     "l": "Firenze",
+     "ru": "Флоренция"
+    },
+    "visitati": {
+     "l": "visitare",
+     "ru": "посещать",
+     "f": "ne ho visitati tre — я посетила три"
+    },
+    "accademia": {
+     "ru": "академия; l'Accademia — галерея Академии во Флоренции"
+    },
+    "visto": {
+     "l": "vedere",
+     "ru": "видеть",
+     "f": "hai visto? — ты видел?"
+    },
+    "david": {
+     "ru": "«Давид» (статуя Микеланджело)"
+    },
+    "michelangelo": {
+     "ru": "Микеланджело (имя)"
+    },
+    "statue": {
+     "l": "statua",
+     "ru": "статуя",
+     "f": "statue — статуи"
+    },
+    "scolpito": {
+     "l": "scolpire",
+     "ru": "ваять",
+     "f": "ha scolpito — изваял"
+    },
+    "famose": {
+     "l": "famoso",
+     "ru": "знаменитый",
+     "f": "famose — знаменитые"
+    },
+    "mondo": {
+     "ru": "мир; di tutto il mondo — со всего мира"
+    },
+    "ammirato": {
+     "l": "ammirare",
+     "ru": "любоваться",
+     "f": "l'ho ammirato — я им любовалась"
+    },
+    "mezz'": {
+     "l": "mezzo",
+     "ru": "половина",
+     "f": "mezz'ora — полчаса"
+    },
+    "foto": {
+     "l": "la foto",
+     "ru": "фото, фотография (мн. ч. тоже foto)"
+    },
+    "rendono": {
+     "l": "rendere",
+     "ru": "передавать",
+     "f": "non rendono l'idea — не передают впечатления"
+    },
+    "idea": {
+     "ru": "идея"
+    },
+    "sa": {
+     "l": "sapere",
+     "ru": "знать",
+     "f": "sa che…? — (Вы) знаете, что…?"
+    },
+    "durante": {
+     "ru": "во время"
+    },
+    "guerra": {
+     "ru": "война"
+    },
+    "molte": {
+     "l": "molto",
+     "ru": "много",
+     "f": "molte — многие (ж. р.)"
+    },
+    "opere": {
+     "l": "l'opera",
+     "ru": "опера; произведение",
+     "f": "мн. ч."
+    },
+    "uffizi": {
+     "ru": "Уффици (галерея во Флоренции)"
+    },
+    "state": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "sono state nascoste — были спрятаны"
+    },
+    "nascoste": {
+     "l": "nascondere",
+     "ru": "прятать",
+     "f": "sono state nascoste — были спрятаны"
+    },
+    "campagna": {
+     "ru": "деревня, сельская местность"
+    },
+    "salvarle": {
+     "l": "salvare",
+     "ru": "спасать",
+     "f": "salvarle — спасти их"
+    },
+    "sapevo": {
+     "l": "sapere",
+     "ru": "знать",
+     "f": "imperfetto: non sapevo — я не знал"
+    },
+    "ritrovate": {
+     "l": "ritrovare",
+     "ru": "находить (потерянное)",
+     "f": "sono state ritrovate — были найдены"
+    },
+    "tutte": {
+     "l": "tutto",
+     "ru": "все",
+     "f": "ж. р. мн. ч."
+    },
+    "quasi": {
+     "ru": "почти"
+    },
+    "alcune": {
+     "l": "alcuno",
+     "ru": "некоторые",
+     "f": "ж. р. мн. ч."
+    },
+    "tornate": {
+     "l": "tornare",
+     "ru": "возвращаться",
+     "f": "sono tornate — вернулись"
+    },
+    "molti": {
+     "l": "molto",
+     "ru": "много",
+     "f": "molti — многие"
+    },
+    "storia": {
+     "l": "la storia",
+     "ru": "история, рассказ"
+    },
+    "visita": {
+     "ru": "посещение; приём у врача; экскурсия"
+    },
+    "ricorderò": {
+     "l": "ricordare",
+     "ru": "помнить",
+     "f": "me la ricorderò — я её запомню"
+    },
+    "lungo": {
+     "ru": "длинный; a lungo — надолго"
+    }
+   }
+  }
+ ]
+}

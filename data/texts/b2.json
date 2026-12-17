@@ -2,6 +2,1006 @@
  "level": "B2",
  "texts": [
   {
+   "id": "text/b2-05-assistente",
+   "title": "Мой помощник — искусственный интеллект",
+   "titleIt": "Il mio assistente artificiale",
+   "emoji": "🤖",
+   "after": "b2/76-tecnologia",
+   "paragraphs": [
+    [
+     {
+      "it": "Quando ho cominciato a usare un assistente basato sull'intelligenza artificiale, ero piuttosto scettico.",
+      "ru": "Когда я начал пользоваться помощником на основе искусственного интеллекта, я был настроен довольно скептически."
+     },
+     {
+      "it": "Pensavo che fosse soltanto una moda, destinata a sparire in pochi mesi.",
+      "ru": "Я думал, что это просто мода, которая исчезнет через несколько месяцев."
+     }
+    ],
+    [
+     {
+      "it": "Oggi lo uso ogni giorno: mi aiuta a scrivere le email più noiose, a riassumere documenti lunghissimi e perfino a pianificare i pasti della settimana.",
+      "ru": "Сегодня я пользуюсь им каждый день: он помогает мне писать самые скучные письма, пересказывать очень длинные документы и даже планировать меню на неделю."
+     },
+     {
+      "it": "Se non l'avessi provato, adesso passerei ancora le serate a rispondere ai messaggi di lavoro.",
+      "ru": "Если бы я его не попробовал, я бы до сих пор проводил вечера, отвечая на рабочие сообщения."
+     }
+    ],
+    [
+     {
+      "it": "Eppure non mi fido ciecamente: l'assistente a volte inventa dati con una sicurezza disarmante.",
+      "ru": "И всё же я не доверяю ему слепо: иногда помощник выдумывает данные с обезоруживающей уверенностью."
+     },
+     {
+      "it": "Una volta mi ha citato un libro che non esiste, e se non avessi controllato, oggi il mio capo non si fiderebbe più di me.",
+      "ru": "Однажды он сослался на книгу, которой не существует, и если бы я не проверил, сегодня мой начальник мне бы больше не доверял."
+     }
+    ],
+    [
+     {
+      "it": "Il vero rischio, secondo me, è smettere di pensare con la propria testa.",
+      "ru": "Настоящий риск, по-моему, — перестать думать своей головой."
+     },
+     {
+      "it": "Per questo uso l'intelligenza artificiale come un collega brillante ma distratto: ascolto i suoi consigli, ma l'ultima parola è sempre la mia.",
+      "ru": "Поэтому я отношусь к искусственному интеллекту как к блестящему, но рассеянному коллеге: слушаю его советы, но последнее слово всегда за мной."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Что рассказчик думал вначале?",
+     "opts": [
+      "Что это просто мода",
+      "Что это опасно",
+      "Что это слишком дорого"
+     ]
+    },
+    {
+     "q": "Чем помогает ему ассистент?",
+     "opts": [
+      "Пишет скучные письма и пересказывает документы",
+      "Водит машину",
+      "Готовит еду"
+     ]
+    },
+    {
+     "q": "Что однажды случилось?",
+     "opts": [
+      "Ассистент сослался на несуществующую книгу",
+      "Ассистент удалил файлы",
+      "Ассистент отправил письмо начальнику"
+     ]
+    },
+    {
+     "q": "Как он теперь относится к ИИ?",
+     "opts": [
+      "Как к блестящему, но рассеянному коллеге",
+      "Как к начальнику",
+      "Он им больше не пользуется"
+     ]
+    }
+   ],
+   "gloss": {
+    "cominciato": {
+     "l": "cominciare",
+     "ru": "начать",
+     "f": "причастие"
+    },
+    "usare": {
+     "ru": "использовать"
+    },
+    "assistente": {
+     "ru": "помощник, ассистент"
+    },
+    "basato": {
+     "l": "basare",
+     "ru": "основывать",
+     "f": "basato su — основанный на"
+    },
+    "sull'": {
+     "l": "su",
+     "ru": "на",
+     "f": "sull' = su + l': sull'autobus — в автобусе"
+    },
+    "intelligenza": {
+     "l": "l'intelligenza",
+     "ru": "ум, интеллект"
+    },
+    "artificiale": {
+     "l": "artificiale",
+     "ru": "искусственный",
+     "f": "intelligenza artificiale — ИИ"
+    },
+    "piuttosto": {
+     "ru": "довольно"
+    },
+    "scettico": {
+     "ru": "скептичный"
+    },
+    "pensavo": {
+     "l": "pensare",
+     "ru": "думать",
+     "f": "я думал"
+    },
+    "fosse": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "congiuntivo imperfetto"
+    },
+    "soltanto": {
+     "ru": "только"
+    },
+    "moda": {
+     "l": "la moda",
+     "ru": "мода"
+    },
+    "destinata": {
+     "l": "destinato",
+     "ru": "обречённый",
+     "f": "destinata a sparire — обречённая исчезнуть"
+    },
+    "sparire": {
+     "ru": "исчезать"
+    },
+    "pochi": {
+     "l": "poco",
+     "ru": "немного",
+     "f": "мн. ч."
+    },
+    "uso": {
+     "l": "usare",
+     "ru": "использовать",
+     "f": "lo uso — я им пользуюсь"
+    },
+    "aiuta": {
+     "l": "aiutare",
+     "ru": "помогать",
+     "f": "он помогает"
+    },
+    "scrivere": {
+     "ru": "писать"
+    },
+    "email": {
+     "l": "l'email",
+     "ru": "электронное письмо"
+    },
+    "noiose": {
+     "l": "noioso",
+     "ru": "скучный",
+     "f": "noiose — скучные"
+    },
+    "riassumere": {
+     "ru": "пересказывать кратко"
+    },
+    "documenti": {
+     "l": "documento",
+     "ru": "документ",
+     "f": "documenti — документы"
+    },
+    "lunghissimi": {
+     "l": "lungo",
+     "ru": "длинный",
+     "f": "lunghissimi — очень длинные"
+    },
+    "perfino": {
+     "ru": "даже"
+    },
+    "pianificare": {
+     "ru": "планировать"
+    },
+    "pasti": {
+     "l": "pasto",
+     "ru": "приём пищи",
+     "f": "i pasti — еда, меню"
+    },
+    "settimana": {
+     "ru": "неделя; il fine settimana — выходные"
+    },
+    "avessi": {
+     "l": "avere",
+     "ru": "иметь",
+     "f": "congiuntivo: se non l'avessi provato — если бы я не попробовал"
+    },
+    "provato": {
+     "l": "provare",
+     "ru": "пробовать",
+     "f": "l'avessi provato — (если бы) я его попробовал"
+    },
+    "passerei": {
+     "l": "passare",
+     "ru": "проводить (время)",
+     "f": "condizionale: passerei — проводил бы"
+    },
+    "serate": {
+     "l": "serata",
+     "ru": "вечер",
+     "f": "le serate — вечера"
+    },
+    "rispondere": {
+     "ru": "отвечать; rispondere di — отвечать за"
+    },
+    "messaggi": {
+     "l": "messaggio",
+     "ru": "сообщение",
+     "f": "messaggi — сообщения"
+    },
+    "eppure": {
+     "ru": "и всё же"
+    },
+    "fido": {
+     "l": "fidarsi",
+     "ru": "доверять",
+     "f": "mi fido di te — доверяю тебе"
+    },
+    "ciecamente": {
+     "ru": "слепо"
+    },
+    "volte": {
+     "l": "la volta",
+     "ru": "раз",
+     "f": "мн. ч.; due volte al giorno — два раза в день"
+    },
+    "inventa": {
+     "l": "inventare",
+     "ru": "выдумывать",
+     "f": "inventa — выдумывает"
+    },
+    "dati": {
+     "l": "dato",
+     "ru": "данные",
+     "f": "dati — данные"
+    },
+    "sicurezza": {
+     "ru": "уверенность; безопасность"
+    },
+    "disarmante": {
+     "ru": "обезоруживающий"
+    },
+    "volta": {
+     "ru": "раз; a sua volta — в свою очередь"
+    },
+    "citato": {
+     "l": "citare",
+     "ru": "цитировать, ссылаться",
+     "f": "mi ha citato — сослался"
+    },
+    "libro": {
+     "l": "il libro",
+     "ru": "книга"
+    },
+    "esiste": {
+     "l": "esistere",
+     "ru": "существовать",
+     "f": "non esiste — не существует"
+    },
+    "controllato": {
+     "l": "controllare",
+     "ru": "проверять",
+     "f": "ho controllato — я проверил"
+    },
+    "capo": {
+     "ru": "начальник"
+    },
+    "fiderebbe": {
+     "l": "fidarsi",
+     "ru": "доверять",
+     "f": "condizionale: non si fiderebbe — не доверял бы"
+    },
+    "vero": {
+     "ru": "правда, настоящий"
+    },
+    "rischio": {
+     "ru": "риск"
+    },
+    "secondo": {
+     "ru": "второй; secondo — согласно; secondo me — по-моему"
+    },
+    "smettere": {
+     "ru": "переставать"
+    },
+    "pensare": {
+     "ru": "думать",
+     "f": "pensarci — подумать об этом"
+    },
+    "propria": {
+     "l": "proprio",
+     "ru": "свой собственный",
+     "f": "la propria — свою"
+    },
+    "testa": {
+     "l": "la testa",
+     "ru": "голова"
+    },
+    "collega": {
+     "ru": "коллега"
+    },
+    "brillante": {
+     "ru": "блестящий"
+    },
+    "distratto": {
+     "ru": "рассеянный"
+    },
+    "ascolto": {
+     "ru": "слушание; внимание (к человеку)"
+    },
+    "suoi": {
+     "l": "suo",
+     "ru": "его, её",
+     "f": "i suoi — его/её (мн. ч.)"
+    },
+    "consigli": {
+     "l": "consiglio",
+     "ru": "совет",
+     "f": "consigli — советы"
+    },
+    "ultima": {
+     "l": "ultimo",
+     "ru": "последний",
+     "f": "l'ultima parola — последнее слово"
+    },
+    "parola": {
+     "l": "la parola",
+     "ru": "слово"
+    }
+   }
+  },
+  {
+   "id": "text/b2-06-amina",
+   "title": "История Амины",
+   "titleIt": "La storia di Amina",
+   "emoji": "🌍",
+   "after": "b2/79-immigrazione",
+   "paragraphs": [
+    [
+     {
+      "it": "Amina è arrivata a Torino dal Marocco dieci anni fa, con una valigia e due parole d'italiano.",
+      "ru": "Амина приехала в Турин из Марокко десять лет назад с одним чемоданом и парой слов по-итальянски."
+     },
+     {
+      "it": "Pur essendo laureata in chimica, per i primi anni ha lavorato come badante e come cameriera.",
+      "ru": "Хотя у неё был диплом химика, первые годы она работала сиделкой и официанткой."
+     }
+    ],
+    [
+     {
+      "it": "Sebbene fosse stanchissima, la sera frequentava un corso di lingua gratuito in una biblioteca di quartiere.",
+      "ru": "Хотя она очень уставала, по вечерам она ходила на бесплатные языковые курсы в районной библиотеке."
+     },
+     {
+      "it": "Nonostante la burocrazia, è riuscita a far riconoscere la sua laurea dopo quasi quattro anni.",
+      "ru": "Несмотря на бюрократию, ей удалось добиться признания диплома почти через четыре года."
+     }
+    ],
+    [
+     {
+      "it": "Oggi lavora in un laboratorio che analizza la qualità dell'acqua, e i colleghi la considerano una delle più preparate.",
+      "ru": "Сегодня она работает в лаборатории, которая проверяет качество воды, и коллеги считают её одной из самых знающих."
+     },
+     {
+      "it": "Per quanto ami la sua nuova vita, le mancano il mare di Casablanca e la cucina di sua madre.",
+      "ru": "Как бы она ни любила свою новую жизнь, ей не хватает моря Касабланки и маминой кухни."
+     }
+    ],
+    [
+     {
+      "it": "Il fine settimana fa la volontaria in un'associazione che aiuta i nuovi arrivati a orientarsi tra uffici e documenti.",
+      "ru": "По выходным она волонтёрит в организации, которая помогает новоприбывшим разобраться в учреждениях и документах."
+     },
+     {
+      "it": "«Nessuno mi ha regalato niente», dice, «ma molte persone mi hanno teso la mano, e adesso tocca a me».",
+      "ru": "«Мне никто ничего не подарил, — говорит она, — но многие люди протянули мне руку, и теперь моя очередь»."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Кем Амина работала первые годы?",
+     "opts": [
+      "Сиделкой и официанткой",
+      "Химиком",
+      "Учительницей"
+     ]
+    },
+    {
+     "q": "Сколько времени заняло признание диплома?",
+     "opts": [
+      "Почти четыре года",
+      "Один год",
+      "Десять лет"
+     ]
+    },
+    {
+     "q": "Чего ей не хватает?",
+     "opts": [
+      "Моря Касабланки и маминой кухни",
+      "Работы",
+      "Друзей"
+     ]
+    },
+    {
+     "q": "Что она делает по выходным?",
+     "opts": [
+      "Помогает новоприбывшим с документами",
+      "Учит итальянский",
+      "Работает в лаборатории"
+     ]
+    }
+   ],
+   "gloss": {
+    "amina": {
+     "ru": "Амина (имя)"
+    },
+    "arrivata": {
+     "l": "arrivare",
+     "ru": "приезжать",
+     "f": "è arrivata — приехала"
+    },
+    "torino": {
+     "ru": "Турин (город)"
+    },
+    "marocco": {
+     "ru": "Марокко"
+    },
+    "valigia": {
+     "l": "la valigia",
+     "ru": "чемодан"
+    },
+    "parole": {
+     "l": "la parola",
+     "ru": "слово",
+     "f": "gioco di parole — игра слов"
+    },
+    "pur": {
+     "ru": "pur + gerundio — хотя; pur essendo — хотя и была"
+    },
+    "essendo": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "gerundio: essendo — будучи; pur essendo — хотя и была"
+    },
+    "laureata": {
+     "l": "laureato",
+     "ru": "с высшим образованием",
+     "f": "laureata in chimica — с дипломом химика"
+    },
+    "chimica": {
+     "ru": "химия"
+    },
+    "primi": {
+     "l": "primo",
+     "ru": "первый",
+     "f": "мн. ч."
+    },
+    "lavorato": {
+     "l": "lavorare",
+     "ru": "работать",
+     "f": "причастие: работал(а)"
+    },
+    "badante": {
+     "ru": "сиделка"
+    },
+    "cameriera": {
+     "ru": "официантка"
+    },
+    "sebbene": {
+     "ru": "хотя (+ congiuntivo)"
+    },
+    "fosse": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "congiuntivo imperfetto"
+    },
+    "stanchissima": {
+     "l": "stanco",
+     "ru": "уставший",
+     "f": "stanchissima — очень уставшая"
+    },
+    "frequentava": {
+     "l": "frequentare",
+     "ru": "посещать",
+     "f": "imperfetto: frequentava — ходила (на курсы)"
+    },
+    "corso": {
+     "l": "il corso",
+     "ru": "курс, курсы"
+    },
+    "lingua": {
+     "ru": "язык"
+    },
+    "gratuito": {
+     "ru": "бесплатный"
+    },
+    "biblioteca": {
+     "l": "la biblioteca",
+     "ru": "библиотека"
+    },
+    "quartiere": {
+     "l": "il quartiere",
+     "ru": "район"
+    },
+    "nonostante": {
+     "ru": "несмотря на; хотя"
+    },
+    "burocrazia": {
+     "l": "la burocrazia",
+     "ru": "бюрократия"
+    },
+    "riuscita": {
+     "l": "riuscire",
+     "ru": "суметь",
+     "f": "è riuscita — ей удалось"
+    },
+    "far": {
+     "l": "fare",
+     "ru": "делать",
+     "f": "far riconoscere — добиться признания"
+    },
+    "riconoscere": {
+     "ru": "распознавать, узнавать"
+    },
+    "laurea": {
+     "ru": "диплом (о высшем образовании)"
+    },
+    "quasi": {
+     "ru": "почти"
+    },
+    "lavora": {
+     "l": "lavorare",
+     "ru": "работать",
+     "f": "он/она работает"
+    },
+    "laboratorio": {
+     "ru": "лаборатория"
+    },
+    "analizza": {
+     "l": "analizzare",
+     "ru": "анализировать",
+     "f": "analizza — проверяет, анализирует"
+    },
+    "qualità": {
+     "ru": "качество"
+    },
+    "colleghi": {
+     "l": "collega",
+     "ru": "коллега",
+     "f": "colleghi — коллеги"
+    },
+    "considerano": {
+     "l": "considerare",
+     "ru": "считать",
+     "f": "la considerano — считают её"
+    },
+    "preparate": {
+     "l": "preparato",
+     "ru": "подготовленный",
+     "f": "la più preparata — самая знающая"
+    },
+    "ami": {
+     "l": "amare",
+     "ru": "любить",
+     "f": "congiuntivo: per quanto ami — как бы она ни любила"
+    },
+    "nuova": {
+     "l": "nuovo",
+     "ru": "новый",
+     "f": "ж. р."
+    },
+    "vita": {
+     "l": "la vita",
+     "ru": "жизнь"
+    },
+    "mancano": {
+     "l": "mancare",
+     "ru": "не хватать",
+     "f": "le mancano — ей не хватает"
+    },
+    "mare": {
+     "l": "il mare",
+     "ru": "море"
+    },
+    "casablanca": {
+     "ru": "Касабланка (город)"
+    },
+    "cucina": {
+     "l": "la cucina",
+     "ru": "кухня"
+    },
+    "madre": {
+     "ru": "мать"
+    },
+    "fine": {
+     "l": "la fine",
+     "ru": "конец; alla fine — в конце"
+    },
+    "settimana": {
+     "ru": "неделя; il fine settimana — выходные"
+    },
+    "volontaria": {
+     "ru": "волонтёр (женщина)"
+    },
+    "associazione": {
+     "ru": "общество, организация"
+    },
+    "aiuta": {
+     "l": "aiutare",
+     "ru": "помогать",
+     "f": "он помогает"
+    },
+    "nuovi": {
+     "l": "nuovo",
+     "ru": "новый",
+     "f": "мн. ч."
+    },
+    "arrivati": {
+     "l": "arrivare",
+     "ru": "прибыть",
+     "f": "siamo arrivati — мы прибыли"
+    },
+    "orientarsi": {
+     "ru": "ориентироваться, разобраться"
+    },
+    "uffici": {
+     "l": "ufficio",
+     "ru": "учреждение, офис",
+     "f": "uffici — учреждения"
+    },
+    "documenti": {
+     "l": "documento",
+     "ru": "документ",
+     "f": "documenti — документы"
+    },
+    "nessuno": {
+     "ru": "никто"
+    },
+    "regalato": {
+     "l": "regalare",
+     "ru": "подарить",
+     "f": "ha regalato — подарил"
+    },
+    "niente": {
+     "ru": "ничего; per niente — совсем (не)"
+    },
+    "molte": {
+     "l": "molto",
+     "ru": "много",
+     "f": "molte — многие (ж. р.)"
+    },
+    "persone": {
+     "l": "la persona",
+     "ru": "человек",
+     "f": "мн. ч.: люди"
+    },
+    "teso": {
+     "l": "tendere",
+     "ru": "протягивать",
+     "f": "hanno teso la mano — протянули руку"
+    },
+    "mano": {
+     "ru": "рука; tendere la mano — протянуть руку"
+    },
+    "tocca": {
+     "l": "toccare",
+     "ru": "трогать; быть чьей-то очередью",
+     "f": "tocca a me — моя очередь"
+    }
+   }
+  },
+  {
+   "id": "text/b2-07-ladro",
+   "title": "Вор, который заснул",
+   "titleIt": "Il ladro addormentato",
+   "emoji": "🦹",
+   "after": "b2/81-giustizia",
+   "paragraphs": [
+    [
+     {
+      "it": "Una notizia curiosa arriva da un paese in provincia di Pisa.",
+      "ru": "Любопытная новость приходит из городка в провинции Пиза."
+     },
+     {
+      "it": "Secondo i carabinieri, un uomo di trent'anni sarebbe entrato di notte in una villa per rubare gioielli e denaro.",
+      "ru": "По данным карабинеров, тридцатилетний мужчина ночью якобы проник на виллу, чтобы украсть драгоценности и деньги."
+     }
+    ],
+    [
+     {
+      "it": "Dopo aver riempito una borsa, il ladro avrebbe trovato in cucina una bottiglia di vino pregiato e l'avrebbe bevuta quasi tutta.",
+      "ru": "Наполнив сумку, вор, по имеющимся данным, нашёл на кухне бутылку дорогого вина и выпил её почти целиком."
+     },
+     {
+      "it": "Poi si sarebbe sdraiato sul divano del salotto, dove si sarebbe addormentato profondamente.",
+      "ru": "Затем он, судя по всему, прилёг на диван в гостиной, где крепко уснул."
+     }
+    ],
+    [
+     {
+      "it": "La mattina dopo, la proprietaria lo avrebbe trovato ancora lì, che russava tranquillamente.",
+      "ru": "Наутро хозяйка, как сообщается, нашла его там же, мирно храпящим."
+     },
+     {
+      "it": "La donna, senza perdere la calma, avrebbe chiuso la porta a chiave e chiamato il 112.",
+      "ru": "Женщина, не теряя спокойствия, якобы заперла дверь на ключ и позвонила 112."
+     }
+    ],
+    [
+     {
+      "it": "L'uomo, che era già noto alle forze dell'ordine, è stato arrestato e dovrà rispondere di furto aggravato.",
+      "ru": "Мужчина, уже известный полиции, был арестован и ответит за кражу при отягчающих обстоятельствах."
+     },
+     {
+      "it": "Il suo avvocato sostiene che il cliente non ricordi nulla della serata.",
+      "ru": "Его адвокат утверждает, что клиент ничего не помнит о том вечере."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Зачем мужчина забрался на виллу?",
+     "opts": [
+      "Чтобы украсть драгоценности и деньги",
+      "Чтобы переночевать",
+      "Чтобы встретиться с хозяйкой"
+     ]
+    },
+    {
+     "q": "Что он нашёл на кухне?",
+     "opts": [
+      "Бутылку дорогого вина",
+      "Ключи от машины",
+      "Торт"
+     ]
+    },
+    {
+     "q": "Что сделала хозяйка?",
+     "opts": [
+      "Заперла дверь и позвонила в полицию",
+      "Разбудила его",
+      "Убежала из дома"
+     ]
+    },
+    {
+     "q": "Что утверждает адвокат?",
+     "opts": [
+      "Клиент ничего не помнит",
+      "Клиент невиновен",
+      "Вилла была открыта"
+     ]
+    }
+   ],
+   "gloss": {
+    "notizia": {
+     "l": "la notizia",
+     "ru": "новость"
+    },
+    "curiosa": {
+     "l": "curioso",
+     "ru": "любопытный",
+     "f": "curiosa — любопытная"
+    },
+    "arriva": {
+     "l": "arrivare",
+     "ru": "приходить",
+     "f": "arriva — приходит"
+    },
+    "paese": {
+     "l": "il paese",
+     "ru": "деревня, городок; страна"
+    },
+    "provincia": {
+     "ru": "провинция"
+    },
+    "pisa": {
+     "ru": "Пиза (город)"
+    },
+    "secondo": {
+     "ru": "второй; secondo — согласно; secondo me — по-моему"
+    },
+    "carabinieri": {
+     "l": "il carabiniere",
+     "ru": "карабинеры (полиция)",
+     "f": "мн. ч."
+    },
+    "uomo": {
+     "ru": "мужчина, человек"
+    },
+    "trent'": {
+     "ru": "trent'anni — тридцать лет"
+    },
+    "sarebbe": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "condizionale: sarebbe entrato — якобы вошёл; si sarebbe addormentato — якобы уснул"
+    },
+    "entrato": {
+     "l": "entrare",
+     "ru": "войти",
+     "f": "sarebbe entrato — якобы вошёл"
+    },
+    "notte": {
+     "l": "la notte",
+     "ru": "ночь"
+    },
+    "villa": {
+     "ru": "вилла, загородный дом"
+    },
+    "rubare": {
+     "ru": "красть"
+    },
+    "gioielli": {
+     "l": "gioiello",
+     "ru": "украшение",
+     "f": "gioielli — украшения"
+    },
+    "denaro": {
+     "ru": "деньги"
+    },
+    "aver": {
+     "l": "avere",
+     "ru": "иметь",
+     "f": "per aver vinto — за то, что победила; senza aver fatto — не сделав"
+    },
+    "riempito": {
+     "l": "riempire",
+     "ru": "наполнять",
+     "f": "dopo aver riempito — наполнив"
+    },
+    "borsa": {
+     "l": "la borsa",
+     "ru": "сумка"
+    },
+    "ladro": {
+     "ru": "вор"
+    },
+    "avrebbe": {
+     "l": "avere",
+     "ru": "иметь",
+     "f": "condizionale: avrebbe trovato — якобы нашёл; quanto avrebbe in mente? — сколько Вы имеете в виду?"
+    },
+    "trovato": {
+     "l": "trovare",
+     "ru": "найти",
+     "f": "причастие"
+    },
+    "cucina": {
+     "l": "la cucina",
+     "ru": "кухня"
+    },
+    "bottiglia": {
+     "ru": "бутылка"
+    },
+    "vino": {
+     "ru": "вино"
+    },
+    "pregiato": {
+     "ru": "ценный, дорогой"
+    },
+    "bevuta": {
+     "l": "bere",
+     "ru": "пить",
+     "f": "l'avrebbe bevuta — якобы выпил её"
+    },
+    "quasi": {
+     "ru": "почти"
+    },
+    "tutta": {
+     "l": "tutto",
+     "ru": "весь",
+     "f": "ж. р."
+    },
+    "sdraiato": {
+     "l": "sdraiarsi",
+     "ru": "ложиться",
+     "f": "si sarebbe sdraiato — якобы прилёг"
+    },
+    "divano": {
+     "ru": "диван"
+    },
+    "salotto": {
+     "ru": "гостиная"
+    },
+    "addormentato": {
+     "l": "addormentarsi",
+     "ru": "засыпать",
+     "f": "addormentato — уснувший"
+    },
+    "profondamente": {
+     "ru": "глубоко"
+    },
+    "proprietaria": {
+     "ru": "хозяйка"
+    },
+    "russava": {
+     "l": "russare",
+     "ru": "храпеть",
+     "f": "imperfetto: russava — храпел"
+    },
+    "tranquillamente": {
+     "ru": "спокойно, мирно"
+    },
+    "donna": {
+     "ru": "женщина"
+    },
+    "perdere": {
+     "ru": "терять; опаздывать на"
+    },
+    "calma": {
+     "l": "la calma",
+     "ru": "спокойствие; con calma — не спеша"
+    },
+    "chiuso": {
+     "l": "chiudere",
+     "ru": "закрывать",
+     "f": "avrebbe chiuso a chiave — якобы заперла"
+    },
+    "porta": {
+     "ru": "дверь; chiudere la porta a chiave — запереть дверь"
+    },
+    "chiave": {
+     "ru": "ключ; chiudere a chiave — запереть"
+    },
+    "chiamato": {
+     "l": "chiamare",
+     "ru": "звонить",
+     "f": "avrebbe chiamato — якобы позвонила"
+    },
+    "noto": {
+     "ru": "известный; noto alle forze dell'ordine — известный полиции"
+    },
+    "forze": {
+     "l": "forza",
+     "ru": "сила",
+     "f": "le forze dell'ordine — полиция"
+    },
+    "ordine": {
+     "ru": "порядок; le forze dell'ordine — полиция"
+    },
+    "arrestato": {
+     "l": "arrestare",
+     "ru": "арестовывать",
+     "f": "è stato arrestato — был арестован"
+    },
+    "dovrà": {
+     "l": "dovere",
+     "ru": "быть должным",
+     "f": "futuro: dovrà rispondere — должен будет ответить"
+    },
+    "rispondere": {
+     "ru": "отвечать; rispondere di — отвечать за"
+    },
+    "furto": {
+     "ru": "кража"
+    },
+    "aggravato": {
+     "ru": "отягчённый; furto aggravato — кража при отягчающих обстоятельствах"
+    },
+    "avvocato": {
+     "ru": "адвокат"
+    },
+    "sostiene": {
+     "l": "sostenere",
+     "ru": "утверждать",
+     "f": "утверждает"
+    },
+    "cliente": {
+     "ru": "клиент"
+    },
+    "ricordi": {
+     "l": "ricordare",
+     "ru": "помнить",
+     "f": "congiuntivo: non ricordi — не помнит"
+    },
+    "nulla": {
+     "ru": "ничто, ничего"
+    },
+    "serata": {
+     "l": "la serata",
+     "ru": "вечер (как он прошёл)"
+    }
+   }
+  },
+  {
    "id": "text/b2-01-venezia",
    "title": "Венеция за вход",
    "titleIt": "Venezia a pagamento",
@@ -357,6 +1357,279 @@
    }
   },
   {
+   "id": "text/b2-03-famiglia-allargata",
+   "title": "Большая сложная семья",
+   "titleIt": "Una famiglia allargata",
+   "emoji": "👨‍👩‍👧‍👦",
+   "after": "b2/85-famiglia-oggi",
+   "paragraphs": [
+    [
+     {
+      "it": "Giulia ha quattordici anni e, come dice lei, «una famiglia un po' complicata».",
+      "ru": "Джулии четырнадцать, и у неё, как она говорит, «немного сложная семья»."
+     },
+     {
+      "it": "I suoi genitori si sono separati quando aveva sei anni, e da allora vive una settimana con la mamma e una con il papà.",
+      "ru": "Её родители расстались, когда ей было шесть, и с тех пор она живёт неделю у мамы и неделю у папы."
+     }
+    ],
+    [
+     {
+      "it": "Il papà si è risposato con Anna, che aveva già due figli, mentre la mamma convive con Luca.",
+      "ru": "Папа снова женился — на Анне, у которой уже было двое детей, а мама живёт с Лукой."
+     },
+     {
+      "it": "«All'inizio ce l'avevo con tutti, soprattutto con Anna», ammette Giulia.",
+      "ru": "«Сначала я злилась на всех, особенно на Анну», — признаётся Джулия."
+     }
+    ],
+    [
+     {
+      "it": "Poi, piano piano, ha capito che Anna non voleva prendere il posto di sua madre.",
+      "ru": "Потом постепенно она поняла, что Анна не хочет занять место её мамы."
+     },
+     {
+      "it": "Oggi i due fratellastri sono i suoi migliori amici, e insieme se la cavano benissimo anche quando i genitori non ci sono.",
+      "ru": "Сегодня двое сводных братьев — её лучшие друзья, и вместе они прекрасно справляются, даже когда родителей нет дома."
+     }
+    ],
+    [
+     {
+      "it": "Certo, organizzare i compleanni e il Natale è un'impresa: ci vogliono settimane per mettere d'accordo tutti.",
+      "ru": "Конечно, устроить дни рождения и Рождество — целый подвиг: нужны недели, чтобы всех согласовать."
+     },
+     {
+      "it": "«Ma alla fine», dice Giulia ridendo, «più siamo, più regali riceviamo!»",
+      "ru": "«Но в итоге, — смеётся Джулия, — чем нас больше, тем больше подарков!»"
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Как живёт Джулия после развода родителей?",
+     "opts": [
+      "Неделю у мамы, неделю у папы",
+      "Только у папы",
+      "У бабушки"
+     ]
+    },
+    {
+     "q": "На кого Джулия сначала злилась больше всего?",
+     "opts": [
+      "На Анну",
+      "На Луку",
+      "На маму"
+     ]
+    },
+    {
+     "q": "Кем стали для неё сводные братья?",
+     "opts": [
+      "Лучшими друзьями",
+      "Соперниками",
+      "Чужими людьми"
+     ]
+    },
+    {
+     "q": "Что трудно организовать в такой семье?",
+     "opts": [
+      "Дни рождения и Рождество",
+      "Отпуск на море",
+      "Дорогу в школу"
+     ]
+    }
+   ],
+   "gloss": {
+    "giulia": {
+     "ru": "Джулия (имя)"
+    },
+    "quattordici": {
+     "ru": "четырнадцать"
+    },
+    "famiglia": {
+     "l": "la famiglia",
+     "ru": "семья"
+    },
+    "complicata": {
+     "l": "complicato",
+     "ru": "сложный",
+     "f": "ж. р."
+    },
+    "suoi": {
+     "l": "suo",
+     "ru": "его, её",
+     "f": "i suoi — его/её (мн. ч.)"
+    },
+    "genitori": {
+     "l": "i genitori",
+     "ru": "родители"
+    },
+    "separati": {
+     "l": "separarsi",
+     "ru": "расстаться",
+     "f": "si sono separati — расстались"
+    },
+    "vive": {
+     "l": "vivere",
+     "ru": "жить",
+     "f": "живёт"
+    },
+    "settimana": {
+     "ru": "неделя; il fine settimana — выходные"
+    },
+    "mamma": {
+     "l": "la mamma",
+     "ru": "мама"
+    },
+    "papà": {
+     "l": "il papà",
+     "ru": "папа"
+    },
+    "risposato": {
+     "l": "risposarsi",
+     "ru": "снова жениться",
+     "f": "si è risposato — снова женился"
+    },
+    "anna": {
+     "ru": "Анна (имя)"
+    },
+    "figli": {
+     "l": "figlio",
+     "ru": "сын; дети",
+     "f": "figli — дети (мн. ч.)"
+    },
+    "convive": {
+     "l": "convivere",
+     "ru": "жить вместе",
+     "f": "живёт вместе (без брака)"
+    },
+    "luca": {
+     "ru": "Лука (имя)"
+    },
+    "inizio": {
+     "l": "l'inizio",
+     "ru": "начало",
+     "f": "all'inizio — сначала"
+    },
+    "ce": {
+     "l": "avercela con",
+     "ru": "частица в avercela",
+     "f": "ce l'avevo con tutti — я злилась на всех"
+    },
+    "avevo": {
+     "l": "avere",
+     "ru": "иметь",
+     "f": "imperfetto: у меня было"
+    },
+    "soprattutto": {
+     "ru": "особенно"
+    },
+    "ammette": {
+     "l": "ammettere",
+     "ru": "признавать",
+     "f": "признаёт"
+    },
+    "piano": {
+     "l": "il piano",
+     "ru": "этаж",
+     "f": "al quarto piano — на пятом этаже (первый этаж у итальянцев — piano terra)"
+    },
+    "capito": {
+     "l": "capire",
+     "ru": "понять",
+     "f": "ha capito — поняла"
+    },
+    "voleva": {
+     "l": "volere",
+     "ru": "хотеть",
+     "f": "imperfetto: хотела"
+    },
+    "posto": {
+     "l": "il posto",
+     "ru": "место"
+    },
+    "madre": {
+     "ru": "мать"
+    },
+    "fratellastri": {
+     "l": "il fratellastro",
+     "ru": "сводный брат",
+     "f": "мн. ч."
+    },
+    "migliori": {
+     "l": "migliore",
+     "ru": "лучший",
+     "f": "migliori — лучшие"
+    },
+    "amici": {
+     "l": "l'amico",
+     "ru": "друг",
+     "f": "мн. ч.: друзья"
+    },
+    "cavano": {
+     "l": "cavarsela",
+     "ru": "справляться",
+     "f": "se la cavano — справляются"
+    },
+    "benissimo": {
+     "l": "bene",
+     "ru": "хорошо",
+     "f": "очень хорошо, прекрасно"
+    },
+    "organizzare": {
+     "ru": "организовывать"
+    },
+    "compleanni": {
+     "l": "il compleanno",
+     "ru": "день рождения",
+     "f": "мн. ч."
+    },
+    "natale": {
+     "l": "il Natale",
+     "ru": "Рождество"
+    },
+    "impresa": {
+     "l": "l'impresa",
+     "ru": "предприятие"
+    },
+    "vogliono": {
+     "l": "volere",
+     "ru": "хотеть",
+     "f": "они хотят"
+    },
+    "settimane": {
+     "l": "la settimana",
+     "ru": "неделя",
+     "f": "мн. ч."
+    },
+    "mettere": {
+     "ru": "класть, ставить"
+    },
+    "accordo": {
+     "ru": "согласие; d'accordo — договорились, согласен"
+    },
+    "fine": {
+     "l": "la fine",
+     "ru": "конец",
+     "f": "il fine settimana — выходные; alla fine — в конце"
+    },
+    "ridendo": {
+     "l": "ridere",
+     "ru": "смеяться",
+     "f": "gerundio: смеясь"
+    },
+    "regali": {
+     "l": "il regalo",
+     "ru": "подарок",
+     "f": "мн. ч."
+    },
+    "riceviamo": {
+     "l": "ricevere",
+     "ru": "получать",
+     "f": "получаем"
+    }
+   }
+  },
+  {
    "id": "text/b2-02-lupo",
    "title": "Волк, которого не было",
    "titleIt": "Il lupo che non c'era",
@@ -666,275 +1939,1692 @@
    }
   },
   {
-   "id": "text/b2-03-famiglia-allargata",
-   "title": "Большая сложная семья",
-   "titleIt": "Una famiglia allargata",
-   "emoji": "👨‍👩‍👧‍👦",
-   "after": "b2/85-famiglia-oggi",
+   "id": "text/b2-08-maratona",
+   "title": "Марафон, который она не выиграла",
+   "titleIt": "La maratona",
+   "emoji": "🏃‍♀️",
+   "after": "b2/89-sport-societa",
    "paragraphs": [
     [
      {
-      "it": "Giulia ha quattordici anni e, come dice lei, «una famiglia un po' complicata».",
-      "ru": "Джулии четырнадцать, и у неё, как она говорит, «немного сложная семья»."
+      "it": "Al trentottesimo chilometro della maratona di Roma, Giulia Ferri stava per vincere la gara più importante della sua carriera.",
+      "ru": "На тридцать восьмом километре Римского марафона Джулия Ферри была близка к победе в самой важной гонке своей карьеры."
      },
      {
-      "it": "I suoi genitori si sono separati quando aveva sei anni, e da allora vive una settimana con la mamma e una con il papà.",
-      "ru": "Её родители расстались, когда ей было шесть, и с тех пор она живёт неделю у мамы и неделю у папы."
+      "it": "Aveva due minuti di vantaggio e il pubblico gridava il suo nome.",
+      "ru": "У неё было две минуты преимущества, и зрители выкрикивали её имя."
      }
     ],
     [
      {
-      "it": "Il papà si è risposato con Anna, che aveva già due figli, mentre la mamma convive con Luca.",
-      "ru": "Папа снова женился — на Анне, у которой уже было двое детей, а мама живёт с Лукой."
+      "it": "Proprio in quel momento, una concorrente davanti a lei è caduta sull'asfalto e non riusciva a rialzarsi.",
+      "ru": "Именно в этот момент соперница впереди неё упала на асфальт и не могла подняться."
      },
      {
-      "it": "«All'inizio ce l'avevo con tutti, soprattutto con Anna», ammette Giulia.",
-      "ru": "«Сначала я злилась на всех, особенно на Анну», — признаётся Джулия."
+      "it": "Giulia si è fermata, l'ha aiutata a mettersi in piedi e l'ha accompagnata fino al punto di soccorso.",
+      "ru": "Джулия остановилась, помогла ей встать на ноги и проводила до медицинского пункта."
      }
     ],
     [
      {
-      "it": "Poi, piano piano, ha capito che Anna non voleva prendere il posto di sua madre.",
-      "ru": "Потом постепенно она поняла, что Анна не хочет занять место её мамы."
+      "it": "Quando è ripartita, ormai era quinta: ha tagliato il traguardo esausta ma sorridente.",
+      "ru": "Когда она снова побежала, она была уже пятой: финишировала измотанной, но улыбающейся."
      },
      {
-      "it": "Oggi i due fratellastri sono i suoi migliori amici, e insieme se la cavano benissimo anche quando i genitori non ci sono.",
-      "ru": "Сегодня двое сводных братьев — её лучшие друзья, и вместе они прекрасно справляются, даже когда родителей нет дома."
+      "it": "Il giorno dopo tutti i giornali parlavano di lei, non per aver vinto, ma per aver dimostrato che lo sport è prima di tutto rispetto.",
+      "ru": "На следующий день о ней писали все газеты — не потому, что она победила, а потому, что показала: спорт — это прежде всего уважение."
      }
     ],
     [
      {
-      "it": "Certo, organizzare i compleanni e il Natale è un'impresa: ci vogliono settimane per mettere d'accordo tutti.",
-      "ru": "Конечно, устроить дни рождения и Рождество — целый подвиг: нужны недели, чтобы всех согласовать."
+      "it": "La federazione le ha consegnato un premio speciale per il fair play.",
+      "ru": "Федерация вручила ей специальный приз за честную игру."
      },
      {
-      "it": "«Ma alla fine», dice Giulia ridendo, «più siamo, più regali riceviamo!»",
-      "ru": "«Но в итоге, — смеётся Джулия, — чем нас больше, тем больше подарков!»"
+      "it": "«Rifarei tutto», ha detto ai giornalisti, «una medaglia si dimentica, un gesto no».",
+      "ru": "«Я бы всё повторила, — сказала она журналистам. — Медаль забывается, а поступок — нет»."
      }
     ]
    ],
    "questions": [
     {
-     "q": "Как живёт Джулия после развода родителей?",
+     "q": "Что происходило на 38-м километре?",
      "opts": [
-      "Неделю у мамы, неделю у папы",
-      "Только у папы",
-      "У бабушки"
+      "Джулия была близка к победе",
+      "Джулия упала",
+      "Гонку остановили"
      ]
     },
     {
-     "q": "На кого Джулия сначала злилась больше всего?",
+     "q": "Почему Джулия остановилась?",
      "opts": [
-      "На Анну",
-      "На Луку",
-      "На маму"
+      "Чтобы помочь упавшей сопернице",
+      "Она устала",
+      "Она получила травму"
      ]
     },
     {
-     "q": "Кем стали для неё сводные братья?",
+     "q": "Каким местом она финишировала?",
      "opts": [
-      "Лучшими друзьями",
-      "Соперниками",
-      "Чужими людьми"
+      "Пятой",
+      "Первой",
+      "Второй"
      ]
     },
     {
-     "q": "Что трудно организовать в такой семье?",
+     "q": "Что она получила?",
      "opts": [
-      "Дни рождения и Рождество",
-      "Отпуск на море",
-      "Дорогу в школу"
+      "Специальный приз за честную игру",
+      "Золотую медаль",
+      "Ничего"
      ]
     }
    ],
    "gloss": {
+    "trentottesimo": {
+     "ru": "тридцать восьмой"
+    },
+    "chilometro": {
+     "ru": "километр"
+    },
+    "maratona": {
+     "ru": "марафон"
+    },
+    "roma": {
+     "l": "Roma",
+     "ru": "Рим"
+    },
     "giulia": {
      "ru": "Джулия (имя)"
     },
-    "quattordici": {
-     "ru": "четырнадцать"
+    "ferri": {
+     "ru": "Ферри (фамилия)"
     },
-    "famiglia": {
-     "l": "la famiglia",
-     "ru": "семья"
+    "stava": {
+     "l": "stare",
+     "ru": "быть",
+     "f": "stava per vincere — вот-вот должна была победить"
     },
-    "complicata": {
-     "l": "complicato",
-     "ru": "сложный",
-     "f": "ж. р."
+    "vincere": {
+     "ru": "выигрывать, побеждать"
     },
-    "suoi": {
-     "l": "suo",
-     "ru": "его, её",
-     "f": "i suoi — его/её (мн. ч.)"
+    "gara": {
+     "ru": "соревнование, гонка"
     },
-    "genitori": {
-     "l": "i genitori",
-     "ru": "родители"
+    "importante": {
+     "ru": "важный"
     },
-    "separati": {
-     "l": "separarsi",
-     "ru": "расстаться",
-     "f": "si sono separati — расстались"
+    "carriera": {
+     "ru": "карьера"
     },
-    "vive": {
-     "l": "vivere",
-     "ru": "жить",
-     "f": "живёт"
+    "vantaggio": {
+     "ru": "преимущество, отрыв"
     },
-    "settimana": {
-     "ru": "неделя; il fine settimana — выходные"
+    "pubblico": {
+     "ru": "публика, зрители"
     },
-    "mamma": {
-     "l": "la mamma",
-     "ru": "мама"
+    "gridava": {
+     "l": "gridare",
+     "ru": "кричать",
+     "f": "imperfetto: gridava — кричала"
     },
-    "papà": {
-     "l": "il papà",
-     "ru": "папа"
+    "nome": {
+     "ru": "имя"
     },
-    "risposato": {
-     "l": "risposarsi",
-     "ru": "снова жениться",
-     "f": "si è risposato — снова женился"
+    "quel": {
+     "l": "quello",
+     "ru": "тот",
+     "f": "quel — тот"
     },
-    "anna": {
-     "ru": "Анна (имя)"
+    "momento": {
+     "ru": "момент"
     },
-    "figli": {
-     "l": "figlio",
-     "ru": "сын; дети",
-     "f": "figli — дети (мн. ч.)"
+    "concorrente": {
+     "ru": "соперник, соперница"
     },
-    "convive": {
-     "l": "convivere",
-     "ru": "жить вместе",
-     "f": "живёт вместе (без брака)"
+    "davanti": {
+     "ru": "впереди, напротив"
     },
-    "luca": {
-     "ru": "Лука (имя)"
+    "caduta": {
+     "l": "cadere",
+     "ru": "падать",
+     "f": "è caduta — упала"
     },
-    "inizio": {
-     "l": "l'inizio",
-     "ru": "начало",
-     "f": "all'inizio — сначала"
+    "sull'": {
+     "l": "su",
+     "ru": "на",
+     "f": "sull' = su + l': sull'autobus — в автобусе"
     },
-    "ce": {
-     "l": "avercela con",
-     "ru": "частица в avercela",
-     "f": "ce l'avevo con tutti — я злилась на всех"
+    "asfalto": {
+     "ru": "асфальт"
     },
-    "avevo": {
+    "riusciva": {
+     "l": "riuscire",
+     "ru": "мочь, удаваться",
+     "f": "non riusciva — не мог"
+    },
+    "rialzarsi": {
+     "ru": "подняться (снова)"
+    },
+    "fermata": {
+     "l": "la fermata",
+     "ru": "остановка"
+    },
+    "aiutata": {
+     "l": "aiutare",
+     "ru": "помогать",
+     "f": "l'hanno aiutata — помогли ей"
+    },
+    "mettersi": {
+     "ru": "mettersi in piedi — встать на ноги"
+    },
+    "accompagnata": {
+     "l": "accompagnare",
+     "ru": "провожать",
+     "f": "l'ha accompagnata — проводила её"
+    },
+    "fino": {
+     "ru": "fino a — до; fino a tardi — допоздна"
+    },
+    "punto": {
+     "l": "il punto",
+     "ru": "точка, пункт; il punto di forza — сильная сторона"
+    },
+    "soccorso": {
+     "ru": "помощь; il punto di soccorso — медпункт"
+    },
+    "ripartita": {
+     "l": "ripartire",
+     "ru": "снова отправиться",
+     "f": "è ripartita — снова побежала"
+    },
+    "ormai": {
+     "ru": "уже"
+    },
+    "quinta": {
+     "l": "quinto",
+     "ru": "пятый",
+     "f": "quinta — пятая"
+    },
+    "tagliato": {
+     "l": "tagliare",
+     "ru": "резать",
+     "f": "ha tagliato il traguardo — пересекла финиш"
+    },
+    "traguardo": {
+     "ru": "финиш"
+    },
+    "esausta": {
+     "l": "esausto",
+     "ru": "измотанный",
+     "f": "esausta — измотанная"
+    },
+    "sorridente": {
+     "ru": "улыбающийся"
+    },
+    "giornali": {
+     "l": "giornale",
+     "ru": "газета",
+     "f": "giornali — газеты"
+    },
+    "parlavano": {
+     "l": "parlare",
+     "ru": "говорить",
+     "f": "imperfetto: parlavano — говорили"
+    },
+    "aver": {
      "l": "avere",
      "ru": "иметь",
-     "f": "imperfetto: у меня было"
+     "f": "per aver vinto — за то, что победила; senza aver fatto — не сделав"
+    },
+    "vinto": {
+     "l": "vincere",
+     "ru": "выигрывать",
+     "f": "ho vinto — я выиграл; non abbiamo vinto — мы не выиграли"
+    },
+    "dimostrato": {
+     "l": "dimostrare",
+     "ru": "доказывать, показывать",
+     "f": "per aver dimostrato — за то, что показала"
+    },
+    "sport": {
+     "ru": "спорт"
+    },
+    "rispetto": {
+     "ru": "уважение"
+    },
+    "federazione": {
+     "ru": "федерация"
+    },
+    "consegnato": {
+     "l": "consegnare",
+     "ru": "вручать",
+     "f": "ha consegnato — вручила"
+    },
+    "premio": {
+     "ru": "премия, приз"
+    },
+    "speciale": {
+     "ru": "особенный"
+    },
+    "fair": {
+     "ru": "fair play — честная игра"
+    },
+    "play": {
+     "ru": "fair play — честная игра"
+    },
+    "rifarei": {
+     "l": "rifare",
+     "ru": "сделать заново",
+     "f": "condizionale: сделала бы заново"
+    },
+    "detto": {
+     "l": "dire",
+     "ru": "сказать",
+     "f": "причастие: сказал"
+    },
+    "giornalisti": {
+     "l": "giornalista",
+     "ru": "журналист",
+     "f": "giornalisti — журналисты"
+    },
+    "medaglia": {
+     "ru": "медаль"
+    },
+    "dimentica": {
+     "l": "dimenticare",
+     "ru": "забывать",
+     "f": "si dimentica — забывается"
+    },
+    "gesto": {
+     "ru": "поступок, жест"
+    }
+   }
+  },
+  {
+   "id": "text/b2-09-dialetti",
+   "title": "Италия диалектов",
+   "titleIt": "L'Italia dei dialetti",
+   "emoji": "🗣️",
+   "after": "b2/90-lingue-dialetti",
+   "paragraphs": [
+    [
+     {
+      "it": "Quando l'Italia è stata unificata, nel 1861, soltanto una piccola parte della popolazione parlava italiano.",
+      "ru": "Когда Италия объединилась в 1861 году, по-итальянски говорила лишь небольшая часть населения."
+     },
+     {
+      "it": "La maggior parte delle persone usava il dialetto della propria città o della propria valle.",
+      "ru": "Большинство людей говорили на диалекте своего города или своей долины."
+     }
+    ],
+    [
+     {
+      "it": "Un milanese e un siciliano facevano fatica a capirsi, perché i loro dialetti erano diversi quasi quanto due lingue straniere.",
+      "ru": "Миланец и сицилиец с трудом понимали друг друга, потому что их диалекты различались почти как два иностранных языка."
+     },
+     {
+      "it": "È stata soprattutto la televisione, negli anni Cinquanta, a insegnare a tutti la stessa lingua.",
+      "ru": "Именно телевидение в пятидесятые годы научило всех одному языку."
+     }
+    ],
+    [
+     {
+      "it": "Oggi quasi tutti parlano italiano, ma molti continuano a usare il dialetto in famiglia o con gli amici.",
+      "ru": "Сегодня почти все говорят по-итальянски, но многие продолжают пользоваться диалектом в семье или с друзьями."
+     },
+     {
+      "it": "Alcune parole dialettali sono difficili da tradurre, perché esprimono qualcosa di unico di quella terra.",
+      "ru": "Некоторые диалектные слова трудно перевести, потому что они выражают что-то уникальное, присущее только той земле."
+     }
+    ],
+    [
+     {
+      "it": "Negli ultimi anni diversi giovani hanno deciso di riscoprire il dialetto dei nonni, scrivendo canzoni e poesie.",
+      "ru": "В последние годы многие молодые люди решили заново открыть диалект бабушек и дедушек — пишут на нём песни и стихи."
+     },
+     {
+      "it": "Così cercano di salvare un patrimonio che rischia di scomparire.",
+      "ru": "Так они пытаются спасти наследие, которое рискует исчезнуть."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Сколько людей говорили по-итальянски в 1861 году?",
+     "opts": [
+      "Лишь небольшая часть",
+      "Почти все",
+      "Половина"
+     ]
+    },
+    {
+     "q": "Что больше всего помогло распространить единый язык?",
+     "opts": [
+      "Телевидение",
+      "Школа",
+      "Газеты"
+     ]
+    },
+    {
+     "q": "Почему некоторые диалектные слова трудно перевести?",
+     "opts": [
+      "Они выражают что-то уникальное",
+      "Они слишком длинные",
+      "Их никто не помнит"
+     ]
+    },
+    {
+     "q": "Что делают некоторые молодые люди?",
+     "opts": [
+      "Пишут песни и стихи на диалекте",
+      "Запрещают диалекты",
+      "Учат только английский"
+     ]
+    }
+   ],
+   "gloss": {
+    "italia": {
+     "l": "l'Italia",
+     "ru": "Италия"
+    },
+    "unificata": {
+     "l": "unificare",
+     "ru": "объединять",
+     "f": "è stata unificata — была объединена"
+    },
+    "soltanto": {
+     "ru": "только"
+    },
+    "parte": {
+     "l": "la parte",
+     "ru": "часть, сторона; da parte — в сторону"
+    },
+    "popolazione": {
+     "ru": "население"
+    },
+    "parlava": {
+     "l": "parlare",
+     "ru": "говорить",
+     "f": "imperfetto: parlava — говорила"
+    },
+    "maggior": {
+     "ru": "la maggior parte — большинство"
+    },
+    "persone": {
+     "l": "la persona",
+     "ru": "человек",
+     "f": "мн. ч.: люди"
+    },
+    "usava": {
+     "l": "usare",
+     "ru": "использовать",
+     "f": "imperfetto: usava — использовала"
+    },
+    "dialetto": {
+     "ru": "диалект"
+    },
+    "propria": {
+     "l": "proprio",
+     "ru": "свой собственный",
+     "f": "la propria — свою"
+    },
+    "città": {
+     "l": "la città",
+     "ru": "город"
+    },
+    "valle": {
+     "l": "la valle",
+     "ru": "долина"
+    },
+    "milanese": {
+     "ru": "миланец"
+    },
+    "siciliano": {
+     "ru": "сицилиец"
+    },
+    "facevano": {
+     "l": "fare",
+     "ru": "делать",
+     "f": "facevano fatica — с трудом могли"
+    },
+    "fatica": {
+     "ru": "усилие; fare fatica a — с трудом мочь"
+    },
+    "capirsi": {
+     "l": "capirsi",
+     "ru": "понимать друг друга"
+    },
+    "dialetti": {
+     "l": "dialetto",
+     "ru": "диалект",
+     "f": "dialetti — диалекты"
+    },
+    "erano": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "imperfetto: были"
+    },
+    "diversi": {
+     "l": "diverso",
+     "ru": "разный; несколько",
+     "f": "diversi giovani — многие молодые люди; diversi — разные"
+    },
+    "quasi": {
+     "ru": "почти"
+    },
+    "lingue": {
+     "l": "la lingua",
+     "ru": "язык",
+     "f": "мн. ч."
+    },
+    "straniere": {
+     "l": "straniero",
+     "ru": "иностранка",
+     "f": "ж. р. мн. ч."
     },
     "soprattutto": {
      "ru": "особенно"
     },
-    "ammette": {
-     "l": "ammettere",
-     "ru": "признавать",
-     "f": "признаёт"
+    "televisione": {
+     "l": "la televisione",
+     "ru": "телевидение, телевизор"
     },
-    "piano": {
-     "l": "il piano",
-     "ru": "этаж",
-     "f": "al quarto piano — на пятом этаже (первый этаж у итальянцев — piano terra)"
+    "negli": {
+     "l": "in",
+     "ru": "в",
+     "f": "negli = in + gli"
     },
-    "capito": {
-     "l": "capire",
-     "ru": "понять",
-     "f": "ha capito — поняла"
+    "cinquanta": {
+     "ru": "пятьдесят"
     },
-    "voleva": {
-     "l": "volere",
-     "ru": "хотеть",
-     "f": "imperfetto: хотела"
+    "insegnare": {
+     "ru": "преподавать, учить кого-то"
     },
-    "posto": {
-     "l": "il posto",
-     "ru": "место"
+    "stessa": {
+     "l": "stesso",
+     "ru": "тот же самый",
+     "f": "la stessa — та же; stasera stessa — сегодня же вечером"
     },
-    "madre": {
-     "ru": "мать"
+    "lingua": {
+     "ru": "язык"
     },
-    "fratellastri": {
-     "l": "il fratellastro",
-     "ru": "сводный брат",
-     "f": "мн. ч."
+    "parlano": {
+     "l": "parlare",
+     "ru": "говорить",
+     "f": "parlano — говорят"
     },
-    "migliori": {
-     "l": "migliore",
-     "ru": "лучший",
-     "f": "migliori — лучшие"
+    "molti": {
+     "l": "molto",
+     "ru": "много",
+     "f": "molti — многие"
+    },
+    "continuano": {
+     "l": "continuare",
+     "ru": "продолжать",
+     "f": "continuano a — продолжают"
+    },
+    "usare": {
+     "ru": "использовать"
+    },
+    "famiglia": {
+     "l": "la famiglia",
+     "ru": "семья"
     },
     "amici": {
      "l": "l'amico",
      "ru": "друг",
      "f": "мн. ч.: друзья"
     },
-    "cavano": {
-     "l": "cavarsela",
-     "ru": "справляться",
-     "f": "se la cavano — справляются"
+    "alcune": {
+     "l": "alcuno",
+     "ru": "некоторые",
+     "f": "ж. р. мн. ч."
     },
-    "benissimo": {
-     "l": "bene",
-     "ru": "хорошо",
-     "f": "очень хорошо, прекрасно"
+    "parole": {
+     "l": "la parola",
+     "ru": "слово",
+     "f": "gioco di parole — игра слов"
     },
-    "organizzare": {
-     "ru": "организовывать"
+    "dialettali": {
+     "l": "dialettale",
+     "ru": "диалектный",
+     "f": "dialettali — диалектные"
     },
-    "compleanni": {
-     "l": "il compleanno",
-     "ru": "день рождения",
+    "difficili": {
+     "l": "difficile",
+     "ru": "трудный",
      "f": "мн. ч."
     },
-    "natale": {
-     "l": "il Natale",
-     "ru": "Рождество"
+    "tradurre": {
+     "ru": "переводить"
     },
-    "impresa": {
-     "l": "l'impresa",
-     "ru": "предприятие"
+    "esprimono": {
+     "l": "esprimere",
+     "ru": "выражать",
+     "f": "esprimono — выражают"
     },
-    "vogliono": {
-     "l": "volere",
-     "ru": "хотеть",
-     "f": "они хотят"
+    "unico": {
+     "ru": "единственный; figlio unico — единственный ребёнок"
     },
-    "settimane": {
-     "l": "la settimana",
-     "ru": "неделя",
+    "quella": {
+     "l": "quello",
+     "ru": "тот",
+     "f": "quella — та"
+    },
+    "terra": {
+     "ru": "земля; la Terra — Земля"
+    },
+    "ultimi": {
+     "l": "ultimo",
+     "ru": "последний",
+     "f": "negli ultimi anni — в последние годы"
+    },
+    "giovani": {
+     "l": "giovane",
+     "ru": "молодой",
+     "f": "мн. ч.: молодые люди"
+    },
+    "deciso": {
+     "l": "decidere",
+     "ru": "решить",
+     "f": "ha deciso — решил"
+    },
+    "riscoprire": {
+     "ru": "заново открыть"
+    },
+    "nonni": {
+     "l": "nonno",
+     "ru": "дедушка",
+     "f": "i nonni — бабушка и дедушка"
+    },
+    "scrivendo": {
+     "l": "scrivere",
+     "ru": "писать",
+     "f": "gerundio: scrivendo — сочиняя"
+    },
+    "canzoni": {
+     "l": "la canzone",
+     "ru": "песня",
      "f": "мн. ч."
     },
-    "mettere": {
-     "ru": "класть, ставить"
+    "poesie": {
+     "l": "poesia",
+     "ru": "стихотворение",
+     "f": "poesie — стихи"
     },
-    "accordo": {
-     "ru": "согласие; d'accordo — договорились, согласен"
+    "cercano": {
+     "l": "cercare",
+     "ru": "стараться, искать",
+     "f": "cercano di — пытаются"
     },
-    "fine": {
-     "l": "la fine",
-     "ru": "конец",
-     "f": "il fine settimana — выходные; alla fine — в конце"
+    "salvare": {
+     "ru": "спасать"
     },
-    "ridendo": {
-     "l": "ridere",
-     "ru": "смеяться",
-     "f": "gerundio: смеясь"
+    "patrimonio": {
+     "ru": "наследие"
     },
-    "regali": {
-     "l": "il regalo",
-     "ru": "подарок",
+    "rischia": {
+     "l": "rischiare",
+     "ru": "рисковать",
+     "f": "rischia di — рискует"
+    },
+    "scomparire": {
+     "ru": "исчезать"
+    }
+   }
+  },
+  {
+   "id": "text/b2-10-sanremo",
+   "title": "Фестиваль Сан-Ремо",
+   "titleIt": "Il Festival di Sanremo",
+   "emoji": "🎤",
+   "after": "b2/93-musica",
+   "paragraphs": [
+    [
+     {
+      "it": "Ogni anno, a febbraio, l'Italia si ferma per cinque sere davanti alla televisione: è il Festival di Sanremo.",
+      "ru": "Каждый год в феврале Италия на пять вечеров замирает у телевизора: это фестиваль Сан-Ремо."
+     },
+     {
+      "it": "Dal 1951 cantanti famosi ed esordienti si sfidano con canzoni inedite in una piccola città della Liguria.",
+      "ru": "С 1951 года знаменитые и начинающие певцы соревнуются с новыми песнями в маленьком городе Лигурии."
+     }
+    ],
+    [
+     {
+      "it": "Qualunque cosa succeda sul palco, il giorno dopo se ne parla dappertutto: al bar, in ufficio, sui social.",
+      "ru": "Что бы ни случилось на сцене, на следующий день об этом говорят везде: в баре, в офисе, в соцсетях."
+     },
+     {
+      "it": "Chiunque tu incontri ha un'opinione sui vestiti, sulle canzoni e sulle polemiche.",
+      "ru": "Кого бы ты ни встретил, у каждого есть мнение о нарядах, песнях и скандалах."
+     }
+    ],
+    [
+     {
+      "it": "Molti dicono di non guardarlo, eppure gli ascolti superano ogni anno il sessanta per cento.",
+      "ru": "Многие говорят, что не смотрят его, и всё же доля зрителей каждый год превышает шестьдесят процентов."
+     },
+     {
+      "it": "Diverse canzoni nate a Sanremo sono diventate classici conosciuti in tutto il mondo, come «Nel blu dipinto di blu».",
+      "ru": "Многие песни, родившиеся в Сан-Ремо, стали классикой, известной во всём мире, как «Nel blu dipinto di blu»."
+     }
+    ],
+    [
+     {
+      "it": "Il vincitore, di solito, rappresenta l'Italia all'Eurovision.",
+      "ru": "Победитель обычно представляет Италию на «Евровидении»."
+     },
+     {
+      "it": "Comunque vada, Sanremo resta per gli italiani un rito collettivo, amato e criticato allo stesso tempo.",
+      "ru": "Как бы то ни было, Сан-Ремо остаётся для итальянцев общим ритуалом, который одновременно любят и критикуют."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Когда проходит фестиваль?",
+     "opts": [
+      "В феврале",
+      "Летом",
+      "На Новый год"
+     ]
+    },
+    {
+     "q": "С какого года он существует?",
+     "opts": [
+      "С 1951",
+      "С 1990",
+      "С 1861"
+     ]
+    },
+    {
+     "q": "Что обычно ждёт победителя?",
+     "opts": [
+      "Он представляет Италию на «Евровидении»",
+      "Он получает машину",
+      "Ничего"
+     ]
+    },
+    {
+     "q": "Чем Сан-Ремо является для итальянцев?",
+     "opts": [
+      "Общим ритуалом, который любят и критикуют",
+      "Конкурсом только для профессионалов",
+      "Политическим событием"
+     ]
+    }
+   ],
+   "gloss": {
+    "febbraio": {
+     "ru": "февраль"
+    },
+    "italia": {
+     "l": "l'Italia",
+     "ru": "Италия"
+    },
+    "ferma": {
+     "l": "fermarsi",
+     "ru": "останавливаться",
+     "f": "si ferma — замирает"
+    },
+    "sere": {
+     "l": "sera",
+     "ru": "вечер",
+     "f": "cinque sere — пять вечеров"
+    },
+    "davanti": {
+     "ru": "впереди, напротив"
+    },
+    "televisione": {
+     "l": "la televisione",
+     "ru": "телевидение, телевизор"
+    },
+    "festival": {
+     "ru": "фестиваль"
+    },
+    "sanremo": {
+     "ru": "Сан-Ремо (город)"
+    },
+    "cantanti": {
+     "l": "cantante",
+     "ru": "певец",
+     "f": "cantanti — певцы"
+    },
+    "famosi": {
+     "l": "famoso",
+     "ru": "знаменитый",
+     "f": "famosi — знаменитые"
+    },
+    "esordienti": {
+     "l": "esordiente",
+     "ru": "новичок, дебютант",
+     "f": "esordienti — начинающие"
+    },
+    "sfidano": {
+     "l": "sfidarsi",
+     "ru": "соревноваться",
+     "f": "si sfidano — соревнуются"
+    },
+    "canzoni": {
+     "l": "la canzone",
+     "ru": "песня",
      "f": "мн. ч."
     },
-    "riceviamo": {
-     "l": "ricevere",
+    "inedite": {
+     "l": "inedito",
+     "ru": "новый, неизданный",
+     "f": "canzoni inedite — новые песни"
+    },
+    "città": {
+     "l": "la città",
+     "ru": "город"
+    },
+    "liguria": {
+     "ru": "Лигурия (область)"
+    },
+    "qualunque": {
+     "ru": "любой; qualunque cosa succeda — что бы ни случилось"
+    },
+    "succeda": {
+     "l": "succedere",
+     "ru": "случаться",
+     "f": "congiuntivo: qualunque cosa succeda — что бы ни случилось"
+    },
+    "palco": {
+     "ru": "сцена"
+    },
+    "parla": {
+     "l": "parlare",
+     "ru": "говорить",
+     "f": "parla — говорит; se ne parla — об этом говорят"
+    },
+    "dappertutto": {
+     "ru": "везде"
+    },
+    "bar": {
+     "l": "il bar",
+     "ru": "бар, кафе"
+    },
+    "ufficio": {
+     "l": "l'ufficio",
+     "ru": "офис, контора"
+    },
+    "sui": {
+     "l": "su",
+     "ru": "на; о, про",
+     "f": "sui = su + i"
+    },
+    "social": {
+     "ru": "соцсети"
+    },
+    "chiunque": {
+     "ru": "кто бы ни; chiunque tu incontri — кого бы ты ни встретил"
+    },
+    "incontri": {
+     "l": "incontrare",
+     "ru": "встречать",
+     "f": "congiuntivo: chiunque tu incontri — кого бы ты ни встретил"
+    },
+    "opinione": {
+     "ru": "мнение"
+    },
+    "vestiti": {
+     "l": "i vestiti",
+     "ru": "одежда"
+    },
+    "sulle": {
+     "l": "su",
+     "ru": "о, на",
+     "f": "sulle = su + le"
+    },
+    "polemiche": {
+     "l": "polemica",
+     "ru": "спор, скандал",
+     "f": "polemiche — споры, скандалы"
+    },
+    "molti": {
+     "l": "molto",
+     "ru": "много",
+     "f": "molti — многие"
+    },
+    "dicono": {
+     "l": "dire",
+     "ru": "говорить",
+     "f": "говорят"
+    },
+    "guardarlo": {
+     "l": "guardare",
+     "ru": "смотреть",
+     "f": "non guardarlo — не смотреть его"
+    },
+    "eppure": {
+     "ru": "и всё же"
+    },
+    "ascolti": {
+     "l": "ascolto",
+     "ru": "прослушивание; ascolti — доля зрителей, рейтинг"
+    },
+    "superano": {
+     "l": "superare",
+     "ru": "превышать",
+     "f": "superano — превышают"
+    },
+    "diverse": {
+     "l": "diverso",
+     "ru": "разный; несколько",
+     "f": "diverse canzoni — многие песни"
+    },
+    "nate": {
+     "l": "nascere",
+     "ru": "рождаться",
+     "f": "nate — родившиеся"
+    },
+    "diventate": {
+     "l": "diventare",
+     "ru": "становиться",
+     "f": "sono diventate — стали"
+    },
+    "classici": {
+     "l": "classico",
+     "ru": "классика",
+     "f": "classici — классика"
+    },
+    "conosciuti": {
+     "l": "conoscere",
+     "ru": "знать",
+     "f": "conosciuti — известные"
+    },
+    "mondo": {
+     "ru": "мир; di tutto il mondo — со всего мира"
+    },
+    "blu": {
+     "ru": "синий"
+    },
+    "dipinto": {
+     "l": "dipingere",
+     "ru": "красить, писать картины",
+     "f": "dipinto — окрашенный"
+    },
+    "vincitore": {
+     "ru": "победитель"
+    },
+    "solito": {
+     "ru": "обычный; di solito — обычно"
+    },
+    "rappresenta": {
+     "l": "rappresentare",
+     "ru": "представлять",
+     "f": "rappresenta — представляет"
+    },
+    "eurovision": {
+     "ru": "«Евровидение»"
+    },
+    "comunque": {
+     "ru": "впрочем, всё равно"
+    },
+    "vada": {
+     "l": "andare",
+     "ru": "идти",
+     "f": "comunque vada — как бы то ни было"
+    },
+    "resta": {
+     "l": "restare",
+     "ru": "оставаться",
+     "f": "resta — остаётся"
+    },
+    "italiani": {
+     "l": "italiano",
+     "ru": "итальянец",
+     "f": "мн. ч.: итальянцы"
+    },
+    "rito": {
+     "ru": "ритуал"
+    },
+    "collettivo": {
+     "ru": "коллективный, общий"
+    },
+    "amato": {
+     "l": "amare",
+     "ru": "любить",
+     "f": "amato — любимый"
+    },
+    "criticato": {
+     "l": "criticare",
+     "ru": "критиковать",
+     "f": "criticato — критикуемый"
+    },
+    "stesso": {
+     "ru": "тот же самый",
+     "f": "lo stesso — тот же"
+    }
+   }
+  },
+  {
+   "id": "text/b2-11-astronauta",
+   "title": "Итальянка в космосе",
+   "titleIt": "Un'italiana nello spazio",
+   "emoji": "🚀",
+   "after": "b2/95-spazio",
+   "paragraphs": [
+    [
+     {
+      "it": "Samantha Cristoforetti è nata a Milano nel 1977 ed è cresciuta in un paesino del Trentino.",
+      "ru": "Саманта Кристофоретти родилась в Милане в 1977 году и выросла в деревне в Трентино."
+     },
+     {
+      "it": "Da bambina guardava le stelle e sognava di volare, per cui ha studiato ingegneria ed è entrata nell'Aeronautica militare.",
+      "ru": "В детстве она смотрела на звёзды и мечтала летать, поэтому изучала инженерное дело и поступила в военно-воздушные силы."
+     }
+    ],
+    [
+     {
+      "it": "Nel 2009 è stata scelta dall'Agenzia spaziale europea tra più di ottomila candidati, il che dimostra quanto fosse preparata.",
+      "ru": "В 2009 году Европейское космическое агентство выбрало её из более чем восьми тысяч кандидатов, что показывает, насколько она была подготовлена."
+     },
+     {
+      "it": "Nel 2014 è partita per la Stazione spaziale internazionale, dove è rimasta quasi duecento giorni.",
+      "ru": "В 2014 году она отправилась на Международную космическую станцию, где пробыла почти двести дней."
+     }
+    ],
+    [
+     {
+      "it": "Lassù ha condotto esperimenti scientifici e ha perfino bevuto il primo espresso preparato nello spazio con una macchina speciale.",
+      "ru": "Там, наверху, она проводила научные эксперименты и даже выпила первый эспрессо, приготовленный в космосе на специальной машине."
+     },
+     {
+      "it": "Pubblicava ogni giorno foto della Terra, al che migliaia di persone hanno cominciato a seguirla sui social.",
+      "ru": "Она каждый день публиковала фотографии Земли, после чего тысячи людей стали следить за ней в соцсетях."
+     }
+    ],
+    [
+     {
+      "it": "Nel 2022 è tornata sulla Stazione per una seconda missione, durante la quale è diventata la prima donna europea a uscire nello spazio aperto.",
+      "ru": "В 2022 году она вернулась на станцию со второй миссией, во время которой стала первой европейской женщиной, вышедшей в открытый космос."
+     },
+     {
+      "it": "Oggi è un modello per tante ragazze che sognano una carriera scientifica.",
+      "ru": "Сегодня она пример для многих девушек, которые мечтают о научной карьере."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Где выросла Саманта?",
+     "opts": [
+      "В деревне в Трентино",
+      "В Милане",
+      "В Риме"
+     ]
+    },
+    {
+     "q": "Из скольких кандидатов её выбрали?",
+     "opts": [
+      "Из более чем восьми тысяч",
+      "Из ста",
+      "Из тысячи"
+     ]
+    },
+    {
+     "q": "Что необычного она выпила на станции?",
+     "opts": [
+      "Первый эспрессо в космосе",
+      "Вино",
+      "Чай"
+     ]
+    },
+    {
+     "q": "Что она сделала в 2022 году первой среди европейских женщин?",
+     "opts": [
+      "Вышла в открытый космос",
+      "Стала пилотом",
+      "Полетела на Луну"
+     ]
+    }
+   ],
+   "gloss": {
+    "samantha": {
+     "ru": "Саманта (имя)"
+    },
+    "cristoforetti": {
+     "ru": "Кристофоретти (фамилия)"
+    },
+    "nata": {
+     "l": "nascere",
+     "ru": "рождаться",
+     "f": "è nata — родилась"
+    },
+    "milano": {
+     "ru": "Милан (город)"
+    },
+    "cresciuta": {
+     "l": "crescere",
+     "ru": "расти",
+     "f": "è cresciuta — выросла"
+    },
+    "paesino": {
+     "l": "il paese",
+     "ru": "деревушка",
+     "f": "-ino — маленький"
+    },
+    "trentino": {
+     "ru": "Трентино (область)"
+    },
+    "bambina": {
+     "ru": "девочка; da bambina — в детстве"
+    },
+    "guardava": {
+     "l": "guardare",
+     "ru": "смотреть",
+     "f": "imperfetto: guardava — смотрела"
+    },
+    "stelle": {
+     "l": "stella",
+     "ru": "звезда",
+     "f": "stelle — звёзды"
+    },
+    "sognava": {
+     "l": "sognare",
+     "ru": "мечтать",
+     "f": "imperfetto: sognava — мечтала"
+    },
+    "volare": {
+     "ru": "летать"
+    },
+    "cui": {
+     "ru": "который (после предлога)",
+     "f": "in cui — в которой"
+    },
+    "studiato": {
+     "l": "studiare",
+     "ru": "изучать",
+     "f": "ha studiato — изучала"
+    },
+    "ingegneria": {
+     "ru": "инженерное дело"
+    },
+    "entrata": {
+     "l": "entrare",
+     "ru": "входить, поступать",
+     "f": "è entrata — поступила"
+    },
+    "aeronautica": {
+     "ru": "авиация; l'Aeronautica militare — ВВС"
+    },
+    "militare": {
+     "ru": "военный"
+    },
+    "scelta": {
+     "ru": "выбор"
+    },
+    "agenzia": {
+     "l": "l'agenzia",
+     "ru": "агентство; agenzia di viaggi — турагентство"
+    },
+    "spaziale": {
+     "ru": "космический"
+    },
+    "europea": {
+     "l": "europeo",
+     "ru": "европейский",
+     "f": "europea — европейская"
+    },
+    "ottomila": {
+     "ru": "восемь тысяч"
+    },
+    "candidati": {
+     "l": "candidato",
+     "ru": "кандидат",
+     "f": "candidati — кандидаты"
+    },
+    "dimostra": {
+     "l": "dimostrare",
+     "ru": "показывать",
+     "f": "dimostra — показывает"
+    },
+    "fosse": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "congiuntivo imperfetto"
+    },
+    "preparata": {
+     "l": "preparato",
+     "ru": "подготовленный",
+     "f": "preparata — подготовленная"
+    },
+    "partita": {
+     "l": "partire",
+     "ru": "отправляться",
+     "f": "è partita — отправилась"
+    },
+    "internazionale": {
+     "ru": "международный"
+    },
+    "rimasta": {
+     "l": "rimanere",
+     "ru": "оставаться",
+     "f": "è rimasta — пробыла"
+    },
+    "quasi": {
+     "ru": "почти"
+    },
+    "duecento": {
+     "ru": "двести"
+    },
+    "lassù": {
+     "ru": "там, наверху"
+    },
+    "condotto": {
+     "l": "condurre",
+     "ru": "проводить",
+     "f": "ha condotto — проводила"
+    },
+    "esperimenti": {
+     "l": "esperimento",
+     "ru": "опыт, эксперимент",
+     "f": "esperimenti — опыты"
+    },
+    "scientifici": {
+     "l": "scientifico",
+     "ru": "научный",
+     "f": "scientifici — научные"
+    },
+    "perfino": {
+     "ru": "даже"
+    },
+    "bevuto": {
+     "l": "bere",
+     "ru": "пить",
+     "f": "ha bevuto — выпила"
+    },
+    "primo": {
+     "ru": "первый"
+    },
+    "espresso": {
+     "ru": "эспрессо"
+    },
+    "preparato": {
+     "l": "preparare",
+     "ru": "готовить",
+     "f": "preparato — приготовленный"
+    },
+    "spazio": {
+     "ru": "космос; пространство"
+    },
+    "macchina": {
+     "l": "la macchina",
+     "ru": "машина"
+    },
+    "speciale": {
+     "ru": "особенный"
+    },
+    "pubblicava": {
+     "l": "pubblicare",
+     "ru": "публиковать",
+     "f": "imperfetto: pubblicava — публиковала"
+    },
+    "foto": {
+     "l": "la foto",
+     "ru": "фото, фотография (мн. ч. тоже foto)"
+    },
+    "terra": {
+     "ru": "земля; la Terra — Земля"
+    },
+    "migliaia": {
+     "l": "il migliaio",
+     "ru": "тысячи",
+     "f": "мн. ч.: migliaia"
+    },
+    "persone": {
+     "l": "la persona",
+     "ru": "человек",
+     "f": "мн. ч.: люди"
+    },
+    "cominciato": {
+     "l": "cominciare",
+     "ru": "начать",
+     "f": "причастие"
+    },
+    "seguirla": {
+     "l": "seguire",
+     "ru": "следить за",
+     "f": "seguirla — следить за ней"
+    },
+    "sui": {
+     "l": "su",
+     "ru": "на; о, про",
+     "f": "sui = su + i"
+    },
+    "social": {
+     "ru": "соцсети"
+    },
+    "tornata": {
+     "l": "tornare",
+     "ru": "возвращаться",
+     "f": "sono tornata — я вернулась"
+    },
+    "seconda": {
+     "l": "secondo",
+     "ru": "второй",
+     "f": "seconda — вторая"
+    },
+    "missione": {
+     "ru": "миссия"
+    },
+    "durante": {
+     "ru": "во время"
+    },
+    "diventata": {
+     "l": "diventare",
+     "ru": "стать",
+     "f": "è diventata — стала"
+    },
+    "donna": {
+     "ru": "женщина"
+    },
+    "uscire": {
+     "ru": "выходить; uscire nello spazio aperto — выйти в открытый космос"
+    },
+    "aperto": {
+     "ru": "открытый; lo spazio aperto — открытый космос"
+    },
+    "modello": {
+     "ru": "образец, пример"
+    },
+    "ragazze": {
+     "l": "ragazza",
+     "ru": "девушка",
+     "f": "ragazze — девушки"
+    },
+    "sognano": {
+     "l": "sognare",
+     "ru": "мечтать",
+     "f": "sognano — мечтают"
+    },
+    "carriera": {
+     "ru": "карьера"
+    },
+    "scientifica": {
+     "l": "scientifico",
+     "ru": "научный",
+     "f": "scientifica — научная"
+    }
+   }
+  },
+  {
+   "id": "text/b2-12-meno-carne",
+   "title": "Меньше мяса — больше вкуса",
+   "titleIt": "Meno carne, più gusto",
+   "emoji": "🥦",
+   "after": "b2/97-alimentazione",
+   "paragraphs": [
+    [
+     {
+      "it": "Secondo molti studi, mangiando meno carne si potrebbero ridurre in modo significativo le emissioni di gas serra.",
+      "ru": "Согласно многим исследованиям, если есть меньше мяса, можно заметно сократить выбросы парниковых газов."
+     },
+     {
+      "it": "Gli allevamenti intensivi, infatti, consumano enormi quantità di acqua e di terreno.",
+      "ru": "Ведь интенсивные фермы потребляют огромное количество воды и земли."
+     }
+    ],
+    [
+     {
+      "it": "Non si tratta necessariamente di diventare vegetariani: riducendo la carne a due o tre volte a settimana, si ottiene già un risultato importante.",
+      "ru": "Речь не обязательно о том, чтобы стать вегетарианцем: если есть мясо два-три раза в неделю, уже получается важный результат."
+     },
+     {
+      "it": "La tradizione italiana, del resto, è ricca di piatti a base di legumi, come la pasta e fagioli o la zuppa di ceci.",
+      "ru": "К тому же в итальянской традиции много блюд из бобовых — например, паста с фасолью или суп из нута."
+     }
+    ],
+    [
+     {
+      "it": "Essendo economici e ricchi di proteine, i legumi sono un'ottima alternativa anche per chi ha un budget limitato.",
+      "ru": "Поскольку бобовые дешёвые и богаты белком, они отличная альтернатива и для тех, у кого ограниченный бюджет."
+     },
+     {
+      "it": "Scegliendo prodotti locali e di stagione, inoltre, si riducono i trasporti e si aiutano i piccoli produttori.",
+      "ru": "Кроме того, выбирая местные и сезонные продукты, мы сокращаем перевозки и помогаем мелким производителям."
+     }
+    ],
+    [
+     {
+      "it": "Naturalmente ognuno deve trovare il proprio equilibrio, senza sensi di colpa.",
+      "ru": "Конечно, каждый должен найти свой баланс, без чувства вины."
+     },
+     {
+      "it": "Ma cambiando qualche piccola abitudine, tutti possono fare la propria parte.",
+      "ru": "Но, изменив несколько маленьких привычек, каждый может внести свой вклад."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Что потребляют интенсивные фермы?",
+     "opts": [
+      "Огромное количество воды и земли",
+      "Мало энергии",
+      "Только электричество"
+     ]
+    },
+    {
+     "q": "Нужно ли становиться вегетарианцем?",
+     "opts": [
+      "Нет, достаточно есть мясо 2–3 раза в неделю",
+      "Да, обязательно",
+      "Да, но только летом"
+     ]
+    },
+    {
+     "q": "Почему бобовые — хорошая альтернатива?",
+     "opts": [
+      "Они дешёвые и богаты белком",
+      "Они быстро готовятся",
+      "Их легко найти зимой"
+     ]
+    },
+    {
+     "q": "Зачем выбирать местные сезонные продукты?",
+     "opts": [
+      "Меньше перевозок и поддержка мелких производителей",
+      "Они дороже",
+      "Так велит закон"
+     ]
+    }
+   ],
+   "gloss": {
+    "secondo": {
+     "ru": "второй; secondo — согласно; secondo me — по-моему"
+    },
+    "molti": {
+     "l": "molto",
+     "ru": "много",
+     "f": "molti — многие"
+    },
+    "studi": {
+     "l": "studio",
+     "ru": "исследование",
+     "f": "studi — исследования"
+    },
+    "mangiando": {
+     "l": "mangiare",
+     "ru": "есть",
+     "f": "gerundio: mangiando — если есть, питаясь"
+    },
+    "carne": {
+     "ru": "мясо"
+    },
+    "potrebbero": {
+     "l": "potere",
+     "ru": "мочь",
+     "f": "condizionale: si potrebbero ridurre — можно было бы сократить"
+    },
+    "ridurre": {
+     "ru": "сокращать (ridotto)"
+    },
+    "modo": {
+     "ru": "способ; in modo significativo — значительно"
+    },
+    "significativo": {
+     "ru": "значительный; in modo significativo — заметно"
+    },
+    "emissioni": {
+     "l": "emissione",
+     "ru": "выброс",
+     "f": "emissioni — выбросы"
+    },
+    "gas": {
+     "ru": "газ; gas serra — парниковые газы"
+    },
+    "serra": {
+     "ru": "теплица; gas serra — парниковые газы"
+    },
+    "allevamenti": {
+     "l": "allevamento",
+     "ru": "ферма (животноводческая)",
+     "f": "allevamenti — фермы"
+    },
+    "intensivi": {
+     "l": "intensivo",
+     "ru": "интенсивный",
+     "f": "intensivi — интенсивные"
+    },
+    "infatti": {
+     "ru": "и действительно, ведь"
+    },
+    "consumano": {
+     "l": "consumare",
+     "ru": "потреблять",
+     "f": "consumano — потребляют"
+    },
+    "enormi": {
+     "l": "enorme",
+     "ru": "огромный",
+     "f": "enormi — огромные"
+    },
+    "quantità": {
+     "ru": "количество"
+    },
+    "terreno": {
+     "ru": "участок земли"
+    },
+    "tratta": {
+     "l": "trattarsi",
+     "ru": "идти речь",
+     "f": "si tratta di — речь идёт о"
+    },
+    "necessariamente": {
+     "ru": "обязательно"
+    },
+    "diventare": {
+     "ru": "становиться"
+    },
+    "vegetariani": {
+     "l": "vegetariano",
+     "ru": "вегетарианец",
+     "f": "vegetariani — вегетарианцы"
+    },
+    "riducendo": {
+     "l": "ridurre",
+     "ru": "сокращать",
+     "f": "gerundio: riducendo — сокращая"
+    },
+    "volte": {
+     "l": "la volta",
+     "ru": "раз",
+     "f": "мн. ч.; due volte al giorno — два раза в день"
+    },
+    "settimana": {
+     "ru": "неделя; il fine settimana — выходные"
+    },
+    "ottiene": {
+     "l": "ottenere",
      "ru": "получать",
-     "f": "получаем"
+     "f": "si ottiene — получается"
+    },
+    "risultato": {
+     "l": "il risultato",
+     "ru": "счёт; результат"
+    },
+    "importante": {
+     "ru": "важный"
+    },
+    "tradizione": {
+     "ru": "традиция"
+    },
+    "italiana": {
+     "l": "italiano",
+     "ru": "итальянец, итальянский",
+     "f": "ж. р.: итальянка"
+    },
+    "resto": {
+     "ru": "остаток; del resto — впрочем, к тому же"
+    },
+    "ricca": {
+     "l": "ricco",
+     "ru": "богатый",
+     "f": "ricca di — богатая"
+    },
+    "piatti": {
+     "l": "piatto",
+     "ru": "блюдо",
+     "f": "piatti — блюда"
+    },
+    "base": {
+     "ru": "основа; a base di — на основе, из"
+    },
+    "legumi": {
+     "l": "legume",
+     "ru": "бобовые",
+     "f": "legumi — бобовые"
+    },
+    "pasta": {
+     "ru": "паста, макароны"
+    },
+    "fagioli": {
+     "l": "fagiolo",
+     "ru": "фасоль",
+     "f": "pasta e fagioli — паста с фасолью"
+    },
+    "zuppa": {
+     "ru": "суп"
+    },
+    "ceci": {
+     "ru": "нут"
+    },
+    "essendo": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "gerundio: essendo — будучи; pur essendo — хотя и была"
+    },
+    "economici": {
+     "l": "economico",
+     "ru": "дешёвый",
+     "f": "economici — дешёвые"
+    },
+    "ricchi": {
+     "l": "ricco",
+     "ru": "богатый",
+     "f": "ricchi di proteine — богатые белком"
+    },
+    "proteine": {
+     "l": "proteina",
+     "ru": "белок",
+     "f": "proteine — белки"
+    },
+    "ottima": {
+     "l": "ottimo",
+     "ru": "отличный",
+     "f": "ottima — отличная"
+    },
+    "alternativa": {
+     "ru": "альтернатива"
+    },
+    "budget": {
+     "ru": "бюджет"
+    },
+    "limitato": {
+     "ru": "ограниченный"
+    },
+    "scegliendo": {
+     "l": "scegliere",
+     "ru": "выбирать",
+     "f": "gerundio: scegliendo — выбирая"
+    },
+    "prodotti": {
+     "l": "il prodotto",
+     "ru": "продукт, товар",
+     "f": "мн. ч."
+    },
+    "locali": {
+     "l": "locale",
+     "ru": "местный",
+     "f": "locali — местные"
+    },
+    "stagione": {
+     "ru": "сезон; di stagione — сезонный"
+    },
+    "inoltre": {
+     "ru": "кроме того"
+    },
+    "riducono": {
+     "l": "ridurre",
+     "ru": "сокращать",
+     "f": "si riducono — сокращаются"
+    },
+    "trasporti": {
+     "l": "il trasporto",
+     "ru": "транспорт",
+     "f": "мн. ч."
+    },
+    "aiutano": {
+     "l": "aiutare",
+     "ru": "помогать",
+     "f": "si aiutano — помогают"
+    },
+    "piccoli": {
+     "l": "piccolo",
+     "ru": "маленький",
+     "f": "piccoli — маленькие, мелкие"
+    },
+    "produttori": {
+     "l": "produttore",
+     "ru": "производитель",
+     "f": "produttori — производители"
+    },
+    "naturalmente": {
+     "ru": "конечно, естественно"
+    },
+    "ognuno": {
+     "ru": "каждый"
+    },
+    "deve": {
+     "l": "dovere",
+     "ru": "быть должным",
+     "f": "deve — должен, должна"
+    },
+    "trovare": {
+     "ru": "находить"
+    },
+    "equilibrio": {
+     "ru": "равновесие, баланс"
+    },
+    "sensi": {
+     "l": "senso",
+     "ru": "чувство",
+     "f": "sensi di colpa — чувство вины"
+    },
+    "colpa": {
+     "l": "la colpa",
+     "ru": "вина",
+     "f": "sentirsi in colpa — чувствовать вину"
+    },
+    "cambiando": {
+     "l": "cambiare",
+     "ru": "менять",
+     "f": "gerundio: cambiando — меняя"
+    },
+    "abitudine": {
+     "ru": "привычка"
+    },
+    "possono": {
+     "l": "potere",
+     "ru": "мочь",
+     "f": "могут"
+    },
+    "fare": {
+     "ru": "делать"
+    },
+    "propria": {
+     "l": "proprio",
+     "ru": "свой собственный",
+     "f": "la propria — свою"
+    },
+    "parte": {
+     "l": "la parte",
+     "ru": "часть, сторона; da parte — в сторону"
     }
    }
   },
