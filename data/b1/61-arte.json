@@ -59,6 +59,20 @@
     {"it": "l'ispirazione", "ru": "вдохновение", "ex": "Cerca l'ispirazione nella natura.", "exRu": "Он ищет вдохновение в природе."},
     {"it": "ispirarsi a", "ru": "вдохновляться", "ex": "Il pittore si ispirò alla mitologia.", "exRu": "Художник вдохновлялся мифологией."},
     {"it": "il pubblico", "ru": "публика", "ex": "Il pubblico ha applaudito a lungo.", "exRu": "Публика долго аплодировала."},
-    {"it": "la tela", "ru": "холст", "ex": "È un olio su tela.", "exRu": "Это масло на холсте."}
+    {"it": "la tela", "ru": "холст", "ex": "È un olio su tela.", "exRu": "Это масло на холсте."},
+    {"it": "il pittore", "ru": "художник", "ex": "Caravaggio era un pittore rivoluzionario.", "exRu": "Караваджо был художником-революционером."},
+    {"it": "il quadro", "ru": "картина", "ex": "Questo quadro vale milioni.", "exRu": "Эта картина стоит миллионы."},
+    {"it": "il ritratto", "ru": "портрет", "ex": "Il ritratto più famoso è la Gioconda.", "exRu": "Самый известный портрет — Джоконда."},
+    {"it": "la natura morta", "ru": "натюрморт", "ex": "È una natura morta con frutta.", "exRu": "Это натюрморт с фруктами."},
+    {"it": "il marmo", "ru": "мрамор", "ex": "La statua è di marmo bianco.", "exRu": "Статуя из белого мрамора."},
+    {"it": "il pennello", "ru": "кисть", "ex": "Ha dipinto con un pennello sottile.", "exRu": "Он писал тонкой кистью."},
+    {"it": "l'artista", "ru": "художник, артист", "ex": "È un artista di strada.", "exRu": "Он уличный художник."},
+    {"it": "il cantante", "ru": "певец", "ex": "Il cantante ha una voce potente.", "exRu": "У певца мощный голос."},
+    {"it": "il murale", "ru": "мурал, роспись на стене", "ex": "Nel quartiere ci sono murales colorati.", "exRu": "В районе яркие муралы."},
+    {"it": "la Biennale", "ru": "Венецианская биеннале", "ex": "La Biennale di Venezia è famosa nel mondo.", "exRu": "Венецианская биеннале известна во всём мире."},
+    {"it": "la prospettiva", "ru": "перспектива", "ex": "Brunelleschi ha studiato la prospettiva.", "exRu": "Брунеллески изучал перспективу."},
+    {"it": "l'acquerello", "ru": "акварель", "ex": "Dipinge ad acquerello.", "exRu": "Она рисует акварелью."},
+    {"it": "il bozzetto", "ru": "эскиз", "ex": "Al museo c'è il bozzetto del quadro.", "exRu": "В музее есть эскиз картины."},
+    {"it": "la cornice", "ru": "рама", "ex": "Il quadro ha una cornice dorata.", "exRu": "У картины золотая рама."}
   ]
 }

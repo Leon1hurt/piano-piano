@@ -57,6 +57,25 @@
     {"de": "der Planet", "ru": "планета", "ex": "Der Mars ist der rote Planet.", "exRu": "Марс — красная планета."},
     {"de": "das Mikroskop", "ru": "микроскоп", "ex": "Wir sehen uns die Zellen unter dem Mikroskop an.", "exRu": "Посмотрим на клетки под микроскопом."},
     {"de": "die Glühbirne", "ru": "лампочка", "ex": "Edison hat die Glühbirne verbessert.", "exRu": "Эдисон усовершенствовал лампочку."},
-    {"de": "wissenschaftlich", "ru": "научный", "ex": "Das ist wissenschaftlich bewiesen.", "exRu": "Это научно доказано."}
+    {"de": "wissenschaftlich", "ru": "научный", "ex": "Das ist wissenschaftlich bewiesen.", "exRu": "Это научно доказано."},
+    {"de": "die Physik", "ru": "физика", "ex": "Ich studiere Physik.", "exRu": "Я изучаю физику."},
+    {"de": "die Chemie", "ru": "химия", "ex": "In Chemie war ich schlecht.", "exRu": "По химии я был слабым."},
+    {"de": "die Biologie", "ru": "биология", "ex": "Sie unterrichtet Biologie.", "exRu": "Она преподаёт биологию."},
+    {"de": "die Zelle", "ru": "клетка", "ex": "Der Körper besteht aus Zellen.", "exRu": "Тело состоит из клеток."},
+    {"de": "die DNA", "ru": "ДНК", "ex": "Die DNA wurde analysiert.", "exRu": "ДНК проанализировали."},
+    {"de": "die Formel", "ru": "формула", "ex": "Kennst du die Formel für Wasser?", "exRu": "Ты знаешь формулу воды?"},
+    {"de": "der Nobelpreis", "ru": "Нобелевская премия", "ex": "Sie hat den Nobelpreis bekommen.", "exRu": "Она получила Нобелевскую премию."},
+    {"de": "das Atom", "ru": "атом", "ex": "Ein Atom ist winzig.", "exRu": "Атом крошечный."},
+    {"de": "die Probe", "ru": "проба, образец", "ex": "Das Labor untersucht die Proben.", "exRu": "Лаборатория исследует пробы."},
+    {"de": "das Versuchskaninchen", "ru": "подопытный кролик", "ex": "Ich will kein Versuchskaninchen sein!", "exRu": "Я не хочу быть подопытным кроликом!"},
+    {"de": "die Studie", "ru": "исследование", "ex": "Eine neue Studie zeigt das Gegenteil.", "exRu": "Новое исследование показывает обратное."},
+    {"de": "die Fachzeitschrift", "ru": "научный журнал", "ex": "Die Studie erschien in einer Fachzeitschrift.", "exRu": "Исследование вышло в научном журнале."},
+    {"de": "genial", "ru": "гениальный", "ex": "Das ist eine geniale Idee!", "exRu": "Это гениальная идея!"},
+    {"de": "das Glasfaserkabel", "ru": "оптоволоконный кабель", "ex": "Wir haben endlich Glasfaser.", "exRu": "У нас наконец оптоволокно."},
+    {"de": "die Hypothese", "ru": "гипотеза", "ex": "Die Hypothese wurde widerlegt.", "exRu": "Гипотезу опровергли."},
+    {"de": "der Durchbruch", "ru": "прорыв", "ex": "Das war ein wissenschaftlicher Durchbruch.", "exRu": "Это был научный прорыв."},
+    {"de": "das Fraunhofer-Institut", "ru": "Институт Фраунгофера", "ex": "Das MP3-Format kommt vom Fraunhofer-Institut.", "exRu": "Формат MP3 создан в Институте Фраунгофера."},
+    {"de": "der Buchdruck", "ru": "книгопечатание", "ex": "Gutenberg erfand den Buchdruck.", "exRu": "Гутенберг изобрёл книгопечатание."},
+    {"de": "die Röntgenstrahlen", "ru": "рентгеновские лучи", "ex": "Röntgen entdeckte die Röntgenstrahlen.", "exRu": "Рентген открыл рентгеновские лучи."}
   ]
 }

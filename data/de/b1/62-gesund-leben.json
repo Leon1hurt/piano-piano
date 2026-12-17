@@ -59,6 +59,25 @@
     {"de": "nüchtern", "ru": "натощак; трезвый", "ex": "Zur Blutabnahme müssen Sie nüchtern kommen.", "exRu": "На анализ крови нужно приходить натощак."},
     {"de": "der Muskelkater", "ru": "боль в мышцах после спорта", "ex": "Nach dem Training habe ich Muskelkater.", "exRu": "После тренировки у меня болят мышцы."},
     {"de": "sich erholen", "ru": "восстанавливаться, отдыхать", "ex": "Im Urlaub habe ich mich gut erholt.", "exRu": "В отпуске я хорошо отдохнул."},
-    {"de": "der Bewegungsmangel", "ru": "недостаток движения", "ex": "Bewegungsmangel schadet der Gesundheit.", "exRu": "Недостаток движения вредит здоровью."}
+    {"de": "der Bewegungsmangel", "ru": "недостаток движения", "ex": "Bewegungsmangel schadet der Gesundheit.", "exRu": "Недостаток движения вредит здоровью."},
+    {"de": "die Mittelmeerdiät", "ru": "средиземноморская диета", "ex": "Die Mittelmeerdiät gilt als gesund.", "exRu": "Средиземноморская диета считается полезной."},
+    {"de": "das Fett", "ru": "жир", "ex": "Ich vermeide Fett.", "exRu": "Я избегаю жирного."},
+    {"de": "das Eiweiß", "ru": "белок", "ex": "Fisch ist reich an Eiweiß.", "exRu": "Рыба богата белком."},
+    {"de": "die Vitamine", "ru": "витамины", "ex": "Obst enthält viele Vitamine.", "exRu": "Во фруктах много витаминов."},
+    {"de": "genug trinken", "ru": "пить достаточно", "ex": "Im Sommer muss man genug trinken.", "exRu": "Летом нужно много пить."},
+    {"de": "sich entspannen", "ru": "расслабляться", "ex": "Am Wochenende entspanne ich mich.", "exRu": "В выходные я расслабляюсь."},
+    {"de": "das Yoga", "ru": "йога", "ex": "Morgens mache ich Yoga.", "exRu": "Утром я занимаюсь йогой."},
+    {"de": "das Gewicht", "ru": "вес", "ex": "Ich achte auf mein Gewicht.", "exRu": "Я слежу за весом."},
+    {"de": "die Kalorie", "ru": "калория", "ex": "Wie viele Kalorien hat eine Pizza?", "exRu": "Сколько калорий в пицце?"},
+    {"de": "das Rauchen", "ru": "курение", "ex": "Rauchen ist schädlich.", "exRu": "Курение вредно."},
+    {"de": "der Alkohol", "ru": "алкоголь", "ex": "Ich trinke selten Alkohol.", "exRu": "Я редко пью алкоголь."},
+    {"de": "das Fasten", "ru": "пост, голодание", "ex": "Intervallfasten ist in Mode.", "exRu": "Интервальное голодание в моде."},
+    {"de": "der Schrittzähler", "ru": "шагомер", "ex": "Der Schrittzähler zeigt zehntausend Schritte.", "exRu": "Шагомер показывает десять тысяч шагов."},
+    {"de": "der Spaziergang", "ru": "прогулка", "ex": "Ein Spaziergang nach dem Essen hilft.", "exRu": "Прогулка после еды помогает."},
+    {"de": "das Nickerchen", "ru": "короткий сон", "ex": "Nach dem Mittagessen mache ich ein Nickerchen.", "exRu": "После обеда я дремлю."},
+    {"de": "das Vollkornbrot", "ru": "цельнозерновой хлеб", "ex": "Ich esse lieber Vollkornbrot.", "exRu": "Я предпочитаю цельнозерновой хлеб."},
+    {"de": "die Sauna", "ru": "сауна", "ex": "Im Winter gehe ich gern in die Sauna.", "exRu": "Зимой я люблю ходить в сауну."},
+    {"de": "die Kur", "ru": "курс лечения на курорте", "ex": "Meine Oma macht eine Kur in Baden-Baden.", "exRu": "Бабушка лечится на курорте в Баден-Бадене."},
+    {"de": "vegan", "ru": "веганский", "ex": "Sie lebt seit Jahren vegan.", "exRu": "Она уже много лет веганка."}
   ]
 }

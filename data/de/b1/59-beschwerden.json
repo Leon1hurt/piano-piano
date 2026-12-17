@@ -58,6 +58,25 @@
     {"de": "die Anfrage", "ru": "запрос", "ex": "Vielen Dank für Ihre Anfrage.", "exRu": "Спасибо за Ваш запрос."},
     {"de": "das Problem lösen", "ru": "решить проблему", "ex": "Wir lösen das Problem sofort.", "exRu": "Мы сразу решим проблему."},
     {"de": "die Unannehmlichkeit", "ru": "неудобство", "ex": "Entschuldigen Sie die Unannehmlichkeiten.", "exRu": "Извините за неудобства."},
-    {"de": "der Betrag", "ru": "сумма", "ex": "Der Betrag wurde zweimal abgebucht.", "exRu": "Сумму списали дважды."}
+    {"de": "der Betrag", "ru": "сумма", "ex": "Der Betrag wurde zweimal abgebucht.", "exRu": "Сумму списали дважды."},
+    {"de": "der Kassenbon", "ru": "чек", "ex": "Bewahren Sie den Kassenbon auf.", "exRu": "Сохраните чек."},
+    {"de": "der Umtausch", "ru": "обмен", "ex": "Umtausch nur mit Kassenbon.", "exRu": "Обмен только с чеком."},
+    {"de": "der Vorgesetzte", "ru": "начальник", "ex": "Ich möchte mit Ihrem Vorgesetzten sprechen.", "exRu": "Я хочу поговорить с вашим начальником."},
+    {"de": "die Hotline", "ru": "горячая линия", "ex": "Die Hotline ist ständig besetzt.", "exRu": "Горячая линия постоянно занята."},
+    {"de": "die schlechte Bewertung", "ru": "плохой отзыв", "ex": "Ich habe eine schlechte Bewertung geschrieben.", "exRu": "Я написал плохой отзыв."},
+    {"de": "die Reparatur", "ru": "ремонт", "ex": "Die Reparatur ist durch die Garantie gedeckt.", "exRu": "Ремонт покрывается гарантией."},
+    {"de": "der Kundenservice", "ru": "служба поддержки", "ex": "Der Kundenservice antwortet nicht.", "exRu": "Служба поддержки не отвечает."},
+    {"de": "das Widerrufsrecht", "ru": "право отказаться от покупки", "ex": "Sie haben ein Widerrufsrecht von 14 Tagen.", "exRu": "У вас 14 дней на отказ от покупки."},
+    {"de": "der Verbraucherschutz", "ru": "защита прав потребителей", "ex": "Wenden Sie sich an den Verbraucherschutz.", "exRu": "Обратитесь в защиту прав потребителей."},
+    {"de": "die Mahnung", "ru": "напоминание о долге", "ex": "Ich habe eine Mahnung bekommen.", "exRu": "Мне пришло напоминание об оплате."},
+    {"de": "das Kleingedruckte", "ru": "мелкий шрифт", "ex": "Lies das Kleingedruckte!", "exRu": "Читай мелкий шрифт!"},
+    {"de": "der Fehler", "ru": "ошибка", "ex": "Das war unser Fehler.", "exRu": "Это была наша ошибка."},
+    {"de": "die Lieferverzögerung", "ru": "задержка доставки", "ex": "Wir bitten die Lieferverzögerung zu entschuldigen.", "exRu": "Просим простить задержку доставки."},
+    {"de": "die Kulanz", "ru": "уступка клиенту (без обязательства)", "ex": "Aus Kulanz bekommen Sie das Geld zurück.", "exRu": "В порядке уступки мы вернём вам деньги."},
+    {"de": "der Garantieschein", "ru": "гарантийный талон", "ex": "Haben Sie den Garantieschein noch?", "exRu": "У вас ещё есть гарантийный талон?"},
+    {"de": "der Paketshop", "ru": "пункт выдачи посылок", "ex": "Das Paket liegt im Paketshop.", "exRu": "Посылка лежит в пункте выдачи."},
+    {"de": "die Sendungsverfolgung", "ru": "отслеживание посылки", "ex": "Laut Sendungsverfolgung ist das Paket in Leipzig.", "exRu": "По отслеживанию посылка в Лейпциге."},
+    {"de": "der Beschwerdebrief", "ru": "письмо-жалоба", "ex": "Ich schreibe einen Beschwerdebrief.", "exRu": "Я пишу письмо-жалобу."},
+    {"de": "die Schlichtungsstelle", "ru": "служба урегулирования споров", "ex": "Wenden Sie sich an die Schlichtungsstelle.", "exRu": "Обратитесь в службу урегулирования споров."}
   ]
 }

@@ -58,6 +58,20 @@
     {"it": "il chirurgo", "ru": "хирург", "ex": "Il chirurgo l'ha operato ieri.", "exRu": "Хирург прооперировал его вчера."},
     {"it": "l'intervento", "ru": "операция", "ex": "L'intervento è andato bene.", "exRu": "Операция прошла хорошо."},
     {"it": "la convalescenza", "ru": "выздоровление (период)", "ex": "La convalescenza durerà due settimane.", "exRu": "Восстановление займёт две недели."},
-    {"it": "la sedentarietà", "ru": "малоподвижный образ жизни", "ex": "La sedentarietà fa male alla salute.", "exRu": "Малоподвижность вредит здоровью."}
+    {"it": "la sedentarietà", "ru": "малоподвижный образ жизни", "ex": "La sedentarietà fa male alla salute.", "exRu": "Малоподвижность вредит здоровью."},
+    {"it": "le verdure", "ru": "овощи", "ex": "Mangia più verdure!", "exRu": "Ешь больше овощей!"},
+    {"it": "i grassi", "ru": "жиры", "ex": "Evito i grassi.", "exRu": "Я избегаю жиров."},
+    {"it": "gli zuccheri", "ru": "сахара", "ex": "Le bibite hanno troppi zuccheri.", "exRu": "В газировке слишком много сахара."},
+    {"it": "le proteine", "ru": "белки", "ex": "Il pesce è ricco di proteine.", "exRu": "Рыба богата белком."},
+    {"it": "le vitamine", "ru": "витамины", "ex": "La frutta contiene vitamine.", "exRu": "Во фруктах есть витамины."},
+    {"it": "idratarsi", "ru": "пить достаточно воды", "ex": "D'estate bisogna idratarsi.", "exRu": "Летом нужно пить много воды."},
+    {"it": "fare movimento", "ru": "двигаться", "ex": "Fai movimento ogni giorno.", "exRu": "Двигайся каждый день."},
+    {"it": "lo stress", "ru": "стресс", "ex": "Lo stress fa male alla salute.", "exRu": "Стресс вредит здоровью."},
+    {"it": "lo yoga", "ru": "йога", "ex": "Faccio yoga la mattina.", "exRu": "Я занимаюсь йогой утром."},
+    {"it": "il peso", "ru": "вес", "ex": "Controllo il peso ogni settimana.", "exRu": "Я проверяю вес каждую неделю."},
+    {"it": "le calorie", "ru": "калории", "ex": "Quante calorie ha una pizza?", "exRu": "Сколько калорий в пицце?"},
+    {"it": "il fumo", "ru": "курение", "ex": "Il fumo fa male.", "exRu": "Курение вредит."},
+    {"it": "l'alcol", "ru": "алкоголь", "ex": "Bevo alcol raramente.", "exRu": "Я редко пью алкоголь."},
+    {"it": "il digiuno", "ru": "голодание", "ex": "Il digiuno intermittente è di moda.", "exRu": "Интервальное голодание в моде."}
   ]
 }

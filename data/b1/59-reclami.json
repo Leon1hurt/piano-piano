@@ -59,6 +59,20 @@
     {"it": "l'operatore", "ru": "оператор", "ex": "Attenda in linea, un operatore risponderà.", "exRu": "Оставайтесь на линии, оператор ответит."},
     {"it": "in attesa", "ru": "в ожидании", "ex": "Sono in attesa da mezz'ora.", "exRu": "Я жду уже полчаса."},
     {"it": "risolvere", "ru": "решить (risolto)", "ex": "Il problema è stato risolto.", "exRu": "Проблема решена."},
-    {"it": "il numero d'ordine", "ru": "номер заказа", "ex": "Mi può dare il numero d'ordine?", "exRu": "Можете назвать номер заказа?"}
+    {"it": "il numero d'ordine", "ru": "номер заказа", "ex": "Mi può dare il numero d'ordine?", "exRu": "Можете назвать номер заказа?"},
+    {"it": "il cambio merce", "ru": "обмен товара", "ex": "Il cambio merce è possibile entro 14 giorni.", "exRu": "Обмен товара возможен в течение 14 дней."},
+    {"it": "non funziona", "ru": "не работает", "ex": "La lavatrice nuova non funziona.", "exRu": "Новая стиральная машина не работает."},
+    {"it": "rotto", "ru": "сломанный", "ex": "Il pacco è arrivato con il vaso rotto.", "exRu": "Посылка пришла с разбитой вазой."},
+    {"it": "il ritardo", "ru": "опоздание, задержка", "ex": "Il pacco è in ritardo di una settimana.", "exRu": "Посылка опаздывает на неделю."},
+    {"it": "il responsabile", "ru": "ответственный, руководитель", "ex": "Vorrei parlare con il responsabile.", "exRu": "Я хотел бы поговорить с руководителем."},
+    {"it": "l'attesa", "ru": "ожидание", "ex": "L'attesa è di circa venti minuti.", "exRu": "Ждать около двадцати минут."},
+    {"it": "il numero verde", "ru": "бесплатный номер", "ex": "Chiami il numero verde.", "exRu": "Позвоните на бесплатный номер."},
+    {"it": "la fattura", "ru": "счёт-фактура", "ex": "Nella fattura c'è un errore.", "exRu": "В счёте ошибка."},
+    {"it": "scusarsi", "ru": "извиняться", "ex": "L'azienda si è scusata per il disagio.", "exRu": "Компания извинилась за неудобства."},
+    {"it": "la recensione negativa", "ru": "плохой отзыв", "ex": "Ho lasciato una recensione negativa.", "exRu": "Я оставил плохой отзыв."},
+    {"it": "il tecnico", "ru": "техник, мастер", "ex": "Il tecnico viene giovedì.", "exRu": "Мастер придёт в четверг."},
+    {"it": "la riparazione", "ru": "ремонт", "ex": "La riparazione è coperta dalla garanzia.", "exRu": "Ремонт покрывается гарантией."},
+    {"it": "riparare", "ru": "чинить", "ex": "Possono riparare il telefono in un'ora.", "exRu": "Телефон могут починить за час."},
+    {"it": "il disservizio", "ru": "сбой в обслуживании", "ex": "Il disservizio è durato tutto il giorno.", "exRu": "Сбой длился весь день."}
   ]
 }

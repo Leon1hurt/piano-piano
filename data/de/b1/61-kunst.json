@@ -58,6 +58,25 @@
     {"de": "das Publikum", "ru": "публика", "ex": "Das Publikum hat lange geklatscht.", "exRu": "Публика долго аплодировала."},
     {"de": "das Ölbild", "ru": "картина маслом", "ex": "Das ist ein Ölbild auf Leinwand.", "exRu": "Это картина маслом на холсте."},
     {"de": "das Selbstporträt", "ru": "автопортрет", "ex": "Dürer hat viele Selbstporträts gemalt.", "exRu": "Дюрер написал много автопортретов."},
-    {"de": "das Theaterstück", "ru": "пьеса", "ex": "Wir sehen ein Theaterstück von Brecht.", "exRu": "Мы смотрим пьесу Брехта."}
+    {"de": "das Theaterstück", "ru": "пьеса", "ex": "Wir sehen ein Theaterstück von Brecht.", "exRu": "Мы смотрим пьесу Брехта."},
+    {"de": "der Maler", "ru": "художник", "ex": "Dürer war ein großer Maler.", "exRu": "Дюрер был великим художником."},
+    {"de": "das Porträt", "ru": "портрет", "ex": "Das Porträt zeigt eine junge Frau.", "exRu": "На портрете молодая женщина."},
+    {"de": "das Stillleben", "ru": "натюрморт", "ex": "Das Stillleben zeigt Obst.", "exRu": "На натюрморте фрукты."},
+    {"de": "die Ausstellung", "ru": "выставка", "ex": "Die Ausstellung ist bis Mai geöffnet.", "exRu": "Выставка открыта до мая."},
+    {"de": "der Marmor", "ru": "мрамор", "ex": "Die Figur ist aus Marmor.", "exRu": "Фигура из мрамора."},
+    {"de": "der Pinsel", "ru": "кисть", "ex": "Sie malt mit einem dünnen Pinsel.", "exRu": "Она рисует тонкой кистью."},
+    {"de": "der Künstler", "ru": "художник, деятель искусства", "ex": "Er ist ein Straßenkünstler.", "exRu": "Он уличный художник."},
+    {"de": "der Sänger", "ru": "певец", "ex": "Der Sänger hat eine kräftige Stimme.", "exRu": "У певца сильный голос."},
+    {"de": "die Aufführung", "ru": "представление", "ex": "Die Aufführung dauerte drei Stunden.", "exRu": "Представление длилось три часа."},
+    {"de": "die moderne Kunst", "ru": "современное искусство", "ex": "Moderne Kunst verstehe ich nicht.", "exRu": "Современное искусство я не понимаю."},
+    {"de": "das Wandbild", "ru": "роспись на стене", "ex": "Im Viertel gibt es bunte Wandbilder.", "exRu": "В районе яркие росписи на стенах."},
+    {"de": "die documenta", "ru": "документа (выставка в Касселе)", "ex": "Die documenta findet alle fünf Jahre in Kassel statt.", "exRu": "«Документа» проходит в Касселе раз в пять лет."},
+    {"de": "die Perspektive", "ru": "перспектива", "ex": "Die Perspektive ist perfekt.", "exRu": "Перспектива идеальна."},
+    {"de": "das Aquarell", "ru": "акварель", "ex": "Sie malt Aquarelle.", "exRu": "Она пишет акварели."},
+    {"de": "der Expressionismus", "ru": "экспрессионизм", "ex": "Der Expressionismus kam aus Deutschland.", "exRu": "Экспрессионизм пришёл из Германии."},
+    {"de": "die Vernissage", "ru": "вернисаж", "ex": "Zur Vernissage gibt es Sekt.", "exRu": "На вернисаже подают игристое."},
+    {"de": "der Rahmen", "ru": "рама", "ex": "Das Bild hat einen goldenen Rahmen.", "exRu": "У картины золотая рама."},
+    {"de": "die Leinwand", "ru": "холст; экран", "ex": "Er malt auf großer Leinwand.", "exRu": "Он пишет на большом холсте."},
+    {"de": "die Staffelei", "ru": "мольберт", "ex": "Die Leinwand steht auf der Staffelei.", "exRu": "Холст стоит на мольберте."}
   ]
 }

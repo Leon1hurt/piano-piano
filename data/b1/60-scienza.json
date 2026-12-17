@@ -59,6 +59,20 @@
     {"it": "il microscopio", "ru": "микроскоп", "ex": "Guardiamo le cellule al microscopio.", "exRu": "Посмотрим на клетки в микроскоп."},
     {"it": "la lampadina", "ru": "лампочка", "ex": "Edison ha migliorato la lampadina.", "exRu": "Эдисон усовершенствовал лампочку."},
     {"it": "l'ipotesi scientifica", "ru": "научная гипотеза", "ex": "Bisogna verificare l'ipotesi scientifica.", "exRu": "Нужно проверить научную гипотезу."},
-    {"it": "scientifico", "ru": "научный", "ex": "È un articolo scientifico.", "exRu": "Это научная статья."}
+    {"it": "scientifico", "ru": "научный", "ex": "È un articolo scientifico.", "exRu": "Это научная статья."},
+    {"it": "la fisica", "ru": "физика", "ex": "Studio fisica all'università.", "exRu": "Я изучаю физику в университете."},
+    {"it": "la chimica", "ru": "химия", "ex": "La chimica mi piaceva a scuola.", "exRu": "В школе мне нравилась химия."},
+    {"it": "la biologia", "ru": "биология", "ex": "Mia sorella insegna biologia.", "exRu": "Моя сестра преподаёт биологию."},
+    {"it": "la cellula", "ru": "клетка", "ex": "Il corpo è fatto di cellule.", "exRu": "Тело состоит из клеток."},
+    {"it": "il DNA", "ru": "ДНК", "ex": "Hanno analizzato il DNA.", "exRu": "Проанализировали ДНК."},
+    {"it": "la formula", "ru": "формула", "ex": "Conosci la formula dell'acqua?", "exRu": "Ты знаешь формулу воды?"},
+    {"it": "la conferma", "ru": "подтверждение", "ex": "Aspettiamo la conferma dei dati.", "exRu": "Ждём подтверждения данных."},
+    {"it": "il premio Nobel", "ru": "Нобелевская премия", "ex": "Ha vinto il premio Nobel per la chimica.", "exRu": "Он получил Нобелевскую премию по химии."},
+    {"it": "lo smartphone", "ru": "смартфон", "ex": "Lo smartphone ha cambiato la vita.", "exRu": "Смартфон изменил жизнь."},
+    {"it": "l'atomo", "ru": "атом", "ex": "L'atomo è piccolissimo.", "exRu": "Атом очень маленький."},
+    {"it": "la cavia", "ru": "подопытный кролик", "ex": "Non voglio fare da cavia!", "exRu": "Я не хочу быть подопытным кроликом!"},
+    {"it": "la sperimentazione", "ru": "испытания", "ex": "Il farmaco è in fase di sperimentazione.", "exRu": "Лекарство на стадии испытаний."},
+    {"it": "la rivista scientifica", "ru": "научный журнал", "ex": "Lo studio è uscito su una rivista scientifica.", "exRu": "Исследование вышло в научном журнале."},
+    {"it": "geniale", "ru": "гениальный", "ex": "È un'idea geniale!", "exRu": "Это гениальная идея!"}
   ]
 }
