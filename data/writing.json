@@ -503,6 +503,84 @@
       ]
     },
     {
+      "id": "write/b1-05-usanze",
+      "level": "B1",
+      "after": "b1/53-usanze",
+      "emoji": "🥟",
+      "title": "Как принято в России",
+      "task": "Итальянский друг едет в Россию. Объясни ему, как здесь принято вести себя в гостях и за столом. Используй si impersonale.",
+      "plan": [
+        "Как принято приходить в гости: что приносят, разуваются ли",
+        "Что и как едят за столом",
+        "Какие тосты говорят",
+        "Чего лучше не делать"
+      ],
+      "phrases": [
+        {
+          "it": "Quando si va a casa di qualcuno, si porta…",
+          "ru": "Когда идут к кому-то в гости, приносят…"
+        },
+        {
+          "it": "All'ingresso ci si toglie le scarpe.",
+          "ru": "У входа снимают обувь."
+        },
+        {
+          "it": "Non si deve…",
+          "ru": "Нельзя…"
+        },
+        {
+          "it": "Per esempio…",
+          "ru": "Например…"
+        }
+      ],
+      "words": [
+        90,
+        160
+      ],
+      "check": [
+        {
+          "label": "Si impersonale: si porta, si mangia, ci si toglie…",
+          "any": [
+            "si mangia",
+            "si porta",
+            "si beve",
+            "si fa",
+            "si dice",
+            "si va",
+            "si mette",
+            "si brinda",
+            "si usa",
+            "si toglie",
+            "si mangiano",
+            "si fanno",
+            "si portano",
+            "si dicono",
+            "ci si"
+          ]
+        },
+        {
+          "label": "Запреты и советы: non si deve, è meglio, bisogna",
+          "any": [
+            "non si deve",
+            "non si devono",
+            "e meglio",
+            "bisogna",
+            "non si fa"
+          ]
+        },
+        {
+          "label": "Связки: invece, inoltre, per esempio",
+          "any": [
+            "invece",
+            "inoltre",
+            "per esempio",
+            "pero",
+            "quindi"
+          ]
+        }
+      ]
+    },
+    {
       "id": "write/b1-02-se-vincessi",
       "level": "B1",
       "after": "b1/54-se",
@@ -569,6 +647,76 @@
             "amici",
             "genitori",
             "beneficenza"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b1-06-ambiente",
+      "level": "B1",
+      "after": "b1/56-ambiente",
+      "emoji": "🌱",
+      "title": "Мои шаги ради экологии",
+      "task": "Напиши, что ты уже делаешь ради природы и что изменишь в ближайший год. Используй futuro anteriore: «когда сделаю…».",
+      "plan": [
+        "Что ты уже делаешь: мусор, транспорт, покупки",
+        "Что изменишь в этом году",
+        "Что будет, когда ты это сделаешь",
+        "Что мог бы сделать город"
+      ],
+      "phrases": [
+        {
+          "it": "Faccio già la raccolta differenziata.",
+          "ru": "Я уже сортирую мусор."
+        },
+        {
+          "it": "Quando avrò comprato una bici, andrò al lavoro in bici.",
+          "ru": "Когда куплю велосипед, буду ездить на работу на нём."
+        },
+        {
+          "it": "Appena avrò finito…, comincerò…",
+          "ru": "Как только закончу…, начну…"
+        },
+        {
+          "it": "Secondo me il comune dovrebbe…",
+          "ru": "По-моему, городу стоило бы…"
+        }
+      ],
+      "words": [
+        90,
+        160
+      ],
+      "check": [
+        {
+          "label": "Futuro anteriore: avrò fatto, sarò andato…",
+          "any": [
+            "avro",
+            "avremo",
+            "saro",
+            "saremo"
+          ]
+        },
+        {
+          "label": "Когда / как только: quando, appena, dopo che",
+          "any": [
+            "quando",
+            "appena",
+            "dopo che"
+          ]
+        },
+        {
+          "label": "Экология: plastica, raccolta, rifiuti, ambiente",
+          "any": [
+            "riciclo",
+            "riciclare",
+            "plastica",
+            "raccolta",
+            "ambiente",
+            "rifiuti",
+            "inquinamento",
+            "energia",
+            "bici",
+            "bicicletta"
           ]
         }
       ]
@@ -643,6 +791,283 @@
             "distinti saluti",
             "cordiali saluti",
             "in attesa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b1-07-citta",
+      "level": "B1",
+      "after": "b1/64-citta",
+      "emoji": "🏙️",
+      "title": "Город: ожидания и реальность",
+      "task": "Вспомни город, куда ты переехал(а) или приехал(а) впервые. Напиши, каким ты его представлял(а) и каким он оказался.",
+      "plan": [
+        "Что это за город и когда ты туда попал(а)",
+        "Каким ты его себе представлял(а)",
+        "Что оказалось иначе — хорошее и плохое",
+        "Как ты относишься к нему сейчас"
+      ],
+      "phrases": [
+        {
+          "it": "Pensavo che fosse…",
+          "ru": "Я думал(а), что он…"
+        },
+        {
+          "it": "Non immaginavo che ci fossero…",
+          "ru": "Я не представлял(а), что там есть…"
+        },
+        {
+          "it": "In realtà ho scoperto che…",
+          "ru": "На самом деле я обнаружил(а), что…"
+        },
+        {
+          "it": "Adesso ci vivo da…",
+          "ru": "Теперь я живу там уже…"
+        }
+      ],
+      "words": [
+        90,
+        160
+      ],
+      "check": [
+        {
+          "label": "Pensavo che + congiuntivo: fosse, ci fossero…",
+          "any": [
+            "fosse",
+            "fossero",
+            "avesse",
+            "avessero",
+            "potesse",
+            "facesse",
+            "andasse",
+            "arrivassero"
+          ]
+        },
+        {
+          "label": "Ожидания: pensavo, credevo, immaginavo",
+          "any": [
+            "pensavo",
+            "credevo",
+            "immaginavo",
+            "mi aspettavo"
+          ]
+        },
+        {
+          "label": "Контраст: invece, però, in realtà",
+          "any": [
+            "invece",
+            "pero",
+            "in realta",
+            "eppure",
+            "d'altra parte"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b1-08-decisione",
+      "level": "B1",
+      "after": "b1/67-universita",
+      "emoji": "🎓",
+      "title": "Если бы тогда…",
+      "task": "Вспомни важное решение в учёбе или жизни. Напиши, что было бы, если бы ты тогда поступил(а) иначе.",
+      "plan": [
+        "Какое это было решение и когда",
+        "Почему ты его принял(а)",
+        "Что было бы, если бы ты решил(а) иначе",
+        "Жалеешь ли ты о нём"
+      ],
+      "phrases": [
+        {
+          "it": "Se avessi scelto…, avrei…",
+          "ru": "Если бы я выбрал(а)…, я бы…"
+        },
+        {
+          "it": "Se non fossi andato/a…, non avrei conosciuto…",
+          "ru": "Если бы я не поехал(а)…, я бы не познакомился(-ась)…"
+        },
+        {
+          "it": "Non me ne pento perché…",
+          "ru": "Я не жалею об этом, потому что…"
+        },
+        {
+          "it": "Forse sarebbe stato meglio…",
+          "ru": "Может быть, было бы лучше…"
+        }
+      ],
+      "words": [
+        90,
+        160
+      ],
+      "check": [
+        {
+          "label": "Se + congiuntivo trapassato: se avessi, se fossi…",
+          "any": [
+            "se avessi",
+            "se fossi",
+            "se non avessi",
+            "se non fossi"
+          ]
+        },
+        {
+          "label": "Condizionale passato: avrei, sarei, sarebbe…",
+          "any": [
+            "avrei",
+            "sarei",
+            "sarebbe",
+            "avremmo",
+            "saremmo"
+          ]
+        },
+        {
+          "label": "Оценка: non me ne pento, per fortuna, purtroppo",
+          "any": [
+            "pento",
+            "per fortuna",
+            "purtroppo",
+            "forse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b1-09-volontario",
+      "level": "B1",
+      "after": "b1/69-volontariato",
+      "emoji": "🤲",
+      "title": "Письмо волонтёра",
+      "task": "Ты хочешь стать волонтёром в итальянской организации: приюте для животных, столовой или музее. Напиши им письмо.",
+      "plan": [
+        "Представься и скажи, откуда узнал(а) о них",
+        "Почему хочешь помогать",
+        "Что ты умеешь и сколько времени можешь уделять",
+        "Вежливо попроси ответить"
+      ],
+      "phrases": [
+        {
+          "it": "Gentili signori, mi chiamo… e vi scrivo perché…",
+          "ru": "Уважаемые господа, меня зовут…, и я пишу вам, потому что…"
+        },
+        {
+          "it": "Vorrei aiutarvi affinché…",
+          "ru": "Я хотел(а) бы помогать вам, чтобы…"
+        },
+        {
+          "it": "Benché non abbia esperienza…",
+          "ru": "Хотя у меня нет опыта…"
+        },
+        {
+          "it": "Resto in attesa di una vostra risposta. Cordiali saluti",
+          "ru": "Жду вашего ответа. С уважением"
+        }
+      ],
+      "words": [
+        90,
+        160
+      ],
+      "check": [
+        {
+          "label": "Вежливое письмо: gentili, cordiali saluti",
+          "any": [
+            "gentili",
+            "gentile",
+            "cordiali saluti",
+            "distinti saluti",
+            "in attesa"
+          ]
+        },
+        {
+          "label": "Benché / affinché / prima che + congiuntivo",
+          "any": [
+            "benche",
+            "affinche",
+            "prima che",
+            "sebbene",
+            "nonostante"
+          ]
+        },
+        {
+          "label": "Condizionale: vorrei, potrei, mi piacerebbe",
+          "any": [
+            "vorrei",
+            "potrei",
+            "sarei",
+            "mi piacerebbe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b1-10-consigli",
+      "level": "B1",
+      "after": "b1/73-psicologia",
+      "emoji": "🧘",
+      "title": "Советы другу в стрессе",
+      "task": "Твой итальянский друг очень нервничает перед экзаменом. Напиши ему письмо с советами. Используй è importante che, bisogna che + congiuntivo.",
+      "plan": [
+        "Покажи, что понимаешь его",
+        "Дай 3–4 совета",
+        "Расскажи, что помогало тебе",
+        "Подбодри его в конце"
+      ],
+      "phrases": [
+        {
+          "it": "Ti capisco benissimo, anche io…",
+          "ru": "Я тебя прекрасно понимаю, я тоже…"
+        },
+        {
+          "it": "È importante che tu dorma abbastanza.",
+          "ru": "Важно, чтобы ты высыпался."
+        },
+        {
+          "it": "Bisogna che tu faccia delle pause.",
+          "ru": "Нужно, чтобы ты делал перерывы."
+        },
+        {
+          "it": "Vedrai che andrà tutto bene!",
+          "ru": "Вот увидишь, всё будет хорошо!"
+        }
+      ],
+      "words": [
+        90,
+        160
+      ],
+      "check": [
+        {
+          "label": "È importante che, bisogna che, è meglio che",
+          "any": [
+            "e importante che",
+            "bisogna che",
+            "e meglio che",
+            "e necessario che",
+            "e utile che",
+            "e fondamentale che"
+          ]
+        },
+        {
+          "label": "Congiuntivo: tu dorma, tu faccia, tu sia…",
+          "any": [
+            "dorma",
+            "faccia",
+            "sia",
+            "abbia",
+            "vada",
+            "prenda",
+            "parli",
+            "esca",
+            "riposi",
+            "pensi",
+            "spenga"
+          ]
+        },
+        {
+          "label": "Поддержка: vedrai che, coraggio, in bocca al lupo",
+          "any": [
+            "vedrai",
+            "coraggio",
+            "in bocca al lupo",
+            "ce la farai"
           ]
         }
       ]

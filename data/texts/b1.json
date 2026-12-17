@@ -299,6 +299,246 @@
    }
   },
   {
+   "id": "text/b1-05-a-tavola",
+   "title": "Правила итальянского стола",
+   "titleIt": "Le regole della tavola",
+   "emoji": "🍝",
+   "after": "b1/53-usanze",
+   "paragraphs": [
+    [
+     {
+      "it": "In Italia a tavola si seguono alcune regole che gli stranieri spesso non conoscono.",
+      "ru": "В Италии за столом соблюдают некоторые правила, которых иностранцы часто не знают."
+     },
+     {
+      "it": "Per esempio, il cappuccino si beve solo a colazione: dopo pranzo si prende un caffè.",
+      "ru": "Например, капучино пьют только на завтрак: после обеда берут эспрессо."
+     }
+    ],
+    [
+     {
+      "it": "La pasta non si taglia mai con il coltello e non si mangia come contorno.",
+      "ru": "Пасту никогда не режут ножом и не едят как гарнир."
+     },
+     {
+      "it": "Sulla pasta con il pesce, poi, non si mette il formaggio.",
+      "ru": "А на пасту с рыбой не кладут сыр."
+     }
+    ],
+    [
+     {
+      "it": "Il pranzo della domenica si fa in famiglia e può durare tre o quattro ore.",
+      "ru": "Воскресный обед проводят в кругу семьи, и он может длиться три-четыре часа."
+     },
+     {
+      "it": "Si comincia con l'antipasto, si continua con il primo e il secondo, e si finisce con il dolce e il caffè.",
+      "ru": "Начинают с закуски, продолжают первым и вторым, а заканчивают десертом и кофе."
+     }
+    ],
+    [
+     {
+      "it": "Al ristorante non si lascia sempre la mancia, perché spesso il servizio è già compreso nel conto.",
+      "ru": "В ресторане не всегда оставляют чаевые, потому что обслуживание часто уже включено в счёт."
+     },
+     {
+      "it": "Ma se sei stato bene, un piccolo extra fa sempre piacere.",
+      "ru": "Но если тебе понравилось, небольшая добавка всегда приятна."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Когда итальянцы пьют капучино?",
+     "opts": [
+      "Только на завтрак",
+      "После обеда",
+      "Вечером"
+     ]
+    },
+    {
+     "q": "Что не кладут на пасту с рыбой?",
+     "opts": [
+      "Сыр",
+      "Соль",
+      "Масло"
+     ]
+    },
+    {
+     "q": "Сколько может длиться воскресный обед?",
+     "opts": [
+      "Три-четыре часа",
+      "Полчаса",
+      "Весь день"
+     ]
+    },
+    {
+     "q": "Почему не всегда оставляют чаевые?",
+     "opts": [
+      "Обслуживание часто уже в счёте",
+      "Это запрещено",
+      "Официанты обижаются"
+     ]
+    }
+   ],
+   "gloss": {
+    "italia": {
+     "l": "l'Italia",
+     "ru": "Италия"
+    },
+    "tavola": {
+     "ru": "(накрытый) стол"
+    },
+    "seguono": {
+     "l": "seguire",
+     "ru": "следовать",
+     "f": "si seguono — соблюдают"
+    },
+    "alcune": {
+     "l": "alcuno",
+     "ru": "некоторые",
+     "f": "ж. р. мн. ч."
+    },
+    "regole": {
+     "l": "regola",
+     "ru": "правило",
+     "f": "regole — правила"
+    },
+    "stranieri": {
+     "l": "lo straniero",
+     "ru": "иностранец, чужак",
+     "f": "мн. ч."
+    },
+    "conoscono": {
+     "l": "conoscere",
+     "ru": "знать",
+     "f": "conoscono — (они) знают"
+    },
+    "esempio": {
+     "ru": "пример; per esempio — например"
+    },
+    "cappuccino": {
+     "l": "il cappuccino",
+     "ru": "капучино"
+    },
+    "beve": {
+     "l": "bere",
+     "ru": "пить",
+     "f": "beve — пьёт"
+    },
+    "colazione": {
+     "l": "la colazione",
+     "ru": "завтрак; fare colazione — завтракать"
+    },
+    "pranzo": {
+     "ru": "обед"
+    },
+    "prende": {
+     "l": "prendere",
+     "ru": "брать",
+     "f": "si prende un caffè — берут кофе"
+    },
+    "caffè": {
+     "l": "il caffè",
+     "ru": "кофе"
+    },
+    "pasta": {
+     "ru": "паста, макароны"
+    },
+    "taglia": {
+     "l": "la taglia",
+     "ru": "размер (одежды)"
+    },
+    "coltello": {
+     "ru": "нож"
+    },
+    "mangia": {
+     "l": "mangiare",
+     "ru": "есть, кушать",
+     "f": "он ест"
+    },
+    "contorno": {
+     "ru": "гарнир"
+    },
+    "pesce": {
+     "ru": "рыба"
+    },
+    "mette": {
+     "l": "mettere",
+     "ru": "класть",
+     "f": "non si mette — не кладут"
+    },
+    "formaggio": {
+     "l": "il formaggio",
+     "ru": "сыр"
+    },
+    "famiglia": {
+     "l": "la famiglia",
+     "ru": "семья"
+    },
+    "durare": {
+     "ru": "длиться"
+    },
+    "ore": {
+     "l": "l'ora",
+     "ru": "час",
+     "f": "мн. ч."
+    },
+    "comincia": {
+     "l": "cominciare",
+     "ru": "начинаться, начинать",
+     "f": "начинается"
+    },
+    "antipasto": {
+     "l": "l'antipasto",
+     "ru": "закуска"
+    },
+    "continua": {
+     "l": "continuare",
+     "ru": "продолжать",
+     "f": "si continua — продолжают"
+    },
+    "primo": {
+     "ru": "первый; il primo (piatto) — первое блюдо"
+    },
+    "secondo": {
+     "ru": "второй; il secondo (piatto) — второе блюдо"
+    },
+    "finisce": {
+     "l": "finire",
+     "ru": "заканчивать",
+     "f": "finisce — заканчивает"
+    },
+    "dolce": {
+     "ru": "сладкий; десерт"
+    },
+    "ristorante": {
+     "ru": "ресторан"
+    },
+    "lascia": {
+     "l": "lasciare",
+     "ru": "оставлять",
+     "f": "non si lascia — не оставляют"
+    },
+    "mancia": {
+     "l": "la mancia",
+     "ru": "чаевые"
+    },
+    "servizio": {
+     "ru": "обслуживание; служба"
+    },
+    "compreso": {
+     "ru": "включённый (в цену)"
+    },
+    "conto": {
+     "l": "il conto",
+     "ru": "счёт"
+    },
+    "extra": {
+     "ru": "добавка, что-то сверху"
+    }
+   }
+  },
+  {
    "id": "text/b1-02-paese-senza-plastica",
    "title": "Деревня без пластика",
    "titleIt": "Un paese senza plastica",
@@ -630,6 +870,945 @@
    }
   },
   {
+   "id": "text/b1-06-notizia-falsa",
+   "title": "Новость, которой не было",
+   "titleIt": "Una notizia falsa",
+   "emoji": "📰",
+   "after": "b1/58-media",
+   "paragraphs": [
+    [
+     {
+      "it": "La settimana scorsa mia zia mi ha mandato un messaggio molto preoccupato.",
+      "ru": "На прошлой неделе тётя прислала мне очень встревоженное сообщение."
+     },
+     {
+      "it": "Secondo un sito, una nuova legge avrebbe vietato di tenere gatti negli appartamenti.",
+      "ru": "Согласно одному сайту, новый закон якобы запретил держать кошек в квартирах."
+     },
+     {
+      "it": "La notizia era già stata condivisa migliaia di volte.",
+      "ru": "Этой новостью уже поделились тысячи раз."
+     }
+    ],
+    [
+     {
+      "it": "Avrei voluto risponderle subito che era una sciocchezza, ma prima ho controllato.",
+      "ru": "Я хотел сразу ответить ей, что это глупость, но сначала проверил."
+     },
+     {
+      "it": "Nessun giornale serio ne aveva parlato, e il sito non aveva neanche un indirizzo.",
+      "ru": "Ни одна серьёзная газета об этом не писала, а у сайта не было даже адреса."
+     }
+    ],
+    [
+     {
+      "it": "Ho chiamato la zia e le ho spiegato come riconoscere una notizia falsa: guardare la fonte, la data e cercare la stessa notizia altrove.",
+      "ru": "Я позвонил тёте и объяснил ей, как распознать фейковую новость: посмотреть на источник, дату и поискать ту же новость в другом месте."
+     },
+     {
+      "it": "Lei ha riso e ha detto che non l'avrebbe mai immaginato.",
+      "ru": "Она засмеялась и сказала, что никогда бы такого не подумала."
+     }
+    ],
+    [
+     {
+      "it": "Il giorno dopo, però, mi ha mandato un altro articolo: questa volta sui cani.",
+      "ru": "Но на следующий день она прислала мне другую статью — на этот раз про собак."
+     },
+     {
+      "it": "Credo che ci vorrà ancora un po' di pazienza.",
+      "ru": "Думаю, понадобится ещё немного терпения."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Что якобы запретил новый закон?",
+     "opts": [
+      "Держать кошек в квартирах",
+      "Пить кофе в барах",
+      "Ездить на машине"
+     ]
+    },
+    {
+     "q": "Что рассказчик сделал, прежде чем ответить?",
+     "opts": [
+      "Проверил новость",
+      "Переслал её друзьям",
+      "Позвонил в газету"
+     ]
+    },
+    {
+     "q": "Что случилось на следующий день?",
+     "opts": [
+      "Тётя прислала новую статью — про собак",
+      "Тётя извинилась",
+      "Закон отменили"
+     ]
+    }
+   ],
+   "gloss": {
+    "settimana": {
+     "ru": "неделя; il fine settimana — выходные"
+    },
+    "scorsa": {
+     "l": "scorso",
+     "ru": "прошлый",
+     "f": "la settimana scorsa — на прошлой неделе"
+    },
+    "zia": {
+     "ru": "тётя"
+    },
+    "mandato": {
+     "l": "mandare",
+     "ru": "посылать",
+     "f": "ha mandato — прислала"
+    },
+    "messaggio": {
+     "l": "il messaggio",
+     "ru": "сообщение"
+    },
+    "preoccupato": {
+     "ru": "встревоженный, обеспокоенный"
+    },
+    "secondo": {
+     "ru": "второй; il secondo (piatto) — второе блюдо"
+    },
+    "sito": {
+     "ru": "сайт"
+    },
+    "nuova": {
+     "l": "nuovo",
+     "ru": "новый",
+     "f": "ж. р."
+    },
+    "legge": {
+     "ru": "закон"
+    },
+    "avrebbe": {
+     "l": "avere",
+     "ru": "иметь",
+     "f": "condizionale: avrebbe vietato — якобы запретил; non l'avrebbe immaginato — не подумала бы"
+    },
+    "vietato": {
+     "l": "vietare",
+     "ru": "запрещать",
+     "f": "avrebbe vietato — якобы запретил"
+    },
+    "tenere": {
+     "ru": "держать (животных)"
+    },
+    "gatti": {
+     "l": "gatto",
+     "ru": "кот, кошка",
+     "f": "gatti — кошки"
+    },
+    "negli": {
+     "l": "in",
+     "ru": "в",
+     "f": "negli = in + gli"
+    },
+    "appartamenti": {
+     "l": "l'appartamento",
+     "ru": "квартира",
+     "f": "мн. ч."
+    },
+    "notizia": {
+     "l": "la notizia",
+     "ru": "новость"
+    },
+    "condivisa": {
+     "l": "condividere",
+     "ru": "делиться",
+     "f": "era stata condivisa — ею поделились"
+    },
+    "migliaia": {
+     "l": "il migliaio",
+     "ru": "тысячи",
+     "f": "мн. ч.: migliaia"
+    },
+    "volte": {
+     "l": "la volta",
+     "ru": "раз",
+     "f": "мн. ч.; due volte al giorno — два раза в день"
+    },
+    "avrei": {
+     "l": "avere",
+     "ru": "иметь",
+     "f": "condizionale: avrei voluto — я хотел бы; non avrei incontrato — я бы не встретил"
+    },
+    "voluto": {
+     "l": "volere",
+     "ru": "хотеть",
+     "f": "avrei voluto — я хотел бы"
+    },
+    "risponderle": {
+     "l": "rispondere",
+     "ru": "отвечать",
+     "f": "risponderle — ответить ей"
+    },
+    "sciocchezza": {
+     "ru": "глупость, ерунда"
+    },
+    "controllato": {
+     "l": "controllare",
+     "ru": "проверять",
+     "f": "ho controllato — я проверил"
+    },
+    "nessun": {
+     "l": "nessuno",
+     "ru": "никакой"
+    },
+    "giornale": {
+     "ru": "газета"
+    },
+    "serio": {
+     "ru": "серьёзный"
+    },
+    "parlato": {
+     "l": "parlare",
+     "ru": "говорить",
+     "f": "ne aveva parlato — писал(а) об этом"
+    },
+    "neanche": {
+     "ru": "даже не"
+    },
+    "indirizzo": {
+     "l": "l'indirizzo",
+     "ru": "адрес"
+    },
+    "chiamato": {
+     "l": "chiamare",
+     "ru": "звонить",
+     "f": "ho chiamato — я позвонил"
+    },
+    "spiegato": {
+     "l": "spiegare",
+     "ru": "объяснять",
+     "f": "le ho spiegato — я ей объяснил"
+    },
+    "riconoscere": {
+     "ru": "распознавать, узнавать"
+    },
+    "falsa": {
+     "l": "falso",
+     "ru": "ложный, фальшивый",
+     "f": "una notizia falsa — фейковая новость"
+    },
+    "guardare": {
+     "ru": "смотреть"
+    },
+    "fonte": {
+     "ru": "источник"
+    },
+    "data": {
+     "ru": "дата"
+    },
+    "cercare": {
+     "ru": "искать"
+    },
+    "stessa": {
+     "l": "stesso",
+     "ru": "тот же самый",
+     "f": "la stessa — та же; stasera stessa — сегодня же вечером"
+    },
+    "altrove": {
+     "ru": "в другом месте"
+    },
+    "riso": {
+     "l": "ridere",
+     "ru": "смеяться",
+     "f": "ha riso — засмеялась"
+    },
+    "detto": {
+     "l": "dire",
+     "ru": "сказать",
+     "f": "причастие: сказал"
+    },
+    "immaginato": {
+     "l": "immaginare",
+     "ru": "представлять, воображать",
+     "f": "non l'avrebbe mai immaginato — никогда бы не подумала"
+    },
+    "articolo": {
+     "l": "l'articolo",
+     "ru": "статья"
+    },
+    "volta": {
+     "ru": "раз; questa volta — на этот раз"
+    },
+    "sui": {
+     "l": "su",
+     "ru": "на; о, про",
+     "f": "sui = su + i"
+    },
+    "cani": {
+     "l": "cane",
+     "ru": "собака",
+     "f": "cani — собаки"
+    },
+    "credo": {
+     "l": "credere",
+     "ru": "верить, думать",
+     "f": "я думаю, кажется"
+    },
+    "vorrà": {
+     "l": "volere",
+     "ru": "хотеть",
+     "f": "ci vorrà — понадобится"
+    },
+    "pazienza": {
+     "ru": "терпение; pazienza! — ну и ладно!"
+    }
+   }
+  },
+  {
+   "id": "text/b1-07-invenzioni",
+   "title": "Итальянские изобретения",
+   "titleIt": "Invenzioni italiane",
+   "emoji": "💡",
+   "after": "b1/60-scienza",
+   "paragraphs": [
+    [
+     {
+      "it": "Molti oggetti che usiamo ogni giorno sono nati in Italia.",
+      "ru": "Многие вещи, которыми мы пользуемся каждый день, появились в Италии."
+     },
+     {
+      "it": "Alessandro Volta, studiando l'elettricità, ha costruito la prima pila nel 1800.",
+      "ru": "Алессандро Вольта, изучая электричество, построил первую батарейку в 1800 году."
+     }
+    ],
+    [
+     {
+      "it": "Antonio Meucci, lavorando a New York, ha inventato un apparecchio per parlare a distanza: un antenato del telefono.",
+      "ru": "Антонио Меуччи, работая в Нью-Йорке, изобрёл аппарат для разговора на расстоянии — предка телефона."
+     },
+     {
+      "it": "Purtroppo, non avendo abbastanza soldi, non è riuscito a registrare il brevetto in tempo.",
+      "ru": "К сожалению, не имея достаточно денег, он не успел вовремя зарегистрировать патент."
+     }
+    ],
+    [
+     {
+      "it": "Guglielmo Marconi ha cominciato a fare esperimenti da ragazzo, usando gli strumenti della casa di famiglia.",
+      "ru": "Гульельмо Маркони начал ставить опыты ещё мальчиком, используя приборы в семейном доме."
+     },
+     {
+      "it": "Pochi anni dopo trasmetteva i primi segnali radio attraverso l'oceano.",
+      "ru": "Через несколько лет он уже передавал первые радиосигналы через океан."
+     }
+    ],
+    [
+     {
+      "it": "Anche la moka, la caffettiera che si trova in quasi tutte le cucine italiane, è un'invenzione italiana: Alfonso Bialetti l'ha creata nel 1933.",
+      "ru": "И мока — кофеварка, которая есть почти на каждой итальянской кухне, — тоже итальянское изобретение: Альфонсо Бьялетти создал её в 1933 году."
+     },
+     {
+      "it": "Insomma, guardandosi intorno, si scopre che l'Italia ha dato al mondo molto più della pizza.",
+      "ru": "Словом, если оглядеться, обнаружишь, что Италия дала миру гораздо больше, чем пиццу."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Что создал Вольта?",
+     "opts": [
+      "Первую батарейку",
+      "Радио",
+      "Телефон"
+     ]
+    },
+    {
+     "q": "Почему Меуччи не зарегистрировал патент вовремя?",
+     "opts": [
+      "Не хватило денег",
+      "Забыл",
+      "Его не пустили"
+     ]
+    },
+    {
+     "q": "Где Маркони начинал опыты?",
+     "opts": [
+      "В семейном доме",
+      "В университете",
+      "В Нью-Йорке"
+     ]
+    },
+    {
+     "q": "Кто создал мока?",
+     "opts": [
+      "Альфонсо Бьялетти",
+      "Маркони",
+      "Вольта"
+     ]
+    }
+   ],
+   "gloss": {
+    "molti": {
+     "l": "molto",
+     "ru": "много",
+     "f": "molti — многие"
+    },
+    "oggetti": {
+     "l": "oggetto",
+     "ru": "предмет, вещь",
+     "f": "oggetti — вещи"
+    },
+    "usiamo": {
+     "l": "usare",
+     "ru": "использовать",
+     "f": "usiamo — (мы) используем"
+    },
+    "nati": {
+     "l": "nascere",
+     "ru": "рождаться",
+     "f": "sono nati — появились, родились"
+    },
+    "italia": {
+     "l": "l'Italia",
+     "ru": "Италия"
+    },
+    "alessandro": {
+     "ru": "Алессандро (имя)"
+    },
+    "volta": {
+     "ru": "раз; questa volta — на этот раз"
+    },
+    "studiando": {
+     "l": "studiare",
+     "ru": "изучать",
+     "f": "gerundio: studiando — изучая"
+    },
+    "elettricità": {
+     "ru": "электричество"
+    },
+    "costruito": {
+     "l": "costruire",
+     "ru": "строить",
+     "f": "ha costruito — построил"
+    },
+    "pila": {
+     "ru": "батарейка"
+    },
+    "antonio": {
+     "ru": "Антонио (имя)"
+    },
+    "meucci": {
+     "ru": "Меуччи (фамилия)"
+    },
+    "lavorando": {
+     "l": "lavorare",
+     "ru": "работать",
+     "f": "gerundio: lavorando — работая"
+    },
+    "new": {
+     "ru": "New York — Нью-Йорк"
+    },
+    "york": {
+     "ru": "New York — Нью-Йорк"
+    },
+    "inventato": {
+     "l": "inventare",
+     "ru": "изобретать",
+     "f": "ha inventato — изобрёл"
+    },
+    "apparecchio": {
+     "ru": "аппарат, устройство"
+    },
+    "parlare": {
+     "ru": "говорить"
+    },
+    "distanza": {
+     "ru": "расстояние; a distanza — на расстоянии"
+    },
+    "antenato": {
+     "ru": "предок"
+    },
+    "telefono": {
+     "ru": "телефон; al telefono — по телефону"
+    },
+    "avendo": {
+     "l": "avere",
+     "ru": "иметь",
+     "f": "gerundio: non avendo — не имея"
+    },
+    "abbastanza": {
+     "ru": "достаточно"
+    },
+    "soldi": {
+     "l": "i soldi",
+     "ru": "деньги"
+    },
+    "riuscito": {
+     "l": "riuscire",
+     "ru": "суметь",
+     "f": "non è riuscito — не смог"
+    },
+    "registrare": {
+     "ru": "регистрировать"
+    },
+    "brevetto": {
+     "ru": "патент"
+    },
+    "guglielmo": {
+     "ru": "Гульельмо (имя)"
+    },
+    "marconi": {
+     "ru": "Маркони (фамилия)"
+    },
+    "cominciato": {
+     "l": "cominciare",
+     "ru": "начать",
+     "f": "причастие"
+    },
+    "fare": {
+     "ru": "делать"
+    },
+    "esperimenti": {
+     "l": "esperimento",
+     "ru": "опыт, эксперимент",
+     "f": "esperimenti — опыты"
+    },
+    "ragazzo": {
+     "l": "il ragazzo",
+     "ru": "парень; il mio ragazzo — мой парень"
+    },
+    "usando": {
+     "l": "usare",
+     "ru": "использовать",
+     "f": "gerundio: usando — используя"
+    },
+    "strumenti": {
+     "l": "strumento",
+     "ru": "прибор, инструмент",
+     "f": "strumenti — приборы"
+    },
+    "famiglia": {
+     "l": "la famiglia",
+     "ru": "семья"
+    },
+    "pochi": {
+     "l": "poco",
+     "ru": "немного",
+     "f": "мн. ч."
+    },
+    "trasmetteva": {
+     "l": "trasmettere",
+     "ru": "передавать",
+     "f": "imperfetto: trasmetteva — передавал"
+    },
+    "primi": {
+     "l": "primo",
+     "ru": "первый",
+     "f": "мн. ч."
+    },
+    "segnali": {
+     "l": "segnale",
+     "ru": "сигнал",
+     "f": "segnali — сигналы"
+    },
+    "radio": {
+     "ru": "радио"
+    },
+    "attraverso": {
+     "ru": "через"
+    },
+    "oceano": {
+     "ru": "океан"
+    },
+    "moka": {
+     "ru": "мока (гейзерная кофеварка)"
+    },
+    "caffettiera": {
+     "ru": "кофеварка"
+    },
+    "trova": {
+     "l": "trovare",
+     "ru": "находить",
+     "f": "trova — находит; si trova — находится, есть"
+    },
+    "quasi": {
+     "ru": "почти"
+    },
+    "tutte": {
+     "l": "tutto",
+     "ru": "все",
+     "f": "ж. р. мн. ч."
+    },
+    "cucine": {
+     "l": "cucina",
+     "ru": "кухня",
+     "f": "cucine — кухни"
+    },
+    "italiane": {
+     "l": "italiano",
+     "ru": "итальянка",
+     "f": "ж. р. мн. ч."
+    },
+    "invenzione": {
+     "ru": "изобретение"
+    },
+    "italiana": {
+     "l": "italiano",
+     "ru": "итальянец, итальянский",
+     "f": "ж. р.: итальянка"
+    },
+    "alfonso": {
+     "ru": "Альфонсо (имя)"
+    },
+    "bialetti": {
+     "ru": "Бьялетти (фамилия)"
+    },
+    "creata": {
+     "l": "creare",
+     "ru": "создавать",
+     "f": "l'ha creata — создал её"
+    },
+    "insomma": {
+     "ru": "словом, в общем"
+    },
+    "guardandosi": {
+     "l": "guardarsi",
+     "ru": "смотреть (вокруг)",
+     "f": "gerundio: guardandosi intorno — оглядевшись вокруг"
+    },
+    "intorno": {
+     "ru": "вокруг"
+    },
+    "scopre": {
+     "l": "scoprire",
+     "ru": "обнаруживать",
+     "f": "si scopre — обнаруживаешь"
+    },
+    "dato": {
+     "l": "dare",
+     "ru": "давать",
+     "f": "причастие: дал"
+    },
+    "mondo": {
+     "ru": "мир; di tutto il mondo — со всего мира"
+    },
+    "pizza": {
+     "ru": "пицца"
+    }
+   }
+  },
+  {
+   "id": "text/b1-08-caravaggio",
+   "title": "Караваджо — художник-бунтарь",
+   "titleIt": "Caravaggio, il pittore ribelle",
+   "emoji": "🎨",
+   "after": "b1/61-arte",
+   "paragraphs": [
+    [
+     {
+      "it": "Michelangelo Merisi, detto Caravaggio, nacque a Milano nel 1571.",
+      "ru": "Микеланджело Меризи по прозвищу Караваджо родился в Милане в 1571 году."
+     },
+     {
+      "it": "Da giovane si trasferì a Roma, dove all'inizio visse in povertà dipingendo frutta e fiori.",
+      "ru": "В молодости он переехал в Рим, где поначалу жил в бедности, рисуя фрукты и цветы."
+     }
+    ],
+    [
+     {
+      "it": "Presto però alcuni cardinali notarono il suo talento e gli diedero lavori importanti.",
+      "ru": "Но вскоре несколько кардиналов заметили его талант и дали ему важные заказы."
+     },
+     {
+      "it": "Nei suoi quadri i santi avevano i volti di persone comuni, e la luce usciva dal buio come in un teatro.",
+      "ru": "На его картинах у святых были лица простых людей, а свет выходил из темноты, как в театре."
+     }
+    ],
+    [
+     {
+      "it": "Caravaggio aveva un carattere violento: litigava spesso e finì più volte in prigione.",
+      "ru": "У Караваджо был буйный характер: он часто ссорился и не раз попадал в тюрьму."
+     },
+     {
+      "it": "Nel 1606, durante una lite, uccise un uomo e dovette fuggire da Roma.",
+      "ru": "В 1606 году во время ссоры он убил человека и был вынужден бежать из Рима."
+     }
+    ],
+    [
+     {
+      "it": "Visse a Napoli, a Malta e in Sicilia, sempre in fuga, ma non smise mai di dipingere.",
+      "ru": "Он жил в Неаполе, на Мальте и на Сицилии, всё время в бегах, но никогда не переставал писать."
+     },
+     {
+      "it": "Morì nel 1610, a soli trentanove anni, mentre cercava di tornare a Roma.",
+      "ru": "Он умер в 1610 году, всего в тридцать девять лет, когда пытался вернуться в Рим."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Где родился Караваджо?",
+     "opts": [
+      "В Милане",
+      "В Риме",
+      "В Неаполе"
+     ]
+    },
+    {
+     "q": "Чем особенны его картины?",
+     "opts": [
+      "У святых лица простых людей, а свет выходит из темноты",
+      "На них только пейзажи",
+      "Яркие цвета без теней"
+     ]
+    },
+    {
+     "q": "Почему он бежал из Рима?",
+     "opts": [
+      "Убил человека во время ссоры",
+      "Ему не платили",
+      "Его позвали на Мальту"
+     ]
+    },
+    {
+     "q": "Сколько ему было лет, когда он умер?",
+     "opts": [
+      "Тридцать девять",
+      "Пятьдесят",
+      "Двадцать пять"
+     ]
+    }
+   ],
+   "gloss": {
+    "michelangelo": {
+     "ru": "Микеланджело (имя)"
+    },
+    "merisi": {
+     "ru": "Меризи (фамилия)"
+    },
+    "detto": {
+     "l": "dire",
+     "ru": "сказать",
+     "f": "причастие: сказал"
+    },
+    "caravaggio": {
+     "ru": "Караваджо (художник)"
+    },
+    "nacque": {
+     "l": "nascere",
+     "ru": "рождаться",
+     "f": "passato remoto: nacque — родился"
+    },
+    "milano": {
+     "ru": "Милан (город)"
+    },
+    "giovane": {
+     "ru": "молодой; da giovane — в молодости"
+    },
+    "trasferì": {
+     "l": "trasferirsi",
+     "ru": "переезжать",
+     "f": "passato remoto: si trasferì — переехал"
+    },
+    "roma": {
+     "l": "Roma",
+     "ru": "Рим"
+    },
+    "inizio": {
+     "l": "l'inizio",
+     "ru": "начало",
+     "f": "all'inizio — сначала"
+    },
+    "visse": {
+     "l": "vivere",
+     "ru": "жить",
+     "f": "passato remoto: visse — жил"
+    },
+    "povertà": {
+     "ru": "бедность"
+    },
+    "dipingendo": {
+     "l": "dipingere",
+     "ru": "рисовать, писать картины",
+     "f": "gerundio: dipingendo — рисуя"
+    },
+    "frutta": {
+     "l": "la frutta",
+     "ru": "фрукты"
+    },
+    "fiori": {
+     "l": "il fiore",
+     "ru": "цветок",
+     "f": "мн. ч.: цветы"
+    },
+    "alcuni": {
+     "ru": "некоторые, несколько"
+    },
+    "cardinali": {
+     "l": "cardinale",
+     "ru": "кардинал",
+     "f": "cardinali — кардиналы"
+    },
+    "notarono": {
+     "l": "notare",
+     "ru": "замечать",
+     "f": "passato remoto: notarono — заметили"
+    },
+    "talento": {
+     "ru": "талант"
+    },
+    "diedero": {
+     "l": "dare",
+     "ru": "давать",
+     "f": "passato remoto: diedero — дали"
+    },
+    "lavori": {
+     "ru": "работа, заказ; lavori — работы, заказы"
+    },
+    "importanti": {
+     "l": "importante",
+     "ru": "важный",
+     "f": "importanti — важные"
+    },
+    "suoi": {
+     "l": "suo",
+     "ru": "его, её",
+     "f": "i suoi — его/её (мн. ч.)"
+    },
+    "quadri": {
+     "l": "quadro",
+     "ru": "картина",
+     "f": "quadri — картины"
+    },
+    "santi": {
+     "l": "santo",
+     "ru": "святой",
+     "f": "i santi — святые"
+    },
+    "avevano": {
+     "l": "avere",
+     "ru": "иметь",
+     "f": "imperfetto: avevano — у них были"
+    },
+    "volti": {
+     "l": "volto",
+     "ru": "лицо",
+     "f": "volti — лица"
+    },
+    "persone": {
+     "l": "la persona",
+     "ru": "человек",
+     "f": "мн. ч.: люди"
+    },
+    "comuni": {
+     "l": "comune",
+     "ru": "обычный, простой",
+     "f": "persone comuni — простые люди"
+    },
+    "luce": {
+     "ru": "свет"
+    },
+    "usciva": {
+     "l": "uscire",
+     "ru": "выходить",
+     "f": "imperfetto: usciva — выходил"
+    },
+    "buio": {
+     "ru": "темнота"
+    },
+    "teatro": {
+     "l": "il teatro",
+     "ru": "театр"
+    },
+    "carattere": {
+     "ru": "характер"
+    },
+    "violento": {
+     "ru": "буйный, жестокий"
+    },
+    "litigava": {
+     "l": "litigare",
+     "ru": "ссориться",
+     "f": "imperfetto: litigava — ссорился"
+    },
+    "finì": {
+     "l": "finire",
+     "ru": "заканчивать; оказаться",
+     "f": "passato remoto: finì in prigione — попал в тюрьму"
+    },
+    "volte": {
+     "l": "la volta",
+     "ru": "раз",
+     "f": "мн. ч.; due volte al giorno — два раза в день"
+    },
+    "prigione": {
+     "ru": "тюрьма"
+    },
+    "durante": {
+     "ru": "во время"
+    },
+    "lite": {
+     "ru": "ссора"
+    },
+    "uccise": {
+     "l": "uccidere",
+     "ru": "убивать",
+     "f": "passato remoto: uccise — убил"
+    },
+    "uomo": {
+     "ru": "мужчина, человек"
+    },
+    "dovette": {
+     "l": "dovere",
+     "ru": "быть должным",
+     "f": "passato remoto: dovette — был вынужден"
+    },
+    "fuggire": {
+     "ru": "бежать, спасаться бегством"
+    },
+    "napoli": {
+     "l": "Napoli",
+     "ru": "Неаполь"
+    },
+    "malta": {
+     "ru": "Мальта"
+    },
+    "sicilia": {
+     "l": "la Sicilia",
+     "ru": "Сицилия"
+    },
+    "fuga": {
+     "ru": "бегство; in fuga — в бегах"
+    },
+    "smise": {
+     "l": "smettere",
+     "ru": "переставать",
+     "f": "passato remoto: non smise mai — никогда не переставал"
+    },
+    "dipingere": {
+     "ru": "рисовать, писать картины"
+    },
+    "morì": {
+     "l": "morire",
+     "ru": "умирать",
+     "f": "passato remoto: morì — умер"
+    },
+    "soli": {
+     "l": "solo",
+     "ru": "одинокий",
+     "f": "anziani soli — одинокие пожилые люди"
+    },
+    "trentanove": {
+     "ru": "тридцать девять"
+    },
+    "cercava": {
+     "l": "cercare",
+     "ru": "искать",
+     "f": "искал"
+    },
+    "tornare": {
+     "ru": "возвращаться"
+    }
+   }
+  },
+  {
    "id": "text/b1-03-tutto-storto",
    "title": "Поездка, где всё пошло не так",
    "titleIt": "Tutto storto",
@@ -905,6 +2084,826 @@
     },
     "bello": {
      "ru": "красивый"
+    }
+   }
+  },
+  {
+   "id": "text/b1-09-roma",
+   "title": "Рим, каким я его не представлял",
+   "titleIt": "La Roma che non immaginavo",
+   "emoji": "🏛️",
+   "after": "b1/64-citta",
+   "paragraphs": [
+    [
+     {
+      "it": "Prima di trasferirmi a Roma per lavoro, pensavo che fosse una città elegante e tranquilla, come nei film.",
+      "ru": "Перед переездом в Рим по работе я думал, что это элегантный и спокойный город, как в кино."
+     },
+     {
+      "it": "La realtà è stata un po' diversa.",
+      "ru": "Реальность оказалась немного другой."
+     }
+    ],
+    [
+     {
+      "it": "Non immaginavo che il traffico fosse così caotico: tutti suonano il clacson e i motorini passano dappertutto.",
+      "ru": "Я не представлял, что движение такое хаотичное: все сигналят, а мопеды проезжают повсюду."
+     },
+     {
+      "it": "Credevo che gli autobus arrivassero in orario, ma ho imparato presto a portarmi un libro alla fermata.",
+      "ru": "Я думал, что автобусы приходят по расписанию, но быстро научился брать с собой книгу на остановку."
+     }
+    ],
+    [
+     {
+      "it": "D'altra parte, non sapevo che i romani fossero così aperti e simpatici.",
+      "ru": "С другой стороны, я не знал, что римляне такие открытые и приятные люди."
+     },
+     {
+      "it": "Il mio vicino, che conoscevo appena, mi ha invitato a pranzo dopo una settimana.",
+      "ru": "Мой сосед, которого я едва знал, через неделю пригласил меня на обед."
+     }
+    ],
+    [
+     {
+      "it": "Adesso ci vivo da tre anni e non vorrei abitare da nessun'altra parte.",
+      "ru": "Теперь я живу здесь три года и не хотел бы жить больше нигде."
+     },
+     {
+      "it": "Ogni sera, tornando a casa, passo davanti a un monumento di duemila anni, e ancora non ci credo.",
+      "ru": "Каждый вечер, возвращаясь домой, я прохожу мимо памятника, которому две тысячи лет, и до сих пор не верю."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Каким рассказчик представлял себе Рим?",
+     "opts": [
+      "Элегантным и спокойным",
+      "Грязным и опасным",
+      "Скучным"
+     ]
+    },
+    {
+     "q": "Что он берёт с собой на остановку?",
+     "opts": [
+      "Книгу",
+      "Зонт",
+      "Кофе"
+     ]
+    },
+    {
+     "q": "Что его приятно удивило?",
+     "opts": [
+      "Открытость и дружелюбие римлян",
+      "Пунктуальность автобусов",
+      "Тишина на улицах"
+     ]
+    },
+    {
+     "q": "Сколько он уже живёт в Риме?",
+     "opts": [
+      "Три года",
+      "Неделю",
+      "Десять лет"
+     ]
+    }
+   ],
+   "gloss": {
+    "trasferirmi": {
+     "l": "trasferirsi",
+     "ru": "переезжать",
+     "f": "prima di trasferirmi — перед тем как переехать"
+    },
+    "roma": {
+     "l": "Roma",
+     "ru": "Рим"
+    },
+    "pensavo": {
+     "l": "pensare",
+     "ru": "думать",
+     "f": "я думал"
+    },
+    "fosse": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "congiuntivo imperfetto"
+    },
+    "città": {
+     "l": "la città",
+     "ru": "город"
+    },
+    "elegante": {
+     "ru": "элегантный"
+    },
+    "tranquilla": {
+     "ru": "тихий, спокойный; tranquilla! — не волнуйся!"
+    },
+    "film": {
+     "l": "il film",
+     "ru": "фильм"
+    },
+    "realtà": {
+     "ru": "реальность"
+    },
+    "diversa": {
+     "l": "diverso",
+     "ru": "другой, иной",
+     "f": "diversa — другая"
+    },
+    "immaginavo": {
+     "l": "immaginare",
+     "ru": "представлять",
+     "f": "imperfetto: non immaginavo — я не представлял"
+    },
+    "traffico": {
+     "ru": "дорожное движение"
+    },
+    "caotico": {
+     "ru": "хаотичный"
+    },
+    "suonano": {
+     "l": "suonare",
+     "ru": "звучать; сигналить",
+     "f": "suonano il clacson — сигналят"
+    },
+    "clacson": {
+     "ru": "автомобильный гудок; suonare il clacson — сигналить"
+    },
+    "motorini": {
+     "l": "motorino",
+     "ru": "мопед",
+     "f": "motorini — мопеды"
+    },
+    "passano": {
+     "l": "passare",
+     "ru": "проезжать",
+     "f": "passano — проезжают"
+    },
+    "dappertutto": {
+     "ru": "везде"
+    },
+    "credevo": {
+     "l": "credere",
+     "ru": "думать, полагать",
+     "f": "imperfetto: credevo — я думал"
+    },
+    "autobus": {
+     "l": "l'autobus",
+     "ru": "автобус"
+    },
+    "arrivassero": {
+     "l": "arrivare",
+     "ru": "приезжать, приходить",
+     "f": "congiuntivo imperfetto: credevo che arrivassero — думал, что приходят"
+    },
+    "orario": {
+     "ru": "расписание; in orario — вовремя"
+    },
+    "imparato": {
+     "l": "imparare",
+     "ru": "учить, научиться",
+     "f": "ho imparato — я выучил, научился"
+    },
+    "portarmi": {
+     "l": "portare",
+     "ru": "носить, брать с собой",
+     "f": "portarmi un libro — брать с собой книгу"
+    },
+    "libro": {
+     "l": "il libro",
+     "ru": "книга"
+    },
+    "fermata": {
+     "l": "la fermata",
+     "ru": "остановка"
+    },
+    "altra": {
+     "l": "altro",
+     "ru": "другой",
+     "f": "ж. р."
+    },
+    "parte": {
+     "l": "la parte",
+     "ru": "часть, сторона; da parte — в сторону"
+    },
+    "sapevo": {
+     "l": "sapere",
+     "ru": "знать",
+     "f": "imperfetto: non sapevo — я не знал"
+    },
+    "romani": {
+     "l": "romano",
+     "ru": "римлянин",
+     "f": "i romani — римляне"
+    },
+    "fossero": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "congiuntivo imperfetto: fossero — (они) были"
+    },
+    "aperti": {
+     "l": "aperto",
+     "ru": "открытый",
+     "f": "aperti — открытые"
+    },
+    "simpatici": {
+     "l": "simpatico",
+     "ru": "симпатичный, приятный",
+     "f": "simpatici — приятные"
+    },
+    "conoscevo": {
+     "l": "conoscere",
+     "ru": "знать (кого-то)",
+     "f": "imperfetto: conoscevo — я знал"
+    },
+    "appena": {
+     "ru": "едва"
+    },
+    "invitato": {
+     "l": "invitare",
+     "ru": "пригласить",
+     "f": "причастие"
+    },
+    "pranzo": {
+     "ru": "обед"
+    },
+    "settimana": {
+     "ru": "неделя; il fine settimana — выходные"
+    },
+    "vivo": {
+     "l": "vivere",
+     "ru": "жить",
+     "f": "я живу"
+    },
+    "abitare": {
+     "ru": "жить, проживать"
+    },
+    "nessun'": {
+     "l": "nessuno",
+     "ru": "никакой",
+     "f": "da nessun'altra parte — больше нигде"
+    },
+    "tornando": {
+     "l": "tornare",
+     "ru": "возвращаться",
+     "f": "gerundio: tornando — возвращаясь"
+    },
+    "passo": {
+     "l": "passare",
+     "ru": "проходить",
+     "f": "passo davanti a — прохожу мимо"
+    },
+    "davanti": {
+     "ru": "впереди, напротив"
+    },
+    "monumento": {
+     "ru": "памятник"
+    },
+    "duemila": {
+     "ru": "две тысячи"
+    },
+    "credo": {
+     "l": "credere",
+     "ru": "верить, думать",
+     "f": "я думаю, кажется"
+    }
+   }
+  },
+  {
+   "id": "text/b1-10-erasmus",
+   "title": "Если бы я тогда не поехал",
+   "titleIt": "Se non fossi partito",
+   "emoji": "🎓",
+   "after": "b1/67-universita",
+   "paragraphs": [
+    [
+     {
+      "it": "Sono di Valencia e al terzo anno di università ho vinto una borsa di studio Erasmus per Bologna.",
+      "ru": "Я из Валенсии, и на третьем курсе университета выиграл стипендию Erasmus в Болонью."
+     },
+     {
+      "it": "All'inizio non volevo partire: avevo paura di non capire le lezioni e di sentirmi solo.",
+      "ru": "Сначала я не хотел ехать: боялся, что не пойму лекции и буду чувствовать себя одиноким."
+     }
+    ],
+    [
+     {
+      "it": "I primi mesi sono stati difficili, ma piano piano ho conosciuto studenti di tutta Europa.",
+      "ru": "Первые месяцы были трудными, но понемногу я познакомился со студентами со всей Европы."
+     },
+     {
+      "it": "Con loro ho imparato l'italiano più in fretta che con qualsiasi libro.",
+      "ru": "С ними я выучил итальянский быстрее, чем по любому учебнику."
+     }
+    ],
+    [
+     {
+      "it": "Se non fossi partito, non avrei mai incontrato Giulia, che oggi è mia moglie.",
+      "ru": "Если бы я не уехал, я бы никогда не встретил Джулию, которая сегодня моя жена."
+     },
+     {
+      "it": "E se non avessi imparato l'italiano, non avrei trovato il lavoro che faccio adesso.",
+      "ru": "А если бы я не выучил итальянский, я бы не нашёл работу, которой занимаюсь сейчас."
+     }
+    ],
+    [
+     {
+      "it": "A volte penso a come sarebbe stata la mia vita se avessi avuto più paura.",
+      "ru": "Иногда я думаю, какой была бы моя жизнь, если бы я больше боялся."
+     },
+     {
+      "it": "Probabilmente più comoda, ma sicuramente meno interessante.",
+      "ru": "Наверное, спокойнее, но точно менее интересной."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Куда рассказчик поехал учиться?",
+     "opts": [
+      "В Болонью",
+      "В Валенсию",
+      "В Рим"
+     ]
+    },
+    {
+     "q": "Чего он боялся?",
+     "opts": [
+      "Не понять лекций и быть одиноким",
+      "Итальянской еды",
+      "Экзаменов"
+     ]
+    },
+    {
+     "q": "Кого он встретил благодаря поездке?",
+     "opts": [
+      "Свою будущую жену",
+      "Нового начальника",
+      "Старого друга"
+     ]
+    },
+    {
+     "q": "Какой была бы его жизнь без поездки?",
+     "opts": [
+      "Спокойнее, но менее интересной",
+      "Намного лучше",
+      "Точно такой же"
+     ]
+    }
+   ],
+   "gloss": {
+    "valencia": {
+     "ru": "Валенсия (город)"
+    },
+    "terzo": {
+     "ru": "третий"
+    },
+    "vinto": {
+     "l": "vincere",
+     "ru": "выигрывать",
+     "f": "ho vinto — я выиграл; non abbiamo vinto — мы не выиграли"
+    },
+    "borsa": {
+     "ru": "сумка; la borsa di studio — стипендия"
+    },
+    "studio": {
+     "ru": "учёба; la borsa di studio — стипендия"
+    },
+    "erasmus": {
+     "ru": "Erasmus (программа обмена студентами)"
+    },
+    "bologna": {
+     "ru": "Болонья (город)"
+    },
+    "inizio": {
+     "l": "l'inizio",
+     "ru": "начало",
+     "f": "all'inizio — сначала"
+    },
+    "volevo": {
+     "l": "volere",
+     "ru": "хотеть",
+     "f": "imperfetto: volevo — я хотела"
+    },
+    "partire": {
+     "ru": "уезжать"
+    },
+    "avevo": {
+     "l": "avere",
+     "ru": "иметь",
+     "f": "imperfetto: у меня было"
+    },
+    "paura": {
+     "ru": "страх; avere paura — бояться"
+    },
+    "capire": {
+     "ru": "понимать"
+    },
+    "lezioni": {
+     "l": "lezione",
+     "ru": "урок, занятие",
+     "f": "lezioni — занятия"
+    },
+    "sentirmi": {
+     "l": "sentirsi",
+     "ru": "чувствовать себя",
+     "f": "sentirmi solo — чувствовать себя одиноким"
+    },
+    "primi": {
+     "l": "primo",
+     "ru": "первый",
+     "f": "мн. ч."
+    },
+    "stati": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "sono stati — были"
+    },
+    "difficili": {
+     "l": "difficile",
+     "ru": "трудный",
+     "f": "мн. ч."
+    },
+    "piano": {
+     "ru": "тихо, медленно; piano piano — понемногу"
+    },
+    "conosciuto": {
+     "l": "conoscere",
+     "ru": "знакомиться",
+     "f": "ho conosciuto — я познакомился"
+    },
+    "studenti": {
+     "l": "lo studente",
+     "ru": "ученик, студент",
+     "f": "мн. ч."
+    },
+    "tutta": {
+     "l": "tutto",
+     "ru": "весь",
+     "f": "ж. р."
+    },
+    "europa": {
+     "ru": "Европа"
+    },
+    "imparato": {
+     "l": "imparare",
+     "ru": "учить, научиться",
+     "f": "ho imparato — я выучил, научился"
+    },
+    "qualsiasi": {
+     "ru": "любой"
+    },
+    "libro": {
+     "l": "il libro",
+     "ru": "книга"
+    },
+    "fossi": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "congiuntivo: se non fossi partito — если бы я не уехал"
+    },
+    "partito": {
+     "l": "partire",
+     "ru": "уезжать",
+     "f": "se non fossi partito — если бы я не уехал"
+    },
+    "avrei": {
+     "l": "avere",
+     "ru": "иметь",
+     "f": "condizionale: avrei voluto — я хотел бы; non avrei incontrato — я бы не встретил"
+    },
+    "incontrato": {
+     "l": "incontrare",
+     "ru": "встречать",
+     "f": "non avrei incontrato — я бы не встретил"
+    },
+    "giulia": {
+     "ru": "Джулия (имя)"
+    },
+    "moglie": {
+     "ru": "жена"
+    },
+    "avessi": {
+     "l": "avere",
+     "ru": "иметь",
+     "f": "congiuntivo: se avessi avuto — если бы у меня было; se non avessi imparato — если бы я не выучил"
+    },
+    "trovato": {
+     "l": "trovare",
+     "ru": "найти",
+     "f": "причастие"
+    },
+    "faccio": {
+     "l": "fare",
+     "ru": "делать",
+     "f": "faccio l'ingegnere — я работаю инженером; il lavoro che faccio — работа, которой я занимаюсь"
+    },
+    "volte": {
+     "l": "la volta",
+     "ru": "раз",
+     "f": "мн. ч.; due volte al giorno — два раза в день"
+    },
+    "penso": {
+     "l": "pensare",
+     "ru": "думать",
+     "f": "я думаю"
+    },
+    "sarebbe": {
+     "l": "essere",
+     "ru": "быть",
+     "f": "condizionale: sarebbe stata — была бы"
+    },
+    "vita": {
+     "l": "la vita",
+     "ru": "жизнь"
+    },
+    "avuto": {
+     "l": "avere",
+     "ru": "иметь",
+     "f": "причастие: se avessi avuto — если бы у меня было"
+    },
+    "probabilmente": {
+     "ru": "вероятно, наверное"
+    },
+    "comoda": {
+     "l": "comodo",
+     "ru": "удобный",
+     "f": "ж. р."
+    },
+    "sicuramente": {
+     "ru": "точно, наверняка"
+    },
+    "interessante": {
+     "ru": "интересный"
+    }
+   }
+  },
+  {
+   "id": "text/b1-11-mensa",
+   "title": "Суббота в столовой",
+   "titleIt": "Il sabato alla mensa",
+   "emoji": "🤲",
+   "after": "b1/69-volontariato",
+   "paragraphs": [
+    [
+     {
+      "it": "Da due anni, ogni sabato, Marco fa il volontario in una mensa per persone senza casa a Torino.",
+      "ru": "Уже два года каждую субботу Марко работает волонтёром в столовой для бездомных в Турине."
+     },
+     {
+      "it": "Benché lavori tutta la settimana, non ci rinuncerebbe per niente al mondo.",
+      "ru": "Хотя он работает всю неделю, он ни за что на свете от этого не откажется."
+     }
+    ],
+    [
+     {
+      "it": "La mattina aiuta in cucina e prepara i tavoli prima che arrivino gli ospiti.",
+      "ru": "Утром он помогает на кухне и накрывает столы, пока не пришли гости."
+     },
+     {
+      "it": "Il cuoco, un signore in pensione, gli spiega tutto affinché impari a cucinare per cento persone.",
+      "ru": "Повар, пожилой синьор на пенсии, всё ему объясняет, чтобы он научился готовить на сто человек."
+     }
+    ],
+    [
+     {
+      "it": "A mezzogiorno la sala si riempie: ci sono anziani soli, famiglie e ragazzi giovani.",
+      "ru": "В полдень зал заполняется: приходят одинокие пожилые люди, семьи и молодые ребята."
+     },
+     {
+      "it": "Marco serve il pranzo e, quando può, si siede a parlare con loro.",
+      "ru": "Марко раздаёт обед и, когда может, садится поговорить с ними."
+     }
+    ],
+    [
+     {
+      "it": "Dice che all'inizio pensava di aiutare gli altri, ma ha scoperto che sono soprattutto loro ad aiutare lui.",
+      "ru": "Он говорит, что сначала думал, будто помогает другим, но обнаружил, что это прежде всего они помогают ему."
+     },
+     {
+      "it": "Ha capito che a volte una persona ha bisogno più di ascolto che di cibo.",
+      "ru": "Он понял, что иногда человеку больше нужно, чтобы его выслушали, чем еда."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Где Марко работает волонтёром?",
+     "opts": [
+      "В столовой для бездомных",
+      "В больнице",
+      "В школе"
+     ]
+    },
+    {
+     "q": "Кто учит его готовить?",
+     "opts": [
+      "Повар-пенсионер",
+      "Его мама",
+      "Друг"
+     ]
+    },
+    {
+     "q": "Что он понял?",
+     "opts": [
+      "Людям часто нужнее, чтобы их выслушали",
+      "Готовить легко",
+      "Волонтёрство отнимает слишком много времени"
+     ]
+    }
+   ],
+   "gloss": {
+    "marco": {
+     "ru": "Марко (имя)"
+    },
+    "volontario": {
+     "ru": "волонтёр; fare il volontario — быть волонтёром"
+    },
+    "mensa": {
+     "ru": "столовая"
+    },
+    "persone": {
+     "l": "la persona",
+     "ru": "человек",
+     "f": "мн. ч.: люди"
+    },
+    "torino": {
+     "ru": "Турин (город)"
+    },
+    "benché": {
+     "ru": "хотя (+ congiuntivo)"
+    },
+    "lavori": {
+     "ru": "работа, заказ; lavori — работы, заказы"
+    },
+    "tutta": {
+     "l": "tutto",
+     "ru": "весь",
+     "f": "ж. р."
+    },
+    "settimana": {
+     "ru": "неделя; il fine settimana — выходные"
+    },
+    "rinuncerebbe": {
+     "l": "rinunciare",
+     "ru": "отказываться",
+     "f": "condizionale: non ci rinuncerebbe — не отказался бы от этого"
+    },
+    "niente": {
+     "ru": "ничего; per niente — совсем (не)"
+    },
+    "mondo": {
+     "ru": "мир; di tutto il mondo — со всего мира"
+    },
+    "aiuta": {
+     "l": "aiutare",
+     "ru": "помогать",
+     "f": "он помогает"
+    },
+    "cucina": {
+     "l": "la cucina",
+     "ru": "кухня"
+    },
+    "prepara": {
+     "l": "preparare",
+     "ru": "готовить",
+     "f": "он готовит"
+    },
+    "tavoli": {
+     "l": "tavolo",
+     "ru": "стол",
+     "f": "tavoli — столы; preparare i tavoli — накрывать столы"
+    },
+    "arrivino": {
+     "l": "arrivare",
+     "ru": "приходить",
+     "f": "congiuntivo: prima che arrivino — пока не пришли"
+    },
+    "ospiti": {
+     "l": "ospite",
+     "ru": "гость",
+     "f": "ospiti — гости"
+    },
+    "cuoco": {
+     "ru": "повар"
+    },
+    "signore": {
+     "ru": "синьор, господин"
+    },
+    "pensione": {
+     "ru": "пенсия; in pensione — на пенсии"
+    },
+    "spiega": {
+     "l": "spiegare",
+     "ru": "объяснять",
+     "f": "объясняет"
+    },
+    "affinché": {
+     "ru": "чтобы (+ congiuntivo)"
+    },
+    "impari": {
+     "l": "imparare",
+     "ru": "учить(ся)",
+     "f": "congiuntivo: che tu impari — чтобы ты научился; affinché impari — чтобы он научился"
+    },
+    "cucinare": {
+     "ru": "готовить (еду)"
+    },
+    "mezzogiorno": {
+     "ru": "полдень"
+    },
+    "sala": {
+     "ru": "зал"
+    },
+    "riempie": {
+     "l": "riempirsi",
+     "ru": "заполняться",
+     "f": "si riempie — заполняется"
+    },
+    "anziani": {
+     "l": "anziano",
+     "ru": "пожилой",
+     "f": "gli anziani — пожилые люди"
+    },
+    "soli": {
+     "l": "solo",
+     "ru": "одинокий",
+     "f": "anziani soli — одинокие пожилые люди"
+    },
+    "famiglie": {
+     "l": "famiglia",
+     "ru": "семья",
+     "f": "famiglie — семьи"
+    },
+    "ragazzi": {
+     "l": "ragazzo",
+     "ru": "парень",
+     "f": "ragazzi — ребята"
+    },
+    "giovani": {
+     "l": "giovane",
+     "ru": "молодой",
+     "f": "мн. ч.: молодые люди"
+    },
+    "serve": {
+     "l": "servire",
+     "ru": "подавать (еду)",
+     "f": "serve il pranzo — раздаёт обед"
+    },
+    "pranzo": {
+     "ru": "обед"
+    },
+    "siede": {
+     "l": "sedersi",
+     "ru": "садиться",
+     "f": "si siede — садится"
+    },
+    "parlare": {
+     "ru": "говорить"
+    },
+    "inizio": {
+     "l": "l'inizio",
+     "ru": "начало",
+     "f": "all'inizio — сначала"
+    },
+    "pensava": {
+     "l": "pensare",
+     "ru": "думать",
+     "f": "imperfetto: pensava — думал"
+    },
+    "aiutare": {
+     "ru": "помогать"
+    },
+    "scoperto": {
+     "l": "scoprire",
+     "ru": "обнаружить",
+     "f": "abbiamo scoperto — обнаружили"
+    },
+    "soprattutto": {
+     "ru": "особенно"
+    },
+    "capito": {
+     "l": "capire",
+     "ru": "понимать",
+     "f": "ha capito — понял"
+    },
+    "volte": {
+     "l": "la volta",
+     "ru": "раз",
+     "f": "мн. ч.; due volte al giorno — два раза в день"
+    },
+    "persona": {
+     "ru": "человек"
+    },
+    "bisogno": {
+     "ru": "нужда; avere bisogno di — нуждаться в"
+    },
+    "ascolto": {
+     "ru": "слушание; внимание (к человеку)"
+    },
+    "cibo": {
+     "ru": "еда"
     }
    }
   },
@@ -1222,6 +3221,270 @@
     "dubbio": {
      "l": "il dubbio",
      "ru": "сомнение"
+    }
+   }
+  },
+  {
+   "id": "text/b1-12-stress",
+   "title": "Как справиться со стрессом",
+   "titleIt": "Come gestire lo stress",
+   "emoji": "🧘",
+   "after": "b1/73-psicologia",
+   "paragraphs": [
+    [
+     {
+      "it": "Lo stress fa parte della vita, ma quando dura troppo a lungo può far male alla salute.",
+      "ru": "Стресс — часть жизни, но когда он длится слишком долго, он может навредить здоровью."
+     },
+     {
+      "it": "Gli psicologi dicono che è normale sentirsi sotto pressione prima di un esame o di un colloquio.",
+      "ru": "Психологи говорят, что нормально чувствовать напряжение перед экзаменом или собеседованием."
+     }
+    ],
+    [
+     {
+      "it": "Per prima cosa, è importante che tu dorma abbastanza: almeno sette ore a notte.",
+      "ru": "Прежде всего, важно, чтобы ты высыпался: минимум семь часов за ночь."
+     },
+     {
+      "it": "È utile anche che tu faccia un po' di movimento ogni giorno, anche solo una passeggiata.",
+      "ru": "Полезно также каждый день немного двигаться — хотя бы просто гулять."
+     }
+    ],
+    [
+     {
+      "it": "Bisogna che tu impari a dire di no: non puoi fare tutto e piacere a tutti.",
+      "ru": "Нужно научиться говорить «нет»: невозможно сделать всё и всем понравиться."
+     },
+     {
+      "it": "Inoltre, è meglio che tu spenga il telefono un'ora prima di andare a letto.",
+      "ru": "Кроме того, лучше выключать телефон за час до сна."
+     }
+    ],
+    [
+     {
+      "it": "Infine, è fondamentale che tu parli dei tuoi problemi con qualcuno di cui ti fidi.",
+      "ru": "И наконец, очень важно говорить о своих проблемах с тем, кому ты доверяешь."
+     },
+     {
+      "it": "Se lo stress non passa, non c'è niente di male a chiedere aiuto a uno specialista.",
+      "ru": "Если стресс не проходит, нет ничего плохого в том, чтобы обратиться за помощью к специалисту."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Сколько нужно спать?",
+     "opts": [
+      "Минимум семь часов",
+      "Пять часов",
+      "Десять часов"
+     ]
+    },
+    {
+     "q": "Чему нужно научиться?",
+     "opts": [
+      "Говорить «нет»",
+      "Работать быстрее",
+      "Меньше спать"
+     ]
+    },
+    {
+     "q": "Когда лучше выключать телефон?",
+     "opts": [
+      "За час до сна",
+      "Утром",
+      "Во время еды"
+     ]
+    },
+    {
+     "q": "Что делать, если стресс не проходит?",
+     "opts": [
+      "Обратиться к специалисту",
+      "Больше работать",
+      "Ничего не делать"
+     ]
+    }
+   ],
+   "gloss": {
+    "stress": {
+     "ru": "стресс"
+    },
+    "parte": {
+     "l": "la parte",
+     "ru": "часть, сторона; da parte — в сторону"
+    },
+    "vita": {
+     "l": "la vita",
+     "ru": "жизнь"
+    },
+    "dura": {
+     "l": "durare",
+     "ru": "длиться",
+     "f": "dura — длится"
+    },
+    "troppo": {
+     "ru": "слишком"
+    },
+    "lungo": {
+     "ru": "длинный"
+    },
+    "far": {
+     "l": "fare",
+     "ru": "делать",
+     "f": "far male — вредить"
+    },
+    "salute": {
+     "ru": "здоровье"
+    },
+    "psicologi": {
+     "l": "psicologo",
+     "ru": "психолог",
+     "f": "psicologi — психологи"
+    },
+    "dicono": {
+     "l": "dire",
+     "ru": "говорить",
+     "f": "говорят"
+    },
+    "normale": {
+     "ru": "нормальный"
+    },
+    "sentirsi": {
+     "ru": "чувствовать себя"
+    },
+    "sotto": {
+     "ru": "под"
+    },
+    "pressione": {
+     "ru": "давление; sotto pressione — в напряжении"
+    },
+    "esame": {
+     "ru": "экзамен"
+    },
+    "colloquio": {
+     "ru": "собеседование"
+    },
+    "importante": {
+     "ru": "важный"
+    },
+    "dorma": {
+     "l": "dormire",
+     "ru": "спать",
+     "f": "congiuntivo: che tu dorma — чтобы ты спал"
+    },
+    "abbastanza": {
+     "ru": "достаточно"
+    },
+    "almeno": {
+     "ru": "по крайней мере, как минимум"
+    },
+    "ore": {
+     "l": "l'ora",
+     "ru": "час",
+     "f": "мн. ч."
+    },
+    "notte": {
+     "l": "la notte",
+     "ru": "ночь"
+    },
+    "utile": {
+     "ru": "полезный"
+    },
+    "faccia": {
+     "l": "fare",
+     "ru": "делать",
+     "f": "congiuntivo: che tu faccia — чтобы ты делал"
+    },
+    "movimento": {
+     "ru": "движение; fare movimento — двигаться"
+    },
+    "passeggiata": {
+     "ru": "прогулка"
+    },
+    "bisogna": {
+     "l": "bisognare",
+     "ru": "быть нужным",
+     "f": "bisogna che… — нужно, чтобы…"
+    },
+    "impari": {
+     "l": "imparare",
+     "ru": "учить(ся)",
+     "f": "congiuntivo: che tu impari — чтобы ты научился; affinché impari — чтобы он научился"
+    },
+    "dire": {
+     "ru": "говорить, сказать (dico, dici, dice…)"
+    },
+    "fare": {
+     "ru": "делать"
+    },
+    "inoltre": {
+     "ru": "кроме того"
+    },
+    "meglio": {
+     "ru": "лучше"
+    },
+    "spenga": {
+     "l": "spegnere",
+     "ru": "выключать",
+     "f": "congiuntivo: che tu spenga — чтобы ты выключал"
+    },
+    "telefono": {
+     "ru": "телефон; al telefono — по телефону"
+    },
+    "letto": {
+     "ru": "кровать; andare a letto — ложиться спать"
+    },
+    "infine": {
+     "ru": "наконец"
+    },
+    "fondamentale": {
+     "ru": "очень важный, основной"
+    },
+    "parli": {
+     "l": "parlare",
+     "ru": "говорить",
+     "f": "congiuntivo: che tu parli — чтобы ты говорил"
+    },
+    "tuoi": {
+     "l": "tuo",
+     "ru": "твой",
+     "f": "i tuoi — твои"
+    },
+    "problemi": {
+     "l": "problema",
+     "ru": "проблема",
+     "f": "problemi — проблемы"
+    },
+    "qualcuno": {
+     "ru": "кто-то"
+    },
+    "cui": {
+     "ru": "который (после предлога)",
+     "f": "in cui — в которой"
+    },
+    "fidi": {
+     "l": "fidarsi",
+     "ru": "доверять",
+     "f": "di cui ti fidi — которому ты доверяешь"
+    },
+    "passa": {
+     "l": "passare",
+     "ru": "проводить (время)",
+     "f": "passa molte ore — (Вы) проводите много часов"
+    },
+    "niente": {
+     "ru": "ничего; per niente — совсем (не)"
+    },
+    "chiedere": {
+     "ru": "спрашивать, просить (chiesto)"
+    },
+    "aiuto": {
+     "l": "l'aiuto",
+     "ru": "помощь"
+    },
+    "specialista": {
+     "ru": "специалист"
     }
    }
   }
