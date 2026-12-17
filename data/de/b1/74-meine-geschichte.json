@@ -59,6 +59,25 @@
     {"de": "die Lebensbilanz", "ru": "итог жизни", "ex": "Für eine Lebensbilanz ist es zu früh.", "exRu": "Подводить итоги жизни рано."},
     {"de": "weitermachen", "ru": "продолжать", "ex": "Wir machen einfach weiter.", "exRu": "Мы просто продолжаем."},
     {"de": "die Lektion", "ru": "урок", "ex": "Das war eine wichtige Lektion.", "exRu": "Это был важный урок."},
-    {"de": "die Anstrengung", "ru": "усилие", "ex": "Jede Anstrengung lohnt sich.", "exRu": "Каждое усилие окупается."}
+    {"de": "die Anstrengung", "ru": "усилие", "ex": "Jede Anstrengung lohnt sich.", "exRu": "Каждое усилие окупается."},
+    {"de": "der erste Job", "ru": "первая работа", "ex": "Mein erster Job war in einem Café.", "exRu": "Моя первая работа была в кафе."},
+    {"de": "das Leben ändern", "ru": "изменить жизнь", "ex": "Mit dreißig wollte ich mein Leben ändern.", "exRu": "В тридцать я захотел изменить жизнь."},
+    {"de": "der Lebenstraum", "ru": "мечта всей жизни", "ex": "Mein Lebenstraum ist ein eigenes Café.", "exRu": "Мечта всей моей жизни — своё кафе."},
+    {"de": "die schwierigste Zeit", "ru": "самое трудное время", "ex": "Das war die schwierigste Zeit meines Lebens.", "exRu": "Это было самое трудное время моей жизни."},
+    {"de": "die Schwierigkeiten", "ru": "трудности", "ex": "Die Schwierigkeiten haben mich stärker gemacht.", "exRu": "Трудности сделали меня сильнее."},
+    {"de": "die Zukunftspläne", "ru": "планы на будущее", "ex": "Was sind deine Zukunftspläne?", "exRu": "Какие у тебя планы на будущее?"},
+    {"de": "kurz danach", "ru": "вскоре после этого", "ex": "Kurz danach habe ich geheiratet.", "exRu": "Вскоре после этого я женился."},
+    {"de": "am Ende", "ru": "в конце концов", "ex": "Am Ende ist alles gut gegangen.", "exRu": "В конце концов всё сложилось хорошо."},
+    {"de": "der Mentor", "ru": "наставник", "ex": "Mein Mentor hat mir viel beigebracht.", "exRu": "Мой наставник многому меня научил."},
+    {"de": "der Neuanfang", "ru": "новое начало", "ex": "Der Umzug war ein Neuanfang.", "exRu": "Переезд стал новым началом."},
+    {"de": "prägen", "ru": "формировать (личность)", "ex": "Diese Jahre haben mich geprägt.", "exRu": "Эти годы меня сформировали."},
+    {"de": "erwachsen werden", "ru": "взрослеть", "ex": "Im Ausland bin ich erwachsen geworden.", "exRu": "За границей я повзрослел."},
+    {"de": "die Lebensphase", "ru": "жизненный этап", "ex": "Jetzt beginnt eine neue Lebensphase.", "exRu": "Сейчас начинается новый этап жизни."},
+    {"de": "der Wehrdienst", "ru": "военная служба", "ex": "Er hat Wehrdienst geleistet.", "exRu": "Он отслужил в армии."},
+    {"de": "zurechtkommen", "ru": "справляться", "ex": "Am Ende bin ich gut zurechtgekommen.", "exRu": "В итоге я хорошо справился."},
+    {"de": "die dunkle Phase", "ru": "тёмная полоса", "ex": "Nach der Trennung hatte ich eine dunkle Phase.", "exRu": "После расставания у меня была тёмная полоса."},
+    {"de": "die Midlife-Crisis", "ru": "кризис среднего возраста", "ex": "Mit 45 kam die Midlife-Crisis.", "exRu": "В 45 пришёл кризис среднего возраста."},
+    {"de": "auf eigenen Beinen stehen", "ru": "стоять на своих ногах", "ex": "Mit achtzehn stand ich auf eigenen Beinen.", "exRu": "В восемнадцать я уже стоял на своих ногах."},
+    {"de": "der Umweg", "ru": "окольный путь", "ex": "Ich bin über Umwege zu meinem Beruf gekommen.", "exRu": "Я пришёл к своей профессии окольными путями."}
   ]
 }

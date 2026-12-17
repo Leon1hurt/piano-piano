@@ -57,6 +57,25 @@
     {"de": "um Hilfe bitten", "ru": "просить о помощи", "ex": "Um Hilfe zu bitten ist keine Schwäche.", "exRu": "Просить о помощи — не слабость."},
     {"de": "die Erschöpfung", "ru": "истощение", "ex": "Ich spüre eine große Erschöpfung.", "exRu": "Я чувствую сильное истощение."},
     {"de": "die Stimmung", "ru": "настроение", "ex": "Heute ist meine Stimmung gut.", "exRu": "Сегодня у меня хорошее настроение."},
-    {"de": "die Einsamkeit", "ru": "одиночество", "ex": "Einsamkeit kann krank machen.", "exRu": "Одиночество может довести до болезни."}
+    {"de": "die Einsamkeit", "ru": "одиночество", "ex": "Einsamkeit kann krank machen.", "exRu": "Одиночество может довести до болезни."},
+    {"de": "der Psychologe", "ru": "психолог", "ex": "Ich gehe einmal pro Woche zum Psychologen.", "exRu": "Я хожу к психологу раз в неделю."},
+    {"de": "die Wut", "ru": "злость", "ex": "Ich kann meine Wut nicht kontrollieren.", "exRu": "Я не могу сдержать злость."},
+    {"de": "die Traurigkeit", "ru": "грусть", "ex": "Ich spüre große Traurigkeit.", "exRu": "Я чувствую большую грусть."},
+    {"de": "sich einsam fühlen", "ru": "чувствовать себя одиноким", "ex": "In der Großstadt fühlt man sich oft einsam.", "exRu": "В большом городе часто чувствуешь себя одиноко."},
+    {"de": "die Stimmungsschwankung", "ru": "перепад настроения", "ex": "Sie hat starke Stimmungsschwankungen.", "exRu": "У неё сильные перепады настроения."},
+    {"de": "die Panikattacke", "ru": "паническая атака", "ex": "In der U-Bahn hatte ich eine Panikattacke.", "exRu": "В метро у меня случилась паническая атака."},
+    {"de": "entspannend", "ru": "расслабляющий", "ex": "Die Musik ist entspannend.", "exRu": "Музыка расслабляет."},
+    {"de": "die Paartherapie", "ru": "терапия для пар", "ex": "Sie machen eine Paartherapie.", "exRu": "Они ходят на терапию для пар."},
+    {"de": "die Langeweile", "ru": "скука", "ex": "Langeweile kann nützlich sein.", "exRu": "Скука бывает полезной."},
+    {"de": "gelassen", "ru": "спокойный, невозмутимый", "ex": "Sie bleibt immer gelassen.", "exRu": "Она всегда остаётся спокойной."},
+    {"de": "das Bauchgefühl", "ru": "интуиция, чутьё", "ex": "Hör auf dein Bauchgefühl.", "exRu": "Прислушайся к своему чутью."},
+    {"de": "der Weltschmerz", "ru": "мировая скорбь", "ex": "Im Herbst habe ich oft Weltschmerz.", "exRu": "Осенью у меня часто мировая скорбь."},
+    {"de": "die Schadenfreude", "ru": "злорадство", "ex": "Schadenfreude ist nicht nett.", "exRu": "Злорадство — некрасиво."},
+    {"de": "grübeln", "ru": "размышлять, загоняться", "ex": "Ich grüble nachts zu viel.", "exRu": "Ночью я слишком много думаю."},
+    {"de": "die Empathie", "ru": "эмпатия", "ex": "Empathie ist wichtig.", "exRu": "Эмпатия важна."},
+    {"de": "einfühlsam", "ru": "чуткий", "ex": "Sie ist sehr einfühlsam.", "exRu": "Она очень чуткая."},
+    {"de": "die Verhaltenstherapie", "ru": "поведенческая терапия", "ex": "Die Verhaltenstherapie hilft bei Ängsten.", "exRu": "Поведенческая терапия помогает при страхах."},
+    {"de": "die innere Unruhe", "ru": "внутреннее беспокойство", "ex": "Ich spüre eine innere Unruhe.", "exRu": "Я чувствую внутреннее беспокойство."},
+    {"de": "der Therapieplatz", "ru": "место у психотерапевта", "ex": "Auf einen Therapieplatz wartet man Monate.", "exRu": "Места у терапевта ждут месяцами."}
   ]
 }

@@ -58,6 +58,20 @@
     {"it": "la vetrina", "ru": "витрина", "ex": "Ho visto quel vestito in vetrina.", "exRu": "Я видел это платье в витрине."},
     {"it": "il cappellino", "ru": "шапочка, кепка", "ex": "Metti il cappellino, c'è il sole!", "exRu": "Надень кепку, солнце!"},
     {"it": "la borsetta", "ru": "сумочка", "ex": "Ha una borsetta rossa.", "exRu": "У неё красная сумочка."},
-    {"it": "la cerniera", "ru": "молния", "ex": "La cerniera è rotta.", "exRu": "Молния сломалась."}
+    {"it": "la cerniera", "ru": "молния", "ex": "La cerniera è rotta.", "exRu": "Молния сломалась."},
+    {"it": "il cotone", "ru": "хлопок", "ex": "La camicia è di cotone.", "exRu": "Рубашка из хлопка."},
+    {"it": "la lana", "ru": "шерсть", "ex": "D'inverno porto maglioni di lana.", "exRu": "Зимой я ношу шерстяные свитера."},
+    {"it": "il cachemire", "ru": "кашемир", "ex": "Questa sciarpa è di cachemire.", "exRu": "Этот шарф из кашемира."},
+    {"it": "la pelle", "ru": "кожа", "ex": "La giacca è di vera pelle.", "exRu": "Куртка из натуральной кожи."},
+    {"it": "la fantasia", "ru": "узор, принт", "ex": "Mi piace la fantasia a fiori.", "exRu": "Мне нравится цветочный принт."},
+    {"it": "a righe", "ru": "в полоску", "ex": "Ha una maglietta a righe.", "exRu": "У него футболка в полоску."},
+    {"it": "a quadri", "ru": "в клетку", "ex": "La camicia a quadri è tornata di moda.", "exRu": "Рубашка в клетку снова в моде."},
+    {"it": "a tinta unita", "ru": "однотонный", "ex": "Preferisco i vestiti a tinta unita.", "exRu": "Я предпочитаю однотонную одежду."},
+    {"it": "la cravatta", "ru": "галстук", "ex": "In ufficio non serve la cravatta.", "exRu": "В офисе галстук не нужен."},
+    {"it": "i tacchi", "ru": "каблуки", "ex": "Non so camminare sui tacchi.", "exRu": "Я не умею ходить на каблуках."},
+    {"it": "le scarpe da ginnastica", "ru": "кроссовки", "ex": "Porto sempre le scarpe da ginnastica.", "exRu": "Я всегда хожу в кроссовках."},
+    {"it": "il Made in Italy", "ru": "«сделано в Италии»", "ex": "Il Made in Italy è famoso nel mondo.", "exRu": "«Сделано в Италии» знают во всём мире."},
+    {"it": "la settimana della moda", "ru": "неделя моды", "ex": "A febbraio c'è la settimana della moda a Milano.", "exRu": "В феврале в Милане неделя моды."},
+    {"it": "griffato", "ru": "брендовый", "ex": "Porta solo vestiti griffati.", "exRu": "Он носит только брендовую одежду."}
   ]
 }

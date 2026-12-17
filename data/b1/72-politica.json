@@ -59,6 +59,20 @@
     {"it": "la legge", "ru": "закон", "ex": "Nessuno è sopra la legge.", "exRu": "Никто не выше закона."},
     {"it": "eleggere", "ru": "избирать (eletto)", "ex": "Hanno eletto un nuovo sindaco.", "exRu": "Избрали нового мэра."},
     {"it": "la coalizione", "ru": "коалиция", "ex": "La coalizione ha la maggioranza.", "exRu": "У коалиции большинство."},
-    {"it": "il diritto di voto", "ru": "право голоса", "ex": "A diciotto anni si ha il diritto di voto.", "exRu": "В восемнадцать лет получают право голоса."}
+    {"it": "il diritto di voto", "ru": "право голоса", "ex": "A diciotto anni si ha il diritto di voto.", "exRu": "В восемнадцать лет получают право голоса."},
+    {"it": "il ministro", "ru": "министр", "ex": "Il ministro dell'Economia ha parlato.", "exRu": "Выступил министр экономики."},
+    {"it": "votare", "ru": "голосовать", "ex": "Domenica vado a votare.", "exRu": "В воскресенье иду голосовать."},
+    {"it": "il candidato", "ru": "кандидат", "ex": "Il candidato ha promesso meno tasse.", "exRu": "Кандидат пообещал меньше налогов."},
+    {"it": "il seggio elettorale", "ru": "избирательный участок", "ex": "Il seggio elettorale è nella scuola.", "exRu": "Избирательный участок в школе."},
+    {"it": "il Senato", "ru": "Сенат", "ex": "Il Senato deve ancora votare.", "exRu": "Сенат ещё должен проголосовать."},
+    {"it": "la Camera dei Deputati", "ru": "Палата депутатов", "ex": "La Camera dei Deputati è a Montecitorio.", "exRu": "Палата депутатов заседает в Монтечиторио."},
+    {"it": "il sindacalista", "ru": "профсоюзный деятель", "ex": "Il sindacalista guida lo sciopero.", "exRu": "Профсоюзный лидер руководит забастовкой."},
+    {"it": "lo sciopero generale", "ru": "всеобщая забастовка", "ex": "Venerdì c'è lo sciopero generale.", "exRu": "В пятницу всеобщая забастовка."},
+    {"it": "il cittadino europeo", "ru": "гражданин ЕС", "ex": "Come cittadino europeo posso votare qui.", "exRu": "Как гражданин ЕС я могу здесь голосовать."},
+    {"it": "l'Unione Europea", "ru": "Евросоюз", "ex": "L'Italia è tra i fondatori dell'Unione Europea.", "exRu": "Италия — одна из основательниц Евросоюза."},
+    {"it": "la libertà di parola", "ru": "свобода слова", "ex": "La libertà di parola è un diritto.", "exRu": "Свобода слова — это право."},
+    {"it": "lo Stato", "ru": "государство", "ex": "Lo Stato deve garantire la sanità.", "exRu": "Государство должно гарантировать здравоохранение."},
+    {"it": "il premier", "ru": "премьер", "ex": "Il premier ha incontrato i sindacati.", "exRu": "Премьер встретился с профсоюзами."},
+    {"it": "il sondaggio elettorale", "ru": "предвыборный опрос", "ex": "I sondaggi elettorali danno il partito in testa.", "exRu": "По опросам партия лидирует."}
   ]
 }

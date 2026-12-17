@@ -59,6 +59,20 @@
     {"it": "arrendersi", "ru": "сдаваться (arreso)", "ex": "Non mi arrendo mai.", "exRu": "Я никогда не сдаюсь."},
     {"it": "il bilancio della vita", "ru": "итог жизни", "ex": "È presto per fare il bilancio della vita.", "exRu": "Рано подводить итоги жизни."},
     {"it": "realizzarsi", "ru": "реализоваться", "ex": "Mi sono realizzato nel lavoro.", "exRu": "Я реализовался в работе."},
-    {"it": "il capitolo", "ru": "глава", "ex": "Si apre un nuovo capitolo.", "exRu": "Начинается новая глава."}
+    {"it": "il capitolo", "ru": "глава", "ex": "Si apre un nuovo capitolo.", "exRu": "Начинается новая глава."},
+    {"it": "trasferirsi da piccolo", "ru": "переехать в детстве", "ex": "Mi sono trasferito da piccolo.", "exRu": "Я переехал в детстве."},
+    {"it": "il primo lavoro", "ru": "первая работа", "ex": "Il mio primo lavoro era in un bar.", "exRu": "Моя первая работа была в баре."},
+    {"it": "il momento più difficile", "ru": "самый трудный момент", "ex": "Quello è stato il momento più difficile.", "exRu": "Это был самый трудный момент."},
+    {"it": "superare", "ru": "преодолеть", "ex": "Ho superato tante difficoltà.", "exRu": "Я преодолел много трудностей."},
+    {"it": "le difficoltà", "ru": "трудности", "ex": "Le difficoltà mi hanno reso più forte.", "exRu": "Трудности сделали меня сильнее."},
+    {"it": "i progetti per il futuro", "ru": "планы на будущее", "ex": "Quali sono i tuoi progetti per il futuro?", "exRu": "Какие у тебя планы на будущее?"},
+    {"it": "poco dopo", "ru": "вскоре после", "ex": "Poco dopo mi sono sposato.", "exRu": "Вскоре после этого я женился."},
+    {"it": "il mentore", "ru": "наставник", "ex": "Il mio mentore mi ha insegnato tutto.", "exRu": "Мой наставник научил меня всему."},
+    {"it": "il diploma di maturità", "ru": "аттестат", "ex": "Ho preso il diploma di maturità nel 2010.", "exRu": "Я получил аттестат в 2010 году."},
+    {"it": "la nostalgia del passato", "ru": "ностальгия по прошлому", "ex": "Ho un po' di nostalgia del passato.", "exRu": "Я немного скучаю по прошлому."},
+    {"it": "rifarsi", "ru": "наверстать", "ex": "Dopo l'errore mi sono rifatto.", "exRu": "После ошибки я наверстал."},
+    {"it": "cavarsela", "ru": "справиться", "ex": "Alla fine me la sono cavata.", "exRu": "В итоге я справился."},
+    {"it": "la svolta della mia vita", "ru": "поворотный момент моей жизни", "ex": "Quel viaggio è stato la svolta della mia vita.", "exRu": "Та поездка стала поворотным моментом моей жизни."},
+    {"it": "il bivio della vita", "ru": "жизненная развилка", "ex": "Ero a un bivio della vita.", "exRu": "Я стоял на жизненной развилке."}
   ]
 }

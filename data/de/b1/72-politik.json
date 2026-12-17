@@ -59,6 +59,25 @@
     {"de": "mitteilen", "ru": "сообщать", "ex": "Das Ministerium teilte mit, dass …", "exRu": "Министерство сообщило, что …"},
     {"de": "die Freiheit", "ru": "свобода", "ex": "Freiheit ist nicht selbstverständlich.", "exRu": "Свобода не даётся сама собой."},
     {"de": "der Protest", "ru": "протест", "ex": "Der Protest blieb friedlich.", "exRu": "Протест остался мирным."},
-    {"de": "der Stimmzettel", "ru": "избирательный бюллетень", "ex": "Wirf den Stimmzettel in die Urne.", "exRu": "Опусти бюллетень в урну."}
+    {"de": "der Stimmzettel", "ru": "избирательный бюллетень", "ex": "Wirf den Stimmzettel in die Urne.", "exRu": "Опусти бюллетень в урну."},
+    {"de": "der Minister", "ru": "министр", "ex": "Der Finanzminister hat gesprochen.", "exRu": "Выступил министр финансов."},
+    {"de": "die Stimme", "ru": "голос (на выборах)", "ex": "Jede Stimme zählt.", "exRu": "Каждый голос важен."},
+    {"de": "der Kandidat", "ru": "кандидат", "ex": "Der Kandidat verspricht niedrigere Steuern.", "exRu": "Кандидат обещает снизить налоги."},
+    {"de": "der Bundesrat", "ru": "Бундесрат", "ex": "Der Bundesrat muss noch zustimmen.", "exRu": "Бундесрат ещё должен одобрить."},
+    {"de": "der Generalstreik", "ru": "всеобщая забастовка", "ex": "In Deutschland ist ein Generalstreik verboten.", "exRu": "Всеобщая забастовка в Германии запрещена."},
+    {"de": "die Debatte", "ru": "дебаты", "ex": "Die Debatte im Fernsehen war hitzig.", "exRu": "Теледебаты были жаркими."},
+    {"de": "der Staat", "ru": "государство", "ex": "Der Staat muss für Sicherheit sorgen.", "exRu": "Государство должно обеспечивать безопасность."},
+    {"de": "die Fünfprozenthürde", "ru": "пятипроцентный барьер", "ex": "Die Partei scheiterte an der Fünfprozenthürde.", "exRu": "Партия не преодолела пятипроцентный барьер."},
+    {"de": "der Rechtsstaat", "ru": "правовое государство", "ex": "Im Rechtsstaat gelten Gesetze für alle.", "exRu": "В правовом государстве законы для всех."},
+    {"de": "die Lobby", "ru": "лобби", "ex": "Die Autolobby ist mächtig.", "exRu": "Автомобильное лобби влиятельно."},
+    {"de": "der Bürgerentscheid", "ru": "местный референдум", "ex": "Beim Bürgerentscheid stimmten 60 Prozent dagegen.", "exRu": "На местном референдуме 60 процентов проголосовали против."},
+    {"de": "der Föderalismus", "ru": "федерализм", "ex": "Der Föderalismus macht vieles kompliziert.", "exRu": "Федерализм многое усложняет."},
+    {"de": "die Wahlkampfveranstaltung", "ru": "предвыборный митинг", "ex": "Die Wahlkampfveranstaltung war auf dem Marktplatz.", "exRu": "Предвыборный митинг прошёл на рыночной площади."},
+    {"de": "das Gesetz verabschieden", "ru": "принять закон", "ex": "Der Bundestag hat das Gesetz verabschiedet.", "exRu": "Бундестаг принял закон."},
+    {"de": "die Ampelkoalition", "ru": "коалиция «светофор»", "ex": "Die Ampelkoalition zerbrach 2024.", "exRu": "Коалиция «светофор» распалась в 2024 году."},
+    {"de": "die Bundestagswahl", "ru": "выборы в бундестаг", "ex": "Die Bundestagswahl findet alle vier Jahre statt.", "exRu": "Выборы в бундестаг проходят раз в четыре года."},
+    {"de": "die Landtagswahl", "ru": "выборы в ландтаг", "ex": "Im Herbst ist Landtagswahl in Sachsen.", "exRu": "Осенью выборы в ландтаг Саксонии."},
+    {"de": "die Splitterpartei", "ru": "мелкая партия", "ex": "Viele Splitterparteien stehen auf dem Stimmzettel.", "exRu": "В бюллетене много мелких партий."},
+    {"de": "das Wahlrecht ab 16", "ru": "право голоса с 16 лет", "ex": "In einigen Ländern gibt es das Wahlrecht ab 16.", "exRu": "В некоторых землях голосуют с 16 лет."}
   ]
 }

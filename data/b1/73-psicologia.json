@@ -58,6 +58,20 @@
     {"it": "il pensiero positivo", "ru": "позитивное мышление", "ex": "Il pensiero positivo aiuta.", "exRu": "Позитивное мышление помогает."},
     {"it": "prendersi cura di sé", "ru": "заботиться о себе", "ex": "È importante prendersi cura di sé.", "exRu": "Важно заботиться о себе."},
     {"it": "il disagio psicologico", "ru": "психологический дискомфорт", "ex": "Molti giovani vivono un disagio psicologico.", "exRu": "Многие молодые люди испытывают психологические трудности."},
-    {"it": "chiedere aiuto", "ru": "попросить о помощи", "ex": "Chiedere aiuto non è una debolezza.", "exRu": "Просить о помощи — не слабость."}
+    {"it": "chiedere aiuto", "ru": "попросить о помощи", "ex": "Chiedere aiuto non è una debolezza.", "exRu": "Просить о помощи — не слабость."},
+    {"it": "lo psicologo", "ru": "психолог", "ex": "Vado dallo psicologo una volta a settimana.", "exRu": "Я хожу к психологу раз в неделю."},
+    {"it": "le emozioni", "ru": "эмоции", "ex": "Non è facile gestire le emozioni.", "exRu": "Нелегко управлять эмоциями."},
+    {"it": "la tristezza", "ru": "грусть", "ex": "Sento una grande tristezza.", "exRu": "Я чувствую большую грусть."},
+    {"it": "la paura", "ru": "страх", "ex": "Ho paura di sbagliare.", "exRu": "Я боюсь ошибиться."},
+    {"it": "la solitudine", "ru": "одиночество", "ex": "La solitudine mi pesa.", "exRu": "Одиночество меня тяготит."},
+    {"it": "sentirsi solo", "ru": "чувствовать себя одиноким", "ex": "In città grande ci si sente soli.", "exRu": "В большом городе чувствуешь себя одиноким."},
+    {"it": "l'umore", "ru": "настроение", "ex": "Oggi sono di buon umore.", "exRu": "Сегодня у меня хорошее настроение."},
+    {"it": "lo sbalzo d'umore", "ru": "перепад настроения", "ex": "Ha forti sbalzi d'umore.", "exRu": "У него сильные перепады настроения."},
+    {"it": "l'attacco di panico", "ru": "паническая атака", "ex": "In metro ho avuto un attacco di panico.", "exRu": "В метро у меня случилась паническая атака."},
+    {"it": "la terapia di coppia", "ru": "семейная терапия", "ex": "Fanno terapia di coppia.", "exRu": "Они ходят на семейную терапию."},
+    {"it": "piangere", "ru": "плакать", "ex": "Piangere fa bene a volte.", "exRu": "Иногда поплакать полезно."},
+    {"it": "procrastinare", "ru": "откладывать на потом", "ex": "Tendo a procrastinare.", "exRu": "Я склонен всё откладывать."},
+    {"it": "calmarsi", "ru": "успокоиться", "ex": "Respira e calmati.", "exRu": "Дыши и успокойся."},
+    {"it": "empatico", "ru": "эмпатичный", "ex": "È una persona molto empatica.", "exRu": "Это очень чуткий человек."}
   ]
 }

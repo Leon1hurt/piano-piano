@@ -59,6 +59,25 @@
     {"de": "der Schuster", "ru": "сапожник", "ex": "Der Schuster repariert meine Stiefel.", "exRu": "Сапожник чинит мои сапоги."},
     {"de": "reinigen lassen", "ru": "отдать в химчистку", "ex": "Ich lasse den Mantel reinigen.", "exRu": "Я отдам пальто в химчистку."},
     {"de": "der Kleiderschrank", "ru": "платяной шкаф, гардероб", "ex": "Mein Kleiderschrank ist voll.", "exRu": "Мой шкаф забит."},
-    {"de": "das Accessoire", "ru": "аксессуар", "ex": "Ein Schal ist ein schönes Accessoire.", "exRu": "Шарф — красивый аксессуар."}
+    {"de": "das Accessoire", "ru": "аксессуар", "ex": "Ein Schal ist ein schönes Accessoire.", "exRu": "Шарф — красивый аксессуар."},
+    {"de": "die Baumwolle", "ru": "хлопок", "ex": "Das Hemd ist aus Baumwolle.", "exRu": "Рубашка из хлопка."},
+    {"de": "die Wolle", "ru": "шерсть", "ex": "Im Winter trage ich Pullover aus Wolle.", "exRu": "Зимой ношу шерстяные свитера."},
+    {"de": "das Kaschmir", "ru": "кашемир", "ex": "Der Schal ist aus Kaschmir.", "exRu": "Шарф из кашемира."},
+    {"de": "das Leder", "ru": "кожа", "ex": "Die Jacke ist aus echtem Leder.", "exRu": "Куртка из натуральной кожи."},
+    {"de": "das Muster", "ru": "узор", "ex": "Mir gefällt das Blumenmuster.", "exRu": "Мне нравится цветочный узор."},
+    {"de": "gestreift", "ru": "в полоску", "ex": "Er trägt ein gestreiftes T-Shirt.", "exRu": "На нём футболка в полоску."},
+    {"de": "kariert", "ru": "в клетку", "ex": "Karierte Hemden sind wieder modern.", "exRu": "Клетчатые рубашки снова в моде."},
+    {"de": "einfarbig", "ru": "однотонный", "ex": "Ich trage lieber einfarbige Sachen.", "exRu": "Я предпочитаю однотонные вещи."},
+    {"de": "sich anziehen", "ru": "одеваться", "ex": "Sie zieht sich immer elegant an.", "exRu": "Она всегда одевается элегантно."},
+    {"de": "die Krawatte", "ru": "галстук", "ex": "Im Büro braucht man keine Krawatte.", "exRu": "В офисе галстук не нужен."},
+    {"de": "die Absätze", "ru": "каблуки", "ex": "Auf hohen Absätzen kann ich nicht laufen.", "exRu": "На высоких каблуках я ходить не умею."},
+    {"de": "die Turnschuhe", "ru": "кроссовки", "ex": "Ich trage fast immer Turnschuhe.", "exRu": "Я почти всегда в кроссовках."},
+    {"de": "das Model", "ru": "модель", "ex": "Das Model läuft über den Laufsteg.", "exRu": "Модель идёт по подиуму."},
+    {"de": "die Fashion Week", "ru": "неделя моды", "ex": "Die Berlin Fashion Week ist im Februar.", "exRu": "Берлинская неделя моды — в феврале."},
+    {"de": "in sein", "ru": "быть в моде", "ex": "Was ist diesen Sommer in?", "exRu": "Что в моде этим летом?"},
+    {"de": "out sein", "ru": "выйти из моды", "ex": "Socken in Sandalen sind out.", "exRu": "Носки с сандалиями — не модно."},
+    {"de": "die Tracht", "ru": "национальный костюм", "ex": "Zum Oktoberfest trägt man Tracht.", "exRu": "На Октоберфест надевают национальный костюм."},
+    {"de": "das Dirndl", "ru": "дирндль", "ex": "Sie trägt ein blaues Dirndl.", "exRu": "На ней синий дирндль."},
+    {"de": "die Lederhose", "ru": "кожаные шорты (баварские)", "ex": "Zur Lederhose gehören Haferlschuhe.", "exRu": "К кожаным шортам полагаются особые ботинки."}
   ]
 }
