@@ -60,6 +60,25 @@
     {"de": "der Dachboden", "ru": "чердак", "ex": "Die alten Möbel stehen auf dem Dachboden.", "exRu": "Старая мебель стоит на чердаке."},
     {"de": "das Nachbarschaftsfest", "ru": "праздник соседей", "ex": "Im Sommer gibt es ein Nachbarschaftsfest.", "exRu": "Летом бывает праздник соседей."},
     {"de": "der Mitbewohner", "ru": "сосед по квартире", "ex": "Mein Mitbewohner kocht sehr gut.", "exRu": "Мой сосед по квартире очень хорошо готовит."},
-    {"de": "das schwarze Brett", "ru": "доска объявлений", "ex": "Der Zettel hängt am schwarzen Brett.", "exRu": "Записка висит на доске объявлений."}
+    {"de": "das schwarze Brett", "ru": "доска объявлений", "ex": "Der Zettel hängt am schwarzen Brett.", "exRu": "Записка висит на доске объявлений."},
+    {"de": "die Gegensprechanlage", "ru": "домофон", "ex": "Klingel an der Gegensprechanlage, ich mach auf.", "exRu": "Позвони в домофон, я открою."},
+    {"de": "der Lärm", "ru": "шум", "ex": "Der Lärm der Nachbarn weckt mich.", "exRu": "Шум соседей меня будит."},
+    {"de": "bellen", "ru": "лаять", "ex": "Der Hund bellt die ganze Nacht.", "exRu": "Собака лает всю ночь."},
+    {"de": "um einen Gefallen bitten", "ru": "попросить об одолжении", "ex": "Darf ich dich um einen Gefallen bitten?", "exRu": "Можно попросить тебя об одолжении?"},
+    {"de": "leihen", "ru": "одолжить", "ex": "Kannst du mir etwas Zucker leihen?", "exRu": "Можешь одолжить немного сахара?"},
+    {"de": "der Ersatzschlüssel", "ru": "запасной ключ", "ex": "Die Nachbarin hat unseren Ersatzschlüssel.", "exRu": "У соседки наш запасной ключ."},
+    {"de": "die Garage", "ru": "гараж", "ex": "Die Garage teilen wir uns.", "exRu": "Гараж у нас общий."},
+    {"de": "oben wohnen", "ru": "жить сверху", "ex": "Wer wohnt oben?", "exRu": "Кто живёт сверху?"},
+    {"de": "grüßen", "ru": "здороваться", "ex": "Er grüßt nie.", "exRu": "Он никогда не здоровается."},
+    {"de": "neugierig", "ru": "любопытный", "ex": "Die Nachbarin ist ziemlich neugierig.", "exRu": "Соседка довольно любопытная."},
+    {"de": "der neue Mieter", "ru": "новый жилец", "ex": "Im dritten Stock wohnt ein neuer Mieter.", "exRu": "На третьем этаже новый жилец."},
+    {"de": "die Mülltonne", "ru": "мусорный бак", "ex": "Die Mülltonnen stehen im Hof.", "exRu": "Мусорные баки стоят во дворе."},
+    {"de": "der Hausmeister", "ru": "завхоз, управдом", "ex": "Der Hausmeister repariert die Heizung.", "exRu": "Управдом чинит отопление."},
+    {"de": "die Treppenhausreinigung", "ru": "уборка подъезда", "ex": "Diese Woche sind wir mit der Treppenhausreinigung dran.", "exRu": "На этой неделе наша очередь мыть подъезд."},
+    {"de": "der Grill", "ru": "гриль", "ex": "Grillen auf dem Balkon ist verboten.", "exRu": "Жарить гриль на балконе запрещено."},
+    {"de": "die Nachbarschaftshilfe", "ru": "соседская помощь", "ex": "Nachbarschaftshilfe ist hier selbstverständlich.", "exRu": "Соседская помощь здесь — дело само собой."},
+    {"de": "der Gartenzaun", "ru": "садовый забор", "ex": "Wir reden über den Gartenzaun.", "exRu": "Мы болтаем через забор."},
+    {"de": "sich beschweren", "ru": "жаловаться", "ex": "Die Nachbarn haben sich über die Musik beschwert.", "exRu": "Соседи пожаловались на музыку."},
+    {"de": "der Nachbarschaftsstreit", "ru": "соседский спор", "ex": "Der Nachbarschaftsstreit landete vor Gericht.", "exRu": "Соседский спор дошёл до суда."}
   ]
 }

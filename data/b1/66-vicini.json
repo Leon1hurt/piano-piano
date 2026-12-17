@@ -58,6 +58,20 @@
     {"it": "la bacheca", "ru": "доска объявлений", "ex": "L'avviso è sulla bacheca.", "exRu": "Объявление на доске."},
     {"it": "il sottotetto", "ru": "мансарда", "ex": "Abita nel sottotetto.", "exRu": "Он живёт в мансарде."},
     {"it": "il contatore", "ru": "счётчик", "ex": "Il tecnico legge il contatore.", "exRu": "Мастер снимает показания счётчика."},
-    {"it": "lo stendino", "ru": "сушилка для белья", "ex": "Lo stendino è in terrazza.", "exRu": "Сушилка на террасе."}
+    {"it": "lo stendino", "ru": "сушилка для белья", "ex": "Lo stendino è in terrazza.", "exRu": "Сушилка на террасе."},
+    {"it": "il vicino di casa", "ru": "сосед", "ex": "Il mio vicino di casa è molto gentile.", "exRu": "Мой сосед очень любезный."},
+    {"it": "il rumore", "ru": "шум", "ex": "Il rumore dei vicini mi sveglia.", "exRu": "Шум соседей меня будит."},
+    {"it": "la festa in casa", "ru": "вечеринка дома", "ex": "Sabato fanno una festa in casa.", "exRu": "В субботу у них вечеринка."},
+    {"it": "il cane che abbaia", "ru": "лающая собака", "ex": "Il cane che abbaia non mi fa dormire.", "exRu": "Лающая собака не даёт мне спать."},
+    {"it": "chiedere un favore", "ru": "попросить об одолжении", "ex": "Posso chiederti un favore?", "exRu": "Можно попросить тебя об одолжении?"},
+    {"it": "il mazzo di chiavi", "ru": "связка ключей", "ex": "Ho lasciato un mazzo di chiavi alla vicina.", "exRu": "Я оставил связку ключей соседке."},
+    {"it": "il garage", "ru": "гараж", "ex": "Il garage è in comune.", "exRu": "Гараж общий."},
+    {"it": "il piano di sopra", "ru": "верхний этаж", "ex": "Abita al piano di sopra.", "exRu": "Он живёт этажом выше."},
+    {"it": "il piano di sotto", "ru": "нижний этаж", "ex": "Al piano di sotto c'è una famiglia con tre figli.", "exRu": "Этажом ниже — семья с тремя детьми."},
+    {"it": "ficcanaso", "ru": "любопытный, сующий нос", "ex": "La vicina è un po' ficcanaso.", "exRu": "Соседка немного любопытная."},
+    {"it": "il nuovo inquilino", "ru": "новый жилец", "ex": "È arrivato un nuovo inquilino al terzo piano.", "exRu": "На третьем этаже новый жилец."},
+    {"it": "il bidone", "ru": "мусорный бак", "ex": "Portiamo fuori il bidone il lunedì.", "exRu": "Бак выставляем по понедельникам."},
+    {"it": "la vicina impicciona", "ru": "соседка-сплетница", "ex": "La vicina impicciona sa tutto di tutti.", "exRu": "Соседка-сплетница знает всё обо всех."},
+    {"it": "il bucato", "ru": "стирка (бельё)", "ex": "Il bucato è steso in cortile.", "exRu": "Бельё развешано во дворе."}
   ]
 }

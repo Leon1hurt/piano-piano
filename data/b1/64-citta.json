@@ -57,6 +57,20 @@
     {"it": "abitabile", "ru": "пригодный для жизни", "ex": "La casa non è abitabile.", "exRu": "Дом непригоден для жизни."},
     {"it": "i lavori in corso", "ru": "ведутся работы", "ex": "La strada è chiusa per lavori in corso.", "exRu": "Улица закрыта: ведутся работы."},
     {"it": "la metropoli", "ru": "мегаполис", "ex": "Roma è una metropoli.", "exRu": "Рим — мегаполис."},
-    {"it": "lo spazio verde", "ru": "зелёная зона", "ex": "Il quartiere ha pochi spazi verdi.", "exRu": "В районе мало зелёных зон."}
+    {"it": "lo spazio verde", "ru": "зелёная зона", "ex": "Il quartiere ha pochi spazi verdi.", "exRu": "В районе мало зелёных зон."},
+    {"it": "il parcheggio", "ru": "парковка", "ex": "Trovare parcheggio è impossibile.", "exRu": "Найти парковку невозможно."},
+    {"it": "il semaforo", "ru": "светофор", "ex": "Il semaforo è rosso.", "exRu": "Светофор красный."},
+    {"it": "le strisce pedonali", "ru": "пешеходный переход", "ex": "Attraversa sulle strisce pedonali.", "exRu": "Переходи по зебре."},
+    {"it": "il municipio", "ru": "мэрия", "ex": "Il municipio è in piazza.", "exRu": "Мэрия на площади."},
+    {"it": "la raccolta dei rifiuti", "ru": "вывоз мусора", "ex": "La raccolta dei rifiuti passa il martedì.", "exRu": "Мусор вывозят по вторникам."},
+    {"it": "il caro affitti", "ru": "дороговизна аренды", "ex": "Gli studenti protestano contro il caro affitti.", "exRu": "Студенты протестуют против дорогой аренды."},
+    {"it": "il bike sharing", "ru": "велопрокат", "ex": "Uso il bike sharing per andare al lavoro.", "exRu": "Я езжу на работу на прокатном велосипеде."},
+    {"it": "la fermata dell'autobus", "ru": "автобусная остановка", "ex": "La fermata dell'autobus è qui davanti.", "exRu": "Автобусная остановка прямо здесь."},
+    {"it": "l'ora di punta", "ru": "час пик", "ex": "All'ora di punta la metro è piena.", "exRu": "В час пик метро переполнено."},
+    {"it": "la vita notturna", "ru": "ночная жизнь", "ex": "La vita notturna a Bologna è vivace.", "exRu": "Ночная жизнь в Болонье бурная."},
+    {"it": "il parco giochi", "ru": "детская площадка", "ex": "Il parco giochi è pieno di bambini.", "exRu": "Детская площадка полна детей."},
+    {"it": "la panchina", "ru": "скамейка", "ex": "Mi siedo su una panchina al parco.", "exRu": "Я сажусь на скамейку в парке."},
+    {"it": "il lampione", "ru": "фонарь", "ex": "Il lampione davanti a casa è rotto.", "exRu": "Фонарь перед домом сломан."},
+    {"it": "i rumori della città", "ru": "городской шум", "ex": "Non sopporto più i rumori della città.", "exRu": "Я больше не выношу городской шум."}
   ]
 }

@@ -57,6 +57,25 @@
     {"de": "die Großstadt", "ru": "большой город", "ex": "Ich lebe gern in der Großstadt.", "exRu": "Мне нравится жить в большом городе."},
     {"de": "sperren", "ru": "перекрывать", "ex": "Die Straße ist gesperrt.", "exRu": "Улица перекрыта."},
     {"de": "anonym", "ru": "анонимный, безликий", "ex": "In der Großstadt lebt man oft anonym.", "exRu": "В большом городе люди часто живут незаметно друг для друга."},
-    {"de": "die Metropole", "ru": "мегаполис", "ex": "Berlin ist eine Metropole.", "exRu": "Берлин — мегаполис."}
+    {"de": "die Metropole", "ru": "мегаполис", "ex": "Berlin ist eine Metropole.", "exRu": "Берлин — мегаполис."},
+    {"de": "der Parkplatz", "ru": "парковка", "ex": "Einen Parkplatz zu finden ist unmöglich.", "exRu": "Найти парковку невозможно."},
+    {"de": "der Zebrastreifen", "ru": "пешеходный переход", "ex": "Geh über den Zebrastreifen.", "exRu": "Переходи по зебре."},
+    {"de": "das Rathaus", "ru": "ратуша, мэрия", "ex": "Das Rathaus steht am Marktplatz.", "exRu": "Ратуша стоит на рыночной площади."},
+    {"de": "der Bürgermeister", "ru": "мэр", "ex": "Der Bürgermeister hat neue Parks versprochen.", "exRu": "Мэр пообещал новые парки."},
+    {"de": "die Müllabfuhr", "ru": "вывоз мусора", "ex": "Die Müllabfuhr kommt dienstags.", "exRu": "Мусор вывозят по вторникам."},
+    {"de": "die Mietpreisbremse", "ru": "ограничение роста аренды", "ex": "Die Mietpreisbremse soll Mieter schützen.", "exRu": "Ограничение аренды должно защищать жильцов."},
+    {"de": "die Plattenbausiedlung", "ru": "панельный микрорайон", "ex": "Ich bin in einer Plattenbausiedlung aufgewachsen.", "exRu": "Я вырос в панельном микрорайоне."},
+    {"de": "das Leihfahrrad", "ru": "прокатный велосипед", "ex": "Ich fahre mit dem Leihfahrrad zur Arbeit.", "exRu": "Я езжу на работу на прокатном велосипеде."},
+    {"de": "die Hauptverkehrszeit", "ru": "час пик", "ex": "In der Hauptverkehrszeit ist die U-Bahn voll.", "exRu": "В час пик метро переполнено."},
+    {"de": "die Parkbank", "ru": "скамейка в парке", "ex": "Ich setze mich auf eine Parkbank.", "exRu": "Я сажусь на скамейку в парке."},
+    {"de": "die Straßenlaterne", "ru": "уличный фонарь", "ex": "Die Straßenlaterne vor dem Haus ist kaputt.", "exRu": "Фонарь перед домом сломан."},
+    {"de": "der Großstadtlärm", "ru": "шум большого города", "ex": "Den Großstadtlärm halte ich nicht mehr aus.", "exRu": "Я больше не выношу шум большого города."},
+    {"de": "der Altglascontainer", "ru": "контейнер для стекла", "ex": "Der Altglascontainer steht an der Ecke.", "exRu": "Контейнер для стекла стоит на углу."},
+    {"de": "der Kiez", "ru": "район (берлинск.)", "ex": "In meinem Kiez kennt man sich.", "exRu": "В моём районе все друг друга знают."},
+    {"de": "der Späti", "ru": "круглосуточный магазинчик (берлинск.)", "ex": "Ich hole noch schnell was vom Späti.", "exRu": "Я ещё сбегаю в ночной магазинчик."},
+    {"de": "der Stadtteil", "ru": "район города", "ex": "Welcher Stadtteil gefällt dir am besten?", "exRu": "Какой район города тебе больше нравится?"},
+    {"de": "der Vorort", "ru": "пригород", "ex": "Wir sind in einen Vorort gezogen.", "exRu": "Мы переехали в пригород."},
+    {"de": "die Kneipe", "ru": "пивная, бар", "ex": "Unten im Haus ist eine Kneipe.", "exRu": "Внизу в доме пивная."},
+    {"de": "der Wochenmarkt", "ru": "рынок (раз в неделю)", "ex": "Samstags gehe ich auf den Wochenmarkt.", "exRu": "По субботам хожу на рынок."}
   ]
 }

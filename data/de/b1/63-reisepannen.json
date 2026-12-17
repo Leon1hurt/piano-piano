@@ -59,6 +59,25 @@
     {"de": "der Rückflug", "ru": "обратный рейс", "ex": "Der Rückflug ist am Sonntag.", "exRu": "Обратный рейс в воскресенье."},
     {"de": "der Schalter", "ru": "стойка, окошко", "ex": "Gehen Sie bitte zum Schalter drei.", "exRu": "Пройдите, пожалуйста, к стойке номер три."},
     {"de": "verpassen", "ru": "пропустить, опоздать", "ex": "Wir haben den letzten Bus verpasst.", "exRu": "Мы опоздали на последний автобус."},
-    {"de": "die Durchsage", "ru": "объявление (по громкой связи)", "ex": "Hast du die Durchsage gehört?", "exRu": "Ты слышал объявление?"}
+    {"de": "die Durchsage", "ru": "объявление (по громкой связи)", "ex": "Hast du die Durchsage gehört?", "exRu": "Ты слышал объявление?"},
+    {"de": "der Bahnstreik", "ru": "забастовка на железной дороге", "ex": "Morgen ist Bahnstreik.", "exRu": "Завтра бастует железная дорога."},
+    {"de": "das verlorene Gepäck", "ru": "потерянный багаж", "ex": "Mein Gepäck ist verloren gegangen.", "exRu": "Мой багаж потерялся."},
+    {"de": "den Anschluss verpassen", "ru": "опоздать на пересадку", "ex": "Wir haben den Anschluss in Fulda verpasst.", "exRu": "Мы опоздали на пересадку в Фульде."},
+    {"de": "der Zugausfall", "ru": "отмена поезда", "ex": "Wegen Zugausfall nehmen wir den Bus.", "exRu": "Из-за отмены поезда едем на автобусе."},
+    {"de": "der Schienenersatzverkehr", "ru": "автобусы вместо поездов", "ex": "Zwischen Kassel und Göttingen fährt Schienenersatzverkehr.", "exRu": "Между Касселем и Гёттингеном ходят автобусы вместо поездов."},
+    {"de": "die Bordkarte", "ru": "посадочный талон", "ex": "Die Bordkarte habe ich auf dem Handy.", "exRu": "Посадочный у меня в телефоне."},
+    {"de": "das Gate", "ru": "выход на посадку", "ex": "Das Gate wurde geändert.", "exRu": "Выход на посадку поменяли."},
+    {"de": "der letzte Aufruf", "ru": "последний вызов", "ex": "Letzter Aufruf für den Flug nach Wien.", "exRu": "Последний вызов на рейс в Вену."},
+    {"de": "der Pannendienst", "ru": "служба помощи на дороге", "ex": "Wir haben den Pannendienst gerufen.", "exRu": "Мы вызвали помощь на дороге."},
+    {"de": "die leere Batterie", "ru": "севший аккумулятор", "ex": "Das Auto springt nicht an: leere Batterie.", "exRu": "Машина не заводится: сел аккумулятор."},
+    {"de": "tanken", "ru": "заправляться", "ex": "Wir haben vergessen zu tanken.", "exRu": "Мы забыли заправиться."},
+    {"de": "der Ersatzreifen", "ru": "запасное колесо", "ex": "Der Ersatzreifen ist im Kofferraum.", "exRu": "Запаска в багажнике."},
+    {"de": "die Notapotheke", "ru": "дежурная аптека", "ex": "Nachts hat die Notapotheke geöffnet.", "exRu": "Ночью работает дежурная аптека."},
+    {"de": "die Krankenversicherungskarte", "ru": "карта медстрахования", "ex": "Hast du deine Krankenversicherungskarte dabei?", "exRu": "У тебя с собой карта медстрахования?"},
+    {"de": "sich aussperren", "ru": "захлопнуть дверь и остаться снаружи", "ex": "Ich habe mich aus dem Zimmer ausgesperrt.", "exRu": "Я захлопнул дверь номера и остался снаружи."},
+    {"de": "der Schlüsseldienst", "ru": "служба вскрытия замков", "ex": "Der Schlüsseldienst kam nach einer Stunde.", "exRu": "Мастер по замкам приехал через час."},
+    {"de": "das Unwetter", "ru": "непогода, буря", "ex": "Wegen Unwetter fällt die Fähre aus.", "exRu": "Из-за бури паром отменили."},
+    {"de": "die Entschädigung für Verspätung", "ru": "компенсация за опоздание", "ex": "Ab einer Stunde gibt es eine Entschädigung für Verspätung.", "exRu": "При опоздании от часа положена компенсация."},
+    {"de": "das Fahrgastrechte-Formular", "ru": "форма для прав пассажиров", "ex": "Füll das Fahrgastrechte-Formular aus.", "exRu": "Заполни форму о правах пассажиров."}
   ]
 }

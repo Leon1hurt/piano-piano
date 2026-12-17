@@ -59,6 +59,20 @@
     {"it": "lo sportello", "ru": "окошко, стойка", "ex": "Si rivolga allo sportello numero tre.", "exRu": "Обратитесь к окну номер три."},
     {"it": "il buono", "ru": "ваучер, талон", "ex": "Ci hanno dato un buono per la cena.", "exRu": "Нам дали талон на ужин."},
     {"it": "sistemare", "ru": "устроить, уладить", "ex": "Sistemiamo tutto domani.", "exRu": "Всё уладим завтра."},
-    {"it": "l'overbooking", "ru": "продажа билетов сверх мест", "ex": "Il volo era in overbooking.", "exRu": "На рейс продали больше билетов, чем мест."}
+    {"it": "l'overbooking", "ru": "продажа билетов сверх мест", "ex": "Il volo era in overbooking.", "exRu": "На рейс продали больше билетов, чем мест."},
+    {"it": "lo sciopero dei treni", "ru": "забастовка железнодорожников", "ex": "Domani c'è lo sciopero dei treni.", "exRu": "Завтра бастуют железнодорожники."},
+    {"it": "il bagaglio smarrito", "ru": "потерянный багаж", "ex": "Il mio bagaglio è stato smarrito.", "exRu": "Мой багаж потеряли."},
+    {"it": "perdere la coincidenza", "ru": "опоздать на пересадку", "ex": "Abbiamo perso la coincidenza a Bologna.", "exRu": "Мы опоздали на пересадку в Болонье."},
+    {"it": "il volo in ritardo", "ru": "задержанный рейс", "ex": "Il volo è in ritardo di due ore.", "exRu": "Рейс задерживается на два часа."},
+    {"it": "annullato", "ru": "отменённый", "ex": "Il concerto è stato annullato per pioggia.", "exRu": "Концерт отменили из-за дождя."},
+    {"it": "il passaporto scaduto", "ru": "просроченный паспорт", "ex": "Con il passaporto scaduto non puoi partire.", "exRu": "С просроченным паспортом не улетишь."},
+    {"it": "la carta d'imbarco", "ru": "посадочный талон", "ex": "Ho la carta d'imbarco sul telefono.", "exRu": "Посадочный у меня в телефоне."},
+    {"it": "il gate", "ru": "выход на посадку", "ex": "Il gate è cambiato all'ultimo momento.", "exRu": "Выход на посадку поменяли в последний момент."},
+    {"it": "l'ultima chiamata", "ru": "последний вызов (на посадку)", "ex": "Ultima chiamata per il volo per Roma.", "exRu": "Последний вызов на рейс в Рим."},
+    {"it": "il soccorso stradale", "ru": "помощь на дороге", "ex": "Abbiamo chiamato il soccorso stradale.", "exRu": "Мы вызвали помощь на дороге."},
+    {"it": "la batteria scarica", "ru": "разряженный аккумулятор", "ex": "La macchina non parte: batteria scarica.", "exRu": "Машина не заводится: сел аккумулятор."},
+    {"it": "fare il pieno", "ru": "заправить полный бак", "ex": "Ci siamo dimenticati di fare il pieno.", "exRu": "Мы забыли заправиться."},
+    {"it": "la ruota di scorta", "ru": "запасное колесо", "ex": "La ruota di scorta è nel bagagliaio.", "exRu": "Запаска в багажнике."},
+    {"it": "la farmacia di turno", "ru": "дежурная аптека", "ex": "Di notte cerca la farmacia di turno.", "exRu": "Ночью ищи дежурную аптеку."}
   ]
 }

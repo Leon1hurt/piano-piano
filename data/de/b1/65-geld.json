@@ -57,6 +57,25 @@
     {"de": "zur Seite legen", "ru": "откладывать (деньги)", "ex": "Ich lege jeden Monat hundert Euro zur Seite.", "exRu": "Откладываю по сто евро в месяц."},
     {"de": "der Betrug", "ru": "мошенничество", "ex": "Vorsicht vor Betrug im Internet!", "exRu": "Осторожно, мошенники в интернете!"},
     {"de": "die Lebenshaltungskosten", "ru": "стоимость жизни", "ex": "Die Lebenshaltungskosten sind gestiegen.", "exRu": "Стоимость жизни выросла."},
-    {"de": "der Verschwender", "ru": "транжира", "ex": "Mein Bruder ist ein Verschwender.", "exRu": "Мой брат — транжира."}
+    {"de": "der Verschwender", "ru": "транжира", "ex": "Mein Bruder ist ein Verschwender.", "exRu": "Мой брат — транжира."},
+    {"de": "die Kreditkarte", "ru": "кредитная карта", "ex": "Kann ich mit Kreditkarte zahlen?", "exRu": "Можно заплатить кредиткой?"},
+    {"de": "der Geldautomat", "ru": "банкомат", "ex": "Der nächste Geldautomat ist am Bahnhof.", "exRu": "Ближайший банкомат на вокзале."},
+    {"de": "die Geheimzahl", "ru": "ПИН-код", "ex": "Ich habe meine Geheimzahl vergessen.", "exRu": "Я забыл ПИН-код."},
+    {"de": "das Bargeld", "ru": "наличные", "ex": "Viele Deutsche zahlen gern mit Bargeld.", "exRu": "Многие немцы любят платить наличными."},
+    {"de": "ein Konto eröffnen", "ru": "открыть счёт", "ex": "Ich möchte ein Konto eröffnen.", "exRu": "Я хочу открыть счёт."},
+    {"de": "das Onlinebanking", "ru": "онлайн-банкинг", "ex": "Ich mache alles per Onlinebanking.", "exRu": "Я всё делаю через онлайн-банкинг."},
+    {"de": "die IBAN", "ru": "IBAN, номер счёта", "ex": "Schick mir deine IBAN.", "exRu": "Пришли мне свой IBAN."},
+    {"de": "das Sparschwein", "ru": "копилка", "ex": "Das Kind hat ein Sparschwein.", "exRu": "У ребёнка копилка-свинка."},
+    {"de": "das Taschengeld", "ru": "карманные деньги", "ex": "Wie viel Taschengeld bekommst du?", "exRu": "Сколько тебе дают карманных денег?"},
+    {"de": "das Haushaltsbuch", "ru": "книга учёта расходов", "ex": "Ich führe ein Haushaltsbuch.", "exRu": "Я веду учёт расходов."},
+    {"de": "ausgeben", "ru": "тратить", "ex": "Ich habe diesen Monat zu viel ausgegeben.", "exRu": "В этом месяце я потратил слишком много."},
+    {"de": "der Wechselkurs", "ru": "курс валюты", "ex": "Der Wechselkurs ist ungünstig.", "exRu": "Курс невыгодный."},
+    {"de": "die Währung", "ru": "валюта", "ex": "In welcher Währung zahlst du?", "exRu": "В какой валюте платишь?"},
+    {"de": "die Steuererklärung", "ru": "налоговая декларация", "ex": "Die Steuererklärung mache ich im Mai.", "exRu": "Налоговую декларацию я делаю в мае."},
+    {"de": "im Minus", "ru": "в минусе", "ex": "Mein Konto ist im Minus.", "exRu": "У меня на счёте минус."},
+    {"de": "der Dispo", "ru": "овердрафт", "ex": "Der Dispo ist sehr teuer.", "exRu": "Овердрафт очень дорогой."},
+    {"de": "die EC-Karte", "ru": "дебетовая карта", "ex": "Zahlen Sie mit EC-Karte?", "exRu": "Вы платите дебетовой картой?"},
+    {"de": "der Dauerauftrag", "ru": "регулярный платёж", "ex": "Die Miete zahle ich per Dauerauftrag.", "exRu": "Аренду я плачу регулярным платежом."},
+    {"de": "die Lastschrift", "ru": "прямое списание", "ex": "Der Beitrag wird per Lastschrift eingezogen.", "exRu": "Взнос списывают автоматически."}
   ]
 }

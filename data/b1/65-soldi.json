@@ -59,6 +59,20 @@
     {"it": "il patrimonio netto", "ru": "чистые активы", "ex": "Il suo patrimonio netto è enorme.", "exRu": "У него огромное состояние."},
     {"it": "mettere da parte", "ru": "откладывать (деньги)", "ex": "Metto da parte cento euro al mese.", "exRu": "Откладываю по сто евро в месяц."},
     {"it": "la truffa", "ru": "мошенничество", "ex": "Attenzione alle truffe online!", "exRu": "Осторожно, мошенники в интернете!"},
-    {"it": "il costo della vita", "ru": "стоимость жизни", "ex": "Il costo della vita è aumentato.", "exRu": "Стоимость жизни выросла."}
+    {"it": "il costo della vita", "ru": "стоимость жизни", "ex": "Il costo della vita è aumentato.", "exRu": "Стоимость жизни выросла."},
+    {"it": "la carta di credito", "ru": "кредитная карта", "ex": "Posso pagare con la carta di credito?", "exRu": "Можно заплатить кредиткой?"},
+    {"it": "il bancomat", "ru": "банкомат; дебетовая карта", "ex": "Il bancomat più vicino è in piazza.", "exRu": "Ближайший банкомат на площади."},
+    {"it": "il codice PIN", "ru": "ПИН-код", "ex": "Ho dimenticato il codice PIN.", "exRu": "Я забыл ПИН-код."},
+    {"it": "il contante", "ru": "наличные", "ex": "Preferisco pagare in contanti.", "exRu": "Я предпочитаю платить наличными."},
+    {"it": "lo stipendio netto", "ru": "зарплата на руки", "ex": "Lo stipendio netto è di 1.600 euro.", "exRu": "На руки — 1600 евро."},
+    {"it": "aprire un conto", "ru": "открыть счёт", "ex": "Vorrei aprire un conto.", "exRu": "Я хотел бы открыть счёт."},
+    {"it": "la banca online", "ru": "онлайн-банк", "ex": "Uso solo la banca online.", "exRu": "Я пользуюсь только онлайн-банком."},
+    {"it": "l'IBAN", "ru": "IBAN, номер счёта", "ex": "Mi mandi il tuo IBAN?", "exRu": "Пришлёшь свой IBAN?"},
+    {"it": "il salvadanaio", "ru": "копилка", "ex": "Il bambino ha un salvadanaio a forma di maiale.", "exRu": "У ребёнка копилка-свинка."},
+    {"it": "la paghetta", "ru": "карманные деньги", "ex": "Quanto prendi di paghetta?", "exRu": "Сколько тебе дают на карманные расходы?"},
+    {"it": "il bilancio familiare", "ru": "семейный бюджет", "ex": "Tengo il bilancio familiare su un'app.", "exRu": "Я веду семейный бюджет в приложении."},
+    {"it": "spendere", "ru": "тратить", "ex": "Ho speso troppo questo mese.", "exRu": "В этом месяце я потратил слишком много."},
+    {"it": "il cambio", "ru": "обмен валюты; курс", "ex": "Il cambio euro-dollaro è sfavorevole.", "exRu": "Курс евро к доллару невыгодный."},
+    {"it": "la valuta", "ru": "валюта", "ex": "In che valuta paghi?", "exRu": "В какой валюте платишь?"}
   ]
 }
