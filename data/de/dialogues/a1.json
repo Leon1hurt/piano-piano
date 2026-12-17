@@ -74,6 +74,79 @@
       ]
     },
     {
+      "id": "dlg/a1-11-baeckerei",
+      "title": "В пекарне",
+      "titleDe": "In der Bäckerei",
+      "emoji": "🥨",
+      "after": "a1/11-preise",
+      "situation": "Ты покупаешь хлеб в немецкой пекарне.",
+      "speakers": { "A": { "name": "Ich", "emoji": "🧑" }, "B": { "name": "Verkäuferin", "emoji": "👩‍🍳" } },
+      "me": "A",
+      "lines": [
+        { "who": "B", "de": "Guten Morgen! Was bekommen Sie?", "ru": "Доброе утро! Что вам дать?" },
+        { "who": "A", "de": "Guten Morgen! Ich möchte ein Brot, bitte.", "ru": "Доброе утро! Мне хлеб, пожалуйста." },
+        { "who": "B", "de": "Das Roggenbrot oder das Vollkornbrot?", "ru": "Ржаной или цельнозерновой?" },
+        { "who": "A", "de": "Das Vollkornbrot. Was kostet das?", "ru": "Цельнозерновой. Сколько он стоит?" },
+        { "who": "B", "de": "Drei Euro vierzig.", "ru": "Три евро сорок." },
+        { "who": "A", "de": "Und ich nehme noch zwei Brezeln.", "ru": "И ещё я возьму два кренделя." },
+        { "who": "B", "de": "Gern. Sonst noch etwas?", "ru": "Конечно. Что-нибудь ещё?" },
+        { "who": "A", "de": "Nein, danke. Das ist alles.", "ru": "Нет, спасибо. Это всё." },
+        { "who": "B", "de": "Das macht dann fünf Euro zwanzig.", "ru": "Итого пять евро двадцать." },
+        { "who": "A", "de": "Kann ich mit Karte zahlen?", "ru": "Можно заплатить картой?" },
+        { "who": "B", "de": "Ja, natürlich. Schönen Tag noch!", "ru": "Да, конечно. Хорошего дня!" }
+      ],
+      "gloss": {
+        "möchte": { "l": "mögen", "ru": "хотеть (вежливо)", "f": "ich möchte — я хотел бы; er möchte — он хочет" },
+        "brot": { "l": "das Brot", "ru": "хлеб" },
+        "roggenbrot": { "l": "das Roggenbrot", "ru": "ржаной хлеб" },
+        "vollkornbrot": { "l": "das Vollkornbrot", "ru": "цельнозерновой хлеб" },
+        "vierzig": { "ru": "сорок" },
+        "brezeln": { "l": "die Brezel", "ru": "крендель", "f": "Brezeln — мн. ч." },
+        "sonst": { "ru": "ещё; иначе; Sonst noch etwas? — Что-нибудь ещё?" },
+        "schönen": { "l": "schön", "ru": "хороший, красивый", "f": "Schönen Tag noch! — Хорошего дня!" }
+      },
+      "questions": [
+        { "q": "Какой хлеб покупают?", "opts": ["Цельнозерновой", "Ржаной", "Белый"] },
+        { "q": "Сколько стоит вся покупка?", "opts": ["5,20 €", "3,40 €", "2 €"] },
+        { "q": "Как платит покупатель?", "opts": ["Картой", "Наличными", "Не платит"] }
+      ]
+    },
+    {
+      "id": "dlg/a1-12-wohnung",
+      "title": "Новая квартира",
+      "titleDe": "Deine Wohnung ist schön!",
+      "emoji": "🏠",
+      "after": "a1/12-wohnung",
+      "situation": "Подруга впервые пришла к тебе в новую квартиру.",
+      "speakers": { "A": { "name": "Ich", "emoji": "🧑" }, "B": { "name": "Anna", "emoji": "👩" } },
+      "me": "A",
+      "lines": [
+        { "who": "B", "de": "Hallo! Deine Wohnung ist so schön!", "ru": "Привет! Твоя квартира такая красивая!" },
+        { "who": "A", "de": "Danke! Komm rein. Hier ist das Wohnzimmer.", "ru": "Спасибо! Заходи. Вот гостиная." },
+        { "who": "B", "de": "Das Wohnzimmer ist groß und hell. Wie viele Zimmer hast du?", "ru": "Гостиная большая и светлая. Сколько у тебя комнат?" },
+        { "who": "A", "de": "Drei: das Wohnzimmer, das Schlafzimmer und ein Arbeitszimmer.", "ru": "Три: гостиная, спальня и кабинет." },
+        { "who": "B", "de": "Und wo ist die Küche?", "ru": "А где кухня?" },
+        { "who": "A", "de": "Die Küche ist links. Sie ist klein, aber modern.", "ru": "Кухня слева. Она маленькая, но современная." },
+        { "who": "B", "de": "Oh, du hast einen Balkon! Toll!", "ru": "О, у тебя есть балкон! Здорово!" },
+        { "who": "A", "de": "Ja, am Abend sitze ich hier und trinke Tee.", "ru": "Да, вечером я сижу здесь и пью чай." },
+        { "who": "B", "de": "Ist die Miete hoch?", "ru": "А аренда дорогая?" },
+        { "who": "A", "de": "Neunhundert Euro warm. Das ist okay für Berlin.", "ru": "Девятьсот евро вместе с коммунальными. Для Берлина нормально." }
+      ],
+      "gloss": {
+        "deine": { "l": "dein", "ru": "твоя" },
+        "komm": { "l": "kommen", "ru": "приходить", "f": "Komm rein! — Заходи!" },
+        "rein": { "ru": "внутрь; Komm rein! — Заходи!" },
+        "arbeitszimmer": { "l": "das Arbeitszimmer", "ru": "кабинет" },
+        "sitze": { "l": "sitzen", "ru": "сидеть", "f": "ich sitze — я сижу" },
+        "neunhundert": { "ru": "девятьсот" }
+      },
+      "questions": [
+        { "q": "Сколько комнат в квартире?", "opts": ["Три", "Две", "Четыре"] },
+        { "q": "Какая кухня?", "opts": ["Маленькая, но современная", "Большая и старая", "Кухни нет"] },
+        { "q": "Сколько стоит аренда?", "opts": ["900 евро с коммунальными", "500 евро", "1500 евро"] }
+      ]
+    },
+    {
       "id": "dlg/a1-13-weg",
       "title": "Как пройти к вокзалу?",
       "titleDe": "Wie komme ich zum Bahnhof?",
@@ -101,6 +174,46 @@
         { "q": "Куда надо идти сначала?", "opts": ["Прямо", "Налево", "Направо"] },
         { "q": "Где находится вокзал?", "opts": ["Напротив церкви", "Рядом с церковью", "За почтой"] },
         { "q": "Сколько идти пешком?", "opts": ["Около 10 минут", "Около часа", "2 минуты"] }
+      ]
+    },
+    {
+      "id": "dlg/a1-17-geburtstag",
+      "title": "Приглашение на день рождения",
+      "titleDe": "Hast du am Samstag Zeit?",
+      "emoji": "🎂",
+      "after": "a1/17-kalender",
+      "situation": "Коллега приглашает тебя на день рождения.",
+      "speakers": { "A": { "name": "Ich", "emoji": "🧑" }, "B": { "name": "Jana", "emoji": "👩‍🦰" } },
+      "me": "A",
+      "lines": [
+        { "who": "B", "de": "Hallo! Hast du am Samstag Zeit?", "ru": "Привет! Ты свободен в субботу?" },
+        { "who": "A", "de": "Am Samstag? Ja, warum?", "ru": "В субботу? Да, а что?" },
+        { "who": "B", "de": "Ich habe Geburtstag und mache eine Party.", "ru": "У меня день рождения, и я устраиваю вечеринку." },
+        { "who": "A", "de": "Oh, toll! Herzlichen Glückwunsch! Wann beginnt die Party?", "ru": "О, здорово! Поздравляю! Когда начинается вечеринка?" },
+        { "who": "B", "de": "Um acht Uhr am Abend, bei mir zu Hause.", "ru": "В восемь вечера, у меня дома." },
+        { "who": "A", "de": "Was ist deine Adresse?", "ru": "Какой у тебя адрес?" },
+        { "who": "B", "de": "Gartenstraße zwölf. Mein Name steht an der Tür.", "ru": "Гартенштрассе, двенадцать. Моя фамилия на двери." },
+        { "who": "A", "de": "Super. Was kann ich mitbringen?", "ru": "Отлично. Что мне принести?" },
+        { "who": "B", "de": "Vielleicht einen Salat? Und gute Laune!", "ru": "Может, салат? И хорошее настроение!" },
+        { "who": "A", "de": "Gut, ich bringe einen Kartoffelsalat mit. Bis Samstag!", "ru": "Хорошо, принесу картофельный салат. До субботы!" }
+      ],
+      "gloss": {
+        "zeit": { "l": "die Zeit", "ru": "время" },
+        "herzlichen": { "l": "herzlich", "ru": "сердечный", "f": "Herzlichen Glückwunsch! — Поздравляю!" },
+        "glückwunsch": { "l": "der Glückwunsch", "ru": "поздравление", "f": "Herzlichen Glückwunsch! — Поздравляю!" },
+        "deine": { "l": "dein", "ru": "твоя" },
+        "adresse": { "l": "die Adresse", "ru": "адрес" },
+        "gartenstraße": { "ru": "Гартенштрассе (улица)" },
+        "name": { "l": "der Name", "ru": "имя; фамилия" },
+        "mitbringen": { "l": "mitbringen", "ru": "приносить с собой", "f": "ich bringe… mit — я принесу" },
+        "laune": { "l": "die Laune", "ru": "настроение", "f": "gute Laune — хорошее настроение" },
+        "bringe": { "l": "bringen", "ru": "приносить" },
+        "kartoffelsalat": { "l": "der Kartoffelsalat", "ru": "картофельный салат" }
+      },
+      "questions": [
+        { "q": "Что празднует Яна?", "opts": ["День рождения", "Новоселье", "Свадьбу"] },
+        { "q": "Во сколько начинается вечеринка?", "opts": ["В восемь вечера", "В шесть вечера", "В полдень"] },
+        { "q": "Что принесёт гость?", "opts": ["Картофельный салат", "Торт", "Вино"] }
       ]
     },
     {
@@ -139,6 +252,49 @@
         { "q": "Какой билет ты покупаешь?", "opts": ["Туда и обратно", "В одну сторону", "Проездной на месяц"] },
         { "q": "Где пересадка?", "opts": ["В Лейпциге", "В Дрездене", "Пересадки нет"] },
         { "q": "Сколько стоит билет?", "opts": ["59 €", "95 €", "15 €"] }
+      ]
+    },
+    {
+      "id": "dlg/a1-20-erster-tag",
+      "title": "Первый рабочий день",
+      "titleDe": "Der erste Arbeitstag",
+      "emoji": "💼",
+      "after": "a1/20-arbeit",
+      "situation": "Твой первый день в новом офисе. Коллега знакомится с тобой.",
+      "speakers": { "A": { "name": "Ich", "emoji": "🧑" }, "B": { "name": "Herr Wagner", "emoji": "👨‍💼" } },
+      "me": "A",
+      "lines": [
+        { "who": "B", "de": "Guten Morgen! Sind Sie der neue Kollege?", "ru": "Доброе утро! Вы новый коллега?" },
+        { "who": "A", "de": "Ja, guten Morgen! Ich heiße Iwan Petrow.", "ru": "Да, доброе утро! Меня зовут Иван Петров." },
+        { "who": "B", "de": "Freut mich! Ich bin Thomas Wagner. Ich arbeite hier in der Buchhaltung.", "ru": "Очень приятно! Я Томас Вагнер. Я работаю здесь в бухгалтерии." },
+        { "who": "A", "de": "Freut mich auch. Ich bin Programmierer.", "ru": "Мне тоже приятно. Я программист." },
+        { "who": "B", "de": "Ah, dann ist Ihr Büro oben. Ich zeige Ihnen den Weg.", "ru": "А, тогда ваш кабинет наверху. Я покажу вам дорогу." },
+        { "who": "A", "de": "Danke! Wann beginnt hier die Arbeit?", "ru": "Спасибо! Когда здесь начинается работа?" },
+        { "who": "B", "de": "Meistens um acht. Die Mittagspause ist von zwölf bis eins.", "ru": "Обычно в восемь. Обеденный перерыв с двенадцати до часу." },
+        { "who": "A", "de": "Gibt es hier eine Kantine?", "ru": "Здесь есть столовая?" },
+        { "who": "B", "de": "Ja, im Erdgeschoss. Das Essen ist gut und billig.", "ru": "Да, на первом этаже. Еда хорошая и дешёвая." },
+        { "who": "A", "de": "Super! Dann sehen wir uns in der Mittagspause.", "ru": "Отлично! Тогда увидимся в обеденный перерыв." }
+      ],
+      "gloss": {
+        "kollege": { "l": "der Kollege", "ru": "коллега" },
+        "iwan": { "ru": "Иван (имя)" },
+        "petrow": { "ru": "Петров (фамилия)" },
+        "thomas": { "ru": "Томас (имя)" },
+        "wagner": { "ru": "Вагнер (фамилия)" },
+        "arbeite": { "l": "arbeiten", "ru": "работать" },
+        "buchhaltung": { "l": "die Buchhaltung", "ru": "бухгалтерия" },
+        "ah": { "ru": "а!" },
+        "zeige": { "l": "zeigen", "ru": "показывать", "f": "ich zeige — я покажу" },
+        "meistens": { "ru": "обычно, чаще всего" },
+        "mittagspause": { "l": "die Mittagspause", "ru": "обеденный перерыв" },
+        "eins": { "ru": "один (при счёте и о времени: bis eins — до часу)" },
+        "kantine": { "l": "die Kantine", "ru": "столовая (на работе)" },
+        "erdgeschoss": { "l": "das Erdgeschoss", "ru": "первый этаж" }
+      },
+      "questions": [
+        { "q": "Кем работает Иван?", "opts": ["Программистом", "Бухгалтером", "Поваром"] },
+        { "q": "Когда обеденный перерыв?", "opts": ["С 12 до 13", "С 13 до 14", "С 11 до 12"] },
+        { "q": "Где столовая?", "opts": ["На первом этаже", "Наверху", "В соседнем здании"] }
       ]
     },
     {
@@ -213,6 +369,103 @@
         { "q": "Что ты ищешь?", "opts": ["Тёплую куртку", "Брюки", "Шарф"] },
         { "q": "Почему тебе не нравится первая куртка?", "opts": ["Цвет", "Размер", "Цена"] },
         { "q": "Какую куртку ты покупаешь?", "opts": ["Синюю", "Чёрную", "Никакую"] }
+      ]
+    },
+    {
+      "id": "dlg/a1-24-hotel",
+      "title": "В отеле",
+      "titleDe": "An der Rezeption",
+      "emoji": "🏨",
+      "after": "a1/24-reisen",
+      "situation": "Ты приехал в отель в Вене.",
+      "speakers": { "A": { "name": "Ich", "emoji": "🧑" }, "B": { "name": "Rezeptionistin", "emoji": "👩‍💼" } },
+      "me": "A",
+      "lines": [
+        { "who": "B", "de": "Grüß Gott! Willkommen im Hotel Mozart.", "ru": "Здравствуйте! Добро пожаловать в отель «Моцарт»." },
+        { "who": "A", "de": "Guten Abend! Ich habe eine Reservierung. Mein Name ist Petrowa.", "ru": "Добрый вечер! У меня бронь. Моя фамилия Петрова." },
+        { "who": "B", "de": "Einen Moment… Ja, ein Einzelzimmer für drei Nächte. Ihren Pass, bitte.", "ru": "Минутку… Да, одноместный номер на три ночи. Ваш паспорт, пожалуйста." },
+        { "who": "A", "de": "Hier, bitte. Ist das Frühstück inklusive?", "ru": "Вот, пожалуйста. Завтрак включён?" },
+        { "who": "B", "de": "Ja, das Frühstück ist von sieben bis zehn Uhr im Restaurant.", "ru": "Да, завтрак с семи до десяти в ресторане." },
+        { "who": "A", "de": "Gibt es WLAN im Zimmer?", "ru": "В номере есть вайфай?" },
+        { "who": "B", "de": "Ja, das Passwort steht auf der Karte. Hier ist Ihr Schlüssel: Zimmer zweihundertfünf.", "ru": "Да, пароль написан на карточке. Вот ваш ключ: номер двести пять." },
+        { "who": "A", "de": "Danke. Wo ist der Aufzug?", "ru": "Спасибо. Где лифт?" },
+        { "who": "B", "de": "Gleich hier rechts. Einen schönen Aufenthalt!", "ru": "Прямо здесь, справа. Приятного отдыха!" },
+        { "who": "A", "de": "Danke schön! Gute Nacht!", "ru": "Большое спасибо! Спокойной ночи!" }
+      ],
+      "gloss": {
+        "willkommen": { "ru": "добро пожаловать" },
+        "hotel": { "l": "das Hotel", "ru": "отель" },
+        "mozart": { "ru": "Моцарт" },
+        "reservierung": { "l": "die Reservierung", "ru": "бронь" },
+        "name": { "l": "der Name", "ru": "имя; фамилия" },
+        "petrowa": { "ru": "Петрова (фамилия)" },
+        "einzelzimmer": { "l": "das Einzelzimmer", "ru": "одноместный номер" },
+        "nächte": { "l": "die Nacht", "ru": "ночь", "f": "Nächte — мн. ч." },
+        "pass": { "l": "der Pass", "ru": "паспорт" },
+        "inklusive": { "ru": "включено (в цену)" },
+        "wlan": { "l": "das WLAN", "ru": "вайфай" },
+        "passwort": { "l": "das Passwort", "ru": "пароль" },
+        "schlüssel": { "l": "der Schlüssel", "ru": "ключ" },
+        "zweihundertfünf": { "ru": "двести пять" },
+        "gleich": { "ru": "сразу; прямо (gleich hier — прямо здесь)" },
+        "rechts": { "ru": "справа" },
+        "schönen": { "l": "schön", "ru": "хороший, красивый", "f": "Schönen Tag noch! — Хорошего дня!" },
+        "aufenthalt": { "l": "der Aufenthalt", "ru": "пребывание", "f": "Einen schönen Aufenthalt! — Приятного пребывания!" },
+        "nacht": { "l": "die Nacht", "ru": "ночь" }
+      },
+      "questions": [
+        { "q": "На сколько ночей забронирован номер?", "opts": ["На три ночи", "На одну ночь", "На неделю"] },
+        { "q": "Когда завтрак?", "opts": ["С 7 до 10", "С 8 до 11", "Завтрака нет"] },
+        { "q": "Где написан пароль от вайфая?", "opts": ["На карточке", "На двери", "У администратора"] }
+      ]
+    },
+    {
+      "id": "dlg/a1-26-museum",
+      "title": "В музее",
+      "titleDe": "Darf ich hier fotografieren?",
+      "emoji": "🖼️",
+      "after": "a1/26-modalverben",
+      "situation": "Ты в музее в Дрездене и спрашиваешь смотрителя.",
+      "speakers": { "A": { "name": "Ich", "emoji": "🧑" }, "B": { "name": "Aufseher", "emoji": "👨‍🦳" } },
+      "me": "A",
+      "lines": [
+        { "who": "A", "de": "Entschuldigung, darf ich hier fotografieren?", "ru": "Извините, здесь можно фотографировать?" },
+        { "who": "B", "de": "Ja, Sie dürfen fotografieren, aber ohne Blitz.", "ru": "Да, можно, но без вспышки." },
+        { "who": "A", "de": "Okay. Und kann ich meinen Rucksack mitnehmen?", "ru": "Хорошо. А можно взять с собой рюкзак?" },
+        { "who": "B", "de": "Nein, den Rucksack müssen Sie in die Garderobe bringen.", "ru": "Нет, рюкзак нужно сдать в гардероб." },
+        { "who": "A", "de": "Wo ist die Garderobe?", "ru": "Где гардероб?" },
+        { "who": "B", "de": "Unten, neben dem Eingang. Die Garderobe kostet nichts.", "ru": "Внизу, рядом со входом. Гардероб бесплатный." },
+        { "who": "A", "de": "Danke. Ich möchte auch die neue Ausstellung sehen. Muss ich extra bezahlen?", "ru": "Спасибо. Я хочу посмотреть и новую выставку. Нужно доплачивать?" },
+        { "who": "B", "de": "Nein, Ihr Ticket ist für alle Ausstellungen.", "ru": "Нет, ваш билет действует на все выставки." },
+        { "who": "A", "de": "Super! Wie lange ist das Museum heute offen?", "ru": "Отлично! До скольки сегодня открыт музей?" },
+        { "who": "B", "de": "Bis achtzehn Uhr. Sie haben noch drei Stunden.", "ru": "До восемнадцати часов. У вас ещё три часа." }
+      ],
+      "gloss": {
+        "darf": { "l": "dürfen", "ru": "мочь (иметь разрешение)", "f": "darf ich…? — можно мне…?; er darf — ему можно" },
+        "fotografieren": { "ru": "фотографировать" },
+        "dürfen": { "l": "dürfen", "ru": "мочь (иметь разрешение)", "f": "Sie dürfen — Вам можно" },
+        "blitz": { "l": "der Blitz", "ru": "вспышка; молния" },
+        "rucksack": { "l": "der Rucksack", "ru": "рюкзак" },
+        "mitnehmen": { "l": "mitnehmen", "ru": "брать с собой" },
+        "müssen": { "l": "müssen", "ru": "быть должным", "f": "Sie müssen — Вам нужно" },
+        "garderobe": { "l": "die Garderobe", "ru": "гардероб" },
+        "bringen": { "ru": "приносить, относить" },
+        "unten": { "ru": "внизу" },
+        "eingang": { "l": "der Eingang", "ru": "вход" },
+        "nichts": { "ru": "ничего" },
+        "möchte": { "l": "mögen", "ru": "хотеть (вежливо)", "f": "ich möchte — я хотел бы; er möchte — он хочет" },
+        "ausstellung": { "l": "die Ausstellung", "ru": "выставка" },
+        "extra": { "ru": "дополнительно, отдельно" },
+        "ticket": { "l": "das Ticket", "ru": "билет" },
+        "ausstellungen": { "l": "die Ausstellung", "ru": "выставка", "f": "Ausstellungen — мн. ч." },
+        "museum": { "l": "das Museum", "ru": "музей" },
+        "offen": { "ru": "открыт" },
+        "achtzehn": { "ru": "восемнадцать" }
+      },
+      "questions": [
+        { "q": "Можно ли фотографировать?", "opts": ["Да, но без вспышки", "Нет", "Да, и со вспышкой"] },
+        { "q": "Куда нужно отнести рюкзак?", "opts": ["В гардероб", "В кассу", "Оставить у входа"] },
+        { "q": "До скольки открыт музей?", "opts": ["До 18 часов", "До 20 часов", "До 16 часов"] }
       ]
     }
   ]

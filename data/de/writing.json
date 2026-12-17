@@ -169,6 +169,48 @@
       ]
     },
     {
+      "id": "write/a1-09-essen",
+      "level": "A1",
+      "after": "a1/09-essen",
+      "emoji": "🍲",
+      "title": "Моя любимая еда",
+      "task": "Напиши другу из Германии, что ты любишь есть и пить.",
+      "plan": ["Что ты ешь на завтрак", "Твоё любимое блюдо", "Что ты пьёшь", "Что ты не любишь"],
+      "phrases": [
+        {"de": "Zum Frühstück esse ich…", "ru": "На завтрак я ем…"},
+        {"de": "Mein Lieblingsessen ist…", "ru": "Моё любимое блюдо —…"},
+        {"de": "Ich trinke gern…", "ru": "Я люблю пить…"},
+        {"de": "Ich esse nicht gern…", "ru": "Я не люблю есть…"}
+      ],
+      "words": [25, 60],
+      "check": [
+        {"label": "Ем: ich esse…", "any": ["ich esse", "esse gern", "esse ich"]},
+        {"label": "Пью: ich trinke…", "any": ["ich trinke", "trinke gern", "trinke ich"]},
+        {"label": "Люблю / не люблю: gern, nicht gern", "any": ["gern", "lieblingsessen", "mag"]}
+      ]
+    },
+    {
+      "id": "write/a1-10-stadt",
+      "level": "A1",
+      "after": "a1/13-stadt",
+      "emoji": "🏙️",
+      "title": "Мой город",
+      "task": "Опиши свой город для друга по переписке из Германии.",
+      "plan": ["Где ты живёшь", "Что есть в городе", "Как ты ездишь: автобус, метро, трамвай", "Что тебе нравится в городе"],
+      "phrases": [
+        {"de": "Ich wohne in… Die Stadt ist groß.", "ru": "Я живу в… Город большой."},
+        {"de": "Es gibt einen Park, ein Museum und viele Geschäfte.", "ru": "Есть парк, музей и много магазинов."},
+        {"de": "Ich fahre mit der U-Bahn zur Arbeit.", "ru": "Я езжу на работу на метро."},
+        {"de": "Ich finde die Stadt schön, weil…", "ru": "Мне нравится город, потому что…"}
+      ],
+      "words": [30, 70],
+      "check": [
+        {"label": "Что есть: es gibt…", "any": ["es gibt", "gibt es"]},
+        {"label": "Транспорт: mit dem Bus, mit der U-Bahn…", "any": ["mit dem bus", "mit der u-bahn", "mit der strassenbahn", "mit dem auto", "mit dem fahrrad", "mit der metro", "zu fuss"]},
+        {"label": "Какой: schön, groß, alt, modern", "any": ["schon", "gross", "toll", "interessant", "klein", "alt", "modern"]}
+      ]
+    },
+    {
       "id": "write/a2-01-wochenende",
       "level": "A2",
       "after": "a2/27-wochenende",
