@@ -1408,6 +1408,415 @@
       ]
     },
     {
+      "id": "write/b2-05-ki",
+      "level": "B2",
+      "after": "b2/76-technik",
+      "emoji": "🤖",
+      "title": "Искусственный интеллект: за и против",
+      "task": "Напиши комментарий для онлайн-журнала: должен ли ИИ заменить людей в некоторых профессиях? (150–250 слов)",
+      "plan": [
+        "Где ИИ уже используется",
+        "Какие преимущества он даёт",
+        "Какие риски ты видишь",
+        "Твоё мнение и вывод"
+      ],
+      "phrases": [
+        {
+          "de": "Künstliche Intelligenz wird bereits in vielen Bereichen eingesetzt.",
+          "ru": "ИИ уже используется во многих областях."
+        },
+        {
+          "de": "Einerseits …, andererseits …",
+          "ru": "С одной стороны…, с другой стороны…"
+        },
+        {
+          "de": "Es soll sogar Programme geben, die …",
+          "ru": "Говорят, есть даже программы, которые…"
+        },
+        {
+          "de": "Meiner Ansicht nach darf man nicht vergessen, dass …",
+          "ru": "По-моему, нельзя забывать, что…"
+        }
+      ],
+      "words": [
+        150,
+        250
+      ],
+      "check": [
+        {
+          "label": "Тема: künstliche Intelligenz / KI / Technik",
+          "any": [
+            "kunstliche",
+            "ki",
+            "technik",
+            "computer",
+            "roboter",
+            "programm",
+            "programme"
+          ]
+        },
+        {
+          "label": "За и против: einerseits … andererseits",
+          "any": [
+            "einerseits",
+            "andererseits",
+            "zwar",
+            "jedoch",
+            "allerdings"
+          ]
+        },
+        {
+          "label": "Своё мнение: meiner Meinung / Ansicht nach",
+          "any": [
+            "meiner meinung nach",
+            "meiner ansicht nach",
+            "ich bin der meinung",
+            "ich halte",
+            "ich finde"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b2-06-integration",
+      "level": "B2",
+      "after": "b2/79-migration",
+      "emoji": "🌍",
+      "title": "Что помогает интеграции",
+      "task": "Напиши статью для городской газеты: что больше всего помогает людям освоиться в новой стране? (150–250 слов)",
+      "plan": [
+        "С какими трудностями сталкиваются приезжие",
+        "Роль языка",
+        "Роль работы и соседей",
+        "Что мог бы сделать город"
+      ],
+      "phrases": [
+        {
+          "de": "Viele neu angekommene Menschen stehen vor großen Herausforderungen.",
+          "ru": "Многие только что приехавшие люди сталкиваются с большими трудностями."
+        },
+        {
+          "de": "Die Sprache ist zwar wichtig, aber …",
+          "ru": "Язык, конечно, важен, но…"
+        },
+        {
+          "de": "Nicht nur die Arbeit, sondern auch die Nachbarschaft …",
+          "ru": "Не только работа, но и соседство…"
+        },
+        {
+          "de": "Die Stadt könnte zum Beispiel …",
+          "ru": "Город мог бы, например…"
+        }
+      ],
+      "words": [
+        150,
+        250
+      ],
+      "check": [
+        {
+          "label": "Тема: Integration, Sprache, Arbeit",
+          "any": [
+            "integration",
+            "sprache",
+            "arbeit",
+            "heimat",
+            "ausland",
+            "migranten",
+            "neu"
+          ]
+        },
+        {
+          "label": "Двойные союзы: zwar … aber / nicht nur … sondern auch",
+          "any": [
+            "zwar",
+            "nicht nur",
+            "sondern auch",
+            "sowohl",
+            "weder"
+          ]
+        },
+        {
+          "label": "Расширенное определение / причастие: die … lebenden …",
+          "any": [
+            "lebenden",
+            "angekommenen",
+            "angekommene",
+            "arbeitenden",
+            "gelernte",
+            "gesprochene"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b2-07-tiere",
+      "level": "B2",
+      "after": "b2/88-tierschutz",
+      "emoji": "🐾",
+      "title": "Питомец — это ответственность",
+      "task": "Напиши письмо подруге, которая хочет завести собаку, хотя много работает. Дай ей совет (150–250 слов).",
+      "plan": [
+        "Отреагируй на её новость",
+        "Что нужно учесть (время, деньги, отпуск)",
+        "Расскажи о знакомых, чьи питомцы…",
+        "Твой совет"
+      ],
+      "phrases": [
+        {
+          "de": "Liebe Anna, ich habe mich sehr über deine Nachricht gefreut.",
+          "ru": "Дорогая Анна, я очень обрадовался твоему сообщению."
+        },
+        {
+          "de": "Hast du schon überlegt, wer sich um den Hund kümmert, wenn …?",
+          "ru": "Ты уже подумала, кто будет заботиться о собаке, если…?"
+        },
+        {
+          "de": "Ich kenne eine Familie, deren Hund …",
+          "ru": "Я знаю семью, чья собака…"
+        },
+        {
+          "de": "An deiner Stelle würde ich …",
+          "ru": "На твоём месте я бы…"
+        }
+      ],
+      "words": [
+        150,
+        250
+      ],
+      "check": [
+        {
+          "label": "Обращение: Liebe … / Lieber …",
+          "any": [
+            "liebe",
+            "lieber",
+            "hallo"
+          ]
+        },
+        {
+          "label": "dessen / deren",
+          "any": [
+            "dessen",
+            "deren"
+          ]
+        },
+        {
+          "label": "Совет: an deiner Stelle / ich würde",
+          "any": [
+            "an deiner stelle",
+            "ich wurde",
+            "du solltest",
+            "ich rate",
+            "wie ware es"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b2-08-energie",
+      "level": "B2",
+      "after": "b2/91-energie-klima",
+      "emoji": "⚡",
+      "title": "Как экономить энергию",
+      "task": "Напиши пост для форума жильцов дома: как можно экономить энергию без больших затрат? (150–250 слов)",
+      "plan": [
+        "Почему это важно сейчас",
+        "Советы для квартиры",
+        "Что можно сделать всем домом",
+        "Призыв к соседям"
+      ],
+      "phrases": [
+        {
+          "de": "Statt die Heizung höher zu drehen, sollte man …",
+          "ru": "Вместо того чтобы прибавлять отопление, стоит…"
+        },
+        {
+          "de": "Ohne viel Geld auszugeben, kann man …",
+          "ru": "Не тратя много денег, можно…"
+        },
+        {
+          "de": "Es lohnt sich, …",
+          "ru": "Стоит…"
+        },
+        {
+          "de": "Lasst uns gemeinsam …",
+          "ru": "Давайте вместе…"
+        }
+      ],
+      "words": [
+        150,
+        250
+      ],
+      "check": [
+        {
+          "label": "Тема: Energie, Heizung, Strom",
+          "any": [
+            "energie",
+            "heizung",
+            "strom",
+            "heizen",
+            "licht",
+            "sparen"
+          ]
+        },
+        {
+          "label": "ohne … zu / statt … zu",
+          "any": [
+            "ohne",
+            "statt",
+            "anstatt"
+          ]
+        },
+        {
+          "label": "Совет: man sollte / es lohnt sich",
+          "any": [
+            "sollte",
+            "sollten",
+            "es lohnt sich",
+            "lohnt sich",
+            "empfehle",
+            "am besten"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b2-09-europa",
+      "level": "B2",
+      "after": "b2/94-europa",
+      "emoji": "🇪🇺",
+      "title": "Учёба в другой стране",
+      "task": "Друг спрашивает, стоит ли ему ехать учиться за границу. Перескажи, что тебе говорили другие, и дай совет (150–250 слов).",
+      "plan": [
+        "Что ты сам думаешь об учёбе за границей",
+        "Что тебе рассказывали другие (косвенная речь)",
+        "Какие вопросы ему стоит выяснить",
+        "Твой совет"
+      ],
+      "phrases": [
+        {
+          "de": "Meine Freundin sagte, das Semester sei das beste ihres Lebens gewesen.",
+          "ru": "Моя подруга сказала, что тот семестр был лучшим в её жизни."
+        },
+        {
+          "de": "Mein Professor meinte, ich solle mich früh bewerben.",
+          "ru": "Мой профессор сказал, чтобы я подавал заявку пораньше."
+        },
+        {
+          "de": "Frag am besten, ob deine Prüfungen anerkannt werden.",
+          "ru": "Лучше спроси, признают ли твои экзамены."
+        },
+        {
+          "de": "Insgesamt kann ich dir nur raten, …",
+          "ru": "В целом могу только посоветовать тебе…"
+        }
+      ],
+      "words": [
+        150,
+        250
+      ],
+      "check": [
+        {
+          "label": "Косвенная речь: sei, habe, solle…",
+          "any": [
+            "sei",
+            "habe",
+            "solle",
+            "konne",
+            "musse",
+            "ware",
+            "hatte"
+          ]
+        },
+        {
+          "label": "Косвенный вопрос: ob …",
+          "any": [
+            "ob"
+          ]
+        },
+        {
+          "label": "Тема: Ausland, Studium, Semester",
+          "any": [
+            "ausland",
+            "studium",
+            "semester",
+            "erasmus",
+            "universitat",
+            "studieren"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "write/b2-10-ernaehrung",
+      "level": "B2",
+      "after": "b2/97-ernaehrung",
+      "emoji": "🥦",
+      "title": "Еда и экология",
+      "task": "Напиши письмо в редакцию журнала в ответ на статью «Мясо надо запретить». Согласен ли ты? (150–250 слов)",
+      "plan": [
+        "На какую статью ты отвечаешь",
+        "С чем ты согласен",
+        "С чем не согласен",
+        "Твоё предложение"
+      ],
+      "phrases": [
+        {
+          "de": "Mit großem Interesse habe ich Ihren Artikel gelesen.",
+          "ru": "С большим интересом я прочитал вашу статью."
+        },
+        {
+          "de": "Viele junge Leute essen heute weniger Fleisch.",
+          "ru": "Многие молодые люди сегодня едят меньше мяса."
+        },
+        {
+          "de": "Ein Verbot halte ich allerdings für übertrieben.",
+          "ru": "Запрет, однако, я считаю чрезмерным."
+        },
+        {
+          "de": "Sinnvoller wäre es, …",
+          "ru": "Разумнее было бы…"
+        }
+      ],
+      "words": [
+        150,
+        250
+      ],
+      "check": [
+        {
+          "label": "Ссылка на статью: Ihr Artikel",
+          "any": [
+            "artikel",
+            "ihren artikel",
+            "ihrem artikel",
+            "beitrag"
+          ]
+        },
+        {
+          "label": "Тема: Fleisch, Ernährung, Klima",
+          "any": [
+            "fleisch",
+            "ernahrung",
+            "klima",
+            "umwelt",
+            "vegetarisch",
+            "vegan",
+            "lebensmittel"
+          ]
+        },
+        {
+          "label": "Позиция: halte … für / bin (nicht) einverstanden",
+          "any": [
+            "halte",
+            "einverstanden",
+            "stimme",
+            "meiner meinung",
+            "meiner ansicht",
+            "ich finde"
+          ]
+        }
+      ]
+    },
+    {
       "id": "write/c1-01-kommentar",
       "level": "C1",
       "after": "c1/100-presse",

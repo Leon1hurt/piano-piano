@@ -2,6 +2,1124 @@
  "level": "B2",
  "texts": [
   {
+   "id": "text/b2-05-roboter",
+   "title": "Робот в доме престарелых",
+   "titleDe": "Ein Roboter im Pflegeheim",
+   "emoji": "🤖",
+   "after": "b2/76-technik",
+   "paragraphs": [
+    [
+     {
+      "de": "In einem Pflegeheim in Hamburg arbeitet seit einem Jahr ein ungewöhnlicher Kollege: der Roboter Pepe.",
+      "ru": "В одном доме престарелых в Гамбурге уже год работает необычный сотрудник — робот Пепе."
+     },
+     {
+      "de": "Er soll den Pflegekräften Arbeit abnehmen, indem er Getränke verteilt und mit den Bewohnern Gedächtnisspiele macht.",
+      "ru": "Он должен облегчить работу персоналу: разносит напитки и играет с жильцами в игры на память."
+     }
+    ],
+    [
+     {
+      "de": "Anfangs waren viele skeptisch, denn ein Roboter könne doch keinen Menschen ersetzen.",
+      "ru": "Поначалу многие отнеслись скептически: ведь робот, мол, не может заменить человека."
+     },
+     {
+      "de": "Die Leiterin des Heims betont jedoch, dass Pepe niemandem den Arbeitsplatz wegnehmen soll.",
+      "ru": "Однако руководитель дома подчёркивает, что Пепе не должен никого лишать рабочего места."
+     }
+    ],
+    [
+     {
+      "de": "Die Bewohner scheinen ihn tatsächlich zu mögen.",
+      "ru": "Жильцам он, похоже, действительно нравится."
+     },
+     {
+      "de": "Eine neunzigjährige Dame soll ihm sogar jeden Morgen Witze erzählen, obwohl er sie nicht versteht.",
+      "ru": "Одна девяностолетняя дама якобы даже каждое утро рассказывает ему анекдоты, хотя он их не понимает."
+     }
+    ],
+    [
+     {
+      "de": "Kritiker warnen allerdings, dass Pflege vor allem menschliche Nähe braucht.",
+      "ru": "Критики, однако, предупреждают, что уходу прежде всего нужна человеческая близость."
+     },
+     {
+      "de": "Der Roboter mag praktisch sein, eine echte Beziehung kann er aber nicht ersetzen.",
+      "ru": "Робот может быть практичным, но настоящих отношений он не заменит."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Что делает робот Пепе?",
+     "opts": [
+      "Разносит напитки и играет в игры на память",
+      "Готовит еду",
+      "Раздаёт лекарства"
+     ]
+    },
+    {
+     "q": "Что подчёркивает руководитель?",
+     "opts": [
+      "Пепе не должен отнимать ни у кого работу",
+      "Робот заменит персонал",
+      "Робот слишком дорогой"
+     ]
+    },
+    {
+     "q": "Что говорят критики?",
+     "opts": [
+      "Уходу нужна человеческая близость",
+      "Робот слишком медленный",
+      "Жильцы боятся робота"
+     ]
+    }
+   ],
+   "gloss": {
+    "pflegeheim": {
+     "l": "das Pflegeheim",
+     "ru": "дом престарелых"
+    },
+    "ungewöhnlicher": {
+     "l": "ungewöhnlich",
+     "ru": "необычный",
+     "f": "ein ungewöhnlicher Kollege — необычный сотрудник"
+    },
+    "kollege": {
+     "l": "der Kollege",
+     "ru": "коллега"
+    },
+    "roboter": {
+     "l": "der Roboter",
+     "ru": "робот"
+    },
+    "pepe": {
+     "ru": "Пепе (имя робота)"
+    },
+    "pflegekräften": {
+     "l": "die Pflegekraft",
+     "ru": "сотрудник по уходу",
+     "f": "den Pflegekräften — персоналу"
+    },
+    "abnehmen": {
+     "l": "abnehmen",
+     "ru": "снимать; брать на себя (Arbeit abnehmen — облегчить работу)"
+    },
+    "indem": {
+     "ru": "тем, что; посредством того, что"
+    },
+    "getränke": {
+     "l": "das Getränk",
+     "ru": "напиток",
+     "f": "Getränke — мн. ч."
+    },
+    "verteilt": {
+     "l": "verteilen",
+     "ru": "раздавать",
+     "f": "verteilt — разносит"
+    },
+    "bewohnern": {
+     "l": "der Bewohner",
+     "ru": "житель",
+     "f": "mit den Bewohnern — с жильцами"
+    },
+    "gedächtnisspiele": {
+     "l": "das Gedächtnisspiel",
+     "ru": "игра на память",
+     "f": "мн. ч."
+    },
+    "anfangs": {
+     "ru": "поначалу"
+    },
+    "skeptisch": {
+     "ru": "скептический"
+    },
+    "könne": {
+     "l": "können",
+     "ru": "мочь",
+     "f": "Konjunktiv I: könne — (мол) может"
+    },
+    "ersetzen": {
+     "ru": "заменять"
+    },
+    "leiterin": {
+     "l": "die Leiterin",
+     "ru": "руководительница"
+    },
+    "des": {
+     "l": "der",
+     "ru": "артикль Genitiv"
+    },
+    "heims": {
+     "l": "das Heim",
+     "ru": "дом (учреждение)",
+     "f": "des Heims — дома (Genitiv)"
+    },
+    "betont": {
+     "l": "betonen",
+     "ru": "подчёркивать",
+     "f": "betont — подчёркивает"
+    },
+    "jedoch": {
+     "ru": "однако"
+    },
+    "niemandem": {
+     "l": "niemand",
+     "ru": "никто",
+     "f": "niemandem — никому"
+    },
+    "arbeitsplatz": {
+     "l": "der Arbeitsplatz",
+     "ru": "рабочее место"
+    },
+    "wegnehmen": {
+     "l": "wegnehmen",
+     "ru": "отнимать"
+    },
+    "bewohner": {
+     "l": "der Bewohner",
+     "ru": "житель",
+     "f": "мн. ч."
+    },
+    "scheinen": {
+     "l": "scheinen",
+     "ru": "казаться",
+     "f": "sie scheinen — кажется, что они"
+    },
+    "ihn": {
+     "ru": "его (вин. п., м. р.)"
+    },
+    "tatsächlich": {
+     "ru": "действительно"
+    },
+    "mögen": {
+     "l": "mögen",
+     "ru": "нравиться; может быть",
+     "f": "Er mag praktisch sein — может, он и практичен"
+    },
+    "neunzigjährige": {
+     "ru": "девяностолетняя"
+    },
+    "dame": {
+     "l": "die Dame",
+     "ru": "дама"
+    },
+    "witze": {
+     "l": "der Witz",
+     "ru": "анекдот, шутка",
+     "f": "Witze — мн. ч."
+    },
+    "obwohl": {
+     "ru": "хотя"
+    },
+    "versteht": {
+     "l": "verstehen",
+     "ru": "понимать",
+     "f": "versteht — понимает"
+    },
+    "kritiker": {
+     "l": "der Kritiker",
+     "ru": "критик",
+     "f": "мн. ч. тоже Kritiker"
+    },
+    "warnen": {
+     "ru": "предупреждать"
+    },
+    "allerdings": {
+     "ru": "однако"
+    },
+    "pflege": {
+     "l": "die Pflege",
+     "ru": "уход"
+    },
+    "allem": {
+     "l": "alles",
+     "ru": "всё",
+     "f": "vor allem — особенно"
+    },
+    "menschliche": {
+     "l": "menschlich",
+     "ru": "человеческий",
+     "f": "menschliche Nähe — человеческая близость"
+    },
+    "nähe": {
+     "l": "die Nähe",
+     "ru": "близость"
+    },
+    "braucht": {
+     "l": "brauchen",
+     "ru": "нуждаться",
+     "f": "man braucht — нужно"
+    },
+    "praktisch": {
+     "ru": "практичный"
+    },
+    "echte": {
+     "l": "echt",
+     "ru": "настоящий"
+    },
+    "beziehung": {
+     "l": "die Beziehung",
+     "ru": "отношения"
+    }
+   }
+  },
+  {
+   "id": "text/b2-06-landarzt",
+   "title": "Где врачи?",
+   "titleDe": "Landärzte gesucht",
+   "emoji": "🩺",
+   "after": "b2/77-gesundheitssystem",
+   "paragraphs": [
+    [
+     {
+      "de": "Aufgrund des Ärztemangels müssen Patienten in vielen ländlichen Regionen Deutschlands lange auf einen Termin warten.",
+      "ru": "Из-за нехватки врачей пациентам во многих сельских регионах Германии приходится долго ждать приёма."
+     },
+     {
+      "de": "Während in Großstädten fast an jeder Ecke eine Praxis zu finden ist, gibt es auf dem Land oft im Umkreis von zwanzig Kilometern keinen Hausarzt.",
+      "ru": "В то время как в больших городах практика есть почти на каждом углу, в деревне в радиусе двадцати километров часто нет ни одного терапевта."
+     }
+    ],
+    [
+     {
+      "de": "Trotz guter Verdienstmöglichkeiten wollen nur wenige junge Mediziner aufs Land ziehen.",
+      "ru": "Несмотря на хороший заработок, лишь немногие молодые медики хотят переезжать в деревню."
+     },
+     {
+      "de": "Als Gründe nennen sie die hohe Arbeitsbelastung und das fehlende kulturelle Angebot.",
+      "ru": "В качестве причин они называют высокую нагрузку и отсутствие культурной жизни."
+     }
+    ],
+    [
+     {
+      "de": "Einige Gemeinden versuchen deshalb, Ärzte mit besonderen Angeboten anzulocken.",
+      "ru": "Поэтому некоторые общины пытаются привлечь врачей особыми предложениями."
+     },
+     {
+      "de": "Sie stellen kostenlose Praxisräume zur Verfügung oder helfen bei der Suche nach einem Kindergartenplatz.",
+      "ru": "Они бесплатно предоставляют помещения для практики или помогают найти место в детском саду."
+     }
+    ],
+    [
+     {
+      "de": "Eine weitere Lösung ist die Telemedizin.",
+      "ru": "Ещё одно решение — телемедицина."
+     },
+     {
+      "de": "Innerhalb weniger Minuten kann man per Video mit einem Arzt sprechen, was vor allem älteren Patienten lange Fahrten erspart.",
+      "ru": "За несколько минут можно поговорить с врачом по видео, что избавляет от долгих поездок прежде всего пожилых пациентов."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "В чём проблема в сельских регионах?",
+     "opts": [
+      "Не хватает врачей",
+      "Слишком дорогие лекарства",
+      "Нет больниц в городах"
+     ]
+    },
+    {
+     "q": "Почему молодые врачи не едут в деревню?",
+     "opts": [
+      "Высокая нагрузка и нет культурной жизни",
+      "Там плохо платят",
+      "Там нет пациентов"
+     ]
+    },
+    {
+     "q": "Чем помогает телемедицина?",
+     "opts": [
+      "Избавляет от долгих поездок",
+      "Заменяет больницы",
+      "Делает лечение бесплатным"
+     ]
+    }
+   ],
+   "gloss": {
+    "aufgrund": {
+     "ru": "из-за (+ Genitiv)"
+    },
+    "des": {
+     "l": "der",
+     "ru": "артикль Genitiv"
+    },
+    "ärztemangels": {
+     "l": "der Ärztemangel",
+     "ru": "нехватка врачей",
+     "f": "des Ärztemangels — нехватки врачей (Genitiv)"
+    },
+    "müssen": {
+     "l": "müssen",
+     "ru": "быть должным",
+     "f": "Sie müssen — Вам нужно"
+    },
+    "patienten": {
+     "l": "der Patient",
+     "ru": "пациент",
+     "f": "Patienten — пациентам (мн. ч.)"
+    },
+    "ländlichen": {
+     "l": "ländlich",
+     "ru": "сельский",
+     "f": "in ländlichen Regionen — в сельских регионах"
+    },
+    "regionen": {
+     "l": "die Region",
+     "ru": "регион",
+     "f": "Regionen — мн. ч."
+    },
+    "deutschlands": {
+     "l": "Deutschland",
+     "ru": "Германия",
+     "f": "Deutschlands — Германии (Genitiv)"
+    },
+    "während": {
+     "l": "während",
+     "ru": "во время",
+     "f": "+ Genitiv"
+    },
+    "großstädten": {
+     "l": "die Großstadt",
+     "ru": "большой город",
+     "f": "in Großstädten — в больших городах"
+    },
+    "fast": {
+     "ru": "почти"
+    },
+    "jeder": {
+     "ru": "каждый"
+    },
+    "ecke": {
+     "l": "die Ecke",
+     "ru": "угол"
+    },
+    "praxis": {
+     "l": "die Praxis",
+     "ru": "врачебная практика"
+    },
+    "umkreis": {
+     "l": "der Umkreis",
+     "ru": "округа, радиус",
+     "f": "im Umkreis von — в радиусе"
+    },
+    "kilometern": {
+     "l": "der Kilometer",
+     "ru": "километр",
+     "f": "nach dreißig Kilometern — после тридцати километров"
+    },
+    "hausarzt": {
+     "l": "der Hausarzt",
+     "ru": "терапевт, семейный врач"
+    },
+    "trotz": {
+     "l": "trotz",
+     "ru": "несмотря на",
+     "f": "+ Genitiv"
+    },
+    "guter": {
+     "l": "gut",
+     "ru": "хороший",
+     "f": "ein guter Kompromiss — хороший компромисс"
+    },
+    "verdienstmöglichkeiten": {
+     "l": "die Verdienstmöglichkeit",
+     "ru": "возможность заработка",
+     "f": "мн. ч."
+    },
+    "wollen": {
+     "ru": "хотеть"
+    },
+    "wenige": {
+     "l": "wenig",
+     "ru": "немногие"
+    },
+    "junge": {
+     "l": "jung",
+     "ru": "молодой",
+     "f": "junge Leute — молодёжь"
+    },
+    "mediziner": {
+     "l": "der Mediziner",
+     "ru": "медик",
+     "f": "мн. ч. тоже Mediziner"
+    },
+    "ziehen": {
+     "ru": "переезжать; тянуть"
+    },
+    "gründe": {
+     "l": "der Grund",
+     "ru": "причина",
+     "f": "Gründe — мн. ч."
+    },
+    "nennen": {
+     "ru": "называть"
+    },
+    "hohe": {
+     "l": "hoch",
+     "ru": "высокий",
+     "f": "die hohe Arbeitsbelastung — высокая нагрузка"
+    },
+    "arbeitsbelastung": {
+     "l": "die Arbeitsbelastung",
+     "ru": "рабочая нагрузка"
+    },
+    "fehlende": {
+     "l": "fehlen",
+     "ru": "отсутствовать",
+     "f": "das fehlende Angebot — отсутствие предложения"
+    },
+    "kulturelle": {
+     "l": "kulturell",
+     "ru": "культурный",
+     "f": "das kulturelle Angebot — культурная жизнь"
+    },
+    "angebot": {
+     "l": "das Angebot",
+     "ru": "предложение; выбор (услуг)"
+    },
+    "einige": {
+     "l": "einig-",
+     "ru": "некоторые"
+    },
+    "gemeinden": {
+     "l": "die Gemeinde",
+     "ru": "община",
+     "f": "мн. ч."
+    },
+    "versuchen": {
+     "ru": "пытаться"
+    },
+    "deshalb": {
+     "ru": "поэтому"
+    },
+    "ärzte": {
+     "l": "der Arzt",
+     "ru": "врач",
+     "f": "Ärzte — мн. ч."
+    },
+    "besonderen": {
+     "l": "besonder-",
+     "ru": "особый",
+     "f": "mit besonderen Angeboten — особыми предложениями"
+    },
+    "angeboten": {
+     "l": "anbieten",
+     "ru": "предлагать",
+     "f": "werden angeboten — предлагаются"
+    },
+    "anzulocken": {
+     "l": "anlocken",
+     "ru": "привлекать, заманивать",
+     "f": "… anzulocken — привлечь"
+    },
+    "stellen": {
+     "ru": "ставить"
+    },
+    "kostenlose": {
+     "l": "kostenlos",
+     "ru": "бесплатный",
+     "f": "kostenlose Praxisräume — бесплатные помещения"
+    },
+    "praxisräume": {
+     "l": "die Praxisräume",
+     "ru": "помещения для практики (мн. ч.)"
+    },
+    "verfügung": {
+     "l": "die Verfügung",
+     "ru": "распоряжение",
+     "f": "zur Verfügung stellen — предоставлять"
+    },
+    "kindergartenplatz": {
+     "l": "der Kindergartenplatz",
+     "ru": "место в детском саду"
+    },
+    "weitere": {
+     "l": "weiter-",
+     "ru": "ещё, дальнейший",
+     "f": "eine weitere Lösung — ещё одно решение"
+    },
+    "lösung": {
+     "l": "die Lösung",
+     "ru": "решение"
+    },
+    "telemedizin": {
+     "l": "die Telemedizin",
+     "ru": "телемедицина"
+    },
+    "weniger": {
+     "l": "wenig",
+     "ru": "меньше"
+    },
+    "per": {
+     "ru": "по, через (per Video — по видео)"
+    },
+    "video": {
+     "l": "das Video",
+     "ru": "видео"
+    },
+    "arzt": {
+     "l": "der Arzt",
+     "ru": "врач"
+    },
+    "allem": {
+     "l": "alles",
+     "ru": "всё",
+     "f": "vor allem — особенно"
+    },
+    "älteren": {
+     "l": "alt",
+     "ru": "старый",
+     "f": "älteren Patienten — пожилым пациентам"
+    },
+    "fahrten": {
+     "l": "die Fahrt",
+     "ru": "поездка",
+     "f": "Fahrten — мн. ч."
+    },
+    "erspart": {
+     "l": "ersparen",
+     "ru": "избавлять (от чего-то)",
+     "f": "erspart — избавляет"
+    }
+   }
+  },
+  {
+   "id": "text/b2-07-baeckerei",
+   "title": "Пекарня Хасана",
+   "titleDe": "Hassans Bäckerei",
+   "emoji": "🥐",
+   "after": "b2/79-migration",
+   "paragraphs": [
+    [
+     {
+      "de": "Vor acht Jahren kam Hassan als Flüchtling aus Syrien nach Deutschland, ohne ein Wort Deutsch zu sprechen.",
+      "ru": "Восемь лет назад Хасан приехал в Германию беженцем из Сирии, не зная ни слова по-немецки."
+     },
+     {
+      "de": "Heute betreibt er im Zentrum von Kassel eine von vielen Kunden geschätzte Bäckerei.",
+      "ru": "Сегодня он держит в центре Касселя пекарню, которую ценят многие покупатели."
+     }
+    ],
+    [
+     {
+      "de": "Der Weg dorthin war alles andere als einfach.",
+      "ru": "Путь к этому был каким угодно, только не простым."
+     },
+     {
+      "de": "Neben dem Sprachkurs machte er eine Ausbildung bei einem schon seit Jahrzehnten in der Stadt arbeitenden Bäckermeister.",
+      "ru": "Параллельно с языковыми курсами он учился ремеслу у пекаря, который уже десятки лет работал в городе."
+     }
+    ],
+    [
+     {
+      "de": "Als der Meister in Rente ging, übernahm Hassan den Laden.",
+      "ru": "Когда мастер ушёл на пенсию, Хасан взял лавку на себя."
+     },
+     {
+      "de": "Neben deutschem Vollkornbrot verkauft er heute auch die in seiner Heimat beliebten Sesamkringel.",
+      "ru": "Кроме немецкого цельнозернового хлеба он теперь продаёт и популярные у него на родине кунжутные бублики."
+     }
+    ],
+    [
+     {
+      "de": "Die von ihm ausgebildeten Lehrlinge kommen aus fünf verschiedenen Ländern.",
+      "ru": "Ученики, которых он обучил, приехали из пяти разных стран."
+     },
+     {
+      "de": "„Integration funktioniert über Arbeit und Brot“, sagt Hassan und lacht.",
+      "ru": "«Интеграция идёт через работу и хлеб», — говорит Хасан и смеётся."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Откуда приехал Хасан?",
+     "opts": [
+      "Из Сирии",
+      "Из Турции",
+      "Из Ирана"
+     ]
+    },
+    {
+     "q": "Как он стал владельцем пекарни?",
+     "opts": [
+      "Взял её, когда мастер ушёл на пенсию",
+      "Купил её на кредит",
+      "Получил в наследство"
+     ]
+    },
+    {
+     "q": "Что особенного в его пекарне?",
+     "opts": [
+      "Немецкий хлеб и кунжутные бублики",
+      "Только торты",
+      "Она работает ночью"
+     ]
+    }
+   ],
+   "gloss": {
+    "jahren": {
+     "l": "das Jahr",
+     "ru": "год",
+     "f": "vor drei Jahren — три года назад"
+    },
+    "kam": {
+     "l": "kommen",
+     "ru": "приходить, приезжать",
+     "f": "Präteritum: приехал"
+    },
+    "hassan": {
+     "ru": "Хасан (имя)"
+    },
+    "flüchtling": {
+     "l": "der Flüchtling",
+     "ru": "беженец"
+    },
+    "syrien": {
+     "ru": "Сирия"
+    },
+    "wort": {
+     "l": "das Wort",
+     "ru": "слово"
+    },
+    "betreibt": {
+     "l": "betreiben",
+     "ru": "вести (дело), держать",
+     "f": "betreibt eine Bäckerei — держит пекарню"
+    },
+    "zentrum": {
+     "l": "das Zentrum",
+     "ru": "центр"
+    },
+    "kassel": {
+     "ru": "Кассель (город)"
+    },
+    "kunden": {
+     "l": "der Kunde",
+     "ru": "клиент, покупатель",
+     "f": "мн. ч."
+    },
+    "geschätzte": {
+     "l": "schätzen",
+     "ru": "ценить",
+     "f": "eine von vielen geschätzte — ценимая многими"
+    },
+    "bäckerei": {
+     "l": "die Bäckerei",
+     "ru": "пекарня"
+    },
+    "dorthin": {
+     "ru": "туда"
+    },
+    "andere": {
+     "l": "ander-",
+     "ru": "другой"
+    },
+    "einfach": {
+     "ru": "просто"
+    },
+    "sprachkurs": {
+     "l": "der Sprachkurs",
+     "ru": "языковой курс"
+    },
+    "machte": {
+     "l": "machen",
+     "ru": "делать",
+     "f": "eine Ausbildung machen — учиться профессии"
+    },
+    "ausbildung": {
+     "l": "die Ausbildung",
+     "ru": "профессиональное обучение"
+    },
+    "jahrzehnten": {
+     "l": "das Jahrzehnt",
+     "ru": "десятилетие",
+     "f": "seit Jahrzehnten — десятки лет"
+    },
+    "arbeitenden": {
+     "l": "arbeiten",
+     "ru": "работать",
+     "f": "in der Stadt arbeitenden — работающему в городе"
+    },
+    "bäckermeister": {
+     "l": "der Bäckermeister",
+     "ru": "пекарь-мастер"
+    },
+    "meister": {
+     "l": "der Meister",
+     "ru": "мастер"
+    },
+    "ging": {
+     "l": "gehen",
+     "ru": "идти",
+     "f": "das ging schneller — это прошло быстрее"
+    },
+    "übernahm": {
+     "l": "übernehmen",
+     "ru": "брать на себя",
+     "f": "Präteritum: взял на себя"
+    },
+    "laden": {
+     "l": "der Laden",
+     "ru": "лавка, магазин"
+    },
+    "deutschem": {
+     "l": "deutsch",
+     "ru": "немецкий",
+     "f": "neben deutschem Brot — кроме немецкого хлеба"
+    },
+    "vollkornbrot": {
+     "l": "das Vollkornbrot",
+     "ru": "цельнозерновой хлеб"
+    },
+    "verkauft": {
+     "l": "verkaufen",
+     "ru": "продавать",
+     "f": "verkauft — продаёт"
+    },
+    "seiner": {
+     "l": "sein",
+     "ru": "его",
+     "f": "Dativ ж. р.: mit seiner Familie"
+    },
+    "heimat": {
+     "l": "die Heimat",
+     "ru": "родина"
+    },
+    "beliebten": {
+     "l": "beliebt",
+     "ru": "популярный",
+     "f": "die beliebten — популярные"
+    },
+    "sesamkringel": {
+     "l": "der Sesamkringel",
+     "ru": "кунжутный бублик",
+     "f": "мн. ч. тоже Sesamkringel"
+    },
+    "ausgebildeten": {
+     "l": "ausbilden",
+     "ru": "обучать (профессии)",
+     "f": "die von ihm ausgebildeten — обученные им"
+    },
+    "lehrlinge": {
+     "l": "der Lehrling",
+     "ru": "ученик (в ремесле)",
+     "f": "Lehrlinge — мн. ч."
+    },
+    "verschiedenen": {
+     "l": "verschieden",
+     "ru": "разный",
+     "f": "aus verschiedenen Ländern — из разных стран"
+    },
+    "ländern": {
+     "l": "das Land",
+     "ru": "страна",
+     "f": "aus fünf Ländern — из пяти стран"
+    },
+    "integration": {
+     "l": "die Integration",
+     "ru": "интеграция"
+    },
+    "funktioniert": {
+     "l": "funktionieren",
+     "ru": "работать, действовать",
+     "f": "funktioniert — работает"
+    },
+    "brot": {
+     "l": "das Brot",
+     "ru": "хлеб"
+    },
+    "lacht": {
+     "l": "lachen",
+     "ru": "смеяться",
+     "f": "смеётся"
+    }
+   }
+  },
+  {
+   "id": "text/b2-08-reparatur",
+   "title": "Ремонт вместо покупки",
+   "titleDe": "Reparieren statt wegwerfen",
+   "emoji": "🔧",
+   "after": "b2/82-wirtschaft",
+   "paragraphs": [
+    [
+     {
+      "de": "Jeden ersten Samstag im Monat verwandelt sich ein Gemeindezentrum in Leipzig in eine Werkstatt: Es ist Repair-Café.",
+      "ru": "Каждую первую субботу месяца общественный центр в Лейпциге превращается в мастерскую — это «ремонт-кафе»."
+     },
+     {
+      "de": "Wer einen kaputten Toaster, eine Lampe oder ein Fahrrad mitbringt, bekommt kostenlos Hilfe von ehrenamtlichen Technikern.",
+      "ru": "Тот, кто приносит сломанный тостер, лампу или велосипед, бесплатно получает помощь от мастеров-волонтёров."
+     }
+    ],
+    [
+     {
+      "de": "Falls ein Gerät nicht mehr zu retten ist, erklären die Helfer wenigstens, woran es lag.",
+      "ru": "Если прибор уже не спасти, помощники хотя бы объясняют, в чём была причина."
+     },
+     {
+      "de": "Meistens gelingt die Reparatur aber, sofern Ersatzteile zu bekommen sind.",
+      "ru": "Но чаще всего ремонт удаётся, если только можно достать запчасти."
+     }
+    ],
+    [
+     {
+      "de": "Die Initiative richtet sich gegen die sogenannte Wegwerfgesellschaft.",
+      "ru": "Инициатива направлена против так называемого общества одноразового потребления."
+     },
+     {
+      "de": "Viele Geräte werden heute so gebaut, dass man sie kaum reparieren kann, es sei denn, man hat Spezialwerkzeug.",
+      "ru": "Многие приборы сегодня делают так, что их почти невозможно починить, разве что у тебя есть специальный инструмент."
+     }
+    ],
+    [
+     {
+      "de": "Inzwischen hat auch die Politik reagiert: In der EU soll ein „Recht auf Reparatur“ gelten.",
+      "ru": "Тем временем отреагировала и политика: в ЕС должно действовать «право на ремонт»."
+     },
+     {
+      "de": "Hersteller müssen dann Ersatzteile über viele Jahre anbieten, falls Kunden das verlangen.",
+      "ru": "Тогда производители будут обязаны много лет предлагать запчасти, если клиенты этого потребуют."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Что такое «ремонт-кафе»?",
+     "opts": [
+      "Мастерская, где бесплатно помогают чинить вещи",
+      "Кафе с дешёвой едой",
+      "Магазин подержанной техники"
+     ]
+    },
+    {
+     "q": "Когда ремонт обычно удаётся?",
+     "opts": [
+      "Если можно достать запчасти",
+      "Только с новыми приборами",
+      "Никогда"
+     ]
+    },
+    {
+     "q": "Что означает «право на ремонт»?",
+     "opts": [
+      "Производители должны долго предлагать запчасти",
+      "Ремонт будет бесплатным",
+      "Нельзя выбрасывать технику"
+     ]
+    }
+   ],
+   "gloss": {
+    "verwandelt": {
+     "l": "sich verwandeln",
+     "ru": "превращаться",
+     "f": "verwandelt sich — превращается"
+    },
+    "gemeindezentrum": {
+     "l": "das Gemeindezentrum",
+     "ru": "общественный центр"
+    },
+    "werkstatt": {
+     "l": "die Werkstatt",
+     "ru": "мастерская"
+    },
+    "repair": {
+     "ru": "repair (англ.): Repair-Café — ремонт-кафе"
+    },
+    "wer": {
+     "ru": "кто"
+    },
+    "kaputten": {
+     "l": "kaputt",
+     "ru": "сломанный",
+     "f": "einen kaputten Toaster — сломанный тостер"
+    },
+    "toaster": {
+     "l": "der Toaster",
+     "ru": "тостер"
+    },
+    "lampe": {
+     "l": "die Lampe",
+     "ru": "лампа"
+    },
+    "mitbringt": {
+     "l": "mitbringen",
+     "ru": "приносить с собой",
+     "f": "wer mitbringt — кто приносит"
+    },
+    "bekommt": {
+     "l": "bekommen",
+     "ru": "получать",
+     "f": "получает"
+    },
+    "kostenlos": {
+     "ru": "бесплатный"
+    },
+    "hilfe": {
+     "l": "die Hilfe",
+     "ru": "помощь"
+    },
+    "ehrenamtlichen": {
+     "l": "ehrenamtlich",
+     "ru": "добровольный",
+     "f": "von ehrenamtlichen Technikern — от мастеров-волонтёров"
+    },
+    "technikern": {
+     "l": "der Techniker",
+     "ru": "техник, мастер",
+     "f": "von Technikern — от мастеров"
+    },
+    "falls": {
+     "ru": "если, в случае если"
+    },
+    "gerät": {
+     "l": "das Gerät",
+     "ru": "прибор, устройство"
+    },
+    "mehr": {
+     "ru": "больше"
+    },
+    "retten": {
+     "ru": "спасать"
+    },
+    "erklären": {
+     "ru": "объяснять"
+    },
+    "helfer": {
+     "l": "der Helfer",
+     "ru": "помощник",
+     "f": "мн. ч. тоже Helfer"
+    },
+    "wenigstens": {
+     "ru": "по крайней мере"
+    },
+    "woran": {
+     "ru": "о чём (woran denken — думать о чём)"
+    },
+    "lag": {
+     "l": "liegen",
+     "ru": "лежать",
+     "f": "woran es lag — в чём была причина"
+    },
+    "meistens": {
+     "ru": "обычно, чаще всего"
+    },
+    "gelingt": {
+     "l": "gelingen",
+     "ru": "удаваться",
+     "f": "gelingt — удаётся"
+    },
+    "reparatur": {
+     "l": "die Reparatur",
+     "ru": "ремонт"
+    },
+    "sofern": {
+     "ru": "если только, при условии что"
+    },
+    "ersatzteile": {
+     "l": "das Ersatzteil",
+     "ru": "запчасть",
+     "f": "Ersatzteile — мн. ч."
+    },
+    "initiative": {
+     "l": "die Initiative",
+     "ru": "инициатива"
+    },
+    "richtet": {
+     "l": "sich richten gegen",
+     "ru": "быть направленным против",
+     "f": "richtet sich gegen — направлена против"
+    },
+    "gegen": {
+     "ru": "против; около (о времени)"
+    },
+    "sogenannte": {
+     "ru": "так называемый"
+    },
+    "wegwerfgesellschaft": {
+     "l": "die Wegwerfgesellschaft",
+     "ru": "общество одноразового потребления"
+    },
+    "geräte": {
+     "l": "das Gerät",
+     "ru": "прибор, устройство",
+     "f": "Geräte — мн. ч."
+    },
+    "werden": {
+     "ru": "становиться"
+    },
+    "gebaut": {
+     "l": "bauen",
+     "ru": "строить",
+     "f": "ist gebaut worden — был построен"
+    },
+    "kaum": {
+     "ru": "едва, почти не"
+    },
+    "reparieren": {
+     "ru": "ремонтировать, чинить"
+    },
+    "sei": {
+     "l": "sein",
+     "ru": "быть",
+     "f": "Konjunktiv I: er sei froh — (он говорит, что) рад"
+    },
+    "spezialwerkzeug": {
+     "l": "das Spezialwerkzeug",
+     "ru": "специальный инструмент"
+    },
+    "inzwischen": {
+     "ru": "тем временем, теперь уже"
+    },
+    "politik": {
+     "l": "die Politik",
+     "ru": "политика"
+    },
+    "reagiert": {
+     "l": "reagieren",
+     "ru": "реагировать",
+     "f": "hat reagiert — отреагировала"
+    },
+    "eu": {
+     "l": "die EU",
+     "ru": "ЕС (Евросоюз)"
+    },
+    "recht": {
+     "ru": "правота",
+     "f": "recht haben — быть правым"
+    },
+    "gelten": {
+     "ru": "действовать (о законе)"
+    },
+    "hersteller": {
+     "l": "der Hersteller",
+     "ru": "производитель",
+     "f": "мн. ч. тоже Hersteller"
+    },
+    "müssen": {
+     "l": "müssen",
+     "ru": "быть должным",
+     "f": "Sie müssen — Вам нужно"
+    },
+    "anbieten": {
+     "l": "anbieten",
+     "ru": "предлагать"
+    },
+    "kunden": {
+     "l": "der Kunde",
+     "ru": "клиент, покупатель",
+     "f": "мн. ч."
+    },
+    "verlangen": {
+     "ru": "требовать"
+    }
+   }
+  },
+  {
    "id": "text/b2-01-seedorf",
    "title": "Деревня и миллион гостей",
    "titleDe": "Ein Dorf und eine Million Gäste",
@@ -282,6 +1400,214 @@
     },
     "niemand": {
      "ru": "никто"
+    }
+   }
+  },
+  {
+   "id": "text/b2-03-patchwork",
+   "title": "Большая сложная семья",
+   "titleDe": "Meine Patchworkfamilie",
+   "emoji": "👨‍👩‍👧‍👦",
+   "after": "b2/85-familie-heute",
+   "paragraphs": [
+    [
+     {
+      "de": "Lena ist vierzehn und hat, wie sie selbst sagt, «eine ziemlich komplizierte Familie».",
+      "ru": "Лене четырнадцать, и у неё, как она сама говорит, «довольно сложная семья»."
+     },
+     {
+      "de": "Ihre Eltern haben sich getrennt, als sie sechs war, und seitdem wohnt sie eine Woche bei der Mutter und eine Woche beim Vater.",
+      "ru": "Её родители расстались, когда ей было шесть, и с тех пор она живёт неделю у мамы и неделю у папы."
+     }
+    ],
+    [
+     {
+      "de": "Der Vater hat wieder geheiratet, und seine neue Frau Anna hatte schon zwei Söhne.",
+      "ru": "Папа снова женился, и у его новой жены Анны уже было двое сыновей."
+     },
+     {
+      "de": "«Am Anfang war ich halt auf alle sauer, vor allem auf Anna», gibt Lena zu.",
+      "ru": "«Сначала я, ну, злилась на всех, особенно на Анну», — признаётся Лена."
+     }
+    ],
+    [
+     {
+      "de": "Mit der Zeit hat sie verstanden, dass Anna ihr die Mutter nicht ersetzen wollte.",
+      "ru": "Со временем она поняла, что Анна не хотела заменить ей маму."
+     },
+     {
+      "de": "Heute sind ihre Stiefbrüder ihre besten Freunde, und zusammen kommen sie auch ohne Eltern gut zurecht.",
+      "ru": "Сегодня сводные братья — её лучшие друзья, и вместе они хорошо справляются даже без родителей."
+     }
+    ],
+    [
+     {
+      "de": "Geburtstage und Weihnachten zu organisieren ist allerdings eine echte Herausforderung.",
+      "ru": "Правда, устроить дни рождения и Рождество — настоящее испытание."
+     },
+     {
+      "de": "«Aber je mehr wir sind, desto mehr Geschenke bekomme ich!», sagt Lena und lacht.",
+      "ru": "«Зато чем нас больше, тем больше подарков я получаю!» — смеётся Лена."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Как живёт Лена после развода родителей?",
+     "opts": [
+      "Неделю у мамы, неделю у папы",
+      "Только у папы",
+      "У бабушки"
+     ]
+    },
+    {
+     "q": "На кого Лена сначала злилась больше всего?",
+     "opts": [
+      "На Анну",
+      "На сводных братьев",
+      "На маму"
+     ]
+    },
+    {
+     "q": "Кем стали для неё сводные братья?",
+     "opts": [
+      "Лучшими друзьями",
+      "Соперниками",
+      "Чужими людьми"
+     ]
+    },
+    {
+     "q": "Что трудно организовать в такой семье?",
+     "opts": [
+      "Дни рождения и Рождество",
+      "Отпуск на море",
+      "Дорогу в школу"
+     ]
+    }
+   ],
+   "gloss": {
+    "lena": {
+     "ru": "Лена (имя)"
+    },
+    "ziemlich": {
+     "ru": "довольно"
+    },
+    "komplizierte": {
+     "l": "kompliziert",
+     "ru": "сложный"
+    },
+    "getrennt": {
+     "ru": "раздельно"
+    },
+    "seitdem": {
+     "ru": "с тех пор"
+    },
+    "beim": {
+     "ru": "при, у, на",
+     "f": "bei + dem"
+    },
+    "geheiratet": {
+     "l": "heiraten",
+     "ru": "жениться, выйти замуж",
+     "f": "hat geheiratet — женился"
+    },
+    "anna": {
+     "ru": "Анна (имя)"
+    },
+    "söhne": {
+     "l": "der Sohn",
+     "ru": "сын",
+     "f": "мн. ч."
+    },
+    "halt": {
+     "l": "halt",
+     "ru": "ну, уж (частица)",
+     "f": "так уж было"
+    },
+    "sauer": {
+     "ru": "кислый"
+    },
+    "allem": {
+     "l": "alles",
+     "ru": "всё",
+     "f": "vor allem — особенно"
+    },
+    "zeit": {
+     "l": "die Zeit",
+     "ru": "время"
+    },
+    "verstanden": {
+     "l": "verstehen",
+     "ru": "понять",
+     "f": "hat verstanden — поняла"
+    },
+    "ersetzen": {
+     "ru": "заменять"
+    },
+    "wollte": {
+     "l": "wollen",
+     "ru": "хотеть",
+     "f": "Präteritum: хотела"
+    },
+    "stiefbrüder": {
+     "l": "der Stiefbruder",
+     "ru": "сводный брат",
+     "f": "мн. ч."
+    },
+    "besten": {
+     "l": "gut → best-",
+     "ru": "лучший"
+    },
+    "zurecht": {
+     "l": "zurechtkommen",
+     "ru": "справляться",
+     "f": "kommen gut zurecht — хорошо справляются"
+    },
+    "geburtstage": {
+     "l": "der Geburtstag",
+     "ru": "день рождения",
+     "f": "мн. ч."
+    },
+    "weihnachten": {
+     "ru": "Рождество"
+    },
+    "organisieren": {
+     "ru": "организовать"
+    },
+    "allerdings": {
+     "ru": "однако"
+    },
+    "echte": {
+     "l": "echt",
+     "ru": "настоящий"
+    },
+    "herausforderung": {
+     "l": "die Herausforderung",
+     "ru": "испытание, вызов"
+    },
+    "je": {
+     "ru": "когда-либо; чем (je … desto)"
+    },
+    "mehr": {
+     "ru": "больше"
+    },
+    "desto": {
+     "ru": "тем (je … desto — чем … тем)"
+    },
+    "geschenke": {
+     "l": "das Geschenk",
+     "ru": "подарок",
+     "f": "мн. ч."
+    },
+    "bekomme": {
+     "l": "bekommen",
+     "ru": "получать",
+     "f": "получаю"
+    },
+    "lacht": {
+     "l": "lachen",
+     "ru": "смеяться",
+     "f": "смеётся"
     }
    }
   },
@@ -571,210 +1897,1184 @@
    }
   },
   {
-   "id": "text/b2-03-patchwork",
-   "title": "Большая сложная семья",
-   "titleDe": "Meine Patchworkfamilie",
-   "emoji": "👨‍👩‍👧‍👦",
-   "after": "b2/85-familie-heute",
+   "id": "text/b2-09-tierheim",
+   "title": "Собака, чей хозяин уехал",
+   "titleDe": "Der Hund, dessen Besitzer verschwand",
+   "emoji": "🐕",
+   "after": "b2/88-tierschutz",
    "paragraphs": [
     [
      {
-      "de": "Lena ist vierzehn und hat, wie sie selbst sagt, «eine ziemlich komplizierte Familie».",
-      "ru": "Лене четырнадцать, и у неё, как она сама говорит, «довольно сложная семья»."
+      "de": "Jedes Jahr im Sommer erleben die deutschen Tierheime dasselbe: Hunde und Katzen, deren Besitzer in den Urlaub fahren, werden einfach ausgesetzt.",
+      "ru": "Каждое лето немецкие приюты для животных переживают одно и то же: собак и кошек, чьи хозяева уезжают в отпуск, просто выбрасывают на улицу."
      },
      {
-      "de": "Ihre Eltern haben sich getrennt, als sie sechs war, und seitdem wohnt sie eine Woche bei der Mutter und eine Woche beim Vater.",
-      "ru": "Её родители расстались, когда ей было шесть, и с тех пор она живёт неделю у мамы и неделю у папы."
+      "de": "Auch Bruno, ein älterer Schäferhund, dessen Besitzer nie gefunden wurde, wurde an einer Autobahnraststätte angebunden.",
+      "ru": "Вот и Бруно, немолодую овчарку, чей хозяин так и не нашёлся, привязали на стоянке у автобана."
      }
     ],
     [
      {
-      "de": "Der Vater hat wieder geheiratet, und seine neue Frau Anna hatte schon zwei Söhne.",
-      "ru": "Папа снова женился, и у его новой жены Анны уже было двое сыновей."
+      "de": "Die Mitarbeiterinnen des Tierheims, deren Arbeit größtenteils durch Spenden finanziert wird, kümmerten sich monatelang um ihn.",
+      "ru": "Сотрудницы приюта, чья работа в основном оплачивается пожертвованиями, месяцами о нём заботились."
      },
      {
-      "de": "«Am Anfang war ich halt auf alle sauer, vor allem auf Anna», gibt Lena zu.",
-      "ru": "«Сначала я, ну, злилась на всех, особенно на Анну», — признаётся Лена."
+      "de": "Bruno war anfangs ängstlich und ließ niemanden an sich heran.",
+      "ru": "Поначалу Бруно был пугливым и никого к себе не подпускал."
      }
     ],
     [
      {
-      "de": "Mit der Zeit hat sie verstanden, dass Anna ihr die Mutter nicht ersetzen wollte.",
-      "ru": "Со временем она поняла, что Анна не хотела заменить ей маму."
+      "de": "Dann meldete sich eine Familie, deren alter Hund kurz zuvor gestorben war.",
+      "ru": "Потом объявилась семья, у которой незадолго до этого умерла старая собака."
      },
      {
-      "de": "Heute sind ihre Stiefbrüder ihre besten Freunde, und zusammen kommen sie auch ohne Eltern gut zurecht.",
-      "ru": "Сегодня сводные братья — её лучшие друзья, и вместе они хорошо справляются даже без родителей."
+      "de": "Nach mehreren Besuchen fasste Bruno Vertrauen und durfte schließlich mit nach Hause.",
+      "ru": "После нескольких визитов Бруно начал доверять людям и в конце концов уехал с ними домой."
      }
     ],
     [
      {
-      "de": "Geburtstage und Weihnachten zu organisieren ist allerdings eine echte Herausforderung.",
-      "ru": "Правда, устроить дни рождения и Рождество — настоящее испытание."
+      "de": "Tierschützer fordern seit Langem strengere Strafen für das Aussetzen von Tieren.",
+      "ru": "Защитники животных давно требуют более строгих наказаний за то, что животных бросают."
      },
      {
-      "de": "«Aber je mehr wir sind, desto mehr Geschenke bekomme ich!», sagt Lena und lacht.",
-      "ru": "«Зато чем нас больше, тем больше подарков я получаю!» — смеётся Лена."
+      "de": "Außerdem raten sie, sich vor dem Kauf eines Haustiers gut zu überlegen, ob man wirklich jahrelang Verantwortung übernehmen kann.",
+      "ru": "Кроме того, они советуют перед покупкой питомца хорошенько подумать, сможешь ли ты действительно много лет нести за него ответственность."
      }
     ]
    ],
    "questions": [
     {
-     "q": "Как живёт Лена после развода родителей?",
+     "q": "Что происходит каждое лето?",
      "opts": [
-      "Неделю у мамы, неделю у папы",
-      "Только у папы",
-      "У бабушки"
+      "Животных бросают перед отпуском",
+      "Приюты закрываются",
+      "Собаки болеют"
      ]
     },
     {
-     "q": "На кого Лена сначала злилась больше всего?",
+     "q": "Как финансируется приют?",
      "opts": [
-      "На Анну",
-      "На сводных братьев",
-      "На маму"
+      "В основном за счёт пожертвований",
+      "Государством",
+      "Владельцами собак"
      ]
     },
     {
-     "q": "Кем стали для неё сводные братья?",
+     "q": "Кто взял Бруно?",
      "opts": [
-      "Лучшими друзьями",
-      "Соперниками",
-      "Чужими людьми"
-     ]
-    },
-    {
-     "q": "Что трудно организовать в такой семье?",
-     "opts": [
-      "Дни рождения и Рождество",
-      "Отпуск на море",
-      "Дорогу в школу"
+      "Семья, у которой умерла собака",
+      "Сотрудница приюта",
+      "Его старый хозяин"
      ]
     }
    ],
    "gloss": {
-    "lena": {
-     "ru": "Лена (имя)"
+    "jedes": {
+     "l": "jeder",
+     "ru": "каждый",
+     "f": "ср. р.: jedes Jahr — каждый год"
     },
-    "ziemlich": {
-     "ru": "довольно"
+    "sommer": {
+     "l": "der Sommer",
+     "ru": "лето"
     },
-    "komplizierte": {
-     "l": "kompliziert",
-     "ru": "сложный"
+    "erleben": {
+     "ru": "переживать"
     },
-    "getrennt": {
-     "ru": "раздельно"
+    "deutschen": {
+     "l": "deutsch",
+     "ru": "немецкий",
+     "f": "die deutschen Tierheime — немецкие приюты"
     },
-    "seitdem": {
-     "ru": "с тех пор"
+    "tierheime": {
+     "l": "das Tierheim",
+     "ru": "приют для животных",
+     "f": "Tierheime — мн. ч."
     },
-    "beim": {
-     "ru": "при, у, на",
-     "f": "bei + dem"
+    "dasselbe": {
+     "ru": "то же самое"
     },
-    "geheiratet": {
-     "l": "heiraten",
-     "ru": "жениться, выйти замуж",
-     "f": "hat geheiratet — женился"
+    "hunde": {
+     "l": "der Hund",
+     "ru": "собака",
+     "f": "Hunde — мн. ч."
     },
-    "anna": {
-     "ru": "Анна (имя)"
+    "katzen": {
+     "l": "die Katze",
+     "ru": "кошка",
+     "f": "Katzen — мн. ч."
     },
-    "söhne": {
-     "l": "der Sohn",
-     "ru": "сын",
+    "deren": {
+     "ru": "чей, чья (ж. р. и мн. ч.)"
+    },
+    "besitzer": {
+     "l": "der Besitzer",
+     "ru": "владелец, хозяин"
+    },
+    "werden": {
+     "ru": "становиться"
+    },
+    "einfach": {
+     "ru": "просто"
+    },
+    "ausgesetzt": {
+     "l": "aussetzen",
+     "ru": "бросать (животное)",
+     "f": "werden ausgesetzt — их бросают"
+    },
+    "bruno": {
+     "ru": "Бруно (кличка)"
+    },
+    "älterer": {
+     "l": "alt",
+     "ru": "старый",
+     "f": "ein älterer Nachbar — пожилой сосед"
+    },
+    "schäferhund": {
+     "l": "der Schäferhund",
+     "ru": "овчарка"
+    },
+    "dessen": {
+     "ru": "чей, чьего (м. и ср. р.)"
+    },
+    "wurde": {
+     "l": "werden",
+     "ru": "становиться; (пассив) был …-н",
+     "f": "wurde gesprochen — говорили; wurde gefunden — нашли"
+    },
+    "autobahnraststätte": {
+     "l": "die Autobahnraststätte",
+     "ru": "стоянка с кафе у автобана"
+    },
+    "angebunden": {
+     "l": "anbinden",
+     "ru": "привязывать",
+     "f": "wurde angebunden — был привязан"
+    },
+    "mitarbeiterinnen": {
+     "l": "die Mitarbeiterin",
+     "ru": "сотрудница",
+     "f": "Mitarbeiterinnen — мн. ч."
+    },
+    "des": {
+     "l": "der",
+     "ru": "артикль Genitiv"
+    },
+    "tierheims": {
+     "l": "das Tierheim",
+     "ru": "приют для животных",
+     "f": "des Tierheims — приюта (Genitiv)"
+    },
+    "größtenteils": {
+     "ru": "в основном"
+    },
+    "spenden": {
+     "l": "die Spende",
+     "ru": "пожертвование",
+     "f": "durch Spenden — пожертвованиями"
+    },
+    "finanziert": {
+     "l": "finanzieren",
+     "ru": "финансировать",
+     "f": "wird finanziert — финансируется"
+    },
+    "wird": {
+     "l": "werden",
+     "ru": "становиться; (пассив, будущее время)",
+     "f": "wird restauriert — реставрируется; wird bekannt — станет известным"
+    },
+    "kümmerten": {
+     "l": "sich kümmern um",
+     "ru": "заботиться",
+     "f": "Präteritum: заботились"
+    },
+    "monatelang": {
+     "ru": "месяцами"
+    },
+    "ihn": {
+     "ru": "его (вин. п., м. р.)"
+    },
+    "anfangs": {
+     "ru": "поначалу"
+    },
+    "ängstlich": {
+     "ru": "пугливый, боязливый"
+    },
+    "ließ": {
+     "l": "lassen",
+     "ru": "позволять; велеть (сделать)",
+     "f": "ließ patentieren — запатентовала"
+    },
+    "niemanden": {
+     "l": "niemand",
+     "ru": "никого"
+    },
+    "heran": {
+     "ru": "к; an sich heranlassen — подпускать к себе"
+    },
+    "meldete": {
+     "l": "sich melden",
+     "ru": "объявиться, откликнуться",
+     "f": "Präteritum: объявилась"
+    },
+    "alter": {
+     "l": "alt",
+     "ru": "старый",
+     "f": "ihr alter Hund — их старая собака"
+    },
+    "kurz": {
+     "ru": "коротко; ненадолго (kurz Zeit — минутка)"
+    },
+    "zuvor": {
+     "ru": "до этого; kurz zuvor — незадолго до этого"
+    },
+    "gestorben": {
+     "l": "sterben",
+     "ru": "умирать",
+     "f": "war gestorben — умерла"
+    },
+    "mehreren": {
+     "l": "mehrere",
+     "ru": "несколько",
+     "f": "Dativ"
+    },
+    "fasste": {
+     "l": "fassen",
+     "ru": "хватать",
+     "f": "Vertrauen fassen — начать доверять"
+    },
+    "vertrauen": {
+     "l": "das Vertrauen",
+     "ru": "доверие"
+    },
+    "durfte": {
+     "l": "dürfen",
+     "ru": "мочь (иметь разрешение)",
+     "f": "durfte — смог, ему позволили"
+    },
+    "schließlich": {
+     "ru": "в конце концов"
+    },
+    "tierschützer": {
+     "l": "der Tierschützer",
+     "ru": "защитник животных",
+     "f": "мн. ч. тоже Tierschützer"
+    },
+    "fordern": {
+     "ru": "требовать"
+    },
+    "langem": {
+     "ru": "seit Langem — давно"
+    },
+    "strengere": {
+     "l": "streng",
+     "ru": "строгий",
+     "f": "strengere — более строгие"
+    },
+    "strafen": {
+     "l": "die Strafe",
+     "ru": "наказание",
+     "f": "Strafen — мн. ч."
+    },
+    "aussetzen": {
+     "l": "aussetzen",
+     "ru": "бросать (животное)",
+     "f": "das Aussetzen — то, что бросают"
+    },
+    "tieren": {
+     "l": "das Tier",
+     "ru": "животное",
+     "f": "von Tieren — животных"
+    },
+    "außerdem": {
+     "ru": "кроме того"
+    },
+    "raten": {
+     "l": "raten",
+     "ru": "советовать",
+     "f": "Was raten Sie mir? — Что вы мне посоветуете?"
+    },
+    "kauf": {
+     "l": "der Kauf",
+     "ru": "покупка"
+    },
+    "eines": {
+     "l": "ein",
+     "ru": "один",
+     "f": "eines Haustiers — питомца (Genitiv)"
+    },
+    "haustiers": {
+     "l": "das Haustier",
+     "ru": "домашнее животное",
+     "f": "eines Haustiers — питомца (Genitiv)"
+    },
+    "überlegen": {
+     "l": "sich überlegen",
+     "ru": "обдумывать"
+    },
+    "ob": {
+     "ru": "ли (ob … — ли …)"
+    },
+    "wirklich": {
+     "ru": "действительно, правда"
+    },
+    "jahrelang": {
+     "ru": "годами"
+    },
+    "verantwortung": {
+     "l": "die Verantwortung",
+     "ru": "ответственность"
+    },
+    "übernehmen": {
+     "ru": "брать на себя"
+    }
+   }
+  },
+  {
+   "id": "text/b2-10-platt",
+   "title": "Говоришь на платтдойч?",
+   "titleDe": "Snackst du Platt?",
+   "emoji": "🗣️",
+   "after": "b2/90-sprachen-dialekte",
+   "paragraphs": [
+    [
+     {
+      "de": "In Norddeutschland scheint eine fast vergessene Sprache gerade ein Comeback zu erleben: das Plattdeutsche.",
+      "ru": "На севере Германии почти забытый язык, похоже, переживает возвращение — нижненемецкий."
+     },
+     {
+      "de": "Früher wurde es auf dem Land überall gesprochen, doch viele Eltern hielten es für altmodisch und brachten es ihren Kindern nicht bei.",
+      "ru": "Раньше на нём говорили по всей сельской местности, но многие родители считали его старомодным и не учили ему детей."
+     }
+    ],
+    [
+     {
+      "de": "Heute bieten Schulen in Hamburg und Schleswig-Holstein wieder Unterricht auf Plattdeutsch an.",
+      "ru": "Сегодня школы в Гамбурге и Шлезвиг-Гольштейне снова предлагают уроки на нижненемецком."
+     },
+     {
+      "de": "Die Schüler scheinen Spaß daran zu haben, Wörter zu lernen, die ihre Großeltern noch täglich benutzten.",
+      "ru": "Ученикам, похоже, нравится учить слова, которыми их бабушки и дедушки ещё пользовались каждый день."
+     }
+    ],
+    [
+     {
+      "de": "Ein Lehrer erzählt, er sei froh, den Dialekt als Kind von seiner Oma gelernt zu haben.",
+      "ru": "Один учитель рассказывает, что рад, что выучил диалект в детстве у бабушки."
+     },
+     {
+      "de": "Ohne diese Kenntnisse hätte er den Kurs nie anbieten können.",
+      "ru": "Без этих знаний он никогда не смог бы предложить этот курс."
+     }
+    ],
+    [
+     {
+      "de": "Sprachwissenschaftler betonen, dass Plattdeutsch kein falsches Hochdeutsch ist, sondern eine eigene Sprache mit eigener Grammatik.",
+      "ru": "Лингвисты подчёркивают, что нижненемецкий — не испорченный литературный немецкий, а отдельный язык со своей грамматикой."
+     },
+     {
+      "de": "Wer es einmal gehört hat, versteht schnell, warum „Moin“ hier zu jeder Tageszeit gesagt wird.",
+      "ru": "Кто хоть раз его слышал, быстро понимает, почему «Мойн» здесь говорят в любое время суток."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Почему родители перестали учить детей нижненемецкому?",
+     "opts": [
+      "Считали его старомодным",
+      "Он был запрещён",
+      "Его никто не понимал"
+     ]
+    },
+    {
+     "q": "Чему рад учитель?",
+     "opts": [
+      "Что выучил диалект в детстве у бабушки",
+      "Что сдал экзамен",
+      "Что переехал в Гамбург"
+     ]
+    },
+    {
+     "q": "Что подчёркивают лингвисты?",
+     "opts": [
+      "Это отдельный язык со своей грамматикой",
+      "Это ошибки в немецком",
+      "Этот язык скоро исчезнет"
+     ]
+    }
+   ],
+   "gloss": {
+    "norddeutschland": {
+     "l": "das Norddeutschland",
+     "ru": "Северная Германия"
+    },
+    "scheint": {
+     "l": "scheinen",
+     "ru": "казаться",
+     "f": "scheint … zu sein — кажется"
+    },
+    "fast": {
+     "ru": "почти"
+    },
+    "vergessene": {
+     "l": "vergessen",
+     "ru": "забывать",
+     "f": "eine fast vergessene — почти забытый"
+    },
+    "sprache": {
+     "l": "die Sprache",
+     "ru": "язык"
+    },
+    "gerade": {
+     "ru": "только что"
+    },
+    "comeback": {
+     "l": "das Comeback",
+     "ru": "возвращение"
+    },
+    "erleben": {
+     "ru": "переживать"
+    },
+    "plattdeutsche": {
+     "l": "das Plattdeutsche",
+     "ru": "нижненемецкий язык"
+    },
+    "früher": {
+     "ru": "раньше"
+    },
+    "wurde": {
+     "l": "werden",
+     "ru": "становиться; (пассив) был …-н",
+     "f": "wurde gesprochen — говорили; wurde gefunden — нашли"
+    },
+    "überall": {
+     "ru": "везде"
+    },
+    "gesprochen": {
+     "l": "sprechen",
+     "ru": "говорить",
+     "f": "haben gesprochen — говорили"
+    },
+    "hielten": {
+     "l": "halten",
+     "ru": "считать",
+     "f": "für … halten — считать чем-то; Präteritum"
+    },
+    "altmodisch": {
+     "ru": "старомодный"
+    },
+    "brachten": {
+     "l": "beibringen",
+     "ru": "учить (кого-то чему-то)",
+     "f": "brachten … bei — учили"
+    },
+    "kindern": {
+     "l": "das Kind",
+     "ru": "ребёнок",
+     "f": "mit Kindern — с детьми"
+    },
+    "bieten": {
+     "l": "anbieten",
+     "ru": "предлагать",
+     "f": "bieten … an — предлагают"
+    },
+    "schulen": {
+     "l": "die Schule",
+     "ru": "школа",
      "f": "мн. ч."
     },
-    "halt": {
-     "l": "halt",
-     "ru": "ну, уж (частица)",
-     "f": "так уж было"
+    "schleswig": {
+     "ru": "Шлезвиг (Schleswig-Holstein — земля на севере Германии)"
     },
-    "sauer": {
-     "ru": "кислый"
+    "holstein": {
+     "ru": "Гольштейн (Schleswig-Holstein — земля на севере Германии)"
+    },
+    "unterricht": {
+     "l": "der Unterricht",
+     "ru": "урок, занятия"
+    },
+    "plattdeutsch": {
+     "l": "das Plattdeutsch",
+     "ru": "нижненемецкий язык"
+    },
+    "schüler": {
+     "l": "der Schüler",
+     "ru": "школьник, ученик"
+    },
+    "scheinen": {
+     "l": "scheinen",
+     "ru": "казаться",
+     "f": "sie scheinen — кажется, что они"
+    },
+    "daran": {
+     "ru": "в этом; Spaß daran haben — получать от этого удовольствие"
+    },
+    "wörter": {
+     "l": "das Wort",
+     "ru": "слово",
+     "f": "мн. ч."
+    },
+    "lernen": {
+     "ru": "учить(ся)"
+    },
+    "großeltern": {
+     "l": "die Großeltern",
+     "ru": "бабушка и дедушка (мн. ч.)"
+    },
+    "benutzten": {
+     "l": "benutzen",
+     "ru": "пользоваться",
+     "f": "Präteritum: пользовались"
+    },
+    "lehrer": {
+     "l": "der Lehrer",
+     "ru": "учитель"
+    },
+    "sei": {
+     "l": "sein",
+     "ru": "быть",
+     "f": "Konjunktiv I: er sei froh — (он говорит, что) рад"
+    },
+    "froh": {
+     "ru": "рад"
+    },
+    "kind": {
+     "l": "das Kind",
+     "ru": "ребёнок",
+     "f": "als Kind — в детстве"
+    },
+    "seiner": {
+     "l": "sein",
+     "ru": "его",
+     "f": "Dativ ж. р.: mit seiner Familie"
+    },
+    "gelernt": {
+     "l": "lernen",
+     "ru": "учить, выучить",
+     "f": "hatte gelernt — выучила (раньше)"
+    },
+    "diese": {
+     "l": "dieser",
+     "ru": "этот, эти"
+    },
+    "kenntnisse": {
+     "l": "die Kenntnisse",
+     "ru": "знания (мн. ч.)"
+    },
+    "anbieten": {
+     "l": "anbieten",
+     "ru": "предлагать"
+    },
+    "sprachwissenschaftler": {
+     "l": "der Sprachwissenschaftler",
+     "ru": "лингвист",
+     "f": "мн. ч. тоже Sprachwissenschaftler"
+    },
+    "betonen": {
+     "ru": "подчёркивать"
+    },
+    "falsches": {
+     "l": "falsch",
+     "ru": "неправильный",
+     "f": "kein falsches Hochdeutsch — не испорченный немецкий"
+    },
+    "hochdeutsch": {
+     "l": "das Hochdeutsch",
+     "ru": "литературный немецкий"
+    },
+    "eigene": {
+     "l": "eigen",
+     "ru": "собственный",
+     "f": "eine eigene Sprache — отдельный язык"
+    },
+    "eigener": {
+     "l": "eigen",
+     "ru": "собственный",
+     "f": "mit eigener Grammatik — со своей грамматикой"
+    },
+    "grammatik": {
+     "l": "die Grammatik",
+     "ru": "грамматика"
+    },
+    "wer": {
+     "ru": "кто"
+    },
+    "einmal": {
+     "ru": "однажды; один раз",
+     "f": "noch einmal — ещё раз; schon einmal — уже когда-нибудь"
+    },
+    "gehört": {
+     "l": "hören",
+     "ru": "слышать",
+     "f": "habe gehört — услышал"
+    },
+    "versteht": {
+     "l": "verstehen",
+     "ru": "понимать",
+     "f": "versteht — понимает"
+    },
+    "moin": {
+     "ru": "мойн (приветствие на севере Германии)"
+    },
+    "jeder": {
+     "ru": "каждый"
+    },
+    "tageszeit": {
+     "l": "die Tageszeit",
+     "ru": "время суток"
+    },
+    "wird": {
+     "l": "werden",
+     "ru": "становиться; (пассив, будущее время)",
+     "f": "wird restauriert — реставрируется; wird bekannt — станет известным"
+    }
+   }
+  },
+  {
+   "id": "text/b2-11-mond",
+   "title": "Как измерить расстояние до Луны",
+   "titleDe": "Wie weit ist der Mond?",
+   "emoji": "🌕",
+   "after": "b2/95-weltraum",
+   "paragraphs": [
+    [
+     {
+      "de": "Wie weit der Mond von der Erde entfernt ist, weiß man heute auf wenige Zentimeter genau.",
+      "ru": "Как далеко Луна от Земли, сегодня известно с точностью до нескольких сантиметров."
+     },
+     {
+      "de": "Möglich wurde das dadurch, dass Astronauten der Apollo-Missionen Spiegel auf der Mondoberfläche aufgestellt haben.",
+      "ru": "Это стало возможным благодаря тому, что астронавты миссий «Аполлон» установили на поверхности Луны зеркала."
+     }
+    ],
+    [
+     {
+      "de": "Wissenschaftler messen die Entfernung, indem sie einen Laserstrahl von der Erde auf diese Spiegel schicken.",
+      "ru": "Учёные измеряют расстояние, посылая с Земли лазерный луч на эти зеркала."
+     },
+     {
+      "de": "Das Licht wird zurückgeworfen, und aus der Zeit, die es für den Hin- und Rückweg braucht, lässt sich die Distanz berechnen.",
+      "ru": "Свет отражается обратно, и по времени, которое ему нужно на путь туда и обратно, можно вычислить расстояние."
+     }
+    ],
+    [
+     {
+      "de": "Durchschnittlich beträgt sie etwa dreihundertvierundachtzigtausend Kilometer.",
+      "ru": "В среднем оно составляет около трёхсот восьмидесяти четырёх тысяч километров."
+     },
+     {
+      "de": "Erstaunlich ist, dass sich der Mond jedes Jahr um knapp vier Zentimeter von der Erde entfernt.",
+      "ru": "Удивительно, что Луна каждый год удаляется от Земли почти на четыре сантиметра."
+     }
+    ],
+    [
+     {
+      "de": "Dadurch, dass er sich entfernt, werden auch unsere Tage ganz langsam länger.",
+      "ru": "Из-за того что она удаляется, наши сутки тоже очень медленно становятся длиннее."
+     },
+     {
+      "de": "Bemerken werden wir das allerdings nicht: Es geht um Bruchteile einer Sekunde in Jahrtausenden.",
+      "ru": "Заметить этого мы, впрочем, не сможем: речь идёт о долях секунды за тысячелетия."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Что оставили на Луне астронавты «Аполлона»?",
+     "opts": [
+      "Зеркала",
+      "Телескопы",
+      "Флаги с датчиками"
+     ]
+    },
+    {
+     "q": "Как измеряют расстояние?",
+     "opts": [
+      "Посылают лазерный луч на зеркала",
+      "Запускают ракеты",
+      "Фотографируют Луну"
+     ]
+    },
+    {
+     "q": "Что происходит с Луной каждый год?",
+     "opts": [
+      "Удаляется почти на 4 см",
+      "Приближается к Земле",
+      "Становится меньше"
+     ]
+    }
+   ],
+   "gloss": {
+    "mond": {
+     "l": "der Mond",
+     "ru": "Луна"
+    },
+    "erde": {
+     "l": "die Erde",
+     "ru": "Земля; земля"
+    },
+    "entfernt": {
+     "l": "entfernen",
+     "ru": "удалять",
+     "f": "entfernt sein — находиться на расстоянии; sich entfernen — удаляться"
+    },
+    "weiß": {
+     "l": "wissen",
+     "ru": "знать",
+     "f": "weiß man — известно"
+    },
+    "wenige": {
+     "l": "wenig",
+     "ru": "немногие"
+    },
+    "zentimeter": {
+     "l": "der Zentimeter",
+     "ru": "сантиметр"
+    },
+    "genau": {
+     "ru": "точно",
+     "f": "genau dort — именно там"
+    },
+    "möglich": {
+     "ru": "возможный"
+    },
+    "wurde": {
+     "l": "werden",
+     "ru": "становиться; (пассив) был …-н",
+     "f": "wurde gesprochen — говорили; wurde gefunden — нашли"
+    },
+    "dadurch": {
+     "ru": "благодаря этому; dadurch, dass — благодаря тому, что"
+    },
+    "astronauten": {
+     "l": "der Astronaut",
+     "ru": "астронавт",
+     "f": "Astronauten — мн. ч."
+    },
+    "apollo": {
+     "ru": "Аполлон (космическая программа)"
+    },
+    "missionen": {
+     "l": "die Mission",
+     "ru": "миссия",
+     "f": "Missionen — мн. ч."
+    },
+    "spiegel": {
+     "l": "der Spiegel",
+     "ru": "зеркало"
+    },
+    "mondoberfläche": {
+     "l": "die Mondoberfläche",
+     "ru": "поверхность Луны"
+    },
+    "aufgestellt": {
+     "l": "aufstellen",
+     "ru": "устанавливать",
+     "f": "haben aufgestellt — установили"
+    },
+    "wissenschaftler": {
+     "l": "der Wissenschaftler",
+     "ru": "учёный",
+     "f": "мн. ч. тоже Wissenschaftler"
+    },
+    "messen": {
+     "ru": "измерять"
+    },
+    "entfernung": {
+     "l": "die Entfernung",
+     "ru": "расстояние"
+    },
+    "indem": {
+     "ru": "тем, что; посредством того, что"
+    },
+    "laserstrahl": {
+     "l": "der Laserstrahl",
+     "ru": "лазерный луч"
+    },
+    "diese": {
+     "l": "dieser",
+     "ru": "этот, эти"
+    },
+    "schicken": {
+     "ru": "посылать"
+    },
+    "licht": {
+     "l": "das Licht",
+     "ru": "свет"
+    },
+    "wird": {
+     "l": "werden",
+     "ru": "становиться; (пассив, будущее время)",
+     "f": "wird restauriert — реставрируется; wird bekannt — станет известным"
+    },
+    "zurückgeworfen": {
+     "l": "zurückwerfen",
+     "ru": "отражать",
+     "f": "wird zurückgeworfen — отражается"
+    },
+    "zeit": {
+     "l": "die Zeit",
+     "ru": "время"
+    },
+    "hin": {
+     "ru": "туда (Hin- und Rückweg — путь туда и обратно)"
+    },
+    "rückweg": {
+     "l": "der Rückweg",
+     "ru": "обратный путь",
+     "f": "Hin- und Rückweg — путь туда и обратно"
+    },
+    "braucht": {
+     "l": "brauchen",
+     "ru": "нуждаться",
+     "f": "man braucht — нужно"
+    },
+    "lässt": {
+     "l": "lassen",
+     "ru": "позволять",
+     "f": "lässt sich … — можно …"
+    },
+    "distanz": {
+     "l": "die Distanz",
+     "ru": "расстояние"
+    },
+    "berechnen": {
+     "ru": "вычислять"
+    },
+    "durchschnittlich": {
+     "ru": "в среднем"
+    },
+    "beträgt": {
+     "l": "betragen",
+     "ru": "составлять (о величине)",
+     "f": "beträgt — составляет"
+    },
+    "etwa": {
+     "ru": "примерно"
+    },
+    "dreihundertvierundachtzigtausend": {
+     "ru": "триста восемьдесят четыре тысячи"
+    },
+    "erstaunlich": {
+     "ru": "удивительный"
+    },
+    "jedes": {
+     "l": "jeder",
+     "ru": "каждый",
+     "f": "ср. р.: jedes Jahr — каждый год"
+    },
+    "knapp": {
+     "ru": "почти, чуть меньше"
+    },
+    "werden": {
+     "ru": "становиться"
+    },
+    "unsere": {
+     "l": "unser",
+     "ru": "наш"
+    },
+    "langsam": {
+     "ru": "медленно"
+    },
+    "länger": {
+     "l": "lang",
+     "ru": "долгий",
+     "f": "länger — дольше"
+    },
+    "bemerken": {
+     "ru": "замечать"
+    },
+    "allerdings": {
+     "ru": "однако"
+    },
+    "bruchteile": {
+     "l": "der Bruchteil",
+     "ru": "доля, малая часть",
+     "f": "Bruchteile — мн. ч."
+    },
+    "sekunde": {
+     "l": "die Sekunde",
+     "ru": "секунда"
+    },
+    "jahrtausenden": {
+     "l": "das Jahrtausend",
+     "ru": "тысячелетие",
+     "f": "in Jahrtausenden — за тысячелетия"
+    }
+   }
+  },
+  {
+   "id": "text/b2-12-dom",
+   "title": "Собор, который никогда не готов",
+   "titleDe": "Der Dom, der nie fertig wird",
+   "emoji": "⛪",
+   "after": "b2/96-kulturerbe",
+   "paragraphs": [
+    [
+     {
+      "de": "Wer den Kölner Dom besucht, sieht fast immer ein Baugerüst.",
+      "ru": "Кто посещает Кёльнский собор, почти всегда видит строительные леса."
+     },
+     {
+      "de": "Irgendein Teil der Kathedrale wird immer gerade restauriert.",
+      "ru": "Какая-нибудь часть собора всегда реставрируется."
+     }
+    ],
+    [
+     {
+      "de": "Der Bau begann im Jahr zwölfhundertachtundvierzig und war erst nach mehr als sechshundert Jahren abgeschlossen.",
+      "ru": "Строительство началось в 1248 году и было завершено лишь более чем через шестьсот лет."
+     },
+     {
+      "de": "Doch kaum war ein Turm restauriert, zeigten sich an einer anderen Stelle schon neue Schäden.",
+      "ru": "Но едва успевали отреставрировать одну башню, как на другой уже появлялись новые повреждения."
+     }
+    ],
+    [
+     {
+      "de": "Schuld sind vor allem Wind, Regen und die Abgase der Großstadt, die den Stein angreifen.",
+      "ru": "Виноваты прежде всего ветер, дождь и выхлопные газы большого города, которые разрушают камень."
+     },
+     {
+      "de": "Deshalb arbeitet in der Dombauhütte ein Team aus rund hundert Steinmetzen, Glasern und anderen Handwerkern.",
+      "ru": "Поэтому в соборной мастерской работает команда примерно из ста каменотёсов, стекольщиков и других мастеров."
+     }
+    ],
+    [
+     {
+      "de": "In Köln sagt man scherzhaft: Wenn der Dom einmal fertig ist, geht die Welt unter.",
+      "ru": "В Кёльне шутят: когда собор однажды будет готов, наступит конец света."
+     },
+     {
+      "de": "Seit neunzehnhundertsechsundneunzig gehört er zum Weltkulturerbe der UNESCO.",
+      "ru": "С 1996 года он входит в список Всемирного наследия ЮНЕСКО."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": "Что почти всегда видно на соборе?",
+     "opts": [
+      "Строительные леса",
+      "Туристов на крыше",
+      "Рекламу"
+     ]
+    },
+    {
+     "q": "Что разрушает камень?",
+     "opts": [
+      "Ветер, дождь и выхлопные газы",
+      "Туристы",
+      "Птицы"
+     ]
+    },
+    {
+     "q": "Что говорят в Кёльне в шутку?",
+     "opts": [
+      "Когда собор будет готов, наступит конец света",
+      "Собор строили инопланетяне",
+      "Собор никогда не закроется"
+     ]
+    }
+   ],
+   "gloss": {
+    "wer": {
+     "ru": "кто"
+    },
+    "kölner": {
+     "ru": "кёльнский"
+    },
+    "dom": {
+     "l": "der Dom",
+     "ru": "собор"
+    },
+    "besucht": {
+     "l": "besuchen",
+     "ru": "навещать",
+     "f": "besucht man — навещают"
+    },
+    "sieht": {
+     "l": "sehen",
+     "ru": "видеть",
+     "f": "sieht — видит"
+    },
+    "fast": {
+     "ru": "почти"
+    },
+    "baugerüst": {
+     "l": "das Baugerüst",
+     "ru": "строительные леса"
+    },
+    "irgendein": {
+     "ru": "какой-нибудь"
+    },
+    "teil": {
+     "l": "der Teil",
+     "ru": "часть",
+     "f": "zum Teil — отчасти"
+    },
+    "kathedrale": {
+     "l": "die Kathedrale",
+     "ru": "собор"
+    },
+    "wird": {
+     "l": "werden",
+     "ru": "становиться; (пассив, будущее время)",
+     "f": "wird restauriert — реставрируется; wird bekannt — станет известным"
+    },
+    "gerade": {
+     "ru": "только что"
+    },
+    "restauriert": {
+     "l": "restaurieren",
+     "ru": "реставрировать",
+     "f": "wird restauriert — реставрируется; war restauriert — была отреставрирована"
+    },
+    "bau": {
+     "l": "der Bau",
+     "ru": "строительство"
+    },
+    "begann": {
+     "l": "beginnen",
+     "ru": "начинаться",
+     "f": "Präteritum: началось"
+    },
+    "zwölfhundertachtundvierzig": {
+     "ru": "тысяча двести сорок восьмой (1248)"
+    },
+    "mehr": {
+     "ru": "больше"
+    },
+    "sechshundert": {
+     "ru": "шестьсот"
+    },
+    "jahren": {
+     "l": "das Jahr",
+     "ru": "год",
+     "f": "vor drei Jahren — три года назад"
+    },
+    "abgeschlossen": {
+     "l": "abschließen",
+     "ru": "завершать",
+     "f": "war abgeschlossen — было завершено"
+    },
+    "kaum": {
+     "ru": "едва, почти не"
+    },
+    "turm": {
+     "l": "der Turm",
+     "ru": "башня"
+    },
+    "zeigten": {
+     "l": "sich zeigen",
+     "ru": "появляться, показываться",
+     "f": "Präteritum: появлялись"
+    },
+    "anderen": {
+     "l": "ander-",
+     "ru": "другой"
+    },
+    "schäden": {
+     "l": "der Schaden",
+     "ru": "повреждение",
+     "f": "Schäden — мн. ч."
+    },
+    "schuld": {
+     "l": "die Schuld",
+     "ru": "вина",
+     "f": "Schuld sind … — виноваты …"
     },
     "allem": {
      "l": "alles",
      "ru": "всё",
      "f": "vor allem — особенно"
     },
-    "zeit": {
-     "l": "die Zeit",
-     "ru": "время"
+    "wind": {
+     "l": "der Wind",
+     "ru": "ветер"
     },
-    "verstanden": {
-     "l": "verstehen",
-     "ru": "понять",
-     "f": "hat verstanden — поняла"
+    "regen": {
+     "l": "der Regen",
+     "ru": "дождь",
+     "f": "bei Regen — в дождь"
     },
-    "ersetzen": {
-     "ru": "заменять"
+    "abgase": {
+     "l": "die Abgase",
+     "ru": "выхлопные газы (мн. ч.)"
     },
-    "wollte": {
-     "l": "wollen",
-     "ru": "хотеть",
-     "f": "Präteritum: хотела"
+    "großstadt": {
+     "l": "die Großstadt",
+     "ru": "большой город"
     },
-    "stiefbrüder": {
-     "l": "der Stiefbruder",
-     "ru": "сводный брат",
-     "f": "мн. ч."
+    "stein": {
+     "l": "der Stein",
+     "ru": "камень"
     },
-    "besten": {
-     "l": "gut → best-",
-     "ru": "лучший"
+    "angreifen": {
+     "l": "angreifen",
+     "ru": "нападать; разрушать"
     },
-    "zurecht": {
-     "l": "zurechtkommen",
-     "ru": "справляться",
-     "f": "kommen gut zurecht — хорошо справляются"
+    "deshalb": {
+     "ru": "поэтому"
     },
-    "geburtstage": {
-     "l": "der Geburtstag",
-     "ru": "день рождения",
-     "f": "мн. ч."
+    "dombauhütte": {
+     "l": "die Dombauhütte",
+     "ru": "соборная мастерская"
     },
-    "weihnachten": {
-     "ru": "Рождество"
+    "rund": {
+     "ru": "около, примерно"
     },
-    "organisieren": {
-     "ru": "организовать"
+    "hundert": {
+     "ru": "сто"
     },
-    "allerdings": {
-     "ru": "однако"
+    "steinmetzen": {
+     "l": "der Steinmetz",
+     "ru": "каменотёс",
+     "f": "Steinmetzen — мн. ч."
     },
-    "echte": {
-     "l": "echt",
-     "ru": "настоящий"
+    "glasern": {
+     "l": "der Glaser",
+     "ru": "стекольщик",
+     "f": "Glasern — Dativ мн. ч."
     },
-    "herausforderung": {
-     "l": "die Herausforderung",
-     "ru": "испытание, вызов"
+    "handwerkern": {
+     "l": "der Handwerker",
+     "ru": "ремесленник, мастер",
+     "f": "Handwerkern — Dativ мн. ч."
     },
-    "je": {
-     "ru": "когда-либо; чем (je … desto)"
+    "köln": {
+     "ru": "Кёльн (город)"
     },
-    "mehr": {
-     "ru": "больше"
+    "scherzhaft": {
+     "ru": "в шутку"
     },
-    "desto": {
-     "ru": "тем (je … desto — чем … тем)"
+    "einmal": {
+     "ru": "однажды; один раз",
+     "f": "noch einmal — ещё раз; schon einmal — уже когда-нибудь"
     },
-    "geschenke": {
-     "l": "das Geschenk",
-     "ru": "подарок",
-     "f": "мн. ч."
+    "fertig": {
+     "ru": "готово, готовый"
     },
-    "bekomme": {
-     "l": "bekommen",
-     "ru": "получать",
-     "f": "получаю"
+    "unter": {
+     "ru": "под; среди"
     },
-    "lacht": {
-     "l": "lachen",
-     "ru": "смеяться",
-     "f": "смеётся"
+    "neunzehnhundertsechsundneunzig": {
+     "ru": "тысяча девятьсот девяносто шестой (1996)"
+    },
+    "gehört": {
+     "l": "hören",
+     "ru": "слышать",
+     "f": "habe gehört — услышал"
+    },
+    "weltkulturerbe": {
+     "l": "das Weltkulturerbe",
+     "ru": "всемирное культурное наследие"
+    },
+    "unesco": {
+     "ru": "ЮНЕСКО"
     }
    }
   },
